@@ -1120,6 +1120,9 @@ _Defeat Leviathan in Tower of Temptation_
 <br>
 
 There are fifty-five treasures to find in the Tower of Temptation (hence the 50 point value).
+- Twenty-six on floors 1-4
+- Ten on floors 5-7
+- Nineteen on floors 8-13
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123466.png">
 
@@ -1170,18 +1173,21 @@ _In Village of Laine learn common name for Rappijulian Laine Volvok and tease yo
 <br>
 
 >[!IMPORTANT]
->Milda will leave the party after completing the next area and returning to Laine, so make sure her skills are maxed out beforehand. Unfortunately, she'll need something like 110 total weapon levels, so you will certainly need to grind for a while.
+>Milda will leave the party after you complete the next area and return to Laine, so make sure her skills are maxed out beforehand. Unfortunately, she'll need something like 110 total weapon levels, so you will certainly need to grind for a while.
 >
 >The Zero Sword/Rod/Axe weapons are helpful here. Equip Milda with the one corresponding to her lowest weapon level, then get in a battle. Set Milda's tactic to "Play Fair" and everyone else's to "Withdraw". Cancel the auto-battle when HP gets low to either heal or retreat (and heal outside of battle). Rinse and repeat. I had success against Snow Boars on Brinan Plateau, especially when they summon allies.
 >
->You could also set the non-Milda tactics to "Power Up", but that starts becoming counterproductive as they learn spells like WOW! and Def-less. You'll also want to stash any items you wouldn't want to waste against regular enemies, as well as items that can be used to cast damaging spells.
+>You could also set the non-Milda members to "Power Up", but that starts becoming counterproductive as they learn spells like WOW! and Def-less. You would also want to stash any items you wouldn't want to waste against regular enemies, as well as items that could be used to cast damaging spells.
 >
->Progress will slow as Milda gets stronger. You could try the strategy shown in https://www.youtube.com/watch?v=zBBZWxnq-0k to grind Alligators in the Petrified Forest (using WOW!/Def-less in place of the paralysis status to break through the Alligator's physical defense) - I didn't think it was worth the time spent in setup, but at least you can let the emulator run on fast forward and grind a bit without input.
+>Progress will slow as Milda gets stronger. You could try the strategy shown in https://www.youtube.com/watch?v=zBBZWxnq-0k to grind Alligators in the Petrified Forest (using WOW!/Def-less in place of the paralysis status to break through the Alligator's physical defense) - I didn't think it was worth the time spent in setup, but at least you can let the emulator run on fast forward and grind a bit without your input.
 <br>
 
 ***
 
-###
+### Abandoned Laine Village
+[Map](https://i-njoy.net/gd1e_d33.html)
+
+There are twenty-four treasures to collect in the Warp Space areas of Abandoned Laine Village, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123471.png">
 
@@ -1189,7 +1195,14 @@ _In Village of Laine learn common name for Rappijulian Laine Volvok and tease yo
 [Treasure Hunter XXXIV: Abandoned Laine Village (10)](https://retroachievements.org/achievement/112718)
 _Collect all treasure in Abandoned Laine Village_
 </pre></big>
+<br>
 
+***
+
+### Zil Padon (after Milda leaves the party)
+[Map](https://i-njoy.net/gd1e_kzp.html)
+
+Speak with the Mogay near the western entrance again (the same one you spoke with for the **Padon News Report I** achievement). As before, ask about both topics.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123473.png">
 
@@ -1197,7 +1210,9 @@ _Collect all treasure in Abandoned Laine Village_
 [Zil Padon News Report II (1)](https://retroachievements.org/achievement/112720)
 _Hear both topics from news reporter in Town of Zil Padon after events in Laine Village_
 </pre></big>
+<br>
 
+After Guido joins the party, enter Mogay House 1 and speak to the girl in front of the barrel. The text box will say that you've received a "Green Potion", but it's just a standard Blue Pill item that you've seen before.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123475.png">
 
@@ -1205,7 +1220,14 @@ _Hear both topics from news reporter in Town of Zil Padon after events in Laine 
 [Preparations (1)](https://retroachievements.org/achievement/112722)
 _Receive Blue Medicine from mogay girl after Guido joins_
 </pre></big>
+<br>
 
+***
+
+### Underground Ruins
+[Map](https://i-njoy.net/gd1e_d34.html)
+
+There are fifty-three treasures to collect in the Underground Ruins beneath Zil Padon, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123477.png">
 
@@ -1213,7 +1235,14 @@ _Receive Blue Medicine from mogay girl after Guido joins_
 [Treasure Hunter XXXV: Underground Ruins (25)](https://retroachievements.org/achievement/112724)
 _Collect all treasure in Underground Ruins_
 </pre></big>
+<br>
 
+***
+
+### The Grandeur
+[Map](https://i-njoy.net/gd1e_d35.html)
+
+There are eleven treasures to find while flying on The Grandeur.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123479.png">
 
@@ -1221,7 +1250,14 @@ _Collect all treasure in Underground Ruins_
 [Treasure Hunter XXXVI: The Grandeur (5)](https://retroachievements.org/achievement/112726)
 _Collect all treasure on The Grandeur_
 </pre></big>
+<br>
 
+***
+
+### Zil Padon (after The Grandeur)
+[Map](https://i-njoy.net/gd1e_kzp.html)
+
+Speak to the news-reporting Mogay near the western entrance once more. Discuss two new topics for the final achievement in this series.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123481.png">
 
@@ -1229,7 +1265,18 @@ _Collect all treasure on The Grandeur_
 [Zil Padon News Report III (1)](https://retroachievements.org/achievement/112720)
 _Hear both topics from news reporter in Town of Zil Padon after events on The Grandeur_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>Guido will leave the party at the end of the next area. Thankfully, his skills are much quicker to maximize than Milda's. Give him a sword (if you haven't been training up that skill already - Guido starts with enough levels in both knife and bow), find a weak enemy near a Save Point, use Mogay Pickpocket until you run out of SP, then retreat and recover. Getting to Sword level 40 should be enough to unlock his achievement.
+<br>
+
+***
+
+### Rainbow Mountain
+[Map](https://i-njoy.net/gd1e_d36.html)
+
+There are seventeen treasures to find on Rainbow Mountain.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123482.png">
 
@@ -1237,7 +1284,14 @@ _Hear both topics from news reporter in Town of Zil Padon after events on The Gr
 [Treasure Hunter XXXVII: Rainbow Mountain (10)](https://retroachievements.org/achievement/112729)
 _Collect all treasure on Rainbow Mountain_
 </pre></big>
+<br>
 
+***
+
+### Alent
+[Map](https://i-njoy.net/gd1e_d37.html)
+
+There are two treasures to collect in the Shrine of Alent, including the game's final **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123485.png">
 
@@ -1245,7 +1299,18 @@ _Collect all treasure on Rainbow Mountain_
 [Treasure Hunter XXXVIII: Alent (1)](https://retroachievements.org/achievement/112732)
 _Collect all treasure in Alent_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>With Liete in the party (and some additional levels for your other members), now's a good time to take care of the Tower of Temptation (if you haven't already).
+<br>
+
+***
+
+### Laine (after Alent)
+[Map](https://i-njoy.net/gd1e_kln.html)
+
+Enter the House of Dorlin the Wise and speak to Dorlin three times to unlock this achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123489.png">
 
@@ -1253,7 +1318,14 @@ _Collect all treasure in Alent_
 [Mistress Liete (1)](https://retroachievements.org/achievement/112736)
 _Make Dorlin a happy bull... man by introducing him to Liete_
 </pre></big>
+<br>
 
+***
+
+### Luzet Mountains
+[Map](https://i-njoy.net/gd1e_d38.html)
+
+There are fourteen treasures to find in the Luzet Mountains.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123490.png">
 
@@ -1261,7 +1333,14 @@ _Make Dorlin a happy bull... man by introducing him to Liete_
 [Treasure Hunter XXXIX: Luzet Mountains (10)](https://retroachievements.org/achievement/112737)
 _Collect all treasure in Luzet Mountains_
 </pre></big>
+<br>
 
+***
+
+### Underground Railway Ruins
+[Map](https://i-njoy.net/gd1e_d40.html)
+
+There are fifteen treasures to collect in the Underground Railway Ruins (underneath the J Base).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123491.png">
 
@@ -1269,7 +1348,14 @@ _Collect all treasure in Luzet Mountains_
 [Treasure Hunter XL: Underground Railway Ruins (10)](https://retroachievements.org/achievement/112738)
 _Collect all treasure in Underground Railway Ruins_
 </pre></big>
+<br>
 
+***
+
+### Field Base
+[Map](https://i-njoy.net/gd1e_kfb.html)
+
+There are nine treasures to collect at the Field Base.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123493.png">
 
@@ -1277,7 +1363,9 @@ _Collect all treasure in Underground Railway Ruins_
 [Treasure Hunter XLI: Field Base (3)](https://retroachievements.org/achievement/112740)
 _Collect all treasure in Field Base_
 </pre></big>
+<br>
 
+Enter the Officer's Tent and speak with the parrot perched along the back wall. Choosing either option should unlock the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123494.png">
 
@@ -1285,7 +1373,18 @@ _Collect all treasure in Field Base_
 [Talking Bird (1)](https://retroachievements.org/achievement/112741)
 _Teach something to parrot in Field Base_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>After the destruction of Zil Padon, you'll have to walk through the Luzet Mountains again to reach the J Base. This is your last chance to clear the Tower of Temptation with a full party, so do so now if you haven't already.
+<br>
+
+***
+
+### Spirit Sanctuary
+[Map](https://i-njoy.net/gd1e_d41.html)
+
+There are eight treasures to collect in the Spirit Sanctuary (the Spirit Sword does not count).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123498.png">
 
@@ -1293,7 +1392,14 @@ _Teach something to parrot in Field Base_
 [Treasure Hunter XLII: Spirit Sanctuary (10)](https://retroachievements.org/achievement/112745)
 _Collect all treasure in Spirit Sanctuary_
 </pre></big>
+<br>
 
+***
+
+### Icarian City
+[Map](https://i-njoy.net/gd1e_d42.html)
+
+There are twenty-four treasures to collect in the Icarian City.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123500.png">
 
@@ -1301,7 +1407,14 @@ _Collect all treasure in Spirit Sanctuary_
 [Treasure Hunter XLIII: Icarian City (10)](https://retroachievements.org/achievement/112747)
 _Collect all treasure in Icarian City_
 </pre></big>
+<br>
 
+***
+
+### Gaia
+[Map 1](https://i-njoy.net/gd1e_d43.html) [Map 2](https://i-njoy.net/gd1e_d44.html)
+
+There are twenty-five treasures to find inside of Gaia. The last four are found past the final Save Point, after defeating Baal.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123506.png">
 
@@ -1309,3 +1422,19 @@ _Collect all treasure in Icarian City_
 [Treasure Hunter XLIV: Gaia (25)](https://retroachievements.org/achievement/112753)
 _Collect all treasure inside Gaia_
 </pre></big>
+<br>
+
+# 3) Mop Up - Notes on Endgame Grinding
+
+Once you've reached Gaia, your backtracking options are limited. It's helpful to have the following beforehand:
+- The Astral Miracle accessory (doubles weapon experience)
+- The Ethereal Miracle accessory (doubles magic experience)
+- Weapons of various types (the Zero weapons will do)
+
+As before, you can use a trapped area to grind out water experience. If you leave Gaia, you can re-enter the [Icarian City](https://i-njoy.net/gd1e_d42.html). Descend the spiral staircase to the (3) area and head east to the room with the falling ceiling. Every drop of the ceiling will inflict 36 HP damage, so you can quickly run yourself down to 1 HP (this trap won't kill you), then open the menu and use Heal/Healer/Alhealer+ until everyone's MP is depleted. Just return to the Save Point atop the spiral staircase and repeat as needed.
+- This is a good way to boost characters with low water levels, but it may be more efficient to cast Snooze or Freeze on large groups of Gaia Slimes. A benefit of this method is that you will always get the same amount of experience per casting, regardless of level. The Ethereal Miracle doubles that amount, even outside of battle!
+
+Within [Gaia](https://i-njoy.net/gd1e_d43.html), the Slime enemies are great because they'll divide during battle - the max seems to be nine at a time. Multi-target spells will help you grind quickly, especially those which don't actually damage enemies (Def-less, Snooze, Freeze, etc). Then just finish them off with Burnflame or Burnflare - that's the only good way to get fire experience for all characters.
+
+Earth experience is straightforward: Just cast Diggin' over and over, earning 12 points each time. You can kill off most enemies and debilitate them (Fiora, Shhh!, Freeze, etc) to keep them from bugging you. Feena and Rapp can use this same setup to grind wind experience with Runnin' - just use the Evasion command to put everyone close together.
+
