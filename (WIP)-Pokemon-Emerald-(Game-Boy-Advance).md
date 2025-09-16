@@ -798,7 +798,7 @@ Finally, head back to south Route 104 and talk to Mr. Briney in his hut to take 
 | Trainers     | 0/23                |
 | New Pokemon  | Magikarp, Tentacool |
 
-In Dewford Town, you might notice some people talking about a "trendy phrase" in all-caps (like "GOING GAME" in my case). Whatever you do, **DO NOT CHANGE IT** at this point, as you can use it to make catching a specific Pokemon much easier.
+In Dewford Town, you might notice some people talking about a "trendy phrase" in all-caps (like "GOING GAME" in my case). Make a note of it, but whatever you do, **DO NOT CHANGE IT** at this point, as you can use it to make catching a specific Pokemon much easier. If you'd like, you can change it to get the achievement and then quit without saving.
 
 Right when you get to Dewford Town, you can talk to the guy inside the house next to the pier to get a Silk Scarf (5/27).
 
@@ -1222,10 +1222,14 @@ Once you're finished, head south of Mauville to Route 110.
 | Route 110   | By Ship and by Bike |
 |-------------|---------------------|
 | Items       | 12/15               |
-| Trainers    | 22/30               |
+| Trainers    | 23/30               |
 | New Pokemon |                     |
 
-Now that you have the Mach Bike, you can enter Cycling Road and defeat a few Trainers. Once you're done, you can head to the Trick House to do the next puzzle.
+Now that you have the Mach Bike, you can enter Cycling Road and defeat a few Trainers. 
+
+As deltagamer026 notes, there is a Psychic that's easy to miss in the trees under Cycling Road near the Mauville entrance. Enter Cycling Road on the Mauville side, then head east under the road to find her. 
+
+Once you're done, you can head to the Trick House to do the next puzzle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609889.png">
 
@@ -1602,7 +1606,7 @@ On the way, you'll see an old lady selling Lava Cookies near the cable car stati
 | Trainers    | 20/33                |
 | New Pokemon | Spoink               |
 
-Note that this route has plenty of one-way ledges. It is possible to get all of the items and trainers in one go, but you'll have to choose the correct path. The Great Ball at the end is a little tricky - see my photo, and compare it with [this map](https://archives.bulbagarden.net/media/upload/3/36/Jagged_Pass_2_E.png) If you miss anything, you can either go back to the summit with the Cable Car, or jump up the rocks with the Acro Bike.
+Note that this route has plenty of one-way ledges. It is possible to get all of the items and trainers in one go, but you'll have to choose the correct path. The Great Ball at the end is a little tricky - see my photo, and compare it with [this map](https://archives.bulbagarden.net/media/upload/3/36/Jagged_Pass_2_E.png). If you miss anything, you can either go back to the summit with the Cable Car, or jump up the rocks with the Acro Bike.
 
 Spoink is exclusive to this area, so try and catch one while you're here.
 
@@ -1667,9 +1671,7 @@ _Defeat every trainer in Lavaridge gym_
 
 *You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
 
-There are 8 trainers in Lavaridge Gym, all hiding in holes. These images (courtesy of [psypokes.com](https://psypokes.com/emerald/gymlayouts.php)) show their locations:
-
-![](https://psypokes.com/emerald/gymelites/lavaridge.png)
+There are 8 trainers in Lavaridge Gym, all hiding in holes. The image on this page of [psypokes.com](https://psypokes.com/emerald/gymlayouts.php) shows their locations
 
 
 
@@ -1836,79 +1838,407 @@ Immediately after defeating Norman, Wally's dad will give you the Surf HM. At 95
 
 ---
 
-**END OF CURRENTLY WRITTEN REVISION CONTENT**
+
 
 ### Feather Badge
 
 ![](https://archives.bulbagarden.net/media/upload/8/86/Ruby_Sapphire_Winona.png)
 
 
-Surf opens up a lot of places to explore. At this point, you can tackle an optional quest involving New Mauville. Simply head to Mauville City, talk to Wattson, and then find the entrance on Route 110 by Surfing east of the north Cycling Road entrance.
+#### The Great Surf Adventure
+
+Surf opens up a lot of places to explore. If you'd like, you can head back to previously-explored areas and finish up a few item/trainer achievements!
+
+If you just want to get on with the story, feel free to skip this and the [Sidequest: New Mauville](#sidequest-new-mauville) section. There aren't any missable encounters or anything, so it's completely up to you!
+
+---
+
+| Petalburg City | Petals to the Wind |
+|----------------|--------------------|
+| Items          | 19/23              |
+| Trainers       | 9/16               |
+| New Pokemon    |                    |
+
+Before you leave Petalburg City, Surf across the northeast pond to find a **Max Revive.** Surf across the southwest pond to find an **Ether** and a hidden **Rare Candy** in the conspicuously empty patch.
+
+![](https://i.imgur.com/ezo1Nu4.png)
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609865.png">
+
+<big><pre>
+[Growing Stronger Every Day (3)](https://retroachievements.org/achievement/537218)
+_Receive a special prize from your Mom for defeating your Dad_
+</pre></big>
+
+
+Next, head back to Littleroot Town and talk to your mom to get an Amulet Coin. The Amulet Coin doubles prize money earned from battles! I highly recommend putting it on a Pokemon you use often (like Marshtomp/Swampert) and keeping it on for the rest of the game.
+
+---
+
+| Route 103   | Little Trainer Big World |
+|-------------|--------------------------|
+| Items       | 3/3                      |
+| Trainers    | 12/12                    |
+| New Pokemon |                          |
+
+Next, head back north to Route 103. There are two Swimmers in the water, who should be the last trainers you need for the [Little Trainer Big World - Trainers](https://retroachievements.org/achievement/537153) achievement!
+
+Continue east to Route 110. If you don't have the Mach Bike, head to Mauville City and get it while you're close.
+
+---
+
+| Route 110   | By Ship and by Bike |
+|-------------|---------------------|
+| Items       | 13/15               |
+| Trainers    | 23/30               |
+| New Pokemon |                     |
+
+One of the islands in this route has a **Rare Candy** to pick up.
+
+You can also do the latest Trick House challenge while you're here.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609891.png">
+
+<big><pre>
+[Trick Master Is Cool (3)](https://retroachievements.org/achievement/537244)
+_Defeat every trainer and find every item in the fourth Trick House puzzle_
+</pre></big>
+
+The Trick Master will be hiding in the window in the northwest corner of the room.
+
+This puzzle is a Strength puzzle. It shoudln't be too bad (just make sure you don't trap yourself at the end). There's a Mech Mail in the northwest corner near a Battle Girl, and two other trainers throughout the room. 
+
+For your trouble, the Trick Master will give you a Smoke Ball.
+
+---
+
+Next, head south to Slateport City, and then on to Route 109.
+
+| Route 109   | By Ship and by Bike |
+|-------------|---------------------|
+| Items       | 13/15               |
+| Trainers    | 22/30               |
+| New Pokemon |                     |
+
+There are a total of seven Trainers swimming in the water and on the islands. The Bird Keeper on the southern island is easy to miss - he's hiding under an umbrella.
+
+On one of the eastern islands, you can find a **PP Up**. On the island with the young couple, you can find a hidden **Heart Scale** in front of the girl.
+
+![](https://i.imgur.com/R4jAK9n.png)
+
+These items and trainers should finish up both By Ship and by Bike achievements! After that, continue west onto Route 108.
+
+---
+
+| Route 108   | Surfing Shores |
+|-------------|----------------|
+| Items       | 11/26          |
+| Trainers    | 8/23           |
+| New Pokemon |                |
+
+On the northern island with the Sailor and Cooltrainer, there's a **Star Piece**. South and a little bit west, there's an island with a lone rock. Search it for a hidden **Rare Candy.**
+
+![](https://i.imgur.com/VhhiKLA.png)
+
+After finding the items and trainers outside, you can enter the Abandoned Ship. We can't fully explore it yet, but there are a few items and trainers to find right now.
+
+---
+
+| Abandoned Ship | Surfing Shores |
+|----------------|----------------|
+| Items          | 17/26          |
+| Trainers       | 15/23          |
+| New Pokemon    |                |
+
+As you enter, head in either door in front of you to fight two trainers. Exit, and enter the northwest door to find a **Harbor Mail.**
+
+After heading down the stairs, search the southwest room for an **Escape Rope,** and then search the room to the north for a **Dive Ball**.
+
+Head back up the stairs on the western side. Enter the room to fight a few trainers and find a **Revive**.
+
+Go to the outside of the ship through the nearby door, and then go up the stairs to the second floor to find a **Storage Key** (which counts as an item pickup). Finally, head back to the basement and use the key to unlock the northeast door for **TM13 Ice Beam.**
+
+Exit the ship, and continue west to Route 107.
+
+---
+
+| Route 107   | Surfing Shores |
+|-------------|----------------|
+| Items       | 17/26          |
+| Trainers    | 21/23          |
+| New Pokemon |                |
+
+No items on this route, but there are quite a few trainers swimming in the water.
+
+Stop in Dewford Town to heal, and to pick up **TM36 Sludge Bomb** (18/27) from a guy with glasses inside Dewford Hall.
+
+Then, head north to Route 106.
+
+| Route 106   | Surfing Shores |
+|-------------|----------------|
+| Items       | 18/26          |
+| Trainers    | 23/23          |
+| New Pokemon |                |
+
+The final two trainers for Surfing Shores are swimming in the water here. South of the female swimmer is a **Protein**.
+
+Next, head north to Route 105.
+
+---
+
+| Route 105   | Petals to the Wind |
+|-------------|--------------------|
+| Items       | 22/23              |
+| Trainers    | 16/16              |
+| New Pokemon |                    |
+
+Head west as you enter the route to find an island with an **Iron.** On the smaller island to the northeast, you can find a hidden **Heart Scale**.
+
+![](https://i.imgur.com/evpa0gd.png)
+
+As you head north, you'll see a long island. West of that is a smaller island with a Bird Keeper and a Ruin Maniac. In the gap in the trees between them, you can find a hidden **Big Pearl**.
+
+![](https://i.imgur.com/U8T7TJi.png)
+
+The final seven trainers for Petals to the Wind are located here. Make sure you fully explore the route (including the western section) to find them!
+
+Next, head north (through Petalburg Woods) to get to the northern part of Route 104.
+
+---
+
+| Route 104 (north) | Petals to the Wind |
+|-------------------|--------------------|
+| Items             | 23/23              |
+| Trainers          | 16/16              |
+| New Pokemon       |                    |
+
+You can Surf on the eastern side of the pond to find a **PP Up**, which is the last item required for Petals to the Wind!
+
+Next, head north through Rustboro City to Route 115.
+
+---
+
+| Route 115   | Learning to Strive |
+|-------------|--------------------|
+| Items       | 17/17              |
+| Trainers    | 21/21              |
+| New Pokemon | Jigglypuff         |
+
+You may see an icon pop up in the corner as you enter the route. That means Black Belt Nob is ready for a rematch (which will eventually be required for an achievement), so make sure to fight him while you're here!
+
+Use Surf to head to the northernmost part of the route. You'll find a maze with the remaining six trainers for Learning to Strive, as well as a **Heal Powder**. Head up the stairs onto a rocky outcropping to find **TM01 Focus Punch**, and then head east to ride up a slope with the Mach Bike and follow the path to find an **Iron.**
+
+There aren't any items we can get in northern Hoenn at the moment, so head back to Mauville. On the way, If you weren't able to beat the Verdanturf Battle Tent earlier, you may want to give it a try with your stronger Pokemon!
+
+Once you get to Mauville City, head north to Route 111 for one final item.
+
+---
+
+| Route 111   | Hot, Hotter, Hottest |
+|-------------|----------------------|
+| Items       | 14/14                |
+| Trainers    | 33/33                |
+| New Pokemon |                      |
+
+West of the Winstrate house is a small lake. Surf to the western side to find a **HP Up,** which is the last of the items required for Hot, Hotter, Hottest!
+
+Finally, head back to Mauville to start a small sidequest.
+
+---
+
+
+
+#### Sidequest: New Mauville
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315519.png">
 
 <big><pre>
-[Sidequest for Wattson (5)](https://retroachievements.org/achievement/57271)
-_Disable the generator in New Mauville and obtain your reward. Closing the game before claiming the reward will disable this achievement_
+[New Mauville Maintenance (5)](https://retroachievements.org/achievement/57271)
+_Disable the generator in New Mauville and obtain your reward_
 </pre></big>
 
-**MISSABLE**
 
-*This achievement is missable if you disable the generator and then close the game before talking to Wattson again.
+Near the Pokemon Center in Mauville City, you'll find Wattson. Speak to him, and he'll tell you about an area known as New Mauville, and ask you to shut down a generator there.
 
-[Follow the Bulbapedia guide](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_9#New_Mauville_(optional)) and you should be fine. Make sure you pick up the Thunder Stone before you leave!
-
-Once you power down the generator, make sure you talk to Wattson again before you save and quit, or else the achievement will be locked!
-
+The entrance to New Mauville is located on Route 110. Surf east under the road to find it.
 
 ---
 
-Once you're finished exploring with Surf, head to Route 118 east of Mauville City to continue the story.
+| New Mauville | Hoenn Meridian     |
+|--------------|--------------------|
+| Items        | 10/12              |
+| Trainers     | 13/16              |
+| New Pokemon  | Magnemite, Voltorb |
 
 
-Route 119 is to the north, but it's probably worth visiting Route 123 to the east, where you can find the Berry Master's house. Not only does he have a large plot perfect for growing Berries, but he will also give out two free berries every day. 
 
-Also of interest is his wife. if you tell her the correct 2-word phrase, you can get a rare berry. The only phrase you can access now is "GREAT BATTLE," which will give you a Spelon Berry. You may actually want to tell her a non-special phrase, though, as if you do that you have a 1 in 10 chance of receiving the **Lum Berry**. The Lum Berry is a very useful Berry that cures any status condition. Make sure you hold onto it (or grow multiple copies), as it will come in handy later on in the Battle Frontier. You can get one berry a day from her, so you can either come back on different days or save in front of her and reload until you get the berry.
+![](https://archives.bulbagarden.net/media/upload/9/9e/New_Mauville_RSE.png)
 
-For Contests, if you'd like to use my strategy, you're going to need 10-15 Pomeg, Kelpsy, and Grepa berries, so you can get started planting them here if you'd like. There are plenty of plots here, and the location is easy to remember, so it's a pretty ideal spot for growing berries.
+Image courtesy of Bulbapedia.
 
-Route 119 opens up a few achievements:
+The items are mostly pretty straightforward. You'll find an **Escape Rope** in the central room, an **Ultra Ball** in the room east of there (north of the entrance), a **Paralyze Heal** in the room with two switches in the northeast, a **Full Heal** in the central north room with two switches, and a **Thunder Stone** east of the generator. You'll also find three Voltorbs sitting on switches disguised as Poke Balls - make sure to defeat them, as they're required for an achievement!
+
+
+
+Once you power down the generator, you can use an Escape Rope to leave, and talk to Wattson to get your reward: TM24 Thunderbolt.
+
+---
+
+At long last, we're ready to continue the story. While you're in Mauville City, switch out the Mach Bike for the Acro Bike. After that, head east to Route 118.
+
+| Route 118   | Hoenn Meridian    |
+|-------------|-------------------|
+| Items       | 12/12             |
+| Trainers    | 16/16             |
+| New Pokemon | Carvanha, Kecleon |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609866.png">
+
+<big><pre>
+[Fishing Enthusiast (3)](https://retroachievements.org/achievement/537219)
+_Receive the Good Rod on Route 118_
+</pre></big>
+
+Right after Surfing to the other side of the Route, talk to the nearby Fisherman to obtain the Good Rod. You can immediately use it in the nearby water to catch a Carvanha, if you'd like!
+
+Don't worry too much about trying to catch Kecleon - it's a 1% encounter, and there are some guaranteed spawns later in the game.
+
+A little bit southeast of the Fisherman who gives you the Rod is a hidden **Iron** inside a rock.
+
+![](https://i.imgur.com/9d4u3SC.png)
+
+There are three trainers on the route, and they're all pretty easy to spot. On a ledge northeast of a Bird Keeper, there's a **Hyper Potion**. Collecting these trainers and items should unlock both Hoenn Meridian achievements!
+
+---
+
+
+Route 119 is to the north, but it's probably worth visiting Route 123 to the east first.
+
+| Route 123   | Finisterre |
+|-------------|------------|
+| Items       | 2/34       |
+| Trainers    | 4/26       |
+| New Pokemon | Carvanha   |
+
+
+Here, you can find the Berry Master's house. Not only does he have a large plot perfect for growing Berries, but he will also give out two free berries every day. 
+
+Also of interest is his wife. if you tell her the correct 2-word phrase, you can get a rare berry. The only phrase you can access now is "GREAT BATTLE," which will give you a Spelon Berry. You may actually want to tell her a non-special phrase, though, as if you do that you have a 1 in 10 chance of receiving the *Lum Berry*. The Lum Berry is a very useful Berry that cures any status condition. Make sure you hold onto it (or grow multiple copies), as it will come in handy later on in the Battle Frontier. You can get one berry a day from her, so you can either come back on different days or save in front of her and reload until you get the berry.
+
+For Contests, if you'd like to use my strategy, you're going to need 10-15 Pomeg, Kelpsy, and Grepa berries, so you can get started planting them here if you'd like. There are plenty of plots here, and the location is easy to remember, so it's a pretty ideal spot for growing berries!
+
+Items-wise, there's an **Ultra Ball** behind the southern fence, and a hidden **Revive** at the end of the path north of the berry garden.
+
+![](https://i.imgur.com/dcKOmRn.png)
+
+---
+
+Once you're ready, backtrack a bit and head north to Route 119.
+
+| Route 119   | Welcome to the Jungle |
+|-------------|-----------------------|
+| Items       | 7/31                  |
+| Trainers    | 14/40                 |
+| New Pokemon | Tropius, Feebas       |
+
+Route 119 is a huge jungle route with plenty of trainers and items to collect! The route is long and sprawling, so having a map open might be helpful.
+
+![](https://archives.bulbagarden.net/media/upload/thumb/8/83/Hoenn_Route_119_E.png/300px-Hoenn_Route_119_E.png)
+
+(from Bulbapedia)
+
+There are two Pokemon exclusive to Route 119. Tropius is a 9% encounter in the tall grass, which shouldn't be too hard to find. Feebas, on the other hand, has the potential to be much worse.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315516.png">
 
 <big><pre>
-[Where Do I Even Find This? (25)](https://retroachievements.org/achievement/57265)
+[One Tile Away from Beauty (25)](https://retroachievements.org/achievement/57265)
 _Catch a wild Feebas_
 </pre></big>
 
-Route 119 is home to the infamous Feebas. Feebas is found as a Fishing encounter on 6 specific tiles in the river on Route 119. The problem is that there are 437 potential tiles, making it very hard to track Feebas down. Thankfully, there are ways to even the odds.
+
+Route 119 is home to the infamous Feebas. Feebas is found as a Fishing encounter on 6 specific tiles in the river on Route 119. The problem is that there are 437 total potential tiles, making it very hard to track Feebas down. Thankfully, there are ways to even the odds.
 
 The first is preparing your party. If you have a Pokemon with the ability Suction Cups (Lileep) or Sticky Hold (Gulpin/Swalot) in the first slot of your party, they will increase your chance of fishing successfully from 50% to 92.5%. This can save a lot of time in the long run (especially if you need to check every spot).
 
 Next, you should use the Old Rod instead of the Good or Super Rod. You can find Feebas with any rod, but the Old Rod will only require you to hit A once to land it.
 
-Finally, you should check out [this tile calculator](https://mucksw.github.io/Feebas-Tile-Calculator/) shared by Spagg and GoJamBe in the comments. Assuming that you didn't change the trendy phrase in Dewford Town, it should help narrow down the spots to search considerably. Make sure you seleclt "Emerald," then enter your Trainer ID (found on your Trainer Card, accessible by selecting your name in the menu) and the Dewford trendy phrase, and it should label a few spots on the map. Try the red spots first. Fish a couple times in each spot, as Feebas has a 50% chance of appearing. If the red spots don't work, try the yellow spots, and if that doesn't work, try the green spots.
+Finally, you should check out [this tile calculator](https://mucksw.github.io/Feebas-Tile-Calculator/) shared by Spagg and GoJamBe in the comments. **This calculator only works if you didn't change the trendy phrase in Dewford Town!** If that's true, it should help narrow down the spots to search considerably. Make sure you select "Emerald," then enter your Trainer ID (found on your Trainer Card, accessible by selecting your name in the menu) and the Dewford trendy phrase, and it should label a few spots on the map. Try the red spots first. Fish a couple times in each spot, as Feebas has a 50% chance of appearing. If the red spots don't work, try the yellow spots, and if that doesn't work, try the green spots.
 
 If none of those spots work or you've changed the trendy phrase, you'll have to find Feebas the old-fashioned way by checking tiles one-by-one. I would recommend following [this strategy](https://www.reddit.com/r/pokemon/comments/lettfp/generation_3_feebas_guide_also_applies_to_gen_4/), and fishing only once per tile. 
 
 Several users recommend getting a beneficial Nature for evolving Feebas. A Feebas with a Modest, Quiet, Rash, or Mild Nature will prefer Dry Pokeblocks, increasing its Beauty stat more effectively. However, if you use Kelpsy berries to make the Pokeblocks, you'll be able to max out Beauty with any Nature, so it doesn't really matter unless you want a beneficial Nature on Milotic for the Battle Frontier.
 
-The tiles Feebas spawns in will not change unless you change the trendy phrase in Dewford town, so if you do want to catch multiple Feebas, you may want to note down the spot you found (or use the calculator again).
+The tiles Feebas spawns in will not change unless you change the trendy phrase in Dewford town, so if you do want to catch multiple Feebas later on, you may want to note down the spot you found (or use the calculator again).
 
 ---
 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315502.png">
+In the large southernmost grass patch, there's a total of six trainers. They will mimic your actions, so try and drive them into a corner of their wander radius to challenge them.
+
+In the northwestern area of the patch, there is a **Super Repel.** In the northeastern corner, there is a **Hyper Potion** and a hidden **Full Heal** in a 1-square clearing.
+
+![](https://i.imgur.com/C5atbp6.png)
+
+Next, surf northwest across the river to challenge a fisherman, and pick up a **Zinc** from the clearing behind him. 
+
+After that, continue on the eastern side of the route. Before you head up the rocky slope, you can head west through the grass to find a bridge you can cross with the Acro Bike. To jump across, press the direction you want to go and B at the same time. Once you're on the western side, head north to a Secret Base entrance. Search the nearby flowers for a hidden **Calcium.**
+
+![](https://i.imgur.com/CH42o0N.png)
+
+Go back across the river, and go  up the rocky slope and across the bridge. There's a Parasol Lady in the nearby tall grass - don't miss her! Head northwest to a muddy slope, and nearby will be a **Hyper Potion.** Head back south and then northeast to continue. When you reach another rocky slope, head east to find an **Elixir.**
+
+As you reach the Weather institute, you should have 14 trainers defeated and 7 items. If you don't make sure you check the tall grass at the beginning of the route - some of those trainers could be easy to miss!
+
+---
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611413.png">
 
 <big><pre>
-[Blue Stripes White Stripes (5)](https://retroachievements.org/achievement/27605)
+[Meteorological Interest (5)](https://retroachievements.org/achievement/27605)
 _Deal with Team Aqua at the Weather Institute_
 </pre></big>
 
-Continuing up the route, you'll come across the Weather Institute, which has been taken over by Team Aqua. Once you enter, you can rest in the bed in the northwest room (which also has a PC, for whatever reason). After a few fights with Aqua grunts, you'll face off against Aqua Admin Shelly, who shouldn't be too challenging. She brings a level 28 Carvanha and Mightyena, both of which can be dispatched by a Fighting type.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609847.png">
 
-Make sure you heal again before leaving the Weather Institute, as your Rival will challenge you right after you cross the bridge.
+<big><pre>
+[Panic! At the Institute (3)](https://retroachievements.org/achievement/537200)
+_Defeat every grunt at the Weather Institute_
+</pre></big>
+
+**MISSABLE**
+
+*After Shelly is defeated, the remaining grunts will clear out. If you skipped any of thim, you will miss this achievement.*
+
+Once you enter, you can rest in the bed in the northwest room (which also has a PC, for whatever reason).  
+
+There are five Aqua Grunts to fight - two on the first floor, and three on the second floor. They're all pretty hard to miss.
+
+On the second floor, you'll face off against Aqua Admin Shelly, who shouldn't be too challenging. She brings a level 28 Carvanha and Mightyena, both of which can be dispatched by a Fighting type.
+
+After defeating her, the staff will give you a Castform. It holds a Mystic Water, which boosts the power of Water-type moves. Make sure you heal again before leaving the Weather Institute, as your Rival will challenge you pretty soon after you cross the bridge.
+
+---
+
+| Route 119   | Welcome to the Jungle |
+|-------------|-----------------------|
+| Items       | 11/31                 |
+| Trainers    | 17/40                 |
+| New Pokemon | Tropius, Feebas       |
+
+After crossing the bridge, head south to find an **Elixir**. Surf south along the river to find a hidden **Ultra Ball** in a grass patch:
+
+![](https://i.imgur.com/2MbiFFo.png)
+
+Surf further south to find a **Leaf Stone** near the waterfall. Finally, Surf all the way north to find a hidden **Max Ether** on a ledge southeast of the waterfall.
+
+![](https://i.imgur.com/oaxZ6Qz.png)
+
+Return to the path, and head north of the bridge to trigger a Rival battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315489.png">
 
@@ -1921,29 +2251,91 @@ Assuming you picked Mudkip, [your rival will show up](https://bulbapedia.bulbaga
 
 At this point, your team should either be diverse enough or highly-leveled enough to blast through without many problems. If you bring a Flying type, you should be pretty good.
 
-After the fight, your rival will give you HM02 (Fly), although you're unable to use the field move until after the next Gym.
+After the fight, your rival will give you HM02 Fly, although you're unable to use the field move until after the next Gym. Scott will also come congratulate you (9/13). There's a few more trainers on the path ahead to Fortree City.
 
 ---
 
-Our next achievement is the Fortree City Gym.
+The Gym isn't accessible quite yet, but there are still a few things to do here in Fortree City. First of all, talk to the guy in the northeast house to watch him send his Wingull out. This will lead to an achievement down the line.
+
+Next, talk to the old woman in the house northwest of the Gym:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609867.png">
+
+<big><pre>
+[Right or Left? (3)](https://retroachievements.org/achievement/537220)
+_Receive the TM10 Hidden Power from playing a guessing game with an old woman_
+</pre></big>
+
+You'll have to guess which hand she has the coin in three times in a row. The correct answer is Right, Right, Left. She'll give you TM10 Hidden Power.
+
+After that, head to the house next to the Pokemon Center:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611458.png">
+
+<big><pre>
+[Positively Charged (3)](https://retroachievements.org/achievement/537134)
+_Trade a Volbeat for a Plusle in Fortree City_
+</pre></big>
+
+The boy inside wants to trade his Plusle for a Volbeat. Go ahead, as it's required for an achievement.
+
+If you don't have a Volbeat, you can rarely catch one on Route 117 west of Mauville City, or breed an Illumise in the Day Care (also on Route 117). You may want to wait until you beat the Fortree Gym, though, so you can quickly and easily Fly back.
+
+---
+
+That's all we can do right now, so head east onto Route 120. There are a few items and trainers here, but I'll hold off on listing them until after we beat the Gym.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609838.png">
+
+<big><pre>
+[Who You Gonna Call? (2)](https://retroachievements.org/achievement/537191)
+_Defeat the invisible obstacle with the help of the Devon Scope_
+</pre></big>
+
+Not too far down the route, you'll come across Steven standing on a bridge. Talk to him, and he'll trigger a battle with an invisible Kecleon. This is a good opportunity to catch one if you haven't already (although there are quite a few more Kecleons to find, so don't sweat it if you can't catch it).
+
+After defeating the Kecleon, he'll give you the Devon Scope, which will allow you to identify and defeat invisible Pokemon blocking the way. This will open the way to Fortree City Gym. Head back to challenge it. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611459.png">
+
+<big><pre>
+[Battle Addict - Fortree (10)](https://retroachievements.org/achievement/537121)
+_Defeat every trainer in Fortree gym_
+</pre></big>
+
+**MISSABLE**
+
+*You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
+
+![](https://archives.bulbagarden.net/media/upload/thumb/6/6d/Fortree_Gym_E.png/300px-Fortree_Gym_E.png)
+
+(From Bulbapedia)
+
+There are six trainers in this gym. They're all on the main path, so they're pretty hard to miss!
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315498.png">
 
 <big><pre>
-[Birds of a Feather (10)](https://retroachievements.org/achievement/27601)
+[Sky Tamer (10)](https://retroachievements.org/achievement/27601)
 _Defeat Winona to earn the Feather Badge_
 </pre></big>
 
+
 Winona has five Pokemon: a level 29 Swablu and Tropius, a level 30 Pelipper, a level 31 Skarmory, and a level 33 Altaria. Here are some notes:
 
-* If you have an Electric type Pokemon like Manectric or Electrode, they'll probably come in handy for this gym and the next one (which is Water-type).
+* If you have an Electric type Pokemon like Manectric or Electrode, they'll probably come in handy for this gym and the final one (which is Water-type).
 * Swampert can hold its own against many of the Pokemon, and Surf is a pretty good answer for Skarmory in particular.
-* Tropius might appear difficult, but it's honestly not too bad. It seems to always go for Solar Beam instead of Sunny Day, which might actually be a problem. So, you can just switch a Pokemon in that resists Grass (Crobat, in my case) for free, and go from there.
+* Tropius might appear difficult, but it's honestly not too bad. On the first turn, it will likely either use Sunny Day or Solar Beam. If it uses Solar Beam,  you can just switch a Pokemon in that resists Grass (Crobat, in my case) for free, and go from there. If it uses Sunny Day, you should try and KO it as quickly as possible, as it will be able to use Solar Beam without a charging turn.
 * Pelipper seems to like spamming Protect. You can take advantage of this and use stat-boosting moves (or X items) to set up a Pokemon to sweep the rest of the battle. I used Calm Mind with Gardevoir.
 * Skarmory has sky-high Defense and a good defensive typing, but its Special Defense is its weakness. Fire or Electric moves will take it down, as will Surf (or a Calm Mind-boosted Psychic).
 * Altaria will use Dragon Dance to boost its Attack and Speed. Try to KO it sooner rather than later - if it manages to get enough boosts up it can be very difficult to take down! Setting up on Pelipper can help you avoid this.
 
+After the fight, Winona will give you TM40 Aerial Ace. Shortly after exiting the Gym, you'll receive a call from Scott (10/13)!
+
 ---
+
+**END OF CURRENTLY WRITTEN REVISION CONTENT**
 
 ### Mind Badge
 
