@@ -18,6 +18,8 @@ It is also a rare steal from Biding Mantis in Trial Mode Stage 62.”
 
 The user [RyStyr](https://retroachievements.org/user/RyStyr) has made a handy [document]( https://docs.google.com/document/d/1ovVrHATU_MZz15calXyoGJWGJCjG2kl0jOA1bZVjdFQ/edit?tab=t.0) on how to acquire all of the Zodiac weapons. Please refer to it or other guides for further details.
 
+From personal experience, the absolute hardest weapons to acquire were Dragon Whisker L and Shikari Nagasa F. The latter is especially horrible since it involves killing 256 enemies in the Great Crystal, then re-zoning back and forth through an area 100 times just for a chance to get the monster to spawn, and that's not even going into having to do that each time for another chance due to the absurdly low drop chance.
+
 ![](https://media.retroachievements.org/Badge/281156.png) [A Good Sand Scrub (25)](https://retroachievements.org/achievement/247081)
 
 **Finish Belito hunt with only Balthier (No Guest, No HP to 0, LVL <= 60, No Seitengrat equipped)**
