@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|1Xtreme|[Full](1Xtreme-(PlayStation))|[12575](https://retroachievements.org/game/12575)
 |Arc The Lad|[[m]](Arc-The-Lad-(Playstation))|[14369](https://retroachievements.org/game/14369)
 |Chocobo Racing|[Full](Chocobo-Racing-(PlayStation))|[11352](https://retroachievements.org/game/11352)
 |Crash Bandicoot 2: Cortex Strikes Back|[Full](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back-(Playstation))|[10432](https://retroachievements.org/game/10432)
