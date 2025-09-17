@@ -9,7 +9,8 @@ This is a "collectables" guide for Tomba! 2, covering these two achievements:
 _Collect all the gems (except the ones from infinite sources)._
 </pre></big>
 
-This achievement is both missable (due to changes in the Kujara Ranch area after defeating the Evil Ice Pig) and extremely time-consuming. There are **310** gems throughout the game, and there's no area-by-area achievement tracking... so if you miss one, you'll have to re-visit every area looking for it. The screenshots and descriptions here may be of some help.
+This achievement is extremely time-consuming and can be tough to keep track of. There are **310** gems throughout the game, and there's no area-by-area achievement tracking... so if you miss one, you'll have to re-visit every area looking for it. The screenshots and descriptions here may be of some help.
+- This had been thought to be missable, but apparently not - there's a note below with more info.
 
 The Spyromba guide and screenshots was put together by [rozhestvensky](https://retroachievements.org/user/rozhestvensky). Feel free to reach out with any questions.
 
@@ -258,7 +259,13 @@ Return to the top of the icy pole and look to the right. You'll see a few floati
 If you fly further to the right, you'll pass over an Ice Anemone and land on a mountaintop area. Clear out all the enemies here (you'll need the Fire Hammer to defeat the Ice Anemone for good, but you can just feed it an enemy and freeze it for now). Continue right up the side of the mountain to find a rope - pulling on it will drop a bunch of snow, turning Tomba into a snowball and rolling him down the mountain. As you roll down, hold right to reduce your speed (otherwise you'll bounce too early and break the snowball). Near the end, as you approach the Ice Anemone, hold left - this should throw you up into the air, land on the trampoline from earlier, and bounce high into the clouds. This will net you three gems (plus a full Pot of Life).
 
 > [!CAUTION]
-> Collect these gems and the Pot of Life **before** restoring Kujara Ranch. If you wait, they may become impossible to complete, so collect them all before defeating the **Ice Pig**. That said, there is a trick to at least collect the gems even if you have already restored Kujara Ranch: while wearing the **Pig Suit** and in the **taboo state**, equip the **Glacier Boomerang** and jump from the top of the pole. That jump gives you just enough height to throw the boomerang upward and collect the gems.
+> Collect these gems and the Pot of Life **before** restoring Kujara Ranch. If you wait, they may become impossible to complete, so collect them all before defeating the **Ice Pig**.
+> 
+> ...however, RA user [Salbug](https://retroachievements.org/user/Salbug) left this comment on the achievement:
+> _"This cheevo is technically achievable even if you restore Kujara Ranch before collecting the gems in the cloud. If you use the Glacier Boomerang while wearing the Pig Suit and are in the taboo state, jumping off the top of the pole gives you just enough height to throw the boomerang upward and collect them."_
+>
+> The Pot of Life may still be out of reach, however, so it's best to do this part while the Ranch is still iced over.
+<br>
 
 ![63-65/310](https://github.com/user-attachments/assets/05b14aae-53e8-43dd-96bb-06b3196934b2)
 ![63-65/310 cont'd](https://github.com/user-attachments/assets/9a6e5c3d-b8d4-4531-bb1d-f5775e077a85)
