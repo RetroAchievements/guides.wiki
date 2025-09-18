@@ -96,7 +96,7 @@ The progression is designed to cover every part of the game. Each achievement is
 The challenge achievements in *Toy Story 3* for PS2 are custom-designed tasks that push players to test their skill, timing, and creativity in unique ways. Each challenge focuses on mastering the game's mechanics. These challenges go beyond the standard trophies, offering a rewarding layer of engagement that enhances the overall *Toy Story 3* experience.
 
 > [!NOTE]
-> You can easily restart any challenge by simply restarting the game.
+> You can easily restart any challenge by simply restarting the level.
 
 ### Challenges Achievement List
 
