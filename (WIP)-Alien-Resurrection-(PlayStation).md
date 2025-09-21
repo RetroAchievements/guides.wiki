@@ -21,7 +21,7 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384260.png) | Detention Block Alpha Collector | Collect all Items in "Detention Block Alpha" [One Session]|
 
-> [!NOTE]  
+> [!TIP]  
 > There's a total of 17 items.
 
 <details><summary>Visual Guide</summary>
@@ -49,16 +49,18 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
-| ![](https://media.retroachievements.org/Badge/384312.png) | Savior Autum |  Jettison the trapped Lifeboat |
-| ![](https://media.retroachievements.org/Badge/384313.png) | Savior Autum - Ripley 8 |   Jettison the trapped Lifeboat [Hard] |
+| ![](https://media.retroachievements.org/Badge/384312.png) | Savior Autum | Jettison the trapped Lifeboat |
+| ![](https://media.retroachievements.org/Badge/384313.png) | Savior Autum - Ripley 8 | Jettison the trapped Lifeboat [Hard] |
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384261.png">
-<pre><b><a href="https://retroachievements.org/achievement/339734">Egineering Deck Collector</a></b>
-Collect all Items in "Egineering Deck" [One Session]</pre>
-</figure>
+Video guide how to beat on [hard](https://youtu.be/HXqFsN-FLGs?si=WkUT72EZxxlsIcuq)
 
-> [!NOTE]  
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384261.png) | Egineering Deck Collector | Collect all Items in "Egineering Deck" [One Session] |
+
+> [!TIP]  
 > There's a total of 35 items.
 
 <details><summary>Visual Guide</summary>
@@ -105,13 +107,16 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 | ![](https://media.retroachievements.org/Badge/384314.png) | Renegade Copy | Destroy the Clones in this Area |
 | ![](https://media.retroachievements.org/Badge/384315.png) | Renegade Copy - Ripley 8 | Destroy the Clones in this Area [Hard] |
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384262.png">
-<pre><b><a href="https://retroachievements.org/achievement/339735">Clone Research Collector</a></b>
-Collect all Items in "Clone Research" [One Session]</pre>
-</figure>
 
-> [!NOTE]  
+Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxLlk)
+
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384262.png) | Clone Research Collector | Collect all Items in "Clone Research" [One Session] |
+
+> [!TIP]  
 > There's a total of 77 items.
 
 <details><summary>Visual Guide</summary>
