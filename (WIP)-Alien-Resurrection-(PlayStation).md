@@ -182,6 +182,11 @@ Collect all Items in "Clone Research" [One Session]</pre>
 
 ## Quarantine and R&D
 
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384316.png) | They were in my way |  Find a way out of the Clone Research |
+| ![](https://media.retroachievements.org/Badge/384323.png) | They were in my way - Ripley 8 | Find a way out of the Clone Research [Hard] |
+
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384263.png">
 <pre><b><a href="https://retroachievements.org/achievement/339736">Clone Research Collector</a></b>
@@ -255,6 +260,11 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 </details>
 
 ## Military Systems Complex
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384345.png) | Desertor Soldier | Clear the Core and Reboot Father |
+| ![](https://media.retroachievements.org/Badge/384346.png) | Desertor Soldier - Ripley 8 | Clear the Core and Reboot Father [Hard] |
 
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384264.png">
