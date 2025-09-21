@@ -17,11 +17,9 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 ---
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384260.png">
-<pre><b><a href="https://retroachievements.org/achievement/339733">Detention Block Alpha Collector</a></b>
-Collect all Items in "Detention Block Alpha" [One Session]</pre>
-</figure>
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384260.png) | Detention Block Alpha Collector | Collect all Items in "Detention Block Alpha" [One Session]|
 
 > [!NOTE]  
 > There's a total of 17 items.
@@ -30,21 +28,21 @@ Collect all Items in "Detention Block Alpha" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1 Small Medikit  | ![2024-06-25T12-30-51Z](https://github.com/RetroAchievements/guides/assets/53708024/2edfbe7a-bda8-4e4d-aaa3-0d92d5083d27) |
-| #2 Pistol | ![2024-06-25T12-34-20Z](https://github.com/RetroAchievements/guides/assets/53708024/b9dfa67c-ea69-467e-aa1a-915e3085bbf2) |
-| #3 Small Medikit | ![2024-06-25T12-35-36Z](https://github.com/RetroAchievements/guides/assets/53708024/19bf07b0-eef5-4bd1-8845-34e3cab2137c) |
-| #4 Small Medikit | ![2024-06-25T12-52-02Z](https://github.com/RetroAchievements/guides/assets/53708024/72ebcbee-5ef0-43f9-85e8-042e72868f39) |
-| #5, #6 Small Medikit, Shotgun Shells | ![2024-06-25T12-47-34Z](https://github.com/RetroAchievements/guides/assets/53708024/b7f235aa-14ba-42ca-a21c-b70b8489feb4) |
-| #7 Shotgun Shells | ![2024-06-25T12-53-45Z](https://github.com/RetroAchievements/guides/assets/53708024/4eb1a5c6-b29a-4147-b2c3-3b355cd95a53) |
-| #8 Medium Medikit | ![2024-06-25T12-53-54Z](https://github.com/RetroAchievements/guides/assets/53708024/f6373ecc-f967-4897-b2b3-d19cbca45a7e) |
-| #9 Small Medikit | ![2024-06-25T12-56-01Z](https://github.com/RetroAchievements/guides/assets/53708024/486cdc15-d708-4cd8-bba5-28f4e4824ecf) |
-| #10 Small Medikit | ![2024-06-25T12-56-57Z](https://github.com/RetroAchievements/guides/assets/53708024/3182e009-478c-4ad5-9780-90a16e5006c3) |
-| #11 Pistol | ![2024-06-25T12-57-03Z](https://github.com/RetroAchievements/guides/assets/53708024/c25aa457-ebc8-48c6-b617-502dbc7184bf) |
-| #12 Small Medikit | ![2024-06-25T12-59-50Z](https://github.com/RetroAchievements/guides/assets/53708024/d3e9239a-4783-4f20-b719-1712be40bf12) |
-| #13 Small Medikit | ![2024-06-25T13-00-17Z](https://github.com/RetroAchievements/guides/assets/53708024/b1cf8fcf-f922-47e9-ac38-fdef888870d9) |
-| #14 Medium Medikit | ![2024-06-25T13-01-25Z](https://github.com/RetroAchievements/guides/assets/53708024/3017625e-c061-476f-999e-db57b6412d04) |
-| #15 Small Medikit  | ![2024-06-25T13-02-29Z](https://github.com/RetroAchievements/guides/assets/53708024/506f7ddd-68a9-4c47-b6a3-092ee5332b4a) |
-| # 16, #17 Shotgun, Shotgun Shells | ![2024-06-25T13-03-40Z](https://github.com/RetroAchievements/guides/assets/53708024/ac62675d-64a9-480a-990b-2a201aa9621f) |
+| #1 | ![2024-06-25T12-30-51Z](https://github.com/RetroAchievements/guides/assets/53708024/2edfbe7a-bda8-4e4d-aaa3-0d92d5083d27) |
+| #2 | ![2024-06-25T12-34-20Z](https://github.com/RetroAchievements/guides/assets/53708024/b9dfa67c-ea69-467e-aa1a-915e3085bbf2) |
+| #3 | ![2024-06-25T12-35-36Z](https://github.com/RetroAchievements/guides/assets/53708024/19bf07b0-eef5-4bd1-8845-34e3cab2137c) |
+| #4 | ![2024-06-25T12-52-02Z](https://github.com/RetroAchievements/guides/assets/53708024/72ebcbee-5ef0-43f9-85e8-042e72868f39) |
+| #5, #6 | ![2024-06-25T12-47-34Z](https://github.com/RetroAchievements/guides/assets/53708024/b7f235aa-14ba-42ca-a21c-b70b8489feb4) |
+| #7 | ![2024-06-25T12-53-45Z](https://github.com/RetroAchievements/guides/assets/53708024/4eb1a5c6-b29a-4147-b2c3-3b355cd95a53) |
+| #8 | ![2024-06-25T12-53-54Z](https://github.com/RetroAchievements/guides/assets/53708024/f6373ecc-f967-4897-b2b3-d19cbca45a7e) |
+| #9 | ![2024-06-25T12-56-01Z](https://github.com/RetroAchievements/guides/assets/53708024/486cdc15-d708-4cd8-bba5-28f4e4824ecf) |
+| #10 | ![2024-06-25T12-56-57Z](https://github.com/RetroAchievements/guides/assets/53708024/3182e009-478c-4ad5-9780-90a16e5006c3) |
+| #11 | ![2024-06-25T12-57-03Z](https://github.com/RetroAchievements/guides/assets/53708024/c25aa457-ebc8-48c6-b617-502dbc7184bf) |
+| #12 | ![2024-06-25T12-59-50Z](https://github.com/RetroAchievements/guides/assets/53708024/d3e9239a-4783-4f20-b719-1712be40bf12) |
+| #13 | ![2024-06-25T13-00-17Z](https://github.com/RetroAchievements/guides/assets/53708024/b1cf8fcf-f922-47e9-ac38-fdef888870d9) |
+| #14 | ![2024-06-25T13-01-25Z](https://github.com/RetroAchievements/guides/assets/53708024/3017625e-c061-476f-999e-db57b6412d04) |
+| #15 | ![2024-06-25T13-02-29Z](https://github.com/RetroAchievements/guides/assets/53708024/506f7ddd-68a9-4c47-b6a3-092ee5332b4a) |
+| # 16, #17 | ![2024-06-25T13-03-40Z](https://github.com/RetroAchievements/guides/assets/53708024/ac62675d-64a9-480a-990b-2a201aa9621f) |
 </details>
 
 ## Engineering Deck
@@ -67,37 +65,37 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1, #2 Medium Medikit, Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/84d8fa0d-f2ff-459f-a0ac-7f2bcb4f6b28) |
-| #3 Shotgun | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/8ec359d8-9c97-415c-89cf-342b41f335cf) |
-| #4 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c1301c81-51bf-4e44-b444-bc309e955c33) |
-| #5 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/768f4d22-c316-4117-932f-5a5af35a3499) |
-| #6 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/489d20c4-b601-4102-ab01-b501235b82fe) |
-| #7 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/096ecb7b-12fd-4c91-b4b3-7c220d96ba7f) |
-| #8 Shotgun Sheells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5fb7c46f-9689-49fc-84ad-319024e65668) |
-| #9 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/14b7c756-b2ba-456a-94b9-09425e4b477a) |
-| #10 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/83855ce4-6e47-4abe-8325-6414f70803cd) |
-| #11 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/0873648f-b1a9-400d-8fd3-79ca95ffac65) |
-| #12 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/9ce8c1f7-f318-4380-a87f-ad6c039f2856) |
-| #13 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e53e7dc9-bbd7-48a4-b43f-4d1eed27d104) |
-| #14 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/84972c60-bbb3-4664-945f-54a298e3f784) |
-| #15, #16 Small Medikit, Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/981538c9-5f57-4e99-af42-d9b40183b6b1) |
-| #17 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/392428f6-92a6-4187-b0af-83f39a2f5849) |
-| #18 Laser | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/8f4f6813-377f-4f07-9e17-45b557df7502) |
-| #19, #20 Shotgun Shells (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5c6f00b8-1204-4ae7-8444-e0bc9abb52ab) |
-| #21 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/754690f6-aca8-4e83-964a-8b82a6ccca64) |
-| #22 Large Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4f4cc440-a72a-465e-b871-062b5815aff4) |
-| #23 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ff380d3a-46e7-4cea-afb5-02987dff60bc) |
-| #24 Laser | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/57fa6e72-0b65-43fb-a717-d5cdab61c452) |
-| #25 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
-| #26 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4af622f5-f4df-4efb-a33b-4377dfcf302c) |
-| #27 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c8a8a5ef-1cb4-4676-ba05-42d058dbc070) |
-| #28 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/074099fa-3aed-4047-bf8a-07c9336d3745) |
-| #29 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
-| #30 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/7fffd877-98c4-4460-9915-82e0b04f5d5a) |
-| #31 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/2c7323a0-ce78-4ffe-83b4-e8d9fa0d75f2) |
-| #32 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/062be10b-b564-4b16-80fe-bdb74dabcfda) |
-| #33, #34 Medium Medikit, Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b88f1a4d-90c1-4b9d-ae1f-0d5c00761d09) |
-| #35 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/80cf06f9-6422-4ed0-abf5-d70c2025ed19) |
+| #1, #2 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/84d8fa0d-f2ff-459f-a0ac-7f2bcb4f6b28) |
+| #3 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/8ec359d8-9c97-415c-89cf-342b41f335cf) |
+| #4 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c1301c81-51bf-4e44-b444-bc309e955c33) |
+| #5 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/768f4d22-c316-4117-932f-5a5af35a3499) |
+| #6 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/489d20c4-b601-4102-ab01-b501235b82fe) |
+| #7 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/096ecb7b-12fd-4c91-b4b3-7c220d96ba7f) |
+| #8 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5fb7c46f-9689-49fc-84ad-319024e65668) |
+| #9 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/14b7c756-b2ba-456a-94b9-09425e4b477a) |
+| #10 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/83855ce4-6e47-4abe-8325-6414f70803cd) |
+| #11 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/0873648f-b1a9-400d-8fd3-79ca95ffac65) |
+| #12 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/9ce8c1f7-f318-4380-a87f-ad6c039f2856) |
+| #13 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e53e7dc9-bbd7-48a4-b43f-4d1eed27d104) |
+| #14 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/84972c60-bbb3-4664-945f-54a298e3f784) |
+| #15, #16 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/981538c9-5f57-4e99-af42-d9b40183b6b1) |
+| #17 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/392428f6-92a6-4187-b0af-83f39a2f5849) |
+| #18 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/8f4f6813-377f-4f07-9e17-45b557df7502) |
+| #19, #20 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5c6f00b8-1204-4ae7-8444-e0bc9abb52ab) |
+| #21 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/754690f6-aca8-4e83-964a-8b82a6ccca64) |
+| #22 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4f4cc440-a72a-465e-b871-062b5815aff4) |
+| #23 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ff380d3a-46e7-4cea-afb5-02987dff60bc) |
+| #24 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/57fa6e72-0b65-43fb-a717-d5cdab61c452) |
+| #25 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
+| #26 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4af622f5-f4df-4efb-a33b-4377dfcf302c) |
+| #27 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c8a8a5ef-1cb4-4676-ba05-42d058dbc070) |
+| #28 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/074099fa-3aed-4047-bf8a-07c9336d3745) |
+| #29 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
+| #30 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/7fffd877-98c4-4460-9915-82e0b04f5d5a) |
+| #31 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/2c7323a0-ce78-4ffe-83b4-e8d9fa0d75f2) |
+| #32 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/062be10b-b564-4b16-80fe-bdb74dabcfda) |
+| #33, #34 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b88f1a4d-90c1-4b9d-ae1f-0d5c00761d09) |
+| #35 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/80cf06f9-6422-4ed0-abf5-d70c2025ed19) |
 </details>
 
 ## Clone Research
@@ -200,30 +198,30 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1, #2 Shotgun Shells (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/95124091-b7f2-4683-b7d4-405e4761bb23) |
-| #3 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b17dd624-2e4f-45df-aacb-278d6d961ce4) |
-| #4, #5, #6 Small Medikit, Pulse Rifle Clip (x2)| ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f24f4b7b-b2e3-4a01-a245-f205dc3a3f60) |
-| #7, #8 Pulse Rifle Clip (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/3bc95ae6-67aa-47f1-add7-9deeba4c24b6) |
-| #9 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b27cd6a7-39e1-446a-8dd9-bce93c40dede) |
-| #10 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a14fa884-52f4-4471-a763-1469f54a25f0) |
-| #11 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d0ded095-5177-490f-941a-4f937e2d42fe) |
-| #12 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/077612b2-5913-4cc3-8e13-f464dac7de1d) |
-| #13 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a3bfcb8e-1502-4dce-ac3d-fbc88638b078) |
-| #14 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/05220f48-51a5-409e-b48f-4925541f92cf) |
-| #15 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/42e4b7ad-f64d-479f-9c36-2e71280ea569) |
-| #16 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/899e4160-9996-4ea1-9a2f-5d236f8ee3f0) |
-| #17 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1ba7796c-61fe-4a9c-91e3-ac9b45328898) |
-| #18 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/54460e42-dd1d-4bb7-a988-d28b34c3366d) |
-| #19, 20 Shotgun Shells, Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c99717bf-2dc0-483b-9e2f-03692d952216) |
-| #21 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/fb4c61c8-abea-40d3-90e4-82641e28c994) |
-| #22 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/21225277-d41d-49bd-8414-783c7305c287) |
-| #23 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1e0d9da9-c89f-4787-8570-777c81f45a8b) |
-| #24 Flamethrower Canister | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/548229ab-3e22-49ef-90aa-a63ac28d6382) |
-| #25 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/89e68bea-85d6-4a67-8343-ac7d067d6626) |
-| #26 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f14f9f90-7726-44e7-bc33-83171c5243af) |
-| #27, #28, #29 Pulse Rifle Clip, Shotgun Shells, Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ae3f75a9-25e9-435f-93c9-f86513e5b89e) |
-| #30 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eb6e5681-e371-444b-a8be-270410b8684f) |
-| #31, #32 Shotgun Shells (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a5311b09-e082-4f11-9061-4329245a46eb) |
+| #1, #2 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/95124091-b7f2-4683-b7d4-405e4761bb23) |
+| #3 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b17dd624-2e4f-45df-aacb-278d6d961ce4) |
+| #4, #5, #6 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f24f4b7b-b2e3-4a01-a245-f205dc3a3f60) |
+| #7, #8 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/3bc95ae6-67aa-47f1-add7-9deeba4c24b6) |
+| #9 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b27cd6a7-39e1-446a-8dd9-bce93c40dede) |
+| #10 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a14fa884-52f4-4471-a763-1469f54a25f0) |
+| #11 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d0ded095-5177-490f-941a-4f937e2d42fe) |
+| #12 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/077612b2-5913-4cc3-8e13-f464dac7de1d) |
+| #13 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a3bfcb8e-1502-4dce-ac3d-fbc88638b078) |
+| #14 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/05220f48-51a5-409e-b48f-4925541f92cf) |
+| #15 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/42e4b7ad-f64d-479f-9c36-2e71280ea569) |
+| #16 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/899e4160-9996-4ea1-9a2f-5d236f8ee3f0) |
+| #17 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1ba7796c-61fe-4a9c-91e3-ac9b45328898) |
+| #18 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/54460e42-dd1d-4bb7-a988-d28b34c3366d) |
+| #19, 20 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c99717bf-2dc0-483b-9e2f-03692d952216) |
+| #21 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/fb4c61c8-abea-40d3-90e4-82641e28c994) |
+| #22 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/21225277-d41d-49bd-8414-783c7305c287) |
+| #23 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1e0d9da9-c89f-4787-8570-777c81f45a8b) |
+| #24 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/548229ab-3e22-49ef-90aa-a63ac28d6382) |
+| #25 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/89e68bea-85d6-4a67-8343-ac7d067d6626) |
+| #26 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f14f9f90-7726-44e7-bc33-83171c5243af) |
+| #27, #28, #29 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ae3f75a9-25e9-435f-93c9-f86513e5b89e) |
+| #30 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eb6e5681-e371-444b-a8be-270410b8684f) |
+| #31, #32 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a5311b09-e082-4f11-9061-4329245a46eb) |
 | #33 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/daca88b6-c8d8-4b7d-80e1-19f98140a2b0) |
 | #34, #35 Medium Medikit, Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1e3827a8-1451-4118-b33a-bbded88e9023) |
 | #36, #37 Pulse Rifle Clip, Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e29d1b3d-b767-40eb-92e3-5cbac2898659) |
@@ -279,57 +277,62 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f1735aa3-8154-41cc-9cbb-22ef8294aee2) |
-| #2 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f557d4e9-bfd1-410d-8ce4-60ff6613258e) |
-| #3 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c56726c6-f2b3-4e2e-b997-a8d7ba76f449) |
-| #4 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6acb771e-dbff-4926-ba14-3194f105feea) |
-| #5 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f84ba845-025a-468b-8ebb-390bf8553639) |
-| #6, #7 Pulse Rifle Clip (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/9d00b26d-ca16-4569-9c57-1f1e85ee542a) |
-| #8 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a0a19639-ec46-4bbf-8133-3db014dbd2a8) |
-| #9, #10 Shotgun, Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5422b13c-6a49-4351-99ea-5e202a47a353) |
-| #11 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d5cf06f7-dccb-4cf0-9f4b-8ab5f4b0c1e3) |
-| #12 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6005cd20-dc04-4959-bcec-6de4b5e9dcb4) |
-| #13 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a6f13136-28ff-4d78-9b4c-e7215e8f3943) |
-| #14, #15 Pulse Rifle Clip, Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/86210f37-cfdc-4b62-b707-4cd654b58d34) |
-| #16 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/851fc062-7e23-4b4f-8a3b-3fba97692de1) |
-| #17, #18, #19 Pulse Rifle Clip (x2), Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/cc039386-be89-4e48-896f-f51865b67da4) |
-| #20 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/634aff05-dc96-49db-a375-b9dc396ca281) |
-| #21 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/fc597c6d-226e-4d3e-95e6-a5e9d7eadee3) |
-| #22 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1ef06276-117f-4aab-b221-2c0ff29fa6c7) |
-| #23 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6f0422cd-2241-4417-bfd4-5d7c369b6a0c) |
-| #24 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ea999a96-65a2-410d-b641-e575fff44b88) |
-| #25 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ada54984-9163-40d7-a1b3-5a02663f0f81) |
-| #26 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/db2779dd-351b-4d77-bc0c-2d8ad68ccd12) |
-| #27 Grenade Launcher | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/04aaabf3-c050-421b-adb2-ab935c2a43bc) |
-| #28, #29 Portable Autodoc Unit, Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ddc475f9-2b47-411b-831a-ee105426496c) |
-| #30 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/380a8982-c9e3-4055-87fc-e387c750dc27) |
-| #31 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bb39e8e8-d3d8-4480-8c83-20c94ba1e94f) |
-| #32 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b41163e4-3139-4516-a458-a89ef80e0676) |
-| #33 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/40e72081-3c4a-4b00-8ec4-2c64cd04ba8f) |
-| #34, #35, #36, #37, #38 Pulse Rifle Clip (x2), Portable Autodoc Unit, Shotgun Shells, Large Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f686c8ee-7b07-4a9e-ac70-396e677435ff) |
-| #39 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/2331656c-dfbf-4728-b135-836b4aa227fb) |
-| #40 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/820c3ba1-5f8f-4838-9a12-acf1b5f87528) |
-| #41 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e8ad3d47-8a9a-4693-a950-150dc60410c8) |
-| #42 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a02f0b65-2e79-406a-9473-73a3c5ea23d9) |
-| #43 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5ec553a0-746f-45e4-bcdb-9bc3920dfd10) |
-| #44, #45 Pulse Rifle Clip (x2) | ![Alien Resurrection](https://github.com/user-attachments/assets/64b3bd33-6107-484e-93e8-219a8352790d) |
-| #46 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4bd677f5-4a2b-4202-95f3-80b9b510eeb5) |
-| #47, #48 Grenade Shells (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5e7667d7-e641-430b-afbc-c3fad4a01d22) |
-| #49 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bf9bff03-50ea-4988-bda5-0ce1f44f4ada) |
-| #50 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6df26087-13f2-4259-a9e4-357b8e5094b6) |
-| #52, #53, #54 Shotgun Shells, Pulse Rifle Clip (x2) | ![Alien Resurrection](https://github.com/user-attachments/assets/050327d6-5b88-4582-928f-2f354328ce08) |
-| #55 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eae26736-f74f-42dc-8c8e-fa420d25242a) |
-| #56 Shotgun Shells| ![Alien Resurrection](https://github.com/user-attachments/assets/610a4f80-f508-46df-bba4-06cd7ff1e402) |
-| #57 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/3d452474-bc20-43bf-bf44-3b74e038e7bc) |
-| #58 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/03a259b6-6779-4735-bfa4-fd9fc1b54649) |
-| #59, #60 Pulse Rifle Clip, Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ae93cdf6-02e8-455b-ab85-b5a0fca3f63e) |
-| #61 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/68bd0424-49c3-4848-bb0b-226176e9786a) |
-| #62 Large Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/902ffdac-b531-4fd6-a0d0-fcc9d41d79db) |
-| #63 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d3aeeab6-8966-4e82-959a-a8c2a05559c9) |
+| #1 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f1735aa3-8154-41cc-9cbb-22ef8294aee2) |
+| #2 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f557d4e9-bfd1-410d-8ce4-60ff6613258e) |
+| #3 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c56726c6-f2b3-4e2e-b997-a8d7ba76f449) |
+| #4 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6acb771e-dbff-4926-ba14-3194f105feea) |
+| #5 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f84ba845-025a-468b-8ebb-390bf8553639) |
+| #6, #7 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/9d00b26d-ca16-4569-9c57-1f1e85ee542a) |
+| #8 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a0a19639-ec46-4bbf-8133-3db014dbd2a8) |
+| #9, #10 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5422b13c-6a49-4351-99ea-5e202a47a353) |
+| #11 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d5cf06f7-dccb-4cf0-9f4b-8ab5f4b0c1e3) |
+| #12 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6005cd20-dc04-4959-bcec-6de4b5e9dcb4) |
+| #13 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a6f13136-28ff-4d78-9b4c-e7215e8f3943) |
+| #14, #15 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/86210f37-cfdc-4b62-b707-4cd654b58d34) |
+| #16 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/851fc062-7e23-4b4f-8a3b-3fba97692de1) |
+| #17, #18, #19 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/cc039386-be89-4e48-896f-f51865b67da4) |
+| #20 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/634aff05-dc96-49db-a375-b9dc396ca281) |
+| #21 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/fc597c6d-226e-4d3e-95e6-a5e9d7eadee3) |
+| #22 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1ef06276-117f-4aab-b221-2c0ff29fa6c7) |
+| #23 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6f0422cd-2241-4417-bfd4-5d7c369b6a0c) |
+| #24 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ea999a96-65a2-410d-b641-e575fff44b88) |
+| #25 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ada54984-9163-40d7-a1b3-5a02663f0f81) |
+| #26 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/db2779dd-351b-4d77-bc0c-2d8ad68ccd12) |
+| #27 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/04aaabf3-c050-421b-adb2-ab935c2a43bc) |
+| #28, #29 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ddc475f9-2b47-411b-831a-ee105426496c) |
+| #30 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/380a8982-c9e3-4055-87fc-e387c750dc27) |
+| #31 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bb39e8e8-d3d8-4480-8c83-20c94ba1e94f) |
+| #32 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b41163e4-3139-4516-a458-a89ef80e0676) |
+| #33 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/40e72081-3c4a-4b00-8ec4-2c64cd04ba8f) |
+| #34, #35, #36, #37, #38 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f686c8ee-7b07-4a9e-ac70-396e677435ff) |
+| #39 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/2331656c-dfbf-4728-b135-836b4aa227fb) |
+| #40 | ![Alien Resurrection](https://github.com/user-attachments/assets/820c3ba1-5f8f-4838-9a12-acf1b5f87528) |
+| #41 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e8ad3d47-8a9a-4693-a950-150dc60410c8) |
+| #42 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a02f0b65-2e79-406a-9473-73a3c5ea23d9) |
+| #43 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5ec553a0-746f-45e4-bcdb-9bc3920dfd10) |
+| #44, #45 | ![Alien Resurrection](https://github.com/user-attachments/assets/64b3bd33-6107-484e-93e8-219a8352790d) |
+| #46 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4bd677f5-4a2b-4202-95f3-80b9b510eeb5) |
+| #47, #48 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5e7667d7-e641-430b-afbc-c3fad4a01d22) |
+| #49 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bf9bff03-50ea-4988-bda5-0ce1f44f4ada) |
+| #50 | ![Alien Resurrection](https://github.com/user-attachments/assets/6df26087-13f2-4259-a9e4-357b8e5094b6) |
+| #52, #53, #54 | ![Alien Resurrection](https://github.com/user-attachments/assets/050327d6-5b88-4582-928f-2f354328ce08) |
+| #55 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eae26736-f74f-42dc-8c8e-fa420d25242a) |
+| #56 | ![Alien Resurrection](https://github.com/user-attachments/assets/610a4f80-f508-46df-bba4-06cd7ff1e402) |
+| #57 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/3d452474-bc20-43bf-bf44-3b74e038e7bc) |
+| #58 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/03a259b6-6779-4735-bfa4-fd9fc1b54649) |
+| #59, #60 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ae93cdf6-02e8-455b-ab85-b5a0fca3f63e) |
+| #61 | ![Alien Resurrection](https://github.com/user-attachments/assets/68bd0424-49c3-4848-bb0b-226176e9786a) |
+| #62 | ![Alien Resurrection](https://github.com/user-attachments/assets/902ffdac-b531-4fd6-a0d0-fcc9d41d79db) |
+| #63 | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d3aeeab6-8966-4e82-959a-a8c2a05559c9) |
 
 </details>
 
 ## Maximum Security
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384340.png) | One Woman Army | Survive! |
+| ![](https://media.retroachievements.org/Badge/384341.png) | One Woman Army - Ripley 8 | Survive! [Hard] |
 
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384265.png">
@@ -344,48 +347,53 @@ Collect all Items in "Maximum Security" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/a0b4624f-2f29-4447-9fee-dc840445d2f2) |
-| #2 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6aea23e1-a8a9-41ac-86c4-dd4872208563) |
-| #3 Flamethrower Canister | ![Alien Resurrection](https://github.com/user-attachments/assets/8711939b-e7d5-4f82-9985-05bb3bea71ea) |
-| #4 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/733d96d3-c7ba-4fbd-b4c1-f46bc41ab237) |
-| #5, #6, #7 Shotgun Shells, Pulse Rifle Clip, Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/34d20cb7-ad9c-4aa2-80d7-040400f7d77a) |
-| #8 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/50d04e80-f608-4ef6-a0fd-97aa871fbecb) |
-| #9 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/b52139e7-1e77-4447-abde-3f085315ab0f) |
-| #10, #11 Portable Autodoc Unit, Shotgun Shells| ![Alien Resurrection (USA) 2025-06-29-16-09-17](https://github.com/user-attachments/assets/45789b4e-1364-48d3-805d-d49fe0edbb76) |
-| #12 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/995b0fcd-8aab-4658-96c9-9150768c7a1b)|
-| #13 Pulse Rifle Clip | ![Alien](https://github.com/user-attachments/assets/b5c9cbd9-669f-4a7d-81ea-c4cf46f8aa83)|
-| #14 Pulse Rifle Clip | ![Alien Resurr](https://github.com/user-attachments/assets/369c3cb5-5ebf-4016-bf38-6c8f7d4d3441)|
-| #15 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/39fc09ef-026b-4b9a-8384-014dfc1fca2f) |
-| #16 Pulse Rifle Clip | ![Alien](https://github.com/user-attachments/assets/e8b59f0b-234a-4104-8df5-2f9c7cd451f8)|
-| #17 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/d99375cd-0a52-4a8d-8ad1-163c52e44512) |
-| #18 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/172514eb-c5aa-47de-b51e-5580e78a9f27) |
-| #19 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/ce1542e9-b430-4eea-87da-d6e3f486b36a) |
-| #20 Flamethrower Canister | ![Alien Resurrection](https://github.com/user-attachments/assets/cfa5bf83-7b4f-4d03-9381-e008d58264b7) |
-| #21 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/39004d1d-2698-4ca8-b2d5-ca23733a8ea6) |
-| #22, #23, #24, #25 Pulse Rifle Clip (x2), Flamethrower Canister, Medium Medikit | ![A](https://github.com/user-attachments/assets/4fb8f6ff-dbf2-48b8-90a2-24ba040895ea) |
-| #26 Shotgun Shells | ![Alien](https://github.com/user-attachments/assets/93ab9ca8-a191-4322-8c51-42693f987de3) |
-| #27, #28 Pulse Rifle Clip (x2) | ![Alie](https://github.com/user-attachments/assets/53ba4ab7-056e-4039-84d5-48a7a86b5ce1) |
-| #29 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/edca5151-3cf7-43b1-9216-f64cffd3dd54) |
-| #30 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/557cdb02-7aa5-42ed-a4c6-9bf04545c2dd) |
-| #31 Medium Medikit | ![Alien Resurrecti](https://github.com/user-attachments/assets/3ccb6683-5347-4872-a86c-ca3a4de70456) |
-| #32 Pulse Rifle Clip | ![Alien Resurrect](https://github.com/user-attachments/assets/d4068f30-02ce-4561-bb9d-25190b9e284f) |
-| #33 Flamethrower Canister | ![Alien Resurrection](https://github.com/user-attachments/assets/1ab2e2ad-33a5-4618-9e4b-36b5ad468d0b) |
-| #34 Shotgun Shells | ![Alien Resurr](https://github.com/user-attachments/assets/8ed432fc-67fc-4201-823f-652d8c5a067a) |
-| #35, #36 Shotgun Shells, Medium Medikit | ![Alien Resurrectio](https://github.com/user-attachments/assets/c0f42a3b-a094-4d28-b80f-043e53121187)|
-| #37 Portable Autodoc Unit | ![Alien Resurrection](https://github.com/user-attachments/assets/4a4223ba-3a13-40d6-8bb7-7e9c9fba4718) |
-| #38 Small Medikit | ![Alien Re](https://github.com/user-attachments/assets/43a0a661-85f9-4b86-ae26-2f9a043a32bb) |
-| #39 Portable Autodoc Unit | ![Alien Resurrection](https://github.com/user-attachments/assets/5df02ef0-16a1-4091-8243-d0774a8c527f) |
-| #40 Pulse Rifle Clip | ![Alien Resurrectio](https://github.com/user-attachments/assets/50553f69-0864-4a0b-8956-be024ab54f49) |
-| #41 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/e70f4369-d461-4550-afb6-d88500f017df) |
-| #42, #43, #44, #45, #46, #47, #48 Pulse Rifle Clip (x2), Small Medikit (x2), Shotgun Shells (x2), Flamethrower Canister | ![Alien](https://github.com/user-attachments/assets/6d0df211-2761-45f7-b162-c344eee13120) |
-| #49 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/0755912e-eac6-449f-8260-c602b0e7cf24) |
-| #50 Pulse Rifle Clip | ![Alien Resurrect](https://github.com/user-attachments/assets/6e47fd1a-8a10-4887-8178-2cb7f3ba02dc) |
-| #51 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6e29b02d-c011-409a-acd6-28b20ebe6462)|
-| #52 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/f4e72a8a-9485-46ba-a808-6d47c8b53793) |
+| #1 | ![Alien Resurrection](https://github.com/user-attachments/assets/a0b4624f-2f29-4447-9fee-dc840445d2f2) |
+| #2 | ![Alien Resurrection](https://github.com/user-attachments/assets/6aea23e1-a8a9-41ac-86c4-dd4872208563) |
+| #3 | ![Alien Resurrection](https://github.com/user-attachments/assets/8711939b-e7d5-4f82-9985-05bb3bea71ea) |
+| #4 | ![Alien Resurrection](https://github.com/user-attachments/assets/733d96d3-c7ba-4fbd-b4c1-f46bc41ab237) |
+| #5, #6, #7 | ![Alien Resurrection](https://github.com/user-attachments/assets/34d20cb7-ad9c-4aa2-80d7-040400f7d77a) |
+| #8 | ![Alien Resurrection](https://github.com/user-attachments/assets/50d04e80-f608-4ef6-a0fd-97aa871fbecb) |
+| #9 | ![Alien Resurrection](https://github.com/user-attachments/assets/b52139e7-1e77-4447-abde-3f085315ab0f) |
+| #10, #11 | ![Alien Resurrection (USA) 2025-06-29-16-09-17](https://github.com/user-attachments/assets/45789b4e-1364-48d3-805d-d49fe0edbb76) |
+| #12 | ![Alien Resurrection](https://github.com/user-attachments/assets/995b0fcd-8aab-4658-96c9-9150768c7a1b)|
+| #13 | ![Alien](https://github.com/user-attachments/assets/b5c9cbd9-669f-4a7d-81ea-c4cf46f8aa83)|
+| #14 | ![Alien Resurr](https://github.com/user-attachments/assets/369c3cb5-5ebf-4016-bf38-6c8f7d4d3441)|
+| #15 | ![Alien Resurrection](https://github.com/user-attachments/assets/39fc09ef-026b-4b9a-8384-014dfc1fca2f) |
+| #16 | ![Alien](https://github.com/user-attachments/assets/e8b59f0b-234a-4104-8df5-2f9c7cd451f8)|
+| #17 | ![Alien Resurrection](https://github.com/user-attachments/assets/d99375cd-0a52-4a8d-8ad1-163c52e44512) |
+| #18 | ![Alien Resurrection](https://github.com/user-attachments/assets/172514eb-c5aa-47de-b51e-5580e78a9f27) |
+| #19 | ![Alien Resurrection](https://github.com/user-attachments/assets/ce1542e9-b430-4eea-87da-d6e3f486b36a) |
+| #20 | ![Alien Resurrection](https://github.com/user-attachments/assets/cfa5bf83-7b4f-4d03-9381-e008d58264b7) |
+| #21 | ![Alien Resurrection](https://github.com/user-attachments/assets/39004d1d-2698-4ca8-b2d5-ca23733a8ea6) |
+| #22, #23, #24, #25 | ![A](https://github.com/user-attachments/assets/4fb8f6ff-dbf2-48b8-90a2-24ba040895ea) |
+| #26 | ![Alien](https://github.com/user-attachments/assets/93ab9ca8-a191-4322-8c51-42693f987de3) |
+| #27, #28 | ![Alie](https://github.com/user-attachments/assets/53ba4ab7-056e-4039-84d5-48a7a86b5ce1) |
+| #29 | ![Alien Resurrection](https://github.com/user-attachments/assets/edca5151-3cf7-43b1-9216-f64cffd3dd54) |
+| #30 | ![Alien Resurrection](https://github.com/user-attachments/assets/557cdb02-7aa5-42ed-a4c6-9bf04545c2dd) |
+| #31 | ![Alien Resurrecti](https://github.com/user-attachments/assets/3ccb6683-5347-4872-a86c-ca3a4de70456) |
+| #32 | ![Alien Resurrect](https://github.com/user-attachments/assets/d4068f30-02ce-4561-bb9d-25190b9e284f) |
+| #33 | ![Alien Resurrection](https://github.com/user-attachments/assets/1ab2e2ad-33a5-4618-9e4b-36b5ad468d0b) |
+| #34 | ![Alien Resurr](https://github.com/user-attachments/assets/8ed432fc-67fc-4201-823f-652d8c5a067a) |
+| #35, #36 | ![Alien Resurrectio](https://github.com/user-attachments/assets/c0f42a3b-a094-4d28-b80f-043e53121187)|
+| #37 | ![Alien Resurrection](https://github.com/user-attachments/assets/4a4223ba-3a13-40d6-8bb7-7e9c9fba4718) |
+| #38 | ![Alien Re](https://github.com/user-attachments/assets/43a0a661-85f9-4b86-ae26-2f9a043a32bb) |
+| #39 | ![Alien Resurrection](https://github.com/user-attachments/assets/5df02ef0-16a1-4091-8243-d0774a8c527f) |
+| #40 | ![Alien Resurrectio](https://github.com/user-attachments/assets/50553f69-0864-4a0b-8956-be024ab54f49) |
+| #41 | ![Alien Resurrection](https://github.com/user-attachments/assets/e70f4369-d461-4550-afb6-d88500f017df) |
+| #42, #43, #44, #45, #46, #47, #48 | ![Alien](https://github.com/user-attachments/assets/6d0df211-2761-45f7-b162-c344eee13120) |
+| #49 | ![Alien Resurrection](https://github.com/user-attachments/assets/0755912e-eac6-449f-8260-c602b0e7cf24) |
+| #50 | ![Alien Resurrect](https://github.com/user-attachments/assets/6e47fd1a-8a10-4887-8178-2cb7f3ba02dc) |
+| #51 | ![Alien Resurrection](https://github.com/user-attachments/assets/6e29b02d-c011-409a-acd6-28b20ebe6462)|
+| #52 | ![Alien Resurrection](https://github.com/user-attachments/assets/f4e72a8a-9485-46ba-a808-6d47c8b53793) |
 
 </details>
 
 ## Mess Hall Complex
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384352.png) | With Water up to the Neck | Bypass the damaged Communication Lines |
+| ![](https://media.retroachievements.org/Badge/384353.png) | With Water up to the Neck - Ripley 8 |  Bypass the damaged Communication Lines [Hard]  |
 
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384266.png">
@@ -400,8 +408,8 @@ Collect all Items in "Mess Hall Complex" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1 Grenade Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/6f538218-8734-4112-ab6a-61480db648fd) |
-| #2 Portable Autodoc Unit | ![Alien Resurrec](https://github.com/user-attachments/assets/ad02d6c3-6515-42e2-b0ce-aafe29710931) |
+| #1 | ![Alien Resurrection](https://github.com/user-attachments/assets/6f538218-8734-4112-ab6a-61480db648fd) |
+| #2 | ![Alien Resurrec](https://github.com/user-attachments/assets/ad02d6c3-6515-42e2-b0ce-aafe29710931) |
 | #3 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/f0b7018c-6c25-4e9c-9299-658c3e0de65e) |
 | #4 Grenade Launcher | ![Alien Resurrect](https://github.com/user-attachments/assets/231bb3d0-79ff-4633-ae09-f9ec33cf644d) |
 | #5 Grenade Shells | ![Alien Resurrec](https://github.com/user-attachments/assets/435378d6-ace7-4985-8ad1-b0309a650f1c) |
