@@ -190,13 +190,16 @@ Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxL
 | ![](https://media.retroachievements.org/Badge/384316.png) | They were in my way |  Find a way out of the Clone Research |
 | ![](https://media.retroachievements.org/Badge/384323.png) | They were in my way - Ripley 8 | Find a way out of the Clone Research [Hard] |
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384263.png">
-<pre><b><a href="https://retroachievements.org/achievement/339736">Clone Research Collector</a></b>
-Collect all Items in "Quarantine and R&D" [One Session]</pre>
-</figure>
 
-> [!NOTE]  
+Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5Qi)
+
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384263.png) | Quarantine and R&D Collector | Collect all Items in "Quarantine and R&D" [One Session] |
+
+> [!TIP]  
 > There's a total of 76 items.
 
 <details><summary>Visual Guide</summary>
@@ -269,13 +272,15 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | ![](https://media.retroachievements.org/Badge/384345.png) | Desertor Soldier | Clear the Core and Reboot Father |
 | ![](https://media.retroachievements.org/Badge/384346.png) | Desertor Soldier - Ripley 8 | Clear the Core and Reboot Father [Hard] |
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384264.png">
-<pre><b><a href="https://retroachievements.org/achievement/339737">Military Systems Complex Collector</a></b>
-Collect all Items in "Military System Complex" [One Session]</pre>
-</figure>
+Video guide how to beat on [hard](https://youtu.be/_cFae77MpO8?si=oediNy7yC6rK_wiR)
 
-> [!NOTE]  
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384264.png) | Military Systems Complex Collector| Collect all Items in "Military System Complex" [One Session] |
+
+> [!TIP]  
 > There's a total of 63 items (required 61).
 
 <details><summary>Visual Guide</summary>
@@ -339,13 +344,15 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 | ![](https://media.retroachievements.org/Badge/384340.png) | One Woman Army | Survive! |
 | ![](https://media.retroachievements.org/Badge/384341.png) | One Woman Army - Ripley 8 | Survive! [Hard] |
 
-<figure>
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384265.png">
-<pre><b><a href="https://retroachievements.org/achievement/339737">Maximum Security Collector</a></b>
-Collect all Items in "Maximum Security" [One Session]</pre>
-</figure>
+Video guide how to beat on [hard](https://youtu.be/1rgK1bgKcmY?si=M4_kjWW_cdnZxsCp)
 
-> [!NOTE]  
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384265.png) | Maximum Security Collector | Collect all Items in "Maximum Security" [One Session] |
+
+> [!TIP]  
 > There's a total of 52 items (required 50).
 
 <details><summary>Visual Guide</summary>
