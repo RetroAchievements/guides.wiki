@@ -1,5 +1,7 @@
-
-![](https://imgur.com/gIQo2Ku.png)
+<h1 align="center"> <b>Retro Achievements Guide</b> <br> <b><i>Zelda II: The Adventure of Link</i></b> <sub><sup> (NES/Famicom) </sup></sub></h1>
+<p align="center">
+  <img width="xxx" height="xxx" src="https://media.retroachievements.org/Images/069648.png" alt="Zelda II: The Adventure of Link - Key Art">
+</p>
 
 # 1) Synopsis
 
