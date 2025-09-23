@@ -25,7 +25,7 @@ There are a total of 5 distinct stages after which the game will loop and increa
 | ![](https://media.retroachievements.org/Badge/615928.png) | Age of the UFO | Complete the A.D. 2001 stage on default settings. | 25 |
 | ![](https://media.retroachievements.org/Badge/615929.png) | Perfect First Flight | Reach 1940 without getting hit on default or higher difficulty. | 5 |
 | ![](https://media.retroachievements.org/Badge/615930.png) | Immortal Pilot | Reach 2001 without getting hit on default or higher difficulty. | 25 |
-| ![](https://media.retroachievements.org/Badge/616476.png) | Back to the... Flying Saucers | Reach 2001 in the second loop on default settings. | 25 |
+| ![](https://media.retroachievements.org/Badge/616476.png) | Back to the... Flying Saucers | Reach 2001 in the second loop on default difficulty, starting with 5 lives or less. | 25 |
 
 ---
 
@@ -36,10 +36,10 @@ These are the only achievements that let you start with **99 lives**. While dyin
 
 | Badge | Title | Description | Points |
 | :--- | :--- | :--- | :---: |
-| ![](https://media.retroachievements.org/Badge/615931.png) | Carnegie Hero Medal | Rescue 5 parachutes from 1910 in a single life, without opening fire, on default or higher difficulty. | 5 |
-| ![](https://media.retroachievements.org/Badge/615932.png) | Navy and Marine Corps Medal | Rescue 4 parachutes from 1940 in a single life, without opening fire, on default or higher difficulty. | 5 |
+| ![](https://media.retroachievements.org/Badge/615931.png) | Carnegie Hero Medal | Rescue 3 parachutes from 1910 in a single life, without opening fire, on default or higher difficulty. | 3 |
+| ![](https://media.retroachievements.org/Badge/615932.png) | Navy and Marine Corps Medal | Rescue 3 parachutes from 1940 in a single life, without opening fire, on default or higher difficulty. | 5 |
 | ![](https://media.retroachievements.org/Badge/615933.png) | Silver Lifesaving Medal | Rescue 3 parachutes from 1970 in a single life, without opening fire, on default or higher difficulty. | 10 |
-| ![](https://media.retroachievements.org/Badge/615934.png) | Gold Lifesaving Medal | Rescue 2 parachutes from 1982 in a single life, without opening fire, on default or higher difficulty. | 10 |
+| ![](https://media.retroachievements.org/Badge/615934.png) | Gold Lifesaving Medal | Rescue 3 parachutes from 1982 in a single life, without opening fire, on default or higher difficulty. | 10 |
 
 ---
 
