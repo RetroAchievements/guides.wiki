@@ -84,4 +84,4 @@ If your goal is to master the game, don't focus on these point challenges alone.
 | Badge | Title | Description | Points |
 | :--- | :--- | :--- | :---: |
 | ![](https://media.retroachievements.org/Badge/616467.png) | Ace Cadet | Achieve a score of 100,000 points on default settings. | 5 |
-| ![](https://media.retroachievements.org/Badge/616468.png) | Master Pilot | Achieve a score of 200,000 points on default settings. | 5 |
+| ![](https://media.retroachievements.org/Badge/616468.png) | Master Pilot | Achieve a score of 200,000 points on default settings. | 10 |
