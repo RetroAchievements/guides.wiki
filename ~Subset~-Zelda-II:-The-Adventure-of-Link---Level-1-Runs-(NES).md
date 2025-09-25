@@ -151,7 +151,7 @@ You can overwrite forced encounters with random encounters to skip the overworld
 + Step onto the forced encounter the same time a random encounter enemy is on the tile
 + Alternatively, step towards the tile when a random encounter enemy is just about to touch you on the tile you are waiting on
 
-#### Playthrough
+## Playthrough
 > [!TIP]
 > You can kill as many enemies as you like here, so long as your total XP does not exceed 200. If it gets close, stop killing enemies or save/continue to reset your XP.
 
