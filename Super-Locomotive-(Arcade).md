@@ -1,4 +1,4 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+![super locomotive](https://media.retroachievements.org/Images/093294.png)
 
 # 1) Synopsis
 
