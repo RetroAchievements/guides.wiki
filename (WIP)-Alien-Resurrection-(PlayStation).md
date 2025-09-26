@@ -61,6 +61,7 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 | ![](https://media.retroachievements.org/Badge/384313.png) | Savior Autum - Ripley 8 | Jettison the trapped Lifeboat [Hard] |
 
 Video guide how to beat on [hard](https://youtu.be/HXqFsN-FLGs?si=WkUT72EZxxlsIcuq)
+
 ---
 
 | Badge                               | Title | Description |
@@ -205,6 +206,16 @@ Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxL
 
 
 Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5Qi)
+
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384333.png) | The Rescue of Purvis | “Rescue” Purvis and collect Your Reward |
+| ![](https://media.retroachievements.org/Badge/384332.png) | Access Dissembled | Gain access to the hidden Barrier in “Quarantine and R&D” |
+| ![](https://media.retroachievements.org/Badge/384334.png) | Security Override | Find a way into the "Quarantine and R&D" Armory |
+| ![](https://media.retroachievements.org/Badge/384342.png) | Family Reunion | Kill the Alien Queen |
+| ![](https://media.retroachievements.org/Badge/384343.png) | I am the Only Queen here! | Kill the Alien Queen using only the Handgun (Wait until the Alien Queen is despawned before changing Weapons) |
 
 ---
 
