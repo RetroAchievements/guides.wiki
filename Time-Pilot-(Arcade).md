@@ -23,9 +23,9 @@ There are a total of 5 distinct stages after which the game will loop and increa
 | ![](https://media.retroachievements.org/Badge/615926.png) | Age of the Helicopter | Complete the A.D. 1970 stage on default settings. | 5 |
 | ![](https://media.retroachievements.org/Badge/615927.png) | Age of the Jet Plane | Complete the A.D. 1982 stage on default settings. | 10 |
 | ![](https://media.retroachievements.org/Badge/615928.png) | Age of the UFO | Complete the A.D. 2001 stage on default settings. | 25 |
-| ![](https://media.retroachievements.org/Badge/615929.png) | Perfect First Flight | Reach 1940 without getting hit on default or higher difficulty. | 5 |
-| ![](https://media.retroachievements.org/Badge/615930.png) | Immortal Pilot | Reach 2001 without getting hit on default or higher difficulty. | 25 |
-| ![](https://media.retroachievements.org/Badge/616476.png) | Back to the... Flying Saucers | Reach 2001 in the second loop on default difficulty, starting with 5 lives or less. | 25 |
+| ![](https://media.retroachievements.org/Badge/615929.png) | Perfect First Flight | Complete the first stage without getting hit on default or higher difficulty. | 5 |
+| ![](https://media.retroachievements.org/Badge/615930.png) | Immortal Pilot | Complete stages 1 to 4 without getting hit on default or higher difficulty. | 25 |
+| ![](https://media.retroachievements.org/Badge/616476.png) | Back to the... Flying Saucers | Complete stages 1 to 9 on default settings. | 25 |
 
 ---
 
