@@ -19,6 +19,14 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384324.png) | Silent but deadly | Get the Cargo Bay Key Card without setting off the Alarm |
+
+[Video guide by **Slashfour21**](https://youtu.be/bCEHmI31fuo?si=no7AiohPlkJhtfNh)
+
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384260.png) | Detention Block Alpha Collector | Collect all Items in "Detention Block Alpha" [One Session]|
 
 > [!TIP]  
@@ -53,6 +61,11 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 | ![](https://media.retroachievements.org/Badge/384313.png) | Savior Autum - Ripley 8 | Jettison the trapped Lifeboat [Hard] |
 
 Video guide how to beat on [hard](https://youtu.be/HXqFsN-FLGs?si=WkUT72EZxxlsIcuq)
+---
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384319.png) | Speed Boat | Jettison the trapped Life Boat within 3 Minutes |
 
 ---
 
