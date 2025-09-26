@@ -1,8 +1,11 @@
 # Introduction
 
-[From Wikipedia, the free encyclopedia]
+![alienresurps-1650749177776](https://github.com/user-attachments/assets/538eea1d-a701-482d-8968-e7ac05f4e43a)
 
-Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wiki/First-person_shooter) [video game](https://en.wikipedia.org/wiki/Video_game) based on the 1997 [film of the same name](https://en.wikipedia.org/wiki/Alien_Resurrection). It was originally intended to coincide with the film's release, but was mired in [development hell](https://en.wikipedia.org/wiki/Development_hell) for several years, finally being completed and released in 2000. The game was developed by [Argonaut Games](https://en.wikipedia.org/wiki/Argonaut_Games) and published by [Fox Interactive](https://en.wikipedia.org/wiki/Fox_Interactive) for the [PlayStation](<https://en.wikipedia.org/wiki/PlayStation_(console)>).
+<details><summary>📑 Table of Contents</summary>
+
+
+</details>
 
 # Walkthrough
 
@@ -372,6 +375,8 @@ Video guide how to beat on [hard](https://youtu.be/_cFae77MpO8?si=oediNy7yC6rK_w
 
 ## Maximum Security
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384340.png) | One Woman Army | Survive! |
@@ -379,7 +384,7 @@ Video guide how to beat on [hard](https://youtu.be/_cFae77MpO8?si=oediNy7yC6rK_w
 
 Video guide how to beat on [hard](https://youtu.be/1rgK1bgKcmY?si=M4_kjWW_cdnZxsCp)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -435,6 +440,8 @@ Video guide how to beat on [hard](https://youtu.be/1rgK1bgKcmY?si=M4_kjWW_cdnZxs
 
 ## Mess Hall Complex
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384352.png) | With Water up to the Neck | Bypass the damaged Communication Lines |
@@ -442,7 +449,7 @@ Video guide how to beat on [hard](https://youtu.be/1rgK1bgKcmY?si=M4_kjWW_cdnZxs
 
 Video guide how to beat on [hard](https://youtu.be/jMTOjrqzcOE?si=Yq0W3adaLbNCpggL)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -473,6 +480,8 @@ Video guide how to beat on [hard](https://youtu.be/jMTOjrqzcOE?si=Yq0W3adaLbNCpg
 
 ## Warehouse Complex
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384354.png) | Relentless Mercenary | Release the Docking Clamps |
@@ -480,7 +489,7 @@ Video guide how to beat on [hard](https://youtu.be/jMTOjrqzcOE?si=Yq0W3adaLbNCpg
 
 Video guide how to beat on [hard](https://www.youtube.com/watch?v=XCfluzpzwaU)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -563,6 +572,8 @@ Video guide how to beat on [hard](https://www.youtube.com/watch?v=XCfluzpzwaU)
 
 ## Docking Bay
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384347.png) | An oppressive Escape | Get to the Betty |
@@ -570,7 +581,7 @@ Video guide how to beat on [hard](https://www.youtube.com/watch?v=XCfluzpzwaU)
 
 Video guide how to beat on [hard](https://youtu.be/ebxMU5IE80I?si=rhkKTq7ehMCBwpM1)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -630,6 +641,8 @@ Video guide how to beat on [hard](https://youtu.be/ebxMU5IE80I?si=rhkKTq7ehMCBwp
 
 ## The Betty
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384348.png) | Space Suction |  Defeat the Newborn |
@@ -637,7 +650,7 @@ Video guide how to beat on [hard](https://youtu.be/ebxMU5IE80I?si=rhkKTq7ehMCBwp
 
 Video guide how to beat on [hard](https://youtu.be/OlEcUjY9gXA?si=KgwF-aT63oTX2m_M)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
