@@ -8,14 +8,16 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 
 ## Detention Block Alpha
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384311.png) | Fugitive of USM Auriga | Escape the Detention Area |
-| ![](https://media.retroachievements.org/Badge/384310.png) | Fugitive of USM Auriga - Ripley 8|  Escape the Detention Area [Hard] |
+| ![](https://media.retroachievements.org/Badge/384310.png) | Fugitive of USM Auriga - Ripley 8 | Escape the Detention Area [Hard] |
 
 Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTSeJ)
 
----
+### Challenges
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -23,7 +25,7 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 [Video guide by **Slashfour21**](https://youtu.be/bCEHmI31fuo?si=no7AiohPlkJhtfNh)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -55,6 +57,8 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 ## Engineering Deck
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384312.png) | Savior Autum | Jettison the trapped Lifeboat |
@@ -62,13 +66,13 @@ Video guide how to beat on [hard](https://youtu.be/_vES8Wlod6E?si=UnbJArxnjZ5WTS
 
 Video guide how to beat on [hard](https://youtu.be/HXqFsN-FLGs?si=WkUT72EZxxlsIcuq)
 
----
+### Challenges
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384319.png) | Speed Boat | Jettison the trapped Life Boat within 3 Minutes |
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -116,15 +120,16 @@ Video guide how to beat on [hard](https://youtu.be/HXqFsN-FLGs?si=WkUT72EZxxlsIc
 
 ## Clone Research
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384314.png) | Renegade Copy | Destroy the Clones in this Area |
 | ![](https://media.retroachievements.org/Badge/384315.png) | Renegade Copy - Ripley 8 | Destroy the Clones in this Area [Hard] |
 
-
 Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxLlk)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -199,6 +204,8 @@ Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxL
 
 ## Quarantine and R&D
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384316.png) | They were in my way |  Find a way out of the Clone Research |
@@ -207,7 +214,7 @@ Video guide how to beat on [hard](https://youtu.be/2v8RXu0RTwA?si=4V7jkEpM92spxL
 
 Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5Qi)
 
----
+### Challenges
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -217,7 +224,7 @@ Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5
 | ![](https://media.retroachievements.org/Badge/384342.png) | Family Reunion | Kill the Alien Queen |
 | ![](https://media.retroachievements.org/Badge/384343.png) | I am the Only Queen here! | Kill the Alien Queen using only the Handgun (Wait until the Alien Queen is despawned before changing Weapons) |
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
@@ -291,6 +298,8 @@ Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5
 
 ## Military Systems Complex
 
+### Complete Level
+
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
 | ![](https://media.retroachievements.org/Badge/384345.png) | Desertor Soldier | Clear the Core and Reboot Father |
@@ -298,7 +307,7 @@ Video guide how to beat on [hard](https://youtu.be/_63ND8cCbq8?si=r-LeTYMJgiRzp5
 
 Video guide how to beat on [hard](https://youtu.be/_cFae77MpO8?si=oediNy7yC6rK_wiR)
 
----
+### Collection
 
 | Badge                               | Title | Description |
 | ----------------------------------- | ----- | ----------- |
