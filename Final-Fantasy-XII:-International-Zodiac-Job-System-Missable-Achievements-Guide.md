@@ -342,6 +342,8 @@ Cid’s battle immediately occurs after the fight with Gabranth, so you need to 
 
 This fight is broken down into three phases, and you can only use Balthier and Reddas for all of them. Cid has 82,093 HP. Get his health down to half, and he’ll summon Famfrit to take over for the second phase. Cid will be invincible while Famfrit is out, so you need to defeat the Esper ASAP. Famfrit has 149,060 HP, so this will be difficult without Dark Energy to help you. He is weak to fire elemental damage and the Oil status, but you’d be hard-pressed to take advantage of it if Balthier is not a Black Mage. Even if you gave Belias to Balthier, that isn’t an option since summons are banned. All of that is on top of Cid performing his cinematic attacks which can damage your party quite severely. If you have the Bubble spell or a Bubble Mote, definitely use it on both allies to improve their odds of surviving. Reverse Mote or the Reverse spell are amazing as well. Just be sure not to use healing items while the status is active or else it will damage the character. Once Famfrit is down, defeating Cid in the third phase will be simple.
 
+Note that [Mhulme](https://retroachievements.org/user/Mhulme) found that the achievement will be invalidated if you use a Dark Energy on Cid during the first phase when his health is low enough for a one-hit kill without triggering the second phase. All three phases need to be fought consecutively.
+
 ![](https://media.retroachievements.org/Badge/281442.png) [Quell a Brother’s Hatred (25)](https://retroachievements.org/achievement/252562)
 
 **Defeat Gabranth with just Basch and deliver the final blow with a Quickening (no Seitengrat, No HP to 0, no summon, Quickenings OK, LVL <= 60)**
