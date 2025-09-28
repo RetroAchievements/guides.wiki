@@ -32,7 +32,7 @@ There are a total of 5 distinct stages after which the game will loop and increa
 ## Parachute Rescue Challenges
 If you're new to the game, these challenges are a great place to start. You can't use your firepower, so you'll need to focus on dodging enemies and learning their patterns.
 
-These are the only achievements that let you start with **99 lives**. While dying will reset your current progress, you can continue the challenge from the beginning, making it much more forgiving.
+These are the only achievements that let you start with **255 lives**. While dying will reset your current progress, you can continue the challenge from the beginning, making it much more forgiving.
 
 | Badge | Title | Description | Points |
 | :--- | :--- | :--- | :---: |
