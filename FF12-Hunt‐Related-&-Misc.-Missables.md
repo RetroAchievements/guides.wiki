@@ -36,9 +36,9 @@ AND
 
 ![](https://media.retroachievements.org/Badge/281049.png) [Stok's Gift (5)](https://retroachievements.org/achievement/249999)
 
-**Finish Belito hunt with only Balthier (No Guest, No HP to 0, LVL <= 60, No Seitengrat equipped)**
+**Obtain a Zodiac Spear from favoring Atak/Zodiac Escutcheon from favoring Blok/Ribbon from favoring Stok in Hunt Club respectively**
 
-The rewards from the Banga are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that.
+None of these are marked as missable, but they potentially are. These refer to turning in the 30 trophies from rare hunts to the three Bangaa shopkeepers in Phon Coast, who open up more items in their respective shops the more you favor them. The rewards from the Bangaa are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that. Thus, make a backup save before turning in the trophies.
 
 ![](https://media.retroachievements.org/Badge/281191.png) [Mirage a Trois (10)](https://retroachievements.org/achievement/248346)
 
