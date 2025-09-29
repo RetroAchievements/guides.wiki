@@ -44,17 +44,23 @@ Similar to the Mirage Vest, the Glimmering Robes can only be stolen from the Cry
 
 After the story events in Draklor Laboratory are complete, you can speak to Montblanc to take on an Elite Mark called “Clash on the Big Bridge” in Lhusu Mines. Gilgamesh is fought twice, with the first encounter yielding the Genji Shield and Genji Gloves for stealing. For the second encounter, you need to wait for 60% of his HP to deplete before he takes out his Tournesol replica, allowing you to steal the Genji Helm. You need to be quick during this part because at 70% of his HP depleted, he will erect a paling, protecting him from all attacks for a short time. Turn off your attackers’ Gambits and wait until the stealing is successful before continuing. Once the paling wears off, the Genji Armor can finally be stolen from Gilgamesh.
 
+![](https://media.retroachievements.org/Badge/281146.png) [High Seraph (10)](https://retroachievements.org/achievement/246445)
+
+**Steal a Megalixir from and then defeat Ultima**
+
+Ultima is a boss found in the Great Crystal of Giruvegan after acquiring the Treaty Blade. You need to explore further into the Great Crystal to find Ultima. Once you’re there, she has a pool of three items that can be stolen. Without the Thief’s Cuffs, the likelihoods are the Virgo Gem at 55%, Elixir at 10%, and Megalixir at 3%. With the Thief’s Cuffs, the odds are the Virgo Gem at 80%, Elixir at 30%, and Megalixir at 6%. You will likely need to attempt this fight multiple times until you get the correct steal.
+
 ![](https://media.retroachievements.org/Badge/281039.png) [Keeper of Precepts (25)](https://retroachievements.org/achievement/245782)
 
 **Steal a Trango Tower from and then defeat Zodiark**
 
 After acquiring ten Espers and speaking to Geomancer Yugelu in Jahara, Zodiark will be available to fight against. Zodiark is the most powerful Esper in the game, and can be fought in Henne Mines’ special dig site. Once you’re there, he has a pool of three items that can be stolen. Without the Thief’s Cuffs, the likelihoods are the Serpentarius at 55%, Megalixir at 10%, and Trango Tower at 3%. With the Thief’s Cuffs, the odds are the Serpentarius at 80%, Megalixir at 30%, and Trango Tower at 6%. You will likely need to attempt this fight multiple times until you get the correct steal.
 
-![](https://media.retroachievements.org/Badge/281146.png) [High Seraph (10)](https://retroachievements.org/achievement/246445)
+![](https://media.retroachievements.org/Badge/258374.png) [Dragon Crest (25)](https://retroachievements.org/achievement/227964)
 
-**Steal a Megalixir from and then defeat Ultima**
+**Obtain a WyrmHero Blade via Bazaar**
 
-Ultima is a boss found in the Great Crystal of Giruvegan after acquiring the Treaty Blade. You need to explore further into the Great Crystal to find Ultima. Once you’re there, she has a pool of three items that can be stolen. Without the Thief’s Cuffs, the likelihoods are the Virgo Gem at 55%, Elixir at 10%, and Megalixir at 3%. With the Thief’s Cuffs, the odds are the Virgo Gem at 80%, Elixir at 30%, and Megalixir at 6%. You will likely need to attempt this fight multiple times until you get the correct steal.
+This is not marked missable, but potentially is. One of the ingredients for the Wyrmhero Blade, specifically the Omega Badge, is given to you as a drop when you defeat Omega in the Great Crystal. If you zone out of the room without picking it up, you will permanently lose it.
 
 ![](https://media.retroachievements.org/Badge/281169.png) [Hunter Extraordinaire (25)](https://retroachievements.org/achievement/247891)
 
