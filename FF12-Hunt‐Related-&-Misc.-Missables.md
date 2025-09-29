@@ -26,6 +26,20 @@ From personal experience, the absolute hardest weapons to acquire were Dragon Wh
 
 Our old friends Ba’Gamnan and his cronies are back, and they’re not in a good mood after being outwitted during the story. Depending on what class you gave Balthier, this may be very easy or very difficult. Note that while Seitengrat is banned, summons and Quickenings are not. If you’ve been following along with the story-related missables, you will likely have developed some strategies for your Balthier’s class to handle such a large group of enemies.
 
+![](https://media.retroachievements.org/Badge/281047.png) [Atak's Gift (5)](https://retroachievements.org/achievement/249997)
+
+AND
+
+![](https://media.retroachievements.org/Badge/281048.png) [Blok's Gift (5)](https://retroachievements.org/achievement/249998)
+
+AND
+
+![](https://media.retroachievements.org/Badge/281049.png) [Stok's Gift (5)](https://retroachievements.org/achievement/249999)
+
+**Finish Belito hunt with only Balthier (No Guest, No HP to 0, LVL <= 60, No Seitengrat equipped)**
+
+The rewards from the Banga are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that.
+
 ![](https://media.retroachievements.org/Badge/281191.png) [Mirage a Trois (10)](https://retroachievements.org/achievement/248346)
 
 **Steal a Mirage Vest**
