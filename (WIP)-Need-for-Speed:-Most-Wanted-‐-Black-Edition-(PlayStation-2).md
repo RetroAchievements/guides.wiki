@@ -155,12 +155,12 @@ Each achievement is tied to defeating a specific Blacklist member by meeting the
 
 [Pink Slips](https://nfs.fandom.com/wiki/Need_for_Speed:_Most_Wanted_(2005)/Markers#Pink_Slips) are one of the most valuable rewards in *Need for Speed: Most Wanted (2005)*. They grant you the rival’s car, often fully upgraded and tuned far beyond what’s normally available at that point in the game.
 
-> [!WARNING]
-> If you didn't manage to get the **Pink Slip** after selecting 2 markers and you're still on the marker screen, **DO NOT** press any button. Simply restart your emulator and you will have the chance to go for the Markers again. Restarting the emulator at this point will not cause the game to Autosave and your save will be put back to before you defeated that Blacklist member. You will need to defeat them again to have another shot at the Pink Slip. If you advance past the marker screen, Autosave will trigger and you will miss out on acquiring the Pink Slip  
+> [!TIP]
+> If you didn't manage to get the **Pink Slip** after selecting 2 markers and you're still on the marker screen, **DO NOT** press any button. Simply restart your emulator and you will have the chance to go for the Markers again. Restarting the emulator at this point will not cause the game to Autosave and your save will be put back to before you defeated that Blacklist member. You will need to defeat them again to have another shot at the Pink Slip. If you advance past the marker screen, Autosave will trigger and you will miss out on acquiring the Pink Slip
+
+> [!NOTE]
+> There's a trick you can try to keep receiving the Pink Slip reward marker in the same spot repeatedly. However, it comes with a cost: you must not save or reload a save game, and you must not restart the emulator. This is quite risky, because, as mentioned before, you need a backup save before entering the reward marker screen. Choosing the wrong slot can wipe your entire progress. **Use this tip at your own risk.**  
 > 
-> 
-> [!TIP]  
-> There's a trick you can try to keep receiving the Pink Slip reward marker in the same spot repeatedly. However, it comes with a cost: you must not save or reload a save game, and you must not restart the emulator. This is quite risky, because, as mentioned before, you need a backup save before entering the reward marker screen. Choosing the wrong slot can wipe your entire progress. **Use this tip at your own risk.**
 
 ### Blacklist Pink Slips Achievement List
 
@@ -194,18 +194,13 @@ Each achievement is tied to defeating a specific Blacklist member by meeting the
 Each Performance Part's category can be improved across multiple stages (Street, Pro, Super Pro, Ultimate), with every level counting toward your total upgrade slots. For upgrade-restricted achievements, the combined number of installed parts across all categories must remain within the specified limit.
 
 > [!WARNING]
-> From [The Italian Job (#6 Ming)](#333106) onward, every Pink Slip car comes pre-tuned with more than 7 upgrade parts, which automatically disqualifies them from the "no more than seven upgrades" achievements. Starting at this point, players must rely on previously obtained cars (Golf, Supra, RX-8, Evo VIII, Mustang GT, CLK500, etc.) or purchase a fresh car from the Car Lot and manually tune it — ensuring the total number of performance upgrades never exceeds 7.  
-> 
-> 
-> [!CAUTION]  
-> Installing Junkman Parts is allowed. However, installing a single Junkman Part may maxout or exceed the entire 7/7 requirements.  
-> 
-> 
-> 
-> [!NOTE]  
-> There are **8 upgrade** types (Engine, Transmission, Suspension, Turbo, Tires, Nitrous, Brakes, and Junkman Parts). Each type can be upgraded up to 4 levels (Stock -> Street -> Pro -> Super Pro -> Ultimate). For the purposes of these achievements, the total across all types must remain ≤ 7. Example: maxing Engine (4/4) and Transmission (3/4) already consumes all 7 allowed slots.  
-> 
-> 
+> From [The Italian Job (#6 Ming)](#333106) onward, every Pink Slip car comes pre-tuned with more than 7 upgrade parts, which automatically disqualifies them from the "no more than seven upgrades" achievements. Starting at this point, players must rely on previously obtained cars (Golf, Supra, RX-8, Evo VIII, Mustang GT, CLK500, etc.) or purchase a fresh car from the Car Lot and manually tune it — ensuring the total number of performance upgrades never exceeds 7.
+
+> [!CAUTION]
+> Installing Junkman Parts is allowed. However, installing a single Junkman Part may maxout or exceed the entire 7/7 requirements.
+
+> [!NOTE]
+> There are **8 upgrade** types (Engine, Transmission, Suspension, Turbo, Tires, Nitrous, Brakes, and Junkman Parts). Each type can be upgraded up to 4 levels (Stock -> Street -> Pro -> Super Pro -> Ultimate). For the purposes of these achievements, the total across all types must remain ≤ 7. Example: maxing Engine (4/4) and Transmission (3/4) already consumes all 7 allowed slots.
 
 ### Performance Upgrades Achievement List
 
