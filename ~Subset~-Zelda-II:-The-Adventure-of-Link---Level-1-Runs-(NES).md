@@ -113,6 +113,8 @@ This technique is used by Xarnax to skip forced encounters in death valley, and 
 + Tap the D-Pad towards that side one frame at a time
 + Once the fairy disappears, press the D-Pad the other direction
 
+<h3 id=LF />
+
 **Link Feet**
 <br>
 [Left Side Video Guide](https://www.youtube.com/watch?v=Wy3hFNMqM90)
@@ -230,9 +232,60 @@ As soon as Link releases the gem at the statue, immediately pause and quit out. 
 
 25. Go to Parapa Palace and use Fairy to bypass the doors leading to Horsehead. Defeat him and quit out upon Link releasing the gem. You should have zero keys left.
 
-26. With a saved game, get all the 1-Ups in the game at this point and head toward the Great Palace. On the trap rooms in the lava flows, there are 2 techniques:  1.  You can try the [fairy feet](#FF) glitch which involves transforming into a fairy and very precisely nudging yourself off screen to the right just until the fairy is no longer visible, but not enough that you exit. Once there, press left, and the game will think you are exiting the area to the left and allow you to bypass it. This takes some practice and costs magic each attempt. Another option is fighting blob enemies on the trap tiles. These fights are still deadly, but survivable with a little luck, cast Fairy immediately and go for an exit. You have to do this at least three times and will almost assuredly die several times. This is why collecting the 1-Ups is useful at this point. If you run out of lives, do not Continue, reset the game and reload so you can recollect the 1-Ups.
+26. With a saved game, get all the 1-Ups in the game at this point and head toward the Great Palace. On the trap rooms in the lava flows, there are 2 techniques:  1.  You can try to skip the encounter with the [fairy feet](#FF) glitch (explained above) This takes some practice and costs magic each attempt, or skip with the [link feet](#LF) glitch (also explained above) which is free but significantly more difficult. Another option is fighting blob enemies on the trap tiles. These fights are still deadly, but survivable with a little luck, cast Fairy immediately, go straight to the top of the screen, and go for an exit. You have to do this at least three times and will almost assuredly die several times. This is why collecting the 1-Ups is useful at this point. If you run out of lives, do not Continue, reset the game and reload so you can recollect the 1-Ups.
 
-27. Once you reach the Great Palace, you will restart here any time you continue. You will have to take a non-standard route and take advantage of a difficult damage boost opportunity. This will be extremely challenging and require two full trips since you will have to quit out after defeating Thunderbird due to the Exp gain. Follow the demo video for routing, being especially careful around fire birds and bird knights. The damage boost is quite difficult to do without some practice. I highly recommend creating a save state and practicing it in softcore mode. Notice where Link is standing and how high he jumps when the enemy spawns that will be used to damage boost. The running and timing of the jump is important as is the turn back to the left near the top of the jump. Unfortunately, you only get one attempt per life and this is near the end of a very difficult palace. Practice it until you feel comfortable attempting it for real.
+27. Once you reach the Great Palace, you will restart here any time you continue, but not if you save--so be careful! You probably used all the extra 1-ups coming here, while getting through with no extras is possible, is requires that you be lucky with random encounters and skip all forced encounters with link feet. 
+
+You will have to take a non-standard route and take advantage of a difficult damage boost opportunity. This will be extremely challenging and require two full trips since you will have to quit out after defeating Thunderbird due to the Exp gain. Follow the demo video for routing, being especially careful around fire birds and bird knights. The damage boost is quite difficult to do without some practice. I highly recommend creating a save state and practicing it in softcore mode. Notice where Link is standing and how high he jumps when the enemy spawns that will be used to damage boost. The running and timing of the jump is important as is the turn back to the left near the top of the jump. Unfortunately, you only get one attempt per life and this is near the end of a very difficult palace. Practice it until you feel comfortable attempting it for real.
+
+Just in case the demo video is unavailable, here is the route in the Great Palace; keep in mind you have enough magic for 2 jump spells and 1 fairy spell:
+
++ Go down in the entrance
++ Go left and poke the firebird until it is off the side of the left screen (alternatively use your fairy here to fly over it)
++ Jump after the pillar in this room and go down
++ Go left
++ Go up the blocks without stopping, once both Ra's have spawned, turn around for them to spawn moving left. Jump after the pillar and get to the end of the room while the Ras are following you, duck to let them pass and go down the elevator
++ Cast jump, while dodging the fireballs break open the blocks to stand higher than the fireballs will shoot at you (you can wait for a fireball shot offscreen before you run forward to jump and break blocks) and go right through this room
++ Immediately go right, stopping for just long enough to let the first bubble bounce off the wall so you can pass. If you keep moving straight on through, the bubbles will not hit you
++ In this room a firebird will spawn on a level higher than you, the last 4 tiles on either side of it are fake floors, so if it steps on them it will fall through to the same level as you. Enter and exit the room as many times as you need to for it to stay on the top level, then break the blocks and fall in the hole
++ Go right through this room 
++ Walk right over the bridge, in the first alcove a Boss bot will spawn just after the second increase in height on the roof. Let it spawn and immediately take a step back, poke it with your sword as it jumps to you and run through it while it is flashing. Jumping helps build momentum slightly quicker to make it through in time
++ The next room is also a bridge, this time a red bird warrior will be waiting for you in about the same spot. Block its knives and run under it when it jumps to move onto the next room
++ Cast fairy if you have the magic for it to fly over the room, turning around after both Ras spawn to make them follow you through the room. If you cannot cast fairy, run over the collapsing bridge until both Ras spawn, turn around so they are following you and jump over the Bots, or wait for the Bots to jump into the lava while you are dodging the Ras, this room is difficult to get through without getting hit if you do not use fairy
++ Cast jump using the rest of your magic, break the blocks so that there are 5 blocks underneath you. Go to the right side of the block tower and drop so that now there are only 4 blocks underneath you, crouch at the end and use turbo and fast-forward to stab the blue bird warrior 48 times to kill it for 100 xp (we will remove this later). Alternatively you can run through the room and try to get into the second tower without getting hit, which is significantly more difficult. 
++ Hop onto the first collapsing platform in a way where it does not disappear, then jump onto the second and stab the lower block. If a bird warrior spawns, it will fall onto and get trapped by the lower platform so you can safely leave the room and try again. If magic spawns, grab it and cast fairy to get across the lava
++ Cast jump, and run to the far wall on the right side of the room, get a full height jump just as the Ras are about to get to the edge of the screen so that they despawn. Walk to the left to the 6th tile from the right. A Ra will spawn on the 5th tile from the right while you are walking left. Just as it is leaving the screen to the right, jump so that it spawns high. At the first bottom of it's wave-like movement, start running right. Jump between the third and second tiles to the right, just before you hit the wall, hold left on the D-Pad to run into the Ra, this will get you on top of the wall. Wait just a second so that the Ra is in front of you and leave the screen to the right.
+
+Jump here <br>
+<img width="879" height="670" alt="image" src="https://github.com/user-attachments/assets/cafb0ef6-4965-454f-84c1-7862244540b6" />
+
+Start running here <br>
+<img width="878" height="672" alt="image" src="https://github.com/user-attachments/assets/8535319d-9fdd-45d4-a9fe-c66fa7282c6b" />
+
+Jump again here <br>
+<img width="874" height="669" alt="image" src="https://github.com/user-attachments/assets/769cb8dc-6cbd-44cf-b5eb-3a425759b624" />
+
+Turn around here <br>
+<img width="879" height="669" alt="image" src="https://github.com/user-attachments/assets/a109eb15-2636-42c8-a2af-83858b2c9b2d" />
+
+You will get hit right about here <br>
+<img width="878" height="670" alt="image" src="https://github.com/user-attachments/assets/003f48c0-4cdb-48ae-b77d-93e4486e07bb" />
+
+Well done! <br>
+<img width="879" height="670" alt="image" src="https://github.com/user-attachments/assets/d75dda27-2870-48d0-a6f4-ba91a13daff2" />
+
++ Immediately turn around and leave to the left
++ If you got experience before, go left until a Ra spawns, then run to the right side of the screen, let the Ra hit you and you will lose 10xp and will be pushed off the screen before you die. Repeat until you have at most 50xp (from my testing this is easy to grab the key and pause if you have 50xp, I had 30xp--3 frames--remaining)
+
+Stand here to drain xp <br>
+<img width="872" height="610" alt="image" src="https://github.com/user-attachments/assets/119b71d7-9170-4311-80d4-949c7acf206e" />
+
+
++ Go left, and spawn both Ras, keep making sure they spawn going left to right, while you slowly crouch stab away 1-2 blocks at a time from the left, and drop down after you break the 5th block
++ Go right and pass the boss Bot just like you did on the bridge, or if you have magic, use fairy and drag it out then fly over it
++ Go right across the collapsible bridge and drop down
++ Go left and break the blocks, the second block on the second layer will have magic or a bird warrior, keep leaving and reentering the room until you get a magic drop so that you have full magic before fighting Thunderbird
+
 
 Defeating Thunderbird is very tedious and requires you to do it without being hit. When you enter Thunderbird's room, immediately run to the right side of the room--this is almost a safe spot. Wait for Thunderbird to reach his max height, then start running to the other side of the room. You can get 2-3 attacks while he is low. Once he reaches his peak height again at the other side of the room, turn around and repeat. His swoops will resemble a pendulum pattern, leaving him vulnerable in the center of the room. Thunderbird has 2 types of fireballs--ones that drop behind him and ones that drop in front. Normally the ones that drop in front will move as quickly as Thunderbird and will not be a threat in the center as long as you move away and attack at the same distance, but they will be a threat when you are turning around. Make sure none are coming at you while you stand in the corner and wait for a moment to turn around. Finally, if you get out of cycle, wait in the right corner of the room again just like the beginning to reset. One hit from him will kill Link, so this will require perfection for 96 total hits.
 
