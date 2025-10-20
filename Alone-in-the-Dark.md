@@ -378,6 +378,78 @@ Point of no return - Cross the bridge underground.
 
 ***
 
+### [En Garde!](https://retroachievements.org/achievement/159467)
+
+![Badge](https://media.retroachievements.org/Badge/165546.png) 
+*Defeat the Pirate without taking damage*
+
+This may take some practice but the idea is save before entering the room. Once you open the door equip the sword and charge at the Pirate. Keep hitting him and moving one step closer to put him in a corner. Eventually he will be backed into a corner and you can keep hitting him over & over. Just don't get too close because some of the hit detection in this game can be rough. 
+
+***
+
+### [Those From Without ](https://retroachievements.org/achievement/159454)
+
+![Badge](https://media.retroachievements.org/Badge/179290.png) 
+*Read "Demonia Particularis"*
+
+This book can be found on the ground after defeating the pirate.
+
+<img width="720" height="480" alt="Alone in the Dark (USA)-Demonia Particularis" src="https://github.com/user-attachments/assets/6a0f3c64-55bf-48d6-a871-bee17bf6fcc7" />
+
+Point of no return - Cross the bridge underground.
+
+***
+
+### [By All the Devils ](https://retroachievements.org/achievement/159451)
+
+![Badge](https://media.retroachievements.org/Badge/179292.png) 
+*Read "The Trial of Captain Pregzt"*
+
+This is located within the Cellar and is part of the "Cellar Assault" achievement.
+
+<img width="720" height="480" alt="Alone in the Dark (USA)-Captain Pregzt (Cellar Assault 2)" src="https://github.com/user-attachments/assets/4d60ef36-9612-4fad-9107-6e3f8631897f" />
+
+Point of no return - Cross the bridge underground.
+
+***
+
+### [Symphony of the Night ](https://retroachievements.org/achievement/159444)
+
+![Badge](https://media.retroachievements.org/Badge/165560.png) 
+*Find and play 3 Records on the Gramophone*
+
+To get this cheevo you have to play the wrong vinyls first before playing the correct one. For reference again here is the location of the 3 vinyl's:
+
+Vinyl 1:
+<img width="720" height="480" alt="Alone in the Dark (USA)-Memories Book   Vinyl 1 location" src="https://github.com/user-attachments/assets/915ba339-7239-4b49-8610-bfbcf6af33fb" />
+
+Vinyl 2:
+<img width="720" height="480" alt="Alone in the Dark (USA)-The Tale of Captain Norton   Vinyl 2" src="https://github.com/user-attachments/assets/54108fe2-ffeb-4914-94a5-29f46a3fa8ec" />
+
+Vinyl 3:
+<img width="720" height="480" alt="Alone in the Dark (USA)-Vinyl 3 location" src="https://github.com/user-attachments/assets/1c9bb80e-8fb3-4fd5-af37-046b7ac82d03" />
+
+
+After having all 3 vinyls make sure to play this one vinyl LAST:
+
+<img width="720" height="480" alt="Alone in the Dark (USA)-Correct Record to play (Use image for Symphony of the Night Cheevo)" src="https://github.com/user-attachments/assets/cc03fa45-ffc9-493b-ac0c-6fa0d4362ef7" />
+
+Point of no return - Play the correct Vinyl before playing the wrong ones first.
+
+***
+
+### [Marksman ](https://retroachievements.org/achievement/159439)
+
+![Badge](https://media.retroachievements.org/Badge/165555.png) 
+*Find and load rifle ammunition*
+
+There is only one spot for rifle ammunition and it's also part of the "Twilight Zone" achievement. To trigger this achievement just "use" the rifle ammunition into the gun.
+
+<img width="720" height="480" alt="Alone in the Dark (USA)-Twilight Zone 1 (Shotgun shells 1)" src="https://github.com/user-attachments/assets/cd69d693-7c95-40be-9e74-baad92170a98" />
+
+Point of no return - Cross the bridge underground.
+
+***
 # 5) Credits
 
 * Achievement Guide by [8bitmazter](https://retroachievements.org/user/8bitmazter)
