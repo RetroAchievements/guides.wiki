@@ -19,7 +19,7 @@
 
 This set was created by [mopain85](https://retroachievements.org/user/mopain85) along with some code contribution by [Hotscrock](https://retroachievements.org/user/Hotscrock) & on a personal note I think they did a great job with this set. It covers pretty much everything I believe this game has to offer and the difficulty isn't too bad at all. 
 
-This guide is primarily for Missables & I will try to leave out any spoilers to it. So the player can still enjoy the story & experience while not being concerned of missing anything on the first playthrough. 
+This guide is primarily for Missables & I will try to leave out any spoilers to it. So the player can still enjoy the story & experience while not being concerned of missing anything on the first playthrough. There are few achievements I've left out due to them being rather simple & straight forward. I.E. Kill the Spider Beast & Kill both bird creatures.
 
 # 3) Gameplay
 
@@ -27,12 +27,16 @@ This game has what many have considered as "tank controls". Albeit it's a bit di
 
 # 4) Missable Achievements
 
+**Important Note By the Author Before Reading**:
+
+This guide is not entirely set up for linear gameplay. I did the best I could but some areas you can get to before others so some achievements may pop before others. Also some achievements are meant for set up for future achievements like the Marksman or Gunslinger achievements. Also many "Point of No Returns" are set up with "crossing the bridge". This is not entirely true since there is technically still a chance you can go back and read some books before leaving the house. However, it can possibly cause some issues for the [Master Librarian](https://retroachievements.org/achievement/159462) achievement since you have to read the Pirate Note last. So to keep from a replay I've put that measure in to help anyone following this guide.
+
 ### [Alone in the Loft ](https://retroachievements.org/achievement/159472)
 
 ![Badge](https://media.retroachievements.org/Badge/165532.png) 
 *At the beginning of the game, do not let the two monsters invade the loft.*
 
-There are two monsters that spawn in the Attic with you at the beginning of the game.As soon as you get control run behind you and push the dresser up to block the window. Note: You have to select the "Push" option in the menu to push an object.
+There are two monsters that spawn in the Attic with you at the beginning of the game. As soon as you get control run behind you and push the dresser up to block the window. Note: You have to select the "Push" option in the menu to push an object.
 
 <img width="720" height="480" alt="PushBox" src="https://github.com/user-attachments/assets/8dfdda4c-2a4a-4483-86b1-db5f35d4a02c" />
 
@@ -450,6 +454,51 @@ There is only one spot for rifle ammunition and it's also part of the "Twilight 
 Point of no return - Cross the bridge underground.
 
 ***
+
+### [Cellar Assault ](https://retroachievements.org/achievement/159473)
+
+![Badge](https://media.retroachievements.org/Badge/165542.png) 
+*In the cellar, collect 3 items and leave without getting hurt*
+
+Once you get the key to the cellar and open it, make sure you have enough inventory for 3 items. Go down to the cellar and grab all 3 items. Here is the location of all 3:
+
+Bullets (Behind the steps):
+<img width="720" height="480" alt="Alone in the Dark (USA)-Bullet Location 1 (Cellar Assault 1)" src="https://github.com/user-attachments/assets/295d8945-c58b-47da-819c-90c4adff9a06" />
+
+Captain Pregzt Book:
+<img width="720" height="480" alt="Alone in the Dark (USA)-Captain Pregzt (Cellar Assault 2)" src="https://github.com/user-attachments/assets/59c6ed8f-b56d-4ad8-8f8f-21a7255ea85b" />
+
+The last item is a block for the barrels, once you pull the block the barrels will roll & can kill you. So be sure to be facing them in a way they won't roll on you:
+<img width="720" height="480" alt="Alone in the Dark (USA)-Captain Pregzt (Cellar Assault 3)" src="https://github.com/user-attachments/assets/d2560eba-7f93-4571-8b1e-08eb069f1f5a" />
+
+Point of no return - Leave the cellar without grabbing all 3 items
+
+***
+
+### [Come to Me](https://retroachievements.org/achievement/159458)
+
+![Badge](https://media.retroachievements.org/Badge/179293.png) 
+*Read "A Pirate's Log Book"*
+
+This book is inside the cave inside the treasure chest:
+
+<img width="720" height="480" alt="Alone in the Dark (USA)-Pirates Log Book" src="https://github.com/user-attachments/assets/1c6d6555-c236-4a34-9398-bb9007bb2667" />
+
+Point of no return - Leave the house without reading it.
+
+***
+
+### [Master Librarian](https://retroachievements.org/achievement/159462)
+
+![Badge](https://media.retroachievements.org/Badge/165580.png) 
+*Find and read all 18 Texts (pirate note last)*
+
+This achievement will trigger after reading the Pirate Note for the FIRST time.  (Rereading it after the others does not count). By following the following the guide that should cover all the books & locations. 
+
+Point of no return - Leave the house without reading all the books or read the Pirate Note before finish reading all the other books.
+
+***
+
 # 5) Credits
 
 * Achievement Guide by [8bitmazter](https://retroachievements.org/user/8bitmazter)
