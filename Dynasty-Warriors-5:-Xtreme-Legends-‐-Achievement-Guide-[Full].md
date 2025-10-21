@@ -954,6 +954,9 @@ Afterwards, take out any officers that approach them and capture the bases guard
 * **Stage:** The Yellow Turban Rebellion (Yellow Turbans)
 * **Conditions:** Without letting any allied officer or sub-officer be defeated, successfully help Zhang Liang, Zhang Bao, and Zhang Mancheng execute their ploys.<br>
 
+<img width="200" height="119" alt="trethr" src="https://github.com/user-attachments/assets/0944d4a7-8214-474a-88ad-a6964f29bdd3" />
+<br>
+
 **Notes:** This is a complete troll of a weapon and will probably be the one that will give you the most trouble. Not only does Zhang Jiao have a terrible moveset, the Yellow Turban version of YTR is a 5-star difficulty stage and all of your units are weak and spread out at the beginning. Doing this requires a lot of speed and even a fair bit of luck.
 
 To start with, Zhang Jiao’s moveset. Pretty much his only viable attacking method is C3, and letting it finish as early as possible to get a stun AoE out. Augment it with either Fire or Ice Orb and never stop using it.
