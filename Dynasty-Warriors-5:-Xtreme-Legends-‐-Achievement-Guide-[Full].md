@@ -1,8 +1,8 @@
 <img width="96" height="96" alt="088665" src="https://github.com/user-attachments/assets/29359b53-ee55-4776-a35c-d080bf98e9b4" />
 
-# Dynasty Warriors 5 Xtreme Legends<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub>
+# Dynasty Warriors 5: Xtreme Legends<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub>
 
-**Welcome to DYNASTY WARRIORS 5!** 
+<br>**Welcome to DYNASTY WARRIORS 5!** 
 
 If you’re reading this guide, it means you’re probably mad enough to take on the challenge of mastering this set. This is a _very_ grindy and difficult game and the mastery will easily take you hundreds of hours, as you can probably tell by the fact that *less than 0.1%* of players have actually achieved it. Not to worry though, as this guide aims to put all of the achievement info in one easily accessible place, as well as providing advice.
 
