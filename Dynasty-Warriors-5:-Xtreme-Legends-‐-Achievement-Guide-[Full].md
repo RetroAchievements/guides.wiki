@@ -1,4 +1,5 @@
-<img width="96" height="96" alt="088665" src="https://github.com/user-attachments/assets/29359b53-ee55-4776-a35c-d080bf98e9b4" />
+<img width="850" height="274" alt="dw5banner" src="https://github.com/user-attachments/assets/966b26d5-50cb-48dd-b263-276f7d4cc122" />
+
 
 # Dynasty Warriors 5: Xtreme Legends<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub><br> <sub>Set by suspect15</sub><br>
 
@@ -141,7 +142,6 @@ _**Red Hare Harness**_
 —
 
 <img width="64" height="64" alt="Elephant Harness" src="https://github.com/user-attachments/assets/40686644-a98e-4165-96d6-ae348a0e30ac" /><br>
-
 ***Elephant Harness***
 * **Effect:** Start the stage mounted on a Nanman elephant; it’s an elephant
 * **Stage:** Battle of Nan Zhong (Nanman Forces)
