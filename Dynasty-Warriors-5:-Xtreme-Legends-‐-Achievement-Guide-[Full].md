@@ -263,7 +263,7 @@ Like the Shadow Orb, doing things this way will make the rest of the stage signi
 
 **Notes:** You have a time limit of around 10 minutes before Cao Cao arrives. Xiahou Yuan is *very* tanky and can enter Musou Rage, so be careful.<br>
 
-****Legend Mode:** In Ou Xing’s Rebellion, defeat all the enemy units apart from Ou Xing within the first 5 minutes of the stage.**
+***Legend Mode:** In Ou Xing’s Rebellion, defeat all the enemy units apart from Ou Xing within the first 5 minutes of the stage.*
 
 —
 
