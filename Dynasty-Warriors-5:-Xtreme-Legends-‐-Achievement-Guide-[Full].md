@@ -3,7 +3,17 @@
 
 # Dynasty Warriors 5: Xtreme Legends<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub><br> <sub>Set by suspect15</sub><br>
 
-<br>**Welcome to DYNASTY WARRIORS 5!** 
+|   |   |
+|:--|:--|
+|Set Difficulty|2 for Beaten, **10 for Mastery**|
+|Approximate time to master|300+ hours. 200+ if you're skilled.|
+|Minimum numbers of playthroughs needed|One. See 'Preparation' for data transfer.|
+|Number of missable achievements|None|
+|Does difficulty affect achievements?|Yes|
+|Hardest achievement of the set|All Chaos Difficulty achievements.|
+
+***
+**Welcome to DYNASTY WARRIORS 5!** 
 
 If you’re reading this guide, it means you’re probably mad enough to take on the challenge of mastering this set. This is a _very_ grindy and difficult game and the mastery will easily take you hundreds of hours, as you can probably tell by the fact that *less than 0.1%* of players have actually achieved it. Not to worry though, as this guide aims to put all of the achievement info in one easily accessible place, as well as providing advice.
 
