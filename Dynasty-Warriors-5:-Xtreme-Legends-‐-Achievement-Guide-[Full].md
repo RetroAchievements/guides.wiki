@@ -1,7 +1,7 @@
 <img width="850" height="274" alt="dw5banner" src="https://github.com/user-attachments/assets/966b26d5-50cb-48dd-b263-276f7d4cc122" />
 
 
-# Dynasty Warriors 5: Xtreme Legends<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub><br> <sub>Set by suspect15</sub><br>
+# [Dynasty Warriors 5: Xtreme Legends](https://retroachievements.org/game/20787)<br> <sub>(PlayStation 2)</sub><br> <sub>RetroAchievements Guide by AnarchisedLUTE</sub><br> <sub>Set by suspect15</sub><br>
 
 |   |   |
 |:--|:--|
