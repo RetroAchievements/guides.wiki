@@ -5,7 +5,7 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|2 for Beaten, **10 for Mastery**|
+|Set Difficulty|2 for Beaten, **9 for Mastery**|
 |Approximate time to master|300+ hours. 200+ if you're skilled.|
 |Minimum numbers of playthroughs needed|One. See 'Game Setup' for more info.|
 |Number of missable achievements|None|
