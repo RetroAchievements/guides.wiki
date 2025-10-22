@@ -7,15 +7,15 @@
 |:--|:--|
 |Set Difficulty|2 for Beaten, **10 for Mastery**|
 |Approximate time to master|300+ hours. 200+ if you're skilled.|
-|Minimum numbers of playthroughs needed|One. See 'Preparation' for data transfer.|
+|Minimum numbers of playthroughs needed|One. See 'Game Setup' for more info.|
 |Number of missable achievements|None|
 |Does difficulty affect achievements?|Yes|
-|Hardest achievement of the set|All Chaos Difficulty achievements.|
+|Hardest achievement of the set|Chaos Musou/Legend Modes.|
 
 ***
 **Welcome to DYNASTY WARRIORS 5!** 
 
-If you’re reading this guide, it means you’re probably mad enough to take on the challenge of mastering this set. This is a _very_ grindy and difficult game and the mastery will easily take you hundreds of hours, as you can probably tell by the fact that *less than 0.1%* of players have actually achieved it. Not to worry though, as this guide aims to put all of the achievement info in one easily accessible place, as well as providing advice.
+If you’re reading this guide, it means you’re probably mad enough to take on the challenge of mastering this set. Like every other game in the **_Musou_** genre, this is a _very_ grindy and difficult game and the mastery will easily take you hundreds of hours, as you can probably tell by the fact that *less than 0.1%* of players have actually achieved it. Not to worry though, as this guide aims to put all of the achievement info in one easily accessible place, as well as providing advice.
 
 ***
 
@@ -811,7 +811,7 @@ In order to make all of them appear, you have to let the bridge get destroyed, a
 —
 
 <img width="64" height="64" alt="Sun Quan" src="https://github.com/user-attachments/assets/6e0a213a-6a4e-494b-ab11-1c7d2db06847" /><br>
-**Sun Quan - Master Wolf**
+***Sun Quan - Master Wolf***
 * **Stats:** Medium, Power+34, Charge+17, Fill+15, Bow+15, Atk+16, Musou+18
 * **Stage:** Battle of Chi Bi (Allied Forces)
 * **Conditions:** Successfully execute every part of the fire attack (chaining the ships together, summoning the winds, sending out the fire ship).<br>
@@ -969,7 +969,7 @@ Afterwards, take out any officers that approach them and capture the bases guard
 
 **Notes:** This is a complete troll of a weapon and will probably be the one that will give you the most trouble. Not only does Zhang Jiao have a terrible moveset, the Yellow Turban version of YTR is a 5-star difficulty stage and all of your units are weak and spread out at the beginning. Doing this requires a lot of speed and even a fair bit of luck.
 
-To start with, Zhang Jiao’s moveset. Pretty much his only viable attacking method is C3, and letting it finish as early as possible to get a stun AoE out. Augment it with either Fire or Ice Orb and never stop using it.
+To start with, Zhang Jiao’s moveset. Pretty much his only viable attacking method is C3, and letting it finish as early as possible to get a stun AoE out. Augment it with either Fire or Ice Orb and **never stop using it**.
 
 Immediately start heading west to take out Gongzun Yue. Then immediately go to the altar in the center of the stage and stay within its perimeters. Make sure you keep away from the edges because it’s easy for enemies to knock you off the altar and delay the prayer. You may also want to make sure Yan Zheng and Gao Sheng are loaded in by keeping a close distance to them so that they don’t inexplicably die to the morale system. Do the same thing for Zhang Liang in the east.
 
@@ -1083,7 +1083,7 @@ There’s way too much about this mode to explain in an achievement guide, so I 
 ***Conqueror***
 * Complete Mission 50 in Xtreme Mode.<br>
 
-**Notes:** There are achievements for completing 10, 20, 30, and 40 as well, this is just the highest number that the set goes with.
+**Notes:** There are achievements for completing 20, 30, and 40 as well. This is just the highest number that the set goes with.
 
 As mentioned above, Xtreme Mode is an arcade-like endurance test. After each mission the enemies’ stats will slowly increase until they cap at Mission 50, after which they’re equivalent to enemies on 5-star difficulty stages on Chaos. 
 
