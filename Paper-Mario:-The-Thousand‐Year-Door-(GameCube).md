@@ -90,7 +90,7 @@ I've written this guide to be thorough (maybe a little *too* thorough in some pa
 ## Useful Resources
 
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
-* [This checklist](https://docs.google.com/spreadsheets/d/1_5Ll4TNy8cRysFINZpK6aMZFW4gFe-Nwsu-0yNGExUA/edit?usp=sharing) by Rytsuko is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
+* [This checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?usp=sharing) by Rytsuko is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -1546,7 +1546,7 @@ To earn this, you'll need to obtain at least 1 copy of every badge in the game. 
 _Cook every recipe in the game._
 </pre></big>
 
-This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?gid=436387290#gid=436387290) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
+This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?usp=sharing) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
 
 User blueYOSHMIN has created [an excellent guide](https://gist.githubusercontent.com/blueYOSHI9000/5a54b45c4c9271a9a1b7732001d20fb2/raw/321346e173b58eb905dc8e2cf534ee63c1e6e97d/PMTTYD_Cooking_Guide.txt) for cooking all the recipes in the most efficient manner possible. I've also reproduced in in Markdown below, if you'd prefer.
 
