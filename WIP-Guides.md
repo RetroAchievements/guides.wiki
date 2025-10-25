@@ -15,7 +15,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Game Boy Advance
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Mahjong Keiji|[WIP]((WIP)-Mahjong-Keiji)|[9949](https://retroachievements.org/game/9949)|
 |Mother 3|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Mother-3)|[677](https://retroachievements.org/game/677)
 |Open Season|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
 |\~Hack~ Pokémon Sword and Shield Ultimate Plus|[WIP](~Hack~-Pokemon-Sword-and-Shield-Ultimate-Plus)|[18985](https://retroachievements.org/game/18985)
