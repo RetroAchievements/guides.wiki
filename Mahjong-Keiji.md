@@ -100,8 +100,6 @@ Before starting a game of mahjong, the screen will display a two column list of 
 
 [9]: Rare yaku, consists of the hand 22334455667788 in one suit. Yakuman.
 
-[10]:
-
 
 
 # 4: Playing Mahjong
