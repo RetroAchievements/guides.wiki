@@ -74,6 +74,8 @@ Get the Dessert Fork from Olivia (the crying girl) and the Paring Knife in the C
 
 _New Game Plus only!_ In the Sector 10 Crew Cabin, use the Four-Leaf Clover Key you earn from starting the new run to gain access to the dressing room. Just interact with the chair in the dressing room for Brown to change. Note that [Dezke](https://retroachievements.org/user/Dezke) mentions, “Warning: If you go to the Four Leaf Clover Room before you untie Brown, the chair will not appear in the room and you are unable to unlock this achievement.” Since this chapter is the first opportunity you can visit the dressing room, be sure to rescue Brown first before coming here. I won’t dive into the costumes and weapons available here until the next chapter, so read further if needed.
 
+***
+
 _**CHAPTER 3: Sir Peter**_
 
 This chapter is where the search quest starts to get even more involved going forward, which means managing your inventory will be crucial.
@@ -121,6 +123,8 @@ _New Game Plus only!_ Make sure to have lots of room in your inventory before go
 During this chapter, you want the Tennis Instructor costume and Master Racket equipped before killing a bunch of Imps. The enemies won’t spawn until you start searching the airship for Sir Peter. I preferred exiting and re-entering the hallway next to the Smoking Room to consistently spawn four Imps at a time. The Master Racket is a pretty good weapon since it suits Jennifer’s flailing combat style. Once you’re done with this task, I recommend you immediately change into the Nurse outfit because you will lose access to the dressing room in the next chapter, meaning you can’t change costumes. In fact, any time you’re done with a costume, always change into the next one whenever you can due to this annoying caveat. Another good idea is to hunt for junk with Brown and make exchanges at the gift box for some healing items, because the next weapon isn’t going to be as good as the racket.
 
 The cutoff point for this chapter is interacting with the gift box door after giving the Warm Bag to Amanda.
+
+***
 
 _**CHAPTER 4: The Goat Sisters**_
 
@@ -174,6 +178,8 @@ During this chapter, you want to find the following items:
 
 _New Game Plus only!_ Hopefully you followed my advice to switch to the Nurse outfit in Sir Peter. Equip the Master Syringe and go to town with some Imps. Sadly, the syringe is a much crappier weapon compared to the racket, so you’re likely going to take more damage while going for this. Hope you got some healing items in Sir Peter, because you’ll need them here. The best spot I found to farm my kills was in the Kitchen, since it’s very close to the save point and rubbish bin in the Sewage Treatment Room. The cutoff point is finding the torn letter inside the grandfather clock after defeating Mary and Sally.
 
+***
+
 _**CHAPTER 5: The Bird of Happiness**_
 
 There’s only one missable thing to worry about here in a New Game run, which is the Viscount knife from an Imp in the 1st Passenger Corridor. Other than this, you may complete this chapter normally. If you're doing the costume-related kills in New Game Plus, this chapter is essential for allowing you to change costumes, since this is the only one of the three selectable ones where you have access to the dressing room.
@@ -185,6 +191,8 @@ There’s only one missable thing to worry about here in a New Game run, which i
 _New Game Plus recommended!_ In this section of the airship, there are some seriously strong bird-themed enemies that will harass you, and are next to impossible to kill without a good weapon. In New Game, you just want to ignore them and move on. The achievement is actually looking to see if you kill the enemies regardless of what weapon you use, but it is impractical to use anything other than the Knight Rapier due to the enemies being damage sponges that hit you frequently. Since you can only get the Knight Rapier in New Game Plus, save this achievement for then.
 
 If you’re in New Game Plus, you will want to swap to the Octopus costume and Master Tuna at this time.
+
+***
 
 _**CHAPTER 6: The Mermaid Princess**_
 
@@ -211,9 +219,13 @@ Unlike in the Hoffman fight, Brown is of no help here due to the mermaid boss be
 
 _New Game Plus only!_ Other than this costume being utterly ridiculous and out-of-place for such a serious story, it’s the standard 100 kills as you’ve been doing. This has to be done before fighting the mermaid boss. This is mutually exclusive from **It’s Payback Time, Little Piggie** as you’re forced to either change into the Octopus costume or the Rag Doll costume during The Bird of Happiness. If you get this achievement, you need to save the other for a subsequent New Game Plus run.
 
+***
+
 _**CHAPTER 7: The Gingerbread House**_
 
 This is an unusual chapter where Jennifer is in a run-down house with the Mysterious Man you’ve seen previously. The only thing to worry about here is finding the Shovel in the Garden for the **To Plant or to Bury?** achievement. Otherwise, proceed with the story as normal.
+
+***
 
 _**CHAPTER 8: Rag Princess Sews**_
 
@@ -249,6 +261,8 @@ Exchange the four perfumes for the Secret Room Key, then access that room and ge
 
 _New Game Plus only!_ This is mutually exclusive with **Under the Sea, a Pleasure to Kill** for reasons explained above. Wear the Rag Doll costume and equip the Master Sword, then go around and kill 100 enemies.
 
+***
+
 _**CHAPTER 9: The Funeral**_
 
 This chapter is split into a daytime segment and a nighttime segment. Daytime is when you want to do all of your searching for the remaining rare items with Brown, as once nighttime happens, you will be swarmed with Imps everywhere. This is where you will finish finding the last of the 14 films, and also start a new search for 7 records that are separate from the zodiac-themed records.
@@ -271,6 +285,8 @@ Find the Lumberjack Axe in the orphanage’s Cell of Remorse, where a certain ot
 
 _New Game Plus only!_ If you’ve done your preparations as I explained before, you should be in the Gothic Lolita costume wielding the Master Umbrella during the nighttime phase. Just like with the 50 Lumberjack Axe kills, defeat 100 enemies for this.
 
+***
+
 _**Chapter 10: Stray Dog and the Lying Princess**_
 
 This is a really short chapter, only involving a boss fight plus plenty of plot threads finally coming together.
@@ -289,6 +305,8 @@ How you’re supposed to progress the plot in the second Stray Dog encounter isn
 
 Here, you want to get the bad ending by defeating Stray Dog in combat. Simply attack him several times with the Lumberjack Axe until he dies.
 
+***
+
 _**CHAPTER 11: Once Upon a Time**_
 
 You are inexplicably playing as Young Jennifer now, and all of the usual gameplay mechanics have been stripped from you. There is no more threat to your life, so explore the orphanage before leaving for the Rickety Shed and finding Puppy Brown there to initiate the credits.
@@ -305,6 +323,8 @@ This is an easter egg hidden in the Cell of Remorse, but the way to get it is tr
 
 One last headache to deal with before moving on to New Game Plus. There is a total of 62 memories scattered throughout the orphanage that you need to find as Young Jennifer. I have compiled [a comprehensive checklist]( https://docs.google.com/document/d/1EQ4C6vDMdcntRQcs_KlAdp1qIu9buGI7) of where all the memories are found, including ones not counted toward the total. You will need 59 memories discovered before leaving the orphanage proper. The last 3 are outside, one of which is speaking to Wendy in the yard.
 
+***
+
 # STORY EXPLANATION
 
 This is a little bonus I decided to throw in since I had some difficulty understanding what the actual storyline was supposed to be. If you didn’t figure it out by now, the whole game is a figment of Jennifer’s imagination, comprised of warped memories of events and characters from her life at the Red Rose Orphanage. You’re supposed to piece together the real story using clues that these warped memories give you. If you’re familiar with _Umineko no Naku Koro Ni_, the storytelling method is very similar – a multilayered series of illusions and fantastical elements designed to hide the real story from the reader. Luckily, _Rule of Rose_’s story is nowhere near as complicated as _Umineko_’s, so this is a way more straightforward explanation. Think of it as post-World War I England and its economic depression meeting with _Lord of the Flies_’ unspeakable cruelty between unsupervised children.
@@ -313,7 +333,7 @@ It all began when Jennifer’s parents died in an airship accident, but she surv
 
 In the orphanage, two of the girls were being harassed by the headmaster Mr. Hoffman. Judging by his state in the Sir Peter chapter, it’s assumed that Hoffman was bound and beaten to death by the children in retaliation for his perverse behavior. Jennifer misremembers him abandoning the orphanage since she wasn’t involved in the murder. The maid Martha had also been begging the police to investigate a strange man who had been coming to the orphanage recently, but her pleas were ignored. This strange man was Gregory, whom the children referred to as Stray Dog because he would “give candy, and gobble children who didn’t do their chores”. This was a lie perpetuated by Jennifer and Wendy to make the other children obey their orders.
 
-Jennifer soon neglected her club duties to care for a puppy she found in the rickety shed near the orphanage. She named this puppy Brown, and Wendy became increasingly jealous of Jennifer’s affection for the dog. Wendy tried to learn how to care for animals by adopting a rabbit named Sir Peter, but since she was inherently a sociopath who wanted Jennifer all to herself, she could not understand how to care for her pet and let it loose. The situation only got worse until Wendy ordered the other children to kill Brown and bring his corpse to her as the club’s offering for the month.
+Jennifer soon neglected her club duties to care for a puppy she found in the rickety shed near the orphanage. She named this puppy Brown, and Wendy became increasingly jealous of Jennifer’s affection for the dog. Wendy tried to learn how to care for animals by adopting a rabbit named Sir Peter, but since she was inherently a sociopath who wanted Jennifer all to herself, she could not understand how to care for her pet and let it loose (or more likely killed it). The situation only got worse until Wendy ordered the other children to kill Brown and bring his corpse to her as the club’s offering for the month.
 
 Wendy thought Brown’s death would bring Jennifer back to her, but it did the opposite. Jennifer lashed out at the others, threw her rose brooch at Wendy in anger, and left the orphanage. She donned her ‘Joshua’ persona and convinced Gregory to become Stray Dog (as in “lose all rational thought and become a wild animal”) and massacre the other children out of revenge for Brown’s death. The game makes you believe that Wendy manipulated Gregory, but it had actually been Jennifer. Basically, replace Wendy with Jennifer, and you get the real events of that night.
 
