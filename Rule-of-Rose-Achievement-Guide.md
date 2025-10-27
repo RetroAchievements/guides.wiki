@@ -283,7 +283,7 @@ Find the Lumberjack Axe in the orphanage’s Cell of Remorse, where a certain ot
 
 **Kill 100 enemies wearing the Gothic Lolita costume and using Master Umbrella in The Funeral**
 
-_New Game Plus only!_ If you’ve done your preparations as I explained before, you should be in the Gothic Lolita costume wielding the Master Umbrella during the nighttime phase. Just like with the 50 Lumberjack Axe kills, defeat 100 enemies for this.
+_New Game Plus only!_ If you’ve done your preparations as I explained before, you should be in the Gothic Lolita costume wielding the Master Umbrella during the nighttime phase. You will still appear to be in Jennifer's 'scribbled dress' outfit seen during the chapter's daytime phase, but the Gothic Lolita costume is indeed being worn in the background. Just like with the 50 Lumberjack Axe kills, defeat 100 enemies for this. The Master Umbrella is a really good weapon that can one-shot the basic Imps, so you should get this in no time.
 
 ***
 
