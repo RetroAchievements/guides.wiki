@@ -33,25 +33,31 @@ The subset requires a lot of patience and quick thinking under pressure, as it's
 </p>
 
 # 4. Table of Contents
-### [Rules of the Road](#📓rules-of-the-road📓)
-- [Cars](#🏎️-cars)
-- [Driving Style](#👤-driving-style)
-- [Hot Pursuit Mode Game Mechanics](#🧰hot-pursuit-mode-game-mechanics)
-  - [Busted Countdown](#👮⏳busted-countdown)
-  - [Slowdown](#🐌slowdown) 
-  - [Spike Strips](#💀spike-strips)
-  - [Cop Car Disabling](#💥🚓💥cop-car-disabling)
-- [Police Units](#🚨-police-units)
-   - [Police Cruisers](#🚔police-cruisers)
-   - [Roadblocks](#🚓🚧🚓roadblocks)
-   - [Helicopter](#🚨🚁🚨helicopter)
-   
-### [Special Techniques](#📔special-techniques📔)
-- [Using Zone Zoom to your advantage](#🔭using-zone-zoom-to-your-advantage)
-- [Being a "Law Abiding Citizen"](#📰being-a-law-abiding-citizen)
-- [Controlling the Spawn Points](#📆controlling-the-spawn-points)
-- [Taking Out the Competition](#💣taking-out-the-competition)
-### [Endurance Master](#🔨endurance-master🔨)
+
+- [1. Synopsis](#1-synopsis)
+- [2. Credits](#2-credits)
+- [3. Introduction](#3-introduction)
+- [4. Table of Contents](#4-table-of-contents)
+- [5. 📓Rules of the Road📓](#5-rules-of-the-road)
+  - [🏎️ Cars](#️-cars)
+    - [Recommended Cars](#recommended-cars)
+  - [👤 Driving Style](#-driving-style)
+  - [🧰Hot Pursuit Mode Game Mechanics](#hot-pursuit-mode-game-mechanics)
+    - [👮⏳Busted Countdown](#busted-countdown)
+    - [🐌Slowdown](#slowdown)
+    - [💀Spike Strips](#spike-strips)
+    - [💥🚓💥Cop Car Disabling](#cop-car-disabling)
+  - [🚨 Police Units](#-police-units)
+    - [🚔Police Cruisers](#police-cruisers)
+    - [🚓🚧🚓Roadblocks](#roadblocks)
+    - [🚨🚁🚨Helicopter](#helicopter)
+- [6. 📔Special Techniques📔](#6-special-techniques)
+    - [🔭Using Zone Zoom to your advantage](#using-zone-zoom-to-your-advantage)
+    - [📰Being a "Law Abiding Citizen"](#being-a-law-abiding-citizen)
+    - [📆Controlling the Spawn Points](#controlling-the-spawn-points)
+    - [💣Taking Out the Competition](#taking-out-the-competition)
+- [7. 🔨Endurance Master🔨](#7-endurance-master)
+
 
 # 5. 📓Rules of the Road📓
 This section covers cars and their usage in both game modes, as well as defensive driving skills to help you deal with the cops, and power through Hot Pursuit mode. 
@@ -319,7 +325,7 @@ Make sure to enable Zone Cams in the options menu, and check how to activate the
 ### 📰Being a "Law Abiding Citizen"
 <p align="center">
 <img src="https://i.imgur.com/9y6RdpY.png" width="45%" hspace="5"/>
-<img src="https://i.imgur.com/ElpnyJX.png" width="45%" hspace="5"/>
+<img src="https://imgur.com/FIrov4f.png" width="45%" hspace="5"/>
 </p>
 
 If you find yourself struggling on any of the Hot Pursuit challenges, you can pass parked cops while traveling below 128 kmh (80 mph) for most of the race to avoid any chases entirely. 
