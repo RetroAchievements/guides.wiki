@@ -10,6 +10,14 @@ During my research for this guide, I came to realize that, unless you manage you
 
 There aren’t too many mechanics involved to worry about, although some are implemented well, while others visibly suffer. The game takes places through a series of chapters, seen as months in the save screen. You have your standard movement and inspection of items, as well as a menu you can access with the Start button. In this menu, you’ll see a scribbled drawing of a girl in a dress with a red line next to it. That is Jennifer’s health. It’ll go down when she takes damage in combat, and needs to be kept up by consuming candies and/or sweets you’ll find in various locations.
 
+**Changing Camera Angle**
+
+This game doesn't always have the best camera angles, and you're not able to adjust them manually like you can in a lot of PS2 games. Instead, you need to press the R2 button to switch the camera's position to be either in front of or behind Jennifer.
+
+**Maps**
+
+Both the airship and the orphanage have maps. The orphanage's map can be found in the attic in The Little Princess. The airship's map is found in the Spare Parts Room in the same area where you first meet Brown. To bring up the map, press the Select button. The airship's map is intuitive enough and you should get your bearings with enough practice. The orphanage's map is absolutely horrible in comparison. I highly recommend you use a properly labeled map from GameFAQs rather than trying to rely on the in-game map, since nothing is labeled whatsoever and there are multiple rooms marked as a Hallway, meaning you can get lost very easily.
+
 **Combat**
 
 This is hands down the worst aspect of _Rule of Rose_, and will take some time and practice to get used to. To attack, have a weapon equipped (Dessert Fork, Kitchen Knife, Ice Pick, etc.), then hold the R1 button to go into ‘combat mode’ and attack with the X button. It actually is optional to fight enemies the vast majority of the time, but there is one instance where you need to hunt down enemies to open up a new area. Other than that, it’s mostly the few boss battles you need to worry about, and each one of them has their unique quirks that I’ll cover as they come up.
