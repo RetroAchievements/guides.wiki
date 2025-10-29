@@ -164,7 +164,7 @@ Notes:
 * There are some Hidden Blocks placed in pretty obtuse locations. BlessedGamer7 shared [this video](https://www.youtube.com/watch?v=l0aLr9MunOM) showing all of their locations. I'll also post some images under the relevant achievements, courtesy of the Mario Wiki.
 * Star Pieces count as items, as do badges and Shine Sprites. Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
 * An item doesn't count as "picked up" until it enters your inventory. If you don't have room, you can throw the new item away, but it won't count for the achievement. Thankfully, it will respawn in the same spot until it enters your inventory (but once it does, it will no longer respawn even if you throw it away again).
-* I won't list every single item to pick up (this guide is long-winded enough as it is), but I'll link the Mario Wiki pages for each chapter, which includes a list of items found in those areas. Note that this list includes Key Items and items given as rewards for Troubles, which are not typically required for these achievements. Also note that these lists don't typically include coins from trees and bushes, so make sure to check those too. There's also information on Hidden Blocks, which can be very helpful. **Do note that on these pages there are some items exclusive to the Switch remake** - these will be denoted with a red Switch icon next to the item (or sometimes there will be a whole Switch-exclusive section), so make sure to pay attention or you will be frantically searching for an item that isn't actually there.
+* I won't list every single item to pick up (this guide is long-winded enough as it is), but I'll link the Mario Wiki pages for each chapter, which includes a list of items found in those areas. Note that this list also includes Key Items and items given as rewards for Troubles, which are not typically required for these achievements. Since I wrote this guide, it seems that they have also listed coins found in bushes and trees, as well as provided images for each item! How convenient! There's also information on Hidden Blocks, which can be very helpful. **Do note that on these pages there are some items exclusive to the Switch remake** - these will be denoted with a red Switch icon next to the item (or sometimes there will be a whole Switch-exclusive section), so make sure to pay attention or you will be frantically searching for an item that isn't actually there.
 * When running around to get ingredients or finish Troubles, the Bump Attack badge (Floor 80 of the Pit) is very useful.
 
 **Missable achievement:**
@@ -1343,9 +1343,10 @@ _Collect all items in Chapter 2 areas._
 Chapter 2 areas:
 
 [Boggly Woods](https://www.mariowiki.com/Boggly_Woods#Items)
+[Flurrie's House](https://www.mariowiki.com/Flurrie%27s_House#Items)
 [The Great Tree](https://www.mariowiki.com/The_Great_Tree#Items)
 
-You could get this on your first time through Chapter 2, although you'd have to backtrack out to Flurrie's house after getting the Super Boots. It's probably easier to just come back once you're done.
+You could get this on your first time through Chapter 2, although you'd have to backtrack out to Flurrie's house after getting the Super Boots, as there's a Star Piece hidden in a floor panel there. It's probably easier to just come back once you're done.
 
 There are two Hidden Blocks in this Chapter. One is in the Boggly woods in the room with the tall pipe and airplane panel. In the background, jump in front of the tenth tree from the left to find a hidden block containing a Badge.
 
@@ -1354,6 +1355,9 @@ There are two Hidden Blocks in this Chapter. One is in the Boggly woods in the r
 The second is located inside the Great Tree, in the zigzag room with the Piders. Directly below the red ? block, there is a hidden block containing a single coin (still counts) that you can hit with Koops.
 
 ![Great Tree hidden block](https://mario.wiki.gallery/images/a/ab/PMTTYDHiddenBlocks3R.png)
+
+
+(Thank you to Anthonykaplan08 for letting me know that the items in Flurrie's house are no longer listed on the Boggly Woods page!)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505958.png">
 
@@ -1412,7 +1416,7 @@ Chapter 5 areas:
 [Keelhaul Key](https://www.mariowiki.com/Keelhaul_Key#Items)
 [Pirate's Grotto](https://www.mariowiki.com/Pirate%27s_Grotto#Items)
 
-You're able to get this on the first run-through. If you have Ms. Mowz, she will be an invaluable asset if you're trying to get these achievements on your first run through. There are 4 Hidden Blocks in this Chapter.
+You're able to get this on the first run-through. If you have Ms. Mowz, she will be an invaluable asset if you're trying to get these achievements on your first run. There are 4 Hidden Blocks in this Chapter.
 
 The first is one you need to find to progress - it's above the ? block on the ground. You'll have to use it with Yoshi to get across.
 
@@ -1442,6 +1446,7 @@ Chapter 6 areas:
 [Excess Express](https://www.mariowiki.com/Excess_Express#Items_found)
 [Riverside Station](https://www.mariowiki.com/Riverside_Station#Items)
 [Poshley Heights](https://www.mariowiki.com/Poshley_Heights#Items)
+[Poshley Sanctum](https://www.mariowiki.com/Poshley_Sanctum#Items)
 
 You can get this one on your first time through the Chapter. If you need to return to Riverside Station, you can take another trip on the Excess Express. As Eggman notes in the comments, the Express is actually different depending on which way it's going, so there is a Star Piece that's only accessible when traveling from Rogueport to Poshley Heights, and not the other way around.
 
