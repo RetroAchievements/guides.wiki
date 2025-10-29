@@ -12,6 +12,11 @@
 |Does difficulty affect achievements?|Yes|
 |Hardest achievement of the set|Chaos Musou/Legend Modes.|
 
+
+***
+v1.0 - Full release!<br>
+v1.1 (coming soon) - Chaos Musou/Legend Mode breakdowns for each character and stage. Includes moveset rankings, recommended item builds, and overall difficulty.
+
 ***
 **Welcome to DYNASTY WARRIORS 5!** 
 
@@ -72,7 +77,7 @@ In order to get higher levelled items you need to clear stages on harder difficu
 
 Right next to item crates are weapon crates, which will drop a weapon specific to the character you’re playing. You’ll want to try and get a 6-hit weapon for each character to unlock their full moveset. 
 
-Weapons can be Light, Medium, or Heavy weight. Light weapons have increased attack speed in exchange for less attack power, while Heavy weapons are the opposite. **Never use a 3rd weapon with Heavy.** The increased power isn’t at all worth the slower attacks, especially since enemies in this game attack fast and love to use the guard stance.
+Weapons can be Light, Medium, or Heavy weight. Light weapons have increased attack speed in exchange for less attack power, while Heavy weapons are the opposite. **Never use a weapon with Heavy.** The increased power isn’t at all worth the slower attacks, especially since enemies in this game attack fast and love to use the guard stance.
 
 For quick item and weapon upgrades to start out, **Guan Yu’s Escape** on the Wei side is a very short stage with 4 item and weapon crates along a linear path. This is also a good stage to grind out a character’s Life stat since Zhou Cang always drops a Dim Sum.
 
@@ -87,7 +92,7 @@ Using a bodyguard with the ‘Item’ and ‘Find’ abilities will give you 1 e
 
 ———<br>
 
-Bodyguards in this game are companions that accompany you, and you have a chance of obtaining them when completing a stage. You can only have one in a stage unlike previous games, but they can be a very helpful ally if you know what to look for. There are also a few achievements specific to bodyguards, so it helps to get familiar with them.
+Bodyguards in this game are companions that fight with you, and you have a chance of obtaining them when completing a stage. You can only have one in a stage unlike previous games, but they can be a very helpful ally if you know what to look for. There are also a few achievements specific to bodyguards, so it helps to get familiar with them.
 
 Bodyguards are composed of weapon type, trait, letter grade, element, and several abilities that can affect gameplay. **Spear** and **Sword** are melee users, **Bow**, **Crossbow**, and **Staff** attack from a range, and **Fan** is melee that can also heal you. Traits and letter grades affect their stat growth. Elements augment their attacks with special effects, which you can learn more about in the Orb section of Special Items.
 
@@ -1471,7 +1476,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Territories - Da Qiao impresses Sun Ce (get 200 KOs)" src="https://github.com/user-attachments/assets/9844df1e-4ba5-412d-b4a5-ec54185f1031" /><br>
 ***Deadly Flower***
-* As Da Qiao with Sun Ce’s forces, impress Sun Ce with your strength during the Battle of the Wu Territory on Chaos.<br>
+* As Daqiao with Sun Ce’s forces, impress Sun Ce with your strength during the Battle of the Wu Territory on Chaos.<br>
 
 **Notes:** Get 200 KOs and then a cutscene will play. You’ll unlock the achievement afterwards.
 
