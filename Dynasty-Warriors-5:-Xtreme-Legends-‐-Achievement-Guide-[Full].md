@@ -326,7 +326,7 @@ Like the Shadow Orb, doing things this way will make the rest of the stage signi
 
 **Notes:** The Beastmasters are past the empty base on the west. They’re very weak, so you should have no trouble taking them out while mounted on Red Hare.<br>
 
-***Legend Mode:** In The Two Qiaos, defeat Zhou Tai.*
+***Legend Mode:** In The Two Qiaos, defeat Zhou Tai after failing the tiger trial (Zhou Yu's route only).*
 
 —
 
