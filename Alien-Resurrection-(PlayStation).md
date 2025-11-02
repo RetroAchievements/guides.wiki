@@ -4,6 +4,45 @@
 
 <details><summary>📑 Table of Contents</summary>
 
+- [Introduction](#introduction)
+- [Walkthrough](#walkthrough)
+  * [Detention Block Alpha](#detention-block-alpha)
+    + [Complete Level](#complete-level)
+    + [Challenges](#challenges)
+    + [Collection](#collection)
+  * [Engineering Deck](#engineering-deck)
+    + [Complete Level](#complete-level-1)
+    + [Challenges](#challenges-1)
+    + [Collection](#collection-1)
+  * [Clone Research](#clone-research)
+    + [Complete Level](#complete-level-2)
+    + [Collection](#collection-2)
+  * [Quarantine and R&D](#quarantine-and-r-d)
+    + [Complete Level](#complete-level-3)
+    + [Challenges](#challenges-2)
+    + [Collection](#collection-3)
+  * [Military Systems Complex](#military-systems-complex)
+    + [Complete Level](#complete-level-4)
+    + [Collection](#collection-4)
+  * [Maximum Security](#maximum-security)
+    + [Complete Level](#complete-level-5)
+    + [Challenges](#challenges-3)
+    + [Collection](#collection-5)
+  * [Mess Hall Complex](#mess-hall-complex)
+    + [Complete Level](#complete-level-6)
+    + [Collection](#collection-6)
+  * [Warehouse Complex](#warehouse-complex)
+    + [Complete Level](#complete-level-7)
+    + [Collection](#collection-7)
+  * [Docking Bay](#docking-bay)
+    + [Complete Level](#complete-level-8)
+    + [Collection](#collection-8)
+  * [The Betty](#the-betty)
+    + [Complete Level](#complete-level-9)
+    + [Collection](#collection-9)
+- [Kills](#kills)
+- [Other](#other)
+- [Credits](#credits)
 
 </details>
 
@@ -701,3 +740,8 @@ Most of these achievements are related to killing enemies, and you will earn the
 | ![](https://media.retroachievements.org/Badge/384351.png) | Let's play Scientists | Finish a Level with all Bits set in Research Mode |
 
 Press `Square, Up, Down, Circle, Left, R1` on the main menu, then go to "Options" and select "Research".
+
+# Credits
+
+- [manakoDE](https://retroachievements.org/user/manakoDE) started and contributed with the first mission `Visual Guide items` screenshots.
+- [popsky](https://retroachievements.org/user/popsky) author of this "guide".
