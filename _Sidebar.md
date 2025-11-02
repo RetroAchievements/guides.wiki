@@ -22,7 +22,7 @@
 - [PlayStation 2](PlayStation-2)
 - [PlayStation Portable](PlayStation-Portable)
 ## Sega
-- [SG-1000](SG-1000) (Nothing yet!)
+- [SG-1000](SG-1000)
 - [Master System](Master-System)
 - [Game Gear](Game-Gear)
 - [Genesis/Mega Drive](Mega-Drive)
