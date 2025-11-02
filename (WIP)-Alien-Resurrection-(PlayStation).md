@@ -384,6 +384,12 @@ Video guide how to beat on [hard](https://youtu.be/_cFae77MpO8?si=oediNy7yC6rK_w
 
 Video guide how to beat on [hard](https://youtu.be/1rgK1bgKcmY?si=M4_kjWW_cdnZxsCp)
 
+### Challenges
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384344.png) | Mi Casa Es Tu Casa | Kill General Perez in the Gym and collect the High Level Command 3 Key Card |
+
 ### Collection
 
 | Badge                               | Title | Description |
@@ -669,4 +675,29 @@ Video guide how to beat on [hard](https://youtu.be/OlEcUjY9gXA?si=KgwF-aT63oTX2m
 | #6 | ![Al](https://github.com/user-attachments/assets/c747d5de-b9df-4b3f-9599-e956191cda69) |
 | #7 | ![Alien Resu](https://github.com/user-attachments/assets/86674c10-8dd9-416b-955c-4818319165c4) |
 
-</details> 
+</details>
+
+# Kills
+
+Most of these achievements are related to killing enemies, and you will earn them just by doing the campaign.
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384325.png) | [Encounter with Fear](https://retroachievements.org/achievement/339750) | Kill your first Xenomorph |
+| ![](https://media.retroachievements.org/Badge/384326.png) | [Alien Mash](https://retroachievements.org/achievement/339751) | Kill 100 Xenomorphs in One Sitting |
+| ![](https://media.retroachievements.org/Badge/384327.png) | [Xenocide](https://retroachievements.org/achievement/339752) | Kill 250 Xenomorphs in One Sitting |
+| ![](https://media.retroachievements.org/Badge/384328.png) | [Three in a Row](https://retroachievements.org/achievement/340032) | Kill 3 Xenomorphs at once |
+| ![](https://media.retroachievements.org/Badge/384356.png) |  [Class 1 Laser](https://retroachievements.org/achievement/339744) | Kill 15 Xenomorphs using the Laser Gun |
+| ![](https://media.retroachievements.org/Badge/384359.png) | [Not what I expected](https://retroachievements.org/achievement/339749) | Kill 40 Enemies using the Electric Gun [One Session, Ovomorphs do not count] |
+| ![](https://media.retroachievements.org/Badge/384331.png) | [Scrambled Eggs](https://retroachievements.org/achievement/340666) |  Destroy 4 Ovomorphs at once |
+| ![](https://media.retroachievements.org/Badge/384357.png) |  [Don’t you think it’s too much?](https://retroachievements.org/achievement/340662)  |  Take down a Facehugger using the Rocket Launcher or Grenade Launcher |
+| ![](https://media.retroachievements.org/Badge/384330.png) | [Pest Control](https://retroachievements.org/achievement/340667) |  Kill 30 Facehuggers using the Flamethrower |
+| ![](https://media.retroachievements.org/Badge/384329.png) | [Spider Mash](https://retroachievements.org/achievement/340668) |  Kill 30 Facehuggers using the Shotgun |
+
+# Other
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384351.png) | Let's play Scientists | Finish a Level with all Bits set in Research Mode |
+
+Press `Square, Up, Down, Circle, Left, R1` on the main menu, then go to "Options" and select "Research".
