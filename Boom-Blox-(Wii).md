@@ -43,9 +43,29 @@ Set released on DD MMMM YYYY
 - **[Boom Blox Wii Gameplay [No Commentary]](https://youtu.be/ObHLFJ_HBp8?si=K4wYy4HWtl9z04ge)**
 - **[Let's Play Boom Blox - Playlist](https://www.youtube.com/playlist?list=PLGo-AZe7t1TXNmZ8cBxIkJitp9XafgMcR)**
 
-### 🧠 General Advice (Before Starting a New Game)
+### 💡 Recommended Setup Before Playing
 
-Always keep an eye out for supply crates...
+Before starting the game, there are a few technical adjustments you should make for a smoother and more enjoyable experience.
+
+In the Dolphin Emulator, open the Controller menu from the toolbar, then select Configure under Emulated Wii Remote.
+If you’re using a controller, configure it normally under the General and Options tabs. However, our main focus is the Motion Simulation tab.
+
+This part is crucial.
+In the Shake section, assign the Y, X, and Z axes to a trigger or button you find comfortable. Personally, I use the right trigger on my controller.
+Next, set the Intensity to its maximum value (I use 50.00c), and the Frequency to a fairly low level; 3.00 Hz works best in my experience.
+
+![instrcut.](https://i.imgur.com/YnIkmw8.png)
+
+> [!IMPORTANT]
+> If you don’t have a real Wii Remote, make sure your controller supports motion simulation or gyroscope input.  
+> 
+> Here are a few budget-friendly controllers that include motion sensors:  
+> - PowerA Fusion Pro 2  
+> - NACON PS4 Controller  
+> - GameSir G7 Pro  
+> 
+> If you don’t have a compatible controller, don’t worry—you can still play comfortably using a mouse and keyboard. In fact, for more intense levels and challenges, this setup can often be easier to handle.
+
 
 ---
 
