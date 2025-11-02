@@ -15,7 +15,9 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 <details>
 <summary>
-  Table of Contents (click to expand)
+
+###### Table of Contents (click to expand)
+
   </summary>
   
 
@@ -3589,7 +3591,7 @@ Here are my individual boss strategies:
 * With any luck, you'll be able to knock Liquid off the side. At this point, you can start ledge looping him to take his health down relatively safely. The idea is basically to knock him off, and then when he gets up knock him off again as soon as he becomes vulnerable. The two important factors in doing this are spacing and timing. To better illustrate, let's take a look at [my (imperfect) ledge loops](https://youtu.be/-Kf9z44Aiuo?t=1437) from my successful run.
 	* **Spacing:** You're not going to want to be too close to the edge. If you are, Snake will stumble when Liquid pops back up, giving him a chance to escape or attack. You can see this a couple times in my video - I get lucky by catching him with the large hitbox of the kick, but it could easily have gone the other way. On the northern edge, the sweet spot seems to be a decent bit below the line - you can see it as I get a couple good loops. I lose him when he gets to the corner, as I'm too close and my punches don't connect.  What I probably should have done was gone further down (extending the line in my head) and faced directly north instead of trying to angle myself into the corner.
 	* **Timing** You're going to want to time it about so the first punch hits right when the camera changes. I would aim early rather than late - if you're a little early with the first punch, you can likely hit him with the second punch or the kick, but if you're late, he might slip out. Again, you can see this with the couple of good loops that I get.
-* Once you get Liquid's heath down enough, you'll start knocking him onto his back with your combos. You can also use this to loop him. Just be very careful - the flip he does to get up can damage Snake., so back off and rush back in to hit him again before he moves.
+* Once you get Liquid's heath down enough, you'll start knocking him onto his back with your combos. You can also use this to loop him. Just be very careful - the flip he does to get up can damage Snake, so back off and rush back in to hit him again before he moves.
 * You probably shouldn't have to worry about the time limit unless you're playing *really* defensively or you miss a lot of rolls and send yourself over the edge way too much. It is something to keep in mind, but you have plenty of time to do ledge loops or miss a few rolls if you need to. I ended my run with more than a minute to spare.
 * You can also use the throw (hold A and a direction on the Control Stick) to damage Liquid. One guide described punch-punch-throw as less risky than the PPK, due to the endlag of the kick. But if you're not careful (and maybe even if you are) Snake will attempt to choke Liquid (when you just press A without moving the stick) at which point Liquid will counter to escape your grab, doing some damage. I would just stick to the PPP if you think the PPK is too risky.
 * If you're bleeding, you can attempt to crouch and heal while you're ledge looping. You'll be able to survive a small punch at the healing threshold, so it might be worth it if you can get the timing right.
