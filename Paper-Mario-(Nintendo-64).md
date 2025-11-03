@@ -18,6 +18,25 @@ I hope this guide will help you master this game.
 
 Most of the missable achievements are about defeating chapter bosses in some unique way, collectables or specific story events such as the "[**Why Spike?**](https://retroachievements.org/achievement/79707)"
 
+## Table of Contents
+
+<!-- TOC -->
+
+* [1) Overview](#1-overview)
+  * [Table of Contents](#table-of-contents)
+* [2) Walkthrough](#2-walkthrough)
+  * [Grind/Miscellaneous achievements](#grindmiscellaneous-achievements)
+  * [Prologue](#prologue)
+  * [Chapter 1](#chapter-1)
+  * [Chapter 2](#chapter-2)
+  * [Chapter 3](#chapter-3)
+  * [Chapter 4](#chapter-4)
+  * [Chapter 5](#chapter-5)
+  * [Chapter 6](#chapter-6)
+  * [Chapter 7](#chapter-7)
+  * [Chapter 8](#chapter-8)
+<!-- TOC -->
+
 # 2) Walkthrough
 ## Grind/Miscellaneous achievements
 
@@ -256,7 +275,7 @@ Just select one  of the option between HP FP or BP, and it will pop. Reload the 
 When you're ready, blow up the rock at the station with Bombette to start Chapter 2.
 
 ***
-## **Chapter 2**
+## Chapter 2
 
 **ENEMIES TO TATTLE: 11**
 
@@ -433,7 +452,7 @@ RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, b
 
 Moving on the next Chapter!
 ***
-## **Chapter 4**
+## Chapter 4
 
 **ENEMIES TO TATTLE: 12**
 
