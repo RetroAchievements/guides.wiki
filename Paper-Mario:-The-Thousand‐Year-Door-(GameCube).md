@@ -15,7 +15,11 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 <details>
 <summary>
-  Table of Contents (click to expand)
+  
+  
+  ###### Table of Contents (click to expand)
+  
+  
   </summary>
   
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
