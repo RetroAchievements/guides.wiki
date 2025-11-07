@@ -644,7 +644,7 @@ https://retroachievements.org/achievement/525174)
 
 ![](https://media.retroachievements.org/Badge/600016.png) [Perfect Pursuit (25)](
 https://retroachievements.org/achievement/525301)   
-**As P1, win a Multiplayer Crazy Chase match against 3 CPU opponents without letting any of them score a point.**
+**As P1, win a Multiplayer Crazy Chase match against 3 CPU opponents without letting any of them score 3 points.**
 
 ### 💡 Tips:
 
@@ -656,7 +656,6 @@ https://retroachievements.org/achievement/525301)
 - At the start of the match, rush to touch **Culumon** and begin scoring immediately.
 - **Keep moving constantly** — run in wide loops, zig-zags, or jump to stay unpredictable and avoid being blocked.
 - ❌ **Do not waste time attacking** — your only goal is to reach Culumon before anyone else.
-- If **any CPU opponent touches Culumon even once**, the challenge will fail — restart if that happens.
 - **Stay sharp** — keep focus even when you're ahead. One slip-up can ruin a perfect run.
 
 > 🗝️ *Use your large size to your advantage: touch Culumon first, then dominate the space and deny your opponents any chance to catch up!*
