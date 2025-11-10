@@ -5,14 +5,14 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                                                                                                                                                                                                                                                                                                                                                           |
-|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Set Difficulty                         | <details> <summary> 2/10 to beat, 4/10 to master, click for details</summary> Beating the game is not very difficult, as many 90s kids will attest. Mastering the game is not that much harder. The tough achievements (like [Have Fun](https://retroachievements.org/achievement/108177) tend to be grindy rather than mechanically difficult.</details> |
-| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)                                                                                                                                                                                                                                                                                                   |
-| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                         |
-| Number of missable achievements        | 21                                                                                                                                                                                                                                                                                                                                                        |
-| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                                                                                            |
-| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)                                                                                                                                                                                                                                                                                     |
+|                                        |                                                                                                                                                                                                                                                                                                                                                          |
+|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 2/10 to beat, 4/10 to master, click for details</summary> Beating the game is not very difficult, as many 90s kids will attest. Mastering the game is not that much harder. The tough achievements like [Have Fun](https://retroachievements.org/achievement/108177) tend to be grindy rather than mechanically difficult.</details> |
+| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)                                                                                                                                                                                                                                                                                                  |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                        |
+| Number of missable achievements        | 21                                                                                                                                                                                                                                                                                                                                                       |
+| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                                                                                           |
+| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)                                                                                                                                                                                                                                                                                    |
 
 
 ---
@@ -63,7 +63,7 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 Generation 1, as it's known, is beloved by fans for its relatively simple mechanics and classic Pokemon designs. The games hold up decently well today, although various QoL and balance changes made over the years mean that [FireRed](https://retroachievements.org/game/515) and [LeafGreen](https://retroachievements.org/game/788) may be a better experience if you've never played a Pokemon game before. Still, the games are by no means unplayable, and some even find that the *unique* mechanics of Generation 1 actually enhance the experience. In fact, this generation has a thriving competitive scene filled with players who love exploring the idiosyncrasies of the Generation 1 battle system.
 
-This set, developed by Blazekickn and dude1286, is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
+This set, developed by [Blazekickn](https://retroachievements.org/user/Blazekickn) and [dude1286](https://retroachievements.org/user/dude1286), is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
 This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokemon before, I've included a [Pokemon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
 
@@ -170,13 +170,15 @@ This section will pick up where that video left off and explain some intermediat
 * You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
 * You're definitely going to want to pick up every item and fight every trainer as you go. Nothing is more devastating than getting to the end and realizing you missed a single item or trainer somewhere. The Bulbapedia and zerokid guides linked in the next section have lists of items obtainable per area. The StrategyWiki guide and zerokid guide also have labeled maps (although not all of the StrategyWiki maps are labeled). Fabio Attard's checklist linked in the next section can also be very helpful for keeping track if you want to be methodical about it.
 * Once you jump down from Route 4 into Cerulean City, you won't be able to go back to Pewter or Viridian City until a little later in the game. Make sure you have everything you need for Misty's achievement beforehand.
-* You should pick a Pokemon in the early or midgame to be an "EV friend" for the [Where's My Ribbon?](https://retroachievements.org/achievement/108362) achievement. Full details on Stat EXP are in the [Adventure Achievements](#adventure-achievements) section, but the short version is that if you use a Pokemon you go through the whole game with, you won't need to grind as much at the end. I would recommend either your starter, Nidoking/Nidoqueen, Snorlax, Eevee, or Lapras.
+* I highly recommend you pick a Pokemon in the early or midgame to be an "EV friend" for the [Where's My Ribbon?](https://retroachievements.org/achievement/108362) achievement. Full details on Stat EXP are in the [Adventure Achievements](#adventure-achievements) section, but the short version is that the more battles you go through with your selected Pokemon, the less you'll need to grind at the end. I would recommend either your starter, Nidoking/Nidoqueen, Snorlax, Eevee, or Lapras.
   * Whenever you get a Vitamin (HP Up, Protein, Iron, Calcium, Carbos), you should use them all on your EV Friend. Using the Vitamins will give you a good head start on maxing out a Pokemon's Stat Exp, but there's a maximum you can get to with Vitamins, so it's better to use them sooner rather than later. Plus, it saves bag space!
   * Eventually, you're going to want a Pokemon who can solo the Elite 4, both for the [Elite Stomp](https://retroachievements.org/achievement/4422) achievement and for grinding levels to evolve Pokemon for the Pokedex. This will also award lots of Stat EXP as well, so it might as well be your EV Friend. Saving good coverage TMs (Ice Beam, Thunderbolt, Earthquake, Psychic, etc.) for this point will make this easier. 
 * In the comments of the Gym Leader challenge achievements, people seem to report having trouble unlocking them fairly often. To figure out why, I looked into the achievement code myself, and found (to the best of my knowledge) the three conditions that will prevent you from earning the achievements:
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
-  * While the gym music is playing (i.e. before the battle), if any Pokemon in your party is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will still prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle it won't prevent you from earning the achievement, despite what the forum post says.
-  * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
+  * While the gym music is playing (i.e. before the battle), if any Pokemon **in your party** is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will still prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle it won't prevent you from earning the achievement, despite what the first forum post says.
+  * During the fight, if you use an item, it will prevent you from earning the achievement. It used to be that pressing A at all (even to hit cancel) in the item menu would prevent the achievement, but that is not the case anymore.
+    * The achievement Smogon still uses this older logic to detect item use (as of time of writing), so be careful.
+  * Make sure you save before challenging the Gym Leader. The Gym Leader achievements now have challenge indicators in the corner which should appear when they send their first Pokemon out. If you don't see it, reset to your save and make sure that you have Set Mode on and no Pokemon in your party are above the level cap.
 * After you complete the Pokemon Tower, the game actually opens up quite a bit, and you can actually do Gyms out of order. In this guide, I've routed Silph Co. and Sabrina before Koga, as that's the route the Bulbapedia and StrategyWiki guides (linked below) follow. Feel free to do Koga first if you'd like! Just remember that the level cap is 43 for both of them, and that there's a missable achievement in the Safari Zone.
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -264,7 +266,7 @@ This section will have multiple subsections. The first, [Adventure Achievements]
 
 ![yes, that's really what he looks like in Red/Blue](https://archives.bulbagarden.net/media/upload/a/a9/RB_Brock.png)
 
-As you begin the game, pick your starter. Bulbasaur is probably the easiest, as it makes the first two gyms easier, but pick whoever you prefer! After you fight Blue for the first time, go ahead and head north to Viridian City. Whatever you do, **DO NOT** catch any Pokemon, as that will lock you out of our first missable achievement. Don't even bother buying any Poke Balls. If you do, you can throw them away.
+As you begin the game, pick your starter. Bulbasaur is probably the easiest, as it makes the first two gyms easier, but pick whoever you prefer! After you fight Blue for the first time, go ahead and head north to Viridian City. Whatever you do, **DO NOT** catch any Pokemon yet, as that will lock you out of our first missable achievement. Don't even bother buying any Poke Balls. If you do, you can throw them away.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120732.png">
 
@@ -375,12 +377,21 @@ _Defeat Brock and earn the Boulder Badge in Pewter City._
 
 <big><pre>
 [Rock Smash (5)](https://retroachievements.org/achievement/108058)
-_Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14at the beginning of the battle._
+_Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
 
 *This achievement is missable if you defeat Brock without the restrictions.*
+
+Rock Smash is our first Gym Leader challenge achievement. There are three conditions for unlocking it:
+
+* First, you must be in Set Mode, as opposed to Shift Mode. You can change this setting in the in-game Options menu. This will prevent you from switching to a new Pokemon when Trainers send out a new Pokemon, making the game slightly more difficult.
+* Second, you must not use any items during battle.
+* Finally, you must not have any Pokemon above the level cap (14 in this case) **in your party** before the battle starts. Even if you don't use them during the battle, having them in your party at all will prevent you from earning the achievement. However, going above the level cap during the battle is OK.
+
+
+Make sure you save before challenging Brock. Once he sends out Geodude, you should see a challenge indicator for Rock Smash in the corner of the screen (assuming you have challenge indicators turned on in your emulator settings). If you don't see it, reset to your save and make sure you have Set Mode turned on and no Pokemon in your party that are above the level cap.
 
 If you picked Squirtle or Bulbasaur, this battle is very easy. Brock has just two Pokemon: a level 12 Geodude, and a level 14 Onix. Both are 4x weak to Grass and Water. Bulbasaur learns Vine Whip at level 13, and Squirtle learns Bubble at level 8. If you picked Charmander, you might have a harder time. The best option is probably to evolve a Caterpie into a Butterfree and have it learn Confusion at Level 12. Geodude and Onix have pretty low Special, so any type of Special attack will take them out pretty easily.
 
@@ -1528,7 +1539,7 @@ I would recommend you tackle [Smogon](https://retroachievements.org/achievement/
 _Without resetting, beat the Pokémon League on Set Mode without using items in battle and without using Pokémon above level 50 at the beginning of the League._
 </pre></big>
 
-You should save before you enter the door in case you fal and need to try again.
+You should save before you enter the door in case you fail and need to try again.
 
 As the achievement description suggests, the level 50 requirement only applies when you enter the door. Once you're past, you're free to level up your Pokemon past 50 either through battling or, as Slumbo mentions, spamming Rare Candies (although you might want to save them for Elite Stomp)
 
@@ -1541,7 +1552,7 @@ There are many great recommendations in the achievement comments. You can either
 **WORST CASE SCENARIO**
 
 * This is probably the hardest one to do under the worst case scenario. The game is very stingy with good moves (Not a single Pokemon learns Thunderbolt by level up? Seriously?), you can't cheese with items or overleveling, and many Pokemon that may be good are either missable (Snorlax, Articuno, Nidoking) or dependent on TMs (Chansey, Tauros)
-* Double Team (TM32) is your best friend. It is buyable at the Celadon Department Store, and [is compatible with almost every Pokemon in the game](https://bulbapedia.bulbagarden.net/wiki/Double_Team_(move)#By_TM). If you manage to get 6 up, the opponent will only have a 25% chance to hit (using a 100% accurate move). In addition, the [Badge Boost glitch](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_I#Stat_modification_errors) will multiply all of your Pokemon's stats by 1.125x every time you use Double Team, leading to a ~2.5x boost to all stats if you use it 6 times.
+* Double Team (TM32) is your best friend. It is buyable at the Celadon Department Store, and [is compatible with almost every Pokemon in the game](https://bulbapedia.bulbagarden.net/wiki/Double_Team_(move)#By_TM). If you manage to get 6 up, the opponent will only have a 25% chance to hit (using a 100% accurate move). In addition, the [Badge Boost glitch](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_I#Stat_modification_errors) will multiply all of your Pokemon's stats by 1.125x every time you use Double Team, leading to a total ~2.5x boost to all stats if you use it 6 times.
 * Water-type Pokemon are a good choice due to their compatibility with Surf, a free and very powerful Water-type move.
   * Cloyster is probably your answer for Lance - Shellder learns the excellent move Ice Beam at exactly Level 50, and can be evolved right away using a Water Stone.
 * Dugtrio learns Earthquake at level 47 and is very fast, providing an answer to Agatha's Poison type Pokemon.
@@ -1592,7 +1603,7 @@ Again, being able to use items makes this pretty easy. If you buff up a Pokemon 
 
 <big><pre>
 [Brand Loyalty (10)](https://retroachievements.org/achievement/108169)
-_Without resetting, beat the Pokémon League with only version exclusive Pokémon. _
+_Without resetting, beat the Pokémon League with a full party of Pokémon exclusive to Red._
 </pre></big>
 
 As the achievement says, you'll need to do this with a full party. You don't need to have 6 different Pokemon, though, so you can bring multiple Pokemon of a single species if you'd like. Items are fair game, and there's no level cap. Here's some notes on all the options:
@@ -2134,7 +2145,7 @@ As users Flopsy and JonesTheMoblin suggest, you can also try catching other spec
 
 <big><pre>
 [Have Fun (25)](https://retroachievements.org/achievement/108177)
-_In a single session, catch Chansey, Tauros, Kanghaskan, and either Scyther or Pinsir in the Safari Zone._
+_In a single session, catch Chansey, Tauros, Kanghaskan, and Scyther in the Safari Zone._
 </pre></big>
 
 This is perhaps the most infamous achievement of the set, and may take anywhere from 30 minutes to 4 hours (or even more if you don't use speedup). Make sure you have a decent block of time to attempt this, or are able leave the emulator running.
@@ -2144,7 +2155,7 @@ First of all, let's clarify what it means by one emulator session. You can do a 
 Four Pokemon doesn't seem that bad, but these are four of the rarest and hardest to catch Pokemon in the Safari Zone. Thankfully, there are a few things we can do to even the odds a little bit.
 
 * The first thing is the Repel Trick. When you use a Repel, you will only encounter wild Pokemon who are of a higher or equal level to the Pokemon in the first slot of your party. So, if you strategically place a Pokemon with a specific level in the front of your party, you can eliminate lower level encounters and give yourself a greater chance of finding the Pokemon you want. If you need a Pokemon with a specific level, you can probably find one in the Safari Zone itself. This trick does require a bit more effort, so you might find it easier to just run away from the extra encounters, especially if you're using speedup.
-* The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, you're going to want to go to the area with the 4& encounter rate for the Pokemon you're trying to catch.
+* The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, you're going to want to go to the area with the 4% encounter rate for the Pokemon you're trying to catch.
 * The third thing is to use the soft reset by pressing A+B+START+SELECT. If you save right when you get to the patch of grass you're hunting in, you can soft reset when your steps run out and get right back into the action instead of walking from the entrance again. **This will save a ton of time, effort, and Pokedollars in the long run!**
 * The final thing is not to bother with rocks or bait. To make [a long story short](https://www.dragonflycave.com/mechanics/gen-i-safari-zone), the best strategy in the Safari Zone is just to keep throwing balls. If you run low on Safari Balls it might actually be better to throw a rock or two for certain Pokemon, but because you'll likely be using a lot of steps to generate each encounter, it's unlikely that you'll get low enough for it to matter. You can use the calculator at the bottom of that page to see the odds for yourself, if you'd like.
 
@@ -2225,7 +2236,7 @@ _Use Metronome and go out with a bang!_
 
 Clefairy (but not Clefable!) learns Metronome at level 31. Otherwise you'll have to use TM31 to teach it to [a compatible Pokemon.](https://bulbapedia.bulbagarden.net/wiki/Metronome_(move)#By_TM/TR/Move_Tutor)
 
-To get this achievement, you'll have to use Metronome (a move that selects a random move) until it hits Selfdestruct or Explosion. Unfortunately, this is just up to random chance. You'll probably want to find a patch of grass relatively close to a Pokemon Center, and just keep trying until you get it.
+To get this achievement, you'll have to use Metronome (a move that selects a random move) until it hits Selfdestruct or Explosion. Unfortunately, this is just up to random chance. You'll probably want to find a patch of grass relatively close to a Pokemon Center, and just keep trying until you get it. Alternatively, you can save next to the patch of grass, and soft reset by pressing A+B+START+SELECT when you run out of PP.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120862.png">
 
@@ -2235,7 +2246,7 @@ _As Ditto, use Transform on another Ditto._
 </pre></big>
 
 
-You'll have to catch a Ditto, and then use Transform on an enemy Ditto. Wild Ditto can be found on Routes 13, 14, and 15 east of Fuchsia City, Route 23 leading to the Pokemon League, and in Cerulean Cave.
+You'll have to catch a Ditto, and then use Transform on an enemy Ditto (likely a wild one). Wild Ditto can be found on Routes 13, 14, and 15 east of Fuchsia City, Route 23 leading to the Pokemon League, and in Cerulean Cave.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120860.png">
 
