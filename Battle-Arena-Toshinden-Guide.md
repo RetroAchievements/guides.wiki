@@ -24,7 +24,7 @@ If a character’s health bar gets low, it will start flashing red. That is the 
 
 If a character is attacked while in midair, they will always, ALWAYS only take one hit before falling to the ground. They are invincible until they get back up, so don’t try to attack them while in this state. Back up and prepare your next move instead. While this can be slow and frustrating at first, there actually can be benefits to just taking a midair hit to protect yourself from a dangerous move. If the opponent unleashes a Desperation Move that may be too difficult to sidestep or backstep from, try jumping and just take a tiny sliver of chip damage instead. This will be effective for some DMs, but not for others.
 
-If you’re new to the game and are trying to get to grips with it, you want to concentrate on constantly using sidesteps to find an opportunity when your opponent is exposed before punishing them. Learn your character’s regular attacks and discern which ones are the best for you (or you can just read my recommendations). Just be careful of the sidestep punishers though. Once you’re more comfortable with your character’s regular moves, start expanding with their special moves and Desperation Move.
+If you’re new to the game and are trying to get to grips with it, you want to concentrate on constantly using sidesteps to find an opportunity when your opponent is exposed before punishing them. Learn your character’s regular attacks and discern which ones are the best for you (or you can read my recommendations). Be careful of the sidestep punishers though. Once you’re more comfortable with your character’s regular moves, start expanding with their special moves and Desperation Move.
 
 # SECRETS & UNLOCKABLES
 
