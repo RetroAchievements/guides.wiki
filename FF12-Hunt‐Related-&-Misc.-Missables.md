@@ -86,7 +86,7 @@ Yiazmat is the ultimate Elite Mark, only opened after vanquishing the optional b
 
 **Steal an Excalibur from and then defeat Hell Wyrm in Trial Mode**
 
-Hell Wyrm is in Stage 87 of Trial Mode, having two steals – the uncommon Jade Collar, and the rare Excalibur. If you don’t get the correct steal and saved at level 80, you will need to reset and do the stages again for another opportunity.
+Hell Wyrm is in Stage 87 of Trial Mode, having two steals – the uncommon Jade Collar, and the rare Excalibur. If you don’t get the correct steal and saved at level 90, you will need to reset and do the stages again for another opportunity.
 
 ![](https://media.retroachievements.org/Badge/281447.png) [Floating Arrow of Doom (1)](https://retroachievements.org/achievement/245464)
 
