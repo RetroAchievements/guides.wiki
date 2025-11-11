@@ -65,6 +65,11 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |Keio Flying Squadron 2|[Heavy WIP]((WIP)-Keio-Flying-Squadron-2)|[8802](https://retroachievements.org/game/8802)
 
+### Dreamcast
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|South Park Rally|[Waiting for Jr. Review](South-Park-Rally-(Dreamcast))|[6675](https://retroachievements.org/game/6675)
+
 ## NEC
 
 ### PC-8000/8800
