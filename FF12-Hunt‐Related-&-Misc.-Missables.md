@@ -38,7 +38,9 @@ AND
 
 **Obtain a Zodiac Spear from favoring Atak/Zodiac Escutcheon from favoring Blok/Ribbon from favoring Stok in Hunt Club respectively**
 
-None of these are marked as missable, but they potentially are. These refer to turning in the 30 trophies from rare hunts to the three Bangaa shopkeepers in Phon Coast, who open up more items in their respective shops the more you favor them. The rewards from the Bangaa are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that. Thus, make a backup save before turning in the trophies.
+None of these are marked as missable, but they potentially are. These refer to turning in the 30 trophies from rare hunts to the three Bangaa brothers in Phon Coast, who open up more items in their respective shops the more you favor them. The rewards from the Bangaa are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that. Thus, make a backup save before turning in the trophies.
+
+Furthermore, the items available in the Hunt Club Outfitter's shop will change depending on the trophies given to the Bangaa brothers. This shop is found immediately to the left of the brothers, where two men are standing next to some crates. One of them is the Shifty-Eyed Man, who reveals himself to be the Outfitter if you speak to the Headmaster and agree to go hunting. 
 
 ![](https://media.retroachievements.org/Badge/281191.png) [Mirage a Trois (10)](https://retroachievements.org/achievement/248346)
 
