@@ -40,7 +40,13 @@ AND
 
 None of these are marked as missable, but they potentially are. These refer to turning in the 30 trophies from rare hunts to the three Bangaa brothers in Phon Coast, who open up more items in their respective shops the more you favor them. The rewards from the Bangaa are unique items that you can purchase in their shop, but you cannot unlock every item since there are only 30 trophies to collect and more shop items available than that. Thus, make a backup save before turning in the trophies.
 
-Furthermore, the items available in the Hunt Club Outfitter's shop will change depending on the trophies given to the Bangaa brothers. This shop is found immediately to the left of the brothers, where two men are standing next to some crates. One of them is the Shifty-Eyed Man, who reveals himself to be the Outfitter if you speak to the Headmaster and agree to go hunting. 
+Furthermore, the items available in the Hunt Club Outfitter's shop will change depending on the trophies given to the Bangaa brothers. This shop is found immediately to the left of the brothers, where two men are standing next to some crates. One of them is the Shifty-Eyed Man, who reveals himself to be the Outfitter if you speak to the Headmaster and agree to go hunting. If you want to buy the best items from each category, you need to give a requisite number of trophies to the brothers. To cover all of those achievements, do the following in multiple attempts:
+
+* Masamune - 30 trophies to Atak
+* Grand Armor - 30 trophies to Blok
+* Nihopalaoa - 30 trophies to Stok
+* Zodiac Spear + Zodiac Escutcheon - 10 to Atak, 10 to Blok, 10 to Stok
+* Genji Gloves - 5 to Atak, 5 to Blok, 15 to Stok
 
 ![](https://media.retroachievements.org/Badge/281191.png) [Mirage a Trois (10)](https://retroachievements.org/achievement/248346)
 
