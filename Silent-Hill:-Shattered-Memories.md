@@ -893,7 +893,7 @@ After receiving your first call near the start of the game, you'll be able to wh
 > [!NOTE]  
 > * Below is a complete list of every collectible in the game. Not all of them are required for achievements, but I decided to list them all for completionists, as a way to keep track of where you are progress-wise, and because I'm still working out if a few of them are actually required. It was just safer this way.
 > * Both photos and messages technically count towards the "All Echo Messages" achievements, simply because every photo unlocks a message.
-> * Depending on your choices and actions throughout the game, a collectibles name can be differ from playthrough to playthrough. To keep things simple, I just label them by their parent folder in your phone.
+> * Depending on your choices and actions throughout the game, a collectibles name can be different from playthrough to playthrough. To keep things simple, I just label them by their parent folder in your phone.
 
 ##
 
