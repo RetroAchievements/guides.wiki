@@ -234,7 +234,7 @@ The Bathroom to Underground path can be done out of order, even after Area 3. It
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576861.png">
 
 <big><pre>
-[Plumber Without Plumbing (5)](https://retroachievements.org/achievement/509479)
+[Plumber Without Plumbing (5)](https://retroachievements.org/achievement/509479) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat all above-ground enemies in the Bathroom on floor 2 without falling down._
 </pre></big>
 
