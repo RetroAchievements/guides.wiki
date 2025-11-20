@@ -1,0 +1,604 @@
+<p align="center">
+<img src="https://i.imgur.com/20bIzeb.png" width="720">
+</p>
+
+Guide by [ImStef](https://retroachievements.org/user/ImStef)
+
+# Overview
+
+|   |   |
+|:--|:--|
+|Set Difficulty|2/10|
+|Approximate time to master|TBD.|
+|Minimum numbers of playthroughs needed|2 full, 4 partial.|
+|Number of missable achievements|TBD.|
+|Does difficulty affect achievements?|No difficulty options.|
+
+# Roadmap
+
+## Step 1: Naomi Ending + Sugiya's Route
+
+***
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598251.png">
+
+<big><pre>
+[Safe Haven (1)](https://retroachievements.org/achievement/527407)
+_Seek safety behind a pair of steel doors_
+</pre></big>
+
+`MISSABLE`
+
+At the top right end of the first map will be a set of large metal doors. Open them, then head inside and close them to play a unique cutscene.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598253.png">
+
+<big><pre>
+[Hell of a Night (2)](https://retroachievements.org/achievement/527409)
+_Escape the Underground Sewer_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after escaping the first map.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598252.png">
+
+<big><pre>
+[Imperial Soldier in My Bed (2)](https://retroachievements.org/achievement/527408)
+_Deliver the Important Documents to Tsunoda_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after receiving the Mechanized Gate Key.
+
+***
+
+> [!NOTE]  
+> Make a back-up save in the 2nd slot after passing through the Mechanized Gate into the Northwest Area. We'll be reloading this for Kamiya and his achievements.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598437.png">
+
+<big><pre>
+[You've Been Careless (1)](https://retroachievements.org/achievement/527667)
+_Naomi has been taken by the monster_
+</pre></big>
+
+`MISSABLE`
+
+Located at the top-left corner of the Northwest Area is a staircase. When you enter it, Naomi will warn you that she doesn't feel safe climbing it. Ignore her and do so anyways.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598317.png">
+
+<big><pre>
+[Handsome Killer (2)](https://retroachievements.org/achievement/527478)
+_Partner up with Kamiya in Little Jamaica_
+</pre></big>
+
+If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar. If you miss your opportunity here, he can also join you in the Livestock Area.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598316.png">
+
+<big><pre>
+[Liquid Love (2)](https://retroachievements.org/achievement/527479)
+_Acquire a bottle of Underground Romance_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after receiving a bottle of Underground Romance from the bar.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604607.png">
+
+<big><pre>
+[Keep Your Big Mouth Shut (3)](https://retroachievements.org/achievement/532855)
+_Scare Mario away_
+</pre></big>
+
+`MISSABLE`
+
+Any time after recruiting Kamiya, return to the Southeast area and go to the hallway on the map that's the furthest west (refer to the image below). Once you arrive, a unique scene between Mario and Kamiya will play out.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598438.png">
+
+<big><pre>
+[Anything Is Possible With a Bottle and a Screwdriver (3)](https://retroachievements.org/achievement/527668)
+_Unlock the path to every secret passage on the first floor of the Tokyo Mesh_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after opening and entering both hidden passages.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598497.png">
+
+<big><pre>
+[Tokyo Mesh Citizen (2)](https://retroachievements.org/achievement/527673)
+_Acquire the Green Card_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after receiving the Green Card from "Pheromone" Mayumi.
+
+***
+
+> [!NOTE] 
+> You can make a back-up save in the 3rd slot before choosing who to give the headphones to. I recommend just loading your slot prior to recruiting Kamiya, as you'll need him in this area for an achievement, but if you already have it, this is an option.
+> The next choice you make will set your game on a specific route, changing the areas of the game you'll visit.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598496.png">
+
+<big><pre>
+[Memorabilia (2)](https://retroachievements.org/achievement/527672)
+_Return the headphones to Sugiya and get the Stairwell Key_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after giving the headphones to Sugiya. I recommend doing this on your 1st run, as his route will give you more opportunities for achievements, making your next playthroughs shorter.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598498.png">
+
+<big><pre>
+[Can I, Like, Have ‘Em? (2)](https://retroachievements.org/achievement/527674)
+_Give the headphones to Mika and get the Stairwell Key_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after giving the headphones to Mika. Make sure you interact with the key around her neck so she gives it to you. I recommend doing this on your 2nd run.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604698.png">
+
+<big><pre>
+[Gotta Go Down To Go Up (5)](https://retroachievements.org/achievement/532960)
+_Reach the second floor of the Tokyo Mesh_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604707.png">
+
+<big><pre>
+[McDonald's Farm (1)](https://retroachievements.org/achievement/532968)
+_Find the Livestock Area Pass_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605968.png">
+
+<big><pre>
+[Wait A Minute... (3)](https://retroachievements.org/achievement/533803)
+_Leno remembered who you are and gave you the Research Area Pass_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605984.png">
+
+<big><pre>
+[Dark Symphony (2)](https://retroachievements.org/achievement/533804)
+_Receive your reward for passing Murami's test_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606037.png">
+
+<big><pre>
+[Why Are You Even In Here? (2)](https://retroachievements.org/achievement/533840)
+_Partner up with Kamiya at the 2F Livestock Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606042.png">
+
+<big><pre>
+[He's a Part of Me Now! (2)](https://retroachievements.org/achievement/533842)
+_Witness the extent of Kamiya's insanity in the Livestock Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611198.png">
+
+<big><pre>
+[Surpassing Expectations (2)](https://retroachievements.org/achievement/537980)
+_Meet Razzo in the 2F Livestock Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623488.png">
+
+<big><pre>
+[Here’s a Little Lesson in Trickery (2)](https://retroachievements.org/achievement/548386)
+_Assemble a Fake Pass_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623505.png">
+
+<big><pre>
+[So, We Meet Again (1)](https://retroachievements.org/achievement/548387)
+_Partner up with Ivanoff in 2F Research Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623775.png">
+
+<big><pre>
+[Tokyo Mesh Detective (3)](https://retroachievements.org/achievement/548893)
+_Acquire the Red Card from Leno_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623845.png">
+
+<big><pre>
+[Icebreaker (1)](https://retroachievements.org/achievement/549145)
+_Stop the cold air flowing into the Research Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623861.png">
+
+<big><pre>
+[Out of Order (2)](https://retroachievements.org/achievement/549150)
+_Get the Differential Switchboard from Rhys_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623862.png">
+
+<big><pre>
+[Sherlock (3)](https://retroachievements.org/achievement/549151)
+_Find Miyake and Kojima_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624773.png">
+
+<big><pre>
+[A Friend of My Friend Is My Friend (2)](https://retroachievements.org/achievement/550129)
+_Get Tetsuo to help you with the Elevator_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624774.png">
+
+<big><pre>
+[Mixtape (1)](https://retroachievements.org/achievement/550131)
+_Acquire the CD-ROM in the Factory Area_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624776.png">
+
+<big><pre>
+[Should've Seen That One Coming (5)](https://retroachievements.org/achievement/550136)
+_Crash down to the third floor of the Tokyo Mesh_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624785.png">
+
+<big><pre>
+[Photojournalist, At Your Service (2)](https://retroachievements.org/achievement/550149)
+_Partner up with Rene on 3F Officer's Rooms_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625763.png">
+
+<big><pre>
+[RGB Performance Boost (2)](https://retroachievements.org/achievement/550763)
+_Acquire the Blue Card_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625810.png">
+
+<big><pre>
+[Nice Job, Doofus (2)](https://retroachievements.org/achievement/550834)
+_Get Kajiwara to help you out of your predicament_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/626950.png">
+
+<big><pre>
+[Whoops! You Have to Put the CD in Your Computer (3)](https://retroachievements.org/achievement/552022)
+_Find out what the CD-ROM contains_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627006.png">
+
+<big><pre>
+[Hi There! (2)](https://retroachievements.org/achievement/552067)
+_Enter the Hive without Rene's help_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627007.png">
+
+<big><pre>
+[Origin (5)](https://retroachievements.org/achievement/552068)
+_Enter the Hive_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627009.png">
+
+<big><pre>
+[That Which Partners Up (2)](https://retroachievements.org/achievement/552070)
+_Partner up with That Which Wanders_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627019.png">
+
+<big><pre>
+[Hive Raider (1)](https://retroachievements.org/achievement/552078)
+_Find the Ebony Stone_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627020.png">
+
+<big><pre>
+[That Which Doesn’t Know It’s Place (2)](https://retroachievements.org/achievement/552079)
+_Witness an altercation between That Which Wanders and That Which Crawls_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627021.png">
+
+<big><pre>
+[A Succulent Meal (1)](https://retroachievements.org/achievement/552080)
+_Share your revulsion with That Which Feeds_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627076.png">
+
+<big><pre>
+[Heart of Stone (4)](https://retroachievements.org/achievement/552115)
+_Find the Vermillion Stone_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627077.png">
+
+<big><pre>
+[Why? (2)](https://retroachievements.org/achievement/552116)
+_Share your joy with That Which Quivers_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627250.png">
+
+<big><pre>
+[Fancy Seeing You Here (3)](https://retroachievements.org/achievement/552241)
+_Receive Razzo's bio-electric data_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627255.png">
+
+<big><pre>
+[CHD (1)](https://retroachievements.org/achievement/552243)
+_Decompress Leno and Harasho_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627256.png">
+
+<big><pre>
+[Full Access Granted (3)](https://retroachievements.org/achievement/552244)
+_Be granted full security clearance by That Which Divides_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627257.png">
+
+<big><pre>
+[Judgment Day (5)](https://retroachievements.org/achievement/552245)
+_Acquire the Nacre Stone_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627299.png">
+
+<big><pre>
+[The Past of the Schoolgirl (10)](https://retroachievements.org/achievement/552286)
+_Witness all of Naomi's exclusive events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627300.png">
+
+<big><pre>
+[The Past of the Killer (10)](https://retroachievements.org/achievement/552287)
+_Witness all of Kamiya's exclusive events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627301.png">
+
+<big><pre>
+[The Past of the Soldier (10)](https://retroachievements.org/achievement/552288)
+_Witness all of Ivanoff's exclusive events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627302.png">
+
+<big><pre>
+[The Past of the Journalist (10)](https://retroachievements.org/achievement/552289)
+_Witness all of Rene's exclusive events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627303.png">
+
+<big><pre>
+[The Past of the Worker Unit (10)](https://retroachievements.org/achievement/552290)
+_Witness all of That Which Wanders' exclusive events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627304.png">
+
+<big><pre>
+[The Unknown (10)](https://retroachievements.org/achievement/552291)
+_Witness all of your own exclusive solo events in the Conversion Room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627306.png">
+
+<big><pre>
+[We Shall Not Keep This From You... (5)](https://retroachievements.org/achievement/552292)
+_Acquire the Argent Stone_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627352.png">
+
+<big><pre>
+[We Made It! (25)](https://retroachievements.org/achievement/552345)
+_Finish the game with Naomi's ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627353.png">
+
+<big><pre>
+[Mission Completed (25)](https://retroachievements.org/achievement/552346)
+_Finish the game with Ivanoff's ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627354.png">
+
+<big><pre>
+[I'd Rather Forget... (25)](https://retroachievements.org/achievement/552347)
+_Finish the game with Rene's Ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627355.png">
+
+<big><pre>
+[Forget All That Has Happened Here (25)](https://retroachievements.org/achievement/552348)
+_Finish the game with That Which Wanders' ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627356.png">
+
+<big><pre>
+[...What Exactly Was He? (25)](https://retroachievements.org/achievement/552349)
+_Finish the game with the Solo ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627357.png">
+
+<big><pre>
+[So It Was You Who Was Calling To Me... (25)](https://retroachievements.org/achievement/552350)
+_Finish the Game with Kamiya's Ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627358.png">
+
+<big><pre>
+[Wait... I Know You (2)](https://retroachievements.org/achievement/552351)
+_Re-unite with someone you thought lost_
+</pre></big>
+
+    
+
+
+***
+
+# Maps
+
+### Underground Sewer - 1st Half
+<img src="https://i.imgur.com/JS4DxaS.jpeg" width="720">
+
+1) The metal door that you can hide in for the "Safe Haven" achievement.
+
+***
+
+### Underground Sewer- 2nd Half
+<img src="https://i.imgur.com/xILD7gH.jpeg" width="720">
+
+***
+
+### Southwest Area
+
+<img src="https://i.imgur.com/QnpRRc3.jpeg" width="720">
+
+1) Talk to "Sweeper" Leno at the Square. This is important to unlock the "Wait a Minute..." achievement later in the game.
+2) After recruiting Kamiya, return to the area Mario hangs out at for a unique cutscene and the "Keep Your Big Mouth Shut" achievement.
+
+***
+
+### Northwest Area
+
+<img src="https://i.imgur.com/vNQ1ocS.jpeg" width="720">
+
+1) Giving the headphones to Mika will set you on her route, changing the areas you visit in the game. I recommend doing her route on your 2nd run.
+2) If Naomi is your partner, she will tell you she doesn't want to climb the stairs. Do so anyways to unlock the "You've Been Careless" achievement.
+3) Kamiya can partner up with you here.
+
+***
+
+### Hidden Passage 1
+
+<img src="https://i.imgur.com/74bdvJk.png" width="720">
+
+***
+
+### Northeast Area
+
+<img src="https://i.imgur.com/cQlUhN5.jpeg" width="720">
+
+***
+
+### Southeast Area
+
+<img src="https://i.imgur.com/MP8J0Vj.jpeg" width="720">
+
+1) Giving the headphones to Sugiya will set you on his route, changing the areas you visit in the game. I recommend doing his route on your 1st run.
+
+***
+
+### Hidden Passage 2
+
+<img src="https://i.imgur.com/xEL4fpQ.png" width="720">
+
+***
