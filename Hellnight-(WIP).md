@@ -9,7 +9,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 |   |   |
 |:--|:--|
 |Set Difficulty|2/10|
-|Approximate time to master|TBD.|
+|Approximate time to master|TBD|
 |Minimum numbers of playthroughs needed|2 full, 4 partial.|
 |Number of missable achievements|TBD.|
 |Does difficulty affect achievements?|No difficulty options.|
