@@ -3,6 +3,7 @@ List of Guides (Alphabetical)
 |Game|Guide|RA Page|
 |:--|:--|:--|
 |Densetsu no Stafy 2|[Full](Densetsu-no-Stafy-2-(Game-Boy-Advance))|[3652](https://retroachievements.org/game/3652)
+|Genso Suikoden Card Stories|[Partial](https://github.com/RetroAchievements/guides/wiki/Genso-Suikoden-Card-Stories-(Game-Boy-Advance))|[5521](https://retroachievements.org/game/5521)
 |Golden Sun|[[m]](Golden-Sun-(Game-Boy-Advance))|[767](https://retroachievements.org/game/767)
 |Harvest Moon: Friends of Mineral Town|[Full](https://github.com/RetroAchievements/guides/wiki/Harvest-Moon:-Friends-of-Mineral-Town)|[4853](https://retroachievements.org/game/4853)
 |Klonoa Heroes: Densetsu no Star Medal|[Full](https://github.com/RetroAchievements/guides/wiki/Klonoa-Heroes:-Densetsu-no-Star-Medal-(Game-Boy-Advance))|[4753](https://retroachievements.org/game/4753)
