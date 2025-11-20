@@ -21,26 +21,26 @@ You can tackle this set however you want. There's no difficulty option, and exce
 ## Step 1: Casual Run
 If you're still reading, then you probably want to know some more. This step is if you want what to keep in mind for a casual run or if you want to know the minimum required about the set/game. But first, a breakdown; the set has 78 achievements:
 1. 17 for story purposes: 11 Progression + 3 Endings + 3 for optional story decisions
-2. 9 more that you can get along the story: 3 tutorials + 5 chest collection + 1 sidequest
+2. 9 more that you can get along the story: 3 tutorials + 5 chest collections + 1 sidequest
 3. 13 for Challenges
 4. 9 for Trading
 5. 2 for Cards Collection and for unlocking all possible locations
 6. 24 for NPCs that you find in dungeons
 7. 4 miscellaneous: 3 for Training + 1 for Squirrels
 
-For this step, I'll talk about a bit about (1), (2), (4) and one of the achievements from (3) and (5). First off, (1) and (2), there isn't much to talk about but since the achievements are ordered. For the 3 endings, you accumulate "Ending Points" (tentative name) and depending on how many you have, you'll have access from 1 up to all 3. But rest assured as it's pretty lenient, more about that at the bottom of this step. The chest collection achievements are missable because they're in one-time-only story dungeons, unlike the randomly generated dungeons you have access to at any time. So make sure to pick them up!
+For this step, I'll talk about a bit about (1), (2), (4) and one of the achievements from (3) and (5). First off, (1) and (2), there isn't much to talk about since the achievements are ordered. For the 3 endings, you accumulate "Ending Points" (tentative name) and depending on how many you have, you'll have access from 1 up to all 3 endings. But rest assured as it's pretty lenient, more about that at the bottom of this step. The chest collection achievements are missable because they're in one-time-only story dungeons, unlike the randomly generated dungeons you have access to at any time. So make sure to pick them up!
 
 The 1 achievements for the "sidequest" is an optional event in Sajah Village for [A New Comrade from Afar](https://retroachievements.org/achievement/538883), it's not missable since it's only available towards the end of the game, but if you refuse the first choice when you trigger the event then it's gone. This event isn't present in the non-translated version because it was meant to be activated after some event at Konami with the employees which apparently never happened (read more [here](https://web.archive.org/web/20190329100011/http://www.geocities.co.jp/Bookend/2172/card/ed.html)). But thanks to the translation team, they activated it for everyone to experience.
 
-For (4), you need to enter the Training facilities in some towns and trade all the required cards to unlock them. You're free to do them as soon as possible or later on, but the one in the Mercenary Fort is missable as soon as the end of Chapter 2!
+For (4), you need to enter the Training facilities in certain towns and trade all the required cards to unlock them. You're free to do them as soon as possible or later on, but the one in the Mercenary Fort is missable as soon as the end of Chapter 2!
 
 The 2 achievements I want to talk about from (3) and (5) are:
-* Forget about doing [The Mad Prince](https://retroachievements.org/achievement/538874) on NG, you need to prepare a very good deck to attempt that and that's impossible on your first run.
-* The only reason [Templeton's Student](https://retroachievements.org/achievement/538891) is missable is because of 1 location that needs to be unlocked in Ryube. Make it a habit that each time you enter a new town to talk to every shopkeeper and you'll get it just fine.
+* [The Mad Prince](https://retroachievements.org/achievement/538874): Forget about doing this on NG, you need to prepare a very good deck to attempt that and that's impossible on your first run.
+* [Templeton's Student](https://retroachievements.org/achievement/538891): The only reason this is missable is because of 1 location that needs to be unlocked in Ryube. Make it a habit that each time you enter a new town to talk to every shopkeeper and you'll get it just fine.
 
 You can read additional tips in the translation group's page if you're struggling, these tips are still things you can learn just by yourself but just in case: https://www.gamebrew.org/wiki/Gensou_Suikoden_Card_Stories_GBA
 
-Now for the endings. It's pretty simple, you start at 0 points, you lose or gain points depending on some choices. If you have more than 0 points, the 2nd ending will be available. If you have more than 3, the 3rd ending will be available.
+Now for the endings. It's pretty simple, you start with 0 points, you lose or gain points depending on some choices. If you have more than 0 points, the second ending will be available. If you have more than 3, the third ending will be available.
 
 <table>
   <tr>
@@ -96,9 +96,9 @@ Now for the endings. It's pretty simple, you start at 0 points, you lose or gain
 ***
 
 ## Step 2: Challenges and Optional Dungeons Venturing
-There are 13 achievements for various challenges with cards/deck setup. 10 of them (at the bottom of the achievement list) are for restricting the usage of certain cards which give you an advantage in those specific fights by either bringing down the required VP from the player or increasing the enemy's accompanied with a line from the related character. [The Toran Republic Might](https://retroachievements.org/achievement/540072) is pretty simple. [The Mad Prince](https://retroachievements.org/achievement/538874) is one of those "unwinnable" fights, you'll need to prepare a good deck to counter his duels and rack up VPs quickly or survive enough to make him run out of cards. [As It Was Meant to Be](https://retroachievements.org/achievement/538890) is a challenge to re-enact the event as played out in the original game. You'll need a bunch of "Teleport" cards and characters geared for BLD and MIL to also counter his mission cards. Good luck!
+There are 13 achievements for various challenges with cards/deck setup. 10 of them (at the bottom of the achievement list) are for restricting the usage of certain cards which give you an advantage in those specific fights by either bringing down the required VP from the player or increasing the enemy's accompanied with a line from a character related to that event. [The Toran Republic Might](https://retroachievements.org/achievement/540072) is pretty simple, and isn't part of the previously mentioned group. [The Mad Prince](https://retroachievements.org/achievement/538874) is one of those "unwinnable" fights, you'll need to prepare a good deck to counter his duels and rack up VPs quickly or survive enough to make him run out of cards. [As It Was Meant to Be](https://retroachievements.org/achievement/538890) is a challenge to re-enact the event as played out in the original game. You'll need a bunch of "Teleport" cards and characters geared for BLD and MIL to also counter his mission cards. Good luck!
 
-Now for (6), when you go to any optional dungeon, you'll notice that they're randomly generated along with their content; chests, layout, visible enemies (on top of random encounters). Among these are NPCs with interactions from fighting them or simply just talking to them. Technically, all NPCs except for two are missable if you reach the epilogue, but I only noted those that have a much earlier missable point than reaching Chaper 10. Some have a very tight window! Besides the trader version of Lorelai (read the warnings part), I want to mention that if you meet Sierra, don't worry about recipes and give whatever she wants, if you have it.
+Now for (6), when you go to any optional dungeon, you'll notice that they're randomly generated along with their content; chests, layout, visible enemies (on top of random encounters). Among these are NPCs with different interactions from fighting them to just simply just talking to them. Technically, all NPCs except for two are missable if you reach the last chapter or the epilogue, but I only noted those that have a much earlier cut-off point than Chaper 10 to be missable. Some have a very tight window! Besides the trader version of Lorelai (read the warnings part), I want to mention that if you meet Sierra, don't worry about recipes and give whatever she wants, if you have it.
 
 I'll list here the starting and ending points of the NPCs' availability, and order them.
 
@@ -122,7 +122,7 @@ I'll list here the starting and ending points of the NPCs' availability, and ord
     <td>Lorelai (Trader)</td>
     <td>After meeting Nanami in Ch.2</td>
     <td>After taking over Matilda, end of Ch.9</td>
-    <td><b>BUGGED❗</b> She's rarer than the merchant version so you don't have to worry too much, but when you do and she asks you if you have X cards to trade with, REFUSE and you'll be fine. Only bugged in the English patched version.</td>
+    <td><b>BUGGED❗</b> She's rarer than the merchant version so you don't have to worry too much about meeting her, but when you do and she asks you if you have X cards to trade with, REFUSE and you'll be fine. Only bugged in the English patched version.</td>
   </tr>
 
   <tr><td>Flik</td><td>After meeting Nanami in Ch.2</td><td>Epilogue</td><td>	Technically that's the starting point but he didn't appear for me until Ch.3</td></tr>
