@@ -179,7 +179,15 @@ Requires backtracking.
 
 No achievements.
 
-**Level 21: Toxic Waste**
+**Level 21: Generation Room**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+* [I am watching everything that you are doing](https://retroachievements.org/achievement/82984)
+
+**Level 22: Toxic Waste**
 
 Fully completable on your first time through.
 
@@ -187,7 +195,7 @@ Achievements Unlocked:
 
 * [Donkey Kong 3D](https://retroachievements.org/achievement/82985)
 
-**Level 22: Boss - Pinstripe Potoroo**
+**Level 23: Boss - Pinstripe Potoroo**
 
 Fully completable on your first time through.
 
@@ -197,7 +205,7 @@ Achievements Unlocked:
 
 * [Pinstripe Patooey](https://retroachievements.org/achievement/82945)
 
-**Level 23: The High Road**
+**Level 24: The High Road**
 
 Fully completable on your first time through.
 
@@ -205,7 +213,7 @@ Achievements Unlocked:
 
 * [Javali's Revenge](https://retroachievements.org/achievement/82986)
 
-**Level 24: Slippery Climb**
+**Level 25: Slippery Climb**
 
 Fully completable on your first time through.
 
@@ -213,13 +221,13 @@ Achievements Unlocked:
 
 * [Rainy Towers](https://retroachievements.org/achievement/82987)
 
-**Level 25: Lights Out**
+**Level 26: Lights Out**
 
 Requires backtracking.
 
 No achievements.
 
-**Level 26: Jaws Of Darkness**
+**Level 27: Jaws Of Darkness**
 
 Fully completable on your first time through.
 
@@ -231,7 +239,7 @@ Achievements Unlocked:
 
 * [Cortex's Terrifying Trial](https://retroachievements.org/achievement/82995)
 
-**Level 27: Castle Machinery**
+**Level 28: Castle Machinery**
 
 Fully completable on your first time through.
 
@@ -239,7 +247,7 @@ Achievements Unlocked:
 
 * [So Close... but yet so far...](https://retroachievements.org/achievement/82990)
 
-**Level 28: Boss - N.Brio**
+**Level 29: Boss - N.Brio**
 
 Fully completable on your first time through.
 
@@ -249,21 +257,20 @@ Achievements Unlocked:
 
 * [Crashed and Smashed](https://retroachievements.org/achievement/83002)
 
-**Level 29: The Lab**
-
+**Level 30: The Lab**
 Fully completable on your first time through.
 
 Achievements Unlocked:
 
 * [Tawna! Wait for me!](https://retroachievements.org/achievement/82991)
 
-**Level 30: The Great Hall**
+**Level 31: The Great Hall**
 
 Requires backtracking.
 
 No achievements.
 
-**Level 31: Boss - Neo Cortex**
+**Level 32: Boss - Neo Cortex**
 
 Fully completable on your first time through.
 
@@ -338,6 +345,12 @@ Achievements Unlocked:
 Achievements Unlocked:
 
 **[Cortex Got The Power!](https://retroachievements.org/achievement/82983)**
+
+**Revisiting Lights Out**
+
+Achievements Unlocked:
+
+* [I Can't See Anything!](https://retroachievements.org/achievement/82988)
 
 **Congratulations, you have completed Crash Bandicoot!**
 
