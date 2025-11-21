@@ -45,6 +45,8 @@ _Escape the Underground Sewer_
 `STORY RELATED`
 
 This will unlock after escaping the first map.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598252.png">
 
@@ -84,7 +86,7 @@ Located at the top-left corner of the Northwest Area is a staircase. When you en
 _Partner up with Kamiya in Little Jamaica_
 </pre></big>
 
-If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar. If you miss your opportunity here, he can also join you in the Livestock Area.
+If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar in the Northwest Area.
 
 ***
     
@@ -111,6 +113,12 @@ _Scare Mario away_
 `MISSABLE`
 
 Any time after recruiting Kamiya, return to the Southeast area and go to the hallway on the map that's the furthest west (refer to the image below). Once you arrive, a unique scene between Mario and Kamiya will play out.
+
+<details>
+  <summary>Mario's Location</summary>
+
+<img src="https://i.imgur.com/mVx2kVK.jpeg" width="720">
+</details>
 
 ***
     
@@ -141,8 +149,8 @@ This will unlock after receiving the Green Card from "Pheromone" Mayumi.
 ***
 
 > [!NOTE] 
-> You can make a back-up save in the 3rd slot before choosing who to give the headphones to. I recommend just loading your slot prior to recruiting Kamiya, as you'll need him in this area for an achievement, but if you already have it, this is an option.
-> The next choice you make will set your game on a specific route, changing the areas of the game you'll visit.
+> * You can make a back-up save in the 3rd slot before choosing who to give the headphones to, but I recommend just loading your slot prior to recruiting Kamiya, as you'll need him in this area for an achievement. If you already have that achievement, this is an option.
+> * The next choice you make will set your game on a specific route, changing the areas of the game you'll visit.
 
 ***
     
@@ -179,7 +187,12 @@ This will unlock after giving the headphones to Mika. Make sure you interact wit
 _Reach the second floor of the Tokyo Mesh_
 </pre></big>
 
-    
+`STORY RELATED`
+
+This will unlock after using the Stairwell Key to continue onwards.
+
+***
+   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604707.png">
 
 <big><pre>
@@ -187,6 +200,16 @@ _Reach the second floor of the Tokyo Mesh_
 _Find the Livestock Area Pass_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after picking up the Livestock Area Pass.
+
+***
+
+> [!NOTE] 
+> Make a back-up save after entering the Livestock Area. We'll be reloading this for Kamiya's 2nd recruitment achievement.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605968.png">
 
@@ -194,6 +217,27 @@ _Find the Livestock Area Pass_
 [Wait A Minute... (3)](https://retroachievements.org/achievement/533803)
 _Leno remembered who you are and gave you the Research Area Pass_
 </pre></big>
+
+`MISSABLE`
+
+In order to earn this achievement, You first need to talk to Leno in the Square at 1F Southeast Area. After doing so, progress through the game until you reach the 2F Livestock Area. Here you'll need to locate him again in order to progress the story. Once you find him, he'll mention talking to you before, and the achievement will unlock.
+
+
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606042.png">
+
+<big><pre>
+[He's a Part of Me Now! (2)](https://retroachievements.org/achievement/533842)
+_Witness the extent of Kamiya's insanity in the Livestock Area_
+</pre></big>
+
+`MISSABLE`
+
+You can only acquire this if you partnered up with Kamiya in the Little Jamaica bar. After making your way to the Livestock Area, take the first path you can up north and an NPC named Maruho will appear. He'll get into an altercation with Kamiya, and you'll be given a prompt asking if you want to stop him. Choose "No" and a unique scene will play out.
+
+***
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605984.png">
@@ -203,6 +247,38 @@ _Leno remembered who you are and gave you the Research Area Pass_
 _Receive your reward for passing Murami's test_
 </pre></big>
 
+`STORY RELATED`
+
+In the middle of the 2F Livestock Area, you can find an NPC named "Believer" Murami. When you talk to him, choose yes and answer his questions. There's no penalty for failing, so you can keep trying until you get the correct answers, but I'll list them below.
+
+<details>
+  <summary>Answers</summary>
+
+* The white crow
+* Adults
+* The ocean
+</details>
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611198.png">
+
+<big><pre>
+[Surpassing Expectations (2)](https://retroachievements.org/achievement/537980)
+_Meet Razzo in the 2F Livestock Area_
+</pre></big>
+
+`MISSABLE`
+
+In the middle of the 2F Livestock Area, you can enter a room to meet an NPC named Razzo. Doing so will unlock the achievement. Refer to the image below if you need help.
+
+<details>
+  <summary>Razzo's Location</summary>
+
+<img src="https://i.imgur.com/0ksOR7M.jpeg" width="720">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606037.png">
 
@@ -211,22 +287,12 @@ _Receive your reward for passing Murami's test_
 _Partner up with Kamiya at the 2F Livestock Area_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606042.png">
+***
 
-<big><pre>
-[He's a Part of Me Now! (2)](https://retroachievements.org/achievement/533842)
-_Witness the extent of Kamiya's insanity in the Livestock Area_
-</pre></big>
+> [!NOTE] 
+> Make a back-up save when entering the Research Area. We'll be reloading this for Ivanoff's achievements.
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611198.png">
-
-<big><pre>
-[Surpassing Expectations (2)](https://retroachievements.org/achievement/537980)
-_Meet Razzo in the 2F Livestock Area_
-</pre></big>
-
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623488.png">
 
@@ -235,6 +301,24 @@ _Meet Razzo in the 2F Livestock Area_
 _Assemble a Fake Pass_
 </pre></big>
 
+`STORY RELATED`
+
+You'll earn this after crafting the Fake Pass.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623845.png">
+
+<big><pre>
+[Icebreaker (1)](https://retroachievements.org/achievement/549145)
+_Stop the cold air flowing into the Research Area_
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after you shut off the valve in the 2F Research Area.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623505.png">
 
@@ -243,6 +327,9 @@ _Assemble a Fake Pass_
 _Partner up with Ivanoff in 2F Research Area_
 </pre></big>
 
+If you currently have no partner (your previous partner was killed or taken by the creature), Ivanoff will join you when you enter one of the large red doors on the 2nd floor of the Research Area.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623775.png">
 
@@ -251,14 +338,56 @@ _Partner up with Ivanoff in 2F Research Area_
 _Acquire the Red Card from Leno_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623845.png">
+`STORY RELATED`
+
+This will unlock after returning to Leno and receiving the Red Card.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623862.png">
 
 <big><pre>
-[Icebreaker (1)](https://retroachievements.org/achievement/549145)
-_Stop the cold air flowing into the Research Area_
+[Sherlock (3)](https://retroachievements.org/achievement/549151)
+_Find Miyake and Kojima_
 </pre></big>
 
+`STORY RELATED` `MISSABLE`
+
+This achievement is only missable if you're on Mika's route. If you're on Sugiya's, you'll need to find both of them to progress the story. This will unlock after turning both of them in, then returning to Leno for your reward.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624774.png">
+
+<big><pre>
+[Mixtape (1)](https://retroachievements.org/achievement/550131)
+_Acquire the CD-ROM in the Factory Area_
+</pre></big>
+
+`MISSABLE`
+
+After entering the 2F Factory area, there's a door you can enter to the top left of the map containing the NPC "Soulful" Tsuteo. Talk to him and he'll give you the CD-ROM.
+
+<details>
+  <summary>Tsuteo's Location</summary>
+
+<img src="https://i.imgur.com/3JCOoWT.jpeg" width="720">
+</details>
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624773.png">
+
+<big><pre>
+[A Friend of My Friend Is My Friend (2)](https://retroachievements.org/achievement/550129)
+_Get Tetsuo to help you with the Elevator_
+</pre></big>
+
+`STORY RELATED`
+
+This can only be earned if you're currently on Sugiya's route, and will unlock after getting Tetsuo to investigate the elevator.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623861.png">
 
@@ -267,30 +396,11 @@ _Stop the cold air flowing into the Research Area_
 _Get the Differential Switchboard from Rhys_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623862.png">
+`STORY RELATED`
 
-<big><pre>
-[Sherlock (3)](https://retroachievements.org/achievement/549151)
-_Find Miyake and Kojima_
-</pre></big>
+This can only be earned if you're on Mika's route, and will unlock after retrieving the Differential Switchboard from Rhys.
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624773.png">
-
-<big><pre>
-[A Friend of My Friend Is My Friend (2)](https://retroachievements.org/achievement/550129)
-_Get Tetsuo to help you with the Elevator_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624774.png">
-
-<big><pre>
-[Mixtape (1)](https://retroachievements.org/achievement/550131)
-_Acquire the CD-ROM in the Factory Area_
-</pre></big>
-
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624776.png">
 
@@ -299,13 +409,33 @@ _Acquire the CD-ROM in the Factory Area_
 _Crash down to the third floor of the Tokyo Mesh_
 </pre></big>
 
-    
+`STORY RELATED`
+
+This will unlock after repairing the elevator and reaching the next zone.
+
+***
+  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624785.png">
 
 <big><pre>
 [Photojournalist, At Your Service (2)](https://retroachievements.org/achievement/550149)
 _Partner up with Rene on 3F Officer's Rooms_
 </pre></big>
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625810.png">
+
+<big><pre>
+[Nice Job, Doofus (2)](https://retroachievements.org/achievement/550834)
+_Get Kajiwara to help you out of your predicament_
+</pre></big>
+
+`MISSABLE`
+
+In the center of the 3F Officer's Rooms is a door that will take you the Command Center. Crossing over to the other side will lead you back to the Officer's Rooms, but you'll now be on the east side of the map. As you explore, you'll evenetually pass over an escalator, trapping you on the east side of the zone. Locate the room that contains Kajiwara, then locate the locked metal gate around the corner from his room and interact with it to find it locked. Go back to Kajiwara, and he'll unlock it momentarily, granting you the achievement.
+
+***
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625763.png">
@@ -315,14 +445,11 @@ _Partner up with Rene on 3F Officer's Rooms_
 _Acquire the Blue Card_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625810.png">
+`STORY RELATED`
 
-<big><pre>
-[Nice Job, Doofus (2)](https://retroachievements.org/achievement/550834)
-_Get Kajiwara to help you out of your predicament_
-</pre></big>
+This will unlock after receiving (or taking) the Blue Card.
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/626950.png">
 
@@ -331,6 +458,11 @@ _Get Kajiwara to help you out of your predicament_
 _Find out what the CD-ROM contains_
 </pre></big>
 
+`MISSABLE`
+
+This achievement requires a few steps. First, when you're on the 2nd floor of the Mesh, you'll be tasked with finding Miyake and Kojima for the Factory Area Pass. Once you have that, head to the Factory and locate the NPC named Tsuteo to receive the CD-ROM. Finally, once you've unlocked the secret staircase in the 3F Officer's Rooms, you'll eventually find yourself in a room where you need to insert 3 cards into a terminal (coming here is part of the story, you can't miss it). In the same room is a computer. Insert the CD-ROM for a secret note and your achievement. Refer to the "Sherlock" and "Mixtape" achievements for more info on the earlier steps.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627006.png">
 
@@ -339,6 +471,11 @@ _Find out what the CD-ROM contains_
 _Enter the Hive without Rene's help_
 </pre></big>
 
+`MISSABLE`
+
+In order to earn this achievement, you'll first need to get Rene killed while in the 3F Officer's Rooms, then complete the next few areas alone.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627007.png">
 
@@ -347,6 +484,11 @@ _Enter the Hive without Rene's help_
 _Enter the Hive_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after the major cutscene in the Great Hall.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627009.png">
 
@@ -546,7 +688,7 @@ _Re-unite with someone you thought lost_
 
 # Maps
 
-### Underground Sewer - 1st Half
+### 1F Underground Sewer - 1st Half
 <img src="https://i.imgur.com/JS4DxaS.jpeg" width="720">
 
 1) The metal door that you can hide in for the "Safe Haven" achievement.
@@ -558,7 +700,7 @@ _Re-unite with someone you thought lost_
 
 ***
 
-### Southwest Area
+### 1F Southwest Area
 
 <img src="https://i.imgur.com/QnpRRc3.jpeg" width="720">
 
@@ -567,7 +709,7 @@ _Re-unite with someone you thought lost_
 
 ***
 
-### Northwest Area
+### 1F Northwest Area
 
 <img src="https://i.imgur.com/vNQ1ocS.jpeg" width="720">
 
@@ -577,19 +719,19 @@ _Re-unite with someone you thought lost_
 
 ***
 
-### Hidden Passage 1
+### 1F Hidden Passage 1
 
 <img src="https://i.imgur.com/74bdvJk.png" width="720">
 
 ***
 
-### Northeast Area
+### 1F Northeast Area
 
 <img src="https://i.imgur.com/cQlUhN5.jpeg" width="720">
 
 ***
 
-### Southeast Area
+### 1F Southeast Area
 
 <img src="https://i.imgur.com/MP8J0Vj.jpeg" width="720">
 
@@ -597,8 +739,62 @@ _Re-unite with someone you thought lost_
 
 ***
 
-### Hidden Passage 2
+### 1F Hidden Passage 2
 
 <img src="https://i.imgur.com/xEL4fpQ.png" width="720">
 
 ***
+
+### 2F Residential Area
+
+<img src="https://i.imgur.com/o6tIr5Z.jpeg" width="720">
+
+1) If you're on Mika's playthrough, you can earn Rhys' story progression achievement.
+
+***
+
+### 2F Livestock Area
+
+<img src="" width="720">
+
+1) If you spoke to Leno at the Square in the 1F Southeast Area, you can unlock the "Wait A Minute..." achievement here.
+2) If Kamiya is in your party, you can interact with Maruho for the "He's A Part Of Me Now!" achievement.
+3) Speaking to Razzo will unlock the Surpassing Expectations" achievement.
+4) Kamiya can partner up with you here.
+
+***
+
+### 2F Research Area
+
+<img src="https://i.imgur.com/ZutzIr6.jpeg" width="720">
+<img src="https://i.imgur.com/MDmH1pf.jpeg" width="720">
+
+1) Ivanoff can partner up with you here.
+
+***
+
+### 2F Factory Area
+
+<img src="https://i.imgur.com/ePPmUKa.jpeg" width="720">
+
+1) If you're on Sugiya's route, you can earn Tetsuo's story progression achievement.
+2) Speaking with Tsuteo will get you the CD-ROM, which we'll need for an achievement later on.
+
+***
+
+### 3F Officer's Rooms
+
+<img src="https://i.imgur.com/VdB3iFn.jpeg" width="720">
+<img src="https://i.imgur.com/mv2jUMb.jpeg" width="720">
+
+1) Rene can partner up with you here.
+2) You can speak to Kajiwara before you enter the Blue Door and disable the alarm to earn the "Nice Job, Doofus" achievement.
+
+***
+
+### 3F Command Center
+
+<img src="https://i.imgur.com/W9nMAps.jpeg" width="720">
+<img src="https://i.imgur.com/tAVoMRs.jpeg" width="720">
+
+1) You can insert the CD-ROM into the computer in this room for the "Whoops! You Have to Put the CD in Your Computer" achievement.
