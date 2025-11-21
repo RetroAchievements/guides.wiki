@@ -435,7 +435,7 @@ _Get Kajiwara to help you out of your predicament_
 
 `MISSABLE`
 
-In the center of the 3F Officer's Rooms is a door that will take you the Command Center. Crossing over to the other side will lead you back to the Officer's Rooms, but you'll now be on the east side of the map. As you explore, you'll evenetually pass over an escalator, trapping you on the east side of the zone. Locate the room that contains Kajiwara, then locate the locked metal gate around the corner from his room and interact with it to find it locked. Go back to Kajiwara, and he'll unlock it momentarily, granting you the achievement.
+In the center of the 3F Officer's Rooms is a door that will take you the Command Center. Crossing over to the other side will lead you back to the Officer's Rooms, but you'll now be on the east side of the map. As you explore, you'll eventually pass over an escalator, trapping you on the east side of the zone. Locate the room that contains Kajiwara, then locate the locked metal gate around the corner from his room and interact with it to find it locked. Go back to Kajiwara, and he'll unlock it momentarily, granting you the achievement.
 
 ***
 
@@ -549,7 +549,13 @@ _Share your joy with That Which Quivers_
 
 `MISSABLE`
 
-If we were to translate the Hive: Reactor Room map into a clock, That Which Quivers room would be roughly at 3 o'clock. A teleporter you need to take to progress the zone will drop you right in front of his door, so he's kind of hard to miss. He'll ask you if he can eat your Joy. Choose yes. Nothing bad will happen.
+If we were to translate the Hive: Reactor Room map into a clock, That Which Quivers room would be roughly at 3 o'clock. A teleporter you need to take to progress the zone will drop you right in front of his door, so he's kind of hard to miss. He'll ask you if he can eat your Joy. Choose yes. Nothing bad will happen. Refer to the image below for help.
+
+<details>
+  <summary>Quivers Location</summary>
+
+<img src="https://i.imgur.com/90Qz8hC.jpeg" width="720">
+</details>
 
 ***
     
