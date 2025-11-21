@@ -29,7 +29,7 @@ Achievements Unlocked:
 
 **Level 2: Jungle Rollers**
 
-Requires backtracking (green gem).
+Requires backtracking.
 
 Achievement Unlocked: 
 
