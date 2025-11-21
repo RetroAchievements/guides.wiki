@@ -6,7 +6,7 @@ There are 46 achievements and 460 points to collect.
 
 **Tips**
 
-Each level (except bosses) will have a gem to collect. To collect a gem, you need to break all boxes without dying. NOTE: The bonuses like Tawna/N.Brio do not count.
+Each level (except bosses) will have a gem to collect. To collect a gem, you need to break all boxes without dying. NOTE: The bonuses like Tawna/N.Brio do not count towards the box total.
 
 To save during the game, you'll have to access Tawna bonuses or collect gems. Save whenever possible.
 
