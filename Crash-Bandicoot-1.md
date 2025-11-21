@@ -341,6 +341,7 @@ Achievements Unlocked:
 
 **Congratulations, you have completed Crash Bandicoot!**
 
+* [A Shining Ending](https://retroachievements.org/achievement/82996)
 
 
 
