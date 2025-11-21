@@ -422,6 +422,8 @@ This will unlock after repairing the elevator and reaching the next zone.
 _Partner up with Rene on 3F Officer's Rooms_
 </pre></big>
 
+If you currently have no partner (your previous partner was killed or taken by the creature), Rene will join you after taking a few steps into the 3F Officer's Rooms.
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/625810.png">
@@ -497,6 +499,9 @@ This will unlock after the major cutscene in the Great Hall.
 _Partner up with That Which Wanders_
 </pre></big>
 
+If you currently have no partner (your previous partner was killed or taken by the creature), That Which Wanders will join you after taking a few steps into the Hive: Outskirts.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627019.png">
 
@@ -505,6 +510,11 @@ _Partner up with That Which Wanders_
 _Find the Ebony Stone_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after collecting the Ebony Stone from the rubble.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627020.png">
 
@@ -513,6 +523,9 @@ _Find the Ebony Stone_
 _Witness an altercation between That Which Wanders and That Which Crawls_
 </pre></big>
 
+`MISSABLE`
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627021.png">
 
@@ -521,6 +534,24 @@ _Witness an altercation between That Which Wanders and That Which Crawls_
 _Share your revulsion with That Which Feeds_
 </pre></big>
 
+`MISSABLE`
+
+At the top right of the Hive: Outskirts zone is a door containing the NPC That Which Feeds. He'll ask you if he can eat your Revulsion. Choose yes. Nothing bad will happen.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627077.png">
+
+<big><pre>
+[Why? (2)](https://retroachievements.org/achievement/552116)
+_Share your joy with That Which Quivers_
+</pre></big>
+
+`MISSABLE`
+
+If we were to translate the Hive: Reactor Room map into a clock, That Which Quivers room would be roughly at 3 o'clock. A teleporter you need to take to progress the zone will drop you right in front of his door, so he's kind of hard to miss. He'll ask you if he can eat your Joy. Choose yes. Nothing bad will happen.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627076.png">
 
@@ -529,15 +560,12 @@ _Share your revulsion with That Which Feeds_
 _Find the Vermillion Stone_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627077.png">
+`STORY RELATED`
 
-<big><pre>
-[Why? (2)](https://retroachievements.org/achievement/552116)
-_Share your joy with That Which Quivers_
-</pre></big>
+This will unlock after collecting the Vermillion Stone from the reactor.
 
-    
+***
+      
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627250.png">
 
 <big><pre>
@@ -545,6 +573,11 @@ _Share your joy with That Which Quivers_
 _Receive Razzo's bio-electric data_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after Razzo gives you his bio-electric data in Data Storage.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627255.png">
 
@@ -553,7 +586,19 @@ _Receive Razzo's bio-electric data_
 _Decompress Leno and Harasho_
 </pre></big>
 
+`MISSABLE`
+
+After finding the Decompression Module in Data Storage, there will be 2 specific data nodes (the yellow orbs) that you need to interact with to decompress these guys. Harasho is on the bottom left of the 1st floor, and Leno is to the left of the staircase on the 2nd floor. Refer to the images below for their locations.
+
+<details>
+  <summary>Data Locations</summary>
+
+<img src="https://i.imgur.com/USE3ZR2.jpeg" width="720">
+<img src="https://i.imgur.com/PPg0dL3.jpeg" width="720">
+</details>
     
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627256.png">
 
 <big><pre>
@@ -561,6 +606,11 @@ _Decompress Leno and Harasho_
 _Be granted full security clearance by That Which Divides_
 </pre></big>
 
+`MISSABLE`
+
+After speaking with the Ancient Memory and triggering the monster to spawn in Data Storage, return to any of That Which Divides locations and speak with them one more time to gain Full Access.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627257.png">
 
@@ -569,6 +619,11 @@ _Be granted full security clearance by That Which Divides_
 _Acquire the Nacre Stone_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after receiving the stone from That Which Judges.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627299.png">
 
@@ -798,3 +853,45 @@ _Re-unite with someone you thought lost_
 <img src="https://i.imgur.com/tAVoMRs.jpeg" width="720">
 
 1) You can insert the CD-ROM into the computer in this room for the "Whoops! You Have to Put the CD in Your Computer" achievement.
+
+***
+
+### Great Hall
+
+<img src="https://i.imgur.com/NLtYRhy.jpeg" width="720">
+
+***
+
+### 4F Isolated Floor
+
+<img src="https://i.imgur.com/kMRaTu6.jpeg" width="720">
+
+***
+
+### Hive: Outskirts
+
+<img src="https://i.imgur.com/ReyWYK0.jpeg" width="720">
+
+1) That Which Wanders can partner up with you here.
+2) If That Which Wanders is your companion, you can earn the "That Which Doesn't Know Its Place" achievement.
+3) You can share your Repulsion with That Which Feeds for the "A Succulent Meal" achievement.
+
+***
+
+### Hive: Reactor Room
+
+<img src="https://i.imgur.com/tF0qLxC.jpeg" width="720">
+
+1) You can share your Joy with That Which Quivers for the "Why?" achievement.
+2) There are more teleporters than the ones I labelled. The ones I did are just the fastest/safest route through the area.
+
+***
+
+### Hive: Data Storage Room
+
+<img src="https://i.imgur.com/0XuLwGd.jpeg" width="720">
+<img src="https://i.imgur.com/hjh3Cpz.jpeg" width="720">
+
+1) After finding the Decompression Module, interact with these 2 data nodes (yellow orbs) for the "CHD" achievement.
+2) If you have a companion with you, this will lock you into their ending. It isn't optional, I just felt it was good to point out.
+3) After speaking with the Ancient Memory and triggering the monster to spawn, you can talk to That Which Divides once more for the "Full Access Granted" achievement.
