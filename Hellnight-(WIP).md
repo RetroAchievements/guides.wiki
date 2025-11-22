@@ -494,6 +494,12 @@ _Get Kajiwara to help you out of your predicament_
 
 In the center of the 3F Officer's Rooms is a door that will take you the Command Center. Crossing over to the other side will lead you back to the Officer's Rooms, but you'll now be on the east side of the map. As you explore, you'll eventually pass over an escalator, trapping you on the east side of the zone. Locate the room that contains Kajiwara, then locate the locked metal gate around the corner from his room and interact with it to find it locked. Go back to Kajiwara, and he'll unlock it momentarily, granting you the achievement.
 
+<details>
+  <summary>Kajiwara's Location</summary>
+
+<img src="https://i.imgur.com/k2agOWZ.jpeg" width="720">
+</details>
+
 ***
 
     
@@ -511,7 +517,7 @@ This will unlock after receiving (or taking) the Blue Card.
 ***
 
 > [!WARNING]
-> Make a back-up save in the 3F Officer's Rooms. We'll be reloading this for That Which Wander's achievements. It's found a few areas later, but if you have a partner when entering the 3F Officer's Rooms, there will be no way to get them killed before triggering the event.
+> Make a back-up save in the 3F Officer's Rooms. We'll be reloading this for That Which Wander's achievements. It's found a few areas later, but if you have a partner when entering the 3F Officer's Rooms, there will be no way to get them killed before triggering the event. I recommend using the Command Center transfer in the middle of the Officer's Rooms to make the save.
 
 ***
     
