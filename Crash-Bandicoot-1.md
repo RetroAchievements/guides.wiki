@@ -313,8 +313,8 @@ Achievements Unlocked:
 
 Achievements Unlocked:
 
-* [Shield Attacker - "[Shield Attacker ](https://retroachievements.org/achievement/82970)(10) (27)
-Destroy all the boxes from The Great Gate and collect the gem"](https://retroachievements.org/achievement/82970)
+[Shield Attacker - "Destroy all the boxes from The Great Gate and collect the gem"](https://retroachievements.org/achievement/82970)
+
 
 **Revisiting Upstream**
 
