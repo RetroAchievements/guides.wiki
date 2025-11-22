@@ -13,7 +13,7 @@ Each level (except bosses and the Great Hall) will have a gem to collect. To col
 
 To save during the game, you'll have to access Tawna bonuses or collect gems. Save whenever possible.
 
-To unlock 2 levels, you will need to collect 2 keys from the Cortex bonuses.
+To unlock 2 bonus levels, you will need to collect 2 keys from the Cortex bonuses.
 
 **Missables**
 
