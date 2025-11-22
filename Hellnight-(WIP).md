@@ -99,7 +99,7 @@ Located at the top-left corner of the Northwest Area is a staircase. When you en
 _Partner up with Kamiya in Little Jamaica_
 </pre></big>
 
-If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar in the Northwest Area.
+If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar in the Northwest Area. You need to come in here for a story item, so he's impossible to miss.
 
 ***
     
@@ -253,7 +253,7 @@ You can only acquire this if you're partnered with Kamiya and haven't triggered 
 <details>
   <summary>Maruho's Location</summary>
 
-<img src="https://i.imgur.com/0ksOR7M.jpeg" width="720">
+<img src="https://i.imgur.com/OC26jIi.jpeg" width="720">
 </details>
 
 ***
@@ -354,7 +354,7 @@ This will unlock after you shut off the valve in the 2F Research Area.
 _Partner up with Ivanoff in 2F Research Area_
 </pre></big>
 
-If you currently have no partner (your previous partner was killed or taken by the creature), Ivanoff will join you when you enter one of the large red doors on the 2nd floor of the Research Area.
+If you currently have no partner (your previous partner was killed or taken by the creature), Ivanoff will join you when you enter one of the large red doors on the 2nd floor of the Research Area. You need to come in here to progress the story, so he's impossible to miss.
 
 ***
     
@@ -428,6 +428,11 @@ _Get the Differential Switchboard from Rhys_
 This can only be earned if you're on Mika's route, and will unlock after retrieving the Differential Switchboard from Rhys.
 
 ***
+
+> [!WARNING]
+> Make a back-up save when entering the Research Area. We'll be reloading this for Rene's achievements. She's found in the next area, but if you have a partner when entering the 3F Officer's Rooms, there will be no way to get them killed before triggering her event.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/624776.png">
 
@@ -477,6 +482,11 @@ _Acquire the Blue Card_
 `STORY RELATED`
 
 This will unlock after receiving (or taking) the Blue Card.
+
+***
+
+> [!WARNING]
+> Make a back-up save in the 3F Officer's Rooms. We'll be reloading this for That Which Wander's achievements. It's found a few areas later, but if you have a partner when entering the 3F Officer's Rooms, there will be no way to get them killed before triggering the event.
 
 ***
     
