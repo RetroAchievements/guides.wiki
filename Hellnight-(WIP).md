@@ -937,7 +937,7 @@ _Finish the Game with Kamiya's Ending_
 
 ### 3F Officer's Rooms
 
-<img src="https://i.imgur.com/VdB3iFn.jpeg" width="720">
+<img src="https://i.imgur.com/cKe5myb.jpeg" width="720">
 <img src="https://i.imgur.com/mv2jUMb.jpeg" width="720">
 
 1) Rene can partner up with you here.
