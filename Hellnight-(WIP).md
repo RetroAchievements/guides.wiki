@@ -517,7 +517,7 @@ This will unlock after receiving (or taking) the Blue Card.
 ***
 
 > [!WARNING]
-> Make a back-up save in the 3F Officer's Rooms. We'll be reloading this for That Which Wander's achievements. It's found a few areas later, but if you have a partner when entering the 3F Officer's Rooms, there will be no way to get them killed before triggering the event. I recommend using the Command Center transfer in the middle of the Officer's Rooms to make the save.
+> Make a back-up save in the 3F Officer's Rooms. We'll be reloading this for That Which Wanders' achievements. It's found a few areas later, but if you have a partner when entering the Hive: Outskirts, there will be no way to get them killed before triggering the event. I recommend using the Command Center transfer in the middle of the Officer's Rooms to make the save.
 
 ***
     
@@ -530,7 +530,10 @@ _Find out what the CD-ROM contains_
 
 `MISSABLE`
 
-This achievement requires a few steps. First, when you're on the 2nd floor of the Mesh, you'll be tasked with finding Miyake and Kojima for the Factory Area Pass. Once you have that, head to the Factory and locate the NPC named Tsuteo to receive the CD-ROM. Finally, once you've unlocked the secret staircase in the 3F Officer's Rooms, you'll eventually find yourself in a room where you need to insert 3 cards into a terminal (coming here is part of the story, you can't miss it). In the same room is a computer. Insert the CD-ROM for a secret note and your achievement. Refer to the "Sherlock" and "Mixtape" achievements for more info on the earlier steps.
+This achievement requires a few steps. 
+* First, when you're on the 2nd floor of the Mesh, you'll be tasked with finding Miyake and Kojima for the Factory Area Pass. 
+* Once you have that, head to the Factory and locate the NPC named Tsuteo to receive the CD-ROM. 
+* Finally, once you've unlocked the secret staircase in the 3F Officer's Rooms, you'll soon find yourself in a room where you need to insert 3 cards into a terminal (coming here is part of the story, you can't miss it). In the same room is a computer. Insert the CD-ROM for a secret note and your achievement. Refer to the "Sherlock" and "Mixtape" achievements for more info on the earlier steps.
 
 ***
     
