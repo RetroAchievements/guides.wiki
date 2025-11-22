@@ -205,6 +205,19 @@ _Reach the second floor of the Tokyo Mesh_
 This will unlock after using the Stairwell Key to continue onwards.
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627358.png">
+
+<big><pre>
+[Wait... I Know You (2)](https://retroachievements.org/achievement/552351)
+_Re-unite with someone you thought lost_
+</pre></big>
+
+`MISSABLE`
+
+This can only be earned if Naomi got taken by the monster in 1F Northeast Area, and you currently have no partner. When you enter the 2F Residential Area, run forward and eventually there will be a branching path on your right. Skip it and take the next one, then enter the door. Naomi will be resting inside and rejoin as your partner.
+
+***
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604707.png">
 
@@ -811,12 +824,7 @@ _Finish the Game with Kamiya's Ending_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627358.png">
 
-<big><pre>
-[Wait... I Know You (2)](https://retroachievements.org/achievement/552351)
-_Re-unite with someone you thought lost_
-</pre></big>
 
     
 
