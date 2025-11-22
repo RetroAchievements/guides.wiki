@@ -3,7 +3,7 @@
 
 **Achievement Guide for Crash Bandicoot on RetroAchievements**
 
-This guide will state which gems are fully completable on their first access, also each achievement will be specified with the level.
+This guide will state which levels are fully completable on their first access, also each achievement will be specified with the level.
 
 There are 46 achievements and 460 points to collect.
 
