@@ -70,7 +70,7 @@ This will unlock after receiving the Mechanized Gate Key.
 ***
 
 > [!WARNING]
-> While you're in the Square, make sure you've spoken to "Sweeper" Leno. Doing so now is required for an achievement later on.
+> While you're in the Square where you get the Mechanized Gate Key, make sure you've spoken to "Sweeper" Leno. Doing so now is required for an achievement later on.
 
 ***
 
@@ -89,6 +89,12 @@ _Naomi has been taken by the monster_
 `MISSABLE`
 
 Located at the top-left corner of the Northwest Area is a staircase. When you enter it, Naomi will warn you that she doesn't feel safe climbing it. Ignore her and do so anyways.
+
+<details>
+  <summary>Stairs Location</summary>
+
+<img src="https://i.imgur.com/brdXLcG.jpeg" width="720">
+</details>
 
 ***
     
@@ -851,7 +857,7 @@ _Finish the Game with Kamiya's Ending_
 
 ### 1F Northwest Area
 
-<img src="https://i.imgur.com/oFTmYOs.jpeg" width="720">
+<img src="https://i.imgur.com/gfZeCVm.jpeg" width="720">
 
 1) Giving the headphones to Mika will set you on her route, changing the areas you visit in the game. I recommend doing her route on your 2nd run.
 2) If Naomi is your partner, she will tell you she doesn't want to climb the stairs. Do so anyways to unlock the "You've Been Careless" achievement.
