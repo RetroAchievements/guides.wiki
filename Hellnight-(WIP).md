@@ -33,6 +33,14 @@ _Seek safety behind a pair of steel doors_
 
 At the top right end of the first map will be a set of large metal doors. Open them, then head inside and close them to play a unique cutscene.
 
+<details>
+  <summary>Metal Door</summary>
+
+<img src="https://i.imgur.com/ETfqSec.png" width="720">
+<img src="https://i.imgur.com/VzfeDAQ.jpeg" width="720">
+</details>
+
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/598253.png">
@@ -61,7 +69,7 @@ This will unlock after receiving the Mechanized Gate Key.
 
 ***
 
-> [!NOTE]  
+> [!WARNING]  
 > Make a back-up save in the 2nd slot after passing through the Mechanized Gate into the Northwest Area. We'll be reloading this for Kamiya and his achievements.
 
 ***
@@ -150,7 +158,7 @@ This will unlock after receiving the Green Card from "Pheromone" Mayumi.
 
 > [!NOTE] 
 > * You can make a back-up save in the 3rd slot before choosing who to give the headphones to, but I recommend just loading your slot prior to recruiting Kamiya, as you'll need him in this area for an achievement. If you already have that achievement, this is an option.
-> * The next choice you make will set your game on a specific route, changing the areas of the game you'll visit.
+> * The next choice you make will set your game on a specific route. It doesn't really matter who you pick. Mika's route has one less required area than Sugiya's, so it's recommended to do Sugiya's first, get all of the missable achievements you can, then do Mika's on your next run.
 
 ***
     
@@ -163,7 +171,7 @@ _Return the headphones to Sugiya and get the Stairwell Key_
 
 `STORY RELATED`
 
-This will unlock after giving the headphones to Sugiya. I recommend doing this on your 1st run, as his route will give you more opportunities for achievements, making your next playthroughs shorter.
+This will unlock after giving the headphones to Sugiya. I recommend doing his route on your 1st run, as his route requires you to go to the 2F Factory Area. Doing this now can make your 2nd playthrough just a bit faster.
 
 ***
     
@@ -235,7 +243,13 @@ _Witness the extent of Kamiya's insanity in the Livestock Area_
 
 `MISSABLE`
 
-You can only acquire this if you partnered up with Kamiya in the Little Jamaica bar. After making your way to the Livestock Area, take the first path you can up north and an NPC named Maruho will appear. He'll get into an altercation with Kamiya, and you'll be given a prompt asking if you want to stop him. Choose "No" and a unique scene will play out.
+You can only acquire this if you're partnered with Kamiya and haven't triggered Maruho's event yet. After making your way to the Livestock Area, take the first path you can going north and an NPC named Maruho will appear. He'll get into an altercation with Kamiya, and you'll be given a prompt asking if you want to stop him. Choose "No" and a unique scene will play out.
+
+<details>
+  <summary>Maruho's Location</summary>
+
+<img src="https://i.imgur.com/0ksOR7M.jpeg" width="720">
+</details>
 
 ***
 
@@ -638,6 +652,17 @@ This will unlock after receiving the stone from That Which Judges.
 _Witness all of Naomi's exclusive events in the Conversion Room_
 </pre></big>
 
+`MISSABLE`
+
+Naomi has 6 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of her memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Naomi Memories</summary>
+
+<img src="https://i.imgur.com/zJBWQO1.jpeg" width="720">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627300.png">
 
@@ -646,6 +671,17 @@ _Witness all of Naomi's exclusive events in the Conversion Room_
 _Witness all of Kamiya's exclusive events in the Conversion Room_
 </pre></big>
 
+`MISSABLE`
+
+Kamiya has 5 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of his memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Kamiya Memories</summary>
+
+<img src="https://i.imgur.com/L24qjxj.jpeg" width="720">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627301.png">
 
@@ -654,6 +690,15 @@ _Witness all of Kamiya's exclusive events in the Conversion Room_
 _Witness all of Ivanoff's exclusive events in the Conversion Room_
 </pre></big>
 
+Ivanoff has 4 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of his memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Ivanoff Memories</summary>
+
+<img src="https://i.imgur.com/D2cgm22.jpeg" width="720">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627302.png">
 
@@ -662,6 +707,7 @@ _Witness all of Ivanoff's exclusive events in the Conversion Room_
 _Witness all of Rene's exclusive events in the Conversion Room_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627303.png">
 
@@ -670,6 +716,7 @@ _Witness all of Rene's exclusive events in the Conversion Room_
 _Witness all of That Which Wanders' exclusive events in the Conversion Room_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627304.png">
 
@@ -678,6 +725,7 @@ _Witness all of That Which Wanders' exclusive events in the Conversion Room_
 _Witness all of your own exclusive solo events in the Conversion Room_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627306.png">
 
@@ -686,6 +734,11 @@ _Witness all of your own exclusive solo events in the Conversion Room_
 _Acquire the Argent Stone_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after receiving the Argent Stone in the Conversion Room.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627352.png">
 
@@ -750,14 +803,9 @@ _Re-unite with someone you thought lost_
 # Maps
 
 ### 1F Underground Sewer - 1st Half
-<img src="https://i.imgur.com/JS4DxaS.jpeg" width="720">
+<img src="https://i.imgur.com/RmBRyZ3.jpeg" width="720">
 
 1) The metal door that you can hide in for the "Safe Haven" achievement.
-
-***
-
-### Underground Sewer- 2nd Half
-<img src="https://i.imgur.com/xILD7gH.jpeg" width="720">
 
 ***
 
@@ -772,7 +820,7 @@ _Re-unite with someone you thought lost_
 
 ### 1F Northwest Area
 
-<img src="https://i.imgur.com/vNQ1ocS.jpeg" width="720">
+<img src="https://i.imgur.com/oFTmYOs.jpeg" width="720">
 
 1) Giving the headphones to Mika will set you on her route, changing the areas you visit in the game. I recommend doing her route on your 2nd run.
 2) If Naomi is your partner, she will tell you she doesn't want to climb the stairs. Do so anyways to unlock the "You've Been Careless" achievement.
@@ -808,15 +856,16 @@ _Re-unite with someone you thought lost_
 
 ### 2F Residential Area
 
-<img src="https://i.imgur.com/o6tIr5Z.jpeg" width="720">
+<img src="https://i.imgur.com/gpa8z60.jpeg" width="720">
 
-1) If you're on Mika's playthrough, you can earn Rhys' story progression achievement.
+1) If Naomi was taken at the staircase in 1F Northwest Area, she can be found here for the "Wait...I Know You" achievement.
+2) If you're on Mika's playthrough, you can earn Rhys' story progression achievement.
 
 ***
 
 ### 2F Livestock Area
 
-<img src="" width="720">
+<img src="https://i.imgur.com/8q0nj3U.jpeg" width="720">
 
 1) If you spoke to Leno at the Square in the 1F Southeast Area, you can unlock the "Wait A Minute..." achievement here.
 2) If Kamiya is in your party, you can interact with Maruho for the "He's A Part Of Me Now!" achievement.
@@ -901,3 +950,12 @@ _Re-unite with someone you thought lost_
 1) After finding the Decompression Module, interact with these 2 data nodes (yellow orbs) for the "CHD" achievement.
 2) If you have a companion with you, this will lock you into their ending. It isn't optional, I just felt it was good to point out.
 3) After speaking with the Ancient Memory and triggering the monster to spawn, you can talk to That Which Divides once more for the "Full Access Granted" achievement.
+
+***
+
+### Hive: Altar
+
+<img src="https://i.imgur.com/OnCbr89.jpeg" width="720">
+<img src="https://i.imgur.com/LJ1JSoE.jpeg" width="720">
+
+1) The map will repeat 4 times (in different colors) for each altar. Each one will just be rotated.
