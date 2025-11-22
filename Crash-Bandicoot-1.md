@@ -1,5 +1,5 @@
 
-[![alt](url)](https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png)
+![alt](https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png)
 
 **Achievement Guide for Crash Bandicoot on RetroAchievements**
 
