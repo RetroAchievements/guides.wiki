@@ -535,6 +535,12 @@ This achievement requires a few steps.
 * Once you have that, head to the Factory and locate the NPC named Tsuteo to receive the CD-ROM. 
 * Finally, once you've unlocked the secret staircase in the 3F Officer's Rooms, you'll soon find yourself in a room where you need to insert 3 cards into a terminal (coming here is part of the story, you can't miss it). In the same room is a computer. Insert the CD-ROM for a secret note and your achievement. Refer to the "Sherlock" and "Mixtape" achievements for more info on the earlier steps.
 
+<details>
+  <summary>Computer</summary>
+
+<img src="https://i.imgur.com/sM67AXf.png" width="720">
+</details>
+
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627006.png">
