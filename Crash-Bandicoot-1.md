@@ -1,3 +1,6 @@
+
+[![alt](url)](https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png)
+
 **Achievement Guide for Crash Bandicoot on RetroAchievements**
 
 This guide will state which gems are fully completable on their first access, also each achievement will be specified with the level.
