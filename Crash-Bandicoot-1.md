@@ -348,7 +348,7 @@ Achievements Unlocked:
 
 **40/46** * [Paper Crash - "Destroy all the boxes from Rolling Stones and collect the gem"](https://retroachievements.org/achievement/82973)
 
-## **Revisiting: Native Fortress**
+## **Revisiting Native Fortress**
 
 Achievements Unlocked:
 
