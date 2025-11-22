@@ -119,6 +119,8 @@ Fully completable, level requires 2 full playthroughs.
 
 This level includes the only missable achievement.
 
+Go for the missable achievement on your first time through, then go for the gem on your second time through.
+
 Achievements Unlocked:
 
 * [The Lost Ruins](https://retroachievements.org/achievement/82978)
