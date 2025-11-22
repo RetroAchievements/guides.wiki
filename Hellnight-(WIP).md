@@ -69,6 +69,11 @@ This will unlock after receiving the Mechanized Gate Key.
 
 ***
 
+> [!WARNING]
+> While you're in the Square, make sure you've spoken to "Sweeper" Leno. Doing so now is required for an achievement later on.
+
+***
+
 > [!WARNING]  
 > Make a back-up save in the 2nd slot after passing through the Mechanized Gate into the Northwest Area. We'll be reloading this for Kamiya and his achievements.
 
@@ -156,7 +161,7 @@ This will unlock after receiving the Green Card from "Pheromone" Mayumi.
 
 ***
 
-> [!NOTE] 
+> [!WARNING]
 > * You can make a back-up save in the 3rd slot before choosing who to give the headphones to, but I recommend just loading your slot prior to recruiting Kamiya, as you'll need him in this area for an achievement. If you already have that achievement, this is an option.
 > * The next choice you make will set your game on a specific route. It doesn't really matter who you pick. Mika's route has one less required area than Sugiya's, so it's recommended to do Sugiya's first, get all of the missable achievements you can, then do Mika's on your next run.
 
@@ -214,7 +219,7 @@ This will unlock after picking up the Livestock Area Pass.
 
 ***
 
-> [!NOTE] 
+> [!WARNING] 
 > Make a back-up save after entering the Livestock Area. We'll be reloading this for Kamiya's 2nd recruitment achievement.
 
 ***
@@ -301,9 +306,17 @@ In the middle of the 2F Livestock Area, you can enter a room to meet an NPC name
 _Partner up with Kamiya at the 2F Livestock Area_
 </pre></big>
 
+If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the pen in the lower right corner of the central livestock area.
+
+<details>
+  <summary>Kamiya's Location</summary>
+
+<img src="https://i.imgur.com/bLNhA2S.jpeg" width="720">
+</details>
+
 ***
 
-> [!NOTE] 
+> [!WARNING] 
 > Make a back-up save when entering the Research Area. We'll be reloading this for Ivanoff's achievements.
 
 ***
