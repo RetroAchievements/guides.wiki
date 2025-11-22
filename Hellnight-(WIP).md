@@ -223,6 +223,12 @@ _Re-unite with someone you thought lost_
 
 This can only be earned if Naomi got taken by the monster in 1F Northeast Area, and you currently have no partner. When you enter the 2F Residential Area, run forward and eventually there will be a branching path on your right. Skip it and take the next one, then enter the door. Naomi will be resting inside and rejoin as your partner.
 
+<details>
+  <summary>Naomi's Location</summary>
+
+<img src="https://i.imgur.com/dIVoDJU.jpeg" width="720">
+</details>
+
 ***
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604707.png">
