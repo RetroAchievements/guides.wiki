@@ -908,7 +908,7 @@ _Finish the Game with Kamiya's Ending_
 
 ### 2F Livestock Area
 
-<img src="https://i.imgur.com/8q0nj3U.jpeg" width="720">
+<img src="https://i.imgur.com/XIEgByL.jpeg" width="720">
 
 1) If you spoke to Leno at the Square in the 1F Southeast Area, you can unlock the "Wait A Minute..." achievement here.
 2) If Kamiya is in your party, you can interact with Maruho for the "He's A Part Of Me Now!" achievement.
