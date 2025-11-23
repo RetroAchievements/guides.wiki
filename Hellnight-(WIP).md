@@ -823,6 +823,14 @@ That Which Wanders has 4 unique cutscenes that you can view in the Conversion Ro
 _Witness all of your own exclusive solo events in the Conversion Room_
 </pre></big>
 
+The MC has 4 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of his memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Your Memories</summary>
+
+<img src="https://i.imgur.com/Z7fj6SB.jpeg" width="720">
+</details>
+
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627306.png">
