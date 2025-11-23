@@ -129,7 +129,7 @@ This will unlock after receiving the Mechanized Gate Key.
 ***
 
 > [!WARNING]  
-> Make a back-up save in the 2nd slot after passing through the Mechanized Gate into the Northwest Area. We'll be reloading this for Kamiya and his achievements.
+> Make a back-up save in the 2nd slot after passing through the Mechanized Gate into the Northwest Area. We'll be reloading this for Kamiya and his achievements, as well as using this as the starting point for our 2nd playthrough.
 
 ***
 
@@ -158,6 +158,8 @@ Located at the top-left corner of the Northwest Area is a staircase. When you en
 [Handsome Killer (2)](https://retroachievements.org/achievement/527478)
 _Partner up with Kamiya in Little Jamaica_
 </pre></big>
+
+`MISSABLE`
 
 If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the bar in the Northwest Area. You need to come in here for a story item, so he's impossible to miss.
 
@@ -302,21 +304,6 @@ This will unlock after picking up the Livestock Area Pass.
 > Make a back-up save after entering the Livestock Area. We'll be reloading this for Kamiya's 2nd recruitment achievement.
 
 ***
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605968.png">
-
-<big><pre>
-[Wait A Minute... (3)](https://retroachievements.org/achievement/533803)
-_Leno remembered who you are and gave you the Research Area Pass_
-</pre></big>
-
-`MISSABLE`
-
-In order to earn this achievement, You first need to talk to Leno in the Square at 1F Southeast Area. After doing so, progress through the game until you reach the 2F Livestock Area. Here you'll need to locate him again in order to progress the story. Once you find him, he'll mention talking to you before, and the achievement will unlock.
-
-
-
-***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/606042.png">
 
@@ -334,6 +321,19 @@ You can only acquire this if you're partnered with Kamiya and haven't triggered 
 
 <img src="https://i.imgur.com/OC26jIi.jpeg" width="720">
 </details>
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/605968.png">
+
+<big><pre>
+[Wait A Minute... (3)](https://retroachievements.org/achievement/533803)
+_Leno remembered who you are and gave you the Research Area Pass_
+</pre></big>
+
+`MISSABLE`
+
+In order to earn this achievement, You first need to talk to Leno in the Square at 1F Southeast Area. After doing so, progress through the game until you reach the 2F Livestock Area. Here you'll need to locate him again in order to progress the story. Once you find him, he'll mention talking to you before, and the achievement will unlock.
 
 ***
 
