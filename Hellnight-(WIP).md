@@ -632,7 +632,9 @@ At the top right of the Hive: Outskirts zone is a door containing the NPC That W
 ***
 
 > [!WARNING]
-> Make a back-up save in the Hive: Reactor Room. We'll be reloading this for our solo achievements. This is the last area you can get your partner killed without getting locked out of the solo memories/ending.
+> Make a back-up save in the Hive: Reactor Room. We'll be reloading this for our solo achievements. This is the last area you can get your partner killed without getting locked out of the solo memories.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627077.png">
 
@@ -803,6 +805,14 @@ Rene has 5 unique cutscenes that you can view in the Conversion Room. It's worth
 [The Past of the Worker Unit (10)](https://retroachievements.org/achievement/552290)
 _Witness all of That Which Wanders' exclusive events in the Conversion Room_
 </pre></big>
+
+That Which Wanders has 4 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of its memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Wanders' Memories</summary>
+
+<img src="https://i.imgur.com/S6ja2tg.jpeg" width="720">
+</details>
 
 ***
     
