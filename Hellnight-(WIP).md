@@ -602,6 +602,8 @@ _Witness an altercation between That Which Wanders and That Which Crawls_
 
 `MISSABLE`
 
+You can find That Which Crawls about half-way through the Hive: Outskirts. If you enter its room while That Which Wanders is your partner, a unique cutscene will play out.
+
 <details>
   <summary>Crawls Location</summary>
 
@@ -624,10 +626,13 @@ At the top right of the Hive: Outskirts zone is a door containing the NPC That W
 <details>
   <summary>Feeds Location</summary>
 
-<img src="https://i.imgur.com/NANoFNF.jpeg" width="720">
+<img src="https://i.imgur.com/h0Ia9WI.jpeg" width="720">
 </details>
 
 ***
+
+> [!WARNING]
+> Make a back-up save in the Hive: Reactor Room. We'll be reloading this for our solo achievements. This is the last area you can get your partner killed without getting locked out of the solo memories/ending.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627077.png">
 
@@ -781,6 +786,14 @@ Ivanoff has 4 unique cutscenes that you can view in the Conversion Room. It's wo
 [The Past of the Journalist (10)](https://retroachievements.org/achievement/552289)
 _Witness all of Rene's exclusive events in the Conversion Room_
 </pre></big>
+
+Rene has 5 unique cutscenes that you can view in the Conversion Room. It's worth mentioning that one of her memories will get replaced by the exit door if you open specific rooms. I'm not 100% sure which rooms those are, so refer to the image below to make sure you don't miss any.
+
+<details>
+  <summary>Rene Memories</summary>
+
+<img src="https://i.imgur.com/LsDJhiO.jpeg" width="720">
+</details>
 
 ***
     
@@ -989,7 +1002,9 @@ _Finish the Game with Kamiya's Ending_
 
 ### 4F Isolated Floor
 
-<img src="https://i.imgur.com/kMRaTu6.jpeg" width="720">
+<img src="https://i.imgur.com/O6wkQzy.jpeg" width="720">
+
+1) If Rene was killed, Razzo can help you into the Hive, earning the "Hi There!" achievement.
 
 ***
 
