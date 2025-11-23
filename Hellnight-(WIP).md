@@ -9,14 +9,68 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 |   |   |
 |:--|:--|
 |Set Difficulty|2/10|
-|Approximate time to master|TBD|
+|Approximate time to master|15-20+ hours.|
 |Minimum numbers of playthroughs needed|2 full, 4 partial.|
-|Number of missable achievements|TBD.|
+|Number of missable achievements|28. Any achievement that isn't story related can be missed.|
 |Does difficulty affect achievements?|No difficulty options.|
+
+&nbsp;
 
 # Roadmap
 
-## Step 1: Naomi Ending + Sugiya's Route
+## Step 1: Naomi's Ending + Sugiya's Route
+For your first playthrough, I recommend keeping Naomi as your partner and giving the headphones to Sugiya. This will be the harder of the playthroughs, as Naomi doesn't gain a defensive item until the literal last area of the game, and Sugiya's route has 1 extra area compared to Mika's, but doing so will get the majority of achievements out of the way + set you up to make your next run(s) faster.
+
+## Step 2: Kamiya's Ending + Mika's Route
+This is by far the easiest run, and should be a lot faster than your first. Kamiya has a pistol that can be used a total of 18 times, making speedrunning a lot easier. He is also the only character who's ending doesn't take you to the Altars at the end of the game. Combine that with Mika's route, and that's 2 whole areas you don't need to visit.
+
+## Step 3: The Other 4 Endings
+Finally, it's time for your clean up. If you set up your back-up saves properly and grab each partner in sequential order, their endings will come quicker and quicker. For convenience, I've marked exactly where to make each save throughout the achievement guide. The partner order should go as follows: Naomi, Kamiya (Bar), Kamiya (Pen), Ivanoff, Rene, That Which Wanders, Solo. If you missed any other achievements, now is the time to finish them.
+
+&nbsp;
+
+# Important Info
+
+## Controls
+
+|   |   |   |
+|:--|:--|:--|
+|**Glyph**|**Exploration Mode**|**Point & Click Mode**
+|<img src="https://i.imgur.com/Q85VCaO.png" width="20">|Sprint, advance text|Interact, advance text|
+|<img src="https://i.imgur.com/ASs4Qlo.png" width="20">|Talk to partner, activate partner's ability| |
+|<img src="https://i.imgur.com/sqIN8bP.png" width="20">|Open map|Go back / exit|
+|<img src="https://i.imgur.com/2wkFj5i.png" width="20">|Interact|Open inventory|
+|<img src="https://i.imgur.com/LGfoVPR.png" width="20">|Strafe left||
+|<img src="https://i.imgur.com/1wN14Oi.png" width="20">|Look behind you||
+|<img src="https://i.imgur.com/X6XhVEG.png" width="20">|Strafe right||
+|<img src="https://i.imgur.com/8aDmTJW.png" width="20">|Unlock camera||
+|<img src="https://i.imgur.com/GfeDGrX.png" width="20">|Open map, skip cutscene||
+|<img src="https://i.imgur.com/mTjm059.png" width="20">|Open settings||
+
+&nbsp;
+
+## Partners
+
+|   |   |   |
+|:--|:--|:--|
+|**Partner**|**Ability**|**Location(s)**
+|Naomi|Stun (after reaching Hive: Altar) - inf. uses(?), but doesn't always activate. Can also sense the monster, and reveal it on the map|Starting partner, 2F Residential Area
+|Kamiya|Pistol - 18 uses|1F Northwest Area (Bar), 2F Livestock Area (Pen)
+|Ivanoff|Grenade Launcher - 12 uses|2F Research Area (Supply Room)
+|Rene|Machine Gun - 5 uses|3F Officer's Rooms, Hive: Outskirts
+|That Which Wanders|Laser Beam - 8 uses|Hive: Outskirts
+
+&nbsp;
+
+## Using the Guide
+
+* I've ordered and written the achievements below in the exact order you can earn them through natural progression so you never have to skip ahead or look for an achievement in the area you're in. 
+* Story related achievements have a brief description of when you should expect to unlock them, but I give no info on progression, as to not spoil anything. 
+* Missable achievements have explanations on what to do + a map showing the exact location you need to be. The map is hidden as to not spoil it for people who want to figure it out on their own.
+* I've also labelled exactly where and when you need to make a back-up save for other partners, reducing the amount of full runs you need to do. There's only 3 save slots, so you'll need to manage these and continuously push new partner saves up as you clear off endings.
+* Below the achievements section is a map section. Each one is fully mapped out and labelled with every item needed for progression + missable achievements. I recommend only using this on your 2nd run, or if you're really stuck and need an idea on where to go.
+
+&nbsp;
 
 ***
 
