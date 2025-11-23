@@ -385,6 +385,8 @@ In the middle of the 2F Livestock Area, you can enter a room to meet an NPC name
 _Partner up with Kamiya at the 2F Livestock Area_
 </pre></big>
 
+`MISSABLE`
+
 If you currently have no partner (your previous partner was killed or taken by the creature), Kamiya will join you when you enter the pen in the lower right corner of the central livestock area.
 
 <details>
@@ -432,6 +434,8 @@ This will unlock after you shut off the valve in the 2F Research Area.
 [So, We Meet Again (1)](https://retroachievements.org/achievement/548387)
 _Partner up with Ivanoff in 2F Research Area_
 </pre></big>
+
+`MISSABLE`
 
 If you currently have no partner (your previous partner was killed or taken by the creature), Ivanoff will join you when you enter one of the large red doors on the 2nd floor of the Research Area. You need to come in here to progress the story, so he's impossible to miss.
 
@@ -533,6 +537,8 @@ This will unlock after repairing the elevator and reaching the next zone.
 _Partner up with Rene on 3F Officer's Rooms_
 </pre></big>
 
+`MISSABLE`
+
 If you currently have no partner (your previous partner was killed or taken by the creature), Rene will join you after taking a few steps into the 3F Officer's Rooms.
 
 ***
@@ -606,7 +612,7 @@ _Enter the Hive without Rene's help_
 
 `MISSABLE`
 
-In order to earn this achievement, you'll first need to get Rene killed while in the 3F Officer's Rooms, then complete the next few areas alone.
+In order to earn this achievement, you'll first need to partner up with Rene, then get killed while in the 3F Officer's Rooms. Afterwards, complete the next few areas alone until you meet Razzo in the 4F Isolation Floor.
 
 ***
     
@@ -629,6 +635,8 @@ This will unlock after the major cutscene in the Great Hall.
 [That Which Partners Up (2)](https://retroachievements.org/achievement/552070)
 _Partner up with That Which Wanders_
 </pre></big>
+
+`MISSABLE`
 
 If you currently have no partner (your previous partner was killed or taken by the creature), That Which Wanders will join you after taking a few steps into the Hive: Outskirts.
 
@@ -907,6 +915,12 @@ This will unlock after receiving the Argent Stone in the Conversion Room.
 _Finish the game with Naomi's ending_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627357.png">
+
+<big><pre>
+[So It Was You Who Was Calling To Me... (25)](https://retroachievements.org/achievement/552350)
+_Finish the Game with Kamiya's Ending_
+</pre></big>
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627353.png">
 
@@ -914,7 +928,6 @@ _Finish the game with Naomi's ending_
 [Mission Completed (25)](https://retroachievements.org/achievement/552346)
 _Finish the game with Ivanoff's ending_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627354.png">
 
@@ -922,7 +935,6 @@ _Finish the game with Ivanoff's ending_
 [I'd Rather Forget... (25)](https://retroachievements.org/achievement/552347)
 _Finish the game with Rene's Ending_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627355.png">
 
@@ -930,7 +942,6 @@ _Finish the game with Rene's Ending_
 [Forget All That Has Happened Here (25)](https://retroachievements.org/achievement/552348)
 _Finish the game with That Which Wanders' ending_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627356.png">
 
@@ -939,25 +950,15 @@ _Finish the game with That Which Wanders' ending_
 _Finish the game with the Solo ending_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627357.png">
+All of these achievements are awarded for finishing the game with each partner still alive. In my opinion, Naomi is the hardest, as you have to take her from the very start of the game to the very end, and she has no defensive ability until the very last area of the game (one that doesn't even work every time, mind you). As you progress through your runs and collect your next partner, make sure to manage your saves well so you don't have to do a full run for each character.
 
-<big><pre>
-[So It Was You Who Was Calling To Me... (25)](https://retroachievements.org/achievement/552350)
-_Finish the Game with Kamiya's Ending_
-</pre></big>
-
-    
-
-
-    
-
+&nbsp;
 
 ***
 
 # Maps
 
-### 1F Underground Sewer - 1st Half
+### 1F Underground Sewer
 <img src="https://i.imgur.com/RmBRyZ3.jpeg" width="720">
 
 1) The metal door that you can hide in for the "Safe Haven" achievement.
