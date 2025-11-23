@@ -602,6 +602,12 @@ _Witness an altercation between That Which Wanders and That Which Crawls_
 
 `MISSABLE`
 
+<details>
+  <summary>Crawls Location</summary>
+
+<img src="https://i.imgur.com/NANoFNF.jpeg" width="720">
+</details>
+
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627021.png">
@@ -614,6 +620,12 @@ _Share your revulsion with That Which Feeds_
 `MISSABLE`
 
 At the top right of the Hive: Outskirts zone is a door containing the NPC That Which Feeds. He'll ask you if he can eat your Revulsion. Choose yes. Nothing bad will happen.
+
+<details>
+  <summary>Feeds Location</summary>
+
+<img src="https://i.imgur.com/NANoFNF.jpeg" width="720">
+</details>
 
 ***
 
