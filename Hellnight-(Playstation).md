@@ -1111,6 +1111,14 @@ All of these achievements are awarded for finishing the game with each partner s
 
 ***
 
+### Hive: Conversion Room
+
+<img src="https://i.imgur.com/yXCCYsR.jpeg" width="720">
+
+1) The doors on this map change depending on what partner (if any) got decompressed in Data Storage. Refer to each partners memory achievement for more info.
+
+***
+
 ### Hive: Altar
 
 <img src="https://i.imgur.com/OnCbr89.jpeg" width="720">
