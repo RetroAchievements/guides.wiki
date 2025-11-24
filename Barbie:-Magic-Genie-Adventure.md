@@ -1,0 +1,126 @@
+# **Retro Achievements Guide** <br> ***Barbie: Magic Genie Adventure*** <sub><sup> (GBC) </sup></sub>
+
+<p align="center">
+  <img src="https://media.retroachievements.org/Images/120797.png">
+</p>
+
+---
+**Under Construction**
+
+This guide provides comprehensive details on how to unlock each achievement within the base set, offering clear steps and strategies to ensure your success. Additionally, it includes useful information on the leaderboards for those interested in tracking their progress and competing at higher levels.
+
+<h3 id=ToC> 📑 Table of Contents</h3>
+
+- 💎 **[Achievement Guide](#AchievementGuide)**
+    - 🏆 *[Challenges](#Challenges)*
+- 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
+- 📜 **[Credits](#Credits)**
+- ✏️ **[Footnotes](#Footnotes)**
+
+<h1 id=AchievementGuide>
+    💎 Achievement Guide
+</h1>
+
+<img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/055613.png" alt="Barbie: Magic Genie Adventure - RetroAchievements Mastery Icon">
+
+```
+Set consists of 28 achievements worth 203 points
+
+Set released on TBD
+```
+
+<h3 id=WalkthroughsResources>
+    📜 Walkthroughs & Resources
+</h3>
+
+#### 📚 Guides & Walkthroughs
+- **[Quick Walkthrough](https://gamefaqs.gamespot.com/gbc/576968-barbie-magic-genie-adventure/faqs/81219)**
+
+#### 🎮 Playthroughs & Longplays
+- **[Full Game Walkthrough Gameplay No Commentary](https://www.youtube.com/watch?v=eyxLuFN2vhA)**
+
+### 🧠 General Advice (Before Starting a New Game)
+
+This game is not a hard game, you cannot die, and the game only really "ends" when you complete the game with 100% done. You can use the password system to save/load if you need to, but you can complete this game easily in under 30 minutes. You should be prepared to do 2 runs of this game, and you may need a 3rd run to capture a missing challenge achievement.
+
+---
+
+<h1 id=Challenges>
+    🏆 Challenges <i><sub><sup>(28 achievements - 203 points)</sup></sub></i>
+</h1>
+
+### Challenges Achievement List
+
+| Title | Guidance & Insights |
+|:---:|---|
+| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool by talking to this kid.<br>![Achievement Hint Image](https://i.imgur.com/NKdbXjV.png)
+| <h3 id=555136>**Barbie's Delivery Service**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630703.png "Achievement badge icon") | Fetch the man's lunch, deliver it to him, and collect your treasure.<br><br>Talk to this woman with child and she will give you her husband's lunch<br>![Achievement Hint Image](https://i.imgur.com/h88F5Zd.png)<br><br>Run back to the entrance and talk to the shopowner man:<br><br>![Achievement Hint Image](https://i.imgur.com/AZYLjrO.png)|
+| <h3 id=555123>**Classically Trained Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630286.png "Achievement badge icon") | Collect all 4 crystals and be trained by the queen.<br><br>2x of the gems are in the Crystal City:<br>![Achievement Hint Image](https://i.imgur.com/RZZXIP3.png)<br>![Achievement Hint Image](https://i.imgur.com/gxwjDFn.png)<br><br>2x of the other gems are in the Crystal Palace:<br>![Achievement Hint Image](https://i.imgur.com/SIRMwit.png)<br>![Achievement Hint Image](https://i.imgur.com/GFsg9ax.png)<br><br>Once collected, talk to the Queen, match the elements to the symbols, then drop the elements to destroy the blocks. Keep note of what element destroys the block, as you will need to use the power to destroy those blocks in the future.<br><br><br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=556932>**Snubbed by A Horse**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped.<br><br>You can talk to this horse right now to get the achievement now, or anytime later, just don't wear the Terra Ring.<br>![Achievement Hint Image](https://i.imgur.com/Y0FKUPO.png)<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555129>**The Power of Earth**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555127>**Save Terra**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555130>**The Power of Air**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630499.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555126>**Save Sylvia**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630289.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555131>**The Power of Fire**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555486>**Fiera's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") | Rescue Fiera without having her ring equipped in the Dragon Nursery<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555125>**Save Fiera**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") | Collect the Fire Ring and Save Fiera<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555132>**The Power of Water**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | Collect the Water Ring and fully power it<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect the Water Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555137>**Diplomat Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") | Deliver the gifts between man and mermaid and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555133>**Alchemist Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") | Craft the rainbow potion<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555128>**Gardener Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630704.png "Achievement badge icon") | Water the tree and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555139>**Problem-solving Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630497.png "Achievement badge icon") | Complete all side quests<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555250>**The Finder of Things**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630735.png "Achievement badge icon") | Collect all sidequest items in one session<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555700>**Terra's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/631075.png "Achievement badge icon") | Interact with each type of little critter and have them flee from you<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555598>**Marid's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/631019.png "Achievement badge icon") | Once you rescue Marid, resolve all of the quests related with the awoken Alantinians in 5 minutes or less<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555134>**Laughter Is (Not) the Best Medicine**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630705.png "Achievement badge icon") | Defeat the Sultan Kardal and help him reform his ways<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4><br><br>- This achievement counts as the *win* condition for beating the game. |
+| <h3 id=556934>**Deny Your Powers**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632324.png "Achievement badge icon") | Compete the game in one session with out using the genie powers<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=556930>**Are We Forgetting Someone?**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632320.png "Achievement badge icon") | Skip Fiera and leave her trapped in her lamp<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555487>**Sylvia's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") | Complete the game under 15 minutes<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=558943>**Ultimate Master Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/634830.png "Achievement badge icon") | Collect all treasures, upgrade all rings, rescure all genies and complete the game<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=556933>**Thank the People Who Made You**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632323.png "Achievement badge icon") | Watch the Credits after becoming the Ultimate Genie by not doing anything in the start menu<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
+🔗 [Back to Table of Contents](#ToC)
+
+🔗 [Back to Top of Achievement Category](#Challenges)
+
+---
+
+<h1 id=LeaderboardGuide>
+    🥇 Leaderboard Guide 
+</h1>
+
+This section provides a detailed breakdown of the various leaderboards featured in the game, helping players understand how to compete, measure progress, and achieve high scores. Each leaderboard is thoroughly explained, covering its purpose, requirements, and how scores are calculated.
+
+Inside, you'll find:
+
+- **Leaderboard Overviews**: A description of what each leaderboard represents, such as mission completion challenges.
+- **Start Requirements**: Information on how to activate the leaderboard.
+- **Cancel Conditions**: Clear explanations of what actions or circumstances will deactivate or invalidate the player's leaderboard attempt.
+- **Submit Conditions**: The steps necessary to successfully submit your score to the leaderboard.
+- **Score Calculation Details**: A breakdown of how the player's score is determined, with formulas and factors like damage taken and other gameplay metrics.
+
+With this guide, the player will not only understand the mechanics behind each leaderboard but also gain insights into how to optimize performance and climb the ranks. Whether aiming to perfect a mission or striving for the top spot in specific challenges, this section equips you with everything you need to know.
+
+### Leaderboard List
+
+| Title | Guidance & Insights |
+|:---:|---|
+| <h3 id=LB_100%Run>**100% Run**</h3> | - Complete the game and become the Ultimate Genie. |
+
+🔗 [Back to Table of Contents](#ToC)
+
+🔗 [Back to Top of Leaderboard Guide](#LeaderboardGuide)
+
+---
+
+<h1 id=Credits>
+    📜 Credits
+</h1>
+
+| RA-User | Role |
+|:---:|---|
+| <h4>[ConnorBS](https://retroachievements.org/user/ConnorBS)</h4> <img src="https://media.retroachievements.org/UserPic/ConnorBS.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *Badge Design* \| *RA-Guide Author* \| *Collaborator* </b> |
+
