@@ -47,13 +47,60 @@ This game is not a hard game, you cannot die, and the game only really "ends" wh
 
 Start a game, watch the cutscene where you and your girls are having a picnic while Sultan Kartal creeps on you. He steals the genie lamps and runs off and now you need to go save your friends and reform the Sultan's ways.
 
-You are now in control, and you need to collect the Elemental Crystals, learn how to use those powers, and head out asked to learn the Genie Powers.
+You are now in control in the Crystal City, and you need to collect the Elemental Crystals, learn how to use those powers, then rescue your Genie friends.
 
-Going from Left to right:
+### Crystal City/Crystal Palace
+
+Going from Left to Right:
 Grab the Carpet and give it to the Lady in the window:
 
 ![alt](https://i.imgur.com/byvoPyH.png)
 ![alt](https://i.imgur.com/gJ3f7ZS.png)
+
+While your here, you would have passed some cats in the windows, go back and interact with any of the cats for the Terra Challenge (1/6):
+
+![alt](https://i.imgur.com/qfoCnBm.png)
+
+Swing up to the roofs and collect your first Crystal (1/4):
+
+![alt](https://i.imgur.com/RZZXIP3.png)
+
+Interact with the Parrot for the Terra Challenge (2/6):
+
+![alt](https://i.imgur.com/LF4XJh4.png)
+
+Drop to the ground level and talk to the kid between the two blue NPCs here:
+
+![alt](https://i.imgur.com/NKdbXjV.png)
+
+| Title | Description | Points |
+|:---:|---|---|
+| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool<br> | 1 |
+
+Proceed to the right grab the next Crystal (2/4):
+
+![alt](https://i.imgur.com/gxwjDFn.png)
+
+A little further to the right is the Palace, enter it and begin your first maze.
+
+There are three objectives in this maze. I will leave it to you to go through the maze, but note that you want the harp in the upper left section of the maze (the tower), one Crystal (3/4) in center bottom of the Maze (Garden), and the top right of the maze for the last Crystal (4/4) (Library).
+
+![alt](https://i.imgur.com/e8ShZQc.png)
+![alt](https://i.imgur.com/SIRMwit.png)
+![alt](https://i.imgur.com/GFsg9ax.png)
+
+
+After collecting all three items, go back to the entrance and talk to the Queen. She will have you match the crystals to elements, and then have you use those elements to destroy the blocks we will see later. 
+
+Completing the tasks she awards you a Medallion and become a Genie yourself... minus the lamp.
+
+
+
+
+
+
+ 
+
 
 
 | Title | Guidance & Insights | Test | 
@@ -67,7 +114,7 @@ Grab the Carpet and give it to the Lady in the window:
 
  
 | <h3 id=555136>**Barbie's Delivery Service**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630703.png "Achievement badge icon") | Fetch the man's lunch, deliver it to him, and collect your treasure.<br><br>Talk to this woman with child and she will give you her husband's lunch<br>![Achievement Hint Image](https://i.imgur.com/h88F5Zd.png)<br><br>Run back to the entrance and talk to the shopowner man:<br><br>![Achievement Hint Image](https://i.imgur.com/AZYLjrO.png)|
-| <h3 id=555123>**Classically Trained Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630286.png "Achievement badge icon") | Collect all 4 crystals and be trained by the queen.<br><br>2x of the gems are in the Crystal City:<br>![Achievement Hint Image](https://i.imgur.com/RZZXIP3.png)<br>![Achievement Hint Image](https://i.imgur.com/gxwjDFn.png)<br><br>2x of the other gems are in the Crystal Palace:<br>![Achievement Hint Image](https://i.imgur.com/SIRMwit.png)<br>![Achievement Hint Image](https://i.imgur.com/GFsg9ax.png)<br><br>Once collected, talk to the Queen, match the elements to the symbols, then drop the elements to destroy the blocks. Keep note of what element destroys the block, as you will need to use the power to destroy those blocks in the future.<br><br><br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
 | <h3 id=556932>**Snubbed by A Horse**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped.<br><br>You can talk to this horse right now to get the achievement now, or anytime later, just don't wear the Terra Ring.<br>![Achievement Hint Image](https://i.imgur.com/Y0FKUPO.png)<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555129>**The Power of Earth**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555127>**Save Terra**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
