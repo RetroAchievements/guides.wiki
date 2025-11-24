@@ -46,6 +46,9 @@
 
 </details>
 
+> [!IMPORTANT]  
+> When attempting "Collector" Achievements while using Duckstation (Android), some items may not load into the level. (This issue has been reported by the set developer).
+
 # Walkthrough
 
 ## Detention Block Alpha
