@@ -45,15 +45,27 @@ This game is not a hard game, you cannot die, and the game only really "ends" wh
 
 ---
 
-<h1 id=Challenges>
-    🏆 Challenges <i><sub><sup>(28 achievements - 203 points)</sup></sub></i>
-</h1>
+Start a game, watch the cutscene where you and your girls are having a picnic while Sultan Kartal creeps on you. He steals the genie lamps and runs off and now you need to go save your friends and reform the Sultan's ways.
 
-### Challenges Achievement List
+You are now in control, and you need to collect the Elemental Crystals, learn how to use those powers, and head out asked to learn the Genie Powers.
 
-| Title | Guidance & Insights |
-|:---:|---|
-| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool by talking to this kid.<br>![Achievement Hint Image](https://i.imgur.com/NKdbXjV.png)
+Going from Left to right:
+Grab the Carpet and give it to the Lady in the window:
+
+![alt](https://i.imgur.com/byvoPyH.png)
+![alt](https://i.imgur.com/gJ3f7ZS.png)
+
+
+| Title | Guidance & Insights | Test | 
+|:---:|---|---|
+| <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> | test |
+
+
+| Title | Description | Points |
+|:---:|---|---|
+| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool<br> | 1 |
+
+ 
 | <h3 id=555136>**Barbie's Delivery Service**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630703.png "Achievement badge icon") | Fetch the man's lunch, deliver it to him, and collect your treasure.<br><br>Talk to this woman with child and she will give you her husband's lunch<br>![Achievement Hint Image](https://i.imgur.com/h88F5Zd.png)<br><br>Run back to the entrance and talk to the shopowner man:<br><br>![Achievement Hint Image](https://i.imgur.com/AZYLjrO.png)|
 | <h3 id=555123>**Classically Trained Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630286.png "Achievement badge icon") | Collect all 4 crystals and be trained by the queen.<br><br>2x of the gems are in the Crystal City:<br>![Achievement Hint Image](https://i.imgur.com/RZZXIP3.png)<br>![Achievement Hint Image](https://i.imgur.com/gxwjDFn.png)<br><br>2x of the other gems are in the Crystal Palace:<br>![Achievement Hint Image](https://i.imgur.com/SIRMwit.png)<br>![Achievement Hint Image](https://i.imgur.com/GFsg9ax.png)<br><br>Once collected, talk to the Queen, match the elements to the symbols, then drop the elements to destroy the blocks. Keep note of what element destroys the block, as you will need to use the power to destroy those blocks in the future.<br><br><br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=556932>**Snubbed by A Horse**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped.<br><br>You can talk to this horse right now to get the achievement now, or anytime later, just don't wear the Terra Ring.<br>![Achievement Hint Image](https://i.imgur.com/Y0FKUPO.png)<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
@@ -80,6 +92,17 @@ This game is not a hard game, you cannot die, and the game only really "ends" wh
 | <h3 id=555487>**Sylvia's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") | Complete the game under 15 minutes<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=558943>**Ultimate Master Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/634830.png "Achievement badge icon") | Collect all treasures, upgrade all rings, rescure all genies and complete the game<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=556933>**Thank the People Who Made You**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632323.png "Achievement badge icon") | Watch the Credits after becoming the Ultimate Genie by not doing anything in the start menu<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
+
+
+<h1 id=Challenges>
+    🏆 Challenges <i><sub><sup>(28 achievements - 203 points)</sup></sub></i>
+</h1>
+
+### Challenges Achievement List
+
+| Title | Guidance & Insights |
+|:---:|---|
 | <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 
 🔗 [Back to Table of Contents](#ToC)
