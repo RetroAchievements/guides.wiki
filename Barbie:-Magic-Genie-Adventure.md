@@ -15,7 +15,7 @@ This guide provides comprehensive details on how to unlock each achievement with
     - [Crystal City/Crystal Palace](#CrystalPalace)
     - [Magical Forest/Magical Den](#MagicalForest)
     - [City of Clouds/Secret Cloud](#CityOfClouds)
-    - [Dragon Playground/Dragon Nursery](#DragonNursery)
+    - [Dragon Playground/Dragon Nursery](#DragonPlayground)
 
     - 🏆 *[Challenges](#Challenges)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
@@ -204,6 +204,59 @@ Exit back into the City of Clouds, and move to the bottom right of the screen an
 ***
 <h3 id=DragonPlayground> Dragon Playground/Dragon Nursery </h3>
 
+Ok, we are dropping down from the sky, and get the Toy (5/14) in the tree:
+
+![alt](https://i.imgur.com/zHkvU7G.png)
+
+Fly a little up to interact with the Dragonfly (5/6)
+
+![alt](https://i.imgur.com/9OAwStt.png)
+
+We will now talk to this lady to help her cleanup the bed so her dragons can sleep, netting you the ring. 
+
+![alt](https://i.imgur.com/2CVyqSb.png)
+
+Keep talking to her and keep cleaning up the bed to power up the ring fully.
+
+
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | <b id=555486>The Power of Fire</b><br>Collect the Fire Ring and fully power it | 5 |
+
+Talk to the kid just a little further right and give him the Toy to get your treasure (4/15).
+
+![alt](https://i.imgur.com/Dif9shr.png)
+
+and now it's time to go into the Dragon Nursery. Entering here we can collect a Necklace, which we will hold off on as we need the water ring powered up, and to save Fiera from an eternity in a Nursery.
+
+We can also complete our first Genie Challenge of the game, getting to Fiera without using her ring. Enter the maze and equip the fire ring and find your way to the lamp without freeing her. Then route your pathway with directions. You will find that the animations on Barbie does not stop playing even if you are hitting a wall, but you will note that the camera snaps into position when she stops moving, and if she is at the bottom of the area, etc, the camera does not center on her. You can use this to identify where you are with how the camera responds. Leave the Nursery and enter again without the fire ring equipped to try again.
+
+![alt](https://i.imgur.com/8fVItDd.png)
+
+
+| Title | Guidance & Insights | Test | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") |<b id=555486>**Fiera's Challenge**</b><br>Rescue Fiera without having her ring equipped in the Dragon Nursery | 10 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") |  <b id=555125>**Save Fiera**</b><br>Collect the Fire Ring and Save Fiera | 2 |
+
+You can equip the Fire Ring and make your way back out, or use the Air Ring and feel your way back out.
+
+Once out, grab the Bottle (6/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (5/15).
+
+![alt](https://i.imgur.com/VxpYI7H.png)
+![alt](https://i.imgur.com/nCC7nal.png)
+
+Head off to the right and talk to this guy to get the Mermaid's Gift (7/14) and leave to Hidden Atlantis.
+
+![alt](https://i.imgur.com/7m7zrqd.png)
+
+***
+<h3 id=HiddenAtlantis> Hidden Atlantis/Coral Reef </h3>
+
+Everyone is asleep, but we can talk to a turtle to get the Water ring. It's a memory game, 
+
+
+
 
 | Title | Guidance & Insights | Test | 
 |:---:|---|---|
@@ -211,8 +264,7 @@ Exit back into the City of Clouds, and move to the bottom right of the screen an
 
 
 
-| <h3 id=555486>**Fiera's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") | Rescue Fiera without having her ring equipped in the Dragon Nursery<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555125>**Save Fiera**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") | Collect the Fire Ring and Save Fiera<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
 | <h3 id=555132>**The Power of Water**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | Collect the Water Ring and fully power it<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect the Water Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555137>**Diplomat Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") | Deliver the gifts between man and mermaid and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
