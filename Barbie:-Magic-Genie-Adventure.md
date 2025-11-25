@@ -12,6 +12,11 @@ This guide provides comprehensive details on how to unlock each achievement with
 <h3 id=ToC> 📑 Table of Contents</h3>
 
 - 💎 **[Achievement Guide](#AchievementGuide)**
+    - [Crystal City/Crystal Palace](#CrystalPalace)
+    - [Magical Forest/Magical Den](#MagicalForest)
+    - [City of Clouds/Secret Cloud](#CityOfClouds)
+    - [Dragon Playground/Dragon Nursery](#DragonNursery)
+
     - 🏆 *[Challenges](#Challenges)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
 - 📜 **[Credits](#Credits)**
@@ -41,7 +46,7 @@ Set released on TBD
 
 ### 🧠 General Advice (Before Starting a New Game)
 
-This game is not a hard game, you cannot die, and the game only really "ends" when you complete the game with 100% done. You can use the password system to save/load if you need to, but you can complete this game easily in under 30 minutes. You should be prepared to do 2 runs of this game, and you may need a 3rd run to capture a missing challenge achievement.
+This game is not a hard game, you cannot die, and the game only really "ends" when you complete the game with 100% done. You can use the password system to save/load if you need to, but you can complete this game easily in under 30 minutes. You should be prepared to do 2 runs of this game, and you may need a 3rd run to capture a missing challenge achievement. This Guide will go through without using your powers on the first time you reach Kardal.
 
 ---
 
@@ -49,10 +54,10 @@ Start a game, watch the cutscene where you and your girls are having a picnic wh
 
 You are now in control in the Crystal City, and you need to collect the Elemental Crystals, learn how to use those powers, then rescue your Genie friends.
 
-### Crystal City/Crystal Palace
+<h3 id=CrystalPalace> Crystal City/Crystal Palace</h3>
 
 Going from Left to Right:
-Grab the Carpet and give it to the Lady in the window:
+Grab the Carpet (1/14) and give it to the Lady in the window for a treasure (1/15):
 
 ![alt](https://i.imgur.com/byvoPyH.png)
 ![alt](https://i.imgur.com/gJ3f7ZS.png)
@@ -61,29 +66,29 @@ While your here, you would have passed some cats in the windows, go back and int
 
 ![alt](https://i.imgur.com/qfoCnBm.png)
 
-Swing up to the roofs and collect your first Crystal (1/4):
+Swing up to the roofs and collect your first crystal (1/4):
 
 ![alt](https://i.imgur.com/RZZXIP3.png)
 
-Interact with the Parrot for the Terra Challenge (2/6):
+Interact with the parrot for the Terra Challenge (2/6):
 
 ![alt](https://i.imgur.com/LF4XJh4.png)
 
-Drop to the ground level and talk to the kid between the two blue NPCs here:
+Drop to the ground level and talk to the kid between the two women dressed in blue:
 
 ![alt](https://i.imgur.com/NKdbXjV.png)
 
-| Title | Description | Points |
+| Badge | Title & Description | Points | 
 |:---:|---|---|
-| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool<br> | 1 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | <b id="123">Cool Barbie</b><br>Be told that you are cool | 1 |
 
-Proceed to the right grab the next Crystal (2/4):
+Proceed to the right grab the next crystal (2/4):
 
 ![alt](https://i.imgur.com/gxwjDFn.png)
 
 A little further to the right is the Palace, enter it and begin your first maze.
 
-There are three objectives in this maze. I will leave it to you to go through the maze, but note that you want the harp in the upper left section of the maze (the tower), one Crystal (3/4) in center bottom of the Maze (Garden), and the top right of the maze for the last Crystal (4/4) (Library).
+There are three objectives in this maze. I will leave it to you to go through the maze, but note that you want the Harp (2/14) in the upper left section of the maze (Tower), one crystal (3/4) in center bottom of the Maze (Garden), and the top right of the maze for the last crystal (4/4) (Library).
 
 ![alt](https://i.imgur.com/e8ShZQc.png)
 ![alt](https://i.imgur.com/SIRMwit.png)
@@ -92,15 +97,112 @@ There are three objectives in this maze. I will leave it to you to go through th
 
 After collecting all three items, go back to the entrance and talk to the Queen. She will have you match the crystals to elements, and then have you use those elements to destroy the blocks we will see later. 
 
-Completing the tasks she awards you a Medallion and become a Genie yourself... minus the lamp.
+Completing the tasks she awards you a Medallion and you have become a Genie yourself... minus the lamp.
+
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630286.png "Achievement badge icon") | **Classically Trained Genie**<br>Collect all 4 crystals and be trained by Queen Aladima | 2 |
+
+Before we disembark on our journey to free our friends, we should clean up the last remaining tasks in the Crystal City so we don't have to come back here later. 
+
+Leaving the Crystal Palace, head right to the Mother/Child combo milling about. Talking with them, she will give you her husband's Lunch (3/14). He's at the very start of the city, so head all the way back to the man and talk with him netting you a treasure (2/15):
+
+![alt](https://i.imgur.com/h88F5Zd.png)
+![alt](https://i.imgur.com/AZYLjrO.png)
 
 
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630703.png "Achievement badge icon") |  <b id=555136>Barbie's Delivery Service</b> <br>Fetch the man's lunch, deliver it to him, and collect your treasure | 1 |
+
+Either on your way to deliver the food, or on your way out of the city, talk to the old man at the top of the stairs, returning his Harp, and gaining another piece of treasure(3/15): 
+
+![alt](https://i.imgur.com/n7lC01j.png)
+
+Let's leave this city and start rescuing some genies! Head all the way right and enter the Forest
+
+***
+
+<h3 id=MagicalForest> Magical Forest/Magical Mines </h3>
+
+On first entering we will see that our friends were not putting up with the Sultan's shenanigans, so naturally his plan is to imprison them all for all eternity.
+
+Right as we start, interact with the butterfly right at the entrance (3/6):
+
+![alt](https://i.imgur.com/UA3lbeF.png) 
+
+Once you pestered that butterfly move into the forest and find this man in the tree house:
+
+![alt](https://i.imgur.com/XhC8vae.png)
+
+Talking to him, he advises a little quid pro quo. You help him water some plants, he will give you the means to free a powerful genie that's been enslaved. Totally reasonable. Those plants need watering.
+
+Solving the first watering challenge will net you the Terra ring. Keep talking to him and watering plants to power up the ring fully.
+
+***REMEMBER: If you are going for "Deny Your Power", DO NOT press/use your powers button with any fully powered ring equipped***
 
 
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") |  <b id=555129>**The Power of Earth**</b><br>Collect the Earth Ring and fully power it | 5 |
 
+Once down, go to the forest floor, and move to the right and talk to the horse without equipping your Terra Ring to be snubbed by it.
 
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") |  <b id=556932>**Snubbed by A Horse**</b><br>Talk to a horse like creature without the Terra Ring equipped | 1 |
+
+Enter the Magical Mines to the right of the horse. Same story as the last maze, but there is only one objective, save Terra. Navigate to the right, save Terra, and retrace your steps back out. Ignore the shortcut this run, we will use it later.
+
+![alt](https://i.imgur.com/TMCTtw3.png)
+
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | <b id=555127>**Save Terra**</b><br>Collect the Terra Ring and save Terra | 2 |
  
+We are done with this area for now, so let's grab the boy's Bow (4/14), and give it back to him for another treasure (3/15).
 
+![alt](https://i.imgur.com/noGs6VK.png)
+![alt](https://i.imgur.com/BtMj7MQ.png)
+
+We are going to the City in the Clouds, get there by going all the way up and to the right.
+
+
+***
+<h3 id=CityOfClouds> City of Clouds/Secret Cloud </h3>
+
+It's time for us to get the ring you will have equipped 99% of the time, but let's just quickly knock out the birds on our way (4/6)`:
+
+![alt](https://i.imgur.com/6WQtyzo.png)
+
+Talk to this guy, who I assume is the King, and he will ask you to train a Pegasus. The first time he will give you the ring, and every time after he will power up your ring. Assuming you are doing the Deny Your Power achievement, it's easiest if you don't max it out right now and come back to it later, so you can't accidently trigger your power, but it's your call. 
+
+
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630499.png "Achievement badge icon") |  <b id=555130>**The Power of Air**</b><br>Collect the Air Ring and fully power it | 5 |
+
+Collect the Feather (5/14) just above the King, and if you haven't already been [Snubbed by a Horse](#556932), then I recommend you get it now by talking to the Pegasus to the right of the King (without the Terra Ring Equipped ofcourse). If you haven't already, equip the Air Ring to speed up your movement.
+
+![alt](https://i.imgur.com/e1fUzlF.png)
+![alt](https://i.imgur.com/K4ctv8P.png)
+
+We have done everything we can in the City of Clouds, so lets free Sylvia. Navigate to the top right of the area and enter the Secret Cloud.
+
+Here we have 2 possible things to do in this area, Save Sylvia, and get the Crystal Raindrop. We are going to skip the Crystal Raindrop for now as it requires fire powers to unlock. You can though get to the Genie lamp by going through the lower pathway and wrap around to the upper right side of the Maze. Once you save her, make your way back through the Maze.
+
+![alt](https://i.imgur.com/MDLtRGm.png)
+
+
+| Badge | Title & Description | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630289.png "Achievement badge icon") | <b id=555126>**Save Sylvia**</b><br> Collect the Air Ring and save Sylvia | 2 |
+
+Exit back into the City of Clouds, and move to the bottom right of the screen and enter the Dragon's Playground.
+
+
+***
+<h3 id=DragonPlayground> Dragon Playground/Dragon Nursery </h3>
 
 
 | Title | Guidance & Insights | Test | 
@@ -108,19 +210,7 @@ Completing the tasks she awards you a Medallion and become a Genie yourself... m
 | <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> | test |
 
 
-| Title | Description | Points |
-|:---:|---|---|
-| <h3 id=556931>**Cool Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632321.png "Achievement badge icon") | Be told that you are cool<br> | 1 |
 
- 
-| <h3 id=555136>**Barbie's Delivery Service**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630703.png "Achievement badge icon") | Fetch the man's lunch, deliver it to him, and collect your treasure.<br><br>Talk to this woman with child and she will give you her husband's lunch<br>![Achievement Hint Image](https://i.imgur.com/h88F5Zd.png)<br><br>Run back to the entrance and talk to the shopowner man:<br><br>![Achievement Hint Image](https://i.imgur.com/AZYLjrO.png)|
-
-| <h3 id=556932>**Snubbed by A Horse**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped.<br><br>You can talk to this horse right now to get the achievement now, or anytime later, just don't wear the Terra Ring.<br>![Achievement Hint Image](https://i.imgur.com/Y0FKUPO.png)<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555129>**The Power of Earth**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555127>**Save Terra**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555130>**The Power of Air**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630499.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555126>**Save Sylvia**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630289.png "Achievement badge icon") | Collect the Air Ring and save Sylvia<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555131>**The Power of Fire**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | Talk to a horse like creature without the Terra Ring equipped<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555486>**Fiera's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") | Rescue Fiera without having her ring equipped in the Dragon Nursery<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555125>**Save Fiera**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") | Collect the Fire Ring and Save Fiera<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555132>**The Power of Water**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | Collect the Water Ring and fully power it<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
@@ -193,4 +283,5 @@ With this guide, the player will not only understand the mechanics behind each l
 | RA-User | Role |
 |:---:|---|
 | <h4>[ConnorBS](https://retroachievements.org/user/ConnorBS)</h4> <img src="https://media.retroachievements.org/UserPic/ConnorBS.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *Badge Design* \| *RA-Guide Author* \| *Collaborator* </b> |
+
 
