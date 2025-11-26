@@ -132,3 +132,33 @@ Complete Job 39 - Bring Back the Water Sphere!
 ```
 
 Progression - cannot be failed.  Go to Gislem to hear about the Battleship and then head there to find the sphere.  Job will be completed upon returning to Testa after defeating Chaos Arms.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/639037.png">
+
+```
+A Monitored Future [5]
+Complete Job 47 - Finger the Page Pilferer! 
+```
+To successfully complete this job two things are required:
+1. The thief must be successfully found.
+2. The alibis of the suspects must be examined.
+
+It is unknown if the order of how you arrange the alibis has any bearing on this, but the order of Yonan, Gants, and Culpioni does work.  The thief is Yonan.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/639038.png">
+
+```
+Lessons Learned [5]
+Fail to complete Job 47 - Finger the Page Pilferer! 
+```
+
+There are two ways to do this and they do have variations.
+
+The more interesting variant:
+1. Speak with the suspects
+2. When it comes time to examine alibis, say that you know who did it
+3. Select the wrong person.  Gants is a good choice, but anyone besides Yonan will work.
+
+The less interesting variant:
+1. Speak with the suspects
+2. When it comes time to examine alibis, say you give up.  When the librarian asks if you are joking say you are dead serious.
