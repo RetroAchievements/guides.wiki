@@ -133,6 +133,24 @@ Complete Job 39 - Bring Back the Water Sphere!
 
 Progression - cannot be failed.  Go to Gislem to hear about the Battleship and then head there to find the sphere.  Job will be completed upon returning to Testa after defeating Chaos Arms.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/616653.png">
+
+```
+New Bonds [5]
+Complete Job 41 - Friends for Danny. 
+```
+
+Win the battle to protect the kids from the bandits.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/616654.png">
+
+```
+A Slap in the Face [3]
+Finish Job 41 - Friends for Danny with moderate success. 
+```
+
+Lose the battle to protect the kids from the bandits.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/639037.png">
 
 ```
