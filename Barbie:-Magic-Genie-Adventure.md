@@ -16,6 +16,7 @@ This guide provides comprehensive details on how to unlock each achievement with
     - [Magical Forest/Magical Den](#MagicalForest)
     - [City of Clouds/Secret Cloud](#CityOfClouds)
     - [Dragon Playground/Dragon Nursery](#DragonPlayground)
+    - [Hidden Atlantis/Coral Reef](#HiddenAtlantis)
 
     - 🏆 *[Challenges](#Challenges)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
@@ -253,7 +254,14 @@ Head off to the right and talk to this guy to get the Mermaid's Gift (7/14) and 
 ***
 <h3 id=HiddenAtlantis> Hidden Atlantis/Coral Reef </h3>
 
-Everyone is asleep, but we can talk to a turtle to get the Water ring. It's a memory game, 
+Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that all the merfolk are asleep due to the Sultan's magic, but he didn't take into account that the turtle can talk, and has the Water Ring we are looking for. Talk to the turtle to get the Water Ring and perform his task of catching fish in order of it being displayed. Power up the ring as well at this time. Wear Marid's Ring to speed yourself up in this area.``
+
+
+| Title | Guidance & Insights | Test | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | <b id=555132>**The Power of Water**</b><br> Collect Marid's Ring and fully power it | 5 |
+
+So, we are going for Marid's Challenge, so lets do some prep work before heading into the Coral Reef. We are going to collect the Magic Wand (8/14), Fishing Net (9/14)
 
 
 
@@ -265,7 +273,7 @@ Everyone is asleep, but we can talk to a turtle to get the Water ring. It's a me
 
 
 
-| <h3 id=555132>**The Power of Water**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | Collect the Water Ring and fully power it<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
 | <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect the Water Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555137>**Diplomat Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") | Deliver the gifts between man and mermaid and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555133>**Alchemist Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") | Craft the rainbow potion<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
