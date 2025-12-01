@@ -67,6 +67,7 @@ Complete all 10 rounds in "Free Combat" stage: "Colosseum 2"
 Clearing the Colosseum for the second time will reward you with some powerful equipment and a gem for Jeanne. Assuming you've:
 - found the hidden Gem of Life during Stage 26 (Queen Isabeau), and
 - cleared the Valdor Temple free combat area, <br>
+
 you should have all five of Jeanne's transformation gems.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/222629.png">
@@ -203,21 +204,13 @@ Complete the "Free Combat" stage: "Troyes", in the post-game, in 5 turns or less
 ## Finishing the Colosseum
 The third round of Colosseum battles feature the (mostly) same enemies, but all of their levels have increased, with Luther all the way up to Level 90. At this point, you should have mostly finished the equipment and skill stone achievements (Sections 3 and 4, below) so that you can fully outfit your team. My setups for the last few rounds:
 
-Rufus:
-- Equipment: Lucifer, Firedrake Armor
-- Skills: Helm Splitter, Dire Swing, Desperation III, HP Recovery III, Man-Eater, HP +150
-Gilles: 
-- Equipment: Gae Bulg, Saint's Armor 
-- Skills: Take Flight!, Sweep!, HP Recovery III, Three Rounds, Man-Eater, HP +150
-Colet: 
-- Equipment: Assassin's Knife, Devil's Frock
-- Skills: Four Hits, HP Recovery III, Man-Eater, Critical Edge, HP +150, Evade +30
-Marcel: 
-- Equipment: Bow of Artemis, Angel's Frock
-- Skills: Recovery Shot, Range +1, HP Recovery III, Three Rounds, HP +150, MP +100
-Richard: 
-- Equipment: Caduceus, Sage's Frock
-- Skills: Revivify, Swap, HP Recovery III, HP +150, MP +100, Heal II
+| Name    | Equipment | Skill Stones |
+| :--     | :--       | :--          |
+| Rufus   | Lucifer, Firedrake Armor | Helm Splitter, Dire Swing, Desperation III, HP Recovery III, Man-Eater, HP +150 |
+| Gilles  | Gae Bulg, Saint's Armor | Take Flight!, Sweep!, HP Recovery III, Three Rounds, Man-Eater, HP +150 |
+| Colet   | Assassin's Knife, Devil's Frock | Four Hits, HP Recovery III, Man-Eater, Critical Edge, HP +150, Evade +30 |
+| Marcel  | Bow of Artemis, Angel's Frock | Recovery Shot, Range +1, HP Recovery III, Three Rounds, HP +150, MP +100 |
+| Richard | Caduceus, Sage's Frock | Revivify, Swap, HP Recovery III, HP +150, MP +100, Heal II |
 
 Round 7 of the third Colosseum includes five treasure spots which can be looted for rare skill stones and ultimate weapons. This is the only place that you can find the following:
 - Bow of Artemis, the ultimate bow (if you didn't get it during the first battle in the Cemetery)
@@ -226,13 +219,14 @@ Round 7 of the third Colosseum includes five treasure spots which can be looted 
 - Rose Whip, the ultimate whip
 - Range +2 innate (purple) skill stone
 - HP +300 stat (blue) skill stone
-- MP +100 stat (blue) skill stone
-- Mobility +3 state (blue) skill stone
+- MP +150 stat (blue) skill stone
+- Mobility +3 state (blue) skill stone <br>
+
 You will probably need to play through the Colosseum several times to get all of these, as each treasure spot can give you one of three different prizes. If you get something good during your early Colosseum playthroughs, you might consider Yielding after the match so that you can keep the items.
 
 Rounds 8 and 9 start to get a little tougher. Play more conservatively, and keep Richard away from the action so that he can charge MP and use Revivify if needed.
 
-The final round against Luther is the game's final challenge. In a perfect world, Gilles and Marcel will attack Luther from the same direction and have Three Rounds activate each time, stacking 6(!) burning auras on one space. Have Rufus lower Luther's defense with Helm Splitter, then use aura'd Dire Swing and Four Hits attacks to take Luther out. 
+The final round against Luther is the game's final challenge. In a perfect world, Gilles and Marcel will attack Luther and have Three Rounds activate each time, thus stacking multiple burning auras on one square. Have Rufus lower Luther's defense with Helm Splitter, then use aura'd Dire Swing and Four Hits attacks to take Luther out. 
 
 Luther will protect himself with HP Recovery III (healing 450 HP per turn) and Counter II (interrupting your up-close attack attempts). There's a lot of randomness to this battle, so keep Richard back to use Revivify if necessary. Don't be stingy with items - you should already have the Hoarder achievement, and there's nothing else to save them for at this point.
 
@@ -255,7 +249,7 @@ And... that's it! Continue on with the collection achievements if they aren't ye
 
 You'll need to acquire one of every weapon, armor, shield, and consumable item to unlock these achievements. They must be in your inventory - equipped items are not counted towards the achievement (just Remove things as needed). Again, it's important to hang on to all items and equipment, as the achievement tracking isn't recording which things you've acquired in the past - you have to own them all at the same time.
 
-For items which can be bought, I've just noted one postgame shop that carries it.
+The "Acquired?" columns are not exhaustive - I've listed just one shop or mission where you should be able to grab the item easily.
 
 **Swords (12)**
 | Name  | Acquired?  |
@@ -273,7 +267,15 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/71a5e049-2cdd-44e9-a088-22d33e5d2ef4" /> Durendal | Win at Cemetery (first postgame encounter only) |
 | <img src="https://github.com/user-attachments/assets/71a5e049-2cdd-44e9-a088-22d33e5d2ef4" /> Deathbringer | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
 
-**Spears (10)**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219708.png">
+
+<big><pre>
+[Sword Master (25)](https://retroachievements.org/achievement/197671)
+Obtain all swords
+</pre></big>
+
+
+**Lances (10)**
 | Name  | Acquired?  |
 | :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Soldier's Lance | Initial equipment for Jean |
@@ -286,6 +288,14 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Demongriffe | Win at Altois Prairie (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Rune Spear | Complete Colosseum Round 1 |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Gae Bulg | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219709.png">
+
+<big><pre>
+[Lance Master (25)](https://retroachievements.org/achievement/197672)
+Obtain all lances
+</pre></big>
+
 
 **Axes (10)**
 | Name  | Acquired?  |
@@ -301,6 +311,14 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Spirits' Helve | Complete Colosseum Round 1 |
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Lucifer | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219711.png">
+
+<big><pre>
+[Axe Master (25)](https://retroachievements.org/achievement/197674)
+Obtain all axes
+</pre></big>
+
+
 **Bows (6)**
 | Name  | Acquired?  |
 | :--   | :--        |
@@ -310,6 +328,14 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Demon's Wing | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Angel Bow | Win at Langles Tunnel (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Bow of Artemis | Find during Cemetery free combat (first postgame encounter only), Round 7 of Colosseum Round 3 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219712.png">
+
+<big><pre>
+[Bow Master (25)](https://retroachievements.org/achievement/197675)
+Obtain all bows
+</pre></big>
+
 
 **Staves (6)**
 | Name  | Acquired?  |
@@ -321,7 +347,15 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Lifegiver's Staff | Win at Altois Prairie (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Caduceus | Find during Cemetery free combat (first postgame encounter only), Round 7 of Colosseum Round 3 |
 
-**Daggers (6)**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219713.png">
+
+<big><pre>
+[Staff Master (25)](https://retroachievements.org/achievement/197676)
+Obtain all staffs
+</pre></big>
+
+
+**Knives (6)**
 | Name  | Acquired?  |
 | :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Dagger | Initial equipment for Colet |
@@ -330,6 +364,14 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Poison Ripper | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Assassin's Knife | Win at Tower of Alsace (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Tsukikage | Find during Round 7 of Colosseum Round 3 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219710.png">
+
+<big><pre>
+[Knife Master (25)](https://retroachievements.org/achievement/197673)
+Obtain all knives
+</pre></big>
+
 
 **Whips (6)**
 | Name  | Acquired?  |
@@ -347,6 +389,7 @@ For items which can be bought, I've just noted one postgame shop that carries it
 [Whip Master (25)](https://retroachievements.org/achievement/197677)
 Obtain all whips
 </pre></big>
+
 
 **Armor (21)**
 | Name  | Acquired?  |
@@ -387,6 +430,13 @@ Obtain all whips
 | <img src="https://github.com/user-attachments/assets/132d5764-e033-4296-b437-e9fc4bad1313" /> Sylph Shield | Win at Voldor Temple (first postgame encounter only) |
 | <img src="https://github.com/user-attachments/assets/132d5764-e033-4296-b437-e9fc4bad1313" /> Holy Shield | Win at Cemetery (first postgame encounter only) |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219731.png">
+
+<big><pre>
+[Shieldbearer (25)](https://retroachievements.org/achievement/197694)
+Obtain all shields
+</pre></big>
+
 
 **Items (32)**
 | Name  | Acquired?  |
@@ -398,7 +448,7 @@ Obtain all whips
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Shard | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Crystal | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Jewel | Find during St. Pierre-le-Moutier free combat | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Light | ??? | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Light | ??? during postgame <br> Won at Stage 34 before the postgame | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Angel's Grace | Won at Stages 20, 30A, and 30B before the postgame |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> God's Grace | Win at Stage 34 (The Fifth Hero) | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Vapors | Won at Stages 22 and 28 before the postgame | 
@@ -412,7 +462,7 @@ Obtain all whips
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Warding Tonic | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Sibull Fruit | Find during Stage 36 (Demise) |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Stability Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Deadeye Tonic | ??? | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Deadeye Tonic | ??? during postgame <br> Won at Stage 31 before the postgame | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Geddo Fruit | Win at Stage 34 (The Fifth Hero) | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Reflex Tonic | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Critical Tonic | Won at Stages 6 and 21 before the postgame |
@@ -424,6 +474,12 @@ Obtain all whips
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Astral Phial | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Galaxy Phial | Win at Round 6 of Colosseum Round 2/3 |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219743.png">
+
+<big><pre>
+[Hoarder (25)](https://retroachievements.org/achievement/197706)
+Obtain all single use items
+</pre></big>
 
 
 # 4) Skills and Skill Binding
@@ -440,104 +496,82 @@ Create all skill stones possible through skill-binding
 </pre></big>
 
 
-Some skill stones cannot be created through skill binding; some cannot be found or bought elsewhere. This list below has been adapted from other sources to try and put useful info into a single table.
-
-Red Sword <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" />
-Red Spear <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" />
-Red Axe <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" />
-Red Bow <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" />
-Red Staff <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" />
-Red Dagger <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" />
-Red Whip <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" />
-Red Claw <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" />
-Red Fist <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" />
-
-Purple Sword <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" />
-Purple Spear <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" />
-Purple Axe <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" />
-Purple Bow <img src="https://github.com/user-attachments/assets/1774416e-224e-4794-9a16-d76ef91055dc" />
-Purple Staff <img src="https://github.com/user-attachments/assets/a244dc43-6fdf-459a-91b2-ecbdc6d87daa" />
-Purple Dagger <img src="https://github.com/user-attachments/assets/54dea85f-7325-49f6-a77b-b408d943e5ea" />
-Purple Whip <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" />
-
-Green <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" />
-
-Blue <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" />
+Some skill stones cannot be created through skill binding; some cannot be found or bought elsewhere. This list below has been adapted from other sources to try and put useful info into a single table. For the few skill stones only found when dropped by (or stolen from) an enemy, I've just listed one option.
 
 
 **Red Skill Stones**
 | Name  | Acquired?  | Formulae?  |
 | :--   | :--        | :--        |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Follow Me! | Win at Bogs of Vermonde | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Force + <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +3 <br> <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Mighty Roar + <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Force |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Follow Me! II | Win at Clairoix, Grandgris Pass | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Jugulaire | Win at Paris Ramparts | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Blood Sword | Win at Reims | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Blood Sword II | | |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Follow Me! | Win at Bogs of Vermonde | Raise Force + Attack +3 <br> Mighty Roar + Raise Force |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Follow Me! II | Win at Clairoix, Grandgris Pass | Follow Me! + Mighty Roar <br> Follow Me! + Attack +10 |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Jugulaire | Win at Paris Ramparts | Triple Slash +  Critical Edge <br> Sniper II + Wood Chop |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Blood Sword | Win at Reims |  HP Recovery + Spirit Sword <br> HP +50 + Spirit Sword |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Blood Sword II | | Blood Sword + HP Recovery II <br> Blood Sword + Magic Attack +10 |
 | <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Flash Strike | Buy in Chinon <br> Win at Chapel in the Woods | none |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Triple Slash | Win at Paris Ramparts | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Heaven's Gate | Win at Paris Ramparts | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Crescent Arc | Win at Chapel in the Woods | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Spirit Sword | Win at Orléans | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Tempest Sword | Win at Clairoix | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> War Reverie | Win at Gwygone Mines <br> Complete Colosseum Round 1 | |
-| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Hymn of Glory | | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Impale! | Win at Orléans | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Take Flight! | Win at Gwygone Mines | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Sweep! | Win at Clairoix | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Leg Strike | Win at Aeolian Hill | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Pierce! | Win at Soir Valley | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Pierce! II | | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Ravage! | Win at Gwygone Mines | |
-| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Destroy! | Win at Clairoix | |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Triple Slash | Win at Paris Ramparts | Flash Strike + Cyclone <br> Flash Strike + Crescent Arc |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Heaven's Gate | Win at Paris Ramparts | Heal II + Triple Slash <br> Spirit Sword + Undead Slayer |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Crescent Arc | Win at Chapel in the Woods | Flash Strike + Luna Spirit +1 <br> Luna Spirit +1 + Attack +3 |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Spirit Sword | Win at Orléans | Ice Bullet II + Attack +5 <br> Skewer Shot + Crescent Arc |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Tempest Sword | Win at Clairoix | Spirit Sword + Cyclone II <br> Cyclone II + Sweep! |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> War Reverie | Win at Gwygone Mines <br> Complete Colosseum Round 1 | Tempest Sword + Four Hits <br> Man-Eater + Follow Me! II |
+| <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" /> Hymn of Glory | | Inferno + War Reverie |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Impale! | Win at Orléans | Piercing Power + Ice Bullet <br> Ice Bullet + Attack +3 |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Take Flight! | Win at Gwygone Mines | Sniper + Thunderbolt <br> Accuracy +10 + Thunderbolt |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Sweep! | Win at Clairoix | Triple Slash + Leg Strike <br> Body Slam + Raise Mobility |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Leg Strike | Win at Aeolian Hill | Lower Force + Crescent Arc <br> Gold Shakedown + Gold Snatcher |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Pierce! | Win at Soir Valley | Lower Defenses + Piercing Power <br> Impale! + Attack +5 |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Pierce! II | | Pierce! + Skewer Shot <br> Piercing Power II + Attack +10 |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Ravage! | Win at Gwygone Mines | Jugulaire + Raise Mobility <br> Desperation III + Accuracy +10 |
+| <img src="https://github.com/user-attachments/assets/821879a1-b6ed-4c6c-844a-7d76bca07b40" /> Destroy! | Win at Clairoix | Ravage! + Sinister Storm |
 | <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Wood Chop | Buy in Chinon <br> Win at Soir Valley | none |
-| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Helm Splitter | | |
-| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Mighty Roar | Win at Châlons | |
-| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Compass | Win at Bogs of Vermonde | |
-| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Dire Swing | Win at Bastille of the Augustins | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper | Buy in Orléans <br> Win at Bastille of the Augustins | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper II | Win at Troyes | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper III | | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper IV | | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Skewer Shot | Win at Chateau Burgundy | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Poison Arrow | Win at Châlons | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Stun Arrow | Win at Gwygone Mines | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Recovery Shot | Win at St. Pierre-le-Moutier | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Meteor Bolt | Guillorey Canal | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Salvo | | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sky Dart | Guillorey Canal | |
-| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Toxic Arrow | | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Revivify | Win at Alrond Wood | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Mind Eater | Win at Grandgris Pass | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Swap | Win at Grandgris Pass | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Meteor | Win at Alrond Wood | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Lightning | | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Inferno | Win at Vantoix Canyon | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Angel Tear | Win at Paris Warren | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Thor's Hammer | Win at Paris Warren | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Sinister Storm | Win at Paris Warren | |
-| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Earthquake | Win at Soldat Outpost | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Shadow Stitch | Win at La Charité | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Venom Edge | Win at La Charité | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Two Hits | Win at Bogs of Vermonde | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Three Hits | Win at Guillorey Canal | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Four Hits | | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Strange Dance | Win at Châlons | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Bomb | Win at Clairoix | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Skill Shakedown | Win at Reims | |
+| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Helm Splitter | Dropped by Phantom Orc (Round 1 of Colosseum Round 2/3) | Take Flight! + Lower Defenses <br> Wood Chop + Thunderbolt II |
+| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Mighty Roar | Win at Châlons | Follow Me! + Lower Force <br> Lower Force + Flash Strike |
+| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Compass | Win at Bogs of Vermonde | Cyclone + Wood Chop <br> Crescent Arc + Wood Chop |
+| <img src="https://github.com/user-attachments/assets/f374ed56-e53f-468c-9434-535f1fe187b2" /> Dire Swing | Win at Bastille of the Augustins | Critical Edge + Wood Chop <br> Wood Chop + Helm Splitter |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper | Buy in Orléans <br> Win at Bastille of the Augustins | Accuracy +5 + Lower Force |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper II | Win at Troyes | Accuracy +10 + Sniper <br> Sniper + Attack +5 |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper III | | Accuracy +30 + Sniper II <br> Sniper II + Skewer Shot |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sniper IV | | Sniper III + Attack +20 <br> Sniper III + Lightning |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Skewer Shot | Win at Chateau Burgundy | Piercing Power II + Aero Dagger <br> Sniper II + Piercing Power II <br> Fireball II + Sniper II |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Poison Arrow | Win at Châlons | Sniper + Poison |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Stun Arrow | Win at Gwygone Mines | Sniper + Lower Force |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Recovery Shot | Win at St. Pierre-le-Moutier | Heal II + Sniper II <br> Heal II + Impale! <br> HP Recovery + Skewer Shot |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Meteor Bolt | Win at Guillorey Canal | Fireball II + Impale! <br> Stella Spirit +2 + Fireball II |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Salvo | | Meteor + Sky Dart |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Sky Dart | Win at Guillorey Canal | Take Flight! + Meteor Bolt <br> Take Flight! + Mobility +1 |
+| <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-8825-467114bd08b4" /> Toxic Arrow | | Poison Arrow + Sniper II |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Revivify | Win at Alrond Wood | HP Recovery II + Magic Attack +10 <br> Healing Wind II + Cure |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Mind Eater | Win at Grandgris Pass | MP +20 + Blood Sword <br> Mindbreaker + Impale! |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Swap | Win at Grandgris Pass | Take Flight! + Magic Attack +3 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Meteor | Win at Alrond Wood | Sky Dart + Flame II <br> Salvo + Fireball II |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Lightning | Dropped by Slinker (Round 8 of Colosseum Round 2/3) | Piercing Power II + Thunderbolt II <br> Piercing Power II + MP +30 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Inferno | Win at Vantoix Canyon | War Reverie + Magic Attack +20 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Angel Tear | Win at Paris Warren | Healing Perfume + Magic Attack +20 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Thor's Hammer | Win at Paris Warren | Sky Dart + Magic Attack +20 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Sinister Storm | Win at Paris Warren | Ravage! + Magic Attack +20 |
+| <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" /> Earthquake | Win at Soldat Outpost | Body Slam + Thor's Hammer |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Shadow Stitch | Win at La Charité | Lower Force + Sniper II <br> Lower Force + Two Hits |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Venom Edge | Win at La Charité | Poison + Flash Strike |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Two Hits | Win at Bogs of Vermonde | Two Rounds + Raise Mobility |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Three Hits | Win at Guillorey Canal | Two Hits + Two Rounds <br> Two Hits + Two Hits |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Four Hits | | Three Hits + Three Rounds <br> Three Hits + Three Hits |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Strange Dance | Win at Châlons | Lower Force + Gold Shakedown <br> Lower Force + Gold Snatcher |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Bomb | Win at Clairoix | Fireball II + Flame <br> Sol Spirit +2 + Aero Dagger <br> Fireball II + Aero Dagger |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Skill Shakedown | Win at Reims | Shadow Stitch + EXP Bonus II |
 | <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Gold Shakedown | Win at Reims | none |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Aero Dagger | Guillorey Canal | |
-| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Provoke | Win at Bogs of Vermonde | |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Aero Dagger | Guillorey Canal | Cyclone II + Skewer Shot <br> Cyclone II + Accuracy +10 |
+| <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" /> Provoke | Win at Bogs of Vermonde | Lower Defenses + Evade +5 <br> Desperation + Evade +5 |
 | <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Gold Snatcher | Win at Reims | none |
-| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Stun Whip | Guillorey Canal | |
-| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Wild Whip | Win at Alrond Wood | |
-| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Skill Snatcher | Win at Reims | |
-| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave | Win at Bogs of Vermonde | |
-| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave II | Win at St. Pierre-le-Moutier | |
-| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Tail Whip | | |
-| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Poison Breath | | |
-| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Breath | | |
-| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Wallop | | |
-| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Body Slam | | |
+| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Stun Whip | Guillorey Canal | Lower Force + Tail Whip |
+| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Wild Whip | Win at Alrond Wood | Three Hits + Two Rounds <br> Meteor + Compass <br> Tail Whip + Meteor |
+| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Skill Snatcher | Win at Reims | Shadow Stitch + Jezebel's Slave |
+| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave | Win at Bogs of Vermonde | Magic Attack +5 + Gold Snatcher <br> Lower Force + Provoke <br> Stun Whip + Lower Defenses |
+| <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave II | Win at St. Pierre-le-Moutier | Jezebel's Slave + Blood Sword II <br> Jezebel's Slave + Mind Eater |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Tail Whip | Dropped by Tiamat (Round 5 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Poison Breath | Dropped by Tiamat (Round 5 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Breath | Dropped by Tiamat (Round 5 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Wallop | Dropped by Golem (Round 3 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Body Slam | Dropped by Golem (Round 3 of Colosseum Round 2/3) | none |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219706.png">
 
@@ -548,22 +582,22 @@ Obtain all possible coup de grace (red) Skill Stones
 
 
 **Purple Skill Stones**
-| Name  | Bought?  | Found?  | Formulae?  |
-| :--   | :--      | :--     | :--        |
-| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Counter | Win at Chateau Burgundy | |
-| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Counter II | | |
-| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Adroit | Win at Soldat Outpost | |
+| Name  | Acquired?  | Formulae?  |
+| :--   | :--        | :--        |
+| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Counter | Win at Chateau Burgundy | Raise Mobility + Triple Slash <br> EXP Bonus + Raise Mobility |
+| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Counter II | Dropped by Luther (Round 10 of Colosseum Round 2/3) | Preemptive + Counter <br> Evade +10 + Sneak By |
+| <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" /> Adroit | Win at Soldat Outpost | Counter + Evade +10 <br> Preemptive + EXP Bonus |
 | <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" /> Piercing Power | Buy in Chinon <br> Win at Tourelles | none |
-| <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" /> Piercing Power II | Win at Vantoix Canyon | |
-| <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" /> Piercing Power III | | |
+| <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" /> Piercing Power II | Win at Vantoix Canyon | Piercing Power + Attack +10 <br> Piercing Power + EXP Bonus |
+| <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" /> Piercing Power III | | Piercing Power II + Attack +20 <br> Piercing Power II + EXP Bonus II |
 | <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" /> Desperation | Win at Bastille of the Augustins, Patay | none |
-| <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" /> Desperation II | Win at Troyes | |
-| <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" /> Desperation III | | |
+| <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" /> Desperation II | Win at Troyes | Desperation + Raise Force <br> Lower Defenses + Attack +3 |
+| <img src="https://github.com/user-attachments/assets/b1ba07ae-eab9-4bde-8b53-4b34421b39b2" /> Desperation III | | Desperation II + Provoke <br> Desperation II + Mighty Roar |
 | <img src="https://github.com/user-attachments/assets/1774416e-224e-4794-9a16-d76ef91055dc" /> Range +1 | Win at Chateau Burgundy | none |
 | <img src="https://github.com/user-attachments/assets/1774416e-224e-4794-9a16-d76ef91055dc" /> Range +2 | Find during Round 7 of Colosseum Round 3 | none |
-| <img src="https://github.com/user-attachments/assets/a244dc43-6fdf-459a-91b2-ecbdc6d87daa" /> Mindbreaker | Win at Aeolian Hill | |
-| <img src="https://github.com/user-attachments/assets/54dea85f-7325-49f6-a77b-b408d943e5ea" /> Sneak By | Win at Tourelles | |
-| <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" /> Healing Perfume | Win at Troyes | |
+| <img src="https://github.com/user-attachments/assets/a244dc43-6fdf-459a-91b2-ecbdc6d87daa" /> Mindbreaker | Win at Aeolian Hill | Magic Rust + Helm Splitter <br> Magic Rust + Jezebel's Slave |
+| <img src="https://github.com/user-attachments/assets/54dea85f-7325-49f6-a77b-b408d943e5ea" /> Sneak By | Win at Tourelles | Evade +10 + Mobility +1 |
+| <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" /> Healing Perfume | Win at Troyes | Healing Wind II + Jezebel's Slave <br> HP Recovery II + Jezebel's Slave |
 | <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" /> Slip Through | Win at Vantoix Canyon | none |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219704.png">
@@ -575,27 +609,27 @@ Obtain all possible innate (purple) Skill Stones
 
 
 **Green Skill Stones**
-| Name  | Bought?  | Found?  | Formulae?  |
-| :--   | :--      | :--     | :--        |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Fireball | Buy in St. Pierre-le-Moutier <br> Win at Aeolian Hill | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Fireball II | Buy in St. Pierre-le-Moutier | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Flame | Win at Paris Ramparts | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Flame II | Win at Gwygone Mines | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Ice Bullet | Buy in St. Pierre-le-Moutier <br> Win at Aeolian Hill | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Ice Bullet II | Buy in St. Pierre-le-Moutier <br> Win at La Charité | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Blizzard | Win at Paris Ramparts | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Blizzard II | | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Thunderbolt | Buy in St. Pierre-le-Moutier <br> Win at Troyes | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Thunderbolt II | Buy in St. Pierre-le-Moutier | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Cyclone | Win at Cents-Abris Ruins | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Cyclone II | Win at Alrond Wood | |
+| Name  | Acquired?  | Formulae?  |
+| :--   | :--        | :--        |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Fireball | Buy in St. Pierre-le-Moutier <br> Win at Aeolian Hill | Sol Spirit +1 + Sol Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Fireball II | Buy in St. Pierre-le-Moutier | Fireball + Sniper II <br> Fireball + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Flame | Win at Paris Ramparts | Sol Spirit +2 + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Flame II | Win at Gwygone Mines | Flame + Bomb <br> Flame + Sol Spirit +3 <br> Sol Spirit +3 + Mighty Roar |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Ice Bullet | Buy in St. Pierre-le-Moutier <br> Win at Aeolian Hill | Luna Spirit +1 + Luna Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Ice Bullet II | Buy in St. Pierre-le-Moutier <br> Win at La Charité | Ice Bullet + Crescent Arc <br> Luna Spirit +2 + Magic Defense +5 <br> Luna Spirit +2 + Magic Shield |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Blizzard | Win at Paris Ramparts | Luna Spirit +2 + Luna Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Blizzard II | Dropped by Demon (Round 1 of Colosseum Round 2/3) | Blizzard + Luna Spirit +3 <br> Luna Spirit +3 + Desperation II <br> Crescent Arc + Spirit Sword |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Thunderbolt | Buy in St. Pierre-le-Moutier <br> Win at Troyes | Stella Spirit +1 + Stella Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Thunderbolt II | Buy in St. Pierre-le-Moutier | Thunderbolt + Take Flight! <br> Thunderbolt + Stella Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Cyclone | Win at Cents-Abris Ruins | Stella Spirit +2 + Stella Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Cyclone II | Win at Alrond Wood | Stella Spirit +3 + Sweep! <br> Stella Spirit +3 + Compass <br> Compass + Sweep! |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Heal | Buy in Reims <br> Win at Troyes | none |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Heal II | | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Healing Wind | Win at Cents-Abris Ruins | |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Healing Wind II | Win at Soldat Outpost | |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Heal II | Dropped by Dark Shamanka (Round 4 of Colosseum 2/3) | Heal + HP +20 <br> Heal + Magic Attack +5 |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Healing Wind | Win at Cents-Abris Ruins | Heal II + Cyclone <br> Heal + Cyclone II |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Healing Wind II | Win at Soldat Outpost | Healing Wind + HP Recovery <br> HP +50 + Mighty Roar <br> Breath + Heal II |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Cure | Buy in Reims | none |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Force | Buy in St. Pierre-le-Moutier <br> Win at St. Pierre-le-Moutier | none |
-| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Defenses | | none |
+| <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Defenses | Dropped by Elder Dwarf (Round 2 of Colosseum Round 2/3) | none |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Magic Shield | Buy in St. Pierre-le-Moutier | none |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Raise Mobility | Win at St. Pierre-le-Moutier | none |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Lower Mobility | Buy in St. Pierre-le-Moutier | none |
@@ -604,72 +638,84 @@ Obtain all possible innate (purple) Skill Stones
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Lower Defenses | Buy in St. Pierre-le-Moutier | none |
 | <img src="https://github.com/user-attachments/assets/8c70be69-ea24-4907-a4ee-61ed8abb30f9" /> Magic Rust | Win at St. Pierre-le-Moutier | none |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219705.png">
+
+<big><pre>
+[Magus (25)](https://retroachievements.org/achievement/197668)
+Obtain all possible magic (green) Skill Stones
+</pre></big>
 
 
 **Blue Skill Stones**
-| Name  | Bought?  | Found?  | Formulae?  |
-| :--   | :--      | :--     | :--        |
+| Name  | Acquired?  | Formulae?  |
+| :--   | :--        | :--        |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP Recovery | Win at Châlons | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP Recovery II | Win at Alrond Wood | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP Recovery III | | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP Recovery II | Win at Alrond Wood | HP Recovery + HP Recovery |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP Recovery III | | HP Recovery II + HP Recovery II <br> HP Recovery II + HP +100 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus | Win at Patay | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus II | Win at Châlons | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus III | | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus IV | | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Preemptive | Win at Soldat Outpost | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus II | Win at Châlons | EXP Bonus + EXP Bonus |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus III | Dropped by Luther (Round 10 of Colosseum Round 2/3) | EXP Bonus II + EXP Bonus II |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> EXP Bonus IV | | EXP Bonus III + EXP Bonus III |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Preemptive | Win at Soldat Outpost | Counter + Raise Mobility <br> Evade +10 + Accuracy +10 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Two Rounds | Win at Soldat Outpost | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Three Rounds | Find during Round 7 of Colosseum Round 3 | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Beast Slayer | Win at Aeolian Hill | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Man-Eater | Win at Tourelles | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Goliath Slayer | Win at Tourelles | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Undead Slayer | Win at Tourelles | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Devil Slayer | | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Dragon Slayer | | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Three Rounds | Find during Round 7 of Colosseum Round 3 | Two Rounds + Two Rounds |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Beast Slayer | Win at Aeolian Hill | Triple Slash + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Man-Eater | Win at Tourelles | Two Hits + Luna Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Goliath Slayer | Win at Tourelles | Helm Splitter + Stella Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Undead Slayer | Win at Tourelles | Healing Wind II + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Devil Slayer | | Sniper III + Stella Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Dragon Slayer | | Ravage! + Luna Spirit +2|
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Godspeed | Complete Colosseum Round 3 | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Critical Edge | Win at Cents-Abris Ruins | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Treasure Hunter | Win at La Charité, Tower of Alsace (first encounter only) | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Treasure Lover | Win at La Charité, Raillement (first encounter only) | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +20 | Buy in Vaucouleurs | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +30 | Win at Grandgris Pass | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +50 | Win at Soir Valley | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +100 | Win at Orléans | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +150 | Win at Patay | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +30 | Win at Grandgris Pass | HP +20 + Luna Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +50 | Win at Soir Valley | HP +30 + HP +30 <br> HP +30 + Luna Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +100 | Win at Orléans | HP +50 + HP +50 <br> HP +50 + Luna Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +150 | Win at Patay | HP +100 + HP +100 <br> HP +100 + Luna Spirit +3 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> HP +300 | Find during Round 7 of Colosseum Round 3 | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +10 | Buy in Vaucouleurs <br> Win at Neufchâteau | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +20 | Win at Soir Valley | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +30 | Win at Grandgris Pass | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +50 | Win at Bastille of St. Loup | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +100 | Win at Patay | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +20 | Win at Soir Valley | MP +10 + Luna Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +30 | Win at Grandgris Pass | MP +20 + MP +20 <br> MP +20 + Luna Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +50 | Win at Bastille of St. Loup | MP +30 + MP +30 <br> MP +30 + Luna Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +100 | Win at Patay | MP +50 + MP +50 <br> MP +50 + Luna Spirit +3 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> MP +150 | Find during Round 7 of Colosseum Round 3 | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +3 | Buy in La Charité <br> Win at Neufchâteau | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +5 | Win at Bastille of the Augustins | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +10 | Win at Chateau Burgundy | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +20 | Win at Vantoix Canyon | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +3 | Buy in La Charité <br> Win at Neufchâteau | Raise Force + Sol Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +5 | Win at Bastille of the Augustins | Attack +3 + Sol Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +10 | Win at Chateau Burgundy | Attack +5 + Attack +5 <br> Attack +5 + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +20 | Win at Vantoix Canyon | Attack +10 + Attack +10 <br> Attack +10 + Sol Spirit +3 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Attack +30 | Find during Round 7 of Colosseum Round 3 | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +3 | Buy in La Charité | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +5 | Win at Chateau Burgundy, Soir Valley | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +10 | | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +20 | Win at Vantoix Canyon | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +3 | Buy in La Charité | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +5 | Win at Chateau Burgundy, Soir Valley | Magic Attack +3 + Sol Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +10 | | Magic Attack +5 + Magic Attack +5 <br> Magic Attack +5 + Sol Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Attack +20 | Win at Vantoix Canyon | Magic Attack +10 + Magic Attack +10 <br> Magic Attack +10 + Sol Spirit +3 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Accuracy +5 | Buy in La Charité <br> Win at Bastille of St. Loup | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Accuracy +10 | Win at Cents-Abris Ruins | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Accuracy +10 | Win at Cents-Abris Ruins | Accuracy +5 + Accuracy +5 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Accuracy +30 | Win at Paris Warren <br> Find during Round 7 of Colosseum Round 3 | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Evade +5 | Buy in La Charité <br> Win at Bastille of St. Loup, Bastille of the Augustins | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Evade +10 | | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Evade +10 | Dropped by Bedford (Round 10 of Colosseum Round 2/3) | Evade +5 + Evade +5 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Evade +30 | Win at Paris Warren <br> Find during Round 7 of Colosseum Round 3 | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Mobility +1 | Win at Cents-Abris Ruins, Bastille of St. Loup| none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Mobility +2 | | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Mobility +2 | | Mobility +1 + Mobility +1 <br> Mobility +1 + Raise Mobility |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Mobility +3 | Find during Round 7 of Colosseum Round 3 | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Defense +3 | Buy in Paris Warren <br> Win at Orléans | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Defense +5 | Win at Bastille of St. Loup | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Defense +3 | Buy in La Charité <br> Win at Neufchâteau, Orléans | |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Defense +5 | Win at Patay | |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Defense +3 | Buy in Paris Warren <br> Win at Orléans | Raise Defenses + Stella Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Defense +5 | Win at Bastille of St. Loup | Defense +3 + Stella Spirit +2 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Defense +3 | Buy in La Charité <br> Win at Neufchâteau, Orléans | Magic Shield + Stella Spirit +1 |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Defense +5 | Win at Patay | Magic Defense +3 + Stella Spirit +2 |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +1 | Buy in Vaucouleurs <br> Win at Forest of Fraude | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +2 | | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +3 | Dropped by Phantom Knight (Round 5 of Colosseum Round 3) | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +2 | Dropped by Flameflyer (Round 4 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +3 | Dropped by Phantom Orc (Round 1 of Colosseum Round 2/3) | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +1 | Buy in Vaucouleurs <br> Win at Forest of Fraude | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +2 | | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +3 | | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +2 | Dropped by Elder Dwarf (Round 2 of Colosseum 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +3 | Dropped by Lich (Round 1 of Colosseum Round 2/3) | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +1 | Win at Forest of Fraude | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +2 | | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +3 | | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +2 | Dropped by Queen Rouge (Round 3 of Colosseum Round 2/3) | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +3 | Dropped by Dark Skeleton (Round 5 of Colosseum Round 2/3) | none |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219707.png">
+
+<big><pre>
+[Stronger, Better, Fastesr (25)](https://retroachievements.org/achievement/197670)
+Obtain all possible support (blue) Skill Stones
+</pre></big>
