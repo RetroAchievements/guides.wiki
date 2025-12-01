@@ -201,27 +201,54 @@ Complete the "Free Combat" stage: "Troyes", in the post-game, in 5 turns or less
 
 
 ## Finishing the Colosseum
-The third round of Colosseum battles feature the (mostly) same enemies, but the challenge is increased - Luther is up to Level 90 this time, so you won't be able to play casually. At this point, you should have mostly finished the equipment and skill stone achievements (Sections 3 and 4, below) so that you can fully outfit your team. My setups:
+The third round of Colosseum battles feature the (mostly) same enemies, but all of their levels have increased, with Luther all the way up to Level 90. At this point, you should have mostly finished the equipment and skill stone achievements (Sections 3 and 4, below) so that you can fully outfit your team. My setups for the last few rounds:
 
 Rufus:
 - Equipment: Lucifer, Firedrake Armor
-- Skills: HP +150, HP Recovery III, Three Rounds, Helm Splitter, Man-Eater
+- Skills: Helm Splitter, Dire Swing, Desperation III, HP Recovery III, Man-Eater, HP +150
 Gilles: 
 - Equipment: Gae Bulg, Saint's Armor 
-- Skills: HP +150, HP Recovery III, Three Rounds, Sweep!, Man-Eater
+- Skills: Take Flight!, Sweep!, HP Recovery III, Three Rounds, Man-Eater, HP +150
 Colet: 
 - Equipment: Assassin's Knife, Devil's Frock
-- Skills: HP +150, HP Recovery III, Man-Eater, Treasure Hunter, Three Rounds, Four Hits
+- Skills: Four Hits, HP Recovery III, Man-Eater, Critical Edge, HP +150, Evade +30
 Marcel: 
 - Equipment: Bow of Artemis, Angel's Frock
-- Skills: HP +150, HP Recovery III, Three Rounds, MP +100, Meteor Bolt, Man-Eater
+- Skills: Recovery Shot, Range +1, HP Recovery III, Three Rounds, HP +150, MP +100
 Richard: 
 - Equipment: Caduceus, Sage's Frock
-- Skills: HP +150, HP Recovery III, MP +100, Revivify
+- Skills: Revivify, Swap, HP Recovery III, HP +150, MP +100, Heal II
 
-Round 7 of the third Colosseum includes five treasure spots which can be looted for rare skill stones and ultimate weapons. You will probably need to play through the Colosseum several times to fill out your equipment and skill lists, so you might want to do that first.
+Round 7 of the third Colosseum includes five treasure spots which can be looted for rare skill stones and ultimate weapons. This is the only place that you can find the following:
+- Bow of Artemis, the ultimate bow (if you didn't get it during the first battle in the Cemetery)
+- Caduceus, the ultimate staff (if you didn't get it during the first battle in the Cemetery)
+- Tsukikage, the ultimate dagger
+- Rose Whip, the ultimate whip
+- Range +2 innate (purple) skill stone
+- HP +300 stat (blue) skill stone
+- MP +100 stat (blue) skill stone
+- Mobility +3 state (blue) skill stone
+You will probably need to play through the Colosseum several times to get all of these, as each treasure spot can give you one of three different prizes. If you get something good during your early Colosseum playthroughs, you might consider Yielding after the match so that you can keep the items.
 
-<br>
+Rounds 8 and 9 start to get a little tougher. Play more conservatively, and keep Richard away from the action so that he can charge MP and use Revivify if needed.
+
+The final round against Luther is the game's final challenge. In a perfect world, Gilles and Marcel will attack Luther from the same direction and have Three Rounds activate each time, stacking 6(!) burning auras on one space. Have Rufus lower Luther's defense with Helm Splitter, then use aura'd Dire Swing and Four Hits attacks to take Luther out. 
+
+Luther will protect himself with HP Recovery III (healing 450 HP per turn) and Counter II (interrupting your up-close attack attempts). There's a lot of randomness to this battle, so keep Richard back to use Revivify if necessary. Don't be stingy with items - you should already have the Hoarder achievement, and there's nothing else to save them for at this point.
+
+If you can down Luther quickly, mopping up the rest of the enemies is simple. Bedford will probably get in your way while fighting Luther, so feel free to take him out early. The Dragon and Tiamat enemies will surely start attacking you while you're engaged with Luther, but they're easy to take down with Helm Splitter and Sweep! when they're the last ones standing.
+
+Clearing the Colosseum's third run will net you another Godspeed skill stone, and this achievement:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219703.png">
+
+<big><pre>
+[What We Do in Life Echoes in Eternity (50)](https://retroachievements.org/achievement/197666)
+Complete all 10 rounds in "Free Combat" stage: "Colosseum 3"
+</pre></big>
+
+
+And... that's it! Continue on with the collection achievements if they aren't yet finished. Any other achievements you've yet to unlock should be self-explanatory.
 
 
 # 3) Equipment and Item Collection
@@ -314,6 +341,13 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/ec1be1f2-e3aa-405d-b414-921433fba4d4" /> Hammer Whip | Win at Raillement (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/ec1be1f2-e3aa-405d-b414-921433fba4d4" /> Rose Whip | Find during Round 7 of Colosseum Round 3 |
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219714.png">
+
+<big><pre>
+[Whip Master (25)](https://retroachievements.org/achievement/197677)
+Obtain all whips
+</pre></big>
+
 **Armor (21)**
 | Name  | Acquired?  |
 | :--   | :--        |
@@ -398,6 +432,14 @@ You'll need to collect each of the Coup de Grâce (red), Latent Skills (purple),
 
 You do not need to completely fill out the Skill-Binding "View Formulas" page - as long as each skill stone appears in the list on the left, it's fine to have "??? + ???" entries on the right.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219749.png">
+
+<big><pre>
+[A Beacon of Knowledge (50)](https://retroachievements.org/achievement/197712)
+Create all skill stones possible through skill-binding
+</pre></big>
+
+
 Some skill stones cannot be created through skill binding; some cannot be found or bought elsewhere. This list below has been adapted from other sources to try and put useful info into a single table.
 
 Red Sword <img src="https://github.com/user-attachments/assets/19b92ebd-ba73-43d7-be23-6c98d86d2941" />
@@ -407,6 +449,8 @@ Red Bow <img src="https://github.com/user-attachments/assets/39ec6f97-fd66-4d62-
 Red Staff <img src="https://github.com/user-attachments/assets/aebe4f07-2869-4d8d-8482-04527be89356" />
 Red Dagger <img src="https://github.com/user-attachments/assets/eac3b1c4-e88d-4018-9e71-bc25a05e6d60" />
 Red Whip <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" />
+Red Claw <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" />
+Red Fist <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" />
 
 Purple Sword <img src="https://github.com/user-attachments/assets/9105858b-c595-4c02-979b-4e0cfe84a419" />
 Purple Spear <img src="https://github.com/user-attachments/assets/74c3088f-fec7-44f5-b3fa-259ab65c4310" />
@@ -489,6 +533,18 @@ Blue <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a98
 | <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Skill Snatcher | Win at Reims | |
 | <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave | Win at Bogs of Vermonde | |
 | <img src="https://github.com/user-attachments/assets/0bcbc0b8-e4f5-48cd-8153-dfbccc0186fb" /> Jezebel's Slave II | Win at St. Pierre-le-Moutier | |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Tail Whip | | |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Poison Breath | | |
+| <img src="https://github.com/user-attachments/assets/cc1f88b0-9fe8-4bce-b984-b5b7b50f07c4" /> Breath | | |
+| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Wallop | | |
+| <img src="https://github.com/user-attachments/assets/335f15cf-25de-4bba-bf06-14d345187914" /> Body Slam | | |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219706.png">
+
+<big><pre>
+[Coup De Grace (25)](https://retroachievements.org/achievement/197669)
+Obtain all possible coup de grace (red) Skill Stones
+</pre></big>
 
 
 **Purple Skill Stones**
@@ -509,6 +565,13 @@ Blue <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a98
 | <img src="https://github.com/user-attachments/assets/54dea85f-7325-49f6-a77b-b408d943e5ea" /> Sneak By | Win at Tourelles | |
 | <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" /> Healing Perfume | Win at Troyes | |
 | <img src="https://github.com/user-attachments/assets/45f506b2-4929-4bd3-9365-41c5337d6c5f" /> Slip Through | Win at Vantoix Canyon | none |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219704.png">
+
+<big><pre>
+[The Power Within (25)](https://retroachievements.org/achievement/197667)
+Obtain all possible innate (purple) Skill Stones
+</pre></big>
 
 
 **Green Skill Stones**
@@ -602,7 +665,7 @@ Blue <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a98
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Magic Defense +5 | Win at Patay | |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +1 | Buy in Vaucouleurs <br> Win at Forest of Fraude | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +2 | | none |
-| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +3 | | none |
+| <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Sol Spirit +3 | Dropped by Phantom Knight (Round 5 of Colosseum Round 3) | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +1 | Buy in Vaucouleurs <br> Win at Forest of Fraude | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +2 | | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Luna Spirit +3 | | none |
