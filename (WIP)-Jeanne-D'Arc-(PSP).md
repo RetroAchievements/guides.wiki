@@ -4,13 +4,13 @@ Put together by [rozhestvensky](https://retroachievements.org/user/rozhestvensky
 
 This guide includes some details on end-game achievements. Details on basic completion of the main story can be found elsewhere (e.g. GameFAQs). There are some missables to keep in mind as you play through the story, however:
 
-- In general, don't sell anything (unless you have a ton of duplicates). Money is not scarce after the first several chapters.
+- In general, don't sell anything (unless you have a ton of duplicates and are desperate for cash). Money is not scarce after the first several chapters.
 - [Har, Well Fought!](https://retroachievements.org/achievement/197698) requires you to defeat Talbot during Stage 5 (The Road to Chinon) - it's possible to skip right past him and escape the area. Defeating him is pretty easy, though.
 - [Ni!](https://retroachievements.org/achievement/197700) requires you to defeat Slinker during Stage 15 (Chalons and the Ruse) - you can also escape without fighting him. This is also fairly easy, and you can grind a bit beforehand if you're having trouble.
 - Make a save before Stage 18 (Vicissitudes). Immediately following your win, you'll have to choose between two paths:
 >- First, select the "St. Pierre-le-Moutier" route to recruit Claire and unlock [The Magician Girl](https://retroachievements.org/achievement/197644).
 >- Reload your pre-Stage 18 save and select the "La Charité" route to recruit Rose and unlock [Narrow Roads](https://retroachievements.org/achievement/197644).
-- [Whip Master](https://retroachievements.org/achievement/197677) requires that Rose join your party. She comes equipped with a Snakeskin Lash, which is not available anywhere else in the game. If you continue after the St. Pierre-le-Moutier route, you cannot get this achievement.
+- [Whip Master](https://retroachievements.org/achievement/197677) requires that Rose joins your party. She comes equipped with a Snakeskin Lash, which is not available anywhere else in the game. If you follow through with the St. Pierre-le-Moutier route, you cannot get this achievement.
 - This won't affect achievements, but Cuisses' Gem of Azure can be missed if you win it from the Colosseum while he's not in the party. This is only possible if you complete the Colosseum immediately after you get Jeanne back, between Stages 21 (Fated to War) and 22 (Hopes Unattained). Just save the Colosseum for the postgame.
 - [The Creator's Armlet](https://retroachievements.org/achievement/200429) requires that you find a hidden treasure during Stage 26 (Queen Isabeau). Find the sparkles at the far north end of the map (behind the altar), then Wait on them to receive the Gem of Life. This is your only chance!
 - There's another set of branching paths after Stage 28 (Shade and Light), so make a save that you can revert to. You can choose either path this time - there will be no impact to achievement unlocks:
@@ -21,9 +21,11 @@ This guide includes some details on end-game achievements. Details on basic comp
 
 <br>
 
-# 2) Starting the Postgame Grind
+# 2) Postgame Achievements
 
-Beating the final boss will require party levels in the 50-60 range. When you load your cleared game save, enemies in all Free Combat locations will increase in levels accordingly. The rewards for clearing a Free Combat encounter will improve, too - start by revisiting every area and clearing it out at least twice. This will help you level up, earn you some equipment and skill stones, and possibly upgrade local shop inventories.
+## Starting the Postgame Grind
+
+Beating the final boss will require party levels in the 50-60 range. When you load your cleared game save, enemies in all Free Combat locations will increase in levels accordingly. The rewards for clearing a Free Combat encounter will improve, too - start by revisiting every area and clearing it out at least once. This will help you level up, earn you some equipment and skill stones, and may upgrade local shop inventories (if you're using the lists below to find something in a shop, but it doesn't show up, try beating the local free combat encounter one more time). You can also revisit the Paris Castle field to replay the final three main story Stages - there are a few unique items to be found at treasure spots.
 
 > As mentioned above, be absolutely certain to collect the Goddess Armor when you first battle in the Cemetery location. There are two other good treasures to find here - the Caduceus and the Bow of Artemis - which you should also grab now. These weapons aren't missable, but you'd have to find them as treasures in the field during later Colosseum runs. Much easier to grab them now.
 
@@ -38,6 +40,188 @@ Regarding your party: You've probably already found some favorites during the ma
 - Jeanne - Gets to use some of the best equipment in the game, but otherwise average.
 - Rose - Not as good as Colet, but still evasive and mobile.
 
+Take some time to work through the equipment, item, and skill stone lists. If you stick with one team and keep EXP Bonus IV stones equipped, you'll reach Level 99 in short order. When powered up and equipped with high-level skills, you can take on the Colosseum.
+
+## The Colosseum, Pts. 1 & 2
+
+There are three versions of the Colosseum, each with ten Rounds to complete. The first Colosseum run will have you battling enemies on par with those you'd fight during the main story - if you've saved the Colosseum until now, you'll breeze through this.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219701.png">
+
+<big><pre>
+[My Name Is Gladiator (10)](https://retroachievements.org/achievement/197664)
+Complete all 10 rounds in "Free Combat" stage: "Colosseum 1"
+</pre></big>
+
+
+The second Colosseum run has enemies up to Level 70, which you should handle easily with maxed characters. The only possible roadblock is the Round 10 boss, Luther, who has Counter II and HP Recovery III skills. You may get some unlucky rolls, but you should be able to overpower him soon enough.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219702.png">
+
+<big><pre>
+[Shadows and Dust (25)](https://retroachievements.org/achievement/197665)
+Complete all 10 rounds in "Free Combat" stage: "Colosseum 2"
+</pre></big>
+
+
+Clearing the Colosseum for the second time will reward you with some powerful equipment and a gem for Jeanne. Assuming you've:
+- found the hidden Gem of Life during Stage 26 (Queen Isabeau), and
+- cleared the Valdor Temple free combat area, <br>
+you should have all five of Jeanne's transformation gems.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/222629.png">
+
+<big><pre>
+[The Creator's Armlet (10)](https://retroachievements.org/achievement/200429)
+Gather all 5 of the gems for Jeanne's armlet
+</pre></big>
+
+
+## The Cemetery, Pt. 2
+
+One reward from the second Colosseum series is a "Charred Amulet". With this, return to the Cemetery to revive Liane! She'll replace Cuisses in your main party - just return to the Cemetery again if you'd like to switch back.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/222830.png">
+
+<big><pre>
+[Necromancer (3)](https://retroachievements.org/achievement/197688)
+Bring someone back from the dead using the cemetery
+</pre></big>
+
+
+You will still have to complete the Cemetery free combat encounter after reviving Liane, but it's nothing special.
+
+With Liane in tow, you'll have four female characters. Head to an easy free combat map (such as Chapel in the Woods) and complete the encounter with these criteria:
+- Only the four women (Jeanne, Liane, Beatrix, and Rose) are deployed
+- No weapons are equipped (you'll need to use Magic skills to clear the area)
+- No one transforms
+- No one is killed in battle <br>
+
+If successful, you'll unlock this:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219745.png">
+
+<big><pre>
+[I Am Strong, I Am Invincible, I Am Woman! (10)](https://retroachievements.org/achievement/197708)
+Complete any "Free Combat" stage with all possible female units only, with no weapon equipped, no transforming and with all units alive at the end of the stage
+</pre></big>
+
+
+## Troyes Challenges
+
+Several achievements are linked to the free combat encounter in Troyes. You'll need to complete the encounter in various ways:
+- A single-character challenge run: This should be simple with a max-level physical fighter.
+- A single-class challenge run: Clear the encounter using only Marcel and/or Beatrix; only Jean and/or Gilles; etc., without any characters dying.
+- A speedrun: Clear the encounter in five turns or fewer.
+
+**Archer Challenge:** 
+Even with Marcel at max level, I had trouble clearing this stage within the 20 turn limit. Bring Beatrix along (she should be at a respectable level due to bonus EXP) and just have her hang back to provide supplemental damage. When the enemies swarm, have her back into the small nook right next to the start area, then have Marcel stand between her and the enemies. Once the big horde has been cleared, head outside the walls and clean up the last few guys.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219719.png">
+
+<big><pre>
+[Crack Shot (10)](https://retroachievements.org/achievement/197682)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only archers and with all of your units alive at the end of the stage
+</pre></big>
+
+
+**Lancer Challenge:**
+A max-level Gilles can solo this easily. Sweep! will make quick work of enemies when they group up near the entranceway. Jean is available if needed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219720.png">
+
+<big><pre>
+[Keep Your Distance! (10)](https://retroachievements.org/achievement/197683)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only lancers and with all of your units alive at the end of the stage
+</pre></big>
+
+
+**Spellcaster Challenge:**
+Since you recruited Rose for achievement purposes, your only spellcaster is Richard. If you don't clear the single-character challenge with Gilles or Rufus, you'll certainly have to get it here.
+
+As with the archers, you'll want to play defensively. Give Richard the Thor's Hammer skill for offense; some HP Recovery, HP+, and MP+ skills for survival; and some HP- and MP-restoring items. Back into the little nook near the start to limit the number of enemies that can attack you on a single turn. You're just waiting for your MP to get high enough to cast Thor's Hammer, which hits every enemy on the field - my Level 99 Richard cleared out all but one opponent with two casts.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219721.png">
+
+<big><pre>
+[I Put a Spell on You... (10)](https://retroachievements.org/achievement/197684)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only spellcasters and with all of your units alive at the end of the stage
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219715.png">
+
+<big><pre>
+[The Chosen One (10)](https://retroachievements.org/achievement/197678)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only one unit
+</pre></big>
+
+
+**Axe User Challenge:**
+A maxed-out Rufus will tear it up, and you have La Hire and Bartolomeo in reserve if needed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219722.png">
+
+<big><pre>
+['Cause I'm the Axeman (10)](https://retroachievements.org/achievement/197685)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only axe users and with all of your units alive at the end of the stage
+</pre></big>
+
+
+**Swordsman Challenge:**
+I hadn't prioritized any sword-users during the postgame, so no one was maxed out... but with Jeanne, Cuisses/Liane, Roger, and Bertrand all available, this challenge proved very possible.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219723.png">
+
+<big><pre>
+[Live by the Sword... (10)](https://retroachievements.org/achievement/197686)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only swordsmen and with all of your units alive at the end of the stage
+</pre></big>
+
+
+**Knife/Whip User Challenge:**
+A max-level Colet could easily solo this; having Rose to assist makes it a cinch.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219724.png">
+
+<big><pre>
+[Slasher and Lasher (10)](https://retroachievements.org/achievement/197687)
+Complete the "Free Combat" stage: "Troyes", in the post-game, with only knife and_or whip users and with all of your units alive at the end of the stage
+</pre></big>
+
+
+**Speedrun Challenge:**
+The key is to use the Godspeed skill stone, letting any character move again after defeating an enemy. If you have a very strong character (like Rufus) who can kill an opponent in a single hit, you're golden - just make a circuit around the area, wiping everyone out. If you're not quite that strong, you can bring Richard with Thor's Hammer and pump him full of MP-restoring items so that he can weaken all enemies ASAP, then have your strong character make the Godspeed rounds.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219728.png">
+
+<big><pre>
+[Speed Battler (10)](https://retroachievements.org/achievement/197691)
+Complete the "Free Combat" stage: "Troyes", in the post-game, in 5 turns or less
+</pre></big>
+
+
+## Finishing the Colosseum
+The third round of Colosseum battles feature the (mostly) same enemies, but the challenge is increased - Luther is up to Level 90 this time, so you won't be able to play casually. At this point, you should have mostly finished the equipment and skill stone achievements (Sections 3 and 4, below) so that you can fully outfit your team. My setups:
+
+Rufus:
+- Equipment: Lucifer, Firedrake Armor
+- Skills: HP +150, HP Recovery III, Three Rounds, Helm Splitter, Man-Eater
+Gilles: 
+- Equipment: Gae Bulg, Saint's Armor 
+- Skills: HP +150, HP Recovery III, Three Rounds, Sweep!, Man-Eater
+Colet: 
+- Equipment: Assassin's Knife, Devil's Frock
+- Skills: HP +150, HP Recovery III, Man-Eater, Treasure Hunter, Three Rounds, Four Hits
+Marcel: 
+- Equipment: Bow of Artemis, Angel's Frock
+- Skills: HP +150, HP Recovery III, Three Rounds, MP +100, Meteor Bolt, Man-Eater
+Richard: 
+- Equipment: Caduceus, Sage's Frock
+- Skills: HP +150, HP Recovery III, MP +100, Revivify
+
+Round 7 of the third Colosseum includes five treasure spots which can be looted for rare skill stones and ultimate weapons. You will probably need to play through the Colosseum several times to fill out your equipment and skill lists, so you might want to do that first.
+
+<br>
 
 
 # 3) Equipment and Item Collection
@@ -63,8 +247,8 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/71a5e049-2cdd-44e9-a088-22d33e5d2ef4" /> Deathbringer | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
 
 **Spears (10)**
-| Name  | Bought?  | Won?  | Found?  |
-| :--   | :--      | :--   | :--     |
+| Name  | Acquired?  |
+| :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Soldier's Lance | Initial equipment for Jean |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Iron Lance | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Vanspear | Buy in Vaucouleurs |
@@ -77,8 +261,8 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/f281b30f-3a61-4c1a-9474-e5f2f53b6660" /> Gae Bulg | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
 
 **Axes (10)**
-| Name  | Bought?  | Won?  | Found?  |
-| :--   | :--      | :--   | :--     |
+| Name  | Acquired?  |
+| :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Iron Axe | Initial equipment for La Hire, Rufus |
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Battleaxe | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Clansman's Axe | Buy in Vaucouleurs |
@@ -91,28 +275,28 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/ac712625-37b7-4302-9680-6912b1b59e4c" /> Lucifer | Complete Colosseum Round 2 <br> Find during Round 7 of Colosseum Round 3 |
 
 **Bows (6)**
-| Name  | Bought?  | Won?  | Found?  |
-| :--   | :--      | :--   | :--     |
+| Name  | Acquired?  |
+| :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Shortbow | Initial equipment for Marcel |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Tribal Bow | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Bow of the Sun | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Demon's Wing | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Angel Bow | Win at Langles Tunnel (first encounter only) |
-| <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Bow of Artemis | Find during Cemetery (first postgame encounter only), Round 7 of Colosseum Round 3 |
+| <img src="https://github.com/user-attachments/assets/6adfb518-06ab-40c1-87e7-41423e900879" /> Bow of Artemis | Find during Cemetery free combat (first postgame encounter only), Round 7 of Colosseum Round 3 |
 
 **Staves (6)**
-| Name  | Bought?  | Won?  | Found?  |
-| :--   | :--      | :--   | :--     |
+| Name  | Acquired?  |
+| :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Mage's Staff | Initial equipment for Richard |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Crystal Wand | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Heavy Mace | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Sage's Staff | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Lifegiver's Staff | Win at Altois Prairie (first encounter only) |
-| <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Caduceus | Find during Cemetery (first postgame encounter only), Round 7 of Colosseum Round 3 |
+| <img src="https://github.com/user-attachments/assets/02e2b02d-2ad2-4c1c-aaf6-f4dd76b0344f" /> Caduceus | Find during Cemetery free combat (first postgame encounter only), Round 7 of Colosseum Round 3 |
 
 **Daggers (6)**
-| Name  | Bought?  | Won?  | Found?  |
-| :--   | :--      | :--   | :--     |
+| Name  | Acquired?  |
+| :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Dagger | Initial equipment for Colet |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Silver Knife | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/67006d92-6aac-4e66-8c33-ce6d07716892" /> Flame Edge | Buy in Paris Warren |
@@ -133,17 +317,17 @@ For items which can be bought, I've just noted one postgame shop that carries it
 **Armor (21)**
 | Name  | Acquired?  |
 | :--   | :--        |
-| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Light Clothing | |
+| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Light Clothing | Initial equipment for Jeanne |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Leather Clothing | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Pelt Jacket | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Leather Skirt | Buy in Orléans |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Silk Robe | Buy in Troyes |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Magical Dress | Buy in Troyes | 
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Dragon Leathers | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Robe of Light | | | |
+| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Robe of Light | Win at Castle Vilneaux (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Sage's Frock | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Black Bustier | Win at Raillement (first encounter only) |
-| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Angel's Frock | | | |
+| <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Angel's Frock | Win at Castle Vilneaux (first encounter only) |
 | <img src="https://github.com/user-attachments/assets/79394588-e725-46df-9b7e-d6e9e2590bac" /> Devil's Frock | Win at Cemetery (first postgame encounter only) |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Leather Armor | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Chainmail Armor | Buy in Troyes |
@@ -152,7 +336,7 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Magical Armor | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Saint's Armor | Buy in Raillemont |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Firedrake Armor | Win at Voldor Temple (first postgame encounter only) | | |
-| <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Goddess Armor | Find during Cemetery (first postgame encounter only) |
+| <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Goddess Armor | Find during Cemetery free combat (first postgame encounter only) |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Charred Pendant | Complete Colosseum Round 2 |
 
 
@@ -170,41 +354,41 @@ For items which can be bought, I've just noted one postgame shop that carries it
 | <img src="https://github.com/user-attachments/assets/132d5764-e033-4296-b437-e9fc4bad1313" /> Holy Shield | Win at Cemetery (first postgame encounter only) |
 
 
-**Items**
+**Items (32)**
 | Name  | Acquired?  |
 | :--   | :--        |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Herb | Buy in Vaucouleurs |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Seed | Buy in Vaucouleurs | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Fruit | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Extract | | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Extract | Win at Round 9 of Colosseum Round 2/3 | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Shard | Buy in Paris Warren |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Crystal | Buy in Raillemont |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Jewel | | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Light | | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Angel's Grace | |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> God's Grace | | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Vapors | | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Erpow Fruit | | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Jewel | Find during St. Pierre-le-Moutier free combat | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Mana Light | ??? | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Angel's Grace | Won at Stages 20, 30A, and 30B before the postgame |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> God's Grace | Win at Stage 34 (The Fifth Hero) | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Healing Vapors | Won at Stages 22 and 28 before the postgame | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Erpow Fruit | Find during Stage 34 (The Fifth Hero) | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Strength Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Rysecor Fruit | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Rysecor Fruit | Find during Stage 34 (The Fifth Hero) |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Magical Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Eldish Fruit | | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Eldish Fruit | Find during Stage 34 (The Fifth Hero) | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Defense Tonic | Buy in Paris Warren | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Xheno Fruit | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Xheno Fruit | Find during Stage 36 (Demise) |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Warding Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Sibull Fruit | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Sibull Fruit | Find during Stage 36 (Demise) |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Stability Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Deadeye Tonic | | 
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Geddo Fruit | | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Deadeye Tonic | ??? | 
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Geddo Fruit | Win at Stage 34 (The Fifth Hero) | 
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Reflex Tonic | Buy in Paris Warren |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Critical Tonic | |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Nimble Tonic | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Critical Tonic | Won at Stages 6 and 21 before the postgame |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Nimble Tonic | Won at Stages 3, 19A, and 25 before the postgame |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Solar Phial | Buy in Vaucouleurs |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Searing Phial | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Searing Phial | Win at Round 2 of Colosseum Round 2/3 |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Lunar Phial | Buy in Vaucouleurs |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Moonglow Phial | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Moonglow Phial | Win at Round 4 of Colosseum Round 2/3 |
 | <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Astral Phial | Buy in Vaucouleurs |
-| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Galaxy Phial | |
+| <img src="https://github.com/user-attachments/assets/79205ef2-c726-427a-94c3-9416cb3a9399" /> Galaxy Phial | Win at Round 6 of Colosseum Round 2/3 |
 
 
 
@@ -425,14 +609,4 @@ Blue <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a98
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +1 | Win at Forest of Fraude | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +2 | | none |
 | <img src="https://github.com/user-attachments/assets/c2de9716-ae01-4bad-a980-a86112e37800" /> Stella Spirit +3 | | none |
-
-
-
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265861.png">
-
-<big><pre>
-[True Title Hero (50)](https://retroachievements.org/achievement/239166)
-_Earn 100 titles in Hero 30 mode_
-</pre></big>
 
