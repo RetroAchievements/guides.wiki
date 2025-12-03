@@ -30,7 +30,7 @@ Be aware that if your account has been made recently and you receive an error up
    * [Achievement Block Templates](https://github.com/RetroAchievements/guides/wiki/Achievement-Block-Templates), loose achievement block templates if you prefer to create your own.
    * [RAGuide Designer](https://github.com/CySlaytor/RAGuideDesigner), this tool can help write an RAGuide significantly faster. It was based on ASolidSnack's complex custom RAGuide and simplified to let users create structured guides while focusing only on the writing.
 7. When the achievement guide is complete, please go to the directory of the game and add it to the table in alphabetical order. In the "Guide" column, use either "**Full**", "**[m]**", or anything else that describes your guide in a few words.
-8. **This point is for non-developers only.** Reach out to Nepiki, or make a post in the #site-cleanup channel on Discord to get your guide linked to the game page, as well as in the [Has RAGuide](https://retroachievements.org/game/4637) hub.
+8. **This point is for non-developers only.** Reach out to Nepiki, or make a post in the #cleanup-requests channel on Discord to get your guide linked to the game page, as well as in the [Has RAGuide](https://retroachievements.org/game/4637) hub.
 
 ## Directory
 List of platforms with guides:
