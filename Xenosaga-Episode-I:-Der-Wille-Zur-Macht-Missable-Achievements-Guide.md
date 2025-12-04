@@ -268,7 +268,7 @@ After defeating Tiamat, keep Shion’s setup as it is and bring her into the nex
 
 **Collect every treasure in KOS-MOS' Subconscious Domain**
 
-This is not missable, but a couple of treasures are vague enough to warrant being covered here. I had not found 3 items in my initial story run of Encephalon, of which 2 are not available until you revisit it in the virtual simulator. The regular item was hidden in a tree trunk near the church where Tiamat is fought. The first item that requires the revisit is in the same room of the church where you fight Tiamat, which is now a bedroom with a chest containing a Star Hat. For the other item, backtrack to the very beginning of Shion's segment in Miltia Park and look for the small playground with the dome at the very south. Have your on-screen character be either MOMO or Jr., then inspect the dome to find this item.
+This is not missable, but a couple of treasures are vague enough to warrant being covered here. I had not found 3 items in my initial story run of Encephalon, of which 2 are not available until you revisit it in the virtual simulator. The regular item was hidden in a tree trunk near the church where Tiamat is fought. The first item that requires the revisit is in the same room of the church where you fight Tiamat, which is now a bedroom with a chest containing a Star Hat. For the other item, backtrack to the very beginning of Shion's segment in Miltia Park and look for the small playground with the dome at the very south. Have your on-screen character be either MOMO or Jr., then inspect the dome to find the PM Card A.
 
 During the Kukai Foundation invasion, you will have to fight Mintia if you want to get **Crystalbound Chant**, so her challenge will be placed here instead of later.
 
