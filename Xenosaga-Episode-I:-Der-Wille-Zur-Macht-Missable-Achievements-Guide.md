@@ -262,7 +262,9 @@ From there, only have Shion take turns while the other two guard. Keep up the pr
 
 Be warned that for whichever two characters have to be on standby, guarding is the _only_ thing they’re allowed to do! Never throw items, cast spells, attack, use AGWS, or anything else!
 
-After defeating Tiamat, keep Shion’s setup as it is and bring her into the next boss challenge. Make sure her AGWS also has an AoE attack.
+After defeating Tiamat, keep Shion’s setup as it is and bring her into the next story boss challenge. Make sure her AGWS also has an AoE attack.
+
+During the Kukai Foundation invasion, you will have to fight Mintia if you want to get **Crystalbound Chant**, so her challenge will be placed here instead of later.
 
 ![](https://media.retroachievements.org/Badge/513430.png) [Serena Ira (10)]( https://retroachievements.org/achievement/453757)
 
