@@ -20,7 +20,7 @@ With that covered, let’s get into the missables themselves. You’re going to 
 
 **Fill out the Segment Address Database**
 
-As I mentioned in my opening spiel, there are red doors called Segment Addresses and specific keys called Decoders you need to find to open the doors later. It’s impossible to open all of the doors in your first run of an area, but the game provides a virtual simulation you can use to backtrack. This is missable due to a bug in the game involving Decoder 16, which I will explain in further detail when it becomes relevant. If you don’t get Decoder 16 during the proper time, this makes **OSHA Violation** impossible to complete since Segment Address No. 16 is on the Woglinde.
+As I mentioned in my opening spiel, there are red doors called Segment Addresses and specific keys called Decoders you need to find to open the doors later. It’s impossible to open all of the doors in your first run of an area, but the game provides a virtual simulation you can use to backtrack. This is missable due to a bug in the game involving Decoder 16, which I will explain in further detail when it becomes relevant. If you don’t get Decoder 16 during the proper time, this also makes **OSHA Violation** impossible to complete since Segment Address No. 16 is on the Woglinde.
 
 ![](https://media.retroachievements.org/Badge/513376.png) [A Glitch in the System (5)]( https://retroachievements.org/achievement/418251)
 
