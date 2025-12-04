@@ -16,37 +16,37 @@ With that covered, let’s get into the missables themselves. You’re going to 
 
 # MISSABLE ACHIEVEMENTS
 
-![](https://media.retroachievements.org/Badge/513439.png) [What Lurks Behind the Door (5)]( https://retroachievements.org/achievement/453763)
+![](https://media.retroachievements.org/Badge/513439.png) [What Lurks Behind the Door (5)](https://retroachievements.org/achievement/453763)
 
 **Fill out the Segment Address Database**
 
 As I mentioned in my opening spiel, there are red doors called Segment Addresses and specific keys called Decoders you need to find to open the doors later. It’s impossible to open all of the doors in your first run of an area, but the game provides a virtual simulation you can use to backtrack. This is missable due to a bug in the game involving Decoder 16, which I will explain in further detail when it becomes relevant. If you don’t get Decoder 16 during the proper time, this also makes **OSHA Violation** impossible to complete since Segment Address No. 16 is on the Woglinde.
 
-![](https://media.retroachievements.org/Badge/513376.png) [A Glitch in the System (5)]( https://retroachievements.org/achievement/418251)
+![](https://media.retroachievements.org/Badge/513376.png) [A Glitch in the System (5)](https://retroachievements.org/achievement/418251)
 
 **Defeat Drone GX with KOS-MOS using no more than 2 AP per turn (Level Limit: 4)**
 
 Not hard at all. KOS-MOS must only use one attack and/or guard anytime her turn comes up. Meanwhile, Shion needs to jump into her AGWS, and she can pummel the boss however she wants.
 
-![](https://media.retroachievements.org/Badge/513394.png) [OSHA Violation (5)]( https://retroachievements.org/achievement/453726)
+![](https://media.retroachievements.org/Badge/513394.png) [OSHA Violation (5)](https://retroachievements.org/achievement/453726)
 
 **Collect every treasure in the Woglinde**
 
 The Woglinde is the first spaceship that you run around in as Shion. While 95% of the items cannot be lost (and none of them really should be), Segment Address No. 16 is potentially missable if you don’t follow the correct steps while invading the U-TIC Battleship as Jr. later in the story. I already mentioned why in **What Lurks Behind the Door**. You won’t be acquiring this achievement until the end of the game anyway due to the Segment Addresses.
 
-![](https://media.retroachievements.org/Badge/513461.png) [Hacker Wars (5)]( https://retroachievements.org/achievement/453780)
+![](https://media.retroachievements.org/Badge/513461.png) [Hacker Wars (5)](https://retroachievements.org/achievement/453780)
 
 **Capture the Vector hacker and obtain your reward**
 
 This is a chain of emails that Shion can receive that involves capturing a hacker. The first email occurs in the Woglinde when you speak to the Realians on the beds, go through the cutscenes, then turn back south into the examination room. As long as you’re following a comprehensive guide, you shouldn’t have any trouble getting this. Just make the correct answers as the emails come up. The payoff will not occur until way later when you clear Song of Nephilim, with the final reward being 200,000 G.
 
-![](https://media.retroachievements.org/Badge/513392.png) [Goddess of Tag (5)]( https://retroachievements.org/achievement/453724)
+![](https://media.retroachievements.org/Badge/513392.png) [Goddess of Tag (5)](https://retroachievements.org/achievement/453724)
 
 **Avoid being tagged for 60 seconds**
 
 While wandering around the Woglinde as Shion, you’ll come across two guys in dark armor who goad her into playing tag with them. You need to hurry over to the upper left hallway and reach the maintenance man standing there. Run to the other side of him, and the two soldiers will be stuck on the other side unable to reach Shion. Stand there for a minute until this pops, let them catch you, then redo the minigame for the item.
 
-![](https://media.retroachievements.org/Badge/513467.png) [Genesis of Destruction (10)]( https://retroachievements.org/achievement/453786)
+![](https://media.retroachievements.org/Badge/513467.png) [Genesis of Destruction (10)](https://retroachievements.org/achievement/453786)
 
 **Defeat 1 of every Gnosis**
 
@@ -81,19 +81,19 @@ Another achievement tied to this is **Crystalbound Chant**, but that won’t be 
 25. Barqijal – Proto Merkabah
 26. Azazel – Proto Merkabah
 
-![](https://media.retroachievements.org/Badge/513393.png) [Fusion Gone Wrong (5)]( https://retroachievements.org/achievement/453725)
+![](https://media.retroachievements.org/Badge/513393.png) [Fusion Gone Wrong (5)](https://retroachievements.org/achievement/453725)
 
 **Defeat Cyclops using nothing but Ether attacks (Level Limit: 5)**
 
 Not a hard one either, but you do need to know that Shion and KOS-MOS’ Triangle combos are considered Ether attacks, whereas both of Virgil’s attack types are not. Don’t attack the boss with Virgil, having him guard or heal the others when his turn comes up.
 
-![](https://media.retroachievements.org/Badge/513395.png) [Heavy Artillery (5)]( https://retroachievements.org/achievement/453727)
+![](https://media.retroachievements.org/Badge/513395.png) [Heavy Artillery (5)](https://retroachievements.org/achievement/453727)
 
 **Defeat Minotaur using nothing but gun attacks (Level Limit: 9)**
 
 Can’t say I remember anything difficult about this boss. Just avoid using Square button combos and focus on Minotaur to get rid of it quickly. Be sure to kill at least one of the Sky Fish for **Genesis of Destruction** as well!
 
-![](https://media.retroachievements.org/Badge/513397.png) [Under Cover of Night (10)]( https://retroachievements.org/achievement/453729)
+![](https://media.retroachievements.org/Badge/513397.png) [Under Cover of Night (10)](https://retroachievements.org/achievement/453729)
 
 **Rescue MOMO and make it to Margulis without being noticed by a patrolling guard and only fighting 3 battles in one session**
 
@@ -101,13 +101,13 @@ Ah yes, one of the banes of my existence as a gamer – shoehorning stealth mech
 
 Instead of trying to explain how to do this, I made a [video guide](https://www.youtube.com/watch?v=RZRT4GZt1dY) showing the route. Be sure to read my notes either in the achievement’s comments section or the video’s description for additional details. I do want to point out that I didn’t bother with picking up any treasures during my attempt, and it turned out I was right to do so. It isn’t possible to acquire everything without being spotted because you need to defeat the green AGWS after rescuing MOMO to acquire the Decoder 4, which opens Segment Address No. 4 to the chest containing the Thief Ring. Thus, this and **A Sacred Place** are mutually exclusive to each other and must be done in separate attempts. If you want to save this for later, make a backup save.
 
-![](https://media.retroachievements.org/Badge/513399.png) [Fight Into Enemy Territory (5)]( https://retroachievements.org/achievement/453731)
+![](https://media.retroachievements.org/Badge/513399.png) [Fight Into Enemy Territory (5)](https://retroachievements.org/achievement/453731)
 
 **Defeat Margulis on Pleroma**
 
 Once Ziggy and MOMO get out of the stealth section, a boss battle against Margulis will occur. There is the option to lose the battle, which you obviously don’t want to do. Regardless if you’ve done the stealth section or not, you need to do a fresh run to nab all of the treasures on Pleroma. Some of them will be stat-boosting items that can be used during battle. One of these is the Stim, which boosts attack power. Use it on Ziggy and have him use physical combos on Margulis. He is highly resistant to Ether combos, so don’t use the Triangle button for attacks. Margulis does have the ability to absorb either fire- or lightning-elemental attacks, which are Ziggy’s elements as well. If you see one of these absorbing abilities come up, use the other combo to do damage instead. MOMO should be positioned behind Ziggy and healing him.
 
-![](https://media.retroachievements.org/Badge/513400.png) [Shipmeister’s Shanty (5)]( https://retroachievements.org/achievement/453732)
+![](https://media.retroachievements.org/Badge/513400.png) [Shipmeister’s Shanty (5)](https://retroachievements.org/achievement/453732)
 
 **Collect every treasure in the Elsa**
 
@@ -163,7 +163,7 @@ You need to collect everything you can before Ziggy and MOMO’s ship is rescued
 47. B1 – same as #5 – Ether Upgrade S
 48. B1 – same as #5 – Escape Pack 
 
-![](https://media.retroachievements.org/Badge/513401.png) [Cybernetic Uprising (5)]( https://retroachievements.org/achievement/453733)
+![](https://media.retroachievements.org/Badge/513401.png) [Cybernetic Uprising (5)](https://retroachievements.org/achievement/453733)
 
 **Defeat Domo Carrier using a team of machines (Level Limit: 15)**
 
@@ -177,7 +177,7 @@ So in my example, I have MOMO’s turn on Critical Up, and Domo Carrier is about
 
 Aside from Tremor, another annoying thing the boss does is heal itself for 600 HP on the Nothing slot (at least it did for me, it might be different for you). Thus, I ideally want it to act only on Boost Up or Critical Up to perform a much less dangerous regular attack. There won’t always be enough boost gauge for this though, so you’ll have to take the heals as they come up over suffering through too many Tremors. You also can’t use any party members besides Ziggy, MOMO and KOS-MOS for this fight since they’re considered machines, so you have no access to Shion or chaos’ AGWS. This will take some patience and learning, but it will serve as a useful tutorial for handling future challenges.
 
-![](https://media.retroachievements.org/Badge/513402.png) [Residential Quarters (3)]( https://retroachievements.org/achievement/453734)
+![](https://media.retroachievements.org/Badge/513402.png) [Residential Quarters (3)](https://retroachievements.org/achievement/453734)
 
 **Give a complete tour of the Elsa**
 
@@ -197,31 +197,31 @@ One thing I recommend doing at this time is returning to the KOS-MOS Simulator a
 
 You will transition to the U-TIC Battleship invasion by Jr. and his cohorts. He starts at level 12, and the boss challenge’s minimum level requirement is indeed 12. Make sure he doesn’t gain any levels while exploring the battleship.
 
-![](https://media.retroachievements.org/Badge/513409.png) [One More Robot (1)]( https://retroachievements.org/achievement/453741)
+![](https://media.retroachievements.org/Badge/513409.png) [One More Robot (1)](https://retroachievements.org/achievement/453741)
 
 **View the schematics for an upcoming character**
 
 While looting the U-TIC Battleship, you’ll come upon a room hiding the U-TIC Card in a chest. That same room also has some schematics for something called T-ELOS on a blue monitor for Jr. to view. At the time this game was released, it was an easter egg for an upcoming character introduced in _Xenosaga Episode II_.
 
-![](https://media.retroachievements.org/Badge/513410.png) [The Assault of the Combatant Ship (5)]( https://retroachievements.org/achievement/453742)
+![](https://media.retroachievements.org/Badge/513410.png) [The Assault of the Combatant Ship (5)](https://retroachievements.org/achievement/453742)
 
 **Collect every treasure in the U-TIC Battleship**
 
 Segment Address No. 11 is found here, which you should have acquired Decoder 11 during Ziggy’s events in Pleroma. As long as you’re following a guide, you should find all 20 items here no problem. The reason why this is missable is that after getting the U-TIC Card, **_you NEED to unlock a door with it that leads to the chest containing the Decoder 16!_** You don’t have to open the chest if you don’t want to (which would be silly IMHO), but it’s important that you unlock the door first! While the U-TIC Battleship can be returned to later on, using the card any time after the intended story point (as in right now) will cause the game to freeze due to a notorious glitch. If you fail to unlock this door prior to fighting Ambix, this likewise makes getting all of the Woglinde’s treasure impossible because Segment Address No. 16 is located there, as I mentioned earlier. Yes, I know I’m sounding like a broken record at this point, but it is extremely important to highlight this so you don’t accidentally screw yourself.
 
-![](https://media.retroachievements.org/Badge/513411.png) [My Time to Shine (5)]( https://retroachievements.org/achievement/453743)
+![](https://media.retroachievements.org/Badge/513411.png) [My Time to Shine (5)](https://retroachievements.org/achievement/453743)
 
 **Defeat Ambix with just Mary and the soldier making a move (Level Limit: 12)**
 
 During the U-TIC Battleship invasion, Jr. is accompanied by two characters who are always in AGWS units – Mary, and a generic soldier. These are the only two characters you want to be performing any moves during the battle, while Jr. is forced to do nothing but guard. Since Jr. can’t heal himself, nor can either of the others due to them being in mechs, be sure to have Jr.’s health topped to max before entering the fight. In short, you’re supposed to rush down Ambix with Mary and Soldier. I’m not sure if Jr. is allowed to die, but to be safe, I went all out to take it down ASAP. As long as you do the same, you shouldn’t have any issues with the characters at their default levels.
 
-![](https://media.retroachievements.org/Badge/513459.png) [Voices Broken (5)]( https://retroachievements.org/achievement/453778)
+![](https://media.retroachievements.org/Badge/513459.png) [Voices Broken (5)](https://retroachievements.org/achievement/453778)
 
 **Help Luty open up to others**
  
 You won’t be getting this achievement until later, but you do need to initiate the trigger for it now. At the Dock Colony, go to the clinic and speak to everyone inside to learn about the mute girl Luty. Proceed until you reach the Cathedral Ship, where you will find Flower Seeds. Return to the Dock Colony and give the seeds to Luty in the clinic’s reception room. You need to speak to her after every time you clear a major dungeon, so you only have a limited number of times to visit her before running out of areas. From this point in the story, there are the Encephalon, the Kukai Foundation invasion, and the Song of Nephilim, so be sure to speak to Luty whenever you clear one of these areas. I don't believe Proto Merkabah, the final dungeon, is part of this since you technically can't 'clear' it like the others. If I'm wrong, please let me know.
 
-![](https://media.retroachievements.org/Badge/513413.png) [Enemy Ship Invasion (10)]( https://retroachievements.org/achievement/453745)
+![](https://media.retroachievements.org/Badge/513413.png) [Enemy Ship Invasion (10)](https://retroachievements.org/achievement/453745)
 
 **Defeat Gargoyle without attacking on high critical event slot (Level Limit: 19)**
 
@@ -231,7 +231,7 @@ Before starting, be sure that Shion has learned Medica All and spread it to at l
 
 It takes a little while, and it may be too easy to lose focus and accidentally attack on Critical Up. If you need to take a short break to refocus, do so. Some of these boss challenges can be quite tedious to do in one full sitting. I also recommend stealing from Gargoyle since it has the rare Commander’s Crest accessory which boosts AP by 1 every turn, freeing up anyone who has the skill from having to guard to build up the AP.
 
-![](https://media.retroachievements.org/Badge/513417.png) [Two Tickets to Paradise (5)]( https://retroachievements.org/achievement/453748)
+![](https://media.retroachievements.org/Badge/513417.png) [Two Tickets to Paradise (5)](https://retroachievements.org/achievement/453748)
 
 **Collect every treasure in the Kukai Foundation**
 
@@ -243,7 +243,7 @@ Invasion: the chest can now be acquired to bump you up to 9 from Pre-Invasion, p
 
 Post-Invasion: 3 more items _before_ you go to rescue MOMO from the Song of Nephilim. **_Don’t speak to Captain Matthews in the Elsa to depart for Song of Nephilim until you do this!_** All 3 should be found on the map of Area 26/27. Watch out with this segment because the guide I was using neglected to mention these treasures, so I assume they were not very well known at the time. One item is in the Ironman bar, another is in one of the large dumpster bins that you needed to access by dropping from the hotel’s roof (you can open the gate now), and the last one is in a desk at the dry cleaner’s shop.
 
-![](https://media.retroachievements.org/Badge/513419.png) [Face My Fears (10)]( https://retroachievements.org/achievement/453749)
+![](https://media.retroachievements.org/Badge/513419.png) [Face My Fears (10)](https://retroachievements.org/achievement/453749)
 
 **Defeat Tiamat with Shion by herself and then with Jr. by himself (Level Limit: 27)**
 
@@ -262,11 +262,17 @@ From there, only have Shion take turns while the other two guard. Keep up the pr
 
 Be warned that for whichever two characters have to be on standby, guarding is the _only_ thing they’re allowed to do! Never throw items, cast spells, attack, use AGWS, or anything else!
 
-After defeating Tiamat, keep Shion’s setup as it is and bring her into the next story boss challenge. Make sure her AGWS also has an AoE attack.
+After defeating Tiamat, keep Shion’s setup as it is and bring her into the next story boss challenge against Gigas. Make sure her AGWS also has an AoE attack.
+
+![](https://media.retroachievements.org/Badge/513458.png) [Battling Despair at Dawn (5)](https://retroachievements.org/achievement/453777)
+
+**Collect every treasure in KOS-MOS' Subconscious Domain**
+
+This is not missable, but a couple of treasures are vague enough to warrant being covered here. I had not found 3 items in my initial story run of Encephalon, of which 2 are not available until you revisit it in the virtual simulator. The regular item was hidden in a tree trunk near the church where Tiamat is fought. The first item that requires the revisit is in the same room of the church where you fight Tiamat, which is now a bedroom with a chest containing a Star Hat. For the other item, backtrack to the very beginning of Shion's segment in Miltia Park and look for the small playground with the dome at the very south. Have your on-screen character be either MOMO or Jr., then inspect the dome to find this item.
 
 During the Kukai Foundation invasion, you will have to fight Mintia if you want to get **Crystalbound Chant**, so her challenge will be placed here instead of later.
 
-![](https://media.retroachievements.org/Badge/513430.png) [Serena Ira (10)]( https://retroachievements.org/achievement/453757)
+![](https://media.retroachievements.org/Badge/513430.png) [Serena Ira (10)](https://retroachievements.org/achievement/453757)
 
 **Defeat Mintia with two men in the party and without MOMO making a move (Level Limit: 40)**
 
@@ -276,7 +282,7 @@ While the fight is straightforward, there is an attack where Mintia will summon 
 
 Since Mintia is highly resistant to Ether attacks, it wouldn’t be smart to bring Ziggy to this battle since his Triangle combos are Ether attacks, and Mintia is an airborne enemy that can’t be targeted with Square combos. The same goes for chaos, so I had him on support duty and never attacked with him. This leaves Jr. to be on offense with Storm Waltz, just like with Great Joe. Keep track of Mintia’s HP since it’ll be constantly going up and down, and blow her away with a single Storm Waltz rather than a double as the killing blow if you’re able to. Don’t forget that she can guard though, so perhaps do a double to be on the safe side if you’re not confident.
 
-![](https://media.retroachievements.org/Badge/513465.png) [Crystalbound Chant (10)]( https://retroachievements.org/achievement/453784)
+![](https://media.retroachievements.org/Badge/513465.png) [Crystalbound Chant (10)](https://retroachievements.org/achievement/453784)
 
 **Hold at least one of every gemstone**
 
@@ -288,7 +294,7 @@ After defeating Mintia, she will teach MOMO the ability Dark Scepter, which allo
 * Emerald: Unicorn and Wyrm
 * Diamond: Gigas
 
-![](https://media.retroachievements.org/Badge/513421.png) [How to Make Clones (10)]( https://retroachievements.org/achievement/453751)
+![](https://media.retroachievements.org/Badge/513421.png) [How to Make Clones (10)](https://retroachievements.org/achievement/453751)
 
 **Defeat both Gigases at the same time (Level Limit: 31)**
 
@@ -300,13 +306,13 @@ After clearing this challenge, reset so you can have MOMO morph one of the Gigas
 
 Once you’re completely done with Kukai, and if you’ve done everything else involving Luty, go back to the Dock Colony and speak to her. This should be the first opportunity for you to receive **Voices Broken** at last, along with a Tech Upgrade Z from her. If not, there’s still Song of Nephilim to clear. Just remember to visit Luty and you should get this.
 
-![](https://media.retroachievements.org/Badge/513423.png) [Invisible Chains (5)]( https://retroachievements.org/achievement/453752)
+![](https://media.retroachievements.org/Badge/513423.png) [Invisible Chains (5)](https://retroachievements.org/achievement/453752)
 
 **Defeat Rianon Se without boosting (Level Limit: 34)**
 
 This is essentially the opposite of **Cybernetic Uprising** where you wanted to boost at the proper time to avoid Domo Carrier’s dangerous attack. Here, just avoid pressing R1 to boost a character’s turn. This fight will take a while since Rianon Se can boost itself many times, and can absorb your characters’ health to heal itself. It’s even worse if you’re in an AGWS because the absorption damage is greatly increased. Rianon Se is more susceptible to physical attacks, and likewise highly resistant to Ether attacks. If needed, you can throw the Stim DX you got from Segment Address No. 16 in the Woglinde onto someone for a good damage buff.
 
-![](https://media.retroachievements.org/Badge/513460.png) [Humans vs. Gears (10)]( https://retroachievements.org/achievement/453779)
+![](https://media.retroachievements.org/Badge/513460.png) [Humans vs. Gears (10)](https://retroachievements.org/achievement/453779)
 
 **Defeat ES Simeon without using AGWS (Level Limit: 37)**
 
@@ -314,7 +320,7 @@ Have a character with good EATK equip the Double Buster, as well as have Medica 
 
 Simeon will start becoming harder to deal with because it too will boost a lot, even going so far as to overtake your characters’ boosts. This makes it trickier to time when to do big damage. It becomes a waiting game of healing everyone’s HP and EP, guarding at appropriate times, and attacking when the opportunity presents itself. You’ll have to play defensively, but Simeon will go down eventually since it has no healing abilities.
 
-![](https://media.retroachievements.org/Badge/513426.png) [Human Strengths and Weaknesses (25)]( https://retroachievements.org/achievement/453754)
+![](https://media.retroachievements.org/Badge/513426.png) [Human Strengths and Weaknesses (25)](https://retroachievements.org/achievement/453754)
 
 **Defeat Ein Rugel and Doppelwogel without recovering status effects (Level Limit: 39)**
 
@@ -330,7 +336,7 @@ Don’t be surprised if this takes you a few attempts. It was incredibly annoyin
 
 Aside from fighting Great Joe now, you will also be cashing in on some achievements you started on earlier.
 
-![](https://media.retroachievements.org/Badge/513432.png) [Gunslinger’s Glory (10)]( https://retroachievements.org/achievement/453758)
+![](https://media.retroachievements.org/Badge/513432.png) [Gunslinger’s Glory (10)](https://retroachievements.org/achievement/453758)
 
 **Defeat Great Joe with Jr. being the only one to make a move (Level Limit: 40)**
 
@@ -344,7 +350,7 @@ Once you get him down to enough health, Great Joe will talk to Jr. before perfor
 
 After finishing Great Joe off, I went and fought Mintia for that challenge, but failed to realize that Gigas is a one-time enemy during the Kukai invasion. Bugger… Regardless if you made the same mistake or not, upgrade your AGWS as much as they can go for the next challenge in Proto Merkabah. All three of the final boss challenges will occur after the point of no return, which is when you will do a long jump into a lower area and fight Proto Dora. There is a save point after this jump, so save in a different slot to be safe. Since Segment Address No. 6 is also found here, get all 17 of the other doors open before making the plunge so you can take care of **What Lurks Behind the Door** as well.
 
-![](https://media.retroachievements.org/Badge/513463.png) [Robot Army (10)]( https://retroachievements.org/achievement/453782)
+![](https://media.retroachievements.org/Badge/513463.png) [Robot Army (10)](https://retroachievements.org/achievement/453782)
 
 **Defeat Proto Dora using nothing but AGWS (Level Limit: 43)**
 
@@ -354,7 +360,7 @@ There are two huge problems with this battle. One is that your AGWS won’t be d
 
 One thing I did was buy the AG-05 mech and replaced Shion’s default VX-10000 with it. It’s a hefty 300,000 G, but it comes with 6000 FHP which is a huge improvement from the around 2000 FHP you’d have even with upgrading. Coupled with Guard Recovery, it’ll become much easier to keep this mech alive during such a long fight. The other two AGWS were doing about 500 damage, while this one was pumping out just over 1000, allowing you to keep up with the healing from Relief Goods.
 
-![](https://media.retroachievements.org/Badge/513436.png) [Iron Will March (10)]( https://retroachievements.org/achievement/453761)
+![](https://media.retroachievements.org/Badge/513436.png) [Iron Will March (10)](https://retroachievements.org/achievement/453761)
 
 **Defeat Albedo with MOMO being the only one to make a move (Level Limit: 46)**
 
@@ -364,7 +370,7 @@ I also want to point out that while doing your level grinding, do not go past le
 
 If you’re able to defeat Great Joe and/or Mintia with their restrictions, then Albedo should be simple enough. I boosted MOMO’s Floral Tempest to level 11 to deal some good physical damage, and healed as needed. Under these circumstances, Albedo shouldn’t pose too much of a problem since his attacks don’t deal a lot of damage individually. The real concern is how he can increase his speed and get in loads of boosted turns, meaning those small attacks will rapidly build up if you don’t stay ahead of him.
 
-![](https://media.retroachievements.org/Badge/513437.png) [Fission Fusion (10)]( https://retroachievements.org/achievement/453762)
+![](https://media.retroachievements.org/Badge/513437.png) [Fission Fusion (10)](https://retroachievements.org/achievement/453762)
 
 **Defeat Sophie Peithos with chaos being the only one to make a move and using only ether and items (Level Limit: 46)**
 
