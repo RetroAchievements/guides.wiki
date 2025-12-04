@@ -45,7 +45,7 @@ This section covers the miscellaneous achievements that can be done at most poin
 This step has nine missable achievements:
 
 * [Lightning Link (2)](https://retroachievements.org/achievement/313069) - This achievement needs to be done before obtaining the Master Sword.
-* [Granny's Coming Alone For The Ride (5)](https://retroachievements.org/achievement/313071) - This achievement needs to be done before obtaining the Master Sword.
+* [Granny's Coming Along For The Ride (5)](https://retroachievements.org/achievement/313071) - This achievement needs to be done before obtaining the Master Sword.
 * [Toppo the Line Thief (2)](https://retroachievements.org/achievement/319722) - This achievement needs to be done before beating Agahnim in the Castle Tower.
 * [Monkey Business (2)](https://retroachievements.org/achievement/319715) - This achievement needs to be done while Kiki the Monkey is following you towards the Dark Palace.
 * [A Cape Not Just For Titans (10)](https://retroachievements.org/achievement/319721) - This achievement needs to be done before getting the Titans' Mitt from Thieves' Town.
