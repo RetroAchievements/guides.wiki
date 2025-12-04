@@ -219,7 +219,7 @@ During the U-TIC Battleship invasion, Jr. is accompanied by two characters who a
 
 **Help Luty open up to others**
  
-You won’t be getting this achievement until later, but you do need to initiate the trigger for it now. At the Dock Colony, go to the clinic and speak to everyone inside to learn about the mute girl Luty. Proceed until you reach the Cathedral Ship, where you will find Flower Seeds. Return to the Dock Colony and give the seeds to Luty in the clinic’s reception room. You need to speak to her after every time you clear a major dungeon, so you only have a limited number of times to visit her before running out of areas. From this point in the story, there are the Encephalon, the Kukai Foundation invasion, the Song of Nephilim, and Proto Merkabah, so be sure to speak to Luty whenever you clear one of these areas.
+You won’t be getting this achievement until later, but you do need to initiate the trigger for it now. At the Dock Colony, go to the clinic and speak to everyone inside to learn about the mute girl Luty. Proceed until you reach the Cathedral Ship, where you will find Flower Seeds. Return to the Dock Colony and give the seeds to Luty in the clinic’s reception room. You need to speak to her after every time you clear a major dungeon, so you only have a limited number of times to visit her before running out of areas. From this point in the story, there are the Encephalon, the Kukai Foundation invasion, and the Song of Nephilim, so be sure to speak to Luty whenever you clear one of these areas. I don't believe Proto Merkabah, the final dungeon, is part of this since you technically can't 'clear' it like the others. If I'm wrong, please let me know.
 
 ![](https://media.retroachievements.org/Badge/513413.png) [Enemy Ship Invasion (10)]( https://retroachievements.org/achievement/453745)
 
@@ -298,7 +298,7 @@ While Gigas A doesn’t have any particularly dangerous attacks, Gigas B will be
 
 After clearing this challenge, reset so you can have MOMO morph one of the Gigases into a Diamond.
 
-Once you’re completely done with Kukai, and if you’ve done everything else involving Luty, go back to the Dock Colony and speak to her. This should be the first opportunity for you to receive **Voices Broken** at last, along with a Tech Upgrade Z from her. If not, there’s still Song of Nephilim and Proto Merkabah to clear. Just remember to visit Luty and you should get this.
+Once you’re completely done with Kukai, and if you’ve done everything else involving Luty, go back to the Dock Colony and speak to her. This should be the first opportunity for you to receive **Voices Broken** at last, along with a Tech Upgrade Z from her. If not, there’s still Song of Nephilim to clear. Just remember to visit Luty and you should get this.
 
 ![](https://media.retroachievements.org/Badge/513423.png) [Invisible Chains (5)]( https://retroachievements.org/achievement/453752)
 
