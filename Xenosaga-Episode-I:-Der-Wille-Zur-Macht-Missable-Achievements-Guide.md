@@ -111,7 +111,7 @@ Once Ziggy and MOMO get out of the stealth section, a boss battle against Margul
 
 **Collect every treasure in the Elsa**
 
-You need to collect everything you can before Ziggy and MOMO’s ship is rescued by the Elsa. This story trigger changes the contents of the breakable objects to change. Due to how complicated finding the Elsa’s items is, I’ve made a quick checklist for it. You want the count to be at 22 of 48 before activating the cutscenes with Ziggy and MOMO (you can’t get the Segment Address items yet, so you’ll be two short from what this list says). As long as you do everything correctly from there, you should ultimately be at 46 of 48 items at this point in the story.
+You need to collect everything you can before Ziggy and MOMO’s ship is rescued by the Elsa. This story trigger causes the contents of the breakable objects to change. Due to how complicated finding the Elsa’s items is, I’ve made a quick checklist for it. You want the count to be at 22 of 48 before activating the cutscenes with Ziggy and MOMO (you can’t get the Segment Address items yet, so you’ll be two short from what this list says). As long as you do everything correctly from there, you should ultimately be at 46 of 48 items at this point in the story.
 
 1. B1 – blow up object just north of elevator – Ether Pack
 2. B1 – through door with red light, blow up box – Med Kit
