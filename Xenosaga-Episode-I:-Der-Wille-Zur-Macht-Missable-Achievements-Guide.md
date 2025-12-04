@@ -201,7 +201,7 @@ You will transition to the U-TIC Battleship invasion by Jr. and his cohorts. He 
 
 **View the schematics for an upcoming character**
 
-While looting the U-TIC Battleship, you’ll come upon a room hiding the U-TIC Card in a chest. That same room also has some schematics for something called T-ELOS on a blue monitor for Jr. to view. At the time this game was released, it was an easter egg for an upcoming character introduced in _Xenosaga Episode 2_.
+While looting the U-TIC Battleship, you’ll come upon a room hiding the U-TIC Card in a chest. That same room also has some schematics for something called T-ELOS on a blue monitor for Jr. to view. At the time this game was released, it was an easter egg for an upcoming character introduced in _Xenosaga Episode II_.
 
 ![](https://media.retroachievements.org/Badge/513410.png) [The Assault of the Combatant Ship (5)]( https://retroachievements.org/achievement/453742)
 
