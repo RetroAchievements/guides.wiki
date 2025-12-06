@@ -189,6 +189,7 @@ Thanks to the folks at [zeldaspeedruns](https://www.zeldaspeedruns.com/tp), the 
 
 As for the damageless routes, these are just the routes I used. I feel that they are consistent, but if you have a strategy that is more consistent, feel free to update the guide and add yourself as a contributor in the credits at the bottom! Just please remember, consistency for non-speedrunners is key and what the guide should be focused on.
 
+Note that the achievement tables below do not look great if you are on mobile. There will be a collapsible section before each table that will be easier to scroll through if you are reading on your phone. Unfortunately, Markdown is pretty limited, so you will need to scroll past the tables once you are done with the section.
 
 Let's get started with our first playthrough, up through Morhpeel.
 
@@ -237,6 +238,193 @@ This chapter will cover the following achievements:
 
 We will essentially be following the [all dungeons route](https://www.zeldaspeedruns.com/tp/route/all-dungeons) to get through these achievements, with a bit of variation.
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469633.png">
+
+<big><pre>
+[I Don't Like Horses (5)](https://retroachievements.org/achievement/398930)
+_Go to Faron Woods before meeting with Epona for the first time_
+</pre></big>
+
+Perform [Ordon Gate Clip](https://www.zeldaspeedruns.com/tp/msb/ordon-gate-clip) at the very beginning of the game by dropping a rock directly next to the gate, slightly right of center, and side hopping over it to get clipped into the gate. Role towards the center of the gate, facing slightly away from the bridge to get bonked onto the bridge.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469660.png">
+
+<big><pre>
+[Back In Time (5)](https://retroachievements.org/achievement/413725)
+_Perform the Back In Time glitch at the beginning of the game_
+</pre></big>
+
+Perform [Back in Time](https://www.zeldaspeedruns.com/tp/bit/back-in-time-glitch#ordon-bridge) (BiT) on Ordon Bridge by soft resetting the game just as you void out. I recommend using the "Consistent BiT at Ordon Bridge" setup in the link above. Note that buffering with item wheel and map  give different timings, if you accidentally pull up the item wheel you will not get the glitch using the setup above. Just void out and try again.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500038.png">
+
+<big><pre>
+[Sleep Mode (25)](https://retroachievements.org/achievement/443138)
+_On a low% run, cross the Faron Woods without opening the door_
+</pre></big>
+
+Save after performing BiT by voiding off the bridge to get your menu back, then pausing and saving. The quit and reload the save--you will reload in Faron Springs. Go to the key gate in the area that will eventually be filled with purple haze and save. Kill the Boblins as close to the gate as possible. With the camera facing the gate, collect the blue rupee to [rupee slide](https://www.zeldaspeedruns.com/tp/tech/pickup-slide#pickup-slide-through-faron-gate) through the gate. Turn on fastforward/disable frame limit on your emulator and wait until Link is mostly through the gate before closing the rupee collection text and running through the loading zone.
+
+*Note: the linked guide above is to get the optimal angle so that this only takes roughly an hour. The actual clip through the gate is not so precise, as long as the camera is facing roughly towards the gate, Link will **slowly** slide away from the camera through the gate. My clip took 7 hours. If you are using Dolphin you may get an error, simply select "yes" and the emulation should continue.*
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469634.png">
+
+<big><pre>
+[Bokoblin Issue (5)](https://retroachievements.org/achievement/398933)
+_Rescue Talo without having a sword equipped_
+</pre></big>
+
+[ZSR write-up](https://www.zeldaspeedruns.com/tp/itemskip/wooden-sword) Restart a new save, and get slingshot. Perform Ordon Gate Skip again, and call Epona to get into Faron. Proceed as normal to get to Talo, let the Boblins break open the cage by standing next to it as they attack. Once it is open, kill them with the slingshot.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469635.png">
+
+<big><pre>
+[Forest of Skips (25)](https://retroachievements.org/achievement/398934)
+_Obtain the Master Sword before getting any Fused Shadows_
+</pre></big>
+
+Continue through the game as normal after saving Talo until you get to the North Faron messenger fight. Use the setup [here](https://www.zeldaspeedruns.com/tp/msb/early-master-sword) to do a super jump out of bounds. Make sure to dash off the edge to make it into the Sacred Grove. Also play the wolf song just in case before entering just in case. :)
+
+Proceed as normal through sacred grove to collect the master sword.
+
+Go back to Faron Woods and complete the collection of the tears, then go to the Forest Temple.
+
+> **WARNING**
+> Save immediately once you enter before doing *anything* within the temple. This will allow you to retry damageless.
+
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469631.png">
+
+<big><pre>
+[Monkey Expecialist (5)](https://retroachievements.org/achievement/398926)
+_Defeat Ook without letting him return to the pillar once_
+</pre></big>
+
+As long as you have the master sword,  you should be able to knock Ook off the pillar, then AS and immediately kill him in one cycle.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469636.png">
+
+<big><pre>
+[I Learned to Fly (5)](https://retroachievements.org/achievement/398936)
+_Get to the boss room in the Forest Temple without rescuing all the monkeys_
+</pre></big>
+
+[Skip half the Forest Temple](https://www.zeldaspeedruns.com/tp/dungeon/forest-temple#skip-half-of-the-forest-temple-gcn-only) Use a [LJA](https://www.zeldaspeedruns.com/tp/tech/long-jump-attack) to jump over to where the monkeys are, and normal jump attacks to hop up to the platform shown in the video in the link. Use 1 more LJA to make it to the boss door.
+
+Practice this a few times before doing Forest Temple No Damage, as this will probably be your biggest point of failure if this is your first time learning.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469632.png">
+
+<big><pre>
+[Forest Temple No Damage (50)](https://retroachievements.org/achievement/398927)
+_Complete the Forest Temple without taking damage_
+</pre></big>
+
+Unless you got it while doing your glitches to the boss room, restart the dungeon.
+
+- Take your time going through each room so that you are not caught off guard.
+ - Save the first 4 monkeys as normal.
+ - Skip Ook's cutscene to avoid Deku Babas on the floor at the beginning of the fight.
+ - Use the trick from the previous achievement to skip the rest of the dungeon.
+ - Stand at the back of the room to avoid all damage from the boss, only stepping forward as required to progress the fight.
+
+ Congrats on your first damageless achievement in the set!
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/499990.png">
+
+<big><pre>
+[A New Way of Whistling (3)](https://retroachievements.org/achievement/443044)
+_Call Epona using the Gale Boomerang_
+</pre></big>
+
+Stand next to Epona weeds and throw the Gale Boomerang at a far away target. Move around to cancel targeting the boomerang, and press A to grab a weed just before the boomerang returns.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469637.png">
+
+<big><pre>
+[The Postman Stopped to Sleep (10)](https://retroachievements.org/achievement/411047)
+_Go to the second Twilight Realm without obtaining the post office notice_
+</pre></big>
+
+Save once you enter Hyrule Field. Get your gale boomerang to clip into the wall to [LJA just before the postman trigger](https://www.zeldaspeedruns.com/tp/world/faron-province#postman-skip-going-to-eldin). Reload your save to try again.
+
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/499989.png">
+
+<big><pre>
+[I'm Not Afraid of the Abyss Because I Know How to Fly (5)](https://retroachievements.org/achievement/443043)
+_Open the chest with the Piece of Heart at the Eldin Province (Hyrule Field) before obtain the Double Clawshot_
+</pre></big>
+
+There are several ways to get this:
+
+A [gorge hop with wolf link](https://www.zeldaspeedruns.com/tp/world/eldin-province#gorge-hop-for-heart-piece)
+
+A [LJA while getting both heart pieces](https://www.zeldaspeedruns.com/tp/world/eldin-province#double-hp-lja)
+
+A LJA to the closer platform with the lower heart piece. I could not find any videos of this, but this is the easiest one to get, it will just take some trial and error to get the distance correct. You will want to jump almost parallel to the gap so you do not bounce off the rock.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469642.png">
+
+<big><pre>
+[I Can Not Swim (25)](https://retroachievements.org/achievement/411238)
+_Go to Lakebed Temple without having the Zora armor_
+</pre></big>
+
+I finished Eldin Twilight before doing this, I do not know if it is necessary. 
+
+[Clip through Lanayru Gate as Wolf](https://www.zeldaspeedruns.com/tp/msb/early-lanayru-province#lanayru-gate-clip-as-wolf), drop into the lake from the bridge and save.
+
+Perform [Pillar Clip](https://www.zeldaspeedruns.com/tp/msb/early-lakebed) to enter Lakebed Dungeon.
+
+This is without a doubt the hardest trick in this set. You will probably get it on an attempt that you're 100% sure is doomed. Use the setup method in the link above, and keep trying until you get it. 
+
+Make sure you start sinking when the oxygen meter is not visible.
+- You need to tap A to swim into the pillar
+- toggle Midna just when you get pushed the second time 
+- If you are too far into the center of the pillar you will not get pushed 
+- If you are too far outside, you will not clip. 
+- If you clip, tap swim into the loading zone without hesitating, you will make it in an attempt you thought you would drown on so ***do not reset before you drown!***
+
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469641.png">
+
+<big><pre>
+[Wolves That Wear Clothes (5)](https://retroachievements.org/achievement/411237)
+_Obtain the Zora armor using Wolf Link_
+</pre></big>
+
+For this once, continue through the game as normal, after completing Lanayru twilight, head into castle town and start the escort mission. Since you do not have arrows, do [King Bulblin 2 Skip](https://www.zeldaspeedruns.com/tp/boss/king-bulblin#kb2-skip-bombless) to get through the start. Continue to the graveyard and change into Wolf Link before going to the grave and collecting your tunic.
+
+<br><br>
+</details>
+
 |                                                                                                                                                Achievement                                                                                                                                                 | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <h3 id=tp1>**[I Don't Like Horses](https://retroachievements.org/achievement/398930)**</h3><br><sub><pre>*Go to Faron Woods before meeting <br>with Epona for the first time (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469633.png "Achievement badge icon") | Perform [Ordon Gate Clip](https://www.zeldaspeedruns.com/tp/msb/ordon-gate-clip) at the very beginning of the game by dropping a rock directly next to the gate, slightly right of center, and side hopping over it to get clipped into the gate. Role towards the center of the gate, facing slightly away from the bridge to get bonked onto the bridge.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
@@ -252,12 +440,12 @@ Go back to Faron Woods and complete the collection of the tears, then go to the 
 
 |                                                                                                                                                                                           Achievement                                                                                                                                                                                            | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|                                               <h3 id=tp6>**[Monkey Expecialist](https://retroachievements.org/achievement/398926)**</h3><br><sub><pre>*Defeat Ook without letting <br>him return to the pillar once (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469631.png "Achievement badge icon")                                                | As long as you have the master sword,  you should be able to knock Ook off the pillar, then AS and immediately kill him in once cycl                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|                                     <h3 id=tp7>**[I Learned to Fly](https://retroachievements.org/achievement/398936)**</h3><br><sub><pre>*Get to the boss room in the <br>Forest Temple without rescuing all <br>the monkeys (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469636.png "Achievement badge icon")                                      | [Skip half the Forest Temple](https://www.zeldaspeedruns.com/tp/dungeon/forest-temple#skip-half-of-the-forest-temple-gcn-only) Use a [LJA](https://www.zeldaspeedruns.com/tp/tech/long-jump-attack) to jump over to where the monkeys are, and normal jump attacks to hop up to the platform shown in the video in the link. Use 1 more LJA to make it to the boss door.<br><br>Practice this a few times before doing Forest Temple No Damage, as this will probably be your biggest point of failure if this is your first time learning L                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|                                                <h3 id=tp8>**[Forest Temple No Damage](https://retroachievements.org/achievement/398927)**</h3><br><sub><pre>*Complete the Forest Temple <br>without taking damage (50)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469632.png "Achievement badge icon")                                                 | Unless you got it while doing your glitches to the boss room, restart the dungeon.<br><br>- Take your time going through each room so that you are not caught off guard.<br> - Save the first 4 monkeys as normal.<br> - Skip Ook's cutscene to avoid Deku Babas on the floor at the beginning of the fight.<br> - Use the trick from the previous achievement to skip the rest of the dungeon.<br> - Stand at the back of the room to avoid all damage from the boss, only stepping forward as required to progress the fight.<br><br> Congrats on your first damageless achievement in                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|                                                          <h3 id=tp9>**[A New Way of Whistling](https://retroachievements.org/achievement/443044)**</h3><br><sub><pre>*Call Epona using the Gale Boomerang (3)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/499990.png "Achievement badge icon")                                                          | Stand next to Epona weeds and throw the Gale Boomerang at a far away target. Move around to cancel targeting the boomerang, and press A to grab a weed just before the boomerang ret                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|                                 <h3 id=tp10>**[The Postman Stopped to Sleep](https://retroachievements.org/achievement/411047)**</h3><br><sub><pre>*Go to the second Twilight Realm <br>without obtaining the post office notice (10)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469637.png "Achievement badge icon")                                  | Save once you enter Hyrule Field. Get your gale boomerang to clip into the wall to [LJA just before the postman trigger](https://www.zeldaspeedruns.com/tp/world/faron-province#postman-skip-going-to-e                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| <h3 id=tp11>**[I'm Not Afraid of the Abyss Because I Know How to Fly](https://retroachievements.org/achievement/443043)**</h3><br><sub><pre>*Open the chest with the Piece <br>of Heart at the Eldin Province (Hyrule Field) <br>before obtain the Double Clawshot (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/499989.png "Achievement badge icon") | There are several ways to get this:<br><br>A [gorge hop with wolf link](https://www.zeldaspeedruns.com/tp/world/eldin-province#gorge-hop-for-heart-piece)<br><br>A [LJA while getting both heart pieces](https://www.zeldaspeedruns.com/tp/world/eldin-province#double-hp-lja)<br><br>A LJA to the closer platform with the lower heart piece. I could not find any videos of this, but this is the easiest one to get, it will just take some trial and error to get the distance correct. You will want to jump almost parallel to the gap so you do not bounce off th                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+|                                               <h3 id=tp6>**[Monkey Expecialist](https://retroachievements.org/achievement/398926)**</h3><br><sub><pre>*Defeat Ook without letting <br>him return to the pillar once (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469631.png "Achievement badge icon")                                                | As long as you have the master sword,  you should be able to knock Ook off the pillar, then AS and immediately kill him in one cycle.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|                                     <h3 id=tp7>**[I Learned to Fly](https://retroachievements.org/achievement/398936)**</h3><br><sub><pre>*Get to the boss room in the <br>Forest Temple without rescuing all <br>the monkeys (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469636.png "Achievement badge icon")                                      | [Skip half the Forest Temple](https://www.zeldaspeedruns.com/tp/dungeon/forest-temple#skip-half-of-the-forest-temple-gcn-only) Use a [LJA](https://www.zeldaspeedruns.com/tp/tech/long-jump-attack) to jump over to where the monkeys are, and normal jump attacks to hop up to the platform shown in the video in the link. Use 1 more LJA to make it to the boss door.<br><br>Practice this a few times before doing Forest Temple No Damage, as this will probably be your biggest point of failure if this is your first time learning.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+|                                                <h3 id=tp8>**[Forest Temple No Damage](https://retroachievements.org/achievement/398927)**</h3><br><sub><pre>*Complete the Forest Temple <br>without taking damage (50)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469632.png "Achievement badge icon")                                                 | Unless you got it while doing your glitches to the boss room, restart the dungeon.<br><br>- Take your time going through each room so that you are not caught off guard.<br> - Save the first 4 monkeys as normal.<br> - Skip Ook's cutscene to avoid Deku Babas on the floor at the beginning of the fight.<br> - Use the trick from the previous achievement to skip the rest of the dungeon.<br> - Stand at the back of the room to avoid all damage from the boss, only stepping forward as required to progress the fight.<br><br> Congrats on your first damageless achievement in the set!                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+|                                                          <h3 id=tp9>**[A New Way of Whistling](https://retroachievements.org/achievement/443044)**</h3><br><sub><pre>*Call Epona using the Gale Boomerang (3)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/499990.png "Achievement badge icon")                                                          | Stand next to Epona weeds and throw the Gale Boomerang at a far away target. Move around to cancel targeting the boomerang, and press A to grab a weed just before the boomerang returns.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+|                                 <h3 id=tp10>**[The Postman Stopped to Sleep](https://retroachievements.org/achievement/411047)**</h3><br><sub><pre>*Go to the second Twilight Realm <br>without obtaining the post office notice (10)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469637.png "Achievement badge icon")                                  | Save once you enter Hyrule Field. Get your gale boomerang to clip into the wall to [LJA just before the postman trigger](https://www.zeldaspeedruns.com/tp/world/faron-province#postman-skip-going-to-eldin). Reload your save to try again.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| <h3 id=tp11>**[I'm Not Afraid of the Abyss Because I Know How to Fly](https://retroachievements.org/achievement/443043)**</h3><br><sub><pre>*Open the chest with the Piece <br>of Heart at the Eldin Province (Hyrule Field) <br>before obtain the Double Clawshot (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/499989.png "Achievement badge icon") | There are several ways to get this:<br><br>A [gorge hop with wolf link](https://www.zeldaspeedruns.com/tp/world/eldin-province#gorge-hop-for-heart-piece)<br><br>A [LJA while getting both heart pieces](https://www.zeldaspeedruns.com/tp/world/eldin-province#double-hp-lja)<br><br>A LJA to the closer platform with the lower heart piece. I could not find any videos of this, but this is the easiest one to get, it will just take some trial and error to get the distance correct. You will want to jump almost parallel to the gap so you do not bounce off the rock.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |                                                   <h3 id=tp12>**[I Can Not Swim](https://retroachievements.org/achievement/411238)**</h3><br><sub><pre>*Go to Lakebed Temple without having <br>the Zora armor (25)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469642.png "Achievement badge icon")                                                    | I finished Eldin Twilight before doing this, I do not know if it is necessary. <br><br>[Clip through Lanayru Gate as Wolf](https://www.zeldaspeedruns.com/tp/msb/early-lanayru-province#lanayru-gate-clip-as-wolf), drop into the lake from the bridge and save.<br><br>Perform [Pillar Clip](https://www.zeldaspeedruns.com/tp/msb/early-lakebed) to enter Lakebed Dungeon.<br><br>This is without a doubt the hardest trick in this set. You will probably get it on an attempt that you're 100% sure is doomed. Use the setup method in the link above, and keep trying until you get it. <br><br>Make sure you start sinking when the oxygen meter is not visible.<br>- You need to tap A to swim into the pillar<br>- toggle Midna just when you get pushed the second time <br>- If you are too far into the center of the pillar you will not get pushed <br>- If you are too far outside, you will not clip. <br>- If you clip, tap swim into the loading zone without hesitating, you will make it in an attempt you thought you would drown on so ***do not reset before you drown!***<br><br>Good luck! |
 |                                                       <h3 id=tp13>**[Wolves That Wear Clothes](https://retroachievements.org/achievement/411237)**</h3><br><sub><pre>*Obtain the Zora armor using Wolf Link (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469641.png "Achievement badge icon")                                                        | For this once, continue through the game as normal, after completing Lanayru twilight, head into castle town and start the escort mission. Since you do not have arrows, do [King Bulblin 2 Skip](https://www.zeldaspeedruns.com/tp/boss/king-bulblin#kb2-skip-bombless) to get through the start. Continue to the graveyard and change into Wolf Link before going to the grave and collecting your tunic.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
@@ -383,6 +571,30 @@ This chapter will cover the following achievements:
 
 #### Goron Mines
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469639.png">
+
+<big><pre>
+[It's Not That Hot, Is It? (10)](https://retroachievements.org/achievement/411129)
+_Pass through the flame section in the Goron Mines without activating the switches_
+</pre></big>
+
+For the [first two](https://www.zeldaspeedruns.com/tp/dungeon/goron-mines#skip-the-first-two-flame-jets), walk into them to take damage, then roll through with your i-frames. For the [third one](https://www.zeldaspeedruns.com/tp/dungeon/goron-mines#skip-the-third-flame-jet) LJA over the lava by targeting above the switch for the gate.
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469640.png">
+
+<big><pre>
+[Paper Link (5)](https://retroachievements.org/achievement/411130)
+_In the Goron Mines, go through the moving wall without going around the lava_
+</pre></big>
+
+[ZSP write-up](https://www.zeldaspeedruns.com/tp/dungeon/goron-mines#stone-slab-timesaver). Pull the stone slab out all the way, then against the wall the slab came out of, roll at an angle slightly facing the slab to clip into the gap. Continue rolling to get through the wall.
+
+<br><br>
+</details>
+
 |                                                                                                                                                                Achievement                                                                                                                                                                | Guidance & Insights                                                                                                                                                                                                                                                                                                                              |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | <h3 id=tp16>**[It's Not That Hot, Is It?](https://retroachievements.org/achievement/411129)**</h3><br><sub><pre>*Pass through the flame section <br>in the Goron Mines without <br>activating the switches (10)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469639.png "Achievement badge icon") | For the [first two](https://www.zeldaspeedruns.com/tp/dungeon/goron-mines#skip-the-first-two-flame-jets), walk into them to take damage, then roll through with your i-frames. For the [third one](https://www.zeldaspeedruns.com/tp/dungeon/goron-mines#skip-the-third-flame-jet) LJA over the lava by targeting above the switch for the gate. |
@@ -420,6 +632,22 @@ Well done! Now let's load your second save at Lakebed Temple.
 
 #### Lakebed Temple
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469643.png">
+
+<big><pre>
+[Why 100 Hours if I Can Do it in 5 Seconds? (10)](https://retroachievements.org/achievement/411607)
+_Get to the boss room in the Lakebed Temple without having the big key_
+</pre></big>
+
+There are several ways to do this, I prefer [this method](https://www.zeldaspeedruns.com/tp/dungeon/lakebed-temple#boss-key-skip-bridge-clip).
+
+With the top of the stairs on the south side, stand on the first flat level directly beneath the top, on the right side facing the descending stairs, in the corner closer to the descending stairs. Target above the chandelier directly above the column at the far end of the stairs and LJA to land on the rail. Go left to where Link's left foot is off the rail and up the short slope in front of you. Attack once to drop and clip into the rail. Backflip and charge a spin attack. If Link is in his green tunic, move slightly to the left until both of his hip pouches are fully outside the rail. Release your spin attack and do 3 backflips. Release target and hold up-right to drop into the boss room entrance.
+
+<br><br>
+</details>
+
 |                                                                                                                                                                  Achievement                                                                                                                                                                   | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <h3 id=tp19>**[Why 100 Hours if I Can Do it in 5 Seconds?](https://retroachievements.org/achievement/411607)**</h3><br><sub><pre>*Get to the boss room in the <br>Lakebed Temple without having <br>the big key (10)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469643.png "Achievement badge icon") | There are several ways to do this, I prefer [this method](https://www.zeldaspeedruns.com/tp/dungeon/lakebed-temple#boss-key-skip-bridge-clip).<br><br>With the top of the stairs on the south side, stand on the first flat level directly beneath the top, on the right side facing the descending stairs, in the corner closer to the descending stairs. Target above the chandelier directly above the column at the far end of the stairs and LJA to land on the rail. Go left to where Link's left foot is off the rail and up the short slope in front of you. Attack once to drop and clip into the rail. Backflip and charge a spin attack. If Link is in his green tunic, move slightly to the left until both of his hip pouches are fully outside the rail. Release your spin attack and do 3 backflips. Release target and hold up-right to drop into the boss room entrance. |
@@ -453,6 +681,42 @@ Good job! Now open your final save to start Arbiter's Grounds.
 ---
 
 #### Arbiter's Grounds
+
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469663.png">
+
+<big><pre>
+[Paper Wolf (5)](https://retroachievements.org/achievement/411932)
+_Get the big key in the Arbiter's Grounds before obtaining the Spinner_
+</pre></big>
+
+You will [clip through the pillar](https://www.zeldaspeedruns.com/tp/dungeon/arbiters-grounds#boss-key-early-clipping) on the right side of the quick sand between you and the boss key. Turn into wolf like and jump into the right side of the quicksand pit, hugging the wall. B attack where the pillar meets the wall at various angles until you clip through. Walk over to the ledge where you will climb out to the boss key and B attack one more time parallel to the ledge to gain height from the quicksand and climb out.
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469647.png">
+
+<big><pre>
+[I Don't Have Time to Play Hide and Seek (25)](https://retroachievements.org/achievement/411934)
+_Obtain the Spinner while Death Sword is alive_
+</pre></big>
+
+This one is a bit of a rough one. Get to phase 2 of the fight and shoot Death Sword. While he is spinning run into the corner to the left of the door to the Spinner. When he stops behind you, roll directly backwards towards him and slice once with your sword to hit him--this give your more time to set up. Change into wolf link and charge up to target him with Midna and walk straight back towards the center of the arena, getting close to the back corner of the second tile in the circle pattern around the center away from the door. Release B just after Death Sword raises all the way back up to long jump onto the ledge. [ZSR has screenshots of the positioning](https://www.zeldaspeedruns.com/tp/boss/death-sword#death-sword-skip). 
+
+I spent a long time trying to succeed on this one. Ultimately my positioning with wolf Link was too far forward. Pay close attention to the positioning shown in the screenshots from ZSR and the timing of the jump from their video. I highly suggest using the slash to give yourself more time.
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469648.png">
+
+<big><pre>
+[Bone Crusher (25)](https://retroachievements.org/achievement/411948)
+_Defeat Stallord's second form in one cycle_
+</pre></big>
+
+Remember how I suggested to have Great Fairy Tears? This is why. It makes this achievement completely free, just knock down Stallord and AS 3 times to kill him. If you are doing it without tears, it will be 5 times and it's pretty tight, you do not have time to mess up a single AS. [ZSR has videos of this 1-cycle](https://www.zeldaspeedruns.com/tp/boss/stallord#phase-2). Go ahead and try a quick knockdown too while you're at it to practice for the damageless run.
+
+<br><br>
+</details>
 
 |                                                                                                                                                   Achievement                                                                                                                                                   | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -543,6 +807,32 @@ Whew. Awesome job! That one was a really rough dungeon. Now onto something signi
 
 #### Snowpeak Ruins
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469649.png">
+
+<big><pre>
+[Sixth Sense? Nope, Wind Sense (5)](https://retroachievements.org/achievement/412024)
+_In Snowpeak Ruins, open the chest with the Piece of Heart without breaking the ground at the top_
+</pre></big>
+
+Go into the first room on the left and [LJA to the chest](https://www.zeldaspeedruns.com/tp/dungeon/snowpeak-ruins#early-heart-piece-2).
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469650.png">
+
+<big><pre>
+[I Froze My Soul but I Entered (5)](https://retroachievements.org/achievement/412025)
+_In Snowpeak Ruins, enter Darkhammer's room without destroying the ice guard at the entrance_
+</pre></big>
+
+*See the damageless route below to get here quickly after the LJA above.* 
+
+In the courtyard before Darkhammer's room, as wolf Link [jump into the Freezard](https://www.zeldaspeedruns.com/tp/dungeon/snowpeak-ruins#freezard-skip-early-ball-and-chain) between the wall separating the courtyards and itself. B attack at an angle towards the door the Freezard is in front of and the Freezard to clip behind the door. Change into human to open the door from behind.
+
+<br><br>
+</details>
+
 |                                                                                                                                                                         Achievement                                                                                                                                                                         | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <h3 id=tp25>**[Sixth Sense? Nope, Wind Sense](https://retroachievements.org/achievement/412024)**</h3><br><sub><pre>*In Snowpeak Ruins, open the chest <br>with the Piece of Heart without breaking <br>the ground at the top (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469649.png "Achievement badge icon") | Go into the first room on the left and [LJA to the chest](https://www.zeldaspeedruns.com/tp/dungeon/snowpeak-ruins#early-heart-piece-2).                                                                                                                                                                                                                                                                                                                                           |
@@ -588,6 +878,35 @@ Well done! Let's move on to Temple of Time.
 ---
 
 #### Temple of Time
+
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469629.png">
+
+<big><pre>
+[Legend of Paper (10)](https://retroachievements.org/achievement/415449)
+_Reach the cannon area in Kakariko Village without having obtained the Dominion Rod_
+</pre></big>
+
+This is your last chance to get this achievement before you unlock Dominion Rod, so do it now! I do not know the ramifications of doing this--whether you'll be allowed to go to Temple of Time or even restore your Dominion Rod--so reload your save afterwards.
+
+Next to the owl statue below Kakariko Village, [get an angle looking at the crack between the statue and wall](https://www.zeldaspeedruns.com/tp/msb/early-city-in-the-sky#with-map-warping-any-version) and while slowly walking towards the statue while targeting, change into wolf. If done correctly, you should be able to walk right through.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469652.png">
+
+<big><pre>
+[Lazy Knight (10)](https://retroachievements.org/achievement/412760)
+_Obtain the Dominion Rod while Darknut is alive_
+</pre></big>
+
+I recommend getting 10 hearts for this, because it makes an [easy visual cue](https://www.zeldaspeedruns.com/tp/boss/darknut#darknut-skip). Darknut will not attack you while you are attempting this, so don't worry about him. 
+
+Stand in the center of the second tile from the left side of the fence the chest is behind. Target walk as close to the fence as you can and enter first person mode to aim. Get the right of the 10th heart circle thing right on the wall where the wall meets the gate. Equip iron boots and target throw a bomb. Release target and pull out your sword, target again and charge a jump strike. Just when the bomb passes its 3rd quick flash, release jump attack and force unequip your iron boots. If done correctly, Link will grab onto the fence and you can climb behind and open the chest.
+
+<br><br>
+</details>
 
 |                                                                                                                                                           Achievement                                                                                                                                                            | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -655,6 +974,30 @@ Great job! This dungeon was a bit of a gauntlet, but so long as your aim was tru
 #### City in the Sky
 
 Recharge your Dominion Rod for Cave of Ordeals, and use the statue skip to skip the owl quest here!
+
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469654.png">
+
+<big><pre>
+[Either You Come down or I Will Advance the Story Alone (10)](https://retroachievements.org/achievement/413251)
+_Obtain the Clawshot while Aeralfos is alive_
+</pre></big>
+
+At the beginning of the fight, do 3 neutral slashes, then a forward thrust on the finisher. Turn around and [aim your clawshot for the target](https://www.zeldaspeedruns.com/tp/boss/aeralfos#aeralfos-skip). It's a very precise spot you'll need to hit. If you are too slow aiming and get attacked, or mess the setup up, just drop off the level with one of the falling platforms to reset. Run around the room collecting hearts if needed.
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469655.png">
+
+<big><pre>
+[I Know How To Fly, I Don't Need Wind (10)](https://retroachievements.org/achievement/413252)
+_In the City in the Sky, cross over to the northern building without activating any of the propellors_
+</pre></big>
+
+Clawshot onto where the fan normally is on at, above where the propellor is. Clawshot onto the top part of the grate of the propeller on the right side then climb up. Repeat this for the next propeller, then again for the 3rd one. Go to the middle of the propeller blade and LJA to the platform below. [This is shown](https://www.zeldaspeedruns.com/tp/dungeon/city-in-the-sky#skip-turning-fans-on) in the 3rd method of the video linked here, I found this easier than the first two methods.
+
+<br><br>
+</details>
 
 |                                                                                                                                                                               Achievement                                                                                                                                                                               | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -823,6 +1166,30 @@ Wow, you've done it! Feel good, because you're almost done. Onto Hyrule Castle!
 
 #### Hyrule Castle
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469659.png">
+
+<big><pre>
+[GET OUT, I Need to Play with Puppet Zelda (5)](https://retroachievements.org/achievement/413713)
+_Go to the boss room in Hyrule Castle without defeating the Darknut near the entrance_
+</pre></big>
+
+Get to the first position you can <a href="https://www.zeldaspeedruns.com/tp/dungeon/hyrule-castle#skip-final-darknut-fight">clawshot the torch</a> next to the door. Wait just a second for the cutscene to start before skipping it.
+
+<br><hr>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469662.png">
+
+<big><pre>
+[Heey, What a Joke of a Gerudo Warrior You Are (50)](https://retroachievements.org/achievement/414864)
+_Push Ganondorf to the ground 100 times (all Fused Shadows and Mirror Shards)_
+</pre></big>
+
+This one is pure endurance. Go into it with full bottles just in case, although you shouldn't get hit much after you get the rhythm down. [blobdash](https://retroachievements.org/user/blobdash) suggests mortal draws, I got this to work for the first 40 knock downs, then I needed to [do AS on his back when he kicks forward](https://www.zeldaspeedruns.com/tp/boss/ganondorf#dark-lord-ganondorf) for the rest of them. Get behind him by doing a running swipe to force him to block, then wait for his kick to attack.
+
+<br><br>
+</details>
+
 |                                                                                                                                                                         Achievement                                                                                                                                                                         | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <h3 id=tp35>**[GET OUT, I Need to Play with Puppet Zelda](https://retroachievements.org/achievement/413713)**</h3><br><sub><pre>*Go to the boss room in Hyrule Castle <br>without defeating the Darknut near the <br>entrance (5)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/469659.png "Achievement badge icon") | Get to the first position you can [clawshot the torch](https://www.zeldaspeedruns.com/tp/dungeon/hyrule-castle#skip-final-darknut-fight) next to the door. Wait just a second for the cutscene to start before skipping it.                                                                                                                                                                                                                                                                                                       |
@@ -878,6 +1245,34 @@ It's over! The dark king is dead! Take a deep breath, because now you're onto th
 
 ####  Cave of Ordeals
 
+<details>
+<summary> 📱 Click here for a mobile friendly view </summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500025.png">
+
+<big><pre>
+[The Goat Man (10)](https://retroachievements.org/achievement/443129)
+_Finish the Goat Herding mini-game in under 30 seconds_
+</pre></big>
+
+You can really do this at any point after getting Epona back, but why not drop it here. You can retry each in game day one time. Save before trying if you don't want to wait the day out.
+
+So long as you get all the goats to move towards the stable, it should be fairly quick to get the achievement. If they run away from the stable it will take them too long to maneuver back.
+
+Here is the <a href="https://www.zeldaspeedruns.com/tp/world/ordon-province-#goat-herding-20">ZSR write up</a> on optimal movement.
+
+<br><hr>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500032.png">
+
+<big><pre>
+[The Fairy Hero (25)](https://retroachievements.org/achievement/443136)
+_In a single session, complete the Cave of Ordeals a total of 10 times_
+</pre></big>
+
+Pretty straight forward, I highly recommend getting <a href="https://www.zeldaspeedruns.com/tp/misc/iza-1-skip-and-infinite-bomb-arrows#backup-to-kargarok-oob-clip">infinite bombs and arrows</a> for this as it makes the cave significantly easier and more chill to go through several times in a row. Try to get your damageless run through this as well. Don't get too focused on needing to do damageless on the first run, the revisit is not much harder if you have bomb arrows and know how to kill the darknuts without waking the others up. Good luck!
+<br><br>
+</details>
+
 |                                                                                                                                                 Achievement                                                                                                                                                  | Guidance & Insights                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |          <h3 id=38>**[The Goat Man](https://retroachievements.org/achievement/443129)**</h3><br><sub><pre>*Finish the Goat Herding mini-game <br>in under 30 seconds (10)*</pre></sub><br> ![Achievement badge icon](https://media.retroachievements.org/Badge/500025.png "Achievement badge icon")          | You can really do this at any point after getting Epona back, but why not drop it here. You can retry each in game day one time. Save before trying if you don't want to wait the day out.<br><br>So long as you get all the goats to move towards the stable, it should be fairly quick to get the achievement. If they run away from the stable it will take them too long to maneuver back.<br><br>Here is the [ZSR write up](https://www.zeldaspeedruns.com/tp/world/ordon-province-#goat-herding-20) on optimal movement.                             |
@@ -895,7 +1290,25 @@ It's over! The dark king is dead! Take a deep breath, because now you're onto th
 _Complete the Cave of Ordeals without taking damage_
 </pre></big>
 
-The final damageless challenge, and certainly the one that takes the longest. There's a good chance you get it while working on The Fairy Hero achievement. Again, I highly recommend getting [infinite bombs and arrows](https://www.zeldaspeedruns.com/tp/misc/iza-1-skip-and-infinite-bomb-arrows#backup-to-kargarok-oob-clip) for this. Here's a [video of me completing it for a second time](https://youtu.be/Bfa2Mx_JxIk) while finishing off that achievement, and here was my general strategy for each floor. I copied and pasted the enemy list from [Zelda Dungeon](https://www.zeldadungeon.net/twilight-princess-walkthrough/cave-of-ordeals/)
+The final damageless challenge, and certainly the one that takes the longest. There's a good chance you get it while working on The Fairy Hero achievement. Again, I highly recommend getting [infinite bombs and arrows](https://www.zeldaspeedruns.com/tp/misc/iza-1-skip-and-infinite-bomb-arrows#backup-to-kargarok-oob-clip) for this. Here's a [video of me completing it for a second time](https://youtu.be/Bfa2Mx_JxIk) while finishing off that achievement, and here was my general strategy for each floor. I copied and pasted the enemy list from [Zelda Dungeon](https://www.zeldadungeon.net/twilight-princess-walkthrough/cave-of-ordeals/).
+
+
+A few things to keep in mind while doing this is that keese, rats, bubbles, and chus should not be underestimated, I was hit from behind by them several times. Kill as many from the ledge as you can before dropping down. I recommend not even getting close to any chus, just BA them from the ceiling before you jump down and from the ground after you jump down. 
+
+
+Bubbles can float up to the ledge you are shooting from. If you see one rising up, stop shooting because there is a chance it pops up suddenly and makes you blow yourself up.
+
+
+Bulblin archers are very dangerous, but they always go check on bombs, stand in the middle of the ledge and throw loose bombs by holding target and mashing the bomb button (do not press A to throw, or you may accidentally roll if there are 3 bombs loaded at once). Continue throwing until the door opens--your controller will rumble.
+
+
+Freezards can be killed by baiting an attack, waiting for it to end, then closing the distance and hitting them twice with Ball and Chain. Do not underestimate the ice cubes they drop out--back up and BA them or Ball and Chain them if you have a decent distance.
+
+
+Darknuts can all be fought 1 on 1, you just need to be patient. If you accidentally activate more than one, kite them around the arena only targeting one. Step forward to bait an attack and hit it 1-2 times until the armor comes off, then quickspin GS to break guard and quickspin GS once more to get a hit in. As long as you do not get greedy, you can get damageless with all 4 darknuts activated at once.
+
+
+Since this strategy revolves around Bomb Arrows, be sure to always keep a good distance while shooting. If you think you are going to shoot the ledge you are standing on, reposition. If you think you are too close to an enemy, backflip to gain more distance, or bait an attack to increase the distance. You do not want to take damage from yourself.
 
 | Floor | Enemies                                                                     | General Strategy                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | ----- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -949,6 +1362,7 @@ The final damageless challenge, and certainly the one that takes the longest. Th
 | 48    | Darknut x1, Aeralfos x2                                                     | Drop down hugging the wall to the right of the entrance and target the closer Aeralfos. Throw gale boomerang at it and clawshot it. Get 4 GS quickspins on it to kill it. Only allow yourself time for 1 shield bash before shifting attention to the other one to block it's attack. If you didn't kill it, retarget, and pull it out of the sky again to finish it off. Then kill the other one while keeping away from the darknut, then take out the darknut.                                                                                                                                                                                                                                                                        |
 | 49    | Darknut x3 (x4  on revisit)                                                 | The same strat as floor 39. Drop down from ledge and immediately target to block the incoming attack. Hug the wall while you block attacks waiting for a horizontal slash to retaliate on. Get 3-4 stabs in the retreat to the wall. Repeat until armor falls off. Wait for him to close the gap, and wait for an attack. GS quickspin to break his guard, then get a 4 slash combo in, GS quickspin while he is recoiling from the combo to break the guard again and finish him with another combo. Alternatively, continuously GS quickspin if you are very consistent with quickspins. Repeat this for the second one, hugging the wall opposite the other two, then repeat once more with the third, and finally kill the last one. |
 | 50    | Great Fairy #5                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+
 Take a minute to feel proud of yourself. You've completed one of the rarest Zelda sets on the site with one of the coolest badges. These achievements weren't easy, but I hope you enjoyed them as much as I did, and I hope this guide helped just a bit along the way. Congratulations on getting here, and good luck on your future achievement hunts!
 
 ---
