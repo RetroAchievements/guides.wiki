@@ -180,3 +180,20 @@ The more interesting variant:
 The less interesting variant:
 1. Speak with the suspects
 2. When it comes time to examine alibis, say you give up.  When the librarian asks if you are joking say you are dead serious.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/642589.png">
+
+```
+The Start of Something Big  [5]
+Complete Job 48 - Drive Lakeshore Bandits Away! 
+```
+As usual, beat the Rainbow Bridge Gang in battle.  As usual, they have gained no levels but their leader now has an assistant who is level 40 and likely higher level than the party.  Be wary and take out the gang members first and then focus on the assistant.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/642590.png">
+
+```
+Beaten By Seven Fruits [3]
+Fail to complete Job 48 - Drive Lakeshore Bandits Away! 
+```
+
+Lose the battle.  Because of the overleveled assistant this time, this could happen without even trying to make it happen.
