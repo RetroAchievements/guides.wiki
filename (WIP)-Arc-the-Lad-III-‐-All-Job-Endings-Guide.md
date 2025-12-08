@@ -166,7 +166,7 @@ It is unknown if the order of how you arrange the alibis has any bearing on this
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/639038.png">
 
 ```
-Lessons Learned [5]
+Lessons Learned [3]
 Fail to complete Job 47 - Finger the Page Pilferer! 
 ```
 
