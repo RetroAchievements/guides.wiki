@@ -173,17 +173,23 @@ Set released on 15 Jul, 2024
 ### Introduction
 
 There are 3 types of achievements within this set:
-	1. Glitches
-	2. Damageless
-	3. Endurance
+
+<ol>
+	<li> Glitches </li>
+	<li> Damageless </li>
+	<li> Endurance </li>
+</ol>
+
 These can all be collected within 2ish full playthroughs, split into 3 chapters. 
 
 
 The general route for the playthroughs will be:
-	1. Horse skip + early master sword (EMS) through tunicless Morpheel
-	2. Full game deathless with 3 saves for the next run
-	3. Remaining damageless dungeons + glitches.
 
+<ol>
+	<li> Horse skip + early master sword (EMS) through tunicless Morpheel </li>
+	<li> Full game deathless with 3 saves for the next run </li>
+	<li> Remaining damageless dungeons + glitches. </li>
+</ol>
 
 Thanks to the folks at [zeldaspeedruns](https://www.zeldaspeedruns.com/tp), the glitches have a lot of documentation and tutorials that are actively updated to help you with setups and execution. 
 
