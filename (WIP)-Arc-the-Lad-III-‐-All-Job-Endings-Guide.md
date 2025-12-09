@@ -197,3 +197,12 @@ Fail to complete Job 48 - Drive Lakeshore Bandits Away!
 ```
 
 Lose the battle.  Because of the overleveled assistant this time, this could happen without even trying to make it happen.
+
+<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/566319">
+
+```
+A Wild Goose Chase  [5]
+Complete Job 49 - Find the Pet Dog. 
+```
+
+Win all three battles of the very wild goose chase for the dog.  No failure one here because the ending is just a shorter version of this.
