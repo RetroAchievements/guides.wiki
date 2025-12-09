@@ -198,7 +198,7 @@ Fail to complete Job 48 - Drive Lakeshore Bandits Away!
 
 Lose the battle.  Because of the overleveled assistant this time, this could happen without even trying to make it happen.
 
-<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/566319">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/643471.png">
 
 ```
 A Wild Goose Chase  [5]
