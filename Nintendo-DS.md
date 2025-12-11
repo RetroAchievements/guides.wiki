@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Avatar: The Last Airbender|[Full](https://github.com/RetroAchievements/guides/wiki/Avatar:-The-Last-Airbender-(Nintendo-DS))|[7976](https://retroachievements.org/game/7976)
 |Beetle King|[Partially](https://github.com/RetroAchievements/guides/wiki/Beetle-King-(Nintendo-DS))|[17858](https://retroachievements.org/game/17858)
+|Dragon Quest IX: Sentinels of the Starry Skies|[Full & Subsets](https://github.com/RetroAchievements/guides/wiki/Dragon-Quest-IX:-Sentinels-of-the-Starry-Skies)|[9093](https://retroachievements.org/game/9093)
 |Dream Chronicles|[Full](Dream-Chronicles-(Nintendo-DS))|[20288](https://retroachievements.org/game/20288)
 |Golden Sun: Dark Dawn|[[m]](https://github.com/RetroAchievements/guides/wiki/Golden-Sun:-Dark-Dawn-(Nintendo-DS))|[11788](https://retroachievements.org/game/11788)
 |Harvest Moon DS Cute|[Full](Harvest-Moon-DS-Cute-Retroachievements)|[12198](https://retroachievements.org/game/12198)
