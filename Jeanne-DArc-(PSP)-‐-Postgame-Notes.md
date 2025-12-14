@@ -17,7 +17,7 @@ This guide includes some details on end-game achievements. Details on basic comp
 >- Follow the "Alrond Wood" path to unlock [Hunted Down](https://retroachievements.org/achievement/197654) and [Vying for Light A](https://retroachievements.org/achievement/197656)
 >- Follow the "Gwygone Mines" path to unlock [The Dwarves' Test](https://retroachievements.org/achievement/197655) and [Vying for Light B](https://retroachievements.org/achievement/197657)
 - [Hoarder](https://retroachievements.org/achievement/197706) requires you to possess at least one of every useable item. There are a few rare items which you can't find or purchase, but they are all awarded to you after story missions, so you can only miss out if you don't keep at least one of everything. This should unlock after completing Stage 34 (The Fifth Hero) and receiving a God's Grace.
-- [For Any Occasion](https://retroachievements.org/achievement/197693) can be missed if you do not find the Goddess Armor. It's only available as a hidden item on the Cemetery map, which unlocks after you load your cleared game save. Find the sparkles in the far northwest corner of the map, near the wooden shack, Wait on the tile to retrieve the Goddess Armor, then complete the mission.
+- [For Any Occasion](https://retroachievements.org/achievement/197693) can be missed if you do not find the Goddess Armor. It's only available as a hidden item on your first visit to the Cemetery map, which unlocks after you load your cleared game save. Find the sparkles in the far northwest corner of the map, near the wooden shack, Wait on the tile to retrieve the Goddess Armor, then complete the mission. This armor cannot be found on repeat visits to this area!
 
 <br>
 
