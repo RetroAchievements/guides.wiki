@@ -26,7 +26,7 @@ As I mentioned in my opening spiel, there are red doors called Segment Addresses
 
 **Defeat Drone GX with KOS-MOS using no more than 2 AP per turn (Level Limit: 4)**
 
-Not hard at all. KOS-MOS must only use one attack and/or guard anytime her turn comes up. Meanwhile, Shion needs to jump into her AGWS, and she can pummel the boss however she wants.
+Not hard at all. KOS-MOS must only use one attack and guard anytime her turn comes up. Meanwhile, Shion needs to jump into her AGWS, and she can pummel the boss however she wants. Make sure to read the achievement's comment section since there seems to be an issue where you are forced to do one attack and then guard, rather than just guard to skip KOS-MOS' turn.
 
 ![](https://media.retroachievements.org/Badge/513394.png) [OSHA Violation (5)](https://retroachievements.org/achievement/453726)
 
