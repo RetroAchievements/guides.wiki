@@ -416,7 +416,12 @@ Obtain all whips
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Goddess Armor | Find during Cemetery free combat (first postgame encounter only) |
 | <img src="https://github.com/user-attachments/assets/400d5d9f-3946-4f70-8b84-9a277fca43be" /> Charred Pendant | Complete Colosseum Round 2 |
 
-_At time of publication, I have not been able to unlock the [For Any Occasion (25)](https://retroachievements.org/achievement/197693) achievement, despite the tracker showing 21/21 on my screen. Not sure if this is a me thing or if the achievement needs tweaked again on the RA side._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/219730.png">
+
+<big><pre>
+[For Any Occasion (25)](https://retroachievements.org/achievement/197693)
+Obtain all armors
+</pre></big>
 
 **Shields (8)**
 | Name  | Acquired?  |
