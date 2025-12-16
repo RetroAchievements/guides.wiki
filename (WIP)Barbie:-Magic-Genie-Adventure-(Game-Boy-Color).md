@@ -17,6 +17,7 @@ This guide provides comprehensive details on how to unlock each achievement with
     - [City of Clouds/Secret Cloud](#CityOfClouds)
     - [Dragon Playground/Dragon Nursery](#DragonPlayground)
     - [Hidden Atlantis/Coral Reef](#HiddenAtlantis)
+    - [Kardal's Palace/Clean Up](#Kardal)
 
     - 🏆 *[Challenges](#Challenges)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
@@ -161,7 +162,7 @@ Enter the Magical Mines to the right of the horse. Same story as the last maze, 
 |:---:|---|---|
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | <b id=555127>**Save Terra**</b><br>Collect the Terra's Ring and save Terra | 2 |
  
-We are done with this area for now, so let's grab the boy's Bow (4/14), and give it back to him for another treasure (3/15).
+We are done with this area for now, so let's grab the boy's Bow (4/14), and give it back to him for another treasure (4/15).
 
 ![alt](https://i.imgur.com/noGs6VK.png)
 ![alt](https://i.imgur.com/BtMj7MQ.png)
@@ -224,7 +225,7 @@ Keep talking to her and keep cleaning up the bed to power up the ring fully.
 |:---:|---|---|
 | ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | <b id=555486>The Power of Fire</b><br>Collect Feira's Ring and fully power it | 5 |
 
-Talk to the kid just a little further right and give him the Toy to get your treasure (4/15).
+Talk to the kid just a little further right and give him the Toy to get your treasure (5/15).
 
 ![alt](https://i.imgur.com/Dif9shr.png)
 
@@ -235,14 +236,14 @@ We can also complete our first Genie Challenge of the game, getting to Fiera wit
 ![alt](https://i.imgur.com/8fVItDd.png)
 
 
-| Title | Guidance & Insights | Test | 
+| Title | Guidance & Insights | Points | 
 |:---:|---|---|
 | ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") |<b id=555486>**Fiera's Challenge**</b><br>Rescue Fiera without having her ring equipped in the Dragon Nursery | 10 |
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") |  <b id=555125>**Save Fiera**</b><br>Collect Fiera's Ring and Save Fiera | 2 |
 
 You can equip Fiera's Ring and make your way back out, or use Sylvia's Ring and feel your way back out.
 
-Once out, grab the Bottle (7/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (5/15).
+Once out, grab the Bottle (7/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (6/15).
 
 ![alt](https://i.imgur.com/VxpYI7H.png)
 ![alt](https://i.imgur.com/nCC7nal.png)
@@ -261,6 +262,14 @@ Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that 
 |:---:|---|---|
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | <b id=555132>**The Power of Water**</b><br> Collect Marid's Ring and fully power it | 5 |
 
+Since they are right here, interact with the last critter, the sea horse, to Wrap Up Terra's Challenge (6/6)
+
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/631075.png "Achievement badge icon") | <b id=555700>**Terra's Challenge**</b> <br> Interact with each type of little critter and have them flee from you | 10 |
+
+
 So, we are going for Marid's Challenge, so lets do some prep work before heading into the Coral Reef. We are going to collect the Magic Wand (9/14), Fishing Net (10/14)
 
 ![alt](https://i.imgur.com/lGvhzXy.png)
@@ -270,15 +279,113 @@ We are going to need to complete all the quests related with the sleeping Alanti
 
 Before saving Marid, lets get the Ribbon(11/14) first.
 
-![alt](https://i.imgur.com/2rnI7cx.png)
+![alt](https://i.imgur.com/UdiPZ7J.png)
 
 Now save Marid
 
-![alt](https://i.imgur.com/2rnI7cx.png)
+![alt](https://i.imgur.com/kxNduyh.png)
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect Marid's Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
+Timer is now active, lets get delivering these items. Navigate back to Atlantis go to the far right where the shipwreck is and work your way to the left. Talk to this lady and she will take Mermaid's Gift from you, which the man by the shore gave you, and in return she will give you the Bracelet (12/14).
+
+![alt](https://i.imgur.com/3eNSZJS.png)
+
+A little to the left along the ocean/sea floor, this lady is looking for her Ribbon. Give it to her for your treasure (7/15).
+
+![alt](https://i.imgur.com/5Wff5s1.png)
+
+A little more to the left of the Coral Entrance and up, we see this older Atlantinian looking for his wand. Give it to him and get your treasure (8/15).
+
+![alt](https://i.imgur.com/AOvQTbk.png)
+
+Almost directly to the left of the previous fellow, we see this Atlantinian, who will help you craft the Rainbow Potion. Try to solve this quickly if you are attempting Marid's Challenge.
+
+![alt](https://i.imgur.com/OaNrXrT.png)
+
+Completing the potion will net you
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") |<b id=555133>**Alchemist Barbie**</b><br>   Craft the rainbow potion | 2 |
+
+Move Up and to the left and talk to the little boy by the talking turtle and give him a fishing net, and he will give you a treasure in return (8/15)
+
+![alt](https://i.imgur.com/L6RDhc6.png)
+
+Now, lets wrap up Marid's Challenge by moving back to Dragon Playground and give him the Bracelet, netting you another treasure (9/15), and two achievements if you kept within the time challenge.
+
+![alt](https://i.imgur.com/7m7zrqd.png)
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") |  <b id=555137>**Diplomat Barbie**</b></br> Deliver the gifts between man and mermaid and collect your treasure | 1 |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/631019.png "Achievement badge icon") | <b id=555598>**Marid's Challenge**</h3> </b></br>Once you rescue Marid, resolve all of the quests related with the awoken Alantinians in 5 minutes or less | 10 |
+
+We are moving into the end game now!
+
+
+***
+<h3 id=Kardal>Kardal's Palace/Clean Up</h3>
+
+We have the Rainbow Potion, so we can enter the Palace. A reminder to not use your powers and find your way to the sultan at the top right of the maze.
+
+![alt](https://i.imgur.com/Ckj0A8B.png)
+
+Talking to him has Barbie and the girls teaching him a lesson, and triggering the game to be completed on Retroachievements. If you followed the guide you will be put back into the game being advised there are still things for you to do.
+
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630705.png "Achievement badge icon") | <b id=555134>**Laughter Is (Not) the Best Medicine**</b><br> Defeat the Sultan Kardal and help him reform his ways | 5 |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/632324.png "Achievement badge icon") | <b id=556934>**Deny Your Powers**</b><br> Compete the game in one session with out using the genie powers | 25 |
+
+Now, time for cleanup.
+
+Navigating back through the game, we are going to be able to use our powers and collect the items/treasures we had to leave behind.
+
+Dragon Nursery - Use Marid's Ring's power to extinguish the flames and collect the Necklace (13/14).
+
+![alt](https://i.imgur.com/B1HBR3W.png)
+
+City of Clouds - Give the Necklace to the lady who dropped it for a treasure (11/15)
+
+![alt](https://i.imgur.com/1xNGS2F.png)
+
+Secret Cloud - Get the Crystal Raindrop (14/14) by using Fiera's Ring to burn away the clouds.
+
+![alt](https://i.imgur.com/l3cdniC.png)
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630735.png "Achievement badge icon") |<b id=555250>**The Finder of Things**</b><br>  Collect all sidequest items in one session | 5 |
+
+City of Clouds - Give the Rain Drop to the Lady at the observatory for a Treasure (12/15)
+
+![alt](https://i.imgur.com/GTJAQUJ.png)
+
+City of Clouds - Go a bit south and find the blacksmith, and use Fiera's power to start up his over, talk to him after casting (without having him leave your screen) to net another treasure (13/15).
+
+![alt](https://i.imgur.com/nDufSYO.png)
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
+Magical Forest - Move all the way to the bottom left and find this tree, casting Marid's power here and talking to the tree will net you the final treasure and the gardening achievement.
+
+![alt](https://i.imgur.com/W2CBStp.png)
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630704.png "Achievement badge icon") | <bid=555128>**Gardener Barbie**</b> <br>Water the tree and collect your treasure | 1 |
+|  ![Achievement badge icon](https://media.retroachievements.org/Badge/630497.png "Achievement badge icon") | <b id=555139>**Problem-solving Barbie**</b><br>Complete all side quests | 10 |
 
 
 
-| Title | Guidance & Insights | Test | 
+| Title | Guidance & Insights | Points | 
 |:---:|---|---|
 | <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> | test |
 
@@ -286,17 +393,7 @@ Now save Marid
 
 
 
-| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect Marid's Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555137>**Diplomat Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") | Deliver the gifts between man and mermaid and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555133>**Alchemist Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") | Craft the rainbow potion<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555128>**Gardener Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630704.png "Achievement badge icon") | Water the tree and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555139>**Problem-solving Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630497.png "Achievement badge icon") | Complete all side quests<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555250>**The Finder of Things**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630735.png "Achievement badge icon") | Collect all sidequest items in one session<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555700>**Terra's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/631075.png "Achievement badge icon") | Interact with each type of little critter and have them flee from you<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555598>**Marid's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/631019.png "Achievement badge icon") | Once you rescue Marid, resolve all of the quests related with the awoken Alantinians in 5 minutes or less<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555134>**Laughter Is (Not) the Best Medicine**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630705.png "Achievement badge icon") | Defeat the Sultan Kardal and help him reform his ways<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4><br><br>- This achievement counts as the *win* condition for beating the game. |
-| <h3 id=556934>**Deny Your Powers**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632324.png "Achievement badge icon") | Compete the game in one session with out using the genie powers<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+
 | <h3 id=556930>**Are We Forgetting Someone?**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632320.png "Achievement badge icon") | Skip Fiera and leave her trapped in her lamp<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555487>**Sylvia's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") | Complete the game under 15 minutes<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=558943>**Ultimate Master Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/634830.png "Achievement badge icon") | Collect all treasures, upgrade all rings, rescure all genies and complete the game<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
