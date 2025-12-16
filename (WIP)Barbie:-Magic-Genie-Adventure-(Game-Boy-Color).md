@@ -18,6 +18,7 @@ This guide provides comprehensive details on how to unlock each achievement with
     - [Dragon Playground/Dragon Nursery](#DragonPlayground)
     - [Hidden Atlantis/Coral Reef](#HiddenAtlantis)
     - [Kardal's Palace/Clean Up](#Kardal)
+    - [Are We Forgetting Someone?/Sylvia's Challenge](#SecondRun)
 
     - 🏆 *[Challenges](#Challenges)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
@@ -287,7 +288,7 @@ Now save Marid
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
-| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect Marid's Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") |  <b id=555124>**Save Marid**</b><br>Collect Marid's Ring and save Marid |
 
 Timer is now active, lets get delivering these items. Navigate back to Atlantis go to the far right where the shipwreck is and work your way to the left. Talk to this lady and she will take Mermaid's Gift from you, which the man by the shore gave you, and in return she will give you the Bracelet (12/14).
 
@@ -372,7 +373,7 @@ City of Clouds - Go a bit south and find the blacksmith, and use Fiera's power t
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
-| <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure | 1
 
 Magical Forest - Move all the way to the bottom left and find this tree, casting Marid's power here and talking to the tree will net you the final treasure and the gardening achievement.
 
@@ -380,36 +381,59 @@ Magical Forest - Move all the way to the bottom left and find this tree, casting
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
-| ![Achievement badge icon](https://media.retroachievements.org/Badge/630704.png "Achievement badge icon") | <bid=555128>**Gardener Barbie**</b> <br>Water the tree and collect your treasure | 1 |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630704.png "Achievement badge icon") | <b id=555128>**Gardener Barbie**</b> <br>Water the tree and collect your treasure | 1 |
 |  ![Achievement badge icon](https://media.retroachievements.org/Badge/630497.png "Achievement badge icon") | <b id=555139>**Problem-solving Barbie**</b><br>Complete all side quests | 10 |
 
+Now that we have gotten everything done, lets get back to Kardal and properly finish this game.
+
+Kardal's Palace - Talk to Kardal and teach him the same lesson a second time.
 
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
-| <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> | test |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/634830.png "Achievement badge icon") | <b id=558943>**Ultimate Master Genie**</b> <br>Collect all treasures, upgrade all rings, rescue all genies and complete the game| 10 |
+
+This will kick you back to the Start Menu. <b> LEAVE THE GAME ALONE AND WAIT UNTIL THE CREDITS ROLL </b>
+
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/632323.png "Achievement badge icon") |<b id=556933>**Thank the People Who Made You**</b><br>Watch the Credits after becoming the Ultimate Genie by not doing anything in the start menu| 0 |
+
+Once that plays, we can also grab the Master Alchemist challenge in the Activity Menu.
 
 
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | <b id=556935>**Master Alchemist**</b><br> Craft a Genie Master level Magic Rainbow Potion found in Activity Mode| 5 |
 
 
+***
+<h3 id=SecondRun>Are We Forgetting Someone?/Sylvia's Challenge</h3>
+
+So now we can do our second play through and complete these challenges. Seeing as you most likely know how to interact with the game well enough, you may be able to knock both off. That said, I would recommend focusing on :Are We Forgetting Someone?" firstly as it will help you refine your pathing.
+
+Advice to complete both of these achievements, here's the mandatory things you need:
+* All 4 Crystals
+* Genie Training (Genie Medal)
+* Terra's Ring Fully Upgraded
+* Terra Saved
+* Sylvia's Ring Fully Upgraded
+* Marid's Ring, no upgrades
+* Marid Saved
+* Magical Rainbow Potion
+* Punish Kardal
 
 
-| <h3 id=556930>**Are We Forgetting Someone?**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632320.png "Achievement badge icon") | Skip Fiera and leave her trapped in her lamp<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=555487>**Sylvia's Challenge**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") | Complete the game under 15 minutes<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=558943>**Ultimate Master Genie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/634830.png "Achievement badge icon") | Collect all treasures, upgrade all rings, rescure all genies and complete the game<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-| <h3 id=556933>**Thank the People Who Made You**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632323.png "Achievement badge icon") | Watch the Credits after becoming the Ultimate Genie by not doing anything in the start menu<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
-
+| Title | Guidance & Insights | Points | 
+|:---:|---|---|
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/645032.png "Achievement badge icon") | <b id=556930>**Are We Forgetting Someone?**</b><br> Skip Fiera and leave her trapped in her lamp| 25 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") |  <b id=555487>**Sylvia's Challenge**</b><br> Complete the game under 15 minutes | 50 |
 
 
 <h1 id=Challenges>
     🏆 Challenges <i><sub><sup>(28 achievements - 203 points)</sup></sub></i>
 </h1>
 
-### Challenges Achievement List
-
-| Title | Guidance & Insights |
-|:---:|---|
-| <h3 id=556935>**Master Alchemist**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/632325.png "Achievement badge icon") | Craft a Genie Master level potion found in Activity Mode.<br><br>In the Start Menu select "Activity Mode", select the <br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 
 🔗 [Back to Table of Contents](#ToC)
 
