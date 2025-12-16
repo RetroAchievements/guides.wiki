@@ -47,7 +47,7 @@ Set released on TBD
 
 ### 🧠 General Advice (Before Starting a New Game)
 
-This game is not a hard game, you cannot die, and the game only really "ends" when you complete the game with 100% done. You can use the password system to save/load if you need to, but you can complete this game easily in under 30 minutes. You should be prepared to do 2 runs of this game, and you may need a 3rd run to capture a missing challenge achievement. This Guide will go through without using your powers on the first time you reach Kardal.
+This game is not a hard game, you cannot die, and the game only really "ends" when you complete the game with 100% done. You can use the password system to save/load if you need to, but you can complete this game easily in under 30 minutes. You should be prepared to do 2 runs of this game, and you may need a 3rd run to capture a missing challenge achievement. This guide will go through without using your powers on the first time you reach Kardal.
 
 ---
 
@@ -138,20 +138,20 @@ Once you pestered that butterfly move into the forest and find this man in the t
 
 Talking to him, he advises a little quid pro quo. You help him water some plants, he will give you the means to free a powerful genie that's been enslaved. Totally reasonable. Those plants need watering.
 
-Solving the first watering challenge will net you the Terra ring. Keep talking to him and watering plants to power up the ring fully.
+Solving the first watering challenge will net you Terra's Ring. Keep talking to him and watering plants to power up the ring fully.
 
 ***REMEMBER: If you are going for "Deny Your Power", DO NOT press/use your powers button with any fully powered ring equipped***
 
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-|![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") |  <b id=555129>**The Power of Earth**</b><br>Collect the Earth Ring and fully power it | 5 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630646.png "Achievement badge icon") |  <b id=555129>**The Power of Earth**</b><br>Collect Terra's Ring and fully power it | 5 |
 
-Once down, go to the forest floor, and move to the right and talk to the horse without equipping your Terra Ring to be snubbed by it.
+Once down, go to the forest floor, and move to the right and talk to the horse without equipping Terra's Ring to be snubbed by it.
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-|![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") |  <b id=556932>**Snubbed by A Horse**</b><br>Talk to a horse like creature without the Terra Ring equipped | 1 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/632322.png "Achievement badge icon") |  <b id=556932>**Snubbed by A Horse**</b><br>Talk to a horse like creature without Terra's Ring equipped | 1 |
 
 Enter the Magical Mines to the right of the horse. Same story as the last maze, but there is only one objective, save Terra. Navigate to the right, save Terra, and retrace your steps back out. Ignore the shortcut this run, we will use it later.
 
@@ -159,7 +159,7 @@ Enter the Magical Mines to the right of the horse. Same story as the last maze, 
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-|![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | <b id=555127>**Save Terra**</b><br>Collect the Terra Ring and save Terra | 2 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630290.png "Achievement badge icon") | <b id=555127>**Save Terra**</b><br>Collect the Terra's Ring and save Terra | 2 |
  
 We are done with this area for now, so let's grab the boy's Bow (4/14), and give it back to him for another treasure (3/15).
 
@@ -181,9 +181,9 @@ Talk to this guy, who I assume is the King, and he will ask you to train a Pegas
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-| ![Achievement badge icon](https://media.retroachievements.org/Badge/630499.png "Achievement badge icon") |  <b id=555130>**The Power of Air**</b><br>Collect the Air Ring and fully power it | 5 |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630499.png "Achievement badge icon") |  <b id=555130>**The Power of Air**</b><br>Collect the Sylvia's Ring and fully power it | 5 |
 
-Collect the Feather (5/14) just above the King, and if you haven't already been [Snubbed by a Horse](#556932), then I recommend you get it now by talking to the Pegasus to the right of the King (without the Terra Ring Equipped ofcourse). If you haven't already, equip the Air Ring to speed up your movement.
+Collect the Feather (5/14) just above the King, and if you haven't already been [Snubbed by a Horse](#556932), then I recommend you get it now by talking to the Pegasus to the right of the King (without Terra's Ring Equipped ofcourse). If you haven't already, equip Sylvia's Ring to speed up your movement.
 
 ![alt](https://i.imgur.com/e1fUzlF.png)
 ![alt](https://i.imgur.com/K4ctv8P.png)
@@ -197,7 +197,7 @@ Here we have 2 possible things to do in this area, Save Sylvia, and get the Crys
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-|![Achievement badge icon](https://media.retroachievements.org/Badge/630289.png "Achievement badge icon") | <b id=555126>**Save Sylvia**</b><br> Collect the Air Ring and save Sylvia | 2 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630289.png "Achievement badge icon") | <b id=555126>**Save Sylvia**</b><br> Collect Sylvia's Ring and save Sylvia | 2 |
 
 Exit back into the City of Clouds, and move to the bottom right of the screen and enter the Dragon's Playground.
 
@@ -222,15 +222,15 @@ Keep talking to her and keep cleaning up the bed to power up the ring fully.
 
 | Badge | Title & Description | Points | 
 |:---:|---|---|
-| ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | <b id=555486>The Power of Fire</b><br>Collect the Fire Ring and fully power it | 5 |
+| ![Achievement badge icon](https://media.retroachievements.org/Badge/630647.png "Achievement badge icon") | <b id=555486>The Power of Fire</b><br>Collect Feira's Ring and fully power it | 5 |
 
 Talk to the kid just a little further right and give him the Toy to get your treasure (4/15).
 
 ![alt](https://i.imgur.com/Dif9shr.png)
 
-and now it's time to go into the Dragon Nursery. Entering here we can collect a Necklace, which we will hold off on as we need the water ring powered up, and to save Fiera from an eternity in a Nursery.
+and now it's time to go into the Dragon Nursery. Entering here we can collect a Necklace, which we will hold off on as we need Marid's Ring powered up, and to save Fiera from an eternity in a Nursery.
 
-We can also complete our first Genie Challenge of the game, getting to Fiera without using her ring. Enter the maze and equip the fire ring and find your way to the lamp without freeing her. Then route your pathway with directions. You will find that the animations on Barbie does not stop playing even if you are hitting a wall, but you will note that the camera snaps into position when she stops moving, and if she is at the bottom of the area, etc, the camera does not center on her. You can use this to identify where you are with how the camera responds. Leave the Nursery and enter again without the fire ring equipped to try again.
+We can also complete our first Genie Challenge of the game, getting to Fiera without using her ring. Enter the maze and equip Feira's Ring and find your way to the lamp without freeing her. Then route your pathway with directions. You will find that the animations on Barbie does not stop playing even if you are hitting a wall, but you will note that the camera snaps into position when she stops moving, and if she is at the bottom of the area, etc, the camera does not center on her. You can use this to identify where you are with how the camera responds. Leave the Nursery and enter again without Fiera's Ring equipped to try again.
 
 ![alt](https://i.imgur.com/8fVItDd.png)
 
@@ -238,9 +238,9 @@ We can also complete our first Genie Challenge of the game, getting to Fiera wit
 | Title | Guidance & Insights | Test | 
 |:---:|---|---|
 | ![Achievement badge icon](https://media.retroachievements.org/Badge/630970.png "Achievement badge icon") |<b id=555486>**Fiera's Challenge**</b><br>Rescue Fiera without having her ring equipped in the Dragon Nursery | 10 |
-|![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") |  <b id=555125>**Save Fiera**</b><br>Collect the Fire Ring and Save Fiera | 2 |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630288.png "Achievement badge icon") |  <b id=555125>**Save Fiera**</b><br>Collect Fiera's Ring and Save Fiera | 2 |
 
-You can equip the Fire Ring and make your way back out, or use the Air Ring and feel your way back out.
+You can equip Fiera's Ring and make your way back out, or use Sylvia's Ring and feel your way back out.
 
 Once out, grab the Bottle (6/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (5/15).
 
@@ -254,7 +254,7 @@ Head off to the right and talk to this guy to get the Mermaid's Gift (7/14) and 
 ***
 <h3 id=HiddenAtlantis> Hidden Atlantis/Coral Reef </h3>
 
-Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that all the merfolk are asleep due to the Sultan's magic, but he didn't take into account that the turtle can talk, and has the Water Ring we are looking for. Talk to the turtle to get the Water Ring and perform his task of catching fish in order of it being displayed. Power up the ring as well at this time. Wear Marid's Ring to speed yourself up in this area.``
+Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that all the merfolk are asleep due to the Sultan's magic, but he didn't take into account that the turtle can talk, and has Marid's Ring we are looking for. Talk to the turtle to get Marid's Ring and perform his task of catching fish in order of it being displayed. Power up the ring as well at this time. Wear Marid's Ring to speed yourself up in this area.``
 
 
 | Title | Guidance & Insights | Test | 
@@ -274,7 +274,7 @@ So, we are going for Marid's Challenge, so lets do some prep work before heading
 
 
 
-| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect the Water Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=555124>**Save Marid**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") | Collect Marid's Ring and save Marid<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555137>**Diplomat Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630651.png "Achievement badge icon") | Deliver the gifts between man and mermaid and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555133>**Alchemist Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") | Craft the rainbow potion<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
 | <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure<br><br><h4>~~Fail Conditions~~</h4> <h4>~~Achievement Tracking~~</h4> |
