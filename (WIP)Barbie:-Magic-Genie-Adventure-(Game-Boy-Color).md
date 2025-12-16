@@ -205,7 +205,7 @@ Exit back into the City of Clouds, and move to the bottom right of the screen an
 ***
 <h3 id=DragonPlayground> Dragon Playground/Dragon Nursery </h3>
 
-Ok, we are dropping down from the sky, and get the Toy (5/14) in the tree:
+Ok, we are dropping down from the sky, and get the Toy (6/14) in the tree:
 
 ![alt](https://i.imgur.com/zHkvU7G.png)
 
@@ -242,27 +242,39 @@ We can also complete our first Genie Challenge of the game, getting to Fiera wit
 
 You can equip Fiera's Ring and make your way back out, or use Sylvia's Ring and feel your way back out.
 
-Once out, grab the Bottle (6/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (5/15).
+Once out, grab the Bottle (7/14) just to the right of the entrance, and talk to the girl to the left of the entrance to give her the Bottle and get a treasure (5/15).
 
 ![alt](https://i.imgur.com/VxpYI7H.png)
 ![alt](https://i.imgur.com/nCC7nal.png)
 
-Head off to the right and talk to this guy to get the Mermaid's Gift (7/14) and leave to Hidden Atlantis.
+Head off to the right and talk to this guy to get the Mermaid's Gift (8/14) and leave to Hidden Atlantis.
 
 ![alt](https://i.imgur.com/7m7zrqd.png)
 
 ***
 <h3 id=HiddenAtlantis> Hidden Atlantis/Coral Reef </h3>
 
-Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that all the merfolk are asleep due to the Sultan's magic, but he didn't take into account that the turtle can talk, and has Marid's Ring we are looking for. Talk to the turtle to get Marid's Ring and perform his task of catching fish in order of it being displayed. Power up the ring as well at this time. Wear Marid's Ring to speed yourself up in this area.``
+Ok, unlike regular Atlantis, we are going to Hidden Atlantis. You find out that all the merfolk are asleep due to the Sultan's magic, but he didn't take into account that the turtle can talk, and has Marid's Ring we are looking for. Talk to the turtle to get Marid's Ring and perform his task of catching fish in order of it being displayed. Power up the ring as well at this time. Wear Marid's Ring to speed yourself up in this area.
 
 
 | Title | Guidance & Insights | Test | 
 |:---:|---|---|
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630498.png "Achievement badge icon") | <b id=555132>**The Power of Water**</b><br> Collect Marid's Ring and fully power it | 5 |
 
-So, we are going for Marid's Challenge, so lets do some prep work before heading into the Coral Reef. We are going to collect the Magic Wand (8/14), Fishing Net (9/14)
+So, we are going for Marid's Challenge, so lets do some prep work before heading into the Coral Reef. We are going to collect the Magic Wand (9/14), Fishing Net (10/14)
 
+![alt](https://i.imgur.com/lGvhzXy.png)
+![alt](https://i.imgur.com/2rnI7cx.png)
+
+We are going to need to complete all the quests related with the sleeping Alantinians, it won't take long if we have the items all pre-collected, so let's go to the Coral Reef.
+
+Before saving Marid, lets get the Ribbon(11/14) first.
+
+![alt](https://i.imgur.com/2rnI7cx.png)
+
+Now save Marid
+
+![alt](https://i.imgur.com/2rnI7cx.png)
 
 
 
