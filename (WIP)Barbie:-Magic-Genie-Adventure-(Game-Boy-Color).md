@@ -312,11 +312,11 @@ Completing the potion will net you
 |:---:|---|---|
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630711.png "Achievement badge icon") |<b id=555133>**Alchemist Barbie**</b><br>   Craft the rainbow potion | 2 |
 
-Move Up and to the left and talk to the little boy by the talking turtle and give him a fishing net, and he will give you a treasure in return (8/15)
+Move Up and to the left and talk to the little boy by the talking turtle and give him a fishing net, and he will give you a treasure in return (9/15)
 
 ![alt](https://i.imgur.com/L6RDhc6.png)
 
-Now, lets wrap up Marid's Challenge by moving back to Dragon Playground and give him the Bracelet, netting you another treasure (9/15), and two achievements if you kept within the time challenge.
+Now, lets wrap up Marid's Challenge by moving back to Dragon Playground and give him the Bracelet, netting you another treasure (10/15), and two achievements if you kept within the time challenge.
 
 ![alt](https://i.imgur.com/7m7zrqd.png)
 
@@ -375,9 +375,13 @@ City of Clouds - Go a bit south and find the blacksmith, and use Fiera's power t
 |:---:|---|---|
 | <h3 id=555138>**Firestarter Barbie**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/630652.png "Achievement badge icon") | Fire the ovens and collect your treasure | 1
 
-Magical Forest - Move all the way to the bottom left and find this tree, casting Marid's power here and talking to the tree will net you the final treasure and the gardening achievement.
+Magical Forest - Equip Terra's Ring and talk to the horse, you already have the feather, turning him into a pegasus, and he will grant you a treasure (14/15).
 
-![alt](https://i.imgur.com/W2CBStp.png)
+![alt](https://i.imgur.com/nDufSYO.png)
+
+Magical Forest - Move all the way to the bottom left and find this tree, casting Marid's power here and talking to the tree will net you the final treasure (15/15) and the gardening achievement.
+
+![alt](https://i.imgur.com/2jiBUjy.png)
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
