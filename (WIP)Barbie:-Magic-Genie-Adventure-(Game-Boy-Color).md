@@ -430,43 +430,6 @@ Advice to complete both of these achievements, here's the mandatory things you n
 |![Achievement badge icon](https://media.retroachievements.org/Badge/630972.png "Achievement badge icon") |  <b id=555487>**Sylvia's Challenge**</b><br> Complete the game under 15 minutes | 50 |
 
 
-<h1 id=Challenges>
-    🏆 Challenges <i><sub><sup>(28 achievements - 203 points)</sup></sub></i>
-</h1>
-
-
-🔗 [Back to Table of Contents](#ToC)
-
-🔗 [Back to Top of Achievement Category](#Challenges)
-
----
-
-<h1 id=LeaderboardGuide>
-    🥇 Leaderboard Guide 
-</h1>
-
-This section provides a detailed breakdown of the various leaderboards featured in the game, helping players understand how to compete, measure progress, and achieve high scores. Each leaderboard is thoroughly explained, covering its purpose, requirements, and how scores are calculated.
-
-Inside, you'll find:
-
-- **Leaderboard Overviews**: A description of what each leaderboard represents, such as mission completion challenges.
-- **Start Requirements**: Information on how to activate the leaderboard.
-- **Cancel Conditions**: Clear explanations of what actions or circumstances will deactivate or invalidate the player's leaderboard attempt.
-- **Submit Conditions**: The steps necessary to successfully submit your score to the leaderboard.
-- **Score Calculation Details**: A breakdown of how the player's score is determined, with formulas and factors like damage taken and other gameplay metrics.
-
-With this guide, the player will not only understand the mechanics behind each leaderboard but also gain insights into how to optimize performance and climb the ranks. Whether aiming to perfect a mission or striving for the top spot in specific challenges, this section equips you with everything you need to know.
-
-### Leaderboard List
-
-| Title | Guidance & Insights |
-|:---:|---|
-| <h3 id=LB_100%Run>**100% Run**</h3> | - Complete the game and become the Ultimate Genie. |
-
-🔗 [Back to Table of Contents](#ToC)
-
-🔗 [Back to Top of Leaderboard Guide](#LeaderboardGuide)
-
 ---
 
 <h1 id=Credits>
