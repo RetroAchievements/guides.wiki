@@ -206,3 +206,19 @@ Complete Job 49 - Find the Pet Dog.
 ```
 
 Win all three battles of the very wild goose chase for the dog.  No failure one here because the ending is just a shorter version of this.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/643771.png">
+
+```
+The Eccentric Test  [5]
+Complete Job 50 - Retrieve the Scroll of Truth. 
+```
+
+How you answer the questions does not matter.  All that matters is two things:
+
+1. You obtain all the treasure
+2. The battle is completed
+
+If one of these is missed, the job will end pretty much the same.
+
+To ensure this doesn't happen, make sure to go after the treasures first.  Do not engage with the monsters.  If you run into trouble because of counter attacks, equip weapons and bring a party that won't counter.  Give Alec a spear and/or replace Lutz or Marsia with Theo.  Cheryl's guns don't counter and neither do spears, but rods, swords and knives can counter and accidentally defeat the monsters.  Keeping Marsia instead of Lutz is likely the better choice since she is likely still underleveled, counters less often, and is generally a weak physical attacker.
