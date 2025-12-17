@@ -217,7 +217,7 @@ Complete Job 50 - Retrieve the Scroll of Truth.
 How you answer the questions does not matter.  All that matters is two things:
 
 1. You obtain all the treasure
-2. The battle is completed
+2. The battle is completed successfully by defeating all monsters
 
 If one of these is missed, the job will end pretty much the same.
 
