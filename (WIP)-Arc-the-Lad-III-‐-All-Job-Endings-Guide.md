@@ -222,3 +222,37 @@ How you answer the questions does not matter.  All that matters is two things:
 If one of these is missed, the job will end pretty much the same.
 
 To ensure this doesn't happen, make sure to go after the treasures first.  Do not engage with the monsters.  If you run into trouble because of counter attacks, equip weapons and bring a party that won't counter.  Give Alec a spear and/or replace Lutz or Marsia with Theo.  Cheryl's guns don't counter and neither do spears, but rods, swords and knives can counter and accidentally defeat the monsters.  Keeping Marsia instead of Lutz is likely the better choice since she is likely still underleveled, counters less often, and is generally a weak physical attacker.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+Hunting for Information [10]
+Complete Job 51 - Collect Historical Information.
+```
+
+This one is very picky and has many requirements for a successful completion.
+
+First, you definitely need to successfully interview Salubari and Harzen.  To do this, you must win both of the battles.  On top of the interviews you must speak with everyone you can.  Make sure to speak with the Monks Harzen was training, the students in Ruhsaht, head up to the library's second floor and speak with as many NPCs as you can in Paysus.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645880.png">
+
+```
+A Decision is Made [5]
+Complete Job 53 - Help Sania Break the Cycle.
+```
+
+The most important thing here is to force Yan to actually make a decision, so your own decisions are what determines the outcome here.  The first choice does not matter because the result will be the same no matter what.  The only choices that matter are after the monsters show up.
+
+1. Stay Silent
+2. You're on your own
+
+After that there will be a battle.  The outcome of the battle does not matter.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645881.png">
+
+```
+Crippled By Decision Paralysis [3]
+Fail to complete Job 53 - Help Sania Break the Cycle.
+```
+
+Make any decisions besides staying silent and telling Yan he's on his own.  Winning or losing the battle doesn't matter.
