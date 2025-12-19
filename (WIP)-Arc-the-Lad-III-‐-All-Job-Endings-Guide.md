@@ -1,8 +1,8 @@
 Some general tips:
 * Save often!  All Inns have a save journal that you can use before starting a job.  If saving during a job, consider using a separate slot to be safe.  
-* All jobs are numbered, the easiest way to not miss an optional job is to do them in numerical order.  This will be especially helpful in South Sularto during disc 1 where there will be jobs still in North Sularto along with disc 2 where jobs can show up in any location.  There is one exception to this, job 40 is only available while working on job 39.
+* All jobs are numbered, the easiest way to not miss an optional job is to do them in numerical order.  This will be especially helpful in South Sularto during disc 1 where there will be jobs still in North Sularto along with disc 2 where jobs can show up in any location.  There is one exception to this, job 40 is only available while working on job 39 and has to be completed before progressing too far in job 39.  The set's ordering accounts for this and puts 40 before 39 to help avoid missing it.
 * Once you accept a job, it must be completed to get any achievements.
-* If you get a prompt when taking a job that it must be given your full attention, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.
+* If you get a prompt when taking a job that it must be given your full attention, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.  It is also possible to say no, finish jobs and then go back to that one.
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  
 * Easiest way to lose a battle is to send your lowest HP character to fight alone and do not attack.
 
@@ -234,6 +234,22 @@ This one is very picky and has many requirements for a successful completion.
 
 First, you definitely need to successfully interview Salubari and Harzen.  To do this, you must win both of the battles.  On top of the interviews you must speak with everyone you can.  Make sure to speak with the Monks Harzen was training, the students in Ruhsaht, head up to the library's second floor and speak with as many NPCs as you can in Paysus.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645593.png">
+
+```
+A Shining Legend [5]
+Complete Job 52 - Investigate the Spooky Sounds!
+```
+
+To successfully complete this job the following needs to happen:
+
+1. Have Cheryl read the books on all 6 locations.  Talking to Wyat here is optional, but highly recommended for some funny dialog.
+2. Next you must say you know what it is.  For the next choice, select "Hemo-ji"  If the wrong choice is selected, the game will say so with some funny dialog and let you try again.
+3. This one is vital because if the wrong selection is made and confirmed by Alec, the job will be failed.  Next pick the location which will be Mt. Amaidar Peak.  IF the right one is picked, have Alec confirm that sounds good.  If the wrong one is selected make sure Alec does not confirm so you can go back and pick the right one.
+4. Party will head to the area and find some Hemo-jis.  Win the battle and this one is done.
+
+It would be recommended to have a few Power Jellies on hand to heal anyone turned into a Hemo-ji.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645880.png">
 
 ```
@@ -256,3 +272,21 @@ Fail to complete Job 53 - Help Sania Break the Cycle.
 ```
 
 Make any decisions besides staying silent and telling Yan he's on his own.  Winning or losing the battle doesn't matter.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646327.png">
+
+```
+The Not So Powerful Sparkles [5]
+Complete Job 54 - Traveling Duo's Great Discovery.
+```
+
+Maybe someday the party will learn their lesson about this family but this job sure isn't it.  As usual, win the battle despite the huge handicap.  Thankfully these monsters are below the party's levels.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646328.png">
+
+```
+A Sparkling Defeat [3]
+Finish Job 54 - Traveling Duo's Great Discovery with moderate success.
+```
+
+Lose the battle and watch the funny scene.
