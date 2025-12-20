@@ -7,7 +7,7 @@ Core Set: 102 achievements worth 737 points.\
 POC Subset: ??? achievements worth ??? points.
 
 Overall, the challenge consists of 942 Pokemon, which can be broken down as such:
-* National Pokedex Gen I - VIII: 898
+* Gen I - VIII: 898
 * Alola Form: 18
 * Galar Form: 20
 * Hisui Form: 3
@@ -20,6 +20,7 @@ Thanks, RyCuLe.
 ***
 
 # 2) Key
+
 <details>
   <summary>Key</summary><br>
 
@@ -64,67 +65,60 @@ Thanks, RyCuLe.
 ***
 
 # 5) Guide
-<details>
-  <summary>Pre-Badge 1</summary>
+## Pre-Badge 1
 <br>
 <p>The moment you've all been dreading... and if you haven't thus far, you soon will be.</p>
 
 <p>There are 9 Starters to fully evolve, none of which make it even remotely close into the top 5 highest levels for this section. Yikes. In addition to this, there's also some Pokemon which have evolution stone and happiness requirements. Daunting, I know. Here's some extra information regarding the aforementioned, and the upcoming section in general.
 </p>
 
-**<u>5 Highest Levels</u>**\
-● Hydreigon [64]\
-● Dragapult [60]\
-● Dragonite [55]\
-● Salamence [50]\
-● Klinklang [49]
+<u>Trades</u>\
+Piplup for Eevee on Route 1\
+Chikorita for Eldegoss in Wedgehurst\
+Cyndaquil for Carkol on Route 2\
+Totodile for Drednaw in Wild Area 1\
+Chespin for Dreepy in Wild Area 1\
+Treecko for Girafarig in Wild Area 1\
+Torchic for Diglett in Motostoke\
+Fennekin for Greedent in Motostoke\
+Shinx for Yamper on Route 3
 
-**<u>Trades</u>**\
-● Piplup for Eevee on Route 1\
-● Chikorita for Eldegoss in Wedgehurst\
-● Cyndaquil for Carkol on Route 2\
-● Totodile for Drednaw in Wild Area 1\
-● Chespin for Dreepy in Wild Area 1\
-● Treecko for Girafarig in Wild Area 1\
-● Torchic for Diglett in Motostoke\
-● Fennekin for Greedent in Motostoke\
-● Shinx for Yamper on Route 3
+<u>Gift Pokemon</u>\
+Rockruff\
+Porygon
 
-**<u>Gift Pokemon</u>**\
-● Rockruff\
-● Porygon
+<u>Item Evolutions</u>\
+Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]\
+Umbreon [Moon]\
+Clefable [Moon]\
+Nidoking [Moon]\
+Nidoqueen [Moon]\
+Espeon [Sun]\
+Bellossom [Sun]\
+Heliolisk [Sun]
 
-**<u>Item Evolutions</u>**\
-● Umbreon [Moon]\
-● Clefable [Moon]\
-● Nidoking [Moon]\
-● Nidoqueen [Moon]\
-● Espeon [Sun]\
-● Bellossom [Sun]\
-● Heliolisk [Sun]\
-● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]
+<u>Happiness Evolutions</u>\
+Snorlax\
+Lopunny\
+Roselia\
+Electabuzz\
+Togetic\
+Sudowoodo\
+Lucario\
+Leavanny
 
-**<u>Happiness Evolutions</u>**\
-● Snorlax\
-● Lopunny\
-● Roselia\
-● Electabuzz\
-● Togetic\
-● Sudowoodo\
-● Lucario\
-● Leavanny
+<u>Key/Helpful Items</u>\
+Leaf Stone\
+Drake Fossil\
+Fish Fossil\
+Lucky Egg\
+Fly Map
 
-**<u>Key/Helpful Items</u>**\
-● Leaf Stone\
-● Drake Fossil\
-● Fish Fossil\
-● Lucky Egg\
-● Fly Map
-
-**<u>Total Registered Pokemon</u>**\
-Pre Badge 1 = 310 (309 in Pokedex)
-
-That's the formalities out of the way; let's get this started, shall we?
+<u>Total Registered Pokemon</u>\
+| Section      | Count |
+|---------------|------:|
+| Pre-Badge 1   | 309   |
+| Total         | 309   |
 
 ### **<u>Postwick</u>**
 ● Starter I -> Starter II [16] -> Starter III [35]
@@ -320,45 +314,284 @@ Corsola (G) -> Cursola [38]\
 Sinistea\
 Deino -> Zweilous [50] -> Hydreigon [64]
 
-### **<u>Player Choice</u>** 1
-● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]
+### **<u>Player Choice</u>**
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4] - EXEGGUTOR
 
 ### **<u>Turffield: Grass Badge</u>**
-You've made it this far, I'm impressed! Once you have all 310 Pokemon (309 in Pokedex), go ahead and challenge Milo.
-</details>
+You made it this far? I'm impressed! Once you have all of the Pokemon listed above, go ahead and challenge Milo.
 
-<details>
-  <summary>Pre-Badge 2</summary>
-</details>
+***
 
-<details>
-  <summary>Pre-Badge 3</summary>
-</details>
+## Pre-Badge 2
+<br>
+<p>That's without contest, the most grueling section out of the way. Congratulations are in order, but there's still plenty of work to be done, just not immediately. You'll find this section quite simple. There's less than 50 Pokemon to be registered here; only one of which is above Level 40.</p>
 
-<details>
-  <summary>Pre-Badge 4</summary>
-</details>
+<p>Route 5, home of the Day Care, immediately becomes accessible after winning your first badge. Whilst this adds an extra level to the grind, it's nothing compared to Raid Dens, nor the stone hunting (which you'll be glad to hear is absent for the remainder of the game).</p>
 
-<details>
-  <summary>Pre-Badge 5</summary>
-</details>
+<p>During your hunt for the evolution stones and Raid Den mons, it's likely you stumbled across numerous other items, which can be sold to increase your funds. This section requires you to purchase Alolan Forms; equating to 90,000 Pokedollars.</p>
 
-<details>
-  <summary>Pre-Badge 6</summary>
-</details>
+<u>Trades</u>\
+Froakie for Corvisquire on Route 5\
+Mudkip for Thievul on Route 5
 
-<details>
-  <summary>Pre-Badge 7</summary>
-</details>
+<u>Happiness Evolutions</u>\
+Persian (A)
 
-<details>
-  <summary>Pre-Badge 8</summary>
-</details>
+<u>Egg Devolutions</u>\
+Cleffa\
+Weedle\
+Pikipek\
+Magby\
+Rhyhorn\
+Gible\
+Aron\
+Ratatta (A)\
+Geodude (A)
 
-<details>
-  <summary>Pre-Elite 4</summary>
-</details>
+<u>Legendaries/Mythicals</u>\
+Yveltal
 
-<details>
-  <summary>Post-Game</summary>
-</details>
+<u>Key/Helpful Items</u>\
+Rotom Bike\
+Zygarde Cells
+
+<u>Total Registered Pokemon</u>
+| Section      | Count |
+|---------------|------:|
+| Pre-Badge 1   | 309   |
+| Pre-Badge 2   | 38    |
+| Total         | 347   |
+
+### **<u>Route 8 Cave</u>**
+● Yveltal
+
+* Fly back to Wedgehurst and show Sonia your Pokedex consisting on 90+ Pokemon. A new cave will open up just above the pond on Route 5.
+
+### **<u>Daycare: Pre-Badge 1</u>**
+● Cleffa {Egg: Clefable}\
+● Weedle {Egg: Beedrill} -> Kakuna [7]\
+● Pikipek {Egg: Toucannon}\
+● Magby {Egg: Magmar}\
+● Rhyhorn {Egg: Rhydon}\
+● Gible {Egg: Garchomp}\
+● Aron {Egg: Aggron}
+
+### **<u>Route 5</u>**
+● Goomy -> Sliggoo [40] -> Goodra [Raining + 50]\
+● Wobbuffet\
+● Minccino\
+● Spritzee\
+● Dewpider -> Araquanid [22]\
+● Espurr -> Meowstic [25]\
+● Farfetch'd (G) -> Sirfetch'd [30]\
+● Magikarp {Old Rod} -> Gyarados [20]\
+● Feebas {Old Rod}\
+● Froakie {Trade} -> Frogadier [16] -> Greninja [36]\
+● Mudkip {Trade} -> Marshtomp [16] -> Swampert [36]
+
+ * Zygarde Cells
+
+### **<u>Hulbury</u>**
+● Raticate (A) -> Ratatta (A) {Egg}\
+● Raichu (A)\
+● Sandshrew (A)\
+● Vulpix (A)\
+● Diglett (A) -> Dugtrio (A) [26]\
+● Meowth (A) -> Persian (A) [Happiness]\
+● Graveler (A) -> Geodude (A) {Egg}\
+● Grimer (A) -> Muk (A) [38]\
+● Exeggutor (A)
+
+* Rotom Bike
+
+### **<u>Hulbury: Water Badge</u>**
+Once you have all of the Pokemon listed above, go ahead and challenge Nessa.
+
+## Pre-Badge 3
+<br>
+<p>Stones, stones and you guessed it... more stones. Welcome to Pre Badge 3! Home of the evolution items vendor; most of which cost between 2,000 and 3,000 Pokedollars. On the brightside, we now gain access to a Ditto, making those eggs much easier to obtain. I would advise catching a Ditto and just leaving it permanently in the daycare center before continuing with breeding.</p>
+
+<p>This section also opens up 4 more Wild Areas, meaning a tonne of additional Pokemon to register.</p>
+
+<u>Trades</u>
+Chimchar for Flareon in Galar Mine\
+Turtwig for Dubwool in Motostoke
+
+<u>Item Evolutions</u>
+Arcanine [Fire]\
+Flareon [Fire]\
+Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 2/4]\
+Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 3/4]\
+Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 4/4]\
+Cloyster [Water]\
+Ludicolo [Water]\
+Starmie [Water]\
+Vaporeon [Water]\
+Jolteon [Thunder]\
+Raichu [Thunder]\
+Vikavolt [Thunder]\
+Accelgor [Link]\
+Alakazam [Link]\
+Archaludon [Link]\
+Conkeldurr [Link]\
+Escavilier [Link]\
+Gengar [Link]\
+Gigalith [Link]\
+Golem (A) [Link]\
+Gourgeist [Link]\
+Machamp [Link]\
+PorygonZ [Link]\
+Scizor [Metal Coat]\
+Steelix [Metal Coat]\
+Electivire [Electirizer]\
+Magmortar [Magmarizer]\
+Rhyperior [Protector]\
+Cinccino [Shiny]\
+Florges [Shiny]\
+Roserade [Shiny]\
+Togekiss [Shiny]\
+Shedinja [Dusk]\
+Gallade [Dawn]\
+Darmanitan (G) [Ice]\
+Glaceon [Ice]\
+Ninetails (A) [Ice]\
+Sandslash (A) [Ice]\
+Milotic [Prism Scale]\
+Dusknoir [Reaper Cloth]\
+Polteageist [Chipped Pot]\
+Aromatisse [Sachet]\
+Gliscor [Razor Fang]
+
+<u>Egg Devolutions</u>
+Mudbray\
+Vullaby\
+Starly\
+Cacnea\
+Krabby\
+Cubone
+
+<u>Key/Helpful Items</u>
+Jaw Fossil\
+Moon Stone
+
+<u>Total Registered Pokemon</u>
+| Section      | Count |
+|---------------|------:|
+| Pre-Badge 1   | 309   |
+| Pre-Badge 2   | 38    |
+| Pre-Badge 3   | 125   |
+| Total                | 472   |
+
+### **<u>Evo Items: Pre-Badge 1+2</u>**
+● Arcanine [Fire: Growlithe]\
+● Flareon [Fire: Eevee]\
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 2/4]\
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 3/4]\
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 4/4]\
+● Cloyster [Water: Shellder]\
+● Ludicolo [Water: Lombre]\
+● Starmie [Water: Staryu]\
+● Vaporeon [Water: Eevee]\
+● Jolteon [Thunder: Eevee]\
+● Raichu [Thunder: Pikachu]\
+● Vikavolt [Thunder: Charjabug]\
+● Accelgor [Link: Shelmet]\
+● Alakazam [Link: Kadabra]\
+● Archaludon [Link: Duraludon]\
+● Conkeldurr [Link: Gurdurr]\
+● Gengar [Link: Haunter]\
+● Gigalith [Link: Boldore]\
+● Golem (A) [Link: Graveler (A)]\
+● Gourgeist [Link: Pumpkaboo]\
+● Machamp [Link: Machoke]\
+● PorygonZ [Link Cable: Porygon2]\
+● Scizor [Metal Coat: Scyther]\
+● Electivire [Electirizer: Electabuzz]\
+● Magmortar [Magmarizer: Magmar]\
+● Rhyperior [Protector: Rhydon]\
+● Cinccino [Shiny: Minccino]\
+● Florges [Shiny: Floette]\
+● Roserade [Shiny: Roselia]\
+● Togekiss [Shiny: Togetic]\
+● Shedinja [Dusk: Nincada]\
+● Gallade [Dawn: Kirlia]\
+● Darmanitan (G) [Ice: Daramuka (G)]\
+● Glaceon [Ice: Eevee]\
+● Ninetails (A) [Ice: Vulpix (A)]\
+● Sandslash (A) [Ice: Sandshrew (A)]\
+● Milotic [Prism Scale: Feebas]\
+● Polteageist [Chipped Pot: Sinistea]\
+● Aromatisse [Sachet: Spritzee]
+
+### **<u>Wild Area 3 SE</u>**
+● Turtonator\
+● Litleo -> Pyroar [35]\
+● Teddiursa -> Ursaring [30]\
+● Gligar -> Gliscor [Razor Fang]\
+● Zangoose\
+● Seviper\
+● Solrock\
+● Lunatone\
+● Duskull -> Dusclops [37] -> Dusknoir [Reaper Cloth]\
+● Houndoor -> Houndoom [24]\
+● Mudsdale -> Mudbray {Egg}
+
+### **<u>Wild Area 3 W</u>**
+● Mandibuzz -> Vullaby {Egg}\
+● Karrablast -> Escavilier [Link]\
+● Bouffalant\
+● Mienfoo -> Mienshao [50]\
+● Staravia -> Staraptor [34] -> Starly {Egg}\
+● Oranguru\
+● Passiman
+
+### **<u>Wild Area 3 NE</u>**
+● Numel -> Camerupt [33]\
+● Salandit -> Salazzle [33 & Female]\
+● Bronzor -> Bronzong [33]\
+● Mimikyu\
+● Larvitar -> Pupitar [30] -> Tyranitar [55]\
+● Ditto\
+● Skorupi -> Drapion [40]\
+● Cacturne -> Cacnea {Egg}\
+● Clobbopus -> Grapploct [Move: Taunt]\
+● Cramorant\
+● Dhelmise {Old Rod}\
+● Kingler {Old Rod} -> Krabby {Egg}
+
+### **<u>Wild Area 3 Volcano</u>** 
+● Onix -> Steelix [Metal Coat]\
+● Binacle -> Barbaracle [39]\
+● Carbink\
+● Spiritomb\
+● Mawile\
+● Stunfisk (G)
+
+* Jaw Fossil
+* Moon Stone - Same hidden spot as Fire Red
+
+### **<u>Galar Mine: Hulbury -> Motostoke</u>**
+● Wimpod {Old Rod} -> Golisopod [30]\
+● Chimchar {Trade} -> Monferno [14] -> Infernape [36]
+
+### **<u>Motostoke East</u>**
+● Tympole -> Palpitoad [25] -> Seismitoad [36]\
+● Turtwig {Trade} -> Grotle [18] -> Torterra [32]
+
+### **<u>Motostoke</u>**
+● Marowak (G) -> Cubone {Egg} -> Marowak [28]
+
+* Marowak (G) can be found inside the Gym.
+
+### **<u>Raid Dens 3</u>**
+● Vivillon -> Scatterbug {Egg} -> Spewpa [9]\
+● Magenzone -> Magnemite {Egg} -> Magneton [30]\
+● Chandelure -> Litwick {Egg} -> Lampent [41]\
+● Dracovish\
+● Stonjourner\
+● Pincurchin\
+● Masquerain  -> Surskit {Egg}\
+● Parasect -> Paras {Egg}
+
+### **<u>Motostoke: Fire Badge</u>**
+Once you have all of the Pokemon listed above, go ahead and challenge Kabu.
