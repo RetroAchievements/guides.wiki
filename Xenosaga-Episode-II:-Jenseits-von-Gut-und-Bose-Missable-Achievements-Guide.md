@@ -4,6 +4,8 @@ Hello, and welcome to my missable achievements guide for _Xenosaga Episode II: J
 
 This guide will be the same as usual – going through each boss challenge and missable event or item in chronological order, using the same format as for _Episode I_ or any of my guides, really. If you think the difficulty will be like _Episode I_’s, you are very wrong. This is a massive difficulty spike in comparison, as you’re forced to learn how the combat system works for both characters and mechs, and you need to get to grips with it _fast_ while not being allowed to level up too much for the level-restricted boss challenges. I’ll help as much as I can, but a lot of it is going to come down to execution on your part as well as RNG working in your favor.
 
+If you're struggling to understand the combat system, I recommend watching fastatcc's [speedrun](https://www.youtube.com/watch?v=C7iaLCr9aq0&t) from RPG Limit Break 2024. The runner and commentators do a good job of explaining the details during the very beginning portion of the game, some of which I was learning for the first time even after having written this guide. It really can be that difficult to come to grips to, so any resources like this will be valuable.
+
 **_Due to heavy reliance on story triggers, there will be major spoilers involved. If you wish to enjoy the game for the first time, please stop reading here!_**
 
 ***
