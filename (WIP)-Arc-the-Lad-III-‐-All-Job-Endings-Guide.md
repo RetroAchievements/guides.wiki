@@ -151,6 +151,15 @@ Finish Job 41 - Friends for Danny with moderate success.
 
 Lose the battle to protect the kids from the bandits.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/634829.png">
+
+```
+A Future of Discipline [10]
+Complete Job 46 - All Hunters, Find Tikva!
+```
+
+Progression, can't be failed.  This one isn't hard but can be a bit time consuming.  The game pretty much will steer you as needed towards where to investigate until your objective is met.  At the end there will be a boss battle to win.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/639037.png">
 
 ```
@@ -245,7 +254,7 @@ To successfully complete this job the following needs to happen:
 
 1. Have Cheryl read the books on all 6 locations.  Talking to Wyat here is optional, but highly recommended for some funny dialog.
 2. Next you must say you know what it is.  For the next choice, select "Hemo-ji"  If the wrong choice is selected, the game will say so with some funny dialog and let you try again.
-3. This one is vital because if the wrong selection is made and confirmed by Alec, the job will be failed.  Next pick the location which will be Mt. Amaidar Peak.  IF the right one is picked, have Alec confirm that sounds good.  If the wrong one is selected make sure Alec does not confirm so you can go back and pick the right one.
+3. This one is vital because if the wrong selection is made and confirmed by Alec, the job will be failed.  Next pick the location which will be Mt. Amaidar Peak.  If the right one is picked, have Alec confirm that sounds good.  If the wrong one is selected make sure Alec does not confirm so you can go back and pick the right one.
 4. Party will head to the area and find some Hemo-jis.  Win the battle and this one is done.
 
 It would be recommended to have a few Power Jellies on hand to heal anyone turned into a Hemo-ji.
