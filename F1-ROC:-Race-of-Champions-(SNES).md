@@ -32,7 +32,7 @@ This guide provides comprehensive details on how to unlock each achievement with
 
 ```
 
-The set consists of 37 achievements worth 202 points.
+The set consists of 38 achievements worth 212 points.
 
 ```
 
@@ -155,6 +155,7 @@ This category contains the hardest skill tests in the set.
 |:---:|---|
 | <h3 id=a_MoneyCheat>**Capital Injection**</h3><sub>*1 Point*</sub> <br><br> ![Badge](https://media.retroachievements.org/Badge/640413.png "Badge Icon") | - Start the game with a $10,000 bonus. <br> - *Tip:* This is usually done via a code on the title screen. |
 | <h3 id=a_Slots>**Monaco Jackpot**</h3><sub>*1 Point*</sub> <br><br> ![Badge](https://media.retroachievements.org/Badge/640427.png "Badge Icon") | - Discover and play the secret slot machine minigame in Monaco. |
+| <h3 id=a_Slots>**Big Luck 777**</h3><sub>*10 Points*</sub> <br><br> ![Badge](https://media.retroachievements.org/Badge/640431.png "Badge Icon") | - Win the top prize Jackpot of 4000 on the slot machine in Monaco|
 
 🔗 [Back to Table of Contents](#ToC)
 
