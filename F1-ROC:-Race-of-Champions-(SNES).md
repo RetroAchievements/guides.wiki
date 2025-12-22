@@ -194,6 +194,6 @@ An indicator displayed by the RetroAchievements overlay, used to track specific 
 
 <h4 id=RA_Trigger> • Triggered Indicator </h4>
 
-An icon that appears in the overlay to show that a challenge is active. If this indicator disappears before the achievement unlocks, it usually signals a failure (e.g., you crashed the car in the "Intocável" achievement), indicating that a restart is necessary.
+An icon that appears in the overlay to show that a challenge is active. If this indicator disappears before the achievement unlocks, it usually signals a failure (e.g., you crashed the car in the "Untouchable" achievement), indicating that a restart is necessary.
 
 <br>
