@@ -299,3 +299,25 @@ Finish Job 54 - Traveling Duo's Great Discovery with moderate success.
 ```
 
 Lose the battle and watch the funny scene.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646868.png">
+
+```
+Misdirected into the Future [5]
+Complete Job 55 - Trainee Mon's Romance Trouble.
+```
+
+This is probably the most annoying job in the whole game solely because of how awful the Monk Misdirection minigame can be since it combines stealth with an escort quest and the guy being escorted is one of the dumbest ever.  This cannot be stressed enough: SAVE BEFORE STARTING THIS JOB!!!  
+
+So first step, is to lead Kurt down the mountain without being seen.  This will require a combination of speaking with him to tell him what direction to move in and speaking with the monks patrolling to distract them.  The easiest way is to direct Kurt first to the far left, then down, and then right.  Alec standing in front of the Monk is enough to block him from view as well.
+
+Once that is done, there will be a battle with Alba and his group.  Win this to complete the job successfully.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646869.png">
+
+```
+A Lack of Misdirection [3]
+Fail to complete Job 55 - Trainee Monk's Romance Trouble.
+```
+
+If this doesn't come naturally, just don't bother to misdirect the monks until the job fails.
