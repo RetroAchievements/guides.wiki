@@ -74,7 +74,7 @@ Isotopes, terra, Genitor parts, and DNA are the four main resources you'll want 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645901.png">
 
 <big><pre>
-[A Reactor Full of Isotopes (1)](https://retroachievements.org/achievement/568097)
+[A Reactor Full of Isotopes (1)](https://retroachievements.org/achievement/568097) 
 _Collect 15 isotopes to prevent the reactor from melting down_
 </pre></big>
 </div>
@@ -119,8 +119,8 @@ _Collect 3784 isotopes_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645906.png">
 
 <big><pre>
-[A Solar System Full of Isotopes (25)](https://retroachievements.org/achievement/568102)
-_Collect 4234 isotopes_
+![Static Badge](https://img.shields.io/badge/Missable-red) [A Solar System Full of Isotopes (25)](https://retroachievements.org/achievement/568102)
+_Collect all 4234 isotopes_
 </pre></big>
 </div>
 
@@ -184,7 +184,7 @@ _Collect all 86 terra_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645915.png">
 
 <big><pre>
-[Keep Your Shirt On (1)](https://retroachievements.org/achievement/568111)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Keep Your Shirt On (1)](https://retroachievements.org/achievement/568111)
 _Collect a terra while wearing any secret costume_
 </pre></big>
 </div>
@@ -316,10 +316,16 @@ _Collect 7 Renaline scrap and unlock the Invulnerability gadget_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645955.png">
 
 <big><pre>
-[One Too Many (1)](https://retroachievements.org/achievement/568151)
+![Static Badge](https://img.shields.io/badge/Missable-red) [One Too Many (1)](https://retroachievements.org/achievement/568151)
 _Collect an 8th Boing! scrap_
 </pre></big>
 </div>
+
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Scrap location for <b>One Too Many</b></i></summary>
+> From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor you'll find a wooden crate. Inside this crate is a Boing! scrap. Collecting this scrap after you have already collected 7 Boing! scrap from normal scrap crates will cause the scrap counter to increase to 8.
+> </details>
 
 #### Completionist
 
@@ -327,7 +333,7 @@ _Collect an 8th Boing! scrap_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645962.png">
 
 <big><pre>
-[Lab Completionist (10)](https://retroachievements.org/achievement/568158)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Lab Completionist (10)](https://retroachievements.org/achievement/568158)
 _Collect all terra and isotopes in the Lab_
 </pre></big>
 </div>
@@ -336,7 +342,7 @@ _Collect all terra and isotopes in the Lab_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645963.png">
 
 <big><pre>
-[Junkyard Completionist (10)](https://retroachievements.org/achievement/568159)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Junkyard Completionist (10)](https://retroachievements.org/achievement/568159)
 _Collect all terra, isotopes, and DNA in The Junkyard on Totltec_
 </pre></big>
 </div>
@@ -345,7 +351,7 @@ _Collect all terra, isotopes, and DNA in The Junkyard on Totltec_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645964.png">
 
 <big><pre>
-[Vats Completionist (10)](https://retroachievements.org/achievement/568160)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Vats Completionist (10)](https://retroachievements.org/achievement/568160)
 _Collect all terra, isotopes, and DNA in The Vats on Totltec_
 </pre></big>
 </div>
@@ -399,7 +405,7 @@ _Collect all terra, isotopes, and DNA in the Water Works on Aqeum_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645970.png">
 
 <big><pre>
-[Sphere Completionist (10)](https://retroachievements.org/achievement/568166)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Sphere Completionist (10)](https://retroachievements.org/achievement/568166)
 _Collect all terra, isotopes, and DNA on The Sphere on Flotos_
 </pre></big>
 </div>
@@ -408,7 +414,7 @@ _Collect all terra, isotopes, and DNA on The Sphere on Flotos_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645971.png">
 
 <big><pre>
-[Cube Completionist (10)](https://retroachievements.org/achievement/568167)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Cube Completionist (10)](https://retroachievements.org/achievement/568167)
 _Collect all terra, isotopes, and DNA on The Cube on Flotos_
 </pre></big>
 </div>
@@ -417,7 +423,7 @@ _Collect all terra, isotopes, and DNA on The Cube on Flotos_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645972.png">
 
 <big><pre>
-[Furnaces Completionist (10)](https://retroachievements.org/achievement/568168)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Furnaces Completionist (10)](https://retroachievements.org/achievement/568168)
 _Collect all terra, isotopes, and DNA in The Furnaces on Flotos_
 </pre></big>
 </div>
@@ -426,7 +432,7 @@ _Collect all terra, isotopes, and DNA in The Furnaces on Flotos_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645973.png">
 
 <big><pre>
-[Jupiter City Completionist (10)](https://retroachievements.org/achievement/568169)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Jupiter City Completionist (10)](https://retroachievements.org/achievement/568169)
 _Collect all terra, isotopes, and DNA in Jupiter City on Aqeum_
 </pre></big>
 </div>
