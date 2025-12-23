@@ -27,55 +27,420 @@ There are also cheats that will change Dr. Muto's appearance. These can be used 
 
 ### Cheats
 
-| Password | Effect|
+| Password | Effect |
 |:---:|---|
-|BEAMMEUP|Unlock All Transloaders|
-|NECROSCI|Invincibility|
-|CHEATERBOY|Never Take Damage|
-|TINKERTOY|Unlock All Gadgets|
-|EUREKA|Unlock All Morphs|
-|LOGGLOGG|Upgrade All Morphs|
-|HOTTICKET|Unlock All Movies (except Ending 2)|
-|BUZZOFF|Unlock Ending 2 Movie|
+| BEAMMEUP | Unlock All Transloaders |
+| NECROSCI | Invincibility |
+| CHEATERBOY | Never Take Damage |
+| TINKERTOY | Unlock All Gadgets |
+| EUREKA | Unlock All Morphs |
+| LOGGLOGG | Upgrade All Morphs |
+| HOTTICKET | Unlock All Movies (except Ending 2) |
+| BUZZOFF | Unlock Ending 2 Movie |
 
 ### Costumes
 
-| Password | Effect|
+| Password | Appearance |
 |:---:|---|
-|RELOAD|Dr. Muto|
-|CYBERDOC|Al|
-|MINISCOT|Scot Amos|
-|MADKING|Elvis|
-|CHOPSUEY|Confucius|
-|BLUEPILL|Neo|
-|DISTURBING|Mom|
-|HOLLOWDOC|Organs|
-|HOTGREGMA|Brit|
-|PARTYDOC|Viking|
-|BIGDADDY|Pimp|
-|GROOVYBABY|Rastafarian|
-|QUEPASA|Mariachi|
-|SWITCHOFF|Robot|
-|GOTHCHICK|Goth|
-|STIG|Stig Asmussen|
+| RELOAD | Dr. Muto |
+| CYBERDOC | Al |
+| MINISCOT | Scot Amos |
+| MADKING | Elvis |
+| CHOPSUEY | Confucius |
+| BLUEPILL | Neo |
+| DISTURBING | Mom |
+| HOLLOWDOC | Organs |
+| HOTGREGMA | Brit |
+| PARTYDOC | Viking |
+| BIGDADDY | Pimp |
+| GROOVYBABY | Rastafarian |
+| QUEPASA | Mariachi |
+| SWITCHOFF | Robot |
+| GOTHCHICK | Goth |
+| STIG | Stig Asmussen |
 
 ## 🏆Achievements
 
-TODO
-<!--
-### Progression <sub><sup>(6 achievements, 25 points)</sup></sub>
+### Collectables <sub><sup>(6 achievements, 25 points)</sup></sub>
 
-Starting off, you will earn one achievement for each set of 5 levels completed. If you're having trouble beating a particular level, [here is a wonderful walkthrough video by Alexandre Barbieri](https://www.youtube.com/watch?v=tOFsuSC4XuU&list=RDtOFsuSC4XuU). It even has timestamps in the description so you can jump straight to the level you're interested in!
+Isotopes, terra, Genitor parts, and DNA are the four main resources you'll want to keep your eyes peeled for. To restore Planet Midway you'll need to collect all the terra and Genitor parts, and at least 85% of the isotopes (at least 3612 isotopes, specifically). You'll also want to grab any scrap you can find to build fancy new gadgets with.
+
+#### Isotopes
+
+> [!CAUTION]
+> Be careful when opening Splizz Crates. If any of the isotopes they release disappear before you can collect them, they are gone forever!
 
 <div style="background-color: #f0f0f0; padding: 10px;">
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595462.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645901.png">
 
 <big><pre>
-[Starting the Climb (1)](https://retroachievements.org/achievement/512060)
-_Complete Level 01_
+[A Reactor Full of Isotopes (1)](https://retroachievements.org/achievement/568097)
+_Collect 15 isotopes to prevent the reactor from melting down_
 </pre></big>
 </div>
 
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645902.png">
+
+<big><pre>
+[A Lab Full of Isotopes (5)](https://retroachievements.org/achievement/568098)
+_Collect 100 isotopes_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645903.png">
+
+<big><pre>
+[A Junkyard Full of Isotopes (5)](https://retroachievements.org/achievement/568099)
+_Collect 1000 isotopes_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645904.png">
+
+<big><pre>
+[An Ocean Full of Isotopes (10)](https://retroachievements.org/achievement/568100)
+_Collect 2184 isotopes_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645905.png">
+
+<big><pre>
+[An Atmosphere Full of Isotopes (10)](https://retroachievements.org/achievement/568101)
+_Collect 3784 isotopes_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645906.png">
+
+<big><pre>
+[A Solar System Full of Isotopes (25)](https://retroachievements.org/achievement/568102)
+_Collect 4234 isotopes_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645907.png">
+
+<big><pre>
+[Lost but Not Forgotten (5)](https://retroachievements.org/achievement/568103)
+_Collect "all" 282 isotopes in the Hydro Station on Aqeum_
+</pre></big>
+</div>
+
+#### Terra
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645908.png">
+
+<big><pre>
+[A Lab's Worth of Terra (2)](https://retroachievements.org/achievement/568104)
+_Collect 2 terra_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645909.png">
+
+<big><pre>
+[A Dump's Worth of Terra (10)](https://retroachievements.org/achievement/568105)
+_Collect 23 terra_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645910.png">
+
+<big><pre>
+[A Hole's Worth of Terra (10)](https://retroachievements.org/achievement/568106)
+_Collect 51 terra_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645911.png">
+
+<big><pre>
+[A Ship's Worth of Terra (10)](https://retroachievements.org/achievement/568107)
+_Collect 79 terra_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645912.png">
+
+<big><pre>
+[A Planet's Worth of Terra (25)](https://retroachievements.org/achievement/568108)
+_Collect all 86 terra_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645915.png">
+
+<big><pre>
+[Keep Your Shirt On (1)](https://retroachievements.org/achievement/568111)
+_Collect a terra while wearing any secret costume_
+</pre></big>
+</div>
+
+#### Genitor Parts
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645922.png">
+
+<big><pre>
+[Everything but the Kitchen Sink. Oh, Wait... (10)](https://retroachievements.org/achievement/568118)
+_Collect all 17 parts of the ACME Genitor 9000_
+</pre></big>
+</div>
+
+#### DNA
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645939.png">
+
+<big><pre>
+[Foul Roach Fauna (10)](https://retroachievements.org/achievement/568135)
+_Capture DNA from all 44 Roaches_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645940.png">
+
+<big><pre>
+[I Hate Ants (10)](https://retroachievements.org/achievement/568136)
+_Capture DNA from all 46 Fire Ants_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645941.png">
+
+<big><pre>
+[Crazy Looking Monkeys (10)](https://retroachievements.org/achievement/568137)
+_Capture DNA from all 16 Monkeys_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645942.png">
+
+<big><pre>
+[Swimming with Sharks (10)](https://retroachievements.org/achievement/568138)
+_Capture DNA from all 39 Charks_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645943.png">
+
+<big><pre>
+[Something Smells Fishy (10)](https://retroachievements.org/achievement/568139)
+_Capture DNA from all 40 Tarfish_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645944.png">
+
+<big><pre>
+[Full of Hot Air (10)](https://retroachievements.org/achievement/568140)
+_Capture DNA from all 30 Airbags_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645945.png">
+
+<big><pre>
+[A Bird in the Hand (10)](https://retroachievements.org/achievement/568141)
+_Capture DNA from all 30 Peliqui_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645946.png">
+
+<big><pre>
+[In a Spider's Web (10)](https://retroachievements.org/achievement/568142)
+_Capture DNA from all 13 Bantra_
+</pre></big>
+</div>
+
+#### Gadget Scrap
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645948.png">
+
+<big><pre>
+[Now You Don't (5)](https://retroachievements.org/achievement/568144)
+_Collect 7 Kloak Em scrap and unlock the Invisibility gadget_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645950.png">
+
+<big><pre>
+[Missile Away (5)](https://retroachievements.org/achievement/568146)
+_Collect 7 Uberpowder scrap and unlock the Pocket Rocket gadget_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645952.png">
+
+<big><pre>
+[Out Comes Candy (5)](https://retroachievements.org/achievement/568148)
+_Collect 7 Boing! scrap and unlock the Super Baller gadget_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645954.png">
+
+<big><pre>
+[Walk Out Bulletproof (5)](https://retroachievements.org/achievement/568150)
+_Collect 7 Renaline scrap and unlock the Invulnerability gadget_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645955.png">
+
+<big><pre>
+[One Too Many (1)](https://retroachievements.org/achievement/568151)
+_Collect an 8th Boing! scrap_
+</pre></big>
+</div>
+
+#### Completionist
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645962.png">
+
+<big><pre>
+[Lab Completionist (10)](https://retroachievements.org/achievement/568158)
+_Collect all terra and isotopes in the Lab_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645963.png">
+
+<big><pre>
+[Junkyard Completionist (10)](https://retroachievements.org/achievement/568159)
+_Collect all terra, isotopes, and DNA in The Junkyard on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645964.png">
+
+<big><pre>
+[Vats Completionist (10)](https://retroachievements.org/achievement/568160)
+_Collect all terra, isotopes, and DNA in The Vats on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645965.png">
+
+<big><pre>
+[Factory Completionist (10)](https://retroachievements.org/achievement/568161)
+_Collect all terra, isotopes, and DNA in The Factory on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645966.png">
+
+<big><pre>
+[Lagoon Completionist (10)](https://retroachievements.org/achievement/568162)
+_Collect all terra, isotopes, and DNA in The Lagoon on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645967.png">
+
+<big><pre>
+[Oil Rig Completionist (10)](https://retroachievements.org/achievement/568163)
+_Collect all terra, isotopes, and DNA in The Oil Rig on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645968.png">
+
+<big><pre>
+[Hydro Station Completionist (10)](https://retroachievements.org/achievement/568164)
+_Collect all terra, isotopes, and DNA in the Hydro Station on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645969.png">
+
+<big><pre>
+[Water Works Completionist (10)](https://retroachievements.org/achievement/568165)
+_Collect all terra, isotopes, and DNA in the Water Works on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645970.png">
+
+<big><pre>
+[Sphere Completionist (10)](https://retroachievements.org/achievement/568166)
+_Collect all terra, isotopes, and DNA on The Sphere on Flotos_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645971.png">
+
+<big><pre>
+[Cube Completionist (10)](https://retroachievements.org/achievement/568167)
+_Collect all terra, isotopes, and DNA on The Cube on Flotos_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645972.png">
+
+<big><pre>
+[Furnaces Completionist (10)](https://retroachievements.org/achievement/568168)
+_Collect all terra, isotopes, and DNA in The Furnaces on Flotos_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645973.png">
+
+<big><pre>
+[Jupiter City Completionist (10)](https://retroachievements.org/achievement/568169)
+_Collect all terra, isotopes, and DNA in Jupiter City on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645974.png">
+
+<big><pre>
+[Workshop Completionist (10)](https://retroachievements.org/achievement/568170)
+_Collect all terra, isotopes, and DNA in The Workshop on Mazon_
+</pre></big>
+</div>
+
+<!--
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595463.png">
 
 <big><pre>
@@ -226,7 +591,7 @@ _Break all the bricks on Level 23_
 
 ## 🥇Leaderboards
 
-Race through the towers to become the champion!
+Better hurry Dr., before the rest of the planets blow up too!
 
 > [!CAUTION]
 > Make sure to save before attempting a leaderboard challenge. Once you complete it, the game offers no way to retry short of starting a new game!
