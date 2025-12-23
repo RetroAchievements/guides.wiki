@@ -1,0 +1,664 @@
+<h1 align="center"><b>Retro Achievements Guide</b> <br><b><i>The Legend of Zelda: A Link to the Past & Four Swords Subset</i></b> <sub><sup> (GBA) </sup></sub>
+
+<p align="center">
+  <img width="xxx" height="xxx" src="https://media.retroachievements.org/Images/109631.png" alt="The Legend of Zelda: A Link to the Past & Four Swords subset - Key Art">
+</p></h1>
+
+---
+
+The Legend of Zelda: A Link to the Past & Four Swords was released on the GBA on December 2, 2003, and was a port to the wildly popular SNES game. It came with an extra game mode in four swords and a dungeon tied to the progress of that mode. You've probably completed the [main set](https://retroachievements.org/game/580) and are ready to tackle some harder challenges. Good luck! This set was created by [Mutawarrior](https://retroachievements.org/user/Mutawarrior) and [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues), and was almost completely uncompleted for 7 years until [MitSuS](https://retroachievements.org/user/MitSuS) shared a lot of information about the low% path. [Kaaz](https://retroachievements.org/user/Kaaz) also did a lot of work in finding and sharing information on the glitch achievements. Thanks to these two, this guide is possible.
+
+<h3 id=ToC> 📑 Table of Contents</h3>
+
+- 💎 **[Achievement Guide](#AchievementGuide)**
+    - 📜 [Introduction](#Introduction)
+    - 🏆 *[Any % (ft. Zelda)](#Any)*
+    - 🏆 *[Low %](#Low)*
+    - 🏆 *[Post Game](#Post)*
+- 📜 **[Credits](#Credits)**
+
+<h1 id=AchievementGuide>
+    💎 Achievement Guide
+</h1>
+
+<img align="left" width="96" height="96" src="https://i.retroachievements.org/Images/109631.png" alt="The Legend of Zelda: A Link to the Past & Four Swords - RetroAchievements Mastery Icon">
+
+```
+Set consists of 30 achievements worth 406 points
+
+Set released on 22 Aug, 2018
+```
+
+## General Info
+### Introduction
+
+This set can be completed in 1 playthrough, as you can continue on your low% file to collect most achievements after the fact. There will be a handful of achievements that you will need to do in a separate save file or during your playthrough that you will need to reset without saving after. Luckily Mutawarrior allowed saving in [Legendary Hero](https://retroachievements.org/achievement/64992), otherwise a second playthrough would be necessary.<br><br>
+You will be making extensive use of Exploration Glitch (EG) in this playthrough, I'll do my best to provide maps and directions so that you make it through safely, as it can be tough to find your way through the maze of rooms. I will be using [this map](https://alttp-wiki.net/images/0/02/Eg-map.png) as a base from [alttp-wiki](alttp-wiki.net). Let's jump right into the any% guide.
+
+<h3 id="Any" />
+
+---
+
+## Any % (ft. Zelda)
+
+This section will cover the following achievements:
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the table of contents</summary>
+<ol>
+<li><a href="#alttp1"><sub><img src="https://media.retroachievements.org/Badge/156772.png" height="24" width="24" ></sub> Triforce Majeure</a></li>
+<li><a href="#alttp2"><sub><img src="https://media.retroachievements.org/Badge/156544.png" height="24" width="24" ></sub> A Whole New World</a></li>
+<li><a href="#alttp3"><sub><img src="https://media.retroachievements.org/Badge/156993.png" height="24" width="24" ></sub> Break on Through (To the Other Side)</a></li>
+  </ol>
+
+</details>
+
+
+For this section, you will be completing an Any% run + saving Zelda--there will be 2 methods of accomplishing this. This will get you 3 achievements at once!
+
+---
+
+<h3 id=alttp1 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156772.png">
+
+<big><pre>
+[Triforce Majeure (5)](https://retroachievements.org/achievement/140846)
+_Obtain the Triforce without fighting Ganon._
+</pre></big>
+
+<h3 id=alttp2 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156544.png">
+
+<big><pre>
+[A Whole New World (5)](https://retroachievements.org/achievement/140853)
+_Take Princess Zelda to see the Triforce._
+</pre></big>
+
+<h3 id=alttp3 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156993.png">
+
+<big><pre>
+[Break on Through (To the Other Side) (5)](https://retroachievements.org/achievement/140847)
+_Enter the Dark World as Link without the Moon Pearl._
+</pre></big>
+
+Start the game as normal, and progress until you save Zelda. Now, you need to make your way to the room directly left of the main entrance to Hyrule Castle. 
+
+#### Up-Down Method
+
+Go into your core settings and make sure core options > Input and Auxiliary Devices > Allow Opposing Directional Input is set to "On". You can check that it is working by pressing up and down on your d-pad at the same time to see Link moonwalk up. *(As far as I know only the mGBA core allows this, but others may as well).*
+
+<details><summary>Setting options</summary>
+<img width="982" height="554" alt="Pasted image 20251223091946" src="https://github.com/user-attachments/assets/6fd584fb-87cd-4a53-89e8-dce3f984824f" />
+<img width="979" height="554" alt="Pasted image 20251223092005" src="https://github.com/user-attachments/assets/daa3835c-017a-4f26-8661-734032591299" />
+<img width="983" height="550" alt="Pasted image 20251223092023" src="https://github.com/user-attachments/assets/22ce839c-61e9-4737-a47d-e39f9e3dc79f" />
+</details>
+
+Go to the upper doorway and press up and down on your d-pad at the same time. Link will walk through the door backwards and the screen will loop and you will appear to be in the center of the room you were just in. Now press up and down on the d-pad again and the screen will loop once more. You will appear to be in a wall. (Continued below the stair clip method).
+
+
+#### Stair Clip Method
+
+If you cannot do the up-down method for some reason, this is your best bet. Go up to the second floor of the same room as the previous method, walk up to just left of the stairs, and pull out your sword. Get as close to the rail as you can and align the right side of the tip of your sword with the darker brown pixels next to the black pixels on the right side of the railing as pictured below. 
+
+<img width="380" height="407" alt="Pasted image 20251222122959" src="https://github.com/user-attachments/assets/1fedbe0f-07cf-41af-a526-27ce9b16f7fc" />
+
+Release B, and press up and right at the same time for 1 frame. You can pause buffer this movement, B-buffer by swinging your sword to halt your momentum, or using turbo-A on your lantern with empty magic and your turbo set to 2 frame intervals. Pull out your sword again and realign to the same pixels as before without moving vertically at all. Repeat the process a total of 7 times--you should be at the same spot as the picture below. 
+
+<img width="420" height="364" alt="Pasted image 20251222123224" src="https://github.com/user-attachments/assets/571a1d15-7a56-4b59-838d-a4b0755b0b77" />
+
+Walk to the left where the next picture is and up into the wall. Now it should appear that you're walking on the wall! 
+
+<img width="457" height="331" alt="Pasted image 20251222123306" src="https://github.com/user-attachments/assets/391d0d31-09a6-4084-b40a-2370c6095338" />
+
+<img width="569" height="492" alt="Pasted image 20251222123324" src="https://github.com/user-attachments/assets/fee6392a-1d12-48c2-86e1-0fdaa3497bf6" />
+
+You're still on the same layer that you started on, but you've clipped out of bounds, now walk over to the vertical wall to your left, and push into it to jump completely out of bounds. 
+
+Whichever method you used, this is your first encounter with EG in the GBA port! 
+
+>[!WARNING]
+>EG is a dangerous glitch and can softlock you easily forcing you to save and quit (S&Q), mirror back to the entrance, or in extreme cases--soft reset the game if it freezes. Be sure to follow the paths I provide.
+
+<details> <summary> long map of your route </summary>
+<img width="288" height="1832" alt="Pasted image 20251222124635" src="https://github.com/user-attachments/assets/8e0ccc09-ef82-456e-830f-1ef8a3733a39" />
+</details>
+
+- If you used the up-down method, walk up 1 screen transition to be in the room you were just in and walk to the left side of the screen to get to the same spot as the stair clip method.
+ - Go up for 2 screen transitions, you should now be in the upper portion of Hyrule Castle and see enemies in the room below. 
+ 
+ >[!CAUTION] 
+ >You can accidentally jump into the room here. 
+ 
+ - Walk to the right side of the screen and stop before the screen transition. On your way over, you should see Link's hat bobbing in the wall, stop just after it disappears. 
+ - Now continue going straight up until you get to the Triforce! 
+  
+ Watch the credits play out and you should get 3 achievements. Since the game assumes you were in the dark world when you get the Triforce, you will get [Break on Through (To the Other Side) (5)](https://retroachievements.org/achievement/140847) as well. 
+
+
+Now onto low %!
+
+<h3 id=Low />
+
+---
+
+## Low %
+
+This section will cover the following achievements:
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the table of contents</summary>
+<ol>
+<li><a href="#alttp4"><sub><img src="https://media.retroachievements.org/Badge/156557.png" height="24" width="24" ></sub> I Fought the Law</a></li>
+<li><a href="#alttp5"><sub><img src="https://media.retroachievements.org/Badge/156547.png" height="24" width="24" ></sub> Eastern Hymn</a></li>
+<li><a href="#alttp6"><sub><img src="https://media.retroachievements.org/Badge/156548.png" height="24" width="24" ></sub> Desert Raven</a></li>
+<li><a href="#alttp7"><sub><img src="https://media.retroachievements.org/Badge/156992.png" height="24" width="24" ></sub> Hyrule's Angel</a></li>
+<li><a href="#alttp21"><sub><img src="https://media.retroachievements.org/Badge/156545.png" height="24" width="24" ></sub> Fireworks</a></li>
+<li><a href="#alttp8"><sub><img src="https://media.retroachievements.org/Badge/156549.png" height="24" width="24" ></sub> Eiffel Tower High</a></li>
+<li><a href="#alttp9"><sub><img src="https://media.retroachievements.org/Badge/156546.png" height="24" width="24" ></sub> A Shout in the Dark</a></li>
+<li><a href="#alttp10"><sub><img src="https://media.retroachievements.org/Badge/156551.png" height="24" width="24" ></sub> In the Green Swamp</a></li>
+<li><a href="#alttp11"><sub><img src="https://media.retroachievements.org/Badge/156553.png" height="24" width="24" ></sub> Dragon's Skull</a></li>
+<li><a href="#alttp12"><sub><img src="https://media.retroachievements.org/Badge/156552.png" height="24" width="24" ></sub> Rusty Cage</a></li>
+<li><a href="#alttp13"><sub><img src="https://media.retroachievements.org/Badge/156550.png" height="24" width="24" ></sub> Fire and Ice</a></li>
+<li><a href="#alttp14"><sub><img src="https://media.retroachievements.org/Badge/156554.png" height="24" width="24" ></sub> Back in the Swamp</a></li>
+<li><a href="#alttp15"><sub><img src="https://media.retroachievements.org/Badge/156555.png" height="24" width="24" ></sub> Khnoro Aamar Fossil</a></li>
+<li><a href="#alttp16"><sub><img src="https://media.retroachievements.org/Badge/156556.png" height="24" width="24" ></sub> Blood of Ganon</a></li>
+<li><a href="#alttp17"><sub><img src="https://media.retroachievements.org/Badge/155672.png" height="24" width="24" ></sub> Four Sword Sanctuary</a></li>
+<li><a href="#alttp18"><sub><img src="https://media.retroachievements.org/Badge/156559.png" height="24" width="24" ></sub> Hidden Dungeon</a></li>
+<li><a href="#alttp19"><sub><img src="https://media.retroachievements.org/Badge/128505.png" height="24" width="24" ></sub> Slash-Free Hero</a></li>
+<li><a href="#alttp20"><sub><img src="https://media.retroachievements.org/Badge/128506.png" height="24" width="24" ></sub> Legendary Hero</a></li>
+
+  </ol>
+</details>
+
+>[!IMPORTANT]
+>Un-map your B and turbo B buttons before starting this run. You never need to use B since you will not collect a sword, and this is a great time to get the 2 B-less achievements. Save your remap file to the game, and check to make sure they are unmapped if you ever close and reopen the emulator or game.
+
+>[!IMPORTANT]
+>Save constantly so that you can reload if you ever die so that you will not need to redo Legendary Hero!
+
+This is the main portion of this set, the low% run makes use of EG and other glitches to avoid the following items:
+
+```
+1. Mushroom/Magic Powder
+2. Bottles with anything other than 1 Magic Potion
+3. Silver Arrows
+4. Boomerang
+5. Bombos Medallion
+6. Ether Medallion
+7. Quake Medallion
+8. Book of Mudora
+9. Cane of Byrna
+10. Magic Cape
+11. Titan's Mitt
+12. Swords
+13. Shields
+14. Tunic Upgrades
+15. Magic Upgrades
+16. Bomb & Arrow Upgrades
+17. Unnecessary Heart Containers
+```
+
+In order to use any item collected during the run, you will need to complete their respective dungeon before you earn the right to use them in other dungeons. This means there isn't a set dungeon order--for example you do not need to wait until the last minute to complete Skull Woods just because you do not need the fire rod in Thieves' Hideout. With that in mind, ice rod is considered the item from Turtle Rock, so do not pick it up early.
+
+---
+
+### Light World
+
+<h3 id=alttp4 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156557.png">
+
+<big><pre>
+[I Fought the Law (5)](https://retroachievements.org/achievement/140851)
+_Get past the guards at the beginning of the game before getting your sword._
+</pre></big>
+
+MitSuS posted a [video](https://www.youtube.com/watch?v=17n2j95VD5s) of this whole sequence up to saving Zelda. I will give a few alternate strats and explain what is going on through that video in this guide.
+
+Our journey begins with getting past the guards just south of Link's house with nothing but our lantern. There are 2 ways to do this:
+
+1. Tape down/toggle your turbo A and d-pad down, turn on fast forward and wait several hours until enough of Zelda's telepathy messages have come through for Link to make it all the way past the guards.
+2. Use your lantern the frame after the guard's message ends several times to make it through quickly.
+3. Use a wall clip to get onto the cliff next to the guards.
+
+#### Option 2
+
+If your are going for option 2 (recommended), discovered by [MitSuS](https://retroachievements.org/user/MitSuS), you can easily do it with turbo by using the VBA-M core and setting your turbo to once per frame, or you can attempt to do it by hand.
+
+Start by lining up on this y-axis pixel where you see 2 of the upper left dark grass pixels next to Link's arm while he is idle:
+
+<img width="210" height="186" alt="Pasted image 20251222152244" src="https://github.com/user-attachments/assets/bf37fb88-3cce-4593-88e8-0c94883b80e9" />
+
+To do it by hand, use your d-pad down to progress the text and try to press A 2 frames after pressing down to close the text box--the frame the text box actually closes. This make you use your lantern and move a few pixels down. Now just do this 23 times :) I got this to work a couple times real time just to verify that it does actually work, then I tried with frame advance and confirmed it is frame perfect. 
+
+Otherwise, set your emulator's turbo speed to 1 frame like this (as far as I can tell this is only possible on VBA-M core):
+<details><summary>Setting options</summary>
+<img width="720" height="533" alt="Pasted image 20251222151829" src="https://github.com/user-attachments/assets/911ef3bc-c3b8-4760-b2fb-f213a59a0d56" />
+<img width="720" height="526" alt="Pasted image 20251222151904" src="https://github.com/user-attachments/assets/4bdfd562-85a0-488c-9a57-923a0739a6d7" />
+<img width="718" height="524" alt="Pasted image 20251222151949" src="https://github.com/user-attachments/assets/08f35ac1-b2d4-44cf-9f61-0b25ffe0d4de" />
+</details>
+
+Then turn on fast forward, hold d-pad down and your turbo a button to blast through in seconds. You can nudge Link left or right if you are not moving.
+
+#### Option 3
+
+Finally, for option 3, go to this corner:
+
+<img width="221" height="177" alt="Pasted image 20251223052539" src="https://github.com/user-attachments/assets/8dd66f2c-21bc-4b76-ab04-6d6ea121f7b8" />
+
+Now press up and left on your d-pad for 1 frame, then press down (for however many frames). You can pause buffer to make sure you are only pressing for 1 frame. You will need to do this 6 times to get here:
+
+<img width="214" height="158" alt="Pasted image 20251223052812" src="https://github.com/user-attachments/assets/a9dc5b88-a4cf-4fdc-b612-0132f4fdd6d0" />
+
+Hold down and left for 5 frames to get here, as long as you press down and left together Link will keep popping back to the spot he was above, so pause, press down and left, then keep pausing until you get the frame:
+
+<img width="193" height="151" alt="Pasted image 20251223053322" src="https://github.com/user-attachments/assets/91dbed9e-d4b1-4e88-9214-4d6cc4c5f27f" />
+
+Press up and left one more frame, then down and left just until you are pushed over here (don't hold too long or Link will jump back down).
+
+<img width="183" height="158" alt="Pasted image 20251223053516" src="https://github.com/user-attachments/assets/8c96eafa-611e-4483-ae8f-5d8a654b5d9b" />
+
+Now just press up and left for up to 2 more frames to get Link here:
+
+<img width="171" height="143" alt="Pasted image 20251223055416" src="https://github.com/user-attachments/assets/5c41ae47-219e-49d8-b250-bab23dd9f75d" />
+
+Finally press down to jump onto the cliff.
+
+If you are set on doing this by hand, I suggest option 3, it should take less than a minute with good pause buffering, and is only 8 frame perfect inputs as opposed to 23. It also keeps all your magic, and you get to use the much more stable mGBA core. However, if you mess up anywhere you need to redo it again from the beginning. Really I suggest just using the lantern method with turbo.
+
+
+---
+
+After you go down a screen from the guards, go back up a screen where you came from (jump off the cliff first if you got down with option 3). The guards will talk to you, once they finish press up again, and the screen will scroll up. Come back down a screen once more and the screen will scroll twice. Now go to the right a screen and jump off the ledge. Your world coordinates are not lining up with what is being shown on screen, to fix this, simply enter the fortune teller's house immediately to the north of you and exit.
+
+
+Now, make your way to the Eastern Palace. You'll notice that there are no enemies, the overworld is still raining, and Zelda occasionally calls to you asking to save her.
+
+>[!CAUTION]
+>S&Q will send you back to Link's house at this point in the game, if you want Legendary Hero, make sure not to die yet or you will need to repass the guards!
+
+---
+
+### Eastern Palace
+
+<h3 id=alttp5 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156547.png">
+
+<big><pre>
+[Eastern Hymn (10)](https://retroachievements.org/achievement/140855)
+_Beat the Eastern Palace with the bare minimum of equipment._
+</pre></big>
+
+>[!NOTE]
+>Maps and compasses are fine to collect, they will not nullify the low% achievements.
+
+Your lantern will be your weapon until you get bow, it can kill skeletons in 2 hits and the squiggly dudes in 1 hit. With good positioning you can hit multiple enemies at once, and the hitbox lasts just barely longer than it feels like it should, so some enemies may walk into the fire and take damage! Luckily there are not many forced combat encounters before bow. 
+
+Make your way to the cannon room and collect your 112 rupees. Then up and left to the skeleton room. If you did the [snes subset](https://retroachievements.org/game/24137) you'll remember that if you walk around the edge of the room, then slightly down from the north door, only 2 skeletons will spawn. This makes the fight easier with pots.
+
+Head through the dungeon as normal until the boss key room, using lantern to defend yourself as needed. You can use pots to kill the Eyegore and skeletons, or just damage boost to pick up the pot and press the button. If you damage boost, collect the two hearts from the pots below the button.
+
+>[!CAUTION]
+>Damage boosting is dangerous, if you die you will need to reset back to Link's house to still be eligible for Legendary Hero!
+
+Collect your bow and the 10 arrows from the pots on the left side of the room, and continue as normal until the boss.
+
+#### Swordsless Armos Knights
+
+This one is a pretty easy fight. You will need a minimum of 18 arrows to complete the fight. Realistically 20-25 to give yourself room for error. Luckily, you can fill up to 30 in the room before.
+
+Simply shoot each knight 3 times to kill it. The final knight regenerates its hp when it turns red, so any shots on it are lost at this phase. Try to get on the same vertical axis as it and shoot 3 times to kill it.
+
+---
+
+Go ahead an collect pegasus boots, then use them to break the wall in the back of the room to collect bombs and more rupees. Now S&Q back to Link's house.
+
+---
+
+### Desert Palace
+
+<h3 id=alttp6 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156548.png">
+
+<big><pre>
+[Desert Raven (10)](https://retroachievements.org/achievement/140856)
+_Beat the Desert Palace with the bare minimum of equipment._
+</pre></big>
+
+Pass the guards to the south of Link's house again. Unfortunately, our new arsenal does not make this any easier.
+
+Head to the desert and into the Desert Palace. You'll notice that in the stormy world, the things normally blocking the way are absent and you will be able to walk right in without book of mudora.
+
+Grab power glove and fill up your arrows with the 2 guaranteed arrow spawns in pots at the top and bottom of the far left hallway (the one you go through just before leaving for the second half of the dungeon). 
+
+Try to stick to your lantern for defense in the second half since you need a lot of arrows for the boss. Although there is a single 5 arrow spawn right before the boss door.
+
+Make your way to the boss room with your new power glove.
+
+#### Swordsless Lanmolas
+
+This is basically [Worm Kebabs](https://retroachievements.org/achievement/314002) from the base snes set.
+
+Each worm takes 4 hits to kill, so you need a minimum of 12 arrows. However, you're going to want to enter with all 30 arrows, because it's easy to miss. Stand at the bottom of the arena and try to time your arrows to hit the worms just as they leave the sand.
+
+Otherwise hitting them as they are moving straight vertically is your best bet to get a hit in. 
+
+---
+
+### Saving Zelda
+
+After collecting your pendant head up to Kakariko Village to pick up the bottle from the back of the bar, which you will use for glitches going forward. You also have the opportunity to pick up bug catching net although it is not strictly required.
+
+Now you have a choice to make:
+
+1. (Recommended) If you are using mGBA, set core options > Input and Auxiliary Devices > Allow Opposing Directional Input to "On", just like you may have done with Any%. Now if you press up and down together, Link should moonwalk up.
+2. Otherwise, buy a blue potion from the witch's hut.
+
+Either way, I recommend switching off of the VBA-M core (I personally found that the be very unstable). You may S&Q at any point now, since you can pass the guards by going up a screen and picking up the rock on the right exit.
+
+Head over to Eastern Palace and make your way to the northern exit in the cannon room. If you are doing the Up-Down method, simply press up and down on your d-pad at the same time and Link will walk through the door backwards. Your screen will scroll down and Link will appear in the middle of the wall. Now walk up and the screen will scroll a bit more and Link will be on the bottom of the screen. Now walk down just a little and walk into this wall to jump out of bounds:
+
+<img width="665" height="388" alt="Pasted image 20251223085140" src="https://github.com/user-attachments/assets/fe5a6920-8077-4d4c-9853-fbcb2c021130" />
+
+If you are doing the bottle adventure method like MitSuS's video, walk into the exit just until Link is not visible. Make sure you are missing some health or some magic and equip your blue potion. Press up and A at the same time. Link should drink the potion, but your health and magic should remain the same. Now press up to go through the door and the screen will scroll. Link will appear to be standing on the rail of the bridge in the cannon room. Walk down and into the same wall as above to jump out of bounds.
+
+- Now walk down a bit until you are under the path that lead to the rupees you collected earlier and go 1 screen transition left.
+- If you did the bottle method, walk down 1 screen transition to go to the boss key room.
+- If you did the up-down method you are already in the boss key room.
+- In both cases, now go back up 1 screen transition to ensure you are on the bottom of the screen with 2 statues, stairs, and offset blocks.
+- Go left until you see the offset skulls from Misery Mire (10 screen transitions).
+- Go up 2 screen transitions until you are in the dungeons of Hyrule Castle (make sure not to accidentally jump into bounds)!
+- Walk 1 screen transition to the left then back 1 right to make sure you are on the left edge of the screen.
+- Walk 2 screen transitions up to get the main room of the castle.
+- Walk left 1 screen and jump into bounds.
+- Leave the castle and re-enter to load it properly.
+
+<details><summary>large map of this section</summary><img width="2443" height="1543" alt="Pasted image 20251223090922" src="https://github.com/user-attachments/assets/f4817c5e-04c8-44b8-8700-1a459b84ff39" /></details>
+
+Now use your bow and lantern as a weapon to save Zelda as normal. While going through the sewers make sure to use bomb/pegasus boots to break the breakable wall for 300 rupees. Now Zelda will finally stop asking you to save her--great!
+
+>[!WARNING]
+>Do not collect the boomerang or sanctuary heart container in this section!
+
+Go and pick up Zora Flippers, then go continue to Death Mountain.
+
+Earn your magic mirror, and progress enough in Tower of Hera to collect Moon Pearl. Note that bumper beetles can be harmed with your lantern. You will be unable to kill Moldorm yet without hammer, so leave and decide if you want to fight Agahnim next using bug catching net, or do Dark Palace for hammer. Since we want to skip as many items as possible, let's go to Dark Palace first. But you will get [Hyrule's Angel](#alttp11) if you go do Agahnim now with bug catching net. Be warned though, this locks Hyrule Castle, making getting back to Tower of Hera a pain, and locks you out of the only way I know how to get [Fireworks](#alttp9).
+
+---
+
+<h3 id=alttp7 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155591.png">
+
+<big><pre>
+[Rocky Mountain Way (5)](https://retroachievements.org/achievement/140843)
+_Perform the Death Mountain Descent glitch._
+</pre></big>
+
+In order to complete Dark Palace, we need to enter the dark world legitimately and open the palace with KiKi. So start by exiting Tower of Hera and entering the dark world portal just below you.
+
+Drop down the mountain and go right once, then use your mirror between these two statues all the way against the wall.
+
+<img width="316" height="339" alt="Pasted image 20251223095544" src="https://github.com/user-attachments/assets/b9d1e16b-aa6a-4ec1-8df3-11df53f42c1e" />
+
+Now walk 1 pixel to the right and wait until Link goes back to the dark world. If done correctly, Link should stand in place without being sent back to the light world. Use the mirror again and walk right onto the bridge, then after the blinking stops walk slowly back into your mirror portal. If done correctly, Link will be standing in the wall, and you can jump off the edge into the black area below.
+
+Now make your way down and exit here on the screen:
+<img width="903" height="438" alt="Pasted image 20251223095944" src="https://github.com/user-attachments/assets/0a6db045-cabe-4829-9b3e-2eb22d28b5b0" />
+
+Hop down and you'll be in the dark world!
+
+Swim across the river and make your way to the Dark Palace.
+
+>[!TIP]
+>If you forgot to buy Zora Flipper previously, just use your magic mirror to cross the bridge as normal, collect the flippers, then return to your portal.
+
+---
+
+### Dark Palace
+
+<h3 id=alttp8 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156546.png">
+
+<big><pre>
+[A Shout in the Dark (10)](https://retroachievements.org/achievement/140857)
+_Beat the Dark Palace with the bare minimum of equipment._
+</pre></big>
+
+Complete Dark Palace as normal, defending yourself with arrows and lamp fire until you get Magic Hammer. You'll notice this weird graphical glitch when you swing the hammer to the left, right, or down. 
+
+<img width="211" height="207" alt="Pasted image 20251223101444" src="https://github.com/user-attachments/assets/103e5c21-f701-4f5b-a308-c7f369e62330" />
+
+This is the hammer's damage hitbox, it's utterly broken. It's massive, has a huge range away from Link, and lingers as long as it's on screen. Even if the graphical glitch does not occur, this is still the hitbox. Its only downside is that you cannot hit to the right side of Link. Swinging your hammer up gives the normal tiny hitbox. Luckily in terms of breaking overworld obstacles, the hammer works normally.
+
+Due to this hitbox, you will need to fight turtles on the way to the boss from the bottom right. It takes some getting used to, but once you're used to it this is a massive boon.
+
+Continue to the boss room as normal.
+
+#### Swordsless Helmasaur King
+
+You can now see the true power of the hammer. Get close enough to the mask, then turn right or left and pound. The mask will be obliterated in 3-4 hits, now do the same thing to the head to finish the boss of in 4 more hits. Otherwise it takes 6 arrows to kill.
+
+---
+
+### Light World Cleanup
+
+<h3 id=alttp9 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156545.png">
+
+<big><pre>
+[Fireworks (5)](https://retroachievements.org/achievement/140854)
+_Obtain the Ether Medallion without using the Book of Mudora._
+</pre></big>
+
+S&Q in the light world and head back to Hyrule Castle in the same room we keep jumping out of bounds from. Leave the castle from the same room and re-enter, now save.
+
+Now we will get out of bounds, you can use the stair clip method from Any%, but not the up-down method since that one does not allow you to attack anything.
+
+Or, now that you have mirror, you can learn the final method of getting out of bounds, by using your mirror.
+
+Go to the ledge to the left of the stairs and start walking into them, just as Link jumps use your mirror. You will know you were successful if you see Link start to jump as the mirror sends you back to the door, or if you hear Link say "HUP" as the mirror is used. Now use pegasus boots to ram into the wall and you'll be out of bounds!
+
+The timing on the mirror usage can take some getting used to, but once you got it, this is the easiest way to get into EG without getting a screen offset.
+
+Now we need to walk to the Tower of Hera.
+
+- Go 2 screens down
+- Go 1 screen to the right
+- Go 1 screen down then back up to get onto the bottom of the screen
+- Go 6 screen to the right and get to around the middle of that room.
+- Go 1 screen up and jump into bounds
+
+<details><summary>Large map of the path</summary>
+<img width="1926" height="776" alt="Pasted image 20251223111052" src="https://github.com/user-attachments/assets/22db7477-cf61-4b70-a35d-e8b2693dfc8f" /></details>
+
+If the camera is not centered on Link, walk back and forth until it is and attack an enemy to make sure you are not offset.
+
+Without leaving the tower, go up and kill Moldorm.
+
+#### Swordsless Moldorm
+
+Very easy, 3 hits with your busted hammer and it's dead.
+
+You will get the Ether Medallion instead of a heart container, as well as the Fireworks achievement! Nice! Now reset your game without saving.
+
+>[!WARNING]
+>Reset your game without saving, the Ether Medallion is a restricted item
+
+---
+
+<h3 id=alttp10 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156549.png">
+
+<big><pre>
+[Eiffel Tower High (10)](https://retroachievements.org/achievement/140861)
+_Beat the Tower of Hera with the bare minimum of equipment._
+</pre></big>
+
+Reload your save and do the same thing as above, except this time leave the tower once first before ascending. 
+
+After collecting your pendant, S&Q and return to the same room in Hyrule Tower.
+
+---
+
+<h3 id=alttp11 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156992.png">
+
+<big><pre>
+[Hyrule's Angel (10)](https://retroachievements.org/achievement/140862)
+_Beat Agahnim in Hyrule Castle with the bare minimum of equipment._
+</pre></big>
+
+Use the mirror method or ladder clip to get out of bounds again, and walk 2 screens up, then jump in bounds. Enter Agahnim's room, open the curtain with the lantern and begin the fight.
+
+#### Swordsless Agahnim
+
+Whether you are using hammer or bug catching net, the skewed hitbox is the same. Stand slightly to the bottom right of him so the hitbox is right next to him and continue mashing A to keep the hitbox up so that his magic is immediately returned to him. If you are positioned properly, the blue attack will miss you as well.
+
+The only time you cannot counter attack is if he is in the bottom right corner. Good luck!
+
+---
+
+### Swamp Palace
+
+<h3 id=alttp12 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156551.png">
+
+<big><pre>
+[In the Green Swamp (10)](https://retroachievements.org/achievement/140858)
+_Beat the Swamp Palace with the bare minimum of equipment._
+</pre></big>
+
+Make your way down to the Swamp Palace and complete it as normal. Save often, leave and replenish your health at the fairy to the north in the light world if you need to, we still do not want to die and I find this palace to be the easiest to die in due to all the moving things in the water.
+
+Since your hammer cannot defend you from below, be ready to pull out your lantern if anything is going to hit you.
+
+#### Swordsless Arrghus
+
+You're going to feel the weakness of the hammer hitbox here, phase 1 can be rough. The best thing to do is to be to the right or below the boss when you hookshot the Arrgi to you. Then turn left or right and smack them with a hammer to kill them. If you need to hookshot them above or to the left, you will need to run to the other side of them as they return to Arrghus to hit them. Nothing else will affect them.
+
+In phase 2, attack from the lower right side to hit it with your hammer as soon as it falls. Once you hit it, run up left to try and get it back towards the center, then run back down right to get your placement correct once you see the shadow. It will take 4 hits to kill.
+
+---
+
+### Thieves' Hideout
+
+<h3 id=alttp13 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156552.png">
+
+<big><pre>
+[Rusty Cage (10)](https://retroachievements.org/achievement/140859)
+_Beat the Thieve's Hideout with the bare minimum of equipment._
+</pre></big>
+
+>[!WARNING]
+>Do not pick up the Titan's Mitt in this dungeon, it is a restricted item!
+
+Get big key, bomb the floor, and take Blind to the boss room as normal. Be sure to NOT pick up Titan's Mitt on the way. Save every time you make progress in this dungeon, it can be treacherous! The most difficult room in my opinion is the belt room on the way to upstairs, just do your best to kill the blobs as they separate and go slowly. Be sure to use mirror after grabbing big key and disguised Blind to make your journey safer.
+
+#### Swordsless Blind
+
+Definitely come into this boss with full health for the best chance. Blind takes 3 hammer hits on the first two heads and 2 hammer hits on the last one in order to kill. It takes some getting used to with this hitbox to get him. Stand to the right of the boss, and swing your hammer as he is coming down in his wave cycle. The range of the hitbox and recoil should push you out of the way so that you will not take contact damage.
+
+The extra health earned from this fight is more useful for Mothula than the extra health from Mothula is here.
+
+---
+
+### Skull Woods
+
+<h3 id=alttp14 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156553.png">
+
+<big><pre>
+[Dragon's Skull (10)](https://retroachievements.org/achievement/140839)
+_Beat the Skull Woods with the bare minimum of equipment._
+</pre></big>
+
+Complete the dungeon as normal. Note that when you drop down to collect the fire rod, the pot to direct left of you has a heart, you can continuously use mirror and recollect the heart until you are at full health!
+
+In the second half of the dungeon, use your lantern to open the vines. It's difficult to get the Mothula without getting hit, but do your best, you do not have a lot of health for the fight. Absolutely be sure to save before jumping into the pit with the boss so you can reload if you die.
+
+#### Swordsless Mothula
+
+Mothula is always difficult because of the moving floor and spike traps. Luckily it's insanely easy to hit Mothula with your hammer's hitbox. It will take 4 hammer hits to kill, just do your best to get the hits in before you take too much damage. If Mothula stops to attack, try to make your way to the right to avoid it. Good luck!
+
+---
+
+### Ice Palace
+
+<h3 id=alttp15 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156550.png">
+
+<big><pre>
+[Fire and Ice (10)](https://retroachievements.org/achievement/140860)
+_Beat the Ice Palace with the bare minimum of equipment._
+</pre></big>
+
+
+---
+
+### Misery Mire
+
+<h3 id=alttp16 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156554.png">
+
+<big><pre>
+[Back in the Swamp (25)](https://retroachievements.org/achievement/140863)
+_Beat the Misery Mire with the bare minimum of equipment._
+</pre></big>
+
+
+---
+
+### Turtle Rock
+
+<h3 id=alttp17 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155675.png">
+
+<big><pre>
+[Bereden vag for Herran (5)](https://retroachievements.org/achievement/140850)
+_Perform the Walk on water glitch._
+</pre></big>
+
+---
+
+<h3 id=alttp18 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156555.png">
+
+<big><pre>
+[Khnoro Aamar Fossil (10)](https://retroachievements.org/achievement/140864)
+_Beat Turtle Rock with the bare minimum of equipment._
+</pre></big>
+
+---
+
+### Ganon's Tower
+
+<h3 id=alttp19 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156556.png">
+
+<big><pre>
+[Blood of Ganon (25)](https://retroachievements.org/achievement/140865)
+_Beat Ganon's Tower with the bare minimum of equipment._
+</pre></big>
+
+---
+
+### Palace of the Four Swords
+
+<h3 id=alttp20 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155672.png">
+
+<big><pre>
+[Four Sword Sanctuary (5)](https://retroachievements.org/achievement/140842)
+_Glitch into the Palace of the Four Swords._
+</pre></big>
+
+---
+
+<h3 id=alttp21 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156559.png">
+
+<big><pre>
+[Hidden Dungeon (25)](https://retroachievements.org/achievement/140866)
+_Beat the Palace of the Four Swords with the bare minimum of equipment._
+</pre></big>
+
+---
