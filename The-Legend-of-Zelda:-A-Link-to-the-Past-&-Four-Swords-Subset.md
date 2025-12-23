@@ -119,8 +119,8 @@ Whichever method you used, this is your first encounter with EG in the GBA port!
 >[!WARNING]
 >EG is a dangerous glitch and can softlock you easily forcing you to save and quit (S&Q), mirror back to the entrance, or in extreme cases--soft reset the game if it freezes. Be sure to follow the paths I provide.
 
-<details> <summary> long map of your route </summary>
-<img width="288" height="1832" alt="Pasted image 20251222124635" src="https://github.com/user-attachments/assets/8e0ccc09-ef82-456e-830f-1ef8a3733a39" />
+<details> <summary> long map of your route </summary><a target="_blank" href="https://github.com/user-attachments/assets/8e0ccc09-ef82-456e-830f-1ef8a3733a39">
+<img width="288" height="1832" alt="Pasted image 20251222124635" src="https://github.com/user-attachments/assets/8e0ccc09-ef82-456e-830f-1ef8a3733a39" /></a>
 </details>
 
 - If you used the up-down method, walk up 1 screen transition to be in the room you were just in and walk to the left side of the screen to get to the same spot as the stair clip method.
@@ -150,21 +150,23 @@ This section will cover the following achievements:
 <li><a href="#alttp4"><sub><img src="https://media.retroachievements.org/Badge/156557.png" height="24" width="24" ></sub> I Fought the Law</a></li>
 <li><a href="#alttp5"><sub><img src="https://media.retroachievements.org/Badge/156547.png" height="24" width="24" ></sub> Eastern Hymn</a></li>
 <li><a href="#alttp6"><sub><img src="https://media.retroachievements.org/Badge/156548.png" height="24" width="24" ></sub> Desert Raven</a></li>
-<li><a href="#alttp7"><sub><img src="https://media.retroachievements.org/Badge/156992.png" height="24" width="24" ></sub> Hyrule's Angel</a></li>
-<li><a href="#alttp21"><sub><img src="https://media.retroachievements.org/Badge/156545.png" height="24" width="24" ></sub> Fireworks</a></li>
-<li><a href="#alttp8"><sub><img src="https://media.retroachievements.org/Badge/156549.png" height="24" width="24" ></sub> Eiffel Tower High</a></li>
-<li><a href="#alttp9"><sub><img src="https://media.retroachievements.org/Badge/156546.png" height="24" width="24" ></sub> A Shout in the Dark</a></li>
-<li><a href="#alttp10"><sub><img src="https://media.retroachievements.org/Badge/156551.png" height="24" width="24" ></sub> In the Green Swamp</a></li>
-<li><a href="#alttp11"><sub><img src="https://media.retroachievements.org/Badge/156553.png" height="24" width="24" ></sub> Dragon's Skull</a></li>
-<li><a href="#alttp12"><sub><img src="https://media.retroachievements.org/Badge/156552.png" height="24" width="24" ></sub> Rusty Cage</a></li>
-<li><a href="#alttp13"><sub><img src="https://media.retroachievements.org/Badge/156550.png" height="24" width="24" ></sub> Fire and Ice</a></li>
-<li><a href="#alttp14"><sub><img src="https://media.retroachievements.org/Badge/156554.png" height="24" width="24" ></sub> Back in the Swamp</a></li>
-<li><a href="#alttp15"><sub><img src="https://media.retroachievements.org/Badge/156555.png" height="24" width="24" ></sub> Khnoro Aamar Fossil</a></li>
-<li><a href="#alttp16"><sub><img src="https://media.retroachievements.org/Badge/156556.png" height="24" width="24" ></sub> Blood of Ganon</a></li>
-<li><a href="#alttp17"><sub><img src="https://media.retroachievements.org/Badge/155672.png" height="24" width="24" ></sub> Four Sword Sanctuary</a></li>
-<li><a href="#alttp18"><sub><img src="https://media.retroachievements.org/Badge/156559.png" height="24" width="24" ></sub> Hidden Dungeon</a></li>
-<li><a href="#alttp19"><sub><img src="https://media.retroachievements.org/Badge/128505.png" height="24" width="24" ></sub> Slash-Free Hero</a></li>
-<li><a href="#alttp20"><sub><img src="https://media.retroachievements.org/Badge/128506.png" height="24" width="24" ></sub> Legendary Hero</a></li>
+<li><a href="#alttp7"><sub><img src="https://media.retroachievements.org/Badge/155591.png" height="24" width="24" ></sub> Rocky Mountain Way</a></li>
+<li><a href="#alttp8"><sub><img src="https://media.retroachievements.org/Badge/156546.png" height="24" width="24" ></sub> A Shout in the Dark</a></li>
+<li><a href="#alttp9"><sub><img src="https://media.retroachievements.org/Badge/156545.png" height="24" width="24" ></sub> Fireworks</a></li>
+<li><a href="#alttp10"><sub><img src="https://media.retroachievements.org/Badge/156549.png" height="24" width="24" ></sub> Eiffel Tower High</a></li>
+<li><a href="#alttp11"><sub><img src="https://media.retroachievements.org/Badge/156992.png" height="24" width="24" ></sub> Hyrule's Angel</a></li>
+<li><a href="#alttp12"><sub><img src="https://media.retroachievements.org/Badge/156551.png" height="24" width="24" ></sub> In the Green Swamp</a></li>
+<li><a href="#alttp13"><sub><img src="https://media.retroachievements.org/Badge/156552.png" height="24" width="24" ></sub> Rusty Cage</a></li>
+<li><a href="#alttp14"><sub><img src="https://media.retroachievements.org/Badge/156553.png" height="24" width="24" ></sub> Dragon's Skull</a></li>
+<li><a href="#alttp15"><sub><img src="https://media.retroachievements.org/Badge/156550.png" height="24" width="24" ></sub> Fire and Ice</a></li>
+<li><a href="#alttp16"><sub><img src="https://media.retroachievements.org/Badge/156554.png" height="24" width="24" ></sub> Back in the Swamp</a></li>
+<li><a href="#alttp17"><sub><img src="https://media.retroachievements.org/Badge/155675.png" height="24" width="24" ></sub> Bereden vag for Herran</a></li>
+<li><a href="#alttp18"><sub><img src="https://media.retroachievements.org/Badge/156555.png" height="24" width="24" ></sub> Khnoro Aamar Fossil</a></li>
+<li><a href="#alttp19"><sub><img src="https://media.retroachievements.org/Badge/156556.png" height="24" width="24" ></sub> Blood of Ganon</a></li>
+<li><a href="#alttp20"><sub><img src="https://media.retroachievements.org/Badge/155672.png" height="24" width="24" ></sub> Four Sword Sanctuary</a></li>
+<li><a href="#alttp21"><sub><img src="https://media.retroachievements.org/Badge/156559.png" height="24" width="24" ></sub> Hidden Dungeon</a></li>
+<li><a href="#alttp22"><sub><img src="https://media.retroachievements.org/Badge/128505.png" height="24" width="24" ></sub> Slash-Free Hero</a></li>
+<li><a href="#alttp23"><sub><img src="https://media.retroachievements.org/Badge/128506.png" height="24" width="24" ></sub> Legendary Hero</a></li>
 
   </ol>
 </details>
@@ -371,7 +373,7 @@ If you are doing the bottle adventure method like MitSuS's video, walk into the 
 - Walk left 1 screen and jump into bounds.
 - Leave the castle and re-enter to load it properly.
 
-<details><summary>large map of this section</summary><img width="2443" height="1543" alt="Pasted image 20251223090922" src="https://github.com/user-attachments/assets/f4817c5e-04c8-44b8-8700-1a459b84ff39" /></details>
+<details><summary>large map of this section</summary><a target="_blank" href="https://github.com/user-attachments/assets/f4817c5e-04c8-44b8-8700-1a459b84ff39"><img width="2443" height="1543" alt="Pasted image 20251223090922" src="https://github.com/user-attachments/assets/f4817c5e-04c8-44b8-8700-1a459b84ff39" /></a></details>
 
 Now use your bow and lantern as a weapon to save Zelda as normal. While going through the sewers make sure to use bomb/pegasus boots to break the breakable wall for 300 rupees. Now Zelda will finally stop asking you to save her--great!
 
@@ -467,7 +469,7 @@ Now we need to walk to the Tower of Hera.
 - Go 1 screen up and jump into bounds
 
 <details><summary>Large map of the path</summary>
-<img width="1926" height="776" alt="Pasted image 20251223111052" src="https://github.com/user-attachments/assets/22db7477-cf61-4b70-a35d-e8b2693dfc8f" /></details>
+<a target="_blank" href="https://github.com/user-attachments/assets/22db7477-cf61-4b70-a35d-e8b2693dfc8f"><img width="1926" height="776" alt="Pasted image 20251223111052" src="https://github.com/user-attachments/assets/22db7477-cf61-4b70-a35d-e8b2693dfc8f" /></a></details>
 
 If the camera is not centered on Link, walk back and forth until it is and attack an enemy to make sure you are not offset.
 
@@ -591,6 +593,49 @@ Mothula is always difficult because of the moving floor and spike traps. Luckily
 _Beat the Ice Palace with the bare minimum of equipment._
 </pre></big>
 
+>[!WARNING]
+>Do not collect Blue Tunic, it is a restricted item!
+
+Since we skipped Titan's Mitts we need to use EG to get to Ice Palace. Head over to Thieves' Hideout, be sure you start at full health, this is a tough trek. You should have 1 key left over in this dungeon, this would not be a bad time to grab it. At the entrance use the mirror method to get out of bounds.
+
+- Go right 1 screen
+- Go to the edge of the screen without going one more screen over (or you will need to mirror back to the beginning)
+- Go up 15 screen
+- Go right 2 screens
+
+<details><summary>Large map of the path</summary><a href="fdsf">![[Pasted image 20251223143926.png]]</a></details>
+
+You will now be in bounds in the scrolling room.
+
+>[!WARNING]
+>Do not collect the big key until you've exited and re-entered the dungeon!
+
+Whether you elected to grab the key earlier or not, walk over to the right side of the room to grab the key from the biri. Use the spare key to open the right side door in the plus shaped room with the giant floor trap and 4 doors.
+
+You are still technically within Thieves' Hideout, meaning a few things:
+1. You have the big key unlocked,
+2. Any key you get here will persist within Thieves' Hideout and not Ice Palace 
+3. You can still open locked doors, including the boss door.
+4. Magic mirror and S&Q will bring you back to Thieves' Hideout.
+5. The boss will not spawn the crystal, meaning you cannot complete the dungeon.
+
+In order to make the game consider you within Ice Palace, you will need to make your way back to the entrance, leave and reenter. (Just like we did with Tower of Hera earlier). Also, due to point 2 above, any key you collect on your way up should be used. Once it is collected, it's gone and cannot be collected again. Do not pick up the boss key before you exit and re-enter!
+
+This is another tough dungeon, the penguins do a lot of damage as the game expects you to be picking up a defense upgrade here. Save often, even on the way up. Permanent progress is permanent and will make the journey easier on subsequent attempts. 
+
+The hardest room on the way up in my opinion is the penguin room right after the big key room. I found it helpful to move up and over the wall rather than straight through the room. Obliterate the pengiuns with your hookshot that for some reason kills them in 1 hit. 
+
+Once you escape the dungeon consider restoring your health at the Fountain of Happiness in the Light World. Don't get any upgrades though!
+
+Once you leave and re-enter, complete the rest of the dungeon as normal.
+
+#### Swordsless Kholdstare
+
+Be sure to enter the room with full magic and full health if you can help it! In the gba version the falling ice gives magic if you are all out, so use your fire rod to completion every time.
+
+As far as I can tell [Fire Rod Double](http://alttp.mymm1.com/wiki/Fire_Rod_double) that was showcased in the snes subset for [Break the Ice](https://retroachievements.org/achievement/313472) still works in the gba version. Saving some magic for p2 is nice.
+
+The range of the hammer hitbox of P2 is extremely helpful as long as you can stay to the bottom right of the eyes. It can get pretty hectic though and most of the time you will be on the defensive looking for openings. Attack wherever you can, it takes 8 hammer hits, or 4 fire rod hits to kill each eye. Consider pause buffering to know how to dodge the falling ice and assess your next move.
 
 ---
 
@@ -604,6 +649,64 @@ _Beat the Ice Palace with the bare minimum of equipment._
 _Beat the Misery Mire with the bare minimum of equipment._
 </pre></big>
 
+Here's the big one. Get to full health and go back to Thieves' Hideout. This one is nuts. MitSuS has uploaded a video of this section of the game [here](https://www.youtube.com/watch?v=CjZpECEb8nQ). Be sure to watch it and follow along because this one is easy mess up.
+
+Since we do not get Ether, we need to enter the Misery Mire with EG, but since the entrance is not open, we need another way to make the game think we are properly in Misery Mire. This is where this wacky route comes in.
+
+>[!CAUTION]
+>Be sure not to bonk or jump out of rooms, and to follow the route exactly or else you will probably need to restart!
+
+- Start by arming EG with the mirror in Thieves' Hideout, but do not bonk into any walls.
+- Walk all the way to Dark Palace without getting hit and without bonking. (Make full use of the hookshot stun; jumping off ledges is fine).
+- At the entrance room of Dark Palace, bonk to get out of bounds.
+- Go 6 screens to the right.
+- Go 1 screen up.
+- Slowly move up and to the right until you see Link's head right about here:
+ <img width="621" height="412" alt="Pasted image 20251223154417" src="https://github.com/user-attachments/assets/171e47b8-ae2d-4324-b40e-702046113f07" />
+ - Press up to jump off the edge into the pit.
+ - Go down 1 screen
+ - Go right 1 screen
+ - Get to about the center of the room and slowly move down and around until you walk down the stairs/ladder connecting the lower and upper portions of the room.
+
+<details><summary>map of part 1</summary><a href="https://github.com/user-attachments/assets/c338f2cc-eb7f-4700-b1ec-871e390364c3"><img width="2061" height="767" alt="Pasted image 20251223162516" src="https://github.com/user-attachments/assets/c338f2cc-eb7f-4700-b1ec-871e390364c3" /></a></details>
+
+ - Go back up and towards the stage and into the sewers.
+ - There are no enemies, so make your way to the room where there are bombable walls without bonking.
+ - Bonk again around here to get out of bounds again
+ <img width="1024" height="598" alt="Pasted image 20251223154813" src="https://github.com/user-attachments/assets/5103265c-9319-4fc7-ad98-c576a05ad0fc" />
+ - Go left 4 screens until you can see Link under a weird semi-translucent layer.
+ - Go right one screen and go slightly left to get to the very edge of the screen (this is important!).
+ - Go down 3 screens until you are in the same screen you were in when you jumped into the hole.
+ - Go down one screen then back up and jump into the hole just like you did before.
+ - Go down one screen
+ - Go right 2 screens until you see a stair/ladder right at the top of the room.
+ - Make your way over to it, then climb down. Use the hookshot to see where you are so you don't accidentally jump down instead.
+ 
+<details><summary>map of part 2</summary><a href="https://github.com/user-attachments/assets/becd4319-dcf9-459a-87ec-2e4b0ea1c4ac">
+<img width="768" height="1284" alt="Pasted image 20251223162741" src="https://github.com/user-attachments/assets/becd4319-dcf9-459a-87ec-2e4b0ea1c4ac" />
+</a></details>
+
+ - Go into the room to the left, then return and go up the ladder and bonk to go out of bounds for the final time.
+ - Go left 2 screens
+ - Pass the hallway but do not go to a screen transition and go down 5 screens until you pass the Misery Mire boss/are in Misery Mire. (you may need to nudge Link left or right in the boss room)
+ - Go to the right side of the screen
+ - Go down until the screen stops scrolling (not to the transition)
+ - Go right 1 screen
+ - Go down 2 screens
+ - Go right 1 screen and you should be in the main room.
+ - Make your way over to the main entrance and jump into the lower portion or climb the ladder down.
+
+
+<details><summary>map of part 3</summary><a href="https://github.com/user-attachments/assets/351539b9-1fd9-424b-996c-0df7c97efd60">
+<img width="770" height="2049" alt="Pasted image 20251223163205" src="https://github.com/user-attachments/assets/351539b9-1fd9-424b-996c-0df7c97efd60" />
+</a></details>
+
+ - Go through the south entrance, then back up the stairs to the main entrance.
+ 
+>[!WARNING]
+>Do not leave the dungeon, just get to the entrance room then go back down!!!
+
+Now complete the dungeon as normal. Keep in mind that if you S&Q or die you will go back to the Dark Palace and need to do this again. So be careful!
 
 ---
 
@@ -626,6 +729,8 @@ _Perform the Walk on water glitch._
 [Khnoro Aamar Fossil (10)](https://retroachievements.org/achievement/140864)
 _Beat Turtle Rock with the bare minimum of equipment._
 </pre></big>
+
+MitSuS posted a video of how to get here on [this link](https://www.youtube.com/watch?v=p1s5BTLuHHg)
 
 ---
 
