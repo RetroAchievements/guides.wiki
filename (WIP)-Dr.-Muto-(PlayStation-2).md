@@ -233,10 +233,14 @@ Race through the towers to become the champion!
 
 | Title | Description | Start Condition | Submit Condition | Cancel Condition |
 |:---:|---|---|---|---|
-| [Lab Reactor Meltdown](https://retroachievements.org/leaderboardinfo.php?i=149747) | With the most time remaining, prevent the reactor in The Lab from melting down | Begin playing on Level 01 | Beat Level 10 | Enter a level outside of Tower 1 |
-| [Tower 2 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128376) | Beat Tower 2 (Levels 11-20) in the quickest time | Begin playing on Level 11 | Beat Level 20 | Enter a level outside of Tower 2 |
-| [Tower 3 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128377) | Beat Tower 3 (Levels 21-25) in the quickest time | Begin playing on Level 21 | Beat Level 25 | Enter a level outside of Tower 3 |
-| [First Try! Marathon]() | Beat consecutive levels without dying or restarting | Beat 2 levels without dying or restarting | Die or restart a level | Return to Title Screen |
+| [Lab Reactor Meltdown](https://retroachievements.org/leaderboardinfo.php?i=149747) | With the most time remaining, prevent the reactor in The Lab from melting down | Start a new game | Collect 15 isotopes | Fail to collect 15 isotopes within 2 minutes |
+| [Vinny Bino Speedrun](https://retroachievements.org/leaderboardinfo.php?i=149748) | Defeat Vinny in the fastest time | Enter Vinny's Dump on Totltec | Defeat Vinny | Enable cheats or quit the game |
+| [Carla MacPhearson Speedrun](https://retroachievements.org/leaderboardinfo.php?i=149749) | Defeat Carla in the fastest time | Enter Carla's Hole on Aqeum | Defeat Carla | Enable cheats or quit the game |
+| [Steele Speedrun](https://retroachievements.org/leaderboardinfo.php?i=149750) | Defeat Steele in the fastest time | Destroy all the turrets on Steele's ship | Defeat Steele | Enable cheats or quit the game |
+| [Dr. Burnital Speedrun](https://retroachievements.org/leaderboardinfo.php?i=149751) | Defeat Burnital in the fastest time | Enter Burnital's Lair on Mazon | Defeat Burnital | Enable cheats or quit the game |
+| [Totltec Ring Course](https://retroachievements.org/leaderboardinfo.php?i=149752) | Complete the ring course in The Junkyard in the fastest time | Use the terminal to activate the ring course | Complete the ring course | Fail or abandon the ring course |
+| [Flotos Ring Course](https://retroachievements.org/leaderboardinfo.php?i=149753) | Complete the ring course in The Sphere in the fastest time | Use the terminal to activate the ring course | Complete the ring course | Fail or abandon the ring course |
+| [Mazon Ring Course](https://retroachievements.org/leaderboardinfo.php?i=149754) | Complete the ring course in The Workshop in the fastest time | Use the terminal to activate the ring course | Complete the ring course | Fail or abandon the ring course |
 
 ## 👨‍👩‍👧‍👦Credits
 
