@@ -21,7 +21,7 @@
 
 ## 🏆Achievements
 
-### Collectables <sub><sup>(40 achievements, 25 points)</sup></sub>
+### Collectables <sub><sup>(40 achievements, 360 points)</sup></sub>
 
 Isotopes, terra, Genitor parts, and DNA are the four main resources you'll want to keep your eyes peeled for. To restore Planet Midway you'll need to collect all the terra and Genitor parts, and at least 85% of the isotopes (at least 3612 isotopes, specifically). You'll also want to grab any scrap you can find to build fancy new gadgets with.
 
@@ -405,6 +405,11 @@ _Collect all terra, isotopes, and DNA in Jupiter City on Aqeum_
 _Collect all terra, isotopes, and DNA in The Workshop on Mazon_
 </pre></big>
 </div>
+
+### Bosses <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Discoveries <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Cool Moves <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Easter Eggs <sub><sup>(40 achievements, 360 points)</sup></sub>
 
 ## 🥇Leaderboards
 
