@@ -708,6 +708,16 @@ Since we do not get Ether, we need to enter the Misery Mire with EG, but since t
 
 Now complete the dungeon as normal. Keep in mind that if you S&Q or die you will go back to the Dark Palace and need to do this again. So be careful!
 
+Throughout the dungeon it's really easy to take damage, and not that easy to get health back. You only need a couple of small keys to finish, so skip the key in the spikes, and make sure you know the most efficient path to completion to minimize your danger.
+
+In the torch room to unlock the hole to the big key you can use fire rod while the block is moving to shoot through the blocks to light the torches. This will help you finish before any Wizzrobes spawn.
+
+#### Swordsless Vitreous
+
+Thanks to your hammer's hitbox this is probably the easiest boss in the game (thank goodness). Just hug the right wall a bit under the slime and mash A. All the small eyes will float into the hitbox and die without ever getting close to you, and the lightning should never hit you.
+
+Once the 9 attacking eyes are dead, the big eye will attack. Do not use your hammer, just get under it vertically and shoot it 8 times with your bow. It will be stuck to the back of the wall unable to approach, making this fight a breeze.
+
 ---
 
 ### Turtle Rock
@@ -719,6 +729,16 @@ Now complete the dungeon as normal. Keep in mind that if you S&Q or die you will
 [Bereden vag for Herran (5)](https://retroachievements.org/achievement/140850)
 _Perform the Walk on water glitch._
 </pre></big>
+
+We need Ice Rod for Turtle Rock, so go ahead and grab it now. 
+
+The Ice Rod cave is actually the easiest place to do the walk on water glitch, so let's knock that one out here!
+
+As you're leaving the cave, stand about right here and use pegasus boots to leave. You should slide on the wall out the door. The sliding on the wall is the important part.
+
+<img width="234" height="297" alt="Pasted image 20251224090442" src="https://github.com/user-attachments/assets/bc21465b-e0f1-4add-9576-de586c2b085d" />
+
+Now just use pegasus boots to jump off any straight horizontal cliff into the water and you'll be walking on water!
 
 ---
 
@@ -732,6 +752,51 @@ _Beat Turtle Rock with the bare minimum of equipment._
 
 MitSuS posted a video of how to get here on [this link](https://www.youtube.com/watch?v=p1s5BTLuHHg)
 
+Since we do not get quake, we need to go in a roundabout way to get to one of the lower entrances to Turtle Rock, normally only accessible by leaving and re-entering the dungeon itself.
+
+With Ice Rod in hand, go and acquire a green or blue potion however you want and make your way up to Death Mountain. Go to the Dark World with the portal just below Tower of Hera and descend. Use a bit of magic so that you can drink you potion, heal at the fairy on the far west side of the mountain if you need to, equip your potion and save so that you can retry if you mess up.
+
+Now make your way to the right side of the screen. Your vertical alignment is not important, but you need to be on the last pixel before the screen transition.
+
+<img width="210" height="307" alt="Pasted image 20251224091026" src="https://github.com/user-attachments/assets/5f9f9385-94e6-4dab-8f92-a777a856bcca" />
+
+Now press right on your d-pad and A at the same time, just like you may have way back when you went to save Zelda. If done correctly, the item pause screen will come up, the potion will be consumed, you will still be missing magic, and the screen will not have transitioned.
+
+Now follow the path left, hugging the upper wall, past the glitched screen until you see the bottom of a ladder, go up below it and you will ascend.
+
+<img width="531" height="331" alt="Pasted image 20251224091411" src="https://github.com/user-attachments/assets/6eaadb98-638b-45e4-9309-029246f0e75e" />
+
+Go right this time, until you pass the glitched screen again and use your magic mirror at around this spot (not precise).
+
+>[!IMPORTANT]
+>This is the second time you will see this pattern, do not use your magic mirror on the first time you see the pattern (before the glitched screen).
+
+>[!CAUTION]
+>Wait until the portal activates again, if you enter now the portal back to the Dark World will be gone when you re-emerge from the cave!
+
+<img width="303" height="249" alt="Pasted image 20251224100150" src="https://github.com/user-attachments/assets/ac2a557d-df25-4223-aaf6-a6136d549213" />
+
+You will now be at one of the lower entrances to Turtle Rock leading to the Mirror Shield!
+
+>[!WARNING]
+>Do not collect the Mirror Shield, it is a restricted item!
+
+Enter, and collect the Big Key, and return to the first floor to just grab the key in the Chain Chomp room, then mirror back to the entrance.
+
+Go through the rest of the dungeon as normal. Since we got the key in the Chain Chomp room, you do not need to collect the key in the long eye-laser room that leads to outside. If you skipped the Chain Chomp key, or accidentally used it somewhere else, use the bumper beetle to damage boost and use i-frames to get the the chest.
+
+Leave the dungeon and heal with fairies in the light world, the return into the dungeon and save. Head on down to the boss, use your cane to make the platform before collecting the magic pot, full magic is important here--hitting the ice rod is the hardest part of the fight.
+
+#### Swordsless Trinexx
+
+This one can be rough, especially if you miss too many of your magic shots you'll need to restart. 
+
+Start with the ice head, it's easier to hit and affects the battle more if you let it attack you. Hit the head with a blast from your fire rod while you are in range to hammer it so that you can immediately attack. It will take 2 fire rods and 4 hammer hits to kill.
+
+The fire head is significantly harder to hit, the ice rod attack moves slower, and the fire head is not in a great spot to hit with the skewed hammer hitbox. I recommend pause buffering to find a good position to hit it with your ice rod, then wailing with the hammer while you have the chance. It will take 2 ice rods and 5 hammer hits to kill. Realistically, between it being poorly placed and the main head being a threat, you will need to hit it with 3-4 ice rods to leave it vulnerable long enough to get all the hammer shots in.
+
+The last phase is luckily extremely easy so long as the floor is not icy. Just run in circles and hit it with you hammer while it is above you to the left. It takes 5 hits to kill. 
+
 ---
 
 ### Ganon's Tower
@@ -743,6 +808,33 @@ MitSuS posted a video of how to get here on [this link](https://www.youtube.com/
 [Blood of Ganon (25)](https://retroachievements.org/achievement/140865)
 _Beat Ganon's Tower with the bare minimum of equipment._
 </pre></big>
+
+You can get to Ganon's Tower however you would like, but if you are doing the same thing as the Turtle Rock path, set up the same way, then use Magic Mirror here instead--just north of where you did last time.
+
+<img width="343" height="357" alt="Pasted image 20251224145615" src="https://github.com/user-attachments/assets/c3ac47c5-2aae-40dc-b2bd-c4e1038ee5df" />
+
+This will put you on the upper cliff. Wait until you get sent back to the Dark World, then enter the cave to your right and re-emerge to fix your map. Now go left to get to the tower. Take your time dodging the Lynol's attacks, they can do a lot of damage if you are not careful.
+
+Once you enter the tower, save.
+
+>[!WARNING]
+>Do not collect the Red Mail, it is a restricted item!
+
+Complete the tower as normal, at this point you should be well enough versed in swordsless hammer combat that the tower should not be too difficult. Here are a few tips:
+- Collect 2 extra keys in the basement so that you can skip the keys in the upper tower. 
+- Heal before going to the upper area with the fairies in the bombable room after the Big Key.
+- Collect the 10 arrow chest in the room down the right stairs from the main room. 
+- Offscreen beamos cannot shoot you.
+- Be sure to make use of your hookshot to stun enemies that are hard to hit or that you do not need to fight. 
+- Collect as much health as you can on the way up to ensure you do not die.
+
+#### Swordsless Agahnim 2
+
+This is a bit more challenging than before since there are 2 other copies you need to consider. However, the premise remains the same. I recommend making use of pause to see where the clones will all be, and decide how you want to take your shot. It's pretty hard to aim with the hammer, so I still think it is best to attack right next to the real one whenever you can. He takes 6 hits to kill.
+
+---
+
+Congratulations! If this was the snes version, you would be done! But luckily for us, the fun does not stop yet. We have one more dungeon to tackle :)
 
 ---
 
