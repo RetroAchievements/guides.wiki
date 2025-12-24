@@ -301,7 +301,7 @@ _Collect an 8th Boing! scrap_
 
 <big><pre>
 ![Static Badge](https://img.shields.io/badge/Missable-red) [Lab Completionist (10)](https://retroachievements.org/achievement/568158)
-_Collect all terra and isotopes in the Lab_
+_Collect all terra and isotopes in The Lab_
 </pre></big>
 </div>
 
@@ -413,7 +413,83 @@ _Collect all terra, isotopes, and DNA in The Workshop on Mazon_
 </pre></big>
 </div>
 
-### Bosses <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Bosses & Endings <sub><sup>(8 achievements, 140 points)</sup></sub>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645916.png">
+
+<big><pre>
+[A Ripley Wannabe (10)](https://retroachievements.org/achievement/568112)
+_Defeat Vinny "The Tool" Bino in Vinny's Dump on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645920.png">
+
+<big><pre>
+![Static Badge](https://img.shields.io/badge/Missable-red) [Pick on Somebody Your Own Size (25)](https://retroachievements.org/achievement/568116)
+_Defeat Vinny without using the Doczilla morph_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645917.png">
+
+<big><pre>
+[Meet Mrs. Tentacles (10)](https://retroachievements.org/achievement/568113)
+_Defeat Carla "Squid Kisser" MacPhearson in Carla's Hole on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645921.png">
+
+<big><pre>
+![Static Badge](https://img.shields.io/badge/Missable-red) [You Spin Me Right Round (25)](https://retroachievements.org/achievement/568117)
+_Defeat Carla using only spin attacks_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645918.png">
+
+<big><pre>
+[Uh, Just Steele (10)](https://retroachievements.org/achievement/568114)
+_Defeat Steele in Steele's Garage on Flotos_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645919.png">
+
+<big><pre>
+[Evil Incarnate (10)](https://retroachievements.org/achievement/568115)
+_Defeat Dr. Burnital in Burnital's Lair on Mazon_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645923.png">
+
+<big><pre>
+[Is That It? (25)](https://retroachievements.org/achievement/568119)
+_Activate the ACME Genitor 9000_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645924.png">
+
+<big><pre>
+[The Name Is... (25)](https://retroachievements.org/achievement/568120)
+_Activate the ACME Genitor 9000 after collecting at least 3612 isotopes_
+</pre></big>
+</div>
+
+> [!NOTE]
+> _Activating the Genitor with fewer than 85% of the isotopes in the game will return you back to The Lab after the ending cutscene and allow you to keep gathering more. Don't worry about missing anything though. If you activate the Genitor after collecting enough isotopes you will earn both ending achievements, and you can always watch the cutscenes from the Movies menu on the title screen._
+
 ### Discoveries <sub><sup>(40 achievements, 360 points)</sup></sub>
 ### Cool Moves <sub><sup>(40 achievements, 360 points)</sup></sub>
 ### Easter Eggs <sub><sup>(40 achievements, 360 points)</sup></sub>
