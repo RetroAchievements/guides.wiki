@@ -183,7 +183,7 @@ _Capture DNA from all 44 Roaches_
 
 <big><pre>
 [I Hate Ants (10)](https://retroachievements.org/achievement/568136)
-_Capture DNA from all 46 Fire Ants_
+_Capture DNA from all 46 Fireants_
 </pre></big>
 </div>
 
@@ -490,7 +490,206 @@ _Activate the ACME Genitor 9000 after collecting at least 3612 isotopes_
 > [!NOTE]
 > _Activating the Genitor with fewer than 85% of the isotopes in the game will return you back to The Lab after the ending cutscene and allow you to keep gathering more. Don't worry about missing anything though. If you activate the Genitor after collecting enough isotopes you will earn both ending achievements, and you can always watch the cutscenes from the Movies menu on the title screen._
 
-### Discoveries <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Gadgets & Morphs <sub><sup>(18 achievements, 48 points)</sup></sub>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645925.png">
+
+<big><pre>
+[The Amazing Gerbillus Doctorus (1)](https://retroachievements.org/achievement/568121)
+_Receive the Gerbillus Doctorus morph formula from Al_
+&nbsp;
+Collect 15 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645926.png">
+
+<big><pre>
+[The Wonderous Ratticus Doctorus (3)](https://retroachievements.org/achievement/568122)
+_Upgrade your Gerbillus Doctorus morph into the Rat morph_
+&nbsp;
+Collect 900 isotopes and 30 Chark DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645927.png">
+
+<big><pre>
+[A Simian Discovery (2)](https://retroachievements.org/achievement/568123)
+_Discover the Doczilla morph formula_
+&nbsp;
+Collect 250 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645928.png">
+
+<big><pre>
+[Doczilla, King of the Morphs (5)](https://retroachievements.org/achievement/568124)
+_Unlock the Doczilla morph_
+&nbsp;
+Collect 10 Monkey DNA and 20 Roach DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645929.png">
+
+<big><pre>
+[The Terror of MechaDoczilla (3)](https://retroachievements.org/achievement/568125)
+_Upgrade your Doczilla morph into the Mech Gorilla morph_
+&nbsp;
+Collect 1200 isotopes and 30 Tarfish DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645930.png">
+
+<big><pre>
+[An Arachnid Discovery (2)](https://retroachievements.org/achievement/568126)
+_Discover the ArachniDoc morph formula_
+&nbsp;
+Collect 450 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645931.png">
+
+<big><pre>
+[The Rare ArachniDoc Spider (5)](https://retroachievements.org/achievement/568127)
+_Unlock the ArachniDoc morph_
+&nbsp;
+Collect 30 Fireant DNA and 30 Roach DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645932.png">
+
+<big><pre>
+[The Common Docroach (3)](https://retroachievements.org/achievement/568128)
+_Upgrade your ArachniDoc morph into the Roach morph_
+&nbsp;
+Collect 1800 isotopes and 30 Peliqui DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645933.png">
+
+<big><pre>
+[A Piscine Discovery (2)](https://retroachievements.org/achievement/568129)
+_Discover the Spiny Docfish morph formula_
+&nbsp;
+Collect 700 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645934.png">
+
+<big><pre>
+[The Fantabulous Spiny Docfish (5)](https://retroachievements.org/achievement/568130)
+_Unlock the Spiny Docfish morph_
+&nbsp;
+Collect 35 Roach DNA, 35 Fireant DNA, 15 Monkey DNA, and 3 Chark DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645935.png">
+
+<big><pre>
+[The Magnificent Electric Docfish (3)](https://retroachievements.org/achievement/568131)
+_Upgrade your Spiny Docfish morph into the Electric Eel morph_
+&nbsp;
+Collect 2400 isotopes and 30 Airbag DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645936.png">
+
+<big><pre>
+[A Sciurine Discovery (2)](https://retroachievements.org/achievement/568132)
+_Discover the TeraDoctyl morph formula_
+&nbsp;
+Collect 1400 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645937.png">
+
+<big><pre>
+[The Flying TeraDoctyl (5)](https://retroachievements.org/achievement/568133)
+_Unlock the TeraDoctyl morph_
+&nbsp;
+Collect 20 Tarfish DNA, 10 Airbag DNA, 5 Peliqui DNA, and 20 Chark DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645938.png">
+
+<big><pre>
+[Fruit for the FlitterDoc (3)](https://retroachievements.org/achievement/568134)
+_Upgrade your TeraDoctyl morph into the Bat morph_
+&nbsp;
+Collect 3200 isotopes and 13 Bantra DNA
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645947.png">
+
+<big><pre>
+[Now You See Me (1)](https://retroachievements.org/achievement/568143)
+_Discover the blueprint for the Invisibility gadget_
+&nbsp;
+Collect 65 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645949.png">
+
+<big><pre>
+[Target Acquired (1)](https://retroachievements.org/achievement/568145)
+_Discover the blueprint for the Pocket Rocket gadget_
+&nbsp;
+Collect 150 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645951.png">
+
+<big><pre>
+[Turn the Crank (1)](https://retroachievements.org/achievement/568147)
+_Discover the blueprint for the Super Baller gadget_
+&nbsp;
+Collect 375 isotopes
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645953.png">
+
+<big><pre>
+[Walk In Naked (1)](https://retroachievements.org/achievement/568149)
+_Discover the blueprint for the Invulnerability gadget_
+&nbsp;
+Collect 600 isotopes
+</pre></big>
+</div>
+
 ### Cool Moves <sub><sup>(40 achievements, 360 points)</sup></sub>
 ### Easter Eggs <sub><sup>(40 achievements, 360 points)</sup></sub>
 
