@@ -170,9 +170,6 @@ This section will pick up where that video left off and explain some intermediat
 * You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
 * You're definitely going to want to pick up every item and fight every trainer as you go. Nothing is more devastating than getting to the end and realizing you missed a single item or trainer somewhere. The Bulbapedia and zerokid guides linked in the next section have lists of items obtainable per area. The StrategyWiki guide and zerokid guide also have labeled maps (although not all of the StrategyWiki maps are labeled). Fabio Attard's checklist linked in the next section can also be very helpful for keeping track if you want to be methodical about it.
 * Once you jump down from Route 4 into Cerulean City, you won't be able to go back to Pewter or Viridian City until a little later in the game. Make sure you have everything you need for Misty's achievement beforehand.
-* I highly recommend you pick a Pokemon in the early or midgame to be an "EV friend" for the [Where's My Ribbon?](https://retroachievements.org/achievement/108362) achievement. Full details on Stat EXP are in the [Adventure Achievements](#adventure-achievements) section, but the short version is that the more battles you go through with your selected Pokemon, the less you'll need to grind at the end. I would recommend either your starter, Nidoking/Nidoqueen, Snorlax, Eevee, or Lapras.
-  * Whenever you get a Vitamin (HP Up, Protein, Iron, Calcium, Carbos), you should use them all on your EV Friend. Using the Vitamins will give you a good head start on maxing out a Pokemon's Stat Exp, but there's a maximum you can get to with Vitamins, so it's better to use them sooner rather than later. Plus, it saves bag space!
-  * Eventually, you're going to want a Pokemon who can solo the Elite 4, both for the [Elite Stomp](https://retroachievements.org/achievement/4422) achievement and for grinding levels to evolve Pokemon for the Pokedex. This will also award lots of Stat EXP as well, so it might as well be your EV Friend. Saving good coverage TMs (Ice Beam, Thunderbolt, Earthquake, Psychic, etc.) for this point will make this easier. 
 * In the comments of the Gym Leader challenge achievements, people seem to report having trouble unlocking them fairly often. To figure out why, I looked into the achievement code myself, and found (to the best of my knowledge) the three conditions that will prevent you from earning the achievements:
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
   * While the gym music is playing (i.e. before the battle), if any Pokemon **in your party** is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will still prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle it won't prevent you from earning the achievement, despite what the first forum post says.
@@ -1576,7 +1573,7 @@ _Without resetting, beat the Pokémon League with only one Pokémon in your part
 
 This one is decently easy to combine with [Prof. Perfect](https://retroachievements.org/achievement/108170) - if you do it with a Pokemon who's less than level 60, you'll unlock both at the same time.
 
-The ability to use items makes this significantly easier. You can buff your Pokemon up with X items, heal any damage they may have taken, and then unleash high-damage attacks to easily win. To make it easy, load up a single Pokemon with great TMs like Thunderbolt, Ice Beam, Psychic, Earthquake, Surf, or Flamethrower so you have a super-effective option against nearly every Pokemon. The Ice Beam/Thunderbolt combo alone hits everything for at least neutral damage, and hits many Pokemon for super-effective damage. If you have an EV friend you've been training for [Where's My Ribbon?](https://retroachievements.org/achievement/108362), you might want to choose them if they're compatible so that they can gain EVs while soloing the Elite 4 to level up other Pokemon.
+The ability to use items makes this significantly easier. You can buff your Pokemon up with X items, heal any damage they may have taken, and then unleash high-damage attacks to easily win. To make it easy, load up a single Pokemon with great TMs like Thunderbolt, Ice Beam, Psychic, Earthquake, Surf, or Flamethrower so you have a super-effective option against nearly every Pokemon. The Ice Beam/Thunderbolt combo alone hits everything for at least neutral damage, and hits many Pokemon for super-effective damage. 
 
 I myself got through with only a level 42 Starmie with Surf/Thunderbolt/Ice Beam/Psychic (similar to MisterJay in the comments). I tested it a few times, and while you need to use a lot of X Specials at lower levels, as you approach level 60, you don't need to use any at all.
 
@@ -1717,9 +1714,7 @@ Mewtwo, the strongest Pokemon in the game, is found on B1F of Cerulean Cave. Mak
 
 Once you've completed Cerulean Cave, you have access to all the Trainers and Items for [Genocide Route](https://retroachievements.org/achievement/108368)and [Living Itemfinder](https://retroachievements.org/achievement/108367), respectively. Remember, there's a Lass west from Cerulean Cave that's easy to miss!
 
-Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425), and to grind Stat EXP for [Where's My Ribbon?](https://retroachievements.org/achievement/108362). If you have been training an EV friend, use them to sweep the Pokemon League to level up Pokemon, so you don't have to grind as much at the end.
-
-
+Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425).
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -1884,35 +1879,6 @@ _In a party of five Pokémon of level 50 or greater, get your final Pokémon to 
 
 If you didn't get this naturally, you can catch a bunch of level 50+ Pokemon in Cerulean Cave and then level up a single Pokemon from 49 to 50.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120871.png">
-
-<big><pre>
-[Where's My Ribbon? (25)](https://retroachievements.org/achievement/108362)
-_Max out a Pokémon's Stat Experience._
-</pre></big>
-
-You're likely going to want to save this for last. You'll naturally grind Stat EXP while doing other things like leveling up Pokemon for Pokedex completion, so you might as well do all of that first so you can spend as little time grinding as possible. 
-
-I'm about to go in-depth on how Stat EXP works, but if you're just interested in the easiest way to get the achievement, here it is: Feed a Pokemon vitamins (HP Up, Protein, Iron, Calcium, and Carbos) until it won't take any more (should be 10 of each if you're starting from scratch), and then either challenge the Pokemon League or defeat wild Pokemon in Cerulean Cave until the achievement pops.
-
-So what is Stat EXP, anyways? [This article](https://bulbapedia.bulbagarden.net/wiki/Effort_values#Stat_experience) describes it in full detail, but the gist of it is that each of the 5 stats has an experience value, between 0 and 65535. Whenever you defeat a Pokemon, its base stats will be added to the experience of each stat. For instance, defeating a [Pidgey](https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)#Stats) will grant 40 HP experience, 45 Attack experience, 40 Defense experience, 35 Special experience, and 56 Speed experience. These values will be split up if multiple Pokemon take part in a battle, similar to normal experience. This also applies to the Exp. All!
-
-The boost that Stat EXP gives (at level 100) is given by the following formula:
-
-$$\frac{\sqrt{Stat EXP}}{4}$$
-
-It maxes out at 63 additional points. Your Pokemon's stats will gain their bonuses from Stat EXP either upon level up, or if you put the Pokemon in the PC and take them out again. The second method is the only way to update your Pokemon's stats if it's at level 100.
-
-Vitamins will give a Pokemon 2560 experience in a stat. However, you can't use them to increase past 25600 experience, meaning it's best to use them sooner rather than later. If you try to give a vitamin to a Pokemon who's above 25600, the game won't let you, so don't worry about wasting them. Vitamins can be bough for 9800 Pokedollars at the Celadon Department Store, meaning you'll need 490,000 Pokedollars if you want to buy 10 of each. HP Up will increase HP (imagine that), Protein will increase Attack, Iron will increase Defense, Calcium will increase Special, and Carbos will increase Speed. 
-
-Unlike later generations, there's no picking and choosing which stats you want to prioritize - you can (and will) max out every stat!
-
-In order to grind effectively, you'll have to face Pokemon with high base stats, which means we're mostly looking for fully-evolved Pokemon. The two best places are the Pokemon League and Cerulean Cave. Cerulean Cave is probably slightly more efficient, as you don't have to waste as much time with text boxes and flying back to the Indigo Plateau. However, if you still need money for the Game Corner or experience to evolve Pokemon, the Pokemon League may be a good choice. Note that if you use the Exp. All, it will also divide the Stat EXP, so don't use it unless you need to! In either case, speedup and turbo can be very helpful.
-
-If you have an EV friend you've been preparing throughout the game, you shouldn't have to grind for too long. If not, you can buy 10 of each vitamin to get a head start and then start grinding.
-
-(Thanks to many users in the comments for their suggestions, including but not limited to lordpsycho, Shwoo, Renan007, Mophmeister, darkXhadow, Bushando64, ATLow, BladeofLeaves, Merricide, DestroyingSanity, and CinnamonKilljoy)
-
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -1990,7 +1956,7 @@ If you're counting, that's 27 Pokemon you don't have to get, giving us our final
 
 Mew may or may not be an exception. Some players have reported that they were able to get the achievement while capturing Mew, and the achievement logic doesn't seem to prohibit it as far as I can tell. Still, catch it at your own risk.
 
-You'll likely need to grind up levels on several Pokemon to fully evolve them. The best way to do that is probably to run through the Elite 4 with one Pokemon that can sweep (preferably your EV Friend to reduce further grinding), and the Exp. All. Try to only bring Pokemon you need XP for, as that will maximize the amount of XP per Pokemon. Alternatively, you could train on wild Pokemon in Cerulean Cave. You'll get less XP per Pokemon, but you won't have to deal with all of the text boxes and flying back to Indigo Plateau that comes with the Elite 4.
+You'll likely need to grind up levels on several Pokemon to fully evolve them. The best way to do that is probably to run through the Elite 4 with one Pokemon that can sweep and the Exp. All. Try to only bring Pokemon you need XP for, as that will maximize the amount of XP per Pokemon. Alternatively, you could train on wild Pokemon in Cerulean Cave. You'll get less XP per Pokemon, but you won't have to deal with all of the text boxes and flying back to Indigo Plateau that comes with the Elite 4.
 
 Here is a list of all the Pokemon that you strictly must evolve by leveling instead of catching their evolved form, the level you have to get them to, and the best location(s) for catching the pre-evolution to minimize grinding.
 
