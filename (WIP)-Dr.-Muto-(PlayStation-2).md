@@ -21,7 +21,7 @@
 
 ## 🏆Achievements
 
-### Collectables <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Collectables <sub><sup>(41 achievements, 362 points)</sup></sub>
 
 Isotopes, terra, Genitor parts, and DNA are the four main resources you'll want to keep your eyes peeled for. To restore Planet Midway you'll need to collect all the terra and Genitor parts, and at least 85% of the isotopes (at least 3612 isotopes, specifically). You'll also want to grab any scrap you can find to build fancy new gadgets with.
 
@@ -413,6 +413,17 @@ _Collect all terra, isotopes, and DNA in The Workshop on Mazon_
 </pre></big>
 </div>
 
+#### Miscellaneous
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645956.png">
+
+<big><pre>
+[Magic Red Bubbly (2)](https://retroachievements.org/achievement/568152)
+_Attempt to collect more than 20 health vials while already at 6 full hearts_
+</pre></big>
+</div>
+
 ### Bosses & Endings <sub><sup>(8 achievements, 140 points)</sup></sub>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
@@ -690,8 +701,72 @@ Collect 600 isotopes
 </pre></big>
 </div>
 
-### Cool Moves <sub><sup>(40 achievements, 360 points)</sup></sub>
-### Easter Eggs <sub><sup>(40 achievements, 360 points)</sup></sub>
+### Cool Moves <sub><sup>(2 achievements, 8 points)</sup></sub>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645913.png">
+
+<big><pre>
+![Static Badge](https://img.shields.io/badge/Missable-red) [Frickin Laser Beam Barrier Thingy (3)](https://retroachievements.org/achievement/568109)
+_Reach the Lagoon Ending transloader before disabling the water wheel security lasers on Aqeum_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645914.png">
+
+<big><pre>
+![Static Badge](https://img.shields.io/badge/Missable-red) [That's a Cool Move (5)](https://retroachievements.org/achievement/568110)
+_Complete Cut the Chains without knocking down the steel girders in The Furnaces on Flotos_
+</pre></big>
+</div>
+
+### Easter Eggs, Mistakes, and Secrets <sub><sup>(5 achievements, 3 points)</sup></sub>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645957.png">
+
+<big><pre>
+[Toilet Humor (0)](https://retroachievements.org/achievement/568153)
+_Flush the toilet in The Lab_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645958.png">
+
+<big><pre>
+[Thank You, John! (1)](https://retroachievements.org/achievement/568154)
+_Find John's gift in The Junkyard on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645959.png">
+
+<big><pre>
+[More Gifts from John (1)](https://retroachievements.org/achievement/568155)
+_Find John's gift in The Vats on Totltec_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645960.png">
+
+<big><pre>
+[I Think You Forgot Something (1)](https://retroachievements.org/achievement/568156)
+_Find the lost transloader on Flotos_
+</pre></big>
+</div>
+
+<div style="background-color: #f0f0f0; padding: 10px;">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645961.png">
+
+<big><pre>
+[Wrong Emulator (0)](https://retroachievements.org/achievement/568157)
+_Try to enable the RALIBRETRO cheat_
+</pre></big>
+</div>
 
 ## 🥇Leaderboards
 
