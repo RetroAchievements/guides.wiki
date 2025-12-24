@@ -290,8 +290,8 @@ _Collect an 8th Boing! scrap_
 
 > [!CAUTION]
 > <details>
-> <summary><i>Spoiler | Scrap location for <b>One Too Many</b></i></summary>
-> <i>From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor, you'll find a wooden crate. Inside this crate is a <b>Boing!</b> scrap. Collecting this scrap after you have already collected 7 <b>Boing!</b> scrap from normal scrap crates will cause the scrap counter to increase to 8.</i>
+> <summary><i>Spoiler | Location of the 8th Boing! scrap</i></summary>
+> <i>From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor, you'll find a wooden crate. Inside this crate is a Boing! scrap. Collecting this scrap after you have already collected 7 Boing! scrap from normal scrap crates will cause the scrap counter to increase to 8.</i>
 > </details>
 
 #### Completionist
@@ -712,6 +712,12 @@ _Reach the Lagoon Ending transloader before disabling the water wheel security l
 </pre></big>
 </div>
 
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Solution for <b>Frickin Laser Beam Barrier Thingy</b></i></summary>
+> <i>TODO</i>
+> </details>
+
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645914.png">
 
@@ -720,6 +726,12 @@ _Reach the Lagoon Ending transloader before disabling the water wheel security l
 _Complete Cut the Chains without knocking down the steel girders in The Furnaces on Flotos_
 </pre></big>
 </div>
+
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Solution for <b>That's a Cool Move</b></i></summary>
+> <i>TODO</i>
+> </details>
 
 ### Easter Eggs, Mistakes, and Secrets <sub><sup>(5 achievements, 3 points)</sup></sub>
 
@@ -741,6 +753,12 @@ _Find John's gift in The Junkyard on Totltec_
 </pre></big>
 </div>
 
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Location of John's gift in The Junkyard</i></summary>
+> <i>TODO</i>
+> </details>
+
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645959.png">
 
@@ -750,6 +768,12 @@ _Find John's gift in The Vats on Totltec_
 </pre></big>
 </div>
 
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Location of John's gift in The Vats</i></summary>
+> <i>TODO</i>
+> </details>
+
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645960.png">
 
@@ -758,6 +782,12 @@ _Find John's gift in The Vats on Totltec_
 _Find the lost transloader on Flotos_
 </pre></big>
 </div>
+
+> [!CAUTION]
+> <details>
+> <summary><i>Spoiler | Location of the lost transloader</i></summary>
+> <i>TODO</i>
+> </details>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645961.png">
