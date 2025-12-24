@@ -25,10 +25,12 @@
 
 Isotopes, terra, Genitor parts, and DNA are the four main resources you'll want to keep your eyes peeled for. To restore Planet Midway you'll need to collect all the terra and Genitor parts, and at least 85% of the isotopes (at least 3612 isotopes, specifically). You'll also want to grab any scrap you can find to build fancy new gadgets with.
 
+For a detailed listing of the locations of every isotope and DNA creature, I'll point you toward [DocTabasco's excellent guide over on GameFAQs](https://gamefaqs.gamespot.com/ps2/561450-dr-muto/faqs/21289) without which this set would have taken significantly longer to make!
+
 #### Isotopes
 
 > [!CAUTION]
-> Be careful when opening Splizz Crates. If any of the isotopes they release disappear before you can collect them, they are gone forever!
+> _Be careful when opening Splizz Crates. If any of the isotopes they release disappear before you can collect them, they are gone forever!_
 
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645901.png">
@@ -92,6 +94,11 @@ _Collect all 4234 isotopes_
 _Collect "all" 282 isotopes in the Hydro Station on Aqeum_
 </pre></big>
 </div>
+
+> [!NOTE]
+> _No matter how thoroughly you scrounge every corner of the Hydro Station, you will find that you'll come up 18 isotopes short of the 300 total. Read the [FAQ in DocTabasco's guide](https://gamefaqs.gamespot.com/ps2/561450-dr-muto/faqs/21289) for more info, but basically the layout of the level was changed after the isotopes were placed and those 18 became inaccessible. After many long attempts at finding them myself, even searching out of bounds and scouring the game memory, I have been unable to find any trace of these isotopes.
+> <br/><br/>
+> If you find any of the lost isotopes, please contact me!_
 
 #### Terra
 
@@ -284,7 +291,7 @@ _Collect an 8th Boing! scrap_
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Scrap location for <b>One Too Many</b></i></summary>
-> From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor you'll find a wooden crate. Inside this crate is a Boing! scrap. Collecting this scrap after you have already collected 7 Boing! scrap from normal scrap crates will cause the scrap counter to increase to 8.
+> <i>From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor, you'll find a wooden crate. Inside this crate is a <b>Boing!</b> scrap. Collecting this scrap after you have already collected 7 <b>Boing!</b> scrap from normal scrap crates will cause the scrap counter to increase to 8.</i>
 > </details>
 
 #### Completionist
@@ -415,8 +422,8 @@ _Collect all terra, isotopes, and DNA in The Workshop on Mazon_
 
 Better hurry Dr., before the rest of the planets blow up too!
 
-> [!CAUTION]
-> Make sure to save before attempting a leaderboard challenge. Once you complete it, the game offers no way to retry short of starting a new game!
+> [!WARNING]
+> _Make sure to save before attempting a leaderboard challenge. Once you complete it, the game offers no way to retry short of starting a new game!_
 
 | Title | Description | Start Condition | Submit Condition | Cancel Condition |
 |:---:|---|---|---|---|
@@ -486,6 +493,8 @@ _Set Developer | Badge Designer | RA-Guide Author_
 [Excessiveiser](https://retroachievements.org/user/Excessiveiser)
 _Game Page Artwork_
 </pre></big>
+
+Special thanks to DocTabasco for the insane amount of detail in his guide which shaved days, if not weeks, off the making of this set!
 
 And a huge shoutout to everyone on the RA Discord who helped to make this set a reality!
 
