@@ -291,7 +291,7 @@ _Collect an 8th Boing! scrap_
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Location of the 8th Boing! scrap</i></summary>
-> <i>From the <b>Jupiter City Ending</b> transloader on Flotos, head inside the cave below the closest conveyor belt. Behind a pillar in the upper right-hand side of the room, next to an Airbag that is stuck in the floor, you'll find a wooden crate. Inside this crate is a Boing! scrap. Collecting this scrap after you have already collected 7 Boing! scrap from normal scrap crates will cause the scrap counter to increase to 8.</i>
+> <i>From the <b>Jupiter City Ending</b> transloader on Flotos, there is a cave just below the nearest conveyor belt. There are two conveyors coming out from this cave, one above and to the right of the other. Head inside the cave to the right of the upper conveyor. Behind a pillar, next to an Airbag that is stuck in the floor, you'll find a wooden crate. Inside this crate is a Boing! scrap. Collecting this scrap after you have already collected 7 Boing! scrap from normal scrap crates will cause the scrap counter to increase to 8.</i>
 > </details>
 
 #### Completionist
@@ -701,7 +701,7 @@ Collect 600 isotopes
 </pre></big>
 </div>
 
-### Cool Moves <sub><sup>(2 achievements, 8 points)</sup></sub>
+### Sequence Breaks <sub><sup>(2 achievements, 8 points)</sup></sub>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645913.png">
@@ -715,7 +715,7 @@ _Reach the Lagoon Ending transloader before disabling the water wheel security l
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Solution for <b>Frickin Laser Beam Barrier Thingy</b></i></summary>
-> <i>TODO</i>
+> <i>After reaching the <b>Lagoon Interior</b> transloader, proceed to the back of the area. To the right, past the water wheel, is a small outcropping with a Rocket Boots powerup. Instead of using the Rocket Boots to reach the Landing Zone, use them to launch up and back toward the water wheel. There is a ledge above you with barrels and landmines. Landing on this ledge will give you access to the top of the water wheel and from there the <b>Lagoon Ending</b> transloader is straight ahead across the reservoir.</i>
 > </details>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
@@ -727,10 +727,13 @@ _Complete Cut the Chains without knocking down the steel girders in The Furnaces
 </pre></big>
 </div>
 
+> [!NOTE]
+> This achievement comes courtesy of [Cool Moves](https://www.youtube.com/watch?v=DGuTM9n5ddM) from PlayStation Underground Disc 67! Huge thanks to Sandra Mitchell for being an awesome Game Tester and sharing your findings with us!
+
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Solution for <b>That's a Cool Move</b></i></summary>
-> <i>TODO</i>
+> <i>From the <b>Furnace Interior</b> transloader, in the opposite corner of the room, across the lava, is a doorway. Hop across the islands to reach a platform directly beneath the doorway. There is a Chopper enemy patrolling on the ledge above. Using the ArachniDoc morph, grapple up to the Chopper and collect the terra.</i>
 > </details>
 
 ### Easter Eggs, Mistakes, and Secrets <sub><sup>(5 achievements, 3 points)</sup></sub>
@@ -756,7 +759,7 @@ _Find John's gift in The Junkyard on Totltec_
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Location of John's gift in The Junkyard</i></summary>
-> <i>TODO</i>
+> <i>Just past the <b>Junkyard Ending</b> transloader there is a smashed car half-submerged in the goo that sinks in further when you stand on it. While standing on this car, transform into a mouse and wait for the car to rise back up fully. Once it does, you will receive a message from John and a number of health potions will appear.</i>
 > </details>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
@@ -771,7 +774,7 @@ _Find John's gift in The Vats on Totltec_
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Location of John's gift in The Vats</i></summary>
-> <i>TODO</i>
+> <i>Next to the <b>Vats Entrance</b> transloader, there is a platform with a number of pillars and a Gomer switch. Activating this switch will turn off the gas emanating from the pipes sticking out of the goo. Jump across these pipes to a platform, and on the left side of this platform you will find a splizz switch. Flip this switch to move a platform into the next area and spawn a Gomer. Head up the elevator near the transloader, then use the Gomer to trigger the switch across the platform at the top of the stairs. This will extend another platform. Cross the platform, jump through the broken fence, and head left. On your right will be an open container with two Guard Dogs inside. Activate the switch on the back wall of the container, but don't leave yet. Quickly zap the switch a few more times in succession (the electricity should be clearly targetting the switch but does not necessarily need to actually make contact with it.) After about 4 zaps, John will appear behind you along with a few health potions.</i>
 > </details>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
@@ -786,7 +789,7 @@ _Find the lost transloader on Flotos_
 > [!CAUTION]
 > <details>
 > <summary><i>Spoiler | Location of the lost transloader</i></summary>
-> <i>TODO</i>
+> <i>From the <b>Jupiter City Ending</b> transloader, there is a cave just below the nearest conveyor belt. There are two conveyors coming out from this cave, one above and to the right of the other. Land on the platform to the right of the upper conveyor. Stand about halfway between the conveyor and the edge of the platform and walk towards the cave. The rocks framing the cave entrance should be just slightly to your left. Before you reach those rocks, you will see your morph indicator get jammed, and the prompt to activate a transloader will appear.</i>
 > </details>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
@@ -874,7 +877,9 @@ _Set Developer | Badge Designer | RA-Guide Author_
 _Game Page Artwork_
 </pre></big>
 
-Special thanks to DocTabasco for the insane amount of detail in his guide which shaved days, if not weeks, off the making of this set!
+### Special Thanks
+- DocTabasco for the insane amount of detail in his guide which shaved days, if not weeks, off the making of this set!
+- Sandra Mitchell for showing us some cool moves!
 
 And a huge shoutout to everyone on the RA Discord who helped to make this set a reality!
 
