@@ -167,7 +167,7 @@ KOS-MOS
 * Limiter Up
 * Flame Coat
 * Thunder Coat (resist thunder damage by 25%)
-* Flame Coat
+* Hammer Coat
 
 Ziggy
 * Flame Coat
