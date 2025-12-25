@@ -848,6 +848,20 @@ Congratulations! If this was the snes version, you would be done! But luckily fo
 _Glitch into the Palace of the Four Swords._
 </pre></big>
 
+If you were smart and used the provided save at the beginning you will only need to do this once for the achievement. Otherwise, I recommend going up until you get the Mothula 2 room since it skips the path beforehand, making it easy to retry. This might even be worth it if you used the same at least for Mothula alone.
+
+After killing Mothula, you can try to get in through the Arrghus 2 path seen in the map below, but it's a lot more precise, I suggest just going through the portal after Mothula 2 to get to the main room in the dungeon.
+
+Get full health and magic, and start at Thieves' Hideout and get EG using the mirror.
+
+- Go right 1 screen
+- Go to the bottom right corner without making the screen transition
+- Go up 3 screens to the Blind boss room
+- Go right 2 screens, then left 2 to get all the way to the right side of the screen, you should see Mothula 2
+- Go down 2 screen and try to take the left stairs to get back into bounds.
+
+<details><summary>map of the path</summary><a href="https://github.com/user-attachments/assets/42e254e3-0a6b-46a8-890f-bcbf45d206bb"><img width="777" height="901" alt="Pasted image 20251224155653" src="https://github.com/user-attachments/assets/42e254e3-0a6b-46a8-890f-bcbf45d206bb" /></a></details>
+
 ---
 
 <h3 id=alttp21 />
@@ -858,4 +872,258 @@ _Glitch into the Palace of the Four Swords._
 _Beat the Palace of the Four Swords with the bare minimum of equipment._
 </pre></big>
 
+Note that using EG to get into this dungeon does not nullify the achievement in case you did not download the save linked in the forum topic. You are allowed to do this on a fresh save with no progress in Four Swords.
+
+#### Swordsless Mothula 2
+
+I consider this one to be the hardest fight in the palace. It takes 16 hits to kill with hammer or 32 with fire rod, and contact damage does 4 hearts to you. This includes walking into a Mothula while maneuvering about the arena. 
+
+Start by killing a clone immediately, it's easier to dodge 2 than 3. Watch where the bees go and continue attacking that one. Try to stay at the bottom of the arena, and look for openings to run in and attack. If it swoops at you and you do not feel like you can dodge, attack with your hammer to attempt to hit it away. Pause buffering is your friend here, use it to stay alive and get hits where you can.
+
+#### Swordsless Arrghus 2
+
+Arrghus will move 3 times before it starts spinning the biris around it. As long as you do not try to grab a biri while it is moving it is pretty easy to keep it on the top or left side of the screen. When it starts spinning hookshot a biri and get into position with your hammer to hit it. 
+
+Each biri takes 4 hits to kill with the hammer, and luckily the damage they take is saved if they make it back to the boss in case you do not kill it in time. If you hookshot them from below, be sure to move out of the way, down or to the right, as it seems that Link lingers in their hitbox at only that angle. I find that if they are going to zap you, they will do so immediately after the hookshot is finished. So either pause to see if they are zapping or not, or just wait half a second to react. You do not want to get hit by the zap.
+
+Phase 2 is identical to Swamp Palace, just get into position to the bottom right of the boss as it is falling and let it land on the hammer's hitbox. Keep moving up left to keep it in the center. It takes 16 hammer hits to kill.
+
+#### Swordsless Blind 2
+
+I find this fight to be the easiest in this palace. It takes 3 hammer hits to knock off the first head, 2 for the second, and 1 for the third. Hitting the boss itself is the exact same as in Thieves' Hideout, and once the heads are off, simply wait until you have an opening to knock them back on to kill it. It can be a bit more difficult when Blind is on the bottom of the screen since you cannot hit the heads back when they are beneath you, so you can either wait until the boss goes back up to the top of the screen or try to maneuver yourself to hit the heads when they are on the top half of the screen. 
+
+#### Swordsless Helmasaur King 2
+
+This fight can be tough, but the hammer helps a lot. It will take 1-4 hits it obliterate the mask, 18 hits to get to part 2, another handful of hits to break the next mask, and 1 arrow to kill.
+
+Compared to the Dark Palace version, this one is a lot faster, especially when it moves down. If it is in the center of the screen, you should be wary of it moving down if you are approaching to attack. While you can attack it and be pushed to safety, this is a risky thing to rely on. It can also move while whipping with its tail. Just like the other bosses, look for openings and attack when you can.
+
+When the small helmasaurs spawn, your hammer will kill them in 1 hit as long as the hitbox is deep enough within their sprites to hit behind their masks.
+
+#### Swordsless Dark Links
+
+The hammer destroys the zap on the way to the Dark Links.
+
+For all Links you are going to want to move them with damage boosts to the upper left corner of the arena and attack from here:
+
+<img width="270" height="196" alt="Pasted image 20251225053724" src="https://github.com/user-attachments/assets/ad9bbf78-a763-4102-94b0-2c944d6e84d0" />
+
+This stun locks Green and Red Link, and makes it so that the only retaliation Blue and Purple Link have is their jump attack.
+
+While moving them up here, as long as you are being aggressive and slightly accurate with your hammer they will not be able to attack you with anything except jumps. Keep in mind that the hammer hitbox lingers, and they will walk into if you do not get a direct hit.
+
+For Blue and Purple Link, they may jump at you some times, so watch closely. If they do not take damage, immediately move down right to dodge--there is just enough time to get out of the way and continue your barrage. For this reason, I do not recommend using turbo for these two Links, it helps to be deliberate with each hammer hit, and if it difficult to react, pause after each hit to see if the Link's have turned white with the damage taken. You can also stand at about the middle of the square in the screenshot above as opposed to the top of it. I find that doing so helps me react a bit quicker. 
+
+Learning the timing and gaining the muscle memory for dodging the jump attacks is the hardest part of this fight.
+
+Green, Red, and Blue Link all take 16 hits to kill. Purple Link takes 32 hits. 
+
 ---
+
+Congratulations! This concludes the low% portion of this set. While the credits have rolled, there is still a loose end--Ganon. Hopefully your B button is still unmapped, because we're going to head out and kill Ganon now to get the 2 b-less achievements.
+
+---
+
+### Finishing B-less
+
+  <h3 id=alttp22 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128505.png">
+
+<big><pre>
+[Slash-Free Hero (50)](https://retroachievements.org/achievement/64991)
+_Beat the game without using the B button (no sword slashes but dash attacks allowed)_
+</pre></big>
+
+<h3 id=alttp23 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128506.png">
+
+<big><pre>
+[Legendary Hero (100)](https://retroachievements.org/achievement/64992)
+_Beat the game without dying or using the B button (no sword slashes but dash attacks allowed)_
+</pre></big>
+
+Since we are going to still use this save for the remainder of the achievements, we'll take some time to set up here. Collect the following items
+
+>[!CAUTION]
+>No silver arrows yet!
+
+1. Master Sword > Tempered Sword > Golden Sword
+2. Fire Shield
+3. 2 more bottles > fill each with blue potions
+4. Flute
+5. Ether
+6. Titan's Mitts
+7. Magic Powder
+8. Magic Meter Upgrade
+9. Any more hearts if you want them
+
+Now save and make a copy of this save file in slot 2.
+
+Load either save file and collect the silver arrows, then go into Ganon and kill him with dashes. This is not that difficult, and after all you've gone through with hammer, it should be a piece of cake. Congratulations on finishing the B-less runs!
+
+If you forgot to un-map B or died somewhere, you will need to do the game again. I recommend doing swordsless again for the hammer's hitbox. But now that you do not need to worry about item restrictions it is a lot easier. [This playlist](https://www.youtube.com/watch?v=DiINPMHAHJE&list=PL29ADFB6579009EBE) has a lot of early item routing. Take advantage of this to have more fun in this playthrough :)
+
+---
+
+<h3 id=Post />
+
+## Post Game
+
+This section will cover the following achievements:
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the table of contents</summary>
+<ol>
+<li><a href="#alttp24}"><sub><img src="https://media.retroachievements.org/Badge/155746.png" height="24" width="24" ></sub> Broken Arrows</a></li>
+<li><a href="#alttp25"><sub><img src="https://media.retroachievements.org/Badge/155592.png" height="24" width="24" ></sub> Dirty Little Secret</a></li>
+<li><a href="#alttp26"><sub><img src="https://media.retroachievements.org/Badge/155673.png" height="24" width="24" ></sub> Night in the Dark Dream</a></li>
+<li><a href="#alttp27"><sub><img src="https://media.retroachievements.org/Badge/155674.png" height="24" width="24" ></sub> Dirty Water</a></li>
+<li><a href="#alttp28"><sub><img src="https://media.retroachievements.org/Badge/156558.png" height="24" width="24" ></sub> No Muerdas La Mano</a></li>
+<li><a href="#alttp29"><sub><img src="https://media.retroachievements.org/Badge/155676.png" height="24" width="24" ></sub> Uranium Rock</a></li>
+<li><a href="#alttp30"><sub><img src="https://media.retroachievements.org/Badge/155593.png" height="24" width="24" ></sub> Boomerang Love</a></li>
+  </ol>
+
+</details>
+
+---
+
+  <h3 id=alttp24 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155746.png">
+
+<big><pre>
+[Broken Arrows (10)](https://retroachievements.org/achievement/140848)
+_Beat Ganon without using the Silver Arrows._
+</pre></big>
+
+Load up your save that still has normal arrows and hop into the ganon fight. This works the same as the snes version, but as far as I can tell, the torch glitch was patched. So in the final phase of the fight, use fire rod to light both torches, charge up a spin attack, and release it just as Ganon turns translucent to teleport and he will take damage.
+
+---
+
+  <h3 id=alttp25 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155592.png">
+
+<big><pre>
+[Dirty Little Secret (10)](https://retroachievements.org/achievement/140844)
+_Find the legendary Chris Houlihan room that's inaccessible to most._
+</pre></big>
+
+Get EG in Thieves' Hideout.
+
+- Go 8 screens to the left and then 1 to the right to get on the left side of the screen. You will be in a translucent room
+- Go 15 screens up, you will be in a small room that looks like an upside down T.
+- Go 1 screen left.
+- Go up 2 screens.
+- Go 1 screen to the left.
+
+There's probably a faster way like using the up-down method in desert palace, but I did not play around with that.
+
+<details><summary>map of the path</summary><a href="https://github.com/user-attachments/assets/a60ca48e-babd-4526-9bec-9924b27b8d8c">
+<img width="2309" height="3460" alt="Pasted image 20251225061337" src="https://github.com/user-attachments/assets/a60ca48e-babd-4526-9bec-9924b27b8d8c" />
+</a></details>
+
+---
+
+  <h3 id=alttp26 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155673.png">
+
+<big><pre>
+[Night in the Dark Dream (5)](https://retroachievements.org/achievement/140845)
+_Enter the Negative World._
+</pre></big>
+
+>[!WARNING]
+>This ruins your save, so reset without saving after you finish it!
+
+[video](https://youtu.be/vrNbdhS1nDM?si=O0-wC-2P4bqmi2Wh)
+
+Get EG in Thieves' Hideout.
+
+- Go right 1 screen
+- Get to the right edge of this screen without transitioning
+- Go up 15 screens until you are in a plus shaped room
+- Go right 1 screen and walk up-right until your game freezes
+
+Eventually it will unfreeze and everything will go bonkers. Use your magic mirror and you'll get the achievement. The weirdness persists if you save, so reset without saving.
+
+---
+
+<h3 id=alttp27 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155674.png">
+
+<big><pre>
+[Dirty Water (5)](https://retroachievements.org/achievement/140849)
+_Have Link swim on land._
+</pre></big>
+
+[video](https://youtu.be/kbkYbCYASGM?si=OBxunR39T99kPryu)
+
+Go to the Swamp Palace with your flute in the Light World. On the right side of the building, facing left use pegasus boots to get as close to the deep water as possible before you start swimming. Around right here:
+
+<img width="160" height="180" alt="Pasted image 20251225063456" src="https://github.com/user-attachments/assets/6befb274-ff3d-4fa2-8d3f-24231c9f093a" />
+
+Use flute and press left to get into the water just as the duck is picking you up. Press B and you will be swimming on land!
+
+---
+
+<h3 id=alttp28 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156558.png">
+
+<big><pre>
+[No Muerdas La Mano (5)](https://retroachievements.org/achievement/140852)
+_Obtain a Fire Shield imbued with the power of magic._
+</pre></big>
+
+[video](https://youtu.be/magUqeqEYiQ?si=5iCZI2sDBvtq9rMg)
+
+Go to the Dark World and get to the Swamp Palace again (just using the portal north of where you were for the previous achievement).
+
+Use all of your bombs and arrows, and let the tongue thing steal your shield. Now use ether, then kill it while it is frozen. Once you collect your shield again, it will be blue!
+
+---
+
+<h3 id=alttp29 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155676.png">
+
+<big><pre>
+[Uranium Rock (1)](https://retroachievements.org/achievement/140841)
+_Get rid of a rock without throwing it._
+</pre></big>
+
+Let's be honest, you probably got this on accident just picking up a rock. This achievement is broken.
+
+Here is the intended method though curtesy of Kaaz.
+
+Grab the stone on Death Mountain (near the portal where you transform Link into a rabbit) and just below, jump off the cliff.
+
+---
+
+<h3 id=alttp30 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/155593.png">
+
+<big><pre>
+[Boomerang Love (5)](https://retroachievements.org/achievement/140840)
+_Have the boomerange come back to you again, and again, and again._
+</pre></big>
+
+[video](https://youtu.be/NNuMZuq1hJo?si=mXcTVSypHjPFkqM6)
+
+This trick does not work with magic boomerang. You will either need to restart and play until you get pegasus boots or use EG to get to Hyrule Castle and collect the normal boomerang.
+
+Once you have both boomerang and pegasus boots, go to Kakariko Village and use the boomerang in the upper right corner, then turn around and run to the other side of the screen. The boomerang will fly across the screen several times and you will get your achievement.
+
+Congratulations on completing this set! I hope you had as much fun as I did going through it :)
+
+---
+
+
+<h1 id=Credits>
+    📜 Credits
+</h1>
+
+|                                                                                                   RA-User                                                                                                    | Role                                                                                                                        |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | --------------------------------------------------------------------------------------------------------------------------- |
+| <h4>[FBernkastelKues](https://retroachievements.org/user/FBernkastelKues)</h4> <img src="https://media.retroachievements.org/UserPic/FBernkastelKues.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* </b> <br><br> Developer of 28 of the 30 achievements.                                    |
+|       <h4>[Mutawarrior](https://retroachievements.org/user/Mutawarrior)</h4> <img src="https://media.retroachievements.org/UserPic/Mutawarrior.png" alt="RA-User Avatar Image" width="96" height="96">       | <b> 🟉 *Achievement Set Developer* </b> <br><br> Developer of the 2 B-less achievements.                                    |
+|       <h4>[Zoropirates](https://retroachievements.org/user/zoropirates)</h4> <img src="https://media.retroachievements.org/UserPic/Zoropirates.png" alt="RA-User Avatar Image" width="96" height="96">       | <b> 🟉 *RA-Guide Author* </b> <br><br>Author of the above RA Guide.                                                         |
+|              <h4>[MitSuS](https://retroachievements.org/user/MitSuS)</h4> <img src="https://media.retroachievements.org/UserPic/MitSuS.png" alt="RA-User Avatar Image" width="96" height="96">               | <b> 🟉 *Guide contributor* </b> <br><br>Trailblazed the routing for low%, this would not have been possible without MitSuS. |
+|                 <h4>[Kaaz](https://retroachievements.org/user/Kaaz)</h4> <img src="https://media.retroachievements.org/UserPic/okciu.png" alt="RA-User Avatar Image" width="96" height="96">                 | <b> 🟉 *Guide contributor* </b> <br><br>Found videos for many obscure glitches and answered questions I had.                |
+|                                                                                               Viewers like you                                                                                               | Thank you!                                                                                                                  |
