@@ -603,7 +603,7 @@ Since we skipped Titan's Mitts we need to use EG to get to Ice Palace. Head over
 - Go up 15 screen
 - Go right 2 screens
 
-<details><summary>Large map of the path</summary><a href="fdsf">![[Pasted image 20251223143926.png]]</a></details>
+<details><summary>Large map of the path</summary><a href="https://github.com/user-attachments/assets/7d6bc6b6-1338-403d-b40a-73490d2e7f08"><img width="1028" height="2704" alt="Pasted image 20251223143926" src="https://github.com/user-attachments/assets/7d6bc6b6-1338-403d-b40a-73490d2e7f08" /></a></details>
 
 You will now be in bounds in the scrolling room.
 
@@ -848,7 +848,7 @@ Congratulations! If this was the snes version, you would be done! But luckily fo
 _Glitch into the Palace of the Four Swords._
 </pre></big>
 
-If you were smart and used the provided save at the beginning you will only need to do this once for the achievement. Otherwise, I recommend going up until you get the Mothula 2 room since it skips the path beforehand, making it easy to retry. This might even be worth it if you used the same at least for Mothula alone.
+If you were smart and used the provided save at the beginning you will only need to do this once for the achievement. Although you will need to EG to the triforce once to be let into the palace. Otherwise, I recommend going up until you get the Mothula 2 room since it skips the path beforehand, making it easy to retry. This might even be worth it if you used the same at least for Mothula alone.
 
 After killing Mothula, you can try to get in through the Arrghus 2 path seen in the map below, but it's a lot more precise, I suggest just going through the portal after Mothula 2 to get to the main room in the dungeon.
 
@@ -1126,4 +1126,5 @@ Congratulations on completing this set! I hope you had as much fun as I did goin
 |       <h4>[Zoropirates](https://retroachievements.org/user/zoropirates)</h4> <img src="https://media.retroachievements.org/UserPic/Zoropirates.png" alt="RA-User Avatar Image" width="96" height="96">       | <b> 🟉 *RA-Guide Author* </b> <br><br>Author of the above RA Guide.                                                         |
 |              <h4>[MitSuS](https://retroachievements.org/user/MitSuS)</h4> <img src="https://media.retroachievements.org/UserPic/MitSuS.png" alt="RA-User Avatar Image" width="96" height="96">               | <b> 🟉 *Guide contributor* </b> <br><br>Trailblazed the routing for low%, this would not have been possible without MitSuS. |
 |                 <h4>[Kaaz](https://retroachievements.org/user/Kaaz)</h4> <img src="https://media.retroachievements.org/UserPic/okciu.png" alt="RA-User Avatar Image" width="96" height="96">                 | <b> 🟉 *Guide contributor* </b> <br><br>Found videos for many obscure glitches and answered questions I had.                |
-|                                                                                               Viewers like you                                                                                               | Thank you!                                                                                                                  |
+| <h4>[BuenosaurusRex](https://retroachievements.org/user/BuenosaurusRex)</h4> <img src="https://media.retroachievements.org/UserPic/BuenosaurusRex.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Guide contributor* </b> <br><br>Guide proofreading, as well as several new discoveries added to the guide itself.       |
+|                                                                                             Viewers like you                                                                                              | Thank you!                                                                                                   |
