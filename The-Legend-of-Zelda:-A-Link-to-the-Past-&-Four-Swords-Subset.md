@@ -823,13 +823,13 @@ The last phase is luckily extremely easy so long as the floor is not icy. Just r
 _Beat Ganon's Tower with the bare minimum of equipment._
 </pre></big>
 
-You can get to Ganon's Tower however you would like. If you are continuing just after Turtle Rock, the easiest method is to use the mirror outside the dungeon (while you're stuck in the Turtles head). You will then be on the ladder beyond the Titans Mit block. Now you can hammer the stumps (right, top, left) to create the portal. Then enter the portal and head left 2 screens. Be wary of the Lynols. You can mirror hop between light and dark world if you think you're going to get hit. 
+You can get to Ganon's Tower however you would like. If you are continuing just after Turtle Rock, the easiest method is to use the mirror outside the dungeon (while you're stuck in the Turtles head). You will then be on the ladder beyond the Titans Mit block. Now you can hammer the stumps (right, top, left) to create the portal. Then enter the portal and head left 2 screens. Be wary of the Lynels. You can mirror hop between light and dark world if you think you're going to get hit. 
 
 Another option to get there is doing the same thing as the Turtle Rock path, set up the same way, then use Magic Mirror here instead--just north of where you did last time.
 
 <img width="343" height="357" alt="Pasted image 20251224145615" src="https://github.com/user-attachments/assets/c3ac47c5-2aae-40dc-b2bd-c4e1038ee5df" />
 
-This will put you on the upper cliff. Wait until you get sent back to the Dark World, then enter the cave to your right and re-emerge to fix your map. Now go left to get to the tower. Take your time dodging the Lynol's attacks, they can do a lot of damage if you are not careful.
+This will put you on the upper cliff. Wait until you get sent back to the Dark World, then enter the cave to your right and re-emerge to fix your map. Now go left to get to the tower. Take your time dodging the Lynel's attacks, they can do a lot of damage if you are not careful.
 
 Once you enter the tower, save.
 
@@ -905,7 +905,7 @@ Start by killing a clone immediately, it's easier to dodge 2 than 3. Watch where
 #### Swordsless Arrghus 2
 
 >[!NOTE]
->If you doing low% alongside the B-less challenge, you will find getting into Arrghus's room complete RNG heck as you will not have the ability to dive without the B button. You can choose to swim through the obstables and pray that you don't take too much damage, or you can optionally copy your save file into another slot, and resume from that slot. Be sure to remap the B button so you can dodge the obstacles by diving, and don't forget to unmap it once you finish with the palace and go back to your original save file!
+>If you're doing low% alongside the B-less challenge, you will find getting into Arrghus's room complete RNG heck as you will not have the ability to dive without the B button. You can choose to swim through the obstacles and pray that you don't take too much damage, or you can optionally copy your save file into another slot, and resume from that slot. Be sure to remap the B button so you can dodge the obstacles by diving, and don't forget to unmap it once you finish with the palace and go back to your original save file!
 
 Arrghus will move 3 times before it starts spinning the biris around it. As long as you do not try to grab a biri while it is moving it is pretty easy to keep it on the top or left side of the screen. When it starts spinning hookshot a biri and get into position with your hammer to hit it. 
 
