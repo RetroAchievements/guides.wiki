@@ -89,30 +89,30 @@ Porygon
 
 <u>Item Evolutions</u>\
 Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]\
-Umbreon [Moon]\
 Clefable [Moon]\
 Nidoking [Moon]\
 Nidoqueen [Moon]\
-Espeon [Sun]\
+Umbreon [Moon]\
 Bellossom [Sun]\
+Espeon [Sun]\
 Heliolisk [Sun]
 
 <u>Happiness Evolutions</u>\
-Snorlax\
-Lopunny\
-Roselia\
 Electabuzz\
-Togetic\
-Sudowoodo\
+Leavanny\
+Lopunny\
 Lucario\
-Leavanny
+Roselia\
+Snorlax\
+Sudowoodo\
+Togetic
 
 <u>Key/Helpful Items</u>\
-Leaf Stone\
 Drake Fossil\
 Fish Fossil\
-Lucky Egg\
-Fly Map
+Fly Map\
+Leaf Stone\
+Lucky Egg
 
 <u>Total Registered Pokemon</u>\
 | Section      | Count |
@@ -199,8 +199,8 @@ Fly Map
 ● Budew -> Roselia [Happiness]\
 ● Treecko {Trade} -> Grovyle [16] -> Sceptile [36]
 
-* Leaf Stone
 * Drake Fossil
+* Leaf Stone
 
 ### **<u>Wild Area 1 SE (Plains)</u>**
 ● Elekid -> Electabuzz [Happiness]\
@@ -247,7 +247,7 @@ Fly Map
 
 * Fly Map
 
-### **<u>Galar Mine 1 (R3 -> R4)</u>**
+### **<u>Galar Mine: Route 3 -> Route 4</u>**
 ● Rolycoly -> Carkol [18] -> Coalossal [34]\
 ● Diglett -> Dugtrio [26]\
 ● Hippopotas -> Hippowdon [34]\
@@ -265,54 +265,54 @@ Fly Map
 ● Porygon {Gift}
 
 ### **<u>Raid Dens 1</u>**
-● Hatenna -> Hattrem [32] -> Hatterene [42]\
-● Shelmet\
+● Abra -> Kadabra [16]\
+● Applin -> Dipplin [30] -> Hydrapple [44]\
+● Bagon -> Shelgon [30] -> Salamence [50]\
+● Castform\
+● Cutiefly -> Ribombee [25]\
+● Daramuka (G)\
 ● Fletchling\
 ● Foongus -> Amoonguss [39]\
-● Meowth -> Persian [28]\
-● Pidove -> Tranquill [21] -> Unfezant [32]\
-● Sandile -> Krokorok [29] -> Krookodile [40]\
+● Hatenna -> Hattrem [32] -> Hatterene [42]\
 ● Joltik -> Galvantula [36]\
-● Toxel -> Toxtricity [30]\
-● Applin -> Dipplin [30] -> Hydrapple [44]\
-● Wishiwashi\
-● Cutiefly -> Ribombee [25]\
-● Pichu\
+● Meowth -> Persian [28]\
 ● Mime Jr. -> Mr. Mime [Move: Mimic]\
-● Daramuka (G)\
-● Yamask (G) -> Runerigus [35]\
+● Pidove -> Tranquill [21] -> Unfezant [32]\
+● Pichu\
 ● Ponyta (G) -> Rapidash (G) [40]\
-● Abra -> Kadabra [16]\
-● Castform\
-● Bagon -> Shelgon [30] -> Salamence [50]\
 ● Riolu -> Lucario [Happiness]\
-● Sewaddle -> Swadloon [20] -> Leavanny [Happiness]
+● Sandile -> Krokorok [29] -> Krookodile [40]\
+● Sewaddle -> Swadloon [20] -> Leavanny [Happiness]\
+● Shelmet\
+● Toxel -> Toxtricity [30]\
+● Wishiwashi\
+● Yamask (G) -> Runerigus [35]
 
 ### **<u>Raid Dens 2</u>**
-Magmar\
-Marill -> Azumarill [18]\
-Impidimp -> Morgrem [32] -> Grimmsnarl [42]\
-Duraludon\
-Alcremie\
-Rhydon\
-Staryu\
-Appletun\
-Flapple\
-Fomantis -> Lurantis [Day + 34]\
-Mr. Rime\
-Beldum -> Metang [20] -> Metagross [45]\
-Lapras\
-Gabite -> Garchomp [48]\
-Cufant -> Copperajah [34]\
-Jangmo-o -> Hakamo-o [35] -> Kommo-o [45]\
-Scyther\
-Dratini -> Dragonair [30] -> Dragonite [55]\
-Lairon -> Aggron [42]\
-Porygon2\
-Dreepy -> Drakloak [50] -> Dragapult [60]\
-Corsola (G) -> Cursola [38]\
-Sinistea\
-Deino -> Zweilous [50] -> Hydreigon [64]
+● Alcremie\
+● Appletun\
+● Beldum -> Metang [20] -> Metagross [45]\
+● Corsola (G) -> Cursola [38]\
+● Cufant -> Copperajah [34]\
+● Deino -> Zweilous [50] -> Hydreigon [64]\
+● Dratini -> Dragonair [30] -> Dragonite [55]\
+● Dreepy -> Drakloak [50] -> Dragapult [60]\
+● Duraludon\
+● Flapple\
+● Fomantis -> Lurantis [Day + 34]\
+● Gabite -> Garchomp [48]\
+● Impidimp -> Morgrem [32] -> Grimmsnarl [42]\
+● Jangmo-o -> Hakamo-o [35] -> Kommo-o [45]\
+● Lairon -> Aggron [42]\
+● Lapras\
+● Magmar\
+● Marill -> Azumarill [18]\
+● Mr. Rime\
+● Porygon2\
+● Rhydon\
+● Scyther\
+● Sinistea\
+● Staryu
 
 ### **<u>Player Choice</u>**
 ● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4] - EXEGGUTOR
@@ -338,15 +338,15 @@ Mudkip for Thievul on Route 5
 Persian (A)
 
 <u>Egg Devolutions</u>\
-Cleffa\
-Weedle\
-Pikipek\
-Magby\
-Rhyhorn\
-Gible\
 Aron\
-Ratatta (A)\
-Geodude (A)
+Cleffa\
+Gible\
+Magby\
+Pikipek\
+Rhyhorn\
+Weedle\
+Geodude (A)\
+Ratatta (A)
 
 <u>Legendaries/Mythicals</u>\
 Yveltal
@@ -368,13 +368,13 @@ Zygarde Cells
 * Fly back to Wedgehurst and show Sonia your Pokedex consisting on 90+ Pokemon. A new cave will open up just above the pond on Route 5.
 
 ### **<u>Daycare: Pre-Badge 1</u>**
+● Aron {Egg: Aggron}\
 ● Cleffa {Egg: Clefable}\
-● Weedle {Egg: Beedrill} -> Kakuna [7]\
-● Pikipek {Egg: Toucannon}\
-● Magby {Egg: Magmar}\
-● Rhyhorn {Egg: Rhydon}\
 ● Gible {Egg: Garchomp}\
-● Aron {Egg: Aggron}
+● Magby {Egg: Magmar}\
+● Pikipek {Egg: Toucannon}\
+● Rhyhorn {Egg: Rhydon}\
+● Weedle {Egg: Beedrill} -> Kakuna [7]
 
 ### **<u>Route 5</u>**
 ● Goomy -> Sliggoo [40] -> Goodra [Raining + 50]\
@@ -418,18 +418,18 @@ Chimchar for Flareon in Galar Mine\
 Turtwig for Dubwool in Motostoke
 
 <u>Item Evolutions</u>
+Gallade [Dawn]\
+Shedinja [Dusk]\
+Electivire [Electirizer]\
 Arcanine [Fire]\
 Flareon [Fire]\
+Darmanitan (G) [Ice]\
+Glaceon [Ice]\
+Ninetails (A) [Ice]\
+Sandslash (A) [Ice]\
 Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 2/4]\
 Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 3/4]\
 Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 4/4]\
-Cloyster [Water]\
-Ludicolo [Water]\
-Starmie [Water]\
-Vaporeon [Water]\
-Jolteon [Thunder]\
-Raichu [Thunder]\
-Vikavolt [Thunder]\
 Accelgor [Link]\
 Alakazam [Link]\
 Archaludon [Link]\
@@ -441,34 +441,33 @@ Golem (A) [Link]\
 Gourgeist [Link]\
 Machamp [Link]\
 PorygonZ [Link]\
+Magmortar [Magmarizer]\
 Scizor [Metal Coat]\
 Steelix [Metal Coat]\
-Electivire [Electirizer]\
-Magmortar [Magmarizer]\
+Milotic [Prism Scale]\
 Rhyperior [Protector]\
+Gliscor [Razor Fang]\
+Dusknoir [Reaper Cloth]\
+Aromatisse [Sachet]\
 Cinccino [Shiny]\
 Florges [Shiny]\
 Roserade [Shiny]\
 Togekiss [Shiny]\
-Shedinja [Dusk]\
-Gallade [Dawn]\
-Darmanitan (G) [Ice]\
-Glaceon [Ice]\
-Ninetails (A) [Ice]\
-Sandslash (A) [Ice]\
-Milotic [Prism Scale]\
-Dusknoir [Reaper Cloth]\
-Polteageist [Chipped Pot]\
-Aromatisse [Sachet]\
-Gliscor [Razor Fang]
+Jolteon [Thunder]\
+Raichu [Thunder]\
+Vikavolt [Thunder]\
+Cloyster [Water]\
+Ludicolo [Water]\
+Starmie [Water]\
+Vaporeon [Water]
 
 <u>Egg Devolutions</u>
-Mudbray\
-Vullaby\
-Starly\
 Cacnea\
+Cubone\
 Krabby\
-Cubone
+Mudbray\
+Starly\
+Vullaby
 
 <u>Key/Helpful Items</u>
 Jaw Fossil\
@@ -483,18 +482,18 @@ Moon Stone
 | Total                | 472   |
 
 ### **<u>Evo Items: Pre-Badge 1+2</u>**
+● Gallade [Dawn: Kirlia]\
+● Shedinja [Dusk: Nincada]\
+● Electivire [Electirizer: Electabuzz]\
 ● Arcanine [Fire: Growlithe]\
 ● Flareon [Fire: Eevee]\
+● Darmanitan (G) [Ice: Daramuka (G)]\
+● Glaceon [Ice: Eevee]\
+● Ninetails (A) [Ice: Vulpix (A)]\
+● Sandslash (A) [Ice: Sandshrew (A)]\
 ● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 2/4]\
 ● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 3/4]\
 ● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 4/4]\
-● Cloyster [Water: Shellder]\
-● Ludicolo [Water: Lombre]\
-● Starmie [Water: Staryu]\
-● Vaporeon [Water: Eevee]\
-● Jolteon [Thunder: Eevee]\
-● Raichu [Thunder: Pikachu]\
-● Vikavolt [Thunder: Charjabug]\
 ● Accelgor [Link: Shelmet]\
 ● Alakazam [Link: Kadabra]\
 ● Archaludon [Link: Duraludon]\
@@ -506,22 +505,21 @@ Moon Stone
 ● Machamp [Link: Machoke]\
 ● PorygonZ [Link Cable: Porygon2]\
 ● Scizor [Metal Coat: Scyther]\
-● Electivire [Electirizer: Electabuzz]\
 ● Magmortar [Magmarizer: Magmar]\
+● Milotic [Prism Scale: Feebas]\
 ● Rhyperior [Protector: Rhydon]\
+● Aromatisse [Sachet: Spritzee]\
 ● Cinccino [Shiny: Minccino]\
 ● Florges [Shiny: Floette]\
 ● Roserade [Shiny: Roselia]\
 ● Togekiss [Shiny: Togetic]\
-● Shedinja [Dusk: Nincada]\
-● Gallade [Dawn: Kirlia]\
-● Darmanitan (G) [Ice: Daramuka (G)]\
-● Glaceon [Ice: Eevee]\
-● Ninetails (A) [Ice: Vulpix (A)]\
-● Sandslash (A) [Ice: Sandshrew (A)]\
-● Milotic [Prism Scale: Feebas]\
-● Polteageist [Chipped Pot: Sinistea]\
-● Aromatisse [Sachet: Spritzee]
+● Jolteon [Thunder: Eevee]\
+● Raichu [Thunder: Pikachu]\
+● Vikavolt [Thunder: Charjabug]\
+● Cloyster [Water: Shellder]\
+● Ludicolo [Water: Lombre]\
+● Starmie [Water: Staryu]\
+● Vaporeon [Water: Eevee]
 
 ### **<u>Wild Area 3 SE</u>**
 ● Turtonator\
@@ -584,14 +582,149 @@ Moon Stone
 * Marowak (G) can be found inside the Gym.
 
 ### **<u>Raid Dens 3</u>**
-● Vivillon -> Scatterbug {Egg} -> Spewpa [9]\
-● Magenzone -> Magnemite {Egg} -> Magneton [30]\
 ● Chandelure -> Litwick {Egg} -> Lampent [41]\
 ● Dracovish\
-● Stonjourner\
-● Pincurchin\
+● Magenzone -> Magnemite {Egg} -> Magneton [30]\
 ● Masquerain  -> Surskit {Egg}\
-● Parasect -> Paras {Egg}
+● Parasect -> Paras {Egg}\
+● Pincurchin\
+● Stonjourner\
+● Vivillon -> Scatterbug {Egg} -> Spewpa
 
 ### **<u>Motostoke: Fire Badge</u>**
 Once you have all of the Pokemon listed above, go ahead and challenge Kabu.
+
+## Pre-Badge 4
+<br>
+<p>Another section, another new gimmick. This time, in the form of fossils. There's also chance to obtain more Lucky Eggs by catching/thieving from Chansey. This may come in handy and save you several hours in the long run.</p>
+
+<p>It's worth noting that several Pokemon of the same line can be caught within this section. You more than likely have a huge stockpile of balls at this point, so it may be quicker to catch both Stage 1 and Stage 2 mons in this section, as opposed to levelling them.</p>
+
+<u>Trades</u>
+Tepig for Eevee in Stow on Side\
+Snivy for Meowth (G) in Stow on Side
+
+<u>Gift Pokemon</u>
+Falinks
+
+<u>Item Evolutions</u>
+Aegislash [Dusk]\
+Mismagius [Dusk]\
+Ninetails [Fire]\
+Weavile [Razor Claw]
+
+<u>Happiness Evolutions</u>
+Blissey\
+Frosmoth
+
+<u>Egg Devolutions</u>
+Bergmite\
+Honedge\
+Magnemite\
+Meowth\
+Skiddo\
+Snorunt\
+Smoochum\
+Swablu\
+Swinub\
+Vanillite\
+Voltorb
+
+<u>Fossil Pokemon</u>
+Omanyte\
+Tirtouga\ 
+Tyrunt
+
+<u>Key/Helpful Items</u>
+Coin Case\
+Cover Fossil\
+Gen VIII Fossils\
+Helix Fossil\
+Lucky Eggs via Chansey
+
+<u>Total Registered Pokemon</u>
+| Section      | Count |
+|---------------|------:|
+| Pre-Badge 1   | 309   |
+| Pre-Badge 2   | 38    |
+| Pre-Badge 3   | 125   |
+| Pre-Badge 4   | 72    |
+| Total                | 544   |
+
+
+### **<u>Wild Area 4 South East</u>**
+● Throh\
+● Sawk\
+● Hawlucha\
+● Rufflet -> Braviary [54]\
+● Vulpix -> Ninetails [Fire]\
+● Miltank\
+● Chansey -> Blissey [Happiness]\
+● Barboach {Old Rod} -> Whiscash [30]
+
+* Cover Fossil
+
+### **<u>Wild Area 4 North West</u>**
+● Misdreavus -> Mismagius [Dusk]\
+● Larvesta -> Volcarona [59]\
+● Emolga\
+● Doublade -> Aegislash [Dusk] -> Honedge {Egg}
+
+### **<u>Wild Area Snow East</u>**
+● Jynx -> Smoochum {Egg}\
+● Sneasel -> Weavile [Razor Claw]\
+● Piloswine -> Mamoswine [Move: Ancient Power] <> -> Swinub [Egg]\
+● Delibird\
+● Glalie\
+● Eiscue\
+● Snover -> Abomasnow [40]\
+● Frosslass -> Snorunt {Egg}\
+● Vanillish -> Vanilluxe [47] -> Vanillite {Egg}\
+● Cubchoo -> Beartic [37]\
+● Snom -> Frosmoth [Happiness]
+
+### **<u>Wild Area Snow West</u>**\
+● Avalugg -> Bergmite {Egg}\
+● Absol
+
+### **<u>Hammerlocke</u>**
+● Rotom
+
+* Rotom can be purchased in the PokeCenter.
+
+● Type: Null -> Silvally [Happiness]
+
+* Type: Null can be found in the building to the left of the Game Corner. Interact with the chalkboard to reveal the stairs.
+
+* Coin Case
+
+### **<u>Route 6</u>**
+● Axew -> Fraxure [38] -> Haxorus [48]\
+● Silicobra -> Sandaconda [36]\
+● Trapinch -> Vibrava [35] -> Flygon [45]\
+● Maractus\
+● Heatmor\
+● Durant\
+● Omanyte {Fossil} -> Omastar [40]\
+● Tirtouga {Fossil} -> Carracosta [37]\
+● Tyrunt {Fossil} -> Tyrantrum [Daytime + 39]\
+● Dracozolt {Fossil}\
+● Arctozolt {Fossil}\
+● Arctovish {Fossil}
+
+* Helix Fossil
+* Talk to the man hiding near the fossil reviver to obtain all Gen VIII fossils.
+
+### **<u>Stow on Side</u>**
+● Falinks {Gift}\
+● Tepig {Trade} -> Pignite [17] -> Emboar [36]\
+● Snivy {Trade} -> Servine [17] -> Serperior [36]
+
+### **<u>Raid Den</u>**
+● Altaria -> Swablu {Egg}\
+● Crobat -> Zubat {Egg} -> Golbat (22)\
+● Electrode -> Voltorb {Egg}\
+● Indeedee
+
+### **<u>Stow on Side: Ghost/Fighting Badge</u>**
+Once you have all of the Pokemon listed above, go ahead and challenge Allister or Bea.
