@@ -177,6 +177,9 @@ This section will cover the following achievements:
 >[!IMPORTANT]
 >Save constantly so that you can reload if you ever die so that you will not need to redo Legendary Hero!
 
+>[!NOTE]
+> There is a developer provided save file in the subset forum page found [here](https://retroachievements.org/forums/topic/7174). If you don't want to EG into the Palace of the Four Sword every single time while doing the bosses later on, it is reccomended to use this save file. Also note that the file you're using is required to at least have seen the credits before the guy in the palace allows you in, so at somepoint you will have to EG to credits if you use this file. Refer to the [eg map](https://alttp-wiki.net/images/0/02/Eg-map.png) and look for opportunites to do this whenever you want. You will know the file is ready when there's a Triforce symbol (looks more like a hut) on the alttp file on the file select.
+
 This is the main portion of this set, the low% run makes use of EG and other glitches to avoid the following items:
 
 ```
@@ -377,7 +380,7 @@ If you are doing the bottle adventure method like MitSuS's video, walk into the 
 
 Now use your bow and lantern as a weapon to save Zelda as normal. While going through the sewers make sure to use bomb/pegasus boots to break the breakable wall for 300 rupees. Now Zelda will finally stop asking you to save her--great!
 
->[!WARNING]
+>[!CAUTION]
 >Do not collect the boomerang or sanctuary heart container in this section!
 
 Go and pick up Zora Flippers, then go continue to Death Mountain.
@@ -536,11 +539,11 @@ Since your hammer cannot defend you from below, be ready to pull out your lanter
 
 You're going to feel the weakness of the hammer hitbox here, phase 1 can be rough. The best thing to do is to be to the right or below the boss when you hookshot the Arrgi to you. Then turn left or right and smack them with a hammer to kill them. If you need to hookshot them above or to the left, you will need to run to the other side of them as they return to Arrghus to hit them. Nothing else will affect them.
 
-In phase 2, attack from the lower right side to hit it with your hammer as soon as it falls. Once you hit it, run up left to try and get it back towards the center, then run back down right to get your placement correct once you see the shadow. It will take 4 hits to kill.
+In phase 2 Arrghus will fall onto the last spot the player was standing when he jumps. Attack from the lower right side to hit it with your hammer as soon as it falls. Once you hit it, run up left to try and get it back towards the center, then run back down right to get your placement correct once you see the shadow. It will take 4 hits to kill.
 
 ---
 
-### Thieves' Hideout
+### Thieves' Town
 
 <h3 id=alttp13 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/156552.png">
@@ -550,7 +553,7 @@ In phase 2, attack from the lower right side to hit it with your hammer as soon 
 _Beat the Thieve's Hideout with the bare minimum of equipment._
 </pre></big>
 
->[!WARNING]
+>[!CAUTION]
 >Do not pick up the Titan's Mitt in this dungeon, it is a restricted item!
 
 Get big key, bomb the floor, and take Blind to the boss room as normal. Be sure to NOT pick up Titan's Mitt on the way. Save every time you make progress in this dungeon, it can be treacherous! The most difficult room in my opinion is the belt room on the way to upstairs, just do your best to kill the blobs as they separate and go slowly. Be sure to use mirror after grabbing big key and disguised Blind to make your journey safer.
@@ -593,10 +596,10 @@ Mothula is always difficult because of the moving floor and spike traps. Luckily
 _Beat the Ice Palace with the bare minimum of equipment._
 </pre></big>
 
->[!WARNING]
+>[!CAUTION]
 >Do not collect Blue Tunic, it is a restricted item!
 
-Since we skipped Titan's Mitts we need to use EG to get to Ice Palace. Head over to Thieves' Hideout, be sure you start at full health, this is a tough trek. You should have 1 key left over in this dungeon, this would not be a bad time to grab it. At the entrance use the mirror method to get out of bounds.
+Since we skipped Titan's Mitts we need to use EG to get to Ice Palace. Head over to Thieves' Town, be sure you start at full health, this is a tough trek. You should have 1 key left over in this dungeon, this would not be a bad time to grab it. At the entrance use the mirror method to get out of bounds.
 
 - Go right 1 screen
 - Go to the edge of the screen without going one more screen over (or you will need to mirror back to the beginning)
@@ -612,7 +615,7 @@ You will now be in bounds in the scrolling room.
 
 Whether you elected to grab the key earlier or not, walk over to the right side of the room to grab the key from the biri. Use the spare key to open the right side door in the plus shaped room with the giant floor trap and 4 doors.
 
-You are still technically within Thieves' Hideout, meaning a few things:
+You are still technically within Thieves' Town, meaning a few things:
 1. You have the big key unlocked,
 2. Any key you get here will persist within Thieves' Hideout and not Ice Palace 
 3. You can still open locked doors, including the boss door.
@@ -621,9 +624,20 @@ You are still technically within Thieves' Hideout, meaning a few things:
 
 In order to make the game consider you within Ice Palace, you will need to make your way back to the entrance, leave and reenter. (Just like we did with Tower of Hera earlier). Also, due to point 2 above, any key you collect on your way up should be used. Once it is collected, it's gone and cannot be collected again. Do not pick up the boss key before you exit and re-enter!
 
+>[!WARNING]
+>If you use the spare key from Thieves' Town in Ice Palace, you will need to exit Ice Palace after EG with 1 key leftover to make up for it. We will eventually need the Titan's Mit after low%, which is behind a locked door. Using the key from Thieves' Town in Ice Palace helps us take a useful shortcut and is recommended, but not required. If you use the extra key, be sure to follow this route:
+> * conveyor room (2 keys) - 1 extra from Thieves' Town, 1 from biri
+> * unlock door in same room (1 key)
+> * progress and unlock shortcut door in big spike trap plus shaped room (0 keys)
+> * skip key in next room and grab key upstairs in next room (in your path to the tongue switch) (1 key)
+> * progress to big key chest room, **do not open chest until after leaving dungeon!!!**
+> * go to entrance, unlock door in second room, grab key from biri, leave (1 key for Thieves' Town). 
+><br/>
+>The rest of the keys should be able to be collected normally and you shouldn't be locked out of any doors if you did this properly. If you accidentally don't do this, you're not out of luck and can still get another spare key from Thieves' Town EG. Good candidates for spare keys are Misery Mire, and Skull Woods.
+
 This is another tough dungeon, the penguins do a lot of damage as the game expects you to be picking up a defense upgrade here. Save often, even on the way up. Permanent progress is permanent and will make the journey easier on subsequent attempts. 
 
-The hardest room on the way up in my opinion is the penguin room right after the big key room. I found it helpful to move up and over the wall rather than straight through the room. Obliterate the pengiuns with your hookshot that for some reason kills them in 1 hit. 
+The hardest room on the way up in my opinion is the penguin room right after the big key room. I found it helpful to move up and over the wall rather than straight through the room. Obliterate the penguins with your hookshot that for some reason kills them in 1 hit. 
 
 Once you escape the dungeon consider restoring your health at the Fountain of Happiness in the Light World. Don't get any upgrades though!
 
@@ -778,7 +792,7 @@ Go right this time, until you pass the glitched screen again and use your magic 
 
 You will now be at one of the lower entrances to Turtle Rock leading to the Mirror Shield!
 
->[!WARNING]
+>[!CAUTION]
 >Do not collect the Mirror Shield, it is a restricted item!
 
 Enter, and collect the Big Key, and return to the first floor to just grab the key in the Chain Chomp room, then mirror back to the entrance.
@@ -809,7 +823,9 @@ The last phase is luckily extremely easy so long as the floor is not icy. Just r
 _Beat Ganon's Tower with the bare minimum of equipment._
 </pre></big>
 
-You can get to Ganon's Tower however you would like, but if you are doing the same thing as the Turtle Rock path, set up the same way, then use Magic Mirror here instead--just north of where you did last time.
+You can get to Ganon's Tower however you would like. If you are continuing just after Turtle Rock, the easiest method is to use the mirror outside the dungeon (while you're stuck in the Turtles head). You will then be on the ladder beyond the Titans Mit block. Now you can hammer the stumps (right, top, left) to create the portal. Then enter the portal and head left 2 screens. Be wary of the Lynols. You can mirror hop between light and dark world if you think you're going to get hit. 
+
+Another option to get there is doing the same thing as the Turtle Rock path, set up the same way, then use Magic Mirror here instead--just north of where you did last time.
 
 <img width="343" height="357" alt="Pasted image 20251224145615" src="https://github.com/user-attachments/assets/c3ac47c5-2aae-40dc-b2bd-c4e1038ee5df" />
 
@@ -822,11 +838,14 @@ Once you enter the tower, save.
 
 Complete the tower as normal, at this point you should be well enough versed in swordsless hammer combat that the tower should not be too difficult. Here are a few tips:
 - Collect 2 extra keys in the basement so that you can skip the keys in the upper tower. 
-- Heal before going to the upper area with the fairies in the bombable room after the Big Key.
+- Heal before going to the upper area with the fairies in the bomb-able room after the Big Key.
 - Collect the 10 arrow chest in the room down the right stairs from the main room. 
-- Offscreen beamos cannot shoot you.
+- Off-screen beamos cannot shoot you.
 - Be sure to make use of your hookshot to stun enemies that are hard to hit or that you do not need to fight. 
 - Collect as much health as you can on the way up to ensure you do not die.
+
+>[!TIP]
+> If you are low on health when you get to the Moldorm room, you can hop down to the floor below (be sure to look at a map to not land on any spikes) and you can grind hearts for as long as you want from the infinite respawning wizzrobes. Just make sure the anti-fairy is off screen while you do this and you can stay close to the walls to prevent some of the wizzrobes from spawning if you would like. The easiest to hit is the left wizzrobe because our hammer is broken.
 
 #### Swordsless Agahnim 2
 
@@ -848,7 +867,7 @@ Congratulations! If this was the snes version, you would be done! But luckily fo
 _Glitch into the Palace of the Four Swords._
 </pre></big>
 
-If you were smart and used the provided save at the beginning you will only need to do this once for the achievement. Although you will need to EG to the triforce once to be let into the palace. Otherwise, I recommend going up until you get the Mothula 2 room since it skips the path beforehand, making it easy to retry. This might even be worth it if you used the same at least for Mothula alone.
+If you were smart and used the provided save at the beginning you will only need to do this once for the achievement. Although you will need to EG to the Triforce once to be let into the palace. Otherwise, I recommend going up until you get the Mothula 2 room since it skips the path beforehand, making it easy to retry. This might even be worth it if you used the same at least for Mothula alone.
 
 After killing Mothula, you can try to get in through the Arrghus 2 path seen in the map below, but it's a lot more precise, I suggest just going through the portal after Mothula 2 to get to the main room in the dungeon.
 
@@ -880,13 +899,19 @@ I consider this one to be the hardest fight in the palace. It takes 16 hits to k
 
 Start by killing a clone immediately, it's easier to dodge 2 than 3. Watch where the bees go and continue attacking that one. Try to stay at the bottom of the arena, and look for openings to run in and attack. If it swoops at you and you do not feel like you can dodge, attack with your hammer to attempt to hit it away. Pause buffering is your friend here, use it to stay alive and get hits where you can.
 
+>[!TIP]
+>Mothula's body and its clones cannot hit you at the bottom of the screen. The hitbox for Mothula's body is not tied to the shadow, and the shadow cannot go below the screen. This makes the fight rather trivial as long as you have patience and can manipulate the projectiles to not be an issue. Only go for hits when it's 100% safe. I guess there's a reason the original Mothula fight had spike traps lined around the screen - including the bottom :)
+
 #### Swordsless Arrghus 2
+
+>[!NOTE]
+>If you doing low% alongside the B-less challenge, you will find getting into Arrghus's room complete RNG heck as you will not have the ability to dive without the B button. You can choose to swim through the obstables and pray that you don't take too much damage, or you can optionally copy your save file into another slot, and resume from that slot. Be sure to remap the B button so you can dodge the obstacles by diving, and don't forget to unmap it once you finish with the palace and go back to your original save file!
 
 Arrghus will move 3 times before it starts spinning the biris around it. As long as you do not try to grab a biri while it is moving it is pretty easy to keep it on the top or left side of the screen. When it starts spinning hookshot a biri and get into position with your hammer to hit it. 
 
 Each biri takes 4 hits to kill with the hammer, and luckily the damage they take is saved if they make it back to the boss in case you do not kill it in time. If you hookshot them from below, be sure to move out of the way, down or to the right, as it seems that Link lingers in their hitbox at only that angle. I find that if they are going to zap you, they will do so immediately after the hookshot is finished. So either pause to see if they are zapping or not, or just wait half a second to react. You do not want to get hit by the zap.
 
-Phase 2 is identical to Swamp Palace, just get into position to the bottom right of the boss as it is falling and let it land on the hammer's hitbox. Keep moving up left to keep it in the center. It takes 16 hammer hits to kill.
+Phase 2 is identical to Swamp Palace. Arrghus will fall onto the last place you were when he jumped. Just get into position to the bottom right of the boss as it is falling and swing the hammer after the sound is played when he lands (in the glitchy hitbox). Keep moving up left to keep it in the center. It takes 16 hammer hits to kill.
 
 #### Swordsless Blind 2
 
@@ -922,6 +947,9 @@ Green, Red, and Blue Link all take 16 hits to kill. Purple Link takes 32 hits.
 
 Congratulations! This concludes the low% portion of this set. While the credits have rolled, there is still a loose end--Ganon. Hopefully your B button is still unmapped, because we're going to head out and kill Ganon now to get the 2 b-less achievements.
 
+>[!WARNING]
+>If you copied your save file to make getting to Arrghus 2 more manageable, do not forget to unmap the B button again and go back to your original file! You do not want to mess up the B challenge so close to the end!
+
 ---
 
 ### Finishing B-less
@@ -956,6 +984,7 @@ Since we are going to still use this save for the remainder of the achievements,
 7. Magic Powder
 8. Magic Meter Upgrade
 9. Any more hearts if you want them
+10. Any tunic defense upgrades if you want
 
 Now save and make a copy of this save file in slot 2.
 
@@ -1126,5 +1155,5 @@ Congratulations on completing this set! I hope you had as much fun as I did goin
 |       <h4>[Zoropirates](https://retroachievements.org/user/zoropirates)</h4> <img src="https://media.retroachievements.org/UserPic/Zoropirates.png" alt="RA-User Avatar Image" width="96" height="96">       | <b> 🟉 *RA-Guide Author* </b> <br><br>Author of the above RA Guide.                                                         |
 |              <h4>[MitSuS](https://retroachievements.org/user/MitSuS)</h4> <img src="https://media.retroachievements.org/UserPic/MitSuS.png" alt="RA-User Avatar Image" width="96" height="96">               | <b> 🟉 *Guide contributor* </b> <br><br>Trailblazed the routing for low%, this would not have been possible without MitSuS. |
 |                 <h4>[Kaaz](https://retroachievements.org/user/Kaaz)</h4> <img src="https://media.retroachievements.org/UserPic/okciu.png" alt="RA-User Avatar Image" width="96" height="96">                 | <b> 🟉 *Guide contributor* </b> <br><br>Found videos for many obscure glitches and answered questions I had.                |
-| <h4>[BuenosaurusRex](https://retroachievements.org/user/BuenosaurusRex)</h4> <img src="https://media.retroachievements.org/UserPic/BuenosaurusRex.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Guide contributor* </b> <br><br>Guide proofreading, as well as several new discoveries added to the guide itself.       |
+| <h4>[BuenosaurusRex](https://retroachievements.org/user/BuenosaurusRex)</h4> <img src="https://media.retroachievements.org/UserPic/BuenosaurusRex.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Guide contributor* </b> <br><br>Guide proofreading, as well as several new discoveries and tips added to the guide itself.       |
 |                                                                                             Viewers like you                                                                                              | Thank you!                                                                                                   |
