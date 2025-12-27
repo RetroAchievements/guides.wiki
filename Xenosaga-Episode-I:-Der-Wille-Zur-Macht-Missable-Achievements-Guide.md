@@ -67,7 +67,7 @@ Another achievement tied to this is **Crystalbound Chant**, but that won’t be 
 11. Hydra – Cathedral Ship
 12. Unicorn – Cathedral Ship
 13. Lizardman – Cathedral Ship
-14. Oudogogue – Cathedral Ship (accompanies Cyclops, is missable)
+14. Oudogogue – Cathedral Ship (accompanies Gargoyle, is missable)
 15. Bugbear – Encephalon
 16. Kobold – Encephalon
 17. Larva Doll – Encephalon
