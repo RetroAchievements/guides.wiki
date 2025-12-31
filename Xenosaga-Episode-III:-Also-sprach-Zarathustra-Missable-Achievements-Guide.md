@@ -127,7 +127,7 @@ While also playing as Shion in Miltia in Chapter 5, you need to speak to some sp
 4. Go back to Andy and choose “Yes” twice to listen to his story
 5. Talk to Lodge again
 6. Speak to Andy again, who will give you a Prescription Copy. Speak to him again for him to say he cannot come along
-7. Return to Lodge and ask him, “Did you know about the side effects?” Lodge decides to make the situation better, and for you to return later
+7. Return to Lodge and ask him, “Did he know about the side effects?” Lodge decides to make the situation better, and for you to return later
 
 When Chapter 9 begins, speak to the droid named Awamori standing next to the Elsa’s three plates. You will receive a message from Lodge and the shop will upgrade with new items and weapons as the reward for this quest. One of these is KOS-MOS’ ultimate weapon, KWP-XX, which costs 300,000 G. Also buy the D Unit V1 in the armor category for another achievement. Doing this sidequest will be extremely important for **Fatal Fight** as well, which I’ll explain there. Needless to say, don’t miss this or you’ll screw yourself out of a lot of other missables!
 
