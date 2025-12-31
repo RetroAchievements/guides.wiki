@@ -65,9 +65,21 @@ This section will be filled in whenever the set comes out.
 
 # Tingle's Items
 
+<h3 id=TT />
+
 ## The Tingle Tuner
 
 On rescuing Tingle in the GameCube version, you will receive the Tingle Tuner. This allows you to use the second controller slot with a Game Boy Advance and a Game Boy Advance to GameCube Link Cable to interact with Wind Waker in some unique ways. For those that seek a more digital approach, remember to dump your GBA bios file. The Tingle Tuner is required for some cheevos.
+
+In order to connect to the Tingle Tuner with Dolphin, you will need a GBA bios file (that you dumped of course), go to config > Gamecube > select the path to your bios. After telling Dolphin where the bios is, simply select GBA (integrated) in slot 2 in the controllers tab. Don't forget to configure it to map your buttons! If done correctly, a second window will pop up showing the GBA power on screen. 
+
+If you are using a Steam Deck in gaming mode, you can see this screen by pressing the Steam button and selecting the "GBA2 | Volume 100%" window in "switch windows" portion of your game subtab. You may need to move the mouse/track pad to get the window to show up when you close the Steam menu.
+
+<details><summary>Screenshots of setting up GBA in slot 2</summary>
+<img width="1207" height="449" alt="image" src="https://github.com/user-attachments/assets/02f0adb2-0d9d-4917-8833-220a4bb87505" />
+<img width="1210" height="434" alt="image" src="https://github.com/user-attachments/assets/5ee1f859-102e-476d-9591-e51ae6b5e200" />
+<img width="450" height="355" alt="image" src="https://github.com/user-attachments/assets/7b92df1e-dd40-451b-a3f5-bf71565a3e2d" />
+</details>
 
 ## The Tingle Bottle
 
@@ -99,6 +111,9 @@ Upon leaving your house, you'll see Sue-Belle carrying a pot on her head. Use th
 
 _Wrangle all 3 pigs on Outset Island without crawling or going indoors._
 
+>[!CAUTION]
+>The achievement is not active since you were crawling in the overworld when you left Grandma's House a couple minutes ago. To fix this, simply enter any house and leave, or save and reset.
+
 There are three small pigs around Outset Island. You can pick them up by getting close, though it's recommended to either lead them to water first, utilize all purpose bait (see below), or be very quiet while moving. This cheevo will pop when the third pig is standing up-right in the dedicated pig pen.
 
 For those wondering why this cheevo is not listed first, there is an interesting characteristic with this cheevo. As long as no pigs are brought in to the pen, you are able to enter and exit any building you want to reset the pig's positions. This can come in handy if you ever cause one pig to sink below the ground. Yes, this is a thing that can happen.
@@ -109,7 +124,10 @@ Testing has not been done to see if any pigs in their pen stay in their pen in t
 
 _Rescue Tetra from the 2 Bokoblins without using your sword and without leaving the area._
 
-Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit.
+Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit. 
+
+>[!TIP]
+>You can leave the immediate arena by climbing onto the far wall, pick up rocks, and use R to set them down on the log leading into the arena if you need more.
 
  ![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402391) 
 
@@ -141,6 +159,13 @@ Save your game upon landing in the Forsaken Fortress. The challenge icon will st
 
 There are four chests that count for this achievement: a map, compass, yellow rupee, and a piece of heart. Simply get them all and the cheevo is yours.
 
+<details><summary>Guidebook map courtesy of Zelda Central</summary>
+
+<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forsaken-fortress-first-visit/">
+<img width="893" height="521" alt="image" src="https://github.com/user-attachments/assets/f7e41983-fd46-476e-ace8-1ac228752cc9" />
+</a>
+</details>
+
 For those going for [Glass Cannon](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
 
  ![](https://media.retroachievements.org/Badge/500805.png) [Carried by the Currents (3)](https://retroachievements.org/achievement/402396) (**Progression**)
@@ -165,7 +190,7 @@ Start things off by going to the Windfall Jail. You'll find Tingle inside the ja
 
 _Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward._
 
-With the Tingle Tuner, you can use the Controller 2 port with a Game Boy Advance and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
+With the Tingle Tuner, you can [use the Controller 2 port with a Game Boy Advance](#TT) and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
 
  ![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/404243) 
 
@@ -233,6 +258,17 @@ Weave through more of the caverns and you'll be outside once again. Climb up the
 _Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
+
+<details><summary>Guidebook map courtesy of Zelda Central</summary>
+
+<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/dragon-roost-island-cavern/">
+<img width="650" height="723" alt="image" src="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd" />
+<img width="681" height="640" alt="image" src="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40" />
+<img width="865" height="563" alt="image" src="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8" />
+</a>
+
+
+</details>
 
 Note that two of the chests are Tingle Tuner chests. If on the GameCube version, use the Tingle Bombs from the Tingle Tuner to activate them. If on the Wii U version, come back here and use Bombs on those spots instead.
 
@@ -324,9 +360,22 @@ _Open all treasure chests in the Forbidden Woods._
 
 I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the Wii U.
 
+<details><summary>Guidebook map courtesy of Zelda Central</summary>
+<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forest-haven-forbidden-woods/">
+<img width="336" height="632" alt="image" src="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533" /><br>
+<img width="442" height="567" alt="image" src="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff" /><br>
+<img width="444" height="1046" alt="image" src="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f" /><br>
+<img width="329" height="593" alt="image" src="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d" /><br>
+<img width="245" height="600" alt="image" src="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9" />
+
+</a>
+</details>
+
  ![](https://media.retroachievements.org/Badge/495403.png) [It's Got What Plants Crave (10)](https://retroachievements.org/achievement/406872) (**Missable**)
 
 _Defeat Kalle Demos without attacking its core._
+
+Don't forget to take its picture before you kill it!
 
 You'll have to step out of Forbidden Woods for a time and go back to the Forest Haven interior. Fill a bottle with the water inside. It's magical Forest Water: for 20 minutes (30 on the Wii U), you can use it as many times as you want. Now, bring it with you to the boss room.
 
