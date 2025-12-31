@@ -178,7 +178,7 @@ Zebulun
 * ST Swift
 * Schwalbe
 * ZF-Lithos
-*G-Rox/25
+* G-Rox/25
 * C-US1
 * D-Sensor or D-Counter
 
