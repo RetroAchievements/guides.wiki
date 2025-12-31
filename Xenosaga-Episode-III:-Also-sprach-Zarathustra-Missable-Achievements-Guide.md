@@ -39,7 +39,7 @@ AND
 
 **Collect every treasure from a treasure chest**
 
-Unlike the previous two games where chests and items from breakable objects were divided into separate areas, every single collectible item from a chest or breakable object are categorized into these two achievements. You’ll be building up towards these as you go, and I don’t believe any of these items are actually missable. Be thorough and explore everywhere, and hopefully you have a comprehensive guide on hand to help you out. They aren’t always perfect though, so if you have doubts as to whether or not those destructible items are truly empty, go ahead and break them to be sure. I even had an instance of where a chest found behind some rubble during the Miltian Conflict segment wasn’t listed, and I blew it up just to be sure and discovered it.
+Unlike the previous two games where chests and items from breakable objects were divided into separate areas, every single collectible item from a chest or breakable object are categorized into these two achievements. You’ll be building up towards these as you go, and there are a couple of missable areas to worry about, particularly Fifth Jerusalem and Miltia during the daytime. Be thorough and explore everywhere, and hopefully you have a comprehensive guide on hand to help you out. They aren’t always perfect though, so if you have doubts as to whether or not those destructible items are truly empty, go ahead and break them to be sure. I even had an instance of where a chest found behind some rubble during the Miltian Conflict segment wasn’t listed, and I blew it up just to be sure and discovered it.
 
 ![](https://media.retroachievements.org/Badge/258573.png) [Working Thru Lunch (2)](https://retroachievements.org/achievement/233191)
 
