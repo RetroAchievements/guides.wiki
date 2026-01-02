@@ -159,9 +159,9 @@ Save your game upon landing in the Forsaken Fortress. The challenge icon will st
 
 There are four chests that count for this achievement: a map, compass, yellow rupee, and a piece of heart. Simply get them all and the cheevo is yours.
 
-<details><summary>Guidebook map courtesy of Zelda Central</summary>
+<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forsaken-fortress-first-visit/">Zelda Central</a></summary>
 
-<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forsaken-fortress-first-visit/">
+<a href="https://github.com/user-attachments/assets/f7e41983-fd46-476e-ace8-1ac228752cc9">
 <img width="893" height="521" alt="image" src="https://github.com/user-attachments/assets/f7e41983-fd46-476e-ace8-1ac228752cc9" />
 </a>
 </details>
@@ -259,12 +259,12 @@ _Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
 
-<details><summary>Guidebook map courtesy of Zelda Central</summary>
+<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/dragon-roost-island-cavern/">Zelda Central</a></summary>
 
-<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/dragon-roost-island-cavern/">
-<img width="650" height="723" alt="image" src="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd" />
-<img width="681" height="640" alt="image" src="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40" />
-<img width="865" height="563" alt="image" src="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8" />
+<a href="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd">
+<img width="650" height="723" alt="image" src="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd" /></a>
+<a href="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40"><img width="681" height="640" alt="image" src="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40" /></a>
+<a href="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8"><img width="865" height="563" alt="image" src="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8" />
 </a>
 
 
@@ -360,15 +360,14 @@ _Open all treasure chests in the Forbidden Woods._
 
 I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the Wii U.
 
-<details><summary>Guidebook map courtesy of Zelda Central</summary>
-<a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forest-haven-forbidden-woods/">
-<img width="336" height="632" alt="image" src="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533" /><br>
-<img width="442" height="567" alt="image" src="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff" /><br>
-<img width="444" height="1046" alt="image" src="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f" /><br>
-<img width="329" height="593" alt="image" src="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d" /><br>
-<img width="245" height="600" alt="image" src="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9" />
+<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forest-haven-forbidden-woods/">Zelda Central</a></summary>
 
-</a>
+<a href="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533"><img width="336" height="632" alt="image" src="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533" /></a><br>
+<a href="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff"><img width="442" height="567" alt="image" src="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff" /></a><br>
+<a href="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f"><img width="444" height="1046" alt="image" src="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f" /></a><br>
+<a href="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d"><img width="329" height="593" alt="image" src="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d" /></a><br>
+<a href="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9"><img width="245" height="600" alt="image" src="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9" /></a>
+
 </details>
 
  ![](https://media.retroachievements.org/Badge/495403.png) [It's Got What Plants Crave (10)](https://retroachievements.org/achievement/406872) (**Missable**)
@@ -484,7 +483,17 @@ No matter how you defeat the Darknut, the Bow is your reward.
 
 _Open all treasure chests in the Tower of the Gods._
 
-I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
+I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize 
+Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
+
+<details><summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/tower-of-the-gods/">Zelda Central</a></summary>
+<a href="https://github.com/user-attachments/assets/5bd0b8c1-4257-4fab-a908-449c1dff6155">
+<img width="1040" height="726" alt="image" src="https://github.com/user-attachments/assets/5bd0b8c1-4257-4fab-a908-449c1dff6155" /></a>
+<a href="https://github.com/user-attachments/assets/ae67bbd7-9d16-4103-9914-d8de629bf264"><img width="788" height="829" alt="image" src="https://github.com/user-attachments/assets/ae67bbd7-9d16-4103-9914-d8de629bf264" /></a>
+<a href="https://github.com/user-attachments/assets/8cfae790-46a5-4bf0-aeca-06fad06bd6e1"><img width="377" height="815" alt="image" src="https://github.com/user-attachments/assets/8cfae790-46a5-4bf0-aeca-06fad06bd6e1" /></a>
+
+</a>
+</details>
 
  ![](https://media.retroachievements.org/Badge/496591.png) [A Bell of Awakening (10)](https://retroachievements.org/achievement/430038) (**Progression**)
 
@@ -516,7 +525,7 @@ From the courtyard you are now in, enter Hyrule Castle. Solve the triangle block
 
 _Exit the basement and defeat the enemies in Hyrule Castle's Great Hall without recovering health._
 
-By pulling the Master Sword out of its pedestal, you not only restored color, but also time. The Moblins and Darknuts are still causing a mess in Hyrule Castle's hall, so it's time to clean them out. They can be defeated the same ways as before, but be careful: they can sometimes work together. Once you defeat an enemy, step away from their corpse: almost all enemies drop something in this room, and you don't want to accidentally pick up a recovery heart. Darknuts in particular always drop a prize orb: these contain recovery hearts almost all of the time if you've taken damage, and the goal is to not heal any damage taken during the challenge. If you take a death and want to try again, you have to reload the save. Keep a cool head and you'll escape back to the Great Sea alive with another cheevo.
+By pulling the Master Sword out of its pedestal, you not only restored color, but also time. The Moblins and Darknuts are still causing a mess in Hyrule Castle's hall, so it's time to clean them out. They can be defeated the same ways as before, but be careful: they can sometimes work together. Once you defeat an enemy, step away from their corpse: almost all enemies drop something in this room, and you don't want to accidentally pick up a recovery heart. Darknuts in particular always drop a prize orb: these contain recovery hearts almost all of the time if you've taken damage, and the goal is to not heal any damage taken during the challenge. If you take a death and want to try again, you have to reload the save. Keep a cool head, make liberal use of your boomerang, and you'll escape back to the Great Sea alive with another cheevo.
 
 ## Part 6: Revenge! Sweet Kidnap-py Bird-y Revenge!
 
@@ -534,7 +543,7 @@ Make your way to Northern Triangle Island from your current location. You should
 
 If you cannot defeat Cyclos in time, you may be sent closer to either Shark Island or the Mother and Child Isles. Double check your Sea Chart and sail to whichever of the three mentioned islands is closest.
 
-From here, make your way to the Forsaken Fortress. If you decide to warp, use either Windfall Island, Tingle Island, or Greatfish Isle. (The next part explains why Mother and Child Isles isn't going to work, but you can get that reward early if you wish.) Destroy the cannons if you wish, and then break down the door.
+From here, make your way to the Forsaken Fortress. If you decide to warp, use either Windfall Island, Tingle Island, or Greatfish Isle. (You cannot sail out of Mother and Child Isles if you teleport there, nor can you collect the reward yet.) Destroy the cannons if you wish, and then break down the door.
 
 It is heavily advised you save your game here, while still on the boat.
 
@@ -562,7 +571,7 @@ Turn on the Tingle Tuner. One of the rooms is actually a kitchen of sorts, compl
 
 Make your way to the top of the Forsaken Fortress, and use the Skull Hammer to open the door to the captured maidens. Tetra and her pirate crew will rescue them, but command you to deal with the distracted Helmaroc King. Once they escpae, the Helmaroc King returns, ready to do battle.
 
-This is a two phase battle: the pictograph can be taken on either phase, so decide which one while also equipping the Skull Hammer and Grappling Hook.
+This is a two phase battle: the pictograph can be taken on either phase, so decide which one while also equipping the Skull Hammer and Grappling Hook. (Although it is easiest to just snap the picture as soon as the fight begins).
 
 The first phase is more of an escape sequence. The tower you are in is being flooded, and the Helmaroc King is trying to destroy the platforms you are using. Keep on rolling to get past everything. If you get knocked down, use the Grappling Hook when necessary to swing ahead. Once you get to the top, attack Helmaroc King with the Skull Hammer to climb to the flat portion of the arena and start phase 2.
 
@@ -612,7 +621,7 @@ Shoot an Ice Arrow at the spewing fire from the mountain to cool the island off 
 
 Once inside, you have to hop across some platforms and do battle with Magtails. You have two options for quick kills here. You can use a parry attack to instantly defeat them. If you'd rather control the pace yourself, use the Boomerang to force-curl the Magtails up, and then smash them with the Skull Hammer. Either way, open the chest that's spawned in to retrieve the Power Bracelets.
 
-If going for the speed time cheevo, how did you do?
+If going for the speed time leaderboard, how did you do?
 
  ![](https://media.retroachievements.org/Badge/495401.png) [Laruto's Legacy (5)](https://retroachievements.org/achievement/430039) (**Progression**)
 
@@ -645,6 +654,20 @@ The Mirror Shield is yours after defeating the Stalfos.
 _Open all treasure chests in the Earth Temple._
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
+
+<details>
+<summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/earth-temple/">Zelda Central</a></summary>
+<a href="https://github.com/user-attachments/assets/56784ad5-57f1-49d3-bf54-230375321d9b">
+<img width="834" height="724" alt="image" src="https://github.com/user-attachments/assets/56784ad5-57f1-49d3-bf54-230375321d9b" />
+</a>
+<a href="https://github.com/user-attachments/assets/49ad2177-3b8e-4add-9ff4-713f633fa333">
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/49ad2177-3b8e-4add-9ff4-713f633fa333" />
+</a>
+<a href="https://github.com/user-attachments/assets/a548afa7-0cb5-47de-8d54-59b80506bb27">
+<img width="501" height="830" alt="image" src="https://github.com/user-attachments/assets/a548afa7-0cb5-47de-8d54-59b80506bb27" />
+</a>
+
+</details>
 
  ![](https://media.retroachievements.org/Badge/506101.png) [Re-energized (5)](https://retroachievements.org/achievement/430138) (**Progression**)
 
@@ -709,6 +732,18 @@ If there are any additional monsters remaining, defeat them and then you will ga
 _Open all treasure chests in the Wind Temple._
 
 I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
+
+<details><summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/wind-temple/">Zelda Central</a></summary>
+<a href="https://github.com/user-attachments/assets/94df9293-c5cc-4392-8e6c-88a73333fb4f">
+<img width="840" height="910" alt="image" src="https://github.com/user-attachments/assets/94df9293-c5cc-4392-8e6c-88a73333fb4f" />
+</a>
+<a href="https://github.com/user-attachments/assets/872fe251-9442-463d-9cdf-ba3f4ef2f6c0">
+<img width="754" height="748" alt="image" src="https://github.com/user-attachments/assets/872fe251-9442-463d-9cdf-ba3f4ef2f6c0" />
+</a>
+<a href="https://github.com/user-attachments/assets/87ca6bc9-ec48-4fe4-b9b4-ce2cc3f0d5ce">
+<img width="484" height="769" alt="image" src="https://github.com/user-attachments/assets/87ca6bc9-ec48-4fe4-b9b4-ce2cc3f0d5ce" />
+</a>
+</details>
 
  ![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156) 
 
@@ -851,6 +886,24 @@ _Obtain all special charts._
 
 There are 12 charts marked as special for this purpose. These are _not_ the Triforce charts.
 
+<sub><i>Table scraped from <a href="https://www.zeldadungeon.net/wiki/Special_Charts">Zelda Dungeon</a></i></sub>
+| Chart Name                                                                                         | Location                                                                                                          | How To Obtain                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tingle's Chart           | Windfall Island                        | This chart is given to Link on Windfall Island after Link releases Tingle from the Town Jail. This chart shows the location of Tingle Island along with the two locations where Great Fairies will upgrade Link's Wallet. |
+| IN-credible Chart      | Postbox                                                 | Tingle mails Link this chart after Aryll is rescued from the Forsaken Fortress, and can be picked up in a Postbox for the fee of 201 Rupees. This chart shows the locations of all the Triforce Charts, and later, the Triforce Shards. When Link collects a chart or shard, the chart automatically crosses itself off.                                                        |
+| Ghost Ship Chart       | Diamond Steppe Island          | This chart is found at the end of a maze filled with Warp Jars on Diamond Steppe Island. It shows the islands that the Ghost Ship appears on, as well as the phases of the moon for which island on which night.                                                                                                                                                                                                                                |
+| Beedle's Chart              | Postbox                                                 | Beedle's Chart is mailed to Link after he wins Bombs from Niko in the Pirate Ship, and can be picked up in any Rito Postbox. This chart shows all the locations of Beedle's Shop Ship in the Great Sea.                                                                                                                                                                                                                                      |
+| Octo Chart                      | Northern Triangle Island | This chart is found under the sea near Northern Triangle Island by using Treasure Chart #26. It shows the locations on the Sea Chart where all the Big Octos are, as well as the number of eyes on each monster.                                                                                                                |
+| Great Fairy Chart      | Four-Eye Reef                                | This chart is found under the sea near Four-Eye Reef by using Treasure Chart #41. It shows the locations of all the Great Fairies.                                                                                                                                                                                                                                                                                                                                           |
+| Sea Hearts Chart        |Boating Course                            | This chart is found under the sea near the Boating Course by using Treasure Chart #32. It shows the locations of all the Treasure Charts that lead to a Piece of Heart and how many are on each island.                                                                                                                                                                                                     |
+| Island Hearts Chart | Flight Control Platform    | This chart is found under the sea near the Flight Control Platform by using Treasure Chart #19. It shows the locations of all the Pieces of Heart.                                                                                                                                                                                                                                                                                                             |
+| Secret Cave Chart      | Overlook Island                          | This chart is found under the sea near Overlook Island by using Treasure Chart #13. It shows all the locations where there is an underground cavern.                                                                                                                                                                                                                                                                                                                           |
+| Light Ring Chart        | Cyclops Reef                                   | This chart is found under the sea near Cyclops Reef by using Treasure Chart #21. It shows the locations of the Light Rings that only appear during a full moon.                                                                                                                                                                                      |
+| Platform Chart                | Flight Control Platform   | This chart is found inside a Submarine near the Flight Control Platform. If Link defeats all the enemies inside the Submarine, he will get the Platform Chart. This chart shows the locations of all the Lookout Platforms across the Great Sea.                                                                                                                                                                                                                                                                                                         |
+| Submarine Chart            | Boating Course                          | This chart is found inside a secret cave on the Boating Course. It reveals the spots of all the Submarines across the Great Sea.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+
+
+
  ![](https://media.retroachievements.org/Badge/500817.png) [Rookie Cartographer (5)](https://retroachievements.org/achievement/439029) 
 
 _Map 50% of the islands on your Sea Chart._
@@ -877,7 +930,7 @@ The GameCube version has 41 Treasure Charts, whereas the Wii U version has 46 Tr
 
 _Open all treasure chests on sea platforms._
 
-Every square with at least one sea platform has at least one treasure chest. Some will have multiple.
+Every square with at least one sea platform has at least one treasure chest. Some will have multiple. See the sea atlas below for locations.
 
  ![](https://media.retroachievements.org/Badge/500832.png) [Pirate Wannabe (5)](https://retroachievements.org/achievement/439043) 
 
@@ -923,7 +976,11 @@ The Wii U version has a longer time limit of 30 minutes, and you can see how lon
 
 # The Great Sea Atlas
 
-![A map of the Great Sea](https://www.zeldadungeon.net/wiki/images/a/a8/Great_Sea_Map.png)
+<sub><i>Map courtesy of <a href="https://twwrando.com/index.php/File:Seamap.png">tww rando</a></i></sub>
+
+<a href="https://github.com/user-attachments/assets/60e3b50b-8808-442d-acb7-fd65ae6997ec">
+<img width="559" height="645" alt="image" src="https://github.com/user-attachments/assets/60e3b50b-8808-442d-acb7-fd65ae6997ec" />
+</a>
 
 Wind Waker's oceans occupy a 7x7 grid of squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
 
@@ -1193,7 +1250,7 @@ One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfrie
 
 ### Cheevos
 
- ![](https://media.retroachievements.org/Badge/500831.png) [Controlled Flight Into Water (5)](https://retroachievements.org/achievement/430459) 
+ ![](https://media.retroachievements.org/Badge/496585.png) [Controlled Flight Into Water (5)](https://retroachievements.org/achievement/430459) 
 
 _Set a new record at the Flight Control Platform._
 
