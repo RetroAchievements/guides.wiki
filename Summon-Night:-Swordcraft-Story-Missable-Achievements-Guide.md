@@ -124,7 +124,7 @@ Kenon’s axe is the only breakable weapon from that category to worry about for
 
 **Equip the Ladle, Giant Fork, Sweet Drill, and a Pumpkin accessory**
 
-**_Missable achievement #5._** You won’t be getting this until the postgame on Day 13, but you need to make progress toward it throughout the rest of the game. You just need to equip three specific weapons and an accessory themed after a pumpkin. An accessory can be rarely dropped from pumpkin enemies anywhere in the labyrinth. The Ladle is a recipe acquired from Sakuro if you agree to do some running around for him on Day 5.wysern The Giant Fork recipe is gained after defeating Omen Fish in level 80 of the labyrinth. The Sweet Drill recipe is the reward for finishing all of the drill sidequests, and is the missable aspect. These begin on Day 2, and must be done in this order:
+**_Missable achievement #5._** You won’t be getting this until the postgame on Day 13, but you need to make progress toward it throughout the rest of the game. You just need to equip three specific weapons and an accessory themed after a pumpkin. An accessory can be rarely dropped from pumpkin enemies anywhere in the labyrinth. The Ladle is a recipe acquired from Sakuro if you agree to do some running around for him on Day 5. The Giant Fork recipe is gained after defeating Omen Fish in level 80 of the labyrinth. The Sweet Drill recipe is the reward for finishing all of the drill sidequests, and is the missable aspect. These begin on Day 2, and must be done in this order:
 
 Day 2
 
