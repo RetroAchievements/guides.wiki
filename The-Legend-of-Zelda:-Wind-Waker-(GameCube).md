@@ -159,11 +159,30 @@ Save your game upon landing in the Forsaken Fortress. The challenge icon will st
 
 There are four chests that count for this achievement: a map, compass, yellow rupee, and a piece of heart. Simply get them all and the cheevo is yours.
 
-<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forsaken-fortress-first-visit/">Zelda Central</a></summary>
+<details><summary>Click to view a list of checks from <a href="https://twwrando.com/index.php/Forsaken_Fortress_(dungeon)">twwrando</a></summary>
 
-<a href="https://github.com/user-attachments/assets/f7e41983-fd46-476e-ace8-1ac228752cc9">
-<img width="893" height="521" alt="image" src="https://github.com/user-attachments/assets/f7e41983-fd46-476e-ace8-1ac228752cc9" />
-</a>
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/d/da/Chest_Outside_Upper_Jail_Cell_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/da/Chest_Outside_Upper_Jail_Cell_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Heart Piece</td>
+            <td><a href="https://twwrando.com/images/f/f7/Chest_Inside_Lower_Jail_Cell_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f7/Chest_Inside_Lower_Jail_Cell_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/8/8b/Chest_Guarded_By_Bokoblin_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/8/8b/Chest_Guarded_By_Bokoblin_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Yellow Rupee</td>
+            <td><a href="https://twwrando.com/images/c/c3/Chest_on_Bed_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/c/c3/Chest_on_Bed_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 </details>
 
 For those going for [Glass Cannon](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
@@ -259,13 +278,70 @@ _Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
 
-<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/dragon-roost-island-cavern/">Zelda Central</a></summary>
+<details><summary>Click here for a table view from the above link.</summary>
 
-<a href="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd">
-<img width="650" height="723" alt="image" src="https://github.com/user-attachments/assets/1fd81a7c-38f5-4078-a453-ee511d20fdbd" /></a>
-<a href="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40"><img width="681" height="640" alt="image" src="https://github.com/user-attachments/assets/3564af8d-5da2-4103-b610-937a09c7fc40" /></a>
-<a href="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8"><img width="865" height="563" alt="image" src="https://github.com/user-attachments/assets/f422cbe4-a09c-49e5-b78a-7a7c3c6afcf8" />
-</a>
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/1/1e/First_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/1/1e/First_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/4/4c/Alcove_With_Water_Jugs_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/4/4c/Alcove_With_Water_Jugs_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/3/34/Boarded_Up_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/3/34/Boarded_Up_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 39</td>
+            <td><a href="https://twwrando.com/images/9/95/Chest_Across_Lava_Pit_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/95/Chest_Across_Lava_Pit_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/d/d2/Rat_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/d2/Rat_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/9/9e/Rat_Room_Boarded_Up_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/9e/Rat_Room_Boarded_Up_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/3/39/Dark_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/3/39/Dark_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Yellow Rupee (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/6/6d/Tingle_Chest_in_Hub_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/6/6d/Tingle_Chest_in_Hub_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 11</td>
+            <td><a href="https://twwrando.com/images/f/f3/Pot_Room_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f3/Pot_Room_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/f/f9/Under_Rope_Bridge_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f9/Under_Rope_Bridge_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Tingle Statue (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/d/d2/Tingle_Statue_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/d2/Tingle_Statue_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Big Key</td>
+            <td><a href="https://twwrando.com/images/5/5f/Big_Key_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/5/5f/Big_Key_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Yellow Rupee</td>
+            <td><a href="https://twwrando.com/images/6/67/Boss_Stairs_Right_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/6/67/Boss_Stairs_Right_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Knight's Crest</td>
+            <td><a href="https://twwrando.com/images/e/e2/Boss_Stairs_Left_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/e2/Boss_Stairs_Left_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 
 
 </details>
@@ -360,14 +436,74 @@ _Open all treasure chests in the Forbidden Woods._
 
 I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the Wii U.
 
-<details><summary>Guidebook map courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/forest-haven-forbidden-woods/">Zelda Central</a></summary>
+<details><summary>Click here for a table view of the above link.</summary>
 
-<a href="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533"><img width="336" height="632" alt="image" src="https://github.com/user-attachments/assets/61a94ce1-c8a6-423c-bf72-382509b5d533" /></a><br>
-<a href="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff"><img width="442" height="567" alt="image" src="https://github.com/user-attachments/assets/e1a32d84-6de6-45ff-a0c7-f0d62b3a51ff" /></a><br>
-<a href="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f"><img width="444" height="1046" alt="image" src="https://github.com/user-attachments/assets/ac7559f3-f63f-466f-b962-ee4fd872e74f" /></a><br>
-<a href="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d"><img width="329" height="593" alt="image" src="https://github.com/user-attachments/assets/320d3c69-0be7-4c0e-abf4-339d5e63cc9d" /></a><br>
-<a href="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9"><img width="245" height="600" alt="image" src="https://github.com/user-attachments/assets/57421dea-5da1-4cfb-826e-a71ed9c63eb9" /></a>
-
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/1/13/First_Room_on_Dungeon_Map_%28FW%29.jpg"><img width=500px height=auto src="https://twwrando.com/images/1/13/First_Room_on_Dungeon_Map_%28FW%29.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Knight's Crest</td>
+            <td><a href="https://twwrando.com/images/7/7f/Inside_Hollow_Tree%27s_Mouth_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/7/7f/Inside_Hollow_Tree%27s_Mouth_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 15</td>
+            <td><a href="https://twwrando.com/images/2/2b/Climb_to_Top_Using_Boko_Baba_Bulbs_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/2/2b/Climb_to_Top_Using_Boko_Baba_Bulbs_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Red Rupee</td>
+            <td><a href="https://twwrando.com/images/2/24/Hole_in_Tree_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/2/24/Hole_in_Tree_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Yellow Rupee</td>
+            <td><a href="https://twwrando.com/images/8/8d/Morth_Pit_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/8/8d/Morth_Pit_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/e/ed/Vine_Maze_Left_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/ed/Vine_Maze_Left_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/9/9f/Vine_Maze_Right_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/9f/Vine_Maze_Right_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/a/a8/Tall_Room_Before_Mini-Boss_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a8/Tall_Room_Before_Mini-Boss_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Boomerang</td>
+            <td><a href="https://twwrando.com/images/b/b5/Mothula_Mini-Boss_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/b/b5/Mothula_Mini-Boss_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/e/ec/Past_Seeds_Hanging_by_Vines_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/ec/Past_Seeds_Hanging_by_Vines_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Yellow Rupee</td>
+            <td><a href="https://twwrando.com/images/e/e2/Chest_Across_Red_Hanging_Flower_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/e2/Chest_Across_Red_Hanging_Flower_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Tingle Statue (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/9/94/Tingle_Statue_Chest_%28FW%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/94/Tingle_Statue_Chest_%28FW%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 1</td>
+            <td><a href="https://twwrando.com/images/e/eb/Chest_in_Locked_Tree_Trunk_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/eb/Chest_in_Locked_Tree_Trunk_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Big Key</td>
+            <td><a href="https://twwrando.com/images/d/d0/Big_Key_Chest_%28FW%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/d0/Big_Key_Chest_%28FW%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/0/0f/Double_Mothula_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/0/0f/Double_Mothula_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 </details>
 
  ![](https://media.retroachievements.org/Badge/495403.png) [It's Got What Plants Crave (10)](https://retroachievements.org/achievement/406872) (**Missable**)
@@ -483,16 +619,65 @@ No matter how you defeat the Darknut, the Bow is your reward.
 
 _Open all treasure chests in the Tower of the Gods._
 
-I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize 
+I will advise looking at [the list of Temple of the Gods Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize 
 Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
-<details><summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/tower-of-the-gods/">Zelda Central</a></summary>
-<a href="https://github.com/user-attachments/assets/5bd0b8c1-4257-4fab-a908-449c1dff6155">
-<img width="1040" height="726" alt="image" src="https://github.com/user-attachments/assets/5bd0b8c1-4257-4fab-a908-449c1dff6155" /></a>
-<a href="https://github.com/user-attachments/assets/ae67bbd7-9d16-4103-9914-d8de629bf264"><img width="788" height="829" alt="image" src="https://github.com/user-attachments/assets/ae67bbd7-9d16-4103-9914-d8de629bf264" /></a>
-<a href="https://github.com/user-attachments/assets/8cfae790-46a5-4bf0-aeca-06fad06bd6e1"><img width="377" height="815" alt="image" src="https://github.com/user-attachments/assets/8cfae790-46a5-4bf0-aeca-06fad06bd6e1" /></a>
+<details><summary>Click here to see a table view of the link above.</summary>
 
-</a>
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/f/f7/Chest_Behind_Bombable_Walls_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f7/Chest_Behind_Bombable_Walls_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/6/6c/Hop_Across_Floating_Boxes_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/6/6c/Hop_Across_Floating_Boxes_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/c/c4/Light_Two_Torches_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/c/c4/Light_Two_Torches_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/3/39/Skulls_Room_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/3/39/Skulls_Room_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 6</td>
+            <td><a href="https://twwrando.com/images/f/f5/Shoot_Eye_Above_Skulls_Room_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f5/Shoot_Eye_Above_Skulls_Room_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Tingle Statue (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/1/1c/Tingle_Statue_Chest_%28TotG%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/1/1c/Tingle_Statue_Chest_%28TotG%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/5/57/First_Chest_Guarded_by_Armos_Knights_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/5/57/First_Chest_Guarded_by_Armos_Knights_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Hero's Bow</td>
+            <td><a href="https://twwrando.com/index.php/File:Darknut_Mini-Boss_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/index.php/File:Darknut_Mini-Boss_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 30</td>
+            <td><a href="https://twwrando.com/images/d/d7/Darknut_Mini-Boss_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/d7/Darknut_Mini-Boss_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/6/6a/Floating_Platforms_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/6/6a/Floating_Platforms_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/c/ce/Top_of_Floating_Platforms_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/c/ce/Top_of_Floating_Platforms_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Big Key</td>
+            <td><a href="https://twwrando.com/images/a/a6/Big_Key_Chest_%28TotG%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a6/Big_Key_Chest_%28TotG%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 </details>
 
  ![](https://media.retroachievements.org/Badge/496591.png) [A Bell of Awakening (10)](https://retroachievements.org/achievement/430038) (**Progression**)
@@ -656,16 +841,70 @@ _Open all treasure chests in the Earth Temple._
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
 <details>
-<summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/earth-temple/">Zelda Central</a></summary>
-<a href="https://github.com/user-attachments/assets/56784ad5-57f1-49d3-bf54-230375321d9b">
-<img width="834" height="724" alt="image" src="https://github.com/user-attachments/assets/56784ad5-57f1-49d3-bf54-230375321d9b" />
-</a>
-<a href="https://github.com/user-attachments/assets/49ad2177-3b8e-4add-9ff4-713f633fa333">
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/49ad2177-3b8e-4add-9ff4-713f633fa333" />
-</a>
-<a href="https://github.com/user-attachments/assets/a548afa7-0cb5-47de-8d54-59b80506bb27">
-<img width="501" height="830" alt="image" src="https://github.com/user-attachments/assets/a548afa7-0cb5-47de-8d54-59b80506bb27" />
-</a>
+<summary>Click here for a table view of the link above.</summary>
+
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/6/62/Transparent_Chest_in_Warp_Pot_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/6/62/Transparent_Chest_in_Warp_Pot_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/e/e8/Chest_Behind_Destructible_Walls_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/e8/Chest_Behind_Destructible_Walls_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/a/a7/Transparent_Chest_in_First_Crypt_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a7/Transparent_Chest_in_First_Crypt_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/c/c4/Chest_in_Three_Blocks_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/c/c4/Chest_in_Three_Blocks_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/3/31/Chest_Behind_Statues_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/3/31/Chest_Behind_Statues_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Mirror Shield</td>
+            <td><a href="https://twwrando.com/images/4/47/Stalfos_Mini-Boss_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/4/47/Stalfos_Mini-Boss_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Tingle Statue (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/c/c1/Tingle_Statue_Chest_%28ET%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/c/c1/Tingle_Statue_Chest_%28ET%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/a/a9/End_of_Foggy_Room_With_Floormasters_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a9/End_of_Foggy_Room_With_Floormasters_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 12</td>
+            <td><a href="https://twwrando.com/images/e/ef/Kill_All_Floormasters_in_Foggy_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/ef/Kill_All_Floormasters_in_Foggy_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Red Rupee</td>
+            <td><a href="https://twwrando.com/images/0/09/Chest_in_Third_Crypt_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/0/09/Chest_in_Third_Crypt_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Purple Rupee</td>
+            <td><a href="https://twwrando.com/images/e/ef/Many_Mirrors_Room_Right_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/e/ef/Many_Mirrors_Room_Right_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/f/f2/Many_Mirrors_Room_Left_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f2/Many_Mirrors_Room_Left_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 20</td>
+            <td><a href="https://twwrando.com/images/d/db/Stalfos_Crypt_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/d/db/Stalfos_Crypt_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Big Key</td>
+            <td><a href="https://twwrando.com/images/9/95/Big_Key_Chest_%28ET%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/95/Big_Key_Chest_%28ET%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 
 </details>
 
@@ -733,16 +972,66 @@ _Open all treasure chests in the Wind Temple._
 
 I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
-<details><summary>Guidebook maps courtesy of <a href="https://zeldacentral.com/games/the-wind-waker/walkthrough/wind-temple/">Zelda Central</a></summary>
-<a href="https://github.com/user-attachments/assets/94df9293-c5cc-4392-8e6c-88a73333fb4f">
-<img width="840" height="910" alt="image" src="https://github.com/user-attachments/assets/94df9293-c5cc-4392-8e6c-88a73333fb4f" />
-</a>
-<a href="https://github.com/user-attachments/assets/872fe251-9442-463d-9cdf-ba3f4ef2f6c0">
-<img width="754" height="748" alt="image" src="https://github.com/user-attachments/assets/872fe251-9442-463d-9cdf-ba3f4ef2f6c0" />
-</a>
-<a href="https://github.com/user-attachments/assets/87ca6bc9-ec48-4fe4-b9b4-ce2cc3f0d5ce">
-<img width="484" height="769" alt="image" src="https://github.com/user-attachments/assets/87ca6bc9-ec48-4fe4-b9b4-ce2cc3f0d5ce" />
-</a>
+<details><summary>Click here to see a table view of the link above.</summary>
+
+For more context on how to get to the chests visit the link above.
+<table>
+    <thead><tr><th>Item</th><th>Location</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>Orange Rupee</td>
+            <td><a href="https://twwrando.com/images/3/30/Chest_Between_Two_Dirt_Patches_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/3/30/Chest_Between_Two_Dirt_Patches_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Tingle Statue (Tingle Bomb required)</td>
+            <td><a href="https://twwrando.com/images/a/ae/Tingle_Statue_Chest_%28WT%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/ae/Tingle_Statue_Chest_%28WT%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/f/f3/Chest_Behind_Stone_Head_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f3/Chest_Behind_Stone_Head_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/4/48/Chest_in_Left_Alcove_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/4/48/Chest_in_Left_Alcove_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Big Key</td>
+            <td><a href="https://twwrando.com/images/5/5f/Big_Key_Chest_%28WT%29_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/5/5f/Big_Key_Chest_%28WT%29_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Map</td>
+            <td><a href="https://twwrando.com/images/a/a7/Chest_in_Many_Cyclones_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a7/Chest_in_Many_Cyclones_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Compass</td>
+            <td><a href="https://twwrando.com/images/9/9d/Chest_in_Middle_of_Hub_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/9/9d/Chest_in_Middle_of_Hub_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/a/a5/Spike_Wall_Room_-_First_Chest_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/a/a5/Spike_Wall_Room_-_First_Chest_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 35</td>
+            <td><a href="https://twwrando.com/images/b/ba/Spike_Wall_Room_-_Destroy_All_Cracked_Floors_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/b/ba/Spike_Wall_Room_-_Destroy_All_Cracked_Floors_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Hookshot</td>
+            <td><a href="https://twwrando.com/images/f/f3/Wizzrobe_Mini-Boss_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/f/f3/Wizzrobe_Mini-Boss_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Joy Pendant</td>
+            <td><a href="https://twwrando.com/images/7/71/Chest_at_Top_of_Hub_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/7/71/Chest_at_Top_of_Hub_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Small Key</td>
+            <td><a href="https://twwrando.com/images/7/73/Chest_Behind_Seven_Armos_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/7/73/Chest_Behind_Seven_Armos_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+        <tr>
+            <td>Treasure Chart 5</td>
+            <td><a href="https://twwrando.com/images/1/1e/Kill_All_Enemies_in_Tall_Basement_Room_on_Dungeon_Map.jpg"><img width=500px height=auto src="https://twwrando.com/images/1/1e/Kill_All_Enemies_in_Tall_Basement_Room_on_Dungeon_Map.jpg" /></a></td>
+        </tr>
+    </tbody>    
+</table>
 </details>
 
  ![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156) 
@@ -1027,7 +1316,21 @@ _Cure all 8 withered tree sprouts within 20 minutes._
 
 This one starts at Forest Haven, but you will end up visiting 8 distinct islands as you go. Each tree is mentioned on their specific island. The reward will be granted if all 8 are watered before the silent timer expires and the Forest Water is no longer sparkly.
 
-The Wii U version has a longer time limit of 30 minutes, and you can see how long the timer lasts.
+The Wii U version has a longer time limit of 30 minutes.
+
+You can see how long is left by pressing A on the bottle of Forest Water in the pause screen.
+
+<sub><i>Table scraped from <a href="https://www.zeldadungeon.net/wiki/The_Wind_Waker_Withered_Trees">Zelda Dungeon</a> and modified to fit the purposes of this guide</i></sub>
+|Order|Location|Description|
+|---|---|---|
+|1|Cliff Plateau Isles|To reach the Isles, Link will need to sail east from the Forest Haven. Once there, go up the slope of the small island, and go down into the secret cavern. To cross the platforms, they can be spun with the Deku Leaf or by gliding over to the platforms. Next, go around the wall of thorns by walking slowly so Link doesn't run into it. Then, defeat the Boko Baba to get a Baba Bud. Use it to get to the tops of the trees, and use a Fire Arrow to burn the wooden gate nearby. Use the deku leaf to glide to the gate and go up the hole.Here you will find the first tree. Water it and hop down to the boat for the next part.|
+|2|Shark Island|Warp to Southern Fairy Island and sail west. Simply run up to the island, find the tree, water it, and go back in the boat.|
+|3|Greatfish Isle|Warp here, and follow the corkscrew path to find the next tree. Water it and go back to the boat.|
+|4|Needle Rock Isle|Sail southwest from Greatfish Isle. Run up to the tree, water it, and go back to the boat.|
+|5|Private Oasis|Warp to Tower of the Gods and sail south. The withered tree is by the pool on the Private Oasis.|
+|6|Eastern Fairy Island|Warp to Tower of the Gods again and sail north this time to Eastern Fairy Island.|
+|7|Mother and Child Isles|Warp to Tingle Island and sail northwest. It is by the Goron.|
+|8|Star Island|Sail north from the Child Isle of the Mother and Child Isles. After watering the final tree, it will grow and spit out the Piece of Heart .|
 
 # The Great Sea Atlas
 
@@ -1256,7 +1559,7 @@ This is missable because each Blue ChuChu Jelly can only be encountered once, an
 |Treasure Chart 24|After getting the above chart, crawl through the gap between the charts and attempt to leave through the front door. You'll have interrupted a secret rendevous between Lenzo and Minenco. Use the Deluxe Picto Box to take a picture of the encounter, and show it to the gossiping adults by Zunari's shop for this chart.|
 |Treasure Chart 31|Using the Deluxe Picto Box, take a picture of the Full Moon. Speak to Kamo during the day (he sits on the steps) and show the picture.|
 |Treasure Chart 33|Take a picture of Minenco, and show it to her. You are allowed to re-use the rendevous encounter if it's good.|
-|Piece of Heart|Buy more trade items from Zunari. Instead of trading them, place them on the 14 pedestals around the outside of Windfall. The pedestals inside of buildings do not count for this. Once all 14 are placed, speak to Kamo on the bench by Zunari's Shop and you'll get this Piece of Heart.|
+|Piece of Heart|Buy more trade items from Zunari. Instead of trading them, place them on the 14 pedestals around the outside of Windfall. The pedestals inside of buildings do not count for this. Once all 14 are placed, speak to Kamo on the bench by Zunari's Shop and you'll get this Piece of Heart. The pedestal locations are:<br><br>3 by Sam's bench<br>2 by Zunari's shop/the stairs to the cafe<br>1 between the auction house and potion shop<br>2 overlooking the auction house and potion shop<br>6 on the brick archway over the town entrance |
 |GREG (The Green Rupee of Eternal Glory) (or 50 rupees on the Wii U version)|Salvage when you view Treasure Chart 18.|
 
 ## Pawprint Isle
@@ -1565,7 +1868,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 |-----------------|-------------|
 |Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
 |Korok|Drona is freely available on the island.|
-|Treasure Chart 27|The optional chest within the Oasis basement.|
+|100 Rupees|The optional chest within the Oasis basement (through the left crawling hole once you go down the second hole).|
+|Treasure Chart 27|The on the upper portion of the island.|
 |200 Rupees|Salvage when you view Treasure Chart 1.|
 
 ## Bomb Island
@@ -1609,8 +1913,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
-|Treasure Chart 41|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
-|Lookout Platform|Destroy the cannons, then use the Deku Leaf to reach the chest.|
+|Treasure Chart 41|Defeat all the cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Lookout Platform|Climb the platform to collect the chest.|
 |200 Rupees|Salvage when you view Treasure Chart 12.|
 
 ## Shark Island
@@ -1699,7 +2003,7 @@ Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump 
 |Blue ChuChu|By the second golf hole. This one only shows up at night.|
 |Treasure Chart 8|Complete your round of golf, then enter the grotto. The treasure is inside.
 |Treasure Chart 28|Complete your round of golf, then hookshot to the treasure chest in the middle.|
-|Lookout Platform (x2)|Both chests are free for the taking.|
+|Lookout Platform (x2)|Both chests will spawn when you press the button on the opposing platform.|
 |200 Rupees|Salvage when you view Treasure Chart 9.|
 
 ## Outset Island
@@ -1799,7 +2103,7 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 |-----------------|-------------|
 |Piece of Heart|Just get to the top of the island.|
 |Blue ChuChu|Near the Piece of Heart mentioned above.|
-|Rupee Grotto|Use the Deku Leaf or Hooshot to enter the grotto, then use the Mirror Shield to earn the reward.|
+|Rupee Chest Grotto|Use the Deku Leaf or Hooshot to enter the grotto, then use the Mirror Shield to earn the reward.|
 |Piece of Heart|Salvage when you view Treasure Chart 15.|
 
 ## Boating Course
@@ -1810,7 +2114,13 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 
 _Complete a perfect boating course run within 1 minute and 45 seconds._
 
-Pay 50 rupees to enter the boating course proper. When the time starts, immediately start sailing. You have to collect every rupee without stopping, hitting the sides of tall barrels, or getting blown up. Even then, it will be tight. Remember that you can jump on barrels to maintain most of your speed, but jumping over is generally better.
+Pay 30 rupees to enter the boating course proper. When the time starts, you will immediately start sailing. You have to collect every rupee without stopping, hitting the sides of tall barrels, or getting blown up. Even then, it will be tight. 
+
+Here are a few tips to help you:
+- You can jump on barrels to maintain most of your speed, but jumping over is generally better.
+- On the first double barrel, jump through the center to collect both rupees.
+- On the second double barrel, jump longways across it to collect both rupees.
+- You can make sharper turns if you jump and hold the direction you want to turn.
 
 Each time you complete the course, 10 seconds is taken off the time. It's not known if it can ever go below 1 minute 45 seconds, but it hasn't been tested that far. Consider saving before doing multiple attempts in a row.
 
@@ -1956,9 +2266,9 @@ Any of the non-unique mini-bosses can found in the Savage Labyrinth.
 
 |User/Creature|Location|
 |-------------|--------|
-|Darknut|Tower of the Gods (miniboss), Overlook Island, Stone Watcher Island, Shark Island, Ice Ring Isle, Wind Temple|
+|Darknut|Tower of the Gods (miniboss), Overlook Island, Stone Watcher Island, Shark Island, Wind Temple|
 |Gohdan|Tower of the Gods Boss. Unlike other bosses, you can return after this one is defeated and get a picture then.|
-|Darknut|Earth Temple (yes, this is a different variation). Possible sightings may include the Savage Labyrinth, but this has not been tested.|
+|Darknut|This is the shield variation. Earth Temple, Wind Temple, Hyrule Castle, Savage Labrinth, Ice Ring Isle.|
 |Wizzrobe|Any basic variant will do. They first appear in Temple of the Gods, but the Great Sea platforms may offer good solo opportunities for pictures.|
 |Red Wizzrobe|Wind Temple Miniboss. Unlike other mini-bosses, this one only appears here. VERY annoying to capture in a pictograph: make sure no other enemy is in the frame!|
 |Mighty Darknut|Hyrule Castle's final dive|
