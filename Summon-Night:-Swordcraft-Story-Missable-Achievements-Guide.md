@@ -94,13 +94,13 @@ Kenon’s axe is the only breakable weapon from that category to worry about for
 
 **Shatter all of Ureksa's weapons, then craft them**
 
-**_Missable achievement #3, and doubles as a major breakable weapon alert._** You will be confronting Ureska three separate times throughout the game, with the first time being in the volcano on Day 8. All of his weapons are spears, making it the category with the most breakable weapons compared to the others. **_You MUST break his first spear, Ureksa Spear, along with the second spear Ureksa Spear EX on Day 9!_** Those two spears are the only truly missable breakable weapons in the whole game, as his third weapon Neo Ureksa Spear is available in the exhibition match on Day 13 if you don’t shatter it on Day 12.
+**_Missable achievement #3, and doubles as a major breakable weapon alert._** You will be confronting Ureska three separate times throughout the game, with the first time being in the volcano on Day 8. All of his weapons are spears, making it the category with the most breakable weapons compared to the others. **_You MUST break his first spear, Ureksa Spear, along with the second spear Ureksa Spear EX on Day 9!_** Those two spears are the only truly missable breakable weapons in the whole game, as his third weapon Neo Ureksa Spear is available either on Day 12, or in the exhibition match on Day 13.
 
 ![](https://media.retroachievements.org/Badge/49756.png) [Lubert Lieutenant (10)]( https://retroachievements.org/achievement/49140)
 
 **Shatter Lubert's weapon, then craft it**
 
-**_Breakable weapon alert._** Lubert is fought during the events of Day 10, making him the only other opponent besides Varil who is fought outside the tournament. His weapon is the second drill to be acquired this way.
+**_Breakable weapon alert._** Lubert is fought during the events of Day 10, making him the only other opponent besides Varil and Ureska who is fought outside the tournament. His weapon is the second drill to be acquired this way.
 
 ![](https://media.retroachievements.org/Badge/49759.png) [Sanary Sensation (10)]( https://retroachievements.org/achievement/49141)
 
