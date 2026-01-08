@@ -184,6 +184,8 @@ This section will pick up where that video left off and explain some intermediat
 
 ## Useful Resources
 
+* I have created a [Pokemon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?gid=2086709801#gid=2086709801) for use with this set. Currently, only the Pokedex is finished, but I plan to add items and trainers as well. 
+  * The Pokedex section links to each Pokemon on the Serebii Generation 1 Pokedex, allowing you to see Red-specific location information and levelup movesets. It also lists the most efficient way to catch each Pokemon, keeping in mind requirements for certain achievements like in-game trades and catching Pokemon in Cerulean Cave.
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough and accessible source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which definitely won't be accurate for Generation 1. Usually there will be a button to view different generations, if applicable.
 * [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined and Gen 1-specific experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
@@ -192,7 +194,8 @@ This section will pick up where that video left off and explain some intermediat
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Bulbapedia lists the items in a single easy-to-parse box, while StrategyWiki tends to include them throughout the text, and has labeled maps for many areas. Choose which style you prefer. Bulbapedia also has the advantage of being specific to Red and Blue, whereas StrategyWiki includes Yellow, which may be slightly more confusing.
 * This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and additionally provides in-depth explanations of Gen 1 mechanics and glitches, and viability rankings for each Pokemon. It also has labeled maps for every area, which is excellent for keeping track of items and trainers.
 * [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 1 mechanics, as well as every other generation. Of particular interest for this set are the [Gen 1 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-i-catch-rate) and the [Gen 1 Safari Zone Calculator](https://www.dragonflycave.com/mechanics/gen-i-safari-zone).
-
+* * [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) has created a customizable interactive map that you can use to track found items and battled trainers. Unfortunately, free users can only track up to 100 map items. Still, even to free users it may be useful in combination with Fabio Attard's checklist linked above.
+  * 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
@@ -660,7 +663,7 @@ _Defeat Lt. Surge on Set Mode without using items in battle and without using Po
 
 *This achievement is missable if you defeat Lt. Surge without fulfilling the conditions.*
 
-Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu in particular is a threat with it's Thunderbolt and high Special. Here are a few strategies to get by.
+Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu in particular is a threat with its Thunderbolt and high Special. Here are a few strategies to get by:
 
 * As blood and Dragonskhan mention in the comments, Ground types will completely wall Raichu. If you need one, you can head east of Vermilion to Diglett's Cave to grab a Diglett. You can also find level ~30 Dugtrio, but they are above the level cap. Watch out for Screech from Voltorb and Quick Attack from Pikachu, though. If you have 2 Ground Pokemon, you should be in the clear.
 * Ivysaur (and other Grass types) resists Electric moves (Bulbasaur fans stay winning), allowing you to whittle down the first two Pokemon.
@@ -1638,7 +1641,7 @@ After defeating the Elite 4, get ready to head to Cerulean Cave. You're going to
 _Without resetting and without leaving the cave, catch one of every Pokémon available in Cerulean Cave besides Mewtwo and fishing Pokémon without using the Master Ball._
 </pre></big>
 
-For this achievement, you'll have to catch all 15 of the cave encounters (i.e. not surfing or fishing) in Cerulean Cave without leaving the cave. This also doesn't include Mewtwo. User tomojin has created an excellent checklist, reproduced here (slightly altered to include Sandslash, as Jonny8567 notes):
+For this achievement, you'll have to catch all 15 of the cave encounters (i.e. not surfing or fishing) in Cerulean Cave without leaving the cave. This also doesn't include Mewtwo. User tomojin has created an excellent checklist, reproduced here:
 
 
 
