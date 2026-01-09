@@ -13,20 +13,29 @@
 |**Set Developers**| [Altomar](https://retroachievements.org/user/Altomar),[GameDragon](https://retroachievements.org/user/GameDragon)
 |**Guide Author**| [TrashCity](https://retroachievements.org/user/TrashCity)
 
+- [Synopsis](#synopsis)
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Act 0 - Deku Tree and meeting Zelda](#Act-0-Deku-Tree-and-meeting-Zelda)
 # Introduction
 Welcome to grand journey of The Legend of Zelda: Ocarina of Time RA guide, if you are a first time player wanting to learn the ropes without  ease or long time veteran seeking out forgotten relics of your past this guide should help you with your mastery! This guide will focus on obtaining every achievement, when to center your attention on missables and a 3 heart guide for new players worried about it for their mastery! 
 
+This guide will be in split up into three sections:
+1. 100% run
+2. Collectable Roundup 
+3. 3 Heart Challenge 
+
+The guide will be geared for more the causal player experince, for the golden skullulas and heart pieces a checklist will added with a simple note how where/how to obtain the collectable. Those items you can find at your own pace and wouldn't stress on the 100% run. The guide will not help the players through puzzles or dungeons unless an achievement asks for it.  Follow this guide and you will be throwing Deku nuts at Ganon in no time with this guide! 
+
+
+# Getting Started
 It's recommended to do two playthroughs for the mastery, the first playthrough being a full 100% run focusing on collectables: Heart Pieces, Golden Skullulas, Dungeon Chests, etc. The second playthrough would be the 3 heart run, if a veteran you could do the whole game in one single playthrough. It is not recommended for causal players due to the pure backtracking you would have to do, More information about the 3 heart run below. 
 
-This guide will be in split up into three sections
-
--100% run
-
--Collectable Roundup 
-
--3 heart challenge 
-
-If you follow the guide you should get every achievement in order without any trouble
+Few helpful tips below: 
+1. Make sure to use the saving to your advantage, any time you save in the main menu it will save any item you collect or key you grab in a dungeon. If you are dealing with a hard missable you can copy your save file and move it over to the two other slots and move on with your save file to come back. One you exit the game after saving the game will either put you at the start of the dungeon or:
+- Young link: Link's House[Kokiri Forest] 
+- Adult Link: Temple of Time 
+2. If you are struggling with the game, the guide will help you become better equipped with items. Don't be afraid to use fairy's as an extra life system, using a fairy doesn't count towards the death count so the more bottles you have the more extra lives you are holding!  
 
 # Act 0 - Deku Tree and meeting Zelda
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
