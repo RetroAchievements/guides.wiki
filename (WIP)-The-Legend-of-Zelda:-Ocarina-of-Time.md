@@ -1,3 +1,20 @@
+Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Set Difficulty|Number between 1 to 10|
+|Approximate time to master|Time needed in hours|
+|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
+|Number of missable achievements|If the number is less than 5, specify the achievements|
+|Does difficulty affect achievements?|Yes/No/Not applicable|
+|Hardest achievement of the set|Achievement name here|
+
+# 2) Introduction
+
+In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
 
