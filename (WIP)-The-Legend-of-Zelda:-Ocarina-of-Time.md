@@ -1,4 +1,4 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+![Banner](https://cdn2.steamgriddb.com/hero/4da04049a062f5adfe81b67dd755cecc.png)
 
 # 1) Synopsis
 
