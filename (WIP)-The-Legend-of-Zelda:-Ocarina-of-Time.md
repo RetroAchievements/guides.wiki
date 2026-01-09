@@ -1,19 +1,20 @@
-![Banner](https://cdn2.steamgriddb.com/hero/4da04049a062f5adfe81b67dd755cecc.png)
+![Banner](https://www.steamgriddb.com/hero/681)
 
-# 1) Synopsis
+Synopsis
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours|
-|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
-|Number of missable achievements|If the number is less than 5, specify the achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Set Difficulty|6-7|
+|Approximate time to master|30-45 Hours|
+|Minimum numbers of playthroughs needed|1-2|
+|Number of missable achievements|27|
+|Does difficulty affect achievements?|N/A|
+|Hardest achievement of the set|[Race Against the Clock (10)](https://retroachievements.org/achievement/48916)|
+|**Set Developers**| [Altomar](https://retroachievements.org/user/Altomar),[https://retroachievements.org/user/GameDragon)
+|**Guide Author**| [TrashCity](https://retroachievements.org/user/TrashCity)
 
-# 2) Introduction
+ Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
