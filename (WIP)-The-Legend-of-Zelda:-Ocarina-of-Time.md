@@ -37,7 +37,7 @@ Few helpful tips below:
 - Adult Link: Temple of Time 
 2. If you are struggling with the game, the guide will help you become better equipped with items. Don't be afraid to use fairy's as an extra life system, using a fairy doesn't count towards the death count so the more bottles you have the more extra lives you are holding!  
 
-# Act 0 - Deku Tree and meeting Zelda
+# Act 0 - Deku Tree and Meeting Zelda
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
 
 <big><pre>
@@ -85,7 +85,7 @@ _Help Malon locate her father_
 _Meet Princess Zelda for the first time_
 </pre></big>
 
-# Act 1 
+# Act 1 Dodongo's Cavern
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
 
@@ -254,6 +254,7 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 _Receive the Spiritual Stone of Fire_
 </pre></big>
 
+# Act 2 Inside Jabu-Jabu's Belly
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158161.png">
 
@@ -358,6 +359,7 @@ _Defeat Barinade without getting hit_
 _Receive the Spiritual Stone of Water_
 </pre></big>
 
+# Act 3 Child Link Cleanup 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158170.png">
 
@@ -406,6 +408,7 @@ _Listen to all 32 rumors from the Gossip Stones around the world in one session_
 _Transform into Adult Link_
 </pre></big>
 
+# Act 4 Seven Years Later
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158128.png">
 
@@ -454,6 +457,7 @@ _Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
 _Awake Saria and obtain the Forest Medallion_
 </pre></big>
 
+# Act 5 Fire & Water Temples
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158177.png">
 
@@ -606,6 +610,7 @@ _Defeat Morpha without falling into the water or getting captured by its tentacl
 _Obtain the Water Medallion from Princess Ruto_
 </pre></big>
 
+# Act 6 Shadow & Spirt Temples 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158209.png">
 
@@ -742,6 +747,7 @@ _Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield witho
 _Awake Nabooru and obtain the Spirit Medallion_
 </pre></big>
 
+# Act 7 Final Fight
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158143.png">
 
@@ -799,12 +805,7 @@ _Defeat Ganon without getting hit and with 3 hearts only_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158213.png">
 
-<big><pre>
-[Blind Explorer (25)](https://retroachievements.org/achievement/49293)
-_Complete the Game without getting any Map or Compass, without skipping any medallion and with 3 hearts only_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158204.png">
@@ -813,5 +814,16 @@ _Complete the Game without getting any Map or Compass, without skipping any meda
 [Cartographer (10)](https://retroachievements.org/achievement/49294)
 _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 </pre></big>
+
+# Collectable Roundup 
+
+# 3 Heart Challenge 
+
+
+<big><pre>
+[Blind Explorer (25)](https://retroachievements.org/achievement/49293)
+_Complete the Game without getting any Map or Compass, without skipping any medallion and with 3 hearts only_
+</pre></big>
+
 
     
