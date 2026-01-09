@@ -14,9 +14,21 @@
 |**Guide Author**| [TrashCity](https://retroachievements.org/user/TrashCity)
 
 # Introduction
+Welcome to grand journey of The Legend of Zelda: Ocarina of Time RA guide, if you are a first time player wanting to learn the ropes without  ease or long time veteran seeking out forgotten relics of your past this guide should help you with your mastery! This guide will focus on obtaining every achievement, when to center your attention on missables and a 3 heart guide for new players worried about it for their mastery! 
 
+It's recommended to do two playthroughs for the mastery, the first playthrough being a full 100% run focusing on collectables: Heart Pieces, Golden Skullulas, Dungeon Chests, etc. The second playthrough would be the 3 heart run, if a veteran you could do the whole game in one single playthrough. It is not recommended for causal players due to the pure backtracking you would have to do, More information about the 3 heart run below. 
 
+This guide will be in split up into three sections
 
+-100% run
+
+-Collectable Roundup 
+
+-3 heart challenge 
+
+If you follow the guide you should get every achievement in order without any trouble
+
+# Act 0 - Deku Tree and meeting Zelda
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
 
 <big><pre>
@@ -64,6 +76,7 @@ _Help Malon locate her father_
 _Meet Princess Zelda for the first time_
 </pre></big>
 
+# Act 1 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
 
