@@ -17,6 +17,14 @@
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
 - [Act 0 - Deku Tree and meeting Zelda](#Act-0-Deku-Tree-and-meeting-Zelda)
+- [Act 1 - Dodongo's Cavern](#Act-1-Dodongo's-Cavern)
+- [Act 2 - Inside Jabu-Jabu's Belly](#Act-2-Inside-Jabu-Jabu's-Belly)
+- [Act 4 - Seven Years Later](#Act-4-Seven-Years-Later)
+- [Act 5 - Fire & Water Temples](#Act-5-Fire-&-Water-Temples)
+- [Act 6 - Shadow & Spirt Temples](#Act-6-Shadow-&-Spirt=Temples)
+- [Act 7 - Final Fight](#Act-7-Final-Fight)
+- [Collectable Roundup](#Collectable-Roundup)
+- [3 Heart Challenge](#3Heart-Challenge)
 # Introduction
 Welcome to grand journey of The Legend of Zelda: Ocarina of Time RA guide, if you are a first time player wanting to learn the ropes without  ease or long time veteran seeking out forgotten relics of your past this guide should help you with your mastery! This guide will focus on obtaining every achievement, when to center your attention on missables and a 3 heart guide for new players worried about it for their mastery! 
 
@@ -85,7 +93,7 @@ _Help Malon locate her father_
 _Meet Princess Zelda for the first time_
 </pre></big>
 
-# Act 1 Dodongo's Cavern
+# Act 1 - Dodongo's Cavern
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
 
@@ -159,53 +167,6 @@ _Feel the wrath of the cuccos in Kakariko Village_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158194.png">
-
-<big><pre>
-[A Man's Best Friend (5)](https://retroachievements.org/achievement/48243)
-_Collect 10 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
-
-<big><pre>
-[Secrets Detector (5)](https://retroachievements.org/achievement/48244)
-_Collect 20 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
-
-<big><pre>
-[A Woman's Best Friend (5)](https://retroachievements.org/achievement/48245)
-_Collect 30 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
-
-<big><pre>
-[Bombchu (5)](https://retroachievements.org/achievement/48246)
-_Collect 40 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158198.png">
-
-<big><pre>
-[My Broken Heart (10)](https://retroachievements.org/achievement/48247)
-_Collect 50 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158199.png">
-
-<big><pre>
-[Family Reunion (25)](https://retroachievements.org/achievement/48248)
-_Collect 100 Gold Skulltulas and obtain your final reward_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158121.png">
 
@@ -254,7 +215,7 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 _Receive the Spiritual Stone of Fire_
 </pre></big>
 
-# Act 2 Inside Jabu-Jabu's Belly
+# Act 2 - Inside Jabu-Jabu's Belly
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158161.png">
 
@@ -359,7 +320,7 @@ _Defeat Barinade without getting hit_
 _Receive the Spiritual Stone of Water_
 </pre></big>
 
-# Act 3 Child Link Cleanup 
+# Act 3 - Child Link Cleanup 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158170.png">
 
@@ -457,7 +418,7 @@ _Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
 _Awake Saria and obtain the Forest Medallion_
 </pre></big>
 
-# Act 5 Fire & Water Temples
+# Act 5 - Fire & Water Temples
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158177.png">
 
@@ -506,13 +467,7 @@ _Obtain the Gerudo's Membership Card_
 _Obtain a Goron Tunic_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158739.png">
-
-<big><pre>
-[Whac-A-Mole (10)](https://retroachievements.org/achievement/48913)
-_Defeat Volvagia using only the Megaton Hammer and without healing with 3 hearts only_
-</pre></big>
+   
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158131.png">
@@ -530,30 +485,8 @@ _Defeat Volvagia without wearing the Goron Tunic_
 _Awake Darunia and obtain the Fire Medallion_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/240846.png">
-
-<big><pre>
-[Race Against the Clock (10)](https://retroachievements.org/achievement/48916)
-_Defeat Barinade in less than 1:51 with 3 hearts only_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158207.png">
-
-<big><pre>
-[Dodgeball (10)](https://retroachievements.org/achievement/48917)
-_Defeat Phantom Ganon without healing and with 3 hearts only_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158205.png">
-
-<big><pre>
-[Dangerously Delicious (10)](https://retroachievements.org/achievement/48918)
-_Defeat King Dodongo before he breathes fire without using Bombs from your bag or taking damage, with 3 hearts only_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158134.png">
 
@@ -610,15 +543,8 @@ _Defeat Morpha without falling into the water or getting captured by its tentacl
 _Obtain the Water Medallion from Princess Ruto_
 </pre></big>
 
-# Act 6 Shadow & Spirt Temples 
+# Act 6 - Shadow & Spirt Temples 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158209.png">
-
-<big><pre>
-[Tentacles of the Deep (10)](https://retroachievements.org/achievement/48948)
-_Defeat Morpha without falling into water or taking damage with 3 hearts only_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158183.png">
 
@@ -668,13 +594,6 @@ _Awake Impa and obtain the Shadow Medallion_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158210.png">
-
-<big><pre>
-[Invisible Stalker (10)](https://retroachievements.org/achievement/49020)
-_Defeat Bongo Bongo without using the Lens of Truth and without healing with 3 hearts only_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158187.png">
 
@@ -732,12 +651,6 @@ _Defeat the Twinrova Sisters without falling from the platform or reviving [you 
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158211.png">
-
-<big><pre>
-[Double Trouble (10)](https://retroachievements.org/achievement/49262)
-_Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield without using Fairies and with 3 hearts only_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158142.png">
@@ -747,7 +660,7 @@ _Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield witho
 _Awake Nabooru and obtain the Spirit Medallion_
 </pre></big>
 
-# Act 7 Final Fight
+# Act 7 - Final Fight
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158143.png">
 
@@ -757,12 +670,6 @@ _Meet Princess Zelda one last time before the final showdown_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158191.png">
-
-<big><pre>
-[Plenty of Hearts (10)](https://retroachievements.org/achievement/49287)
-_Obtain all 20 hearts_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158192.png">
@@ -797,12 +704,6 @@ _Defeat Ganon with 1 heart or less remaining without using Fairies or Bombs_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158212.png">
-
-<big><pre>
-[Dark Lord (25)](https://retroachievements.org/achievement/49292)
-_Defeat Ganon without getting hit and with 3 hearts only_
-</pre></big>
 
     
 
@@ -817,8 +718,123 @@ _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 
 # Collectable Roundup 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158194.png">
+
+<big><pre>
+[A Man's Best Friend (5)](https://retroachievements.org/achievement/48243)
+_Collect 10 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
+
+<big><pre>
+[Secrets Detector (5)](https://retroachievements.org/achievement/48244)
+_Collect 20 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
+
+<big><pre>
+[A Woman's Best Friend (5)](https://retroachievements.org/achievement/48245)
+_Collect 30 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
+
+<big><pre>
+[Bombchu (5)](https://retroachievements.org/achievement/48246)
+_Collect 40 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158198.png">
+
+<big><pre>
+[My Broken Heart (10)](https://retroachievements.org/achievement/48247)
+_Collect 50 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158199.png">
+
+<big><pre>
+[Family Reunion (25)](https://retroachievements.org/achievement/48248)
+_Collect 100 Gold Skulltulas and obtain your final reward_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158191.png">
+
+<big><pre>
+[Plenty of Hearts (10)](https://retroachievements.org/achievement/49287)
+_Obtain all 20 hearts_
+</pre></big>
+
 # 3 Heart Challenge 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158205.png">
+
+<big><pre>
+[Dangerously Delicious (10)](https://retroachievements.org/achievement/48918)
+_Defeat King Dodongo before he breathes fire without using Bombs from your bag or taking damage, with 3 hearts only_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/240846.png">
+
+<big><pre>
+[Race Against the Clock (10)](https://retroachievements.org/achievement/48916)
+_Defeat Barinade in less than 1:51 with 3 hearts only_
+</pre></big>
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158207.png">
+
+<big><pre>
+[Dodgeball (10)](https://retroachievements.org/achievement/48917)
+_Defeat Phantom Ganon without healing and with 3 hearts only_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158739.png">
+
+<big><pre>
+[Whac-A-Mole (10)](https://retroachievements.org/achievement/48913)
+_Defeat Volvagia using only the Megaton Hammer and without healing with 3 hearts only_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158209.png">
+
+<big><pre>
+[Tentacles of the Deep (10)](https://retroachievements.org/achievement/48948)
+_Defeat Morpha without falling into water or taking damage with 3 hearts only_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158210.png">
+
+<big><pre>
+[Invisible Stalker (10)](https://retroachievements.org/achievement/49020)
+_Defeat Bongo Bongo without using the Lens of Truth and without healing with 3 hearts only_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158211.png">
+
+<big><pre>
+[Double Trouble (10)](https://retroachievements.org/achievement/49262)
+_Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield without using Fairies and with 3 hearts only_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158212.png">
+
+<big><pre>
+[Dark Lord (25)](https://retroachievements.org/achievement/49292)
+_Defeat Ganon without getting hit and with 3 hearts only_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158213.png">
 
 <big><pre>
 [Blind Explorer (25)](https://retroachievements.org/achievement/49293)
