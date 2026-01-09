@@ -1,6 +1,6 @@
-![Banner](https://www.steamgriddb.com/hero/681)
+![Banner](https://cdn2.steamgriddb.com/hero_thumb/1595af6435015c77a7149e92a551338e.jpg)
 
-Synopsis
+# Synopsis
 
 |   |   |
 |:--|:--|
@@ -10,10 +10,10 @@ Synopsis
 |Number of missable achievements|27|
 |Does difficulty affect achievements?|N/A|
 |Hardest achievement of the set|[Race Against the Clock (10)](https://retroachievements.org/achievement/48916)|
-|**Set Developers**| [Altomar](https://retroachievements.org/user/Altomar),[https://retroachievements.org/user/GameDragon)
+|**Set Developers**| [Altomar](https://retroachievements.org/user/Altomar),[GameDragon](https://retroachievements.org/user/GameDragon)
 |**Guide Author**| [TrashCity](https://retroachievements.org/user/TrashCity)
 
- Introduction
+# Introduction
 
 
 
