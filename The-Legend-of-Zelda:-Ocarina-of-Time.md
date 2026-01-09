@@ -1,0 +1,777 @@
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
+
+<big><pre>
+[Spider Net (10)](https://retroachievements.org/achievement/48057)
+_Defeat Queen Gohma before she can retreat to the ceiling_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158118.png">
+
+<big><pre>
+[Entrusted Mission (5)](https://retroachievements.org/achievement/48074)
+_Receive the Spiritual Stone of the Forest_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158148.png">
+
+<big><pre>
+[Sniper Fury (5)](https://retroachievements.org/achievement/48106)
+_Obtain a reward from the Shooting Gallery as Young Link_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158149.png">
+
+<big><pre>
+[Who Let the Dogs Out (5)](https://retroachievements.org/achievement/48107)
+_Help a lady locate her lost puppy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158119.png">
+
+<big><pre>
+[Rise and Shine!! (5)](https://retroachievements.org/achievement/48108)
+_Help Malon locate her father_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158120.png">
+
+<big><pre>
+[A Royal Autograph (5)](https://retroachievements.org/achievement/48109)
+_Meet Princess Zelda for the first time_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
+
+<big><pre>
+[Super Cucco Catching (5)](https://retroachievements.org/achievement/48113)
+_Obtain a reward from the Lon Lon Ranch minigame_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158150.png">
+
+<big><pre>
+[Money Solves Everything (5)](https://retroachievements.org/achievement/48160)
+_Bribe the guard in front of the gate to gain entry to the courtyard_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158151.png">
+
+<big><pre>
+[Troublemaker (5)](https://retroachievements.org/achievement/48161)
+_Anger a guard inside of the castle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158153.png">
+
+<big><pre>
+[You Make Me Feel So Good (5)](https://retroachievements.org/achievement/48162)
+_Obtain some nutritious milk from a healthy cow_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158154.png">
+
+<big><pre>
+[Bullseye!! (5)](https://retroachievements.org/achievement/48224)
+_Obtain the Bullet Bag upgrade in the Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158155.png">
+
+<big><pre>
+[You Can Be a Star (5)](https://retroachievements.org/achievement/48225)
+_Obtain the final reward from the Ocarina Playing minigame in the Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158157.png">
+
+<big><pre>
+[Shield Raider (5)](https://retroachievements.org/achievement/48226)
+_Obtain the Hylian Shield for free instead of buying it_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158158.png">
+
+<big><pre>
+[Catch Me If You Can (5)](https://retroachievements.org/achievement/48241)
+_Obtain a reward from Anju for catching her cuccos in Kakariko Village_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158159.png">
+
+<big><pre>
+[Cuccos' Revenge (5)](https://retroachievements.org/achievement/48242)
+_Feel the wrath of the cuccos in Kakariko Village_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158194.png">
+
+<big><pre>
+[A Man's Best Friend (5)](https://retroachievements.org/achievement/48243)
+_Collect 10 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
+
+<big><pre>
+[Secrets Detector (5)](https://retroachievements.org/achievement/48244)
+_Collect 20 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
+
+<big><pre>
+[A Woman's Best Friend (5)](https://retroachievements.org/achievement/48245)
+_Collect 30 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
+
+<big><pre>
+[Bombchu (5)](https://retroachievements.org/achievement/48246)
+_Collect 40 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158198.png">
+
+<big><pre>
+[My Broken Heart (10)](https://retroachievements.org/achievement/48247)
+_Collect 50 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158199.png">
+
+<big><pre>
+[Family Reunion (25)](https://retroachievements.org/achievement/48248)
+_Collect 100 Gold Skulltulas and obtain your final reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158121.png">
+
+<big><pre>
+[Dance Into the Fire (5)](https://retroachievements.org/achievement/48249)
+_Visit Darunia in Goron City and obtain a gift_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158133.png">
+
+<big><pre>
+[Bring Me to the Bottom of the Oceans (5)](https://retroachievements.org/achievement/48254)
+_Obtain the Iron Boots_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158156.png">
+
+<big><pre>
+[Bunches of Twigs (5)](https://retroachievements.org/achievement/48255)
+_Purchase more Deku Sticks from the Deku Merchant in Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158144.png">
+
+<big><pre>
+[Home Sweet Home (25)](https://retroachievements.org/achievement/48275)
+_Banish Ganon to the void of the Evil Realm_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158122.png">
+
+<big><pre>
+[Bombalicious (10)](https://retroachievements.org/achievement/48277)
+_Defeat King Dodongo before he breathes fire without using Bombs from your bag_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158123.png">
+
+<big><pre>
+[Soul Brothers (5)](https://retroachievements.org/achievement/48278)
+_Receive the Spiritual Stone of Fire_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158161.png">
+
+<big><pre>
+[Walking on a Tightrope (5)](https://retroachievements.org/achievement/48279)
+_Open any chest in Goron City's boulder room without destroying the entrance blockade_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158160.png">
+
+<big><pre>
+[Roll Roll and Away (5)](https://retroachievements.org/achievement/48336)
+_Obtain the Bomb Bag upgrade in Goron City_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158162.png">
+
+<big><pre>
+[You Spin Me Round (5)](https://retroachievements.org/achievement/48341)
+_Learn the Spin Attack technique_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158163.png">
+
+<big><pre>
+[Bombchu Bowling Star (5)](https://retroachievements.org/achievement/48342)
+_Obtain the Bomb Bag upgrade at the Bombchu Bowling Alley_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158164.png">
+
+<big><pre>
+[Mouse Ka-Boom (5)](https://retroachievements.org/achievement/48343)
+_Obtain some Bombchus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158165.png">
+
+<big><pre>
+[On Fire (5)](https://retroachievements.org/achievement/48344)
+_Learn Din's Fire_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/511029.png">
+
+<big><pre>
+[Stocking Nuts (5)](https://retroachievements.org/achievement/48345)
+_Purchase a Deku Nuts upgrade in the Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158167.png">
+
+<big><pre>
+[Magic Beans (5)](https://retroachievements.org/achievement/48346)
+_Obtain a Magic Bean_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158561.png">
+
+<big><pre>
+[The Way the World Learns to Dive (5)](https://retroachievements.org/achievement/48347)
+_Obtain a reward from the Zora's Diving minigame_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158200.png">
+
+<big><pre>
+[Fishing Lessons (5)](https://retroachievements.org/achievement/48348)
+_Catch a fish that weighs at least 10 pounds as Young Link_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158169.png">
+
+<big><pre>
+[Take Me Away (5)](https://retroachievements.org/achievement/48416)
+_Learn Farore's Wind_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158124.png">
+
+<big><pre>
+[Rolling Thunder (10)](https://retroachievements.org/achievement/48417)
+_Defeat Barinade without getting hit_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158125.png">
+
+<big><pre>
+[Wedding Band (5)](https://retroachievements.org/achievement/48418)
+_Receive the Spiritual Stone of Water_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158170.png">
+
+<big><pre>
+[A Pretty Face (5)](https://retroachievements.org/achievement/48423)
+_Obtain the Deku Sticks upgrade from the Deku Scrub Brothers in the Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158126.png">
+
+<big><pre>
+[Damsel in Distress (5)](https://retroachievements.org/achievement/48512)
+_Witness Zelda's great escape and obtain a royal heirloom_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158171.png">
+
+<big><pre>
+[Last Breath (5)](https://retroachievements.org/achievement/48513)
+_Receive some news from a dying guard in his final moments_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158172.png">
+
+<big><pre>
+[Happy Mask Salesman (5)](https://retroachievements.org/achievement/48514)
+_Complete the Happy Mask Salesman quest and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
+
+<big><pre>
+[Lifestyle and Stones (10)](https://retroachievements.org/achievement/48515)
+_Listen to all 32 rumors from the Gossip Stones around the world in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158127.png">
+
+<big><pre>
+[Hero of Time (5)](https://retroachievements.org/achievement/48516)
+_Transform into Adult Link_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158128.png">
+
+<big><pre>
+[The Great Escape (5)](https://retroachievements.org/achievement/48582)
+_Ride Epona on Hyrule Field_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158174.png">
+
+<big><pre>
+[Hook Me Away (5)](https://retroachievements.org/achievement/48583)
+_Obtain the Hookshot_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158175.png">
+
+<big><pre>
+[Ghost Chaser (5)](https://retroachievements.org/achievement/48584)
+_Complete Dampe's race in 1 minute or less_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158176.png">
+
+<big><pre>
+[Jump Over (5)](https://retroachievements.org/achievement/48585)
+_Complete the obstacle course at Lon Lon Ranch and obtain a reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158129.png">
+
+<big><pre>
+[Drunken Master (10)](https://retroachievements.org/achievement/48818)
+_Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158130.png">
+
+<big><pre>
+[Awakening (5)](https://retroachievements.org/achievement/48819)
+_Awake Saria and obtain the Forest Medallion_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158177.png">
+
+<big><pre>
+[Pierre the Wanderer (5)](https://retroachievements.org/achievement/48820)
+_Obtain the services of Pierre the Scarecrow_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158178.png">
+
+<big><pre>
+[Poe Collector (10)](https://retroachievements.org/achievement/48821)
+_Catch all 10 Big Poes and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158179.png">
+
+<big><pre>
+[Drunkard (5)](https://retroachievements.org/achievement/48822)
+_Obtain all 4 Bottles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158180.png">
+
+<big><pre>
+[Sniper Elite (5)](https://retroachievements.org/achievement/48823)
+_Obtain a reward at the Shooting Gallery as Adult Link_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158139.png">
+
+<big><pre>
+[Gerudo's Fan Club (5)](https://retroachievements.org/achievement/48896)
+_Obtain the Gerudo's Membership Card_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158181.png">
+
+<big><pre>
+[Heat Resistant Tunic (5)](https://retroachievements.org/achievement/48912)
+_Obtain a Goron Tunic_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158739.png">
+
+<big><pre>
+[Whac-A-Mole (10)](https://retroachievements.org/achievement/48913)
+_Defeat Volvagia using only the Megaton Hammer and without healing with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158131.png">
+
+<big><pre>
+[Hot Hot Hot (10)](https://retroachievements.org/achievement/48914)
+_Defeat Volvagia without wearing the Goron Tunic_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158132.png">
+
+<big><pre>
+[Eternal Brothers (5)](https://retroachievements.org/achievement/48915)
+_Awake Darunia and obtain the Fire Medallion_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/240846.png">
+
+<big><pre>
+[Race Against the Clock (10)](https://retroachievements.org/achievement/48916)
+_Defeat Barinade in less than 1:51 with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158207.png">
+
+<big><pre>
+[Dodgeball (10)](https://retroachievements.org/achievement/48917)
+_Defeat Phantom Ganon without healing and with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158205.png">
+
+<big><pre>
+[Dangerously Delicious (10)](https://retroachievements.org/achievement/48918)
+_Defeat King Dodongo before he breathes fire without using Bombs from your bag or taking damage, with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158134.png">
+
+<big><pre>
+[A Breath of Fresh Air (5)](https://retroachievements.org/achievement/48941)
+_Obtain a Zora Tunic_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158182.png">
+
+<big><pre>
+[Kiss That Frog (5)](https://retroachievements.org/achievement/48942)
+_Get a kiss from King Zora_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158562.png">
+
+<big><pre>
+[Expert Angler (5)](https://retroachievements.org/achievement/48943)
+_Catch a large fish and obtain a golden reward as Adult Link_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158202.png">
+
+<big><pre>
+[Mischievous Hero (5)](https://retroachievements.org/achievement/48944)
+_Have the pond owner lose his hat permanently_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158203.png">
+
+<big><pre>
+[Accomplished Angler (10)](https://retroachievements.org/achievement/48945)
+_Catch the rare Hyrule Loach_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158135.png">
+
+<big><pre>
+[Day of the Tentacles (10)](https://retroachievements.org/achievement/48946)
+_Defeat Morpha without falling into the water or getting captured by its tentacle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158136.png">
+
+<big><pre>
+[Bride to Be (5)](https://retroachievements.org/achievement/48947)
+_Obtain the Water Medallion from Princess Ruto_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158209.png">
+
+<big><pre>
+[Tentacles of the Deep (10)](https://retroachievements.org/achievement/48948)
+_Defeat Morpha without falling into water or taking damage with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158183.png">
+
+<big><pre>
+[The Flaming Arrow (5)](https://retroachievements.org/achievement/48949)
+_Obtain the Fire Arrow_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158184.png">
+
+<big><pre>
+[The Fabulous Froggish Tenors (5)](https://retroachievements.org/achievement/48950)
+_Complete the Frog minigame on Zora's River_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158185.png">
+
+<big><pre>
+[Seeing Is Believing (5)](https://retroachievements.org/achievement/48951)
+_Obtain the Lens of Truth_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158186.png">
+
+<big><pre>
+[Biggoron's Sword (10)](https://retroachievements.org/achievement/48975)
+_Obtain the Biggoron's Sword_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158137.png">
+
+<big><pre>
+[Invisible One (10)](https://retroachievements.org/achievement/49018)
+_Defeat Bongo Bongo without using the Lens of Truth or getting trapped by his hands_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158138.png">
+
+<big><pre>
+[The Shadow of the Hylians (5)](https://retroachievements.org/achievement/49019)
+_Awake Impa and obtain the Shadow Medallion_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158210.png">
+
+<big><pre>
+[Invisible Stalker (10)](https://retroachievements.org/achievement/49020)
+_Defeat Bongo Bongo without using the Lens of Truth and without healing with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158187.png">
+
+<big><pre>
+[Ultimate Horse Master (10)](https://retroachievements.org/achievement/49040)
+_Complete the Horseback Archery minigame and obtain the top reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158188.png">
+
+<big><pre>
+[Graduate of Gerudo's Training Ground (5)](https://retroachievements.org/achievement/49185)
+_Complete the Gerudo's Training Ground and obtain your reward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158189.png">
+
+<big><pre>
+[Nayru's Love (5)](https://retroachievements.org/achievement/49186)
+_Learn Nayru's Love_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158190.png">
+
+<big><pre>
+[Musician (5)](https://retroachievements.org/achievement/49187)
+_Learn all 12 songs_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/511028.png">
+
+<big><pre>
+[A Horrible Face (5)](https://retroachievements.org/achievement/49188)
+_Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158140.png">
+
+<big><pre>
+[Infamous Silver Gauntlets (5)](https://retroachievements.org/achievement/49189)
+_Obtain the Silver Gauntlets from the Spirit Temple_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158141.png">
+
+<big><pre>
+[Twins of Evil (10)](https://retroachievements.org/achievement/49261)
+_Defeat the Twinrova Sisters without falling from the platform or reviving [you have 12 sec to hook to the top for any attempt after the 1st]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158211.png">
+
+<big><pre>
+[Double Trouble (10)](https://retroachievements.org/achievement/49262)
+_Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield without using Fairies and with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158142.png">
+
+<big><pre>
+[Brainwashed (5)](https://retroachievements.org/achievement/49263)
+_Awake Nabooru and obtain the Spirit Medallion_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158143.png">
+
+<big><pre>
+[To the Rescue (5)](https://retroachievements.org/achievement/49286)
+_Meet Princess Zelda one last time before the final showdown_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158191.png">
+
+<big><pre>
+[Plenty of Hearts (10)](https://retroachievements.org/achievement/49287)
+_Obtain all 20 hearts_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158192.png">
+
+<big><pre>
+[Wind Runner (5)](https://retroachievements.org/achievement/49288)
+_Finish the Running Man challenge in less than 1:30_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158193.png">
+
+<big><pre>
+[The Rock (5)](https://retroachievements.org/achievement/49289)
+_Enhance your defensive power, reducing any damage received by half_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158145.png">
+
+<big><pre>
+[King of Thieves (10)](https://retroachievements.org/achievement/49290)
+_Defeat Ganondorf without falling or climbing down the Platform and without using Fairies_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158146.png">
+
+<big><pre>
+[My Last Breath (10)](https://retroachievements.org/achievement/49291)
+_Defeat Ganon with 1 heart or less remaining without using Fairies or Bombs_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158212.png">
+
+<big><pre>
+[Dark Lord (25)](https://retroachievements.org/achievement/49292)
+_Defeat Ganon without getting hit and with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158213.png">
+
+<big><pre>
+[Blind Explorer (25)](https://retroachievements.org/achievement/49293)
+_Complete the Game without getting any Map or Compass, without skipping any medallion and with 3 hearts only_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158204.png">
+
+<big><pre>
+[Cartographer (10)](https://retroachievements.org/achievement/49294)
+_Complete the game with every Map, Compass, and Boss Key from all dungeons_
+</pre></big>
+
+    
