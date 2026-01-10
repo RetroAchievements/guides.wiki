@@ -168,7 +168,7 @@ This section will pick up where that video left off and explain some intermediat
 ## Achievement Set Tips
 
 * You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
-* You're definitely going to want to pick up every item and fight every trainer as you go. Nothing is more devastating than getting to the end and realizing you missed a single item or trainer somewhere. The Bulbapedia and zerokid guides linked in the next section have lists of items obtainable per area. The StrategyWiki guide and zerokid guide also have labeled maps (although not all of the StrategyWiki maps are labeled). Fabio Attard's checklist linked in the next section can also be very helpful for keeping track if you want to be methodical about it.
+* You're definitely going to want to pick up every item and fight every trainer as you go. Nothing is more devastating than getting to the end and realizing you missed a single item or trainer somewhere. The Bulbapedia and zerokid guides linked in the next section have lists of items obtainable per area. The StrategyWiki guide and zerokid guide also have labeled maps (although not all of the StrategyWiki maps are labeled). My checklist linked in the next section can also be very helpful for keeping track if you want to be methodical about it.
 * Once you jump down from Route 4 into Cerulean City, you won't be able to go back to Pewter or Viridian City until a little later in the game. Make sure you have everything you need for Misty's achievement beforehand.
 * In the comments of the Gym Leader challenge achievements, people seem to report having trouble unlocking them fairly often. To figure out why, I looked into the achievement code myself, and found (to the best of my knowledge) the three conditions that will prevent you from earning the achievements:
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
@@ -184,18 +184,18 @@ This section will pick up where that video left off and explain some intermediat
 
 ## Useful Resources
 
-* I have created a [Pokemon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?gid=2086709801#gid=2086709801) for use with this set. Currently, only the Pokedex is finished, but I plan to add items and trainers as well. 
-  * The Pokedex section links to each Pokemon on the Serebii Generation 1 Pokedex, allowing you to see Red-specific location information and levelup movesets. It also lists the most efficient way to catch each Pokemon, keeping in mind requirements for certain achievements like in-game trades and catching Pokemon in Cerulean Cave.
+* I have created a [Pokemon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) for use with this set. The checklist has every item and trainer in the game, as well as a Pokedex section. If you like going through games methodically so you don't miss anything, this is the checklist for you.
+  * The Pokedex section links to each Pokemon on the Serebii Generation 1 Pokedex, allowing you to see Red-specific location information and levelup movesets. It also lists the most efficient way to catch each Pokemon if you're at the end of the game. Finally, it tells you if you will end up catching a Pokemon in a specific way like in-game trades or for Have Fun in the Safari Zone.
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough and accessible source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which definitely won't be accurate for Generation 1. Usually there will be a button to view different generations, if applicable.
 * [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined and Gen 1-specific experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
-* GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an **absolute godsend** for keeping track of all sorts of things for this run (Items, trainers, trades, gift Pokemon, etc.). If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go. I'll be using sections of his checklist for the "collect all items in an area" achievements.
-* [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy! I'll also use these images as appropriate.
+* [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy! I'll use these images as appropriate.
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Bulbapedia lists the items in a single easy-to-parse box, while StrategyWiki tends to include them throughout the text, and has labeled maps for many areas. Choose which style you prefer. Bulbapedia also has the advantage of being specific to Red and Blue, whereas StrategyWiki includes Yellow, which may be slightly more confusing.
 * This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and additionally provides in-depth explanations of Gen 1 mechanics and glitches, and viability rankings for each Pokemon. It also has labeled maps for every area, which is excellent for keeping track of items and trainers.
 * [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 1 mechanics, as well as every other generation. Of particular interest for this set are the [Gen 1 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-i-catch-rate) and the [Gen 1 Safari Zone Calculator](https://www.dragonflycave.com/mechanics/gen-i-safari-zone).
-* * [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) has created a customizable interactive map that you can use to track found items and battled trainers. Unfortunately, free users can only track up to 100 map items. Still, even to free users it may be useful in combination with Fabio Attard's checklist linked above.
-  * 
+* [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) has created a customizable interactive map that you can use to track found items and battled trainers. Unfortunately, free users can only track up to 100 map items. Still, even to free users it may be useful in combination with my checklist linked above.
+
+
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
@@ -204,7 +204,7 @@ This section will pick up where that video left off and explain some intermediat
 
 [**Step 1: Story**](#step-1-story--total-points-336)
 
-In this section, we'll be going over the story of the game and grabbing missable achievements along the way. This part is separated into subsections by badge. Around the midpoint of the game, you can actually do things in a few different orders. I've decided to route Silph Co. and Sabrina's Marsh Badge before the Soul Badge, as that's what a few guides recommend. This might make it tough to find a specific achievement if it's not where you expect, so I would recommend using Ctrl-F to search for the achievement name.
+In this section, we'll be going over the story of the game and grabbing missable achievements along the way. This part is separated into subsections by badge. Around the midpoint of the game, you can actually do things in a few different orders. I've decided to route Silph Co. and Sabrina's Marsh Badge before the Soul Badge, as that's what a few guides recommend, and it's also how my [checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?gid=1987597278#gid=1987597278) is structured. This might make it tough to find a specific achievement if it's not where you expect, so I would recommend using Ctrl-F to search for the achievement name.
 
 In terms of missable achievements, the most common ones are for defeating Gym Leaders on Set Mode without items within a certain level cap. See the [Achievement Set Tips](#achievement-set-tips) for more specific details.
 
@@ -715,7 +715,7 @@ _Obtain HM05 Flash from Prof. Oak's aide on Route 2._
 
 Further south, there's another gate where an Aide will give you HM05 Flash if you've caught at least 10 types of Pokemon. Again, HMs can't be overwritten in this game, so be careful about who you teach it to.
 
-After getting Flash, there aren't any achievements until you reach Celadon City. You can use Cut to get TM42 (Dream Eater) in Viridian City and the Old Amber from the Pewter Museum on the way.
+After getting Flash, there aren't any achievements until you reach Celadon City. You can use Cut to get the Old Amber from the Pewter Museum on the way.
 
 Once you reach Celadon, you can pick up Eevee through the back door of the Pokemon Mansion, visit the Department Store (make sure to get an extra drink for the guard and at least 2 Poke Dolls), and challenge Erika at the Celadon Gym.
 
@@ -740,6 +740,7 @@ _Defeat Erika on Set Mode without using items in battle and without using Pokém
 Erika has a level 29 Victreebell, a level 24 Tangela, and a Level 29 Vileplume. Victreebell and Vileplume are probably the biggest threats - they can put you to sleep with Sleep Powder, which *really* sucks in Gen 1. Here's some suggestions:
 
 * Charmander users finally get their first W (and Bulbasaur boys their first L). Charmeleon should have no problem ripping through Erika's Pokemon.
+* Actually, Venusaur may not be bad in this fight. Erika's AI may repeatedly use Poison Powder (as it thinks it's super-effective against Venusaur's Grass typing), which is useless against Venusaur. This lets you slowly and surely chip down Erika's Pokemon.
 * You can also grab a Growlithe/Vulpix on Route 8 east of Saffron City or Route 7 east of Celadon.
 * Kadabra will make short work of Victreebell and Vileplume due to their Poison typing. Kadabra learns Psybeam at level 27, and should outspeed to avoid Sleep Powder if your level is high enough.
 * You can use your Flash Pokemon to lower the accuracy of Sleep Powder even further if you'd like.
@@ -1710,14 +1711,14 @@ _Catch Mewtwo without using the Master Ball._
 
 *This achievement is missable if you KO Mewtwo or catch it with the Master Ball.*
 
-Mewtwo, the strongest Pokemon in the game, is found on B1F of Cerulean Cave. Make sure you save before you challenge it! To catch it without the Master Ball, you should follow the same strategy we've been using for legendaries so far: inflict a status condition, and then throw Ultra Balls. Use Spore to put Mewtwo to sleep if Parasect can survive a turn, otherwise use Thunder Wave to paralyze Mewtwo. If Mewtwo is asleep, there's a 21.6% chance to catch it per Ultra Ball thrown, and if it's paralyzed, there's an 11.5% chance to catch it. Don't bother trying to take Mewtwo's HP down, as this will only provide a few extra percent to the catch rate (and it knows Recover, anyways).
+Mewtwo, the strongest Pokemon in the game, is found on B1F of Cerulean Cave. Make sure you save before you challenge it! To catch it without the Master Ball, you should follow the same strategy we've been using for legendaries so far: inflict a status condition, and then throw Ultra Balls. Use Spore to put Mewtwo to sleep if Parasect can survive a turn, otherwise use Thunder Wave to paralyze Mewtwo. Alternatively, you can put a Pokemon with Ice Beam in the front of your party and fish for a freeze. If Metwo KOs that Pokemon, soft reset and try again. Once frozen, Mewtwo will be unable to do literally anything and will never thaw out, allowing you to chuck Ultra Balls all day long (so much for "a fair fight"). If Mewtwo is asleep or frozen, there's a 21.6% chance to catch it per Ultra Ball thrown, and if it's paralyzed, there's an 11.5% chance to catch it. Don't bother trying to take Mewtwo's HP down, as this will only provide a few extra percent to the catch rate (and it knows Recover, anyways).
 
 
 ---
 
 Once you've completed Cerulean Cave, you have access to all the Trainers and Items for [Genocide Route](https://retroachievements.org/achievement/108368)and [Living Itemfinder](https://retroachievements.org/achievement/108367), respectively. Remember, there's a Lass west from Cerulean Cave that's easy to miss!
 
-Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425).
+Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)!
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -1795,9 +1796,9 @@ _Find all 50 unmissable TMs and HMs on the overworld._
 
 [List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
 
-This achievement includes all TMs and HMs on the above list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). The TMs sold at the Department Store also have a spawn in the overworld - you must collect them, buying them won't count for this achievement!
+This achievement includes all TMs and HMs on the above list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). Every TM sold at the Department Store also has a spawn in the overworld.  You must collect them, because simply buying them won't count for this achievement!
 
-Note that this achievement works by detecting if you've received them, not whether they're in your inventory. So feel free to use or sell/toss them once you've acquired them. It's impossible to keep them all, anyway.
+Note that this achievement works by detecting if you've received them, not whether they're in your inventory. So feel free to use/sell/toss them once you've acquired them. It's impossible to keep them all, anyway.
 
 Many of the comments have suggestions of easy-to-miss TMs, so check them out if you can't figure out which one you're missing!
 
@@ -1817,7 +1818,7 @@ The second thing I would recommend is to go through the list of [hidden items](h
 
 The final thing I recommend is to read through the achievement comments for frequently-missed items. They include the Rare Candy in the Warden's house in Fuchsia City, the hidden Nugget in the Copycat's house in Saffron City, and the hidden items on Cycling Road. As Farzeer suggests, using the Itemfinder on Cycling Road is very helpful, as it can be a little difficult to figure out precisely where the hidden items are. Also, a lot of people seem to miss items in Viridian Forest, apparently due to resetting after getting the achievement. It might be worth checking out just to be sure.
 
-You can use this [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) along with a guide to methodically go through every item if you'd like.
+You can use [my checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) to methodically go through every item if you'd like.
 
 (Thanks to many in the comments for their suggestions, including but not limited to Marvincenzi, Mophmeister, Baitos, DryIce53, ddot, Farzeer, mooMoony, and itschriz)
 
@@ -1842,7 +1843,7 @@ Like the item achievement above, if you're missing a trainer, the first thing I 
 
 After that, take a look at the achievement comments for some commonly-missed trainers. The water routes especially have some that are easy to miss. Other potential spots are the Lass west of Cerulean Cave, Cycling Road, and the maze on Route 13 east of Fuchsia City. Note that some comments are outdated - for instance, the achievement was updated to not require the Fighting Dojo trainers. It may have required the legendary birds at some point too, but does not anymore.
 
-You can use this [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) along with a guide to methodically go through every trainer if you'd like.
+You can use [my checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) to methodically go through every trainer if you'd like.
 
 (Thanks to several users in the comments for their suggestions, including but not limited to Crims0nScorpion, Mophmeister, DryIce53, MissingNoL, WKGames, Jungon, Gutter, AppleAndo, tomojin, and PhazePrime)
 
@@ -1900,7 +1901,7 @@ If you didn't get this naturally, you can catch a bunch of level 50+ Pokemon in 
 
 **MISSABLE**
 
-*This achievement is missable if you KO any of the legendary birds without catching them, as they won't respawn. Make sure you save before fighting them, just in case!*
+*This achievement is missable if you KO or run from any of the legendary birds without catching them, as they won't respawn. Make sure you save before fighting them, just in case!*
 
 Articuno is located on the lowest level of the Seafoam Islands, Zapdos is located in the Power Plant off of Route 10 east of Cerulean City, and Moltres is located in Victory Road. As stated earlier in the guide, [the easiest way to catch legendary Pokemon in this game](https://www.dragonflycave.com/mechanics/gen-i-capturing#english) is to inflict them with a status and chuck Ultra Balls. Sleep is ideal, but even Paralysis gives a ~10% catch chance at full HP. Alternatively, you can use the Master Ball on one of them, as we won't be using it to capture Mewtwo.
 
@@ -1937,7 +1938,7 @@ _Catch all 124 Pokémon that are available in Red Version without outside tradin
 
 **MISSABLE**
 
-*This achievement is missable if you KO any of the legendary Pokemon or both Snorlaxes, if you use or lose all of your Moon Stones without getting all the evolutions (except Wigglytuff, who appears in Cerulean Cave), or if you do something silly like releasing Eevee, your starter, or Omanyte/Kabuto before evolving them.*
+*This achievement is missable if you KO or run from any of the legendary Pokemon or both Snorlaxes, if you use or lose all of your Moon Stones without getting all the evolutions (except Wigglytuff, who appears in Cerulean Cave), or if you do something silly like releasing Eevee, your starter, or Omanyte/Kabuto before evolving them.*
 
 You'll need to catch all the Pokemon possible on a single cartridge (without glitches). To be very specific, you'll need to catch all the Pokemon **EXCEPT:**
 
@@ -1957,7 +1958,6 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
 
 If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from Blue, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
 
-Mew may or may not be an exception. Some players have reported that they were able to get the achievement while capturing Mew, and the achievement logic doesn't seem to prohibit it as far as I can tell. Still, catch it at your own risk.
 
 You'll likely need to grind up levels on several Pokemon to fully evolve them. The best way to do that is probably to run through the Elite 4 with one Pokemon that can sweep and the Exp. All. Try to only bring Pokemon you need XP for, as that will maximize the amount of XP per Pokemon. Alternatively, you could train on wild Pokemon in Cerulean Cave. You'll get less XP per Pokemon, but you won't have to deal with all of the text boxes and flying back to Indigo Plateau that comes with the Elite 4.
 
@@ -1977,6 +1977,8 @@ Here is a list of all the Pokemon that you strictly must evolve by leveling inst
 | Dragonite        | 55             | Celadon Prize Corner (Level 18), Safari Zone (Level 15)    |
 
 All other Pokemon either evolve through stones, don't evolve, or are able to be caught in their fully-evolved form, often in late-game areas like Seafoam Islands, Power Plant, Pokemon Mansion, Victory Road, or Cerulean Cave. I'll leave it up to you to decide if you want to catch them fully evolved or grind up the pre-evolutions.
+
+[My checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) has a Pokedex with every Pokemon listed, as well as the best way to catch them, assuming you're at the end of the game!
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -2229,7 +2231,7 @@ In Generation 1, the Freeze status lasts until cured by an item, or until the Fr
 * As Earthsouls and WKGames suggest, you can get frozen by an enemy's attack. Wild Articuno has Ice Beam, and Lorelei's Jynx and Lapras have Ice Punch and Blizzard, respectively. Each of these attacks have a 10% chance to freeze. Note that Aurora Beam, used by some of Lorelei's other Pokemon, cannot freeze the target. To get Lorelei to use Ice Beam, send in a sturdy Pokemon weak to Ice, as poisongirlss suggests.
 * As Vermilion suggests, you can freeze a wild Pokemon yourself and then catch it. Unlike later games, the freeze status will not be healed if you send it to the box!
 
-Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon. As the commenters note, the easiest place is in the Cinnabar Island Mansion, where you can find wild Ponyta who know Ember. Wait for them to hit you with Ember (wild Pokemon choose moves randomly), and the achievement should be yours!
+Once you have your frozen Pokemon, you'll have to find a wild Fire-type Pokemon. As the commenters note, the easiest place is in the Cinnabar Island Mansion, where you can find wild Ponyta who know Ember. Wait for them to hit you with Ember (wild Pokemon choose moves randomly), and the achievement should be yours!
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -2242,6 +2244,6 @@ Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon.
 
 * Thanks to the talented staff at Game Freak for creating a classic game, and debatably an entire genre.
 * Thanks to Blazekickn and dude1286 for creating an excellent set that holds a dear place in my heart.
-* Thanks to Bulbapedia, StrategyWiki, Smogon, zerokid, and Fabio Attard for their excellent resources. I have used images from Bulbapedia and StrategyWiki in several achievements, as well as portions of Fabio Attard's checklist for the relevant achievements.
+* Thanks to Bulbapedia, StrategyWiki, Smogon, zerokid, and Fabio Attard for their excellent resources. I have used images from Bulbapedia and StrategyWiki in several achievements, as well as portions of Fabio Attard's checklist and Smogon's hidden items photos for the relevant achievements.
 * Thanks to the many RetroAchievements commenters who have shared tips and strategies in the comments. I've tried to cite users as appropriate, but with such a popular game it's inevitable that I've missed some.
 
