@@ -78,7 +78,7 @@ _Defeat Queen Gohma before she can retreat to the ceiling_
 _Receive the Spiritual Stone of the Forest_
 </pre></big>
 
-Story Progression, after killing Gohma in the Deku Tree.
+[Story Progression] After killing Gohma in the Deku Tree.
 
 ### Meeting Zelda 
  _[2 Missable Achievement]_    
@@ -134,7 +134,7 @@ _Anger a guard inside of the castle_
 _Meet Princess Zelda for the first time_
 </pre></big>
 
-Story Progress, after Hyrule Courtyard.
+[Story Progression] After Hyrule Courtyard.
 
 # Act 1 - Dodongo's Cavern
 _[1 Missable Boss Achievement]_
@@ -194,6 +194,8 @@ At this point you should have more than 10 Golden Skulluas, "Check list"
 _Visit Darunia in Goron City and obtain a gift_
 </pre></big>
 
+[Story Progression] Inside Goron City after learning Sara's Song in the Lost Woods.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158154.png">
 
 <big><pre>
@@ -201,6 +203,7 @@ _Visit Darunia in Goron City and obtain a gift_
 _Obtain the Bullet Bag upgrade in the Lost Woods_
 </pre></big>
 
+As soon as you enter the Lost Woods from Kokiri Forest turn left and shoot the circle target holding by the tree in the middle three times.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158155.png">
 
@@ -209,6 +212,7 @@ _Obtain the Bullet Bag upgrade in the Lost Woods_
 _Obtain the final reward from the Ocarina Playing minigame in the Lost Woods_
 </pre></big>
 
+Next to where you obtained the Bullet Bag upgrade, on the bottom section use your ocarina on the tree stump to play a memorization minigame. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
 
@@ -217,6 +221,13 @@ _Obtain the final reward from the Ocarina Playing minigame in the Lost Woods_
 _Obtain a reward from the Lon Lon Ranch minigame_
 </pre></big>
 
+Go to the Lon Lon Rach and the enter the first door on the left to find Malon's dad with Cuccos. For this mini game, the Cuccos always are throw in the same area. Watch where they are thrown, grab a few Cuccos in that area and once you got the right Cucco move on the next area. 
+
+_Based on Location when talking to Malon's Father_
+
+- [ ] NorthWest of Link 
+- [ ] West of Link 
+- [ ] SouthEast of Link 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158153.png">
 
@@ -225,6 +236,8 @@ _Obtain a reward from the Lon Lon Ranch minigame_
 _Obtain some nutritious milk from a healthy cow_
 </pre></big>
 
+After obtaining Epona's Song at Lon Lon Ranch, go to the Barn inside the Ranch and play Epona's Song in front of a cow with an empty bottle.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158172.png">
 
 <big><pre>
@@ -232,6 +245,16 @@ _Obtain some nutritious milk from a healthy cow_
 _Complete the Happy Mask Salesman quest and obtain your reward_
 </pre></big>
 
+After Handing Zelda's Letter to the Guard at Death Mountain Trail Entrance in Kakariko Village, you locked a side quest for the Happy Mask story in Hyrule Castle. After obtaining the Keaton Mask go back to the same guard
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158170.png">
+
+<big><pre>
+[A Pretty Face (5)](https://retroachievements.org/achievement/48423)
+_Obtain the Deku Sticks upgrade from the Deku Scrub Brothers in the Lost Woods_
+</pre></big>
+
+In the Lost Woods, there is a section with two Deku Scrubs and a tree surrounded by grass. Once you find butterflies flying around the grass, use that to negative your self to find the hidden grotto. Upon arriving in the grotto, use the skull mask to obtain the Final Deku Stick Upgrade. 
              
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158122.png">
 
@@ -240,6 +263,9 @@ _Complete the Happy Mask Salesman quest and obtain your reward_
 _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 </pre></big>
 
+[Missable] As soon as you start the fight, turn around and grab a bomb flower run towards the boss to time your throw right. Jump slash with the stick until boss is dead, don't worry about getting hit. If the boss is about to fire, us the slingshot to cancel the effect. 
+
+- Why [M]? All bosses are Missable after defeated. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158123.png">
 
@@ -247,6 +273,8 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 [Soul Brothers (5)](https://retroachievements.org/achievement/48278)
 _Receive the Spiritual Stone of Fire_
 </pre></big>
+
+[Story Progression] After killing King Dodongo. 
 
 # Act 2 - Inside Jabu-Jabu's Belly
 _[1 Missable Boss Achievement]_
@@ -259,6 +287,8 @@ _[1 Missable Achievement]_
 [You Spin Me Round (5)](https://retroachievements.org/achievement/48341)
 _Learn the Spin Attack technique_
 </pre></big>
+
+Climb the top of Death Mountain, blow up the rock next to Rauru to enter the fairy Fountain.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158161.png">
 
@@ -267,6 +297,9 @@ _Learn the Spin Attack technique_
 _Open any chest in Goron City's boulder room without destroying the entrance blockade_
 </pre></big>
 
+[Missable] On the top of Goron City there is tightrope, slowly make your way around till you see an area with tons of rocks. Use your bombs in that room to reach the chest. 
+
+- Why [M]? Blowing up the rocks on to the left of the tightrope. Blowing up the rocks inside the room where the chest is located at is fine.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158160.png">
 
@@ -275,14 +308,9 @@ _Open any chest in Goron City's boulder room without destroying the entrance blo
 _Obtain the Bomb Bag upgrade in Goron City_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158164.png">
+In the Goron City you will see a massive goron rolling around, you have to use your bombs to blow up the goron while he is inside the small cave. It can be a little tricky, but timing is key to make sure he lands inside the cave. 
 
-<big><pre>
-[Mouse Ka-Boom (5)](https://retroachievements.org/achievement/48343)
-_Obtain some Bombchus_
-</pre></big>
-    
-    
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158163.png">
 
 <big><pre>
@@ -290,6 +318,19 @@ _Obtain some Bombchus_
 _Obtain the Bomb Bag upgrade at the Bombchu Bowling Alley_
 </pre></big>
 
+While in Hyrule Castle there is a mini game that is unlocked after obtaining the bombs where you can get bomchus, bomb bag upgrade and a heart piece. Save before you play this minigame, if you don't like your pick after the clerk shows you the item leave the store and come back for a different item pull. If you ran out of money, reset from your last save to get that RNG flowing. 
+
+As for the Minigame, all you want to do is stand in the middle and time out the throws. If the target cycles to the left or right try to position your throws at at an angle to get it perfect. It can be a little tricky to get the timing down but at the end of the day your biggest worry will be the massive cucco at the end.      
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158164.png">
+
+<big><pre>
+[Mouse Ka-Boom (5)](https://retroachievements.org/achievement/48343)
+_Obtain some Bombchus_
+</pre></big> 
+
+Same as Bombchu Bowling Star, read above. 
+    
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158149.png">
 
@@ -297,6 +338,8 @@ _Obtain the Bomb Bag upgrade at the Bombchu Bowling Alley_
 [Who Let the Dogs Out (5)](https://retroachievements.org/achievement/48107)
 _Help a lady locate her lost puppy_
 </pre></big>
+
+Inside the Hyrule Castle at night time, there is a white dog left of the entrance that leads to the Hyrule Field. Walk over to the white dog and have to follow you. Lead the dog to the right down the alley, after the first section go inside the first door you see. You will talk to the lady that is trying to find her lost dog.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158165.png">
 
@@ -305,6 +348,7 @@ _Help a lady locate her lost puppy_
 _Learn Din's Fire_
 </pre></big>
 
+Inside Hyrule Courtyard, past the gate where you bribe the guard blow up the rock leading to the Fairy Fountain.  
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/511029.png">
 
@@ -313,6 +357,7 @@ _Learn Din's Fire_
 _Purchase a Deku Nuts upgrade in the Lost Woods_
 </pre></big>
 
+In the Lost Woods, before the entrance leading to Sacred Forest Meadow blow up the rock to lead down a hidden grotto. Talk to the Deku Scub on t he left to get your Deku Nuts Upgrade.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158167.png">
 
@@ -320,6 +365,8 @@ _Purchase a Deku Nuts upgrade in the Lost Woods_
 [Magic Beans (5)](https://retroachievements.org/achievement/48346)
 _Obtain a Magic Bean_
 </pre></big>
+
+Right after blowing up the rocks on Zora's River talk to the Magic Bean Salesman to get your Magic Beans.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158561.png">
@@ -329,6 +376,8 @@ _Obtain a Magic Bean_
 _Obtain a reward from the Zora's Diving minigame_
 </pre></big>
 
+After talking to King Zora inside Zora's Domain on the left is a Zora Guard. Play the mini game and grab all the rupees to obtain your reward.  
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158169.png">
 
@@ -337,6 +386,7 @@ _Obtain a reward from the Zora's Diving minigame_
 _Learn Farore's Wind_
 </pre></big>
 
+Behind Lord Jabu Jabu to the right is a single gray rock you cannot blow up, however you can blow up the hidden wall around the silver rock leading to a hidden Fairy Temple. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158124.png">
 
@@ -345,15 +395,30 @@ _Learn Farore's Wind_
 _Defeat Barinade without getting hit_
 </pre></big>
 
+_Strong suggestion to turn your Z target lock in the main menu to "Hold", this will make this fight much easier. This one is going to be pretty tough, this achievement will be training for the 3 heart challenge going forward._
+
+Stock up on Deku nuts and sticks, you can use Farore's Wind to start in the room before the boss fight to save you time if you are struggling. 
+
+1. As soon as the Boss starts, Target the three tentacles up top with your boomerang and walk in a circle. As soon as you kill a target with your boomerang, let go of Z target and focus on the next target. Once you kill all three tentacles let go of the target and only focus on your boomerang to hit the boss in the center. If timed right the boss will be stunned, throw deku nuts to kill all the jellyfish. 
+2. As soon as you kill the last jellyfish whip out your boomerang and do the process again. Throw the deku nuts to kill all the jellyfish, Congrats the hard part is over.
+3.  The boss will burrow down into the ground keep hold on that target and walk around in a circle. Once the boss gets up try to hit it with a boomerang while still going in a circle. After hitting the boss, jump slash with deku sticks. Rinse and repeat to win the fight. 
+
+
+- Why [M]? All bosses are Missable after defeated. 
     
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158125.png">
+
 
 <big><pre>
 [Wedding Band (5)](https://retroachievements.org/achievement/48418)
 _Receive the Spiritual Stone of Water_
 </pre></big>
 
+[Story Progression] - After killing Barinade.
+
 # Act 3 - Child Link Cleanup 
+_[2 Missable Achievement]_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158200.png">
 
@@ -361,13 +426,8 @@ _Receive the Spiritual Stone of Water_
 [Fishing Lessons (5)](https://retroachievements.org/achievement/48348)
 _Catch a fish that weighs at least 10 pounds as Young Link_
 </pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158170.png">
 
-<big><pre>
-[A Pretty Face (5)](https://retroachievements.org/achievement/48423)
-_Obtain the Deku Sticks upgrade from the Deku Scrub Brothers in the Lost Woods_
-</pre></big>
+On the left after entering the fishing pond, there is a log sticking out in the water. Stand on that log, find big fish that stands out. To lure the fish, try to ease into going back on the analog stick and hitting B. Once you get a bite, just make sure the real is being pulled against the fish, so usually that means hold left or hold right all the way.   
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/511028.png">
 
@@ -375,6 +435,10 @@ _Obtain the Deku Sticks upgrade from the Deku Scrub Brothers in the Lost Woods_
 [A Horrible Face (5)](https://retroachievements.org/achievement/49188)
 _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 </pre></big>
+
+[Missable] Grab the Mask of Truth through the Happy Mask quest line and go down the hidden Grotto in the Lost Woods. The same as you did with the skull mask, once down the hole using the Mask of Truth will grant you your Final Deku Nut upgrade.
+
+- Why [M]? Due to a game bug if you don't get this before you turn into an adult you will be locked out this item the whole game. 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158126.png">
@@ -384,6 +448,8 @@ _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 _Witness Zelda's great escape and obtain a royal heirloom_
 </pre></big>
 
+[Story Progression] After obtaining the three spirt stones, a cutscene will trigger at the Hyrule Castle gate.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158171.png">
 
@@ -392,6 +458,9 @@ _Witness Zelda's great escape and obtain a royal heirloom_
 _Receive some news from a dying guard in his final moments_
 </pre></big>
 
+[Missable] After talking obtaining the ocarina from Zelda, go to Hyrule Castle in back ally there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
+
+- Why [m]? After you trigger the temple of time cut scenes the guard never appears again. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158184.png">
 
@@ -399,7 +468,12 @@ _Receive some news from a dying guard in his final moments_
 [The Fabulous Froggish Tenors (5)](https://retroachievements.org/achievement/48950)
 _Complete the Frog minigame on Zora's River_
 </pre></big>
-   
+
+_[Need all regular songs to complete]_
+
+After completing the first section of the from minigame, the second one requires you to look at the frogs as they are croaking in real time. It's pretty difficult I would recommend just reading off this play the notes according to win the minigame. 
+
+**[A, L, R, D, L, R, D, A, D, A, D, R, L, A]**
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
 
@@ -408,6 +482,10 @@ _Complete the Frog minigame on Zora's River_
 _Listen to all 32 rumors from the Gossip Stones around the world in one session_
 </pre></big>
 
+_[Need all Warp Songs to unlock]_
+
+WIP for Check List
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158127.png">
 
@@ -415,6 +493,8 @@ _Listen to all 32 rumors from the Gossip Stones around the world in one session_
 [Hero of Time (5)](https://retroachievements.org/achievement/48516)
 _Transform into Adult Link_
 </pre></big>
+
+[Story Progression] Go to Temple of Time and play Song of Time. 
 
 # Act 4 Seven Years Later
     
