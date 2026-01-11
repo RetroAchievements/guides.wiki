@@ -44,8 +44,21 @@ Few helpful tips below:
 - Young link: Link's House[Kokiri Forest] 
 - Adult Link: Temple of Time 
 2. If you are struggling with the game, the guide will help you become better equipped with items. Don't be afraid to use fairy's as an extra life system, using a fairy doesn't count towards the death count so the more bottles you have the more extra lives you are holding!  
+3. Before going to a boss, save before you go into the boss room. If you failed the missable, reset the game and go back to the save to try again. Use the three save files to your advantage if you are stuck on a boss to take a break and come back to the missable if needed.
 
 # Act 0 - Deku Tree and Meeting Zelda
+### Deku Tree 
+ _[1 Missable Boss Achievement]_
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158156.png">
+
+<big><pre>
+[Bunches of Twigs (5)](https://retroachievements.org/achievement/48255)
+_Purchase more Deku Sticks from the Deku Merchant in Lost Woods_
+</pre></big>
+
+After getting the Kokiri Sword and Deku Shield, head up top to the Lost Woods. From there take a left, pass the skull kid on the left side. Climb the ladder down into the room with the bridge leading to a Deku Scub Merchant asking for 40 rupees for the Deku Stick Upgrade. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158117.png">
 
 <big><pre>
@@ -53,7 +66,10 @@ Few helpful tips below:
 _Defeat Queen Gohma before she can retreat to the ceiling_
 </pre></big>
 
-    
+[Missable]Deku Sticks are the key to killing this boss in one rotation. sticks hold more damage between the Kokiri Sword. As soon as the boss starts, use your sling shot on the bosses eye to stun the boss while on the ground. Jump slash with a stick out to do double damage, then mash the stick button to hit the boss three times with the deku stick.
+
+- Why [M]? All bosses are Missable after defeated. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158118.png">
 
 <big><pre>
@@ -61,15 +77,61 @@ _Defeat Queen Gohma before she can retreat to the ceiling_
 _Receive the Spiritual Stone of the Forest_
 </pre></big>
 
+Story Progression, after killing Gohma in the Deku Tree.
+
+### Meeting Zelda 
+ _[2 Missable Achievement]_    
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158150.png">
+
+<big><pre>
+[Money Solves Everything (5)](https://retroachievements.org/achievement/48160)
+_Bribe the guard in front of the gate to gain entry to the courtyard_
+</pre></big>
+
+[Missable] Upon entering Hyrule Courtyard there is a guard on the left you need to talk, get caught leave the area. Once you come back, you should be able to talk to the guard pay a small fee and the gate will be open. 
+
+- Why [M]? After you go to courtyard you can't trigger this dialogue. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158119.png">
+
+<big><pre>
+[Rise and Shine!! (5)](https://retroachievements.org/achievement/48108)
+_Help Malon locate her father_
+</pre></big>
+
+Once you reach Hyrule Castle at center of the town plaza you will see Malon, after talking to her head to the Hyrule Courtyard and wait till night. After re-entering the grounds to the castle you will see Malon at night time talking to her gets you the Cucco Egg, walk all the up to the Hyrule Courtyard with your new egg to find Malon's Father sleeping next to some milk crates. Use the Cucco after the egg has hatched due the morning use to to walk up her father. 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158151.png">
+
+<big><pre>
+[Troublemaker (5)](https://retroachievements.org/achievement/48161)
+_Anger a guard inside of the castle_
+</pre></big>
+
+[Missable] Right before talking to princess Zelda, if you shoot the window to the left with a slingshot a small dialogue will appear.  
+
+- Why [M]? You can not come back to this area after leaving
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158120.png">
+
+<big><pre>
+[A Royal Autograph (5)](https://retroachievements.org/achievement/48109)
+_Meet Princess Zelda for the first time_
+</pre></big>
+
+Story Progress, after Hyrule Courtyard.
+
+# Act 1 - Dodongo's Cavern
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158148.png">
+
 
 <big><pre>
 [Sniper Fury (5)](https://retroachievements.org/achievement/48106)
 _Obtain a reward from the Shooting Gallery as Young Link_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158149.png">
 
 <big><pre>
@@ -78,44 +140,12 @@ _Help a lady locate her lost puppy_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158119.png">
-
-<big><pre>
-[Rise and Shine!! (5)](https://retroachievements.org/achievement/48108)
-_Help Malon locate her father_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158120.png">
-
-<big><pre>
-[A Royal Autograph (5)](https://retroachievements.org/achievement/48109)
-_Meet Princess Zelda for the first time_
-</pre></big>
-
-# Act 1 - Dodongo's Cavern
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158152.png">
 
 <big><pre>
 [Super Cucco Catching (5)](https://retroachievements.org/achievement/48113)
 _Obtain a reward from the Lon Lon Ranch minigame_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158150.png">
-
-<big><pre>
-[Money Solves Everything (5)](https://retroachievements.org/achievement/48160)
-_Bribe the guard in front of the gate to gain entry to the courtyard_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158151.png">
-
-<big><pre>
-[Troublemaker (5)](https://retroachievements.org/achievement/48161)
-_Anger a guard inside of the castle_
 </pre></big>
 
     
@@ -184,13 +214,6 @@ _Obtain the Iron Boots_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158156.png">
-
-<big><pre>
-[Bunches of Twigs (5)](https://retroachievements.org/achievement/48255)
-_Purchase more Deku Sticks from the Deku Merchant in Lost Woods_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158144.png">
 
