@@ -4,9 +4,9 @@ Fire Emblem: The Sacred Stones is the 8th instalment in the series, and has a to
 
 ## General Achievement information
 
-To start, many of the achievements in this game are based on story progression. The first 9 are easy to pick up, and simply require playing through chapter 1-8, including 5x, which is a mandatory bonus chapter. After this point, the game splits into two routes, based on a decision at the end of chapter 8 that determines which Lord's story you will follow, being Eirika and Ephraim respectively. Regardless of the lord you choose, you will play through chapters 9-14 and their respective maps with them before they merge back together with the other lord in chapter 15 and will stay together until the end of the game. An easy way to get around playing through the first 9 maps again is when the game gives you the save “A New Journey” , pick your lord and then make your chapter 9 save in a new slot. This way, you can reload from “A New Journey” when the time comes to go down the other right.
+To start, many of the achievements in this game are based on story progression. The first 9 are easy to pick up, and simply require playing through chapter 1-8, including 5x, which is a mandatory bonus chapter. After this point, the game splits into two routes, based on a decision at the end of chapter 8 that determines which Lord's story you will follow, being Eirika and Ephraim respectively. Regardless of the lord you choose, you will play through chapters 9-14 and their respective maps with them before they merge back together with the other lord in chapter 15 and will stay together until the end of the game. An easy way to get around playing through the first 9 maps again is when the game gives you the save “A New Journey” , pick your lord and then make your chapter 9 save in a new slot. This way, you can reload from “A New Journey” when the time comes to go down the other route.
 
-We will name chapters 9-14 on Eirika route route A, and Ephraim's route route B.
+We will call chapters 9-14 on Eirika route route A, such as 9A, 10A etc, and Ephraim's route route B, such as 9B, 10B etc.
 
 The next easy achievements to pick up are the recruitment achievements, as they are also tied to story progression. Throughout the game, there will be many opportunities to recruit new characters. Some join you immediately, some are found in villages, and others may appear as green (ally) or red (enemy) units that need to be spoken to with certain characters. More on this in the recruitment achievements section.
 
@@ -35,7 +35,7 @@ Reason 2: Your characters can level up to level 20 before promotion, and level 2
 
 The three examples I mentioned above, Gerik, Cormag and Knoll, start at level 10 with their promotion items already in their inventory (In Knolls case, you can use the master seal from the village near where he starts on the map). In these circumstances, their base stats (the stats they start with), are typically high enough to merit promotion immediately for the point in the game that they are recruited, and they can quickly become some of the strongest characters in the game. (With the exception of Knoll. While it’s fine to promote him early, he typically isn’t all that good.)
 
-Classes to look out for when promoting are mounted classes such as paladin and great knight, flying classes such as the wyvern knight/lord classes, and the bishop class for its incredible slayer skill which is very important towards the end of the game! In general, classes that are locked to one weapon type such as swordmaster, or don’t have a mount, such as Sage, are worse, but still viable!
+Classes to look out for when promoting are mounted classes such as paladin and great knight, flying classes such as the wyvern knight/lord classes, and the bishop class for its incredible slayer skill which is very important towards the end of the game! In general, classes that are locked to one weapon type such as the Swordmaster class, or don’t have a mount, such as Sage, are worse, but still viable!
 
 ### Tip 3 - Utilise your Thief
 In chapter 3, you will recruit the thief Colm, and he has multiple tricks up his sleeve. 
@@ -79,7 +79,7 @@ In combat, the character with the weapon triangle advantage will receive a bonus
 Bows and Staves are unaffected by the weapon triangle, so those units don’t need to worry about what type of enemy they are going up against. Additionally, certain weapons called “reavers” (swordreaver, axereaver, lancereaver) invert the weapon triangle, making lances beat axes, axes beat swords, and swords beat lances. These are also important to look out for!
 
 ### Tip 8 - Rescue!
-This tip is brought to you by HeroMaster, thanks for the help! In the GBA FE games, there is a mechanic called rescue that allows one unit to pick up another and carry them around. This has multiple utility uses, helping you bring your slower units across the map, being ferried across by your higher movement units. The “aid” stat of a character determines the maximum size of a character they can pick up, which is determined by other character “con” stat. To put it simply, a unit with an aid stat higher than another unit's con stat can pick up that unit.
+This tip is brought to you by HeroMaster, thanks for the help! In the GBA FE games, there is a mechanic called rescue that allows one unit to pick up another and carry them around. This has multiple utility uses, helping you bring your slower units across the map, being ferried across by your higher movement units. The “aid” stat of a character determines the maximum size of a character they can pick up, which is determined by other characters “con” stat. To put it simply, a unit with an aid stat higher than another unit's con stat can pick up that unit.
 
 Mounted units are especially powerful with using rescue, such as Seth! (Yay! More Seth utility!) After rescuing a unit, a mounted unit is able to use the rest of their movement to continue moving after rescuing! For characters who are stuck at 5-6 movement for the majority or entirety of the game, such as Eirika and Ephraim until after chapter 16, rescuing them with one of higher movement units can be vital to bringing them closer to action and objectives such as seize points, allowing you to finish maps faster. It can also be used to bring units out of danger.
 
@@ -90,7 +90,7 @@ Do be careful when using this mechanic though, as the unit currently rescuing wi
 ### Tip 9 - Abusing the AI
 This is a little bit of a more advanced tip, and shouldn’t affect your gameplay too much. Healers, such as Moulder and Natasha, only gain exp by using staffs to heal other allies. With the right set of circumstances, you can abuse the enemy AI to heal your units infinitely. By setting up in a position where one of your units gets constantly hurt, you can heal them repeatedly with your healer to give them almost infinite exp. This is also a great opportunity to grind out support points at the same time! This strategy takes a lot of time, but can be worth it, allowing you to get your healers levelled up very quickly, very early into the game, to promote them into much stronger units. Below I have an example from chapter 7.
 
-By position my units in front of the chapter 7 boss, I have been able to abuse their ai. The boss doesn’t move, and will always attack with their javelin until it breaks, allowing me to use Moulder to heal ross until the javelin breaks. My units are also positioned in a way that support partners are placed next to each other, allowing infinite grinding of support points at the same time. Once the javelin breaks, all I need to do is move all of my units forward one square to do the same thing with the boss's steel lance! The unit I used for this grinding, Ross also gained 1 exp for every round of combat and even levelled up during the process!
+By positioning my units in front of the chapter 7 boss, I have been able to abuse their ai. The boss doesn’t move, and will always attack with their javelin until it breaks, allowing me to use Moulder to heal Ross, who has no weapon equipped, until the javelin breaks. My units are also positioned in a way that support partners are placed next to each other, allowing infinite grinding of support points at the same time. Once the javelin breaks, all I need to do is move all of my units forward one square to do the same thing with the boss's steel lance! The unit I used for this grinding, Ross also gained 1 exp for every round of combat and even levelled up during the process!
 
 ![](https://file.garden/aC2c1Ge1phD2E6Va/image_2025-05-21_102927430.png)
 
@@ -108,28 +108,31 @@ Always keep a backup save of the previous chapter! This way, if you miss an achi
 
 ## Recruitment based Achievements
 
-There are 18 achievements for recruiting new characters throughout the course of the game. I will go over each of these achievements individually and discuss how to recruit each character from start to finish.
+There are 19 achievements for recruiting new characters throughout the course of the game. I will go over each of these achievements individually and discuss how to recruit each character from start to finish.
 
-### The Thief From Renais
+### 1. The Great Garcia
+In chapter 2, the fighter Garcia, and his son Ross will appear as green units on the right side of the map. If you play on easy mode, the game actually teaches you about rescue and recruitment here. To recruit them, simply have Vanessa rescue and drop Ross, then talk to Ross with Eirika to recruit him. After this, do the same for Garcia, and let Ross talk to him to recruit him.
+
+### 2. The Thief From Renais
 In chapter 3, the thief Colm will appear on turn 2 from the stairs by the northern door as a green unit and will open the door on his turn. To recruit him, talk to him with your Archer, Neimi, who joined you on this chapter automatically. On turn 1, it’s best to place Neimi as close to the stairs as possible, so she can talk to him on turn 1.
 
-### The Monk Watcher
+### 3. The Monk Watcher
 At the sound end of chapter 4 there is a lone village. By bringing any unit to this village and visiting it, the mage Lute will appear and will join your party. An easy way to recruit her quickly is by having Vanessa fly down to the village, which can typically be done by the end of turn 3.
 
-### The Wandering Swordsman
+### 4. The Wandering Swordsman
 In chapter 5, the Myrmidon Joshua will appear as an enemy unit. Be careful, he has a killing edge sword that allows him to land critical hits much more often. To recruit him, Natasha, the cleric that joins you automatically in this chapter, needs to talk to him. There are two strategies for this. Option A is to bait out the enemies around him and then bring Natasha over to him. Joshua will never attack Natasha on his turn, making her safe to enter his attack range. Option B is to unequip all of Seth's weapons, either via putting them in the convoy (which can be done by standing him next to Eirika and pressing the supply button) or via trading them to other units, and using him to bring Joshua closer. Seth is one of the only units at the stage in the game who can take a critical hit from Joshua, and he can be quickly healed after with Moulder or Natasha.
 
-### The Orphan of Grado I & II
+### 5/6. The Orphan of Grado I & II
 In chapter 9 on both routes, the Recruit Amelia can be found as an enemy unit. In chapter 9A (Eirika's route), she appears in the bottom left corner of the map on turn 5, and in chapter 9B (Ephraim's route), she can be found guarding the entrance to the fortress. In 9A, she will leave before the beginning of turn 12 and will return in chapter 13A.
 
 To recruit her in chapter 9A, you need to be fast. You can talk to her with either Eirika or Franz to do so, and an easy method is to have Tana or Vanessa carry either of the two across the ocean via rescue down to her location. Vanessa may be a safer option here if you have been investing time and experience into her, as she will be less likely to die to the pirates in the water, and if she is promoted she will have higher movement, allowing you to get there faster. Amelia may also attempt to attack one of your units, and due to how weak she is, she can be easily killed. Amelia will not move if none of your units are in her attack range, so to avoid this, carry Franz to a spot just north of her, where he is outside of her attack range. With his higher movement as a cavalier, during the next turn he will be able to move next to her and recruit her. 
 
 To recruit her in chapter 9B, there are no time constraints. Following the method before, clear out the enemies in front of her, and then run Franz over to her to recruit her. She can also be recruited by Ephraim, so alternatively, we can use the strategy I suggested for Joshua, by bringing a high defense unit into her attack range with no weapons equipped, bringing her closer to allow either Ephraim or Franz to talk to her.
 
-### The Gang of Frelia
+### 7. The Gang of Frelia
 In chapter 10A, three green units will be present on the left side of the map. These units are Innes the Sniper, Gerik the Mercenary, and Tethys the Dancer. To recruit these three units, the best strategy is to have Tana or Eirika make their way down to them. Talk to Innes first with either character, and then allow Innes to talk to Gerik or Tethys, and then recruit the final of the three by talking to them with the one you talked to with Innes.
 
-### The Princess and Axe of Rausten I & II
+### 8/9. The Princess and Axe of Rausten I & II
 In chapter 11A and 11B two characters will appear that can be recruited, the troubadour L’arachel, and her loyal Berserker Dozla. They appear as green units. L’arachel can be recruited by talking to her with Eirika or Ephraim, and Dozla can be recruited by talking to him with L’arachel.
 
 In chapter 11A, the two appear on the south side of the building the player begins outside of, and will be attacked by monsters. Dozla is typically capable of fending off these monsters, but L’arachel has no combat capabilities. If you wait too long, one, or both of them will inevitably die. Don’t worry too much, just progress the map at a reasonably swift pace until Eirika can reach L’arachel. The left side of the map is a trap. It is much safer to send Eirika through the right side of the map with the majority of your army, and leave a strong unit or two behind such as Seth to deal with the enemies that come from the left.
@@ -138,36 +141,36 @@ In chapter 11b, the two will appear on a boat in chapter 11b on the right side o
 
 A general point to note about fog of war maps is that they can be tricky, but can be made far easier via a couple of things. First of all, make sure you bring Colm! Colm, as a thief, has a much further vision range in fog of war than others, and can allow you to see enemies from first away. The other is to bring the torch item or torch staff. The torch items illuminates the area around the person who used it, allowing you to see further into the fog, and the torch staff lets you choose an area to illuminate, the range of which being dependant on your magic staff. If you've trained up your staff users to a high enough level, this range can be quite far, and will let you illuminate a large amount of the map early on!
 
-### The Crimson Flash I & II
+### 10/11. The Crimson Flash I & II
 In chapter 10A and 12B, the Myrmidon Marisa will appear as an enemy unit. She can be recruited by talking to her with Gerik in chapter 10A, or Ewan in chapter 12B.
 
 In chapter 10A, Marisa will eventually start moving towards the location where Innes, Gerik and Tethys start. An easy way to recruit her is to leave Gerik just out of range, and let her move closer to him so he can talk to her and recruit her, then use whatever units you have in the area to mop up the enemies. Like Joshua, she comes with a very dangerous weapon in the form of the Shamshir, which gives her a very high critical hit rate, so be careful.
 
 In chapter 12B, she is a bit harder to recruit due to requiring Ewan. Ewan is recruited during the same chapter, we’ll go into that soon. The best method for this is one we used before. Bring a unit with high defense into her range with no weapons equipped, so she can attack them, bringing her close enough to Ewan for him to talk to her.
 
-### The Pupil of Saleh I & II
+### 12/13. The Pupil of Saleh I & II
 In chapter 12A and 12B, the Pupil Ewan is available to recruit.
 
 In chapter 12A, Ewan can be found by entering the southern of the two houses. Alternatively, he will be recruited at the end of the chapter so long as either Saleh or Tethys are alive, though I’m unsure if this counts for the Achievement. In chapter 12B, Ewan can be recruited by visiting the village with the red house. Very easy on both routes!
 
-### Aloof Lanceman
+### 14/15. Aloof Lanceman I & II
 In chapter 13A and 10B the Wyvern Knight Cormag can be recruited. He starts as an enemy unit in both maps, and can be recruited by talking to him with Either Eirika, Ephraim, Tana, or Duessel, who is recruited in 10B as well.
 
 In chapter 13A, Cormag will appear as reinforcements from the south-western fortress on turn 5. It’s very easy to bring Tana up to recruit him on this turn, though make sure you are able to kill the boss of the chapter on the same turn to ensure you get the achievement for beating this map in 5 turns.
 
 It’s much the same in chapter 10B. Cormag starts in the south easternmost part of the map, and will not start moving until turn 5. An easy way to recruit him is to bring Tana just outside of his range for when he starts moving, and then talk to him. Once again, make sure you can beat the boss on the same turn you recruit him to get the achievement for beating the map in 5 turns. I heavily recommend using the Tower of Valni to grind most of your units up to a point where this map can be completed easily, it’s abnormally difficult.
 
-### The Rich Merchant
+### 16/17. The Rich Merchant I & II
 In chapter 14A and 14B, the Rogue Rennac will appear as an enemy unit. To recruit him in both chapters, talk to him with L’arachel. You can choose to talk to him with Eirika or Ephraim, however doing so will require you to pay 9980 gold to him for his services. With L’Arachel, he can be recruited for free in what is a very funny dialogue.
 
 For both of these maps, it’s quite simple, make sure you rush down the right side of the map quickly to ensure you can catch up to him early so L’arachel can talk to him. In chapter 14B, be careful of the druids with the berserk staves while doing so, as they can make your units attack enemy and ally units uncontrollably. If you have a restore staff, make sure to bring it with you on a healer or other unit that can use it. (like L’arachel!)
 
-### Lance Instructor
+### 18. Lance Instructor
 In chapter 10B, the Great Knight Duessel can be found as a green unit. To recruit him, talk to him with Ephraim. In Eirika's route, he joins automatically at the start of chapter 15, so the achievement only covers the 10B recruitment.
 
 The general strategy for this is simple. Either walk Ephraim down to Duessel, or use a fast unit like Vanessa to carry him there while Tana makes her way towards Cormag.
 
-### Graceful Syrene
+### 19. Graceful Syrene
 In chapter 17, the FalcoKnight Syrene appears as a green unit. To recruit her, talk to her with Tana, Vanessa, or Innes, or by ensuring she survives until the end of the chapter, though once again I am unsure if that counts towards the achievement.
 
 She starts very close to the starting position of the map, which makes it easy to fly Vanessa or Tana towards her by the end of turn 2. She is a decent unit, though outclassed by your other fliers at this point, and will last a decent while against the druids attacking her. Regardless, it’s best to recruit her quickly.
@@ -207,10 +210,6 @@ Those are all of the achievements for recruiting characters! Moving on, we'll ne
 ## Promotion based Achievements
 
 There are a total of 22 achievements for promoting units, one for each class units can be promoted into. We will go over what these classes are, who can be promoted into them, and where to find all of the promotion items required. Fair warning, this will require you to spend some time in your second run. If done optimally, the second run will only have 1 promotion left, so don’t worry about following this guide to the letter if you’d prefer to play in your own way.
-
-Classes and who can promote into them
-
-I will now provide a list of each class, their respective item, and all of the characters who can become that class via promotion.
 
 ### Promotions
 
@@ -278,11 +277,12 @@ Hero: Garcia
 Ranger: Gerik
 Swordmaster: Joshua (Marisa works too)
 Assassin: Marisa (Joshua works too)
+Warrior: Ross (Promoted into Fighter)
 
 **Ocean Seal**
 Rogue: Colm
-Berserker: Ross (first run)
-Warrior: Ross (second run)
+Berserker: Ross (promoted into pirate)
+Warrior: Ross (On another save, promoted into Pirate)
 
 **Orion’s Bolt**
 Sniper: Neimi
@@ -392,19 +392,17 @@ To get these three achievements, simply enter the arena once during each chapter
 ### S Rank Weaponry
 There are 9 achievements in the game that ask you with equipping the legendary weapons found throughout the game. To do this, the characters need to have an S rank in that weapon class. On your character's stat screen, found by pressing R, you can see their current level with all of their available weapons, and how close they are to the next level. Below I will provide some example characters who make good candidates for each weapon. Note that characters who use multiple weapon types can only acquire an S rank in one!
 
-**Excalibur** (anima magic): Lute and Saleh
-**Garm** (axe): Ross and Garcia
-**Audhulma** (sword): Eirika and Joshua
-**Vidofnir** (lance): Tana and Vanessa
-**Nidhogg** (bow): Innes and Neimi
-**Latona** (staff): Moulder, Natasha and L’arachel
+**Excalibur** (Anima magic): Lute and Saleh
+**Garm** (Axe): Ross and Garcia
+**Audhulma** (Sword): Eirika and Joshua
+**Vidofnir** (Lance): Tana and Vanessa
+**Nidhogg** (Bow): Innes and Neimi
+**Latona** (Staff): Moulder, Natasha and L’arachel
 **Ivaldi** (Light magic): Moulder and L’arachel
-**Gleipnir** (dark magic): Knoll and Ewan
+**Gleipnir** (Dark magic): Knoll and Ewan
 
 ### Veteran
 The Veteran achievement tasks you with raising a unit to level 20 and then looking at their stats by pressing R. This is very easy to do thanks to the Tower of Valni, you can relatively quickly grind any unit up to level 20!
-
-
 
 ### Bonds of Trust
 Bonds of trusts tasks you with raising two units support status to rank A. Supports in this game are special conversations unlocked by characters working together! Some pairings increase their support rankings much faster than others! An easy way to grow support pairings is to have two units that have a support pairing stand next to each other, and then spam the end turn option after all enemies have defeated on a “seize” map (such as chapter 3) until their conversations are unlocked.
@@ -439,7 +437,7 @@ During chapters 14A, 14B and 19 there are secret shops that can be found by brin
 ![](https://file.garden/aC2c1Ge1phD2E6Va/image_2025-05-21_104331171.png)
 
 ### The Real Easy Mode
-Starting in chapter 16, Myrrh joins your party. She is a unique unit called a manakete, capable of using her dragonstone to turn into a powerful dragon. She starts at level 1, and despite her seemingly low stats, is an incredibly powerful unit worth investing a lot of exp into for the rest of the game. Her dragonstone only has 50 uses, and once broken, you can’t get another one, so be careful with her! Not too careful though, she’s incredibly powerful and there isn’t much game left at this point, so don’t be afraid to use her a little liberally.
+Starting in chapter 16, Myrrh joins your party. She is a unique unit called a Manakete, capable of using her Dragonstone to turn into a powerful dragon. She starts at level 1, and despite her seemingly low stats, is an incredibly powerful unit worth investing a lot of exp into for the rest of the game. Her Dragonstone only has 50 uses, and once broken, you can’t get another one, so be careful with her! Not too careful though, she’s incredibly powerful and there isn’t much game left at this point, so don’t be afraid to use her a little liberally.
 
 This achievement asks you to bring her to level 15 before the end of chapter 16. This is simply done using strategies we mentioned before to train other units such as Ross, though she doesn’t exactly need it, as she is more than capable of killing most enemies on her own. Just be mindful of her low HP and the fact she is weak to archers like other flying units and you’ll be fine!
 
@@ -473,7 +471,7 @@ With that, my run was complete. There are obviously improvements to be made, sur
 
 ## Credits
 
-This guide was written by me, Skill Shift! I’m more than happy to put this together for one of my favourite games with an INCREDIBLE set of achievements, thank you so much to tele for creating this set over 3 years ago!
+This guide was written by me, Skill Issue! I’m more than happy to put this together for one of my favourite games with an INCREDIBLE set of achievements, thank you so much to tele for creating this set over 3 years ago!
 
 The information in this game was primarily taken from Serenes Forest and the Fire Emblem Wiki, alongside some of my own personal memory of the game and some routing I created myself, such as in the case of the promotion routing.
 
