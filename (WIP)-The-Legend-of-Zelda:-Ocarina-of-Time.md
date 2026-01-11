@@ -82,6 +82,19 @@ Story Progression, after killing Gohma in the Deku Tree.
 ### Meeting Zelda 
  _[2 Missable Achievement]_    
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158148.png">
+
+
+<big><pre>
+[Sniper Fury (5)](https://retroachievements.org/achievement/48106)
+_Obtain a reward from the Shooting Gallery as Young Link_
+</pre></big>
+
+Upon entering the Hyrule castle to the left of Malon you will see the Town Shooting Gallery, spend 20 rupees and shoot all the rupees to win. 15 bullets, 10 targets and if you shoot 8/10 you get your next try on the house for free. The trick for this is to always focus left or right of the middle where the blue rupees spawn. 
+- 2 green rupees spawn in the middle always going horizontal
+- 4 blue rupees spawn vertical  of the middle 
+- 4 red rupees spawn on the town line side by side going vertical 
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158150.png">
 
 <big><pre>
@@ -124,13 +137,31 @@ Story Progress, after Hyrule Courtyard.
 
 # Act 1 - Dodongo's Cavern
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158148.png">
-
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158157.png">
 
 <big><pre>
-[Sniper Fury (5)](https://retroachievements.org/achievement/48106)
-_Obtain a reward from the Shooting Gallery as Young Link_
+[Shield Raider (5)](https://retroachievements.org/achievement/48226)
+_Obtain the Hylian Shield for free instead of buying it_
 </pre></big>
+
+After Obtaining Zelda's Lullaby go to Kakariko Village Graveyard and obtain the Sun Song. Once it's night soon as you enter the graveyard go to the graves up the hill and push the grave with the flowers in front of the grave to find a hidden grotto with the Hylian Shield.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158158.png">
+
+<big><pre>
+[Catch Me If You Can (5)](https://retroachievements.org/achievement/48241)
+_Obtain a reward from Anju for catching her cuccos in Kakariko Village_
+</pre></big>
+
+Talk to Anju at Kakariko Village to help her find her lost seven Cuccos are the village
+- [ ] Next to Anju/Graveyard Entrance 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158149.png">
 
@@ -173,20 +204,6 @@ _Obtain the final reward from the Ocarina Playing minigame in the Lost Woods_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158157.png">
-
-<big><pre>
-[Shield Raider (5)](https://retroachievements.org/achievement/48226)
-_Obtain the Hylian Shield for free instead of buying it_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158158.png">
-
-<big><pre>
-[Catch Me If You Can (5)](https://retroachievements.org/achievement/48241)
-_Obtain a reward from Anju for catching her cuccos in Kakariko Village_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158159.png">
