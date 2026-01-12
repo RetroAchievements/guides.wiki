@@ -1,4 +1,5 @@
-![Banner](https://cdn2.steamgriddb.com/hero_thumb/1595af6435015c77a7149e92a551338e.jpg)
+![Banner](https://cdn2.steamgriddb.com/hero_thumb/6e92962008491b24a803ff3b7d61734b.jpg)
+
 
 # Synopsis
 
@@ -26,7 +27,13 @@
 - [Act 8 - Final Fight](#Act-8-Final-Fight)
 - [Collectable Roundup](#Collectable-Roundup)
 - [3 Heart Challenge](#3Heart-Challenge)
+
 # Introduction
+
+
+<img width="42" height="42" alt="OoT3D_Gerudo_Token_Icon" src="https://github.com/user-attachments/assets/d747d513-d19b-4d9c-9738-e8c8bf21a4b3" />
+
+
 Welcome to grand journey of The Legend of Zelda: Ocarina of Time RA guide, if you are a first time player wanting to learn the ropes without  ease or long time veteran seeking out forgotten relics of your past this guide should help you with your mastery! This guide will focus on obtaining every achievement, when to center your attention on missables and a 3 heart guide for new players worried about it for their mastery! 
 
 This guide will be in split up into three sections:
@@ -38,6 +45,12 @@ The guide will be geared for more the causal player experince, for the golden sk
 
 
 # Getting Started
+
+
+<img width="42" height="42" alt="OoT3D_Ocarina_of_Time_Icon" src="https://github.com/user-attachments/assets/feee47b2-c1c3-4429-8015-82cf70f6c9dd" />
+
+
+
 It's recommended to do two playthroughs for the mastery, the first playthrough being a full 100% run focusing on collectables: Heart Pieces, Golden Skullulas, Dungeon Chests, etc. The second playthrough would be the 3 heart run, if a veteran you could do the whole game in one single playthrough. It is not recommended for causal players due to the pure backtracking you would have to do, More information about the 3 heart run below. 
 
 Few helpful tips below: 
@@ -49,7 +62,12 @@ Few helpful tips below:
 
 # Act 0 - Deku Tree and Meeting Zelda
 ### Deku Tree 
+
+<img width="42" height="42" alt="OoT3D_Spiritual_Stone_of_the_Forest_Icon" src="https://github.com/user-attachments/assets/f2eda550-656d-47e5-965a-a4b3480be19e" />
+
  _[1 Missable Boss Achievement]_
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158156.png">
 
@@ -69,7 +87,8 @@ _Defeat Queen Gohma before she can retreat to the ceiling_
 
 [Missable]Deku Sticks are the key to killing this boss in one rotation. sticks hold more damage between the Kokiri Sword. As soon as the boss starts, use your sling shot on the bosses eye to stun the boss while on the ground. Jump slash with a stick out to do double damage, then mash the stick button to hit the boss three times with the deku stick.
 
-- Why [M]? All bosses are Missable after defeated. 
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158118.png">
 
@@ -81,6 +100,9 @@ _Receive the Spiritual Stone of the Forest_
 [Story Progression] After killing Gohma in the Deku Tree.
 
 ### Meeting Zelda 
+
+<img width="42" height="42" alt="OoT3D_Zelda&#39;s_Letter_Icon" src="https://github.com/user-attachments/assets/581e0ff3-9b15-4f8f-b454-96dc358af7ae" />
+
  _[2 Missable Achievement]_    
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158148.png">
@@ -105,7 +127,7 @@ _Bribe the guard in front of the gate to gain entry to the courtyard_
 
 [Missable] Upon entering Hyrule Courtyard there is a guard on the left you need to talk, get caught leave the area. Once you come back, you should be able to talk to the guard pay a small fee and the gate will be open. 
 
-- Why [M]? After you go to courtyard you can't trigger this dialogue. 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? After you go to courtyard you can't trigger this dialogue. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158119.png">
 
@@ -125,7 +147,7 @@ _Anger a guard inside of the castle_
 
 [Missable] Right before talking to princess Zelda, if you shoot the window to the left with a slingshot a small dialogue will appear.  
 
-- Why [M]? You can not come back to this area after leaving
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? You can not come back to this area after leaving. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158120.png">
 
@@ -137,6 +159,9 @@ _Meet Princess Zelda for the first time_
 [Story Progression] After Hyrule Courtyard.
 
 # Act 1 - Dodongo's Cavern
+
+<img width="42" height="42" alt="OoT3D_Spiritual_Stone_of_Fire_Icon" src="https://github.com/user-attachments/assets/3a3a2ece-13f9-4fd1-8b38-029207dd07f1" />
+
 _[1 Missable Boss Achievement]_
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158157.png">
@@ -265,7 +290,7 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 
 [Missable] As soon as you start the fight, turn around and grab a bomb flower run towards the boss to time your throw right. Jump slash with the stick until boss is dead, don't worry about getting hit. If the boss is about to fire, us the slingshot to cancel the effect. 
 
-- Why [M]? All bosses are Missable after defeated. 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158123.png">
 
@@ -277,6 +302,8 @@ _Receive the Spiritual Stone of Fire_
 [Story Progression] After killing King Dodongo. 
 
 # Act 2 - Inside Jabu-Jabu's Belly
+<img width="42" height="42" alt="OoT3D_Spiritual_Stone_of_Water_Icon" src="https://github.com/user-attachments/assets/2120f782-076a-4176-b161-bee20edb5af1" />
+
 _[1 Missable Boss Achievement]_
 
 _[1 Missable Achievement]_
@@ -299,7 +326,7 @@ _Open any chest in Goron City's boulder room without destroying the entrance blo
 
 [Missable] On the top of Goron City there is tightrope, slowly make your way around till you see an area with tons of rocks. Use your bombs in that room to reach the chest. 
 
-- Why [M]? Blowing up the rocks on to the left of the tightrope. Blowing up the rocks inside the room where the chest is located at is fine.
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Blowing up the rocks on to the left of the tightrope. Blowing up the rocks inside the room where the chest is located at is fine. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158160.png">
 
@@ -404,7 +431,7 @@ Stock up on Deku nuts and sticks, you can use Farore's Wind to start in the room
 3.  The boss will burrow down into the ground keep hold on that target and walk around in a circle. Once the boss gets up try to hit it with a boomerang while still going in a circle. After hitting the boss, jump slash with deku sticks. Rinse and repeat to win the fight. 
 
 
-- Why [M]? All bosses are Missable after defeated. 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158125.png">
@@ -418,6 +445,9 @@ _Receive the Spiritual Stone of Water_
 [Story Progression] - After killing Barinade.
 
 # Act 3 - Child Link Cleanup 
+
+<img width="22" height="22" alt="OoT_Spirit_Medallion_Icon" src="https://github.com/user-attachments/assets/6e394ac0-8d1d-4bad-a1b4-e0b6b6e4955c" />
+
 _[2 Missable Achievement]_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158200.png">
@@ -438,7 +468,7 @@ _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 
 [Missable] Grab the Mask of Truth through the Happy Mask quest line and go down the hidden Grotto in the Lost Woods. The same as you did with the skull mask, once down the hole using the Mask of Truth will grant you your Final Deku Nut upgrade.
 
-- Why [M]? Due to a game bug if you don't get this before you turn into an adult you will be locked out this item the whole game. 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Due to a game bug if you don't get this before you turn into an adult you will be locked out this item the whole game. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158126.png">
@@ -460,7 +490,7 @@ _Receive some news from a dying guard in his final moments_
 
 [Missable] After talking obtaining the ocarina from Zelda, go to Hyrule Castle in back ally there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
 
-- Why [m]? After you trigger the temple of time cut scenes the guard never appears again. 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? After you trigger the temple of time cut scenes the guard never appears again. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158184.png">
 
@@ -474,6 +504,24 @@ _[Need all regular songs to complete]_
 After completing the first section of the from minigame, the second one requires you to look at the frogs as they are croaking in real time. It's pretty difficult I would recommend just reading off this play the notes according to win the minigame. 
 
 **[A, L, R, D, L, R, D, A, D, A, D, R, L, A]**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
+
+<big><pre>
+[Secrets Detector (5)](https://retroachievements.org/achievement/48244)
+_Collect 20 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+[Info in 30 Gold Skulltulas] All though this item may seem useless, it will show you where hidden grotto's are on the bottom left you will see the symbol. 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
+
+<big><pre>
+[A Woman's Best Friend (5)](https://retroachievements.org/achievement/48245)
+_Collect 30 Gold Skulltulas and obtain your reward_
+</pre></big>
+
+I highly recommend getting 30 Gold Skulltulas before you go to the Temple of Time, because you won't be able to turn back into young link till after the Forest Temple.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
 
@@ -497,7 +545,13 @@ _Transform into Adult Link_
 [Story Progression] Go to Temple of Time and play Song of Time. 
 
 # Act 4 Seven Years Later
-    
+ 
+<img width="22" height="22" alt="OoT_Forest_Medallion_Icon" src="https://github.com/user-attachments/assets/d87bc60b-1f6e-42cf-a229-42b4d45ff814" />
+
+_[1 Missable Boss Achievement]_
+
+_[1 Missable Achievement]_
+   
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158174.png">
 
@@ -506,13 +560,16 @@ _Transform into Adult Link_
 _Obtain the Hookshot_
 </pre></big>
 
+After going forward in time seven years, head to Kakariko Village's graveyard. Near the soft soil bean location there is a grave you push to head to "???" Follow Dampe all the way to the end to revive your hookshot!  
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158180.png">
 
 <big><pre>
 [Sniper Elite (5)](https://retroachievements.org/achievement/48823)
 _Obtain a reward at the Shooting Gallery as Adult Link_
 </pre></big>
-    
+
+The Gallery is in Kakriko Village now, same set up as child link, refer to [Act 0 - Deku Tree and meeting Zelda](#Act-0-Deku-Tree-and-meeting-Zelda)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158128.png">
 
@@ -521,32 +578,7 @@ _Obtain a reward at the Shooting Gallery as Adult Link_
 _Ride Epona on Hyrule Field_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158186.png">
-
-<big><pre>
-[Biggoron's Sword (10)](https://retroachievements.org/achievement/48975)
-_Obtain the Biggoron's Sword_
-</pre></big>
-
-    
-   
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158129.png">
-
-<big><pre>
-[Drunken Master (10)](https://retroachievements.org/achievement/48818)
-_Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158130.png">
-
-<big><pre>
-[Awakening (5)](https://retroachievements.org/achievement/48819)
-_Awake Saria and obtain the Forest Medallion_
-</pre></big>
-
-# Act 5 - Fire & Water Temples
-
+Head to Lon Lon Ranch, Use Epona's Song to call for Epona. Win the Race two times in a row and jump out of Lon Lon Ranch with Epona to Free Epona.
 
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158181.png">
@@ -556,8 +588,125 @@ _Awake Saria and obtain the Forest Medallion_
 _Obtain a Goron Tunic_
 </pre></big>
 
-   
+_This might seem out of left field, if you grab it early it will help you with the Biggoron sword side quest._
 
+Inside Goron City, blow up the rolling goron to obtain your Goron Tunic free. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158133.png">
+
+<big><pre>
+[Bring Me to the Bottom of the Oceans (5)](https://retroachievements.org/achievement/48254)
+_Obtain the Iron Boots_
+</pre></big>
+
+Usually you want to go to Zora's Domain after the Forest/Fire Temple, if we set our self up we can make the Biggoron sword quest easy. Head to where Jaba Jaba once was, from there you can head to the Ice Carven. Make sure to grab two extra blue flame for inside the zora's domain before grabbing the Iron Boots. 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158134.png">
+
+<big><pre>
+[A Breath of Fresh Air (5)](https://retroachievements.org/achievement/48941)
+_Obtain a Zora Tunic_
+</pre></big>
+
+Head back to Zoro's Domain with blue flame from the Ice Carven, use it on the shop door to buy the Zora Tunic for 300 rupees. [30 Gold Skulltula unlocks giants wallet]
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158182.png">
+
+<big><pre>
+[Kiss That Frog (5)](https://retroachievements.org/achievement/48942)
+_Get a kiss from King Zora_
+</pre></big>
+
+[Missable] Make sure you wear the Zora tunic, use the blue fire from the Ice Carven on King Zora. Once you talk to him he will blow you a kiss for saving him, if you are wearing Zora tunic. 
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? If you don't wear the Zora tunic, he will give you a Zora F instead not a kiss. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158186.png">
+
+<big><pre>
+[Biggoron's Sword (10)](https://retroachievements.org/achievement/48975)
+_Obtain the Biggoron's Sword_
+</pre></big>
+
+This is going to be a massive side quest, but the end results will be worth it especially for how early you are in the game. 
+
+Requirements
+
+- Free King Zora from the Red Ice. 
+- Acquire Epona. [Need to jump over bridge] 
+
+<img width="42" height="42" alt="OoT3D_Pocket_Egg_Icon" src="https://github.com/user-attachments/assets/740b38c5-1f48-4749-8975-e699be40a6a2" />
+
+1. Talk to the Cucco Lady in Kakariko Village, she will give you a Pocket Egg. After one night passes, the egg will hatch. Inside the Kakariko Village is Malon's Father, use the Cucco to walk up Talon. Go back to Cucco Lady to receive a special blue Cucco
+
+<img width="42" height="42" alt="OoT3D_Cojiro_Icon" src="https://github.com/user-attachments/assets/3ddb2f2b-b59e-4336-8e18-319122779d23" />
+
+2. Head to Lost woods, go where you gave the skull mask to lost kid to find the Craftsman's son. He will give you an Odd mushroom, you then have three minutes to travel it the Potion Shop in Kakariko Village. 
+
+<img width="42" height="42" alt="OoT3D_Odd_Mushroom_Icon" src="https://github.com/user-attachments/assets/40a7e044-bde9-4221-93ff-8adaf9c2930d" />
+
+
+3. The fastest way back is the go through the shortcut in Lost Woods that leads to Goron City. From there you can climb the stairs or hookshot the wooden beams going up to exit down Death Mountain Trail. Once you are all the way down to Kakariko Village, enter the shop to the left and go around the back. You will be in that hidden area where the cuccos will be, go to the other door around the corner to talk to show Granny the Odd Mushroom
+
+<img width="42" height="42" alt="OoT3D_Odd_Poultice_Icon" src="https://github.com/user-attachments/assets/799b4f2b-14fe-47b1-8462-2cabe7ea38d4" />
+
+4. Head back to the Lost Woods where the Carftsman's son was to find Fado, trade the Old Poultice to receive the Poacher's Saw.
+
+<img width="42" height="42" alt="OoT3D_Poacher&#39;s_Saw_Icon" src="https://github.com/user-attachments/assets/9f8f705a-372d-4886-b632-602d2fba99e7" />
+
+5. Use Epona to travel to Gerudo Valley you will need to jump over the broken bridge. You can Talk to the Master Craftsman to trade your Poacher's Saw for Broken Goron's Sword
+
+<img width="42" height="42" alt="OoT3D_Broken_Goron&#39;s_Sword_Icon" src="https://github.com/user-attachments/assets/f402faaf-0acf-4b81-a4e2-3bd8af6a25ad" />
+
+6. With the Broken Goron's Sword travel all the up Death Mountain to talk to the massive Goron. His eyes are irritated by the last eruption so he cannot fix your sword until he gets some Eye Drops from King Zora himself. Once you trade the broken sword, you will acquire the prescription to head over to Zora's Domain. 
+
+<img width="42" height="42" alt="OoT3D_Prescription_Icon" src="https://github.com/user-attachments/assets/e3e58903-7fbe-42f3-84e5-05bda0cc7ce8" />
+
+7. Once you talked to King Zora and presented the prescription to make the Wolrd's Finest Eye Drops, the king will give you Eyeball Frog. You will have three minutes to deliver the Eyeball frog to the scientist in Lakeside Laboratory in Lake Hylia.
+
+<img width="42" height="42" alt="OoT3D_Eyeball_Frog_Icon" src="https://github.com/user-attachments/assets/f7cca495-934a-4538-aa85-9c5a12c79405" />
+
+8. From King Zora, you want to travel to the shortcut at Zora's River that leads to Lost Woods. From there you can exit to Hyrule Castle grabbing epona, heading straight to Hyrule Lake. The laboratory is the first building you see, the scientist will then hand you the Eye Drops. Once you received the eye drops you have four minutes to climb back up to Freach the big goron on Death Mountain. 
+
+<img width="42" height="42" alt="OoT3D_World&#39;s_Finest_Eye_Drops_Icon" src="https://github.com/user-attachments/assets/b6daa997-c870-43ed-af69-4ff5b96de4bd" />
+
+9. From Hyrule Lake, call epona to head back to Kokiri Forest and head to Lost Woods. Use the shortcut, heading to Goron City. You can either climb Death Mountain, or go through inside Death Mountain using your Goron Tunic. Once up top you will receive the claim check that makes you wait three games to get the Biggoron sword. If you go inside Death Mountain, play the song of sun six different times. It will fast forward three days, making easy claim for sword. 
+
+Congratulations you have the best sword in the game, early game!    
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158129.png">
+
+<big><pre>
+[Drunken Master (10)](https://retroachievements.org/achievement/48818)
+_Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
+</pre></big>
+
+[Missable] This challenge may seem difficult, but have no fear it really isn't bad once you realize you can get hurt, you will need the practice with the bottle for the actual fight later! 
+
+1. Look on the floor you will see lines leading the corners, stand in the middle of the those corners by doing so you won't get hit by his attack if you miss the shot. Turn up the volume, you want will see two ganon's inside the painting coming towards you. Once you hear the footsteps coming closer to you, you know that is the real painting what ever is the loudest. Wait until the portal appears then shoot your arrow, rinse and repeat three times. 
+2. Make sure you have an empty bottle equipped and it's easier to hit the ball than you realize. May take a little practice to understand the timing, the bottle has a shorter swing and reach than the master sword. Keep on hitting the boss with the empty bottle until  the boss reaches 1 hp to get your achievement.
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158130.png">
+
+<big><pre>
+[Awakening (5)](https://retroachievements.org/achievement/48819)
+_Awake Saria and obtain the Forest Medallion_
+</pre></big>
+
+[Story Progression] After killing Phantom Ganon.
+
+# Act 5 - Fire & Water Temples
+
+<img width="22" height="22" alt="OoT_Fire_Medallion_Icon" src="https://github.com/user-attachments/assets/f2aa3fb4-3090-4873-8512-877b5da1d776" />
+<img width="22" height="22" alt="OoT_Water_Medallion_Icon (1)" src="https://github.com/user-attachments/assets/8767957f-52a8-4bcb-aee0-ccbfb969ce0c" />
+
+
+_[1 Missable Boss Achievement]_
+
+_[1 Missable Achievement]_
+   
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158131.png">
 
@@ -573,13 +722,6 @@ _Defeat Volvagia without wearing the Goron Tunic_
 [Eternal Brothers (5)](https://retroachievements.org/achievement/48915)
 _Awake Darunia and obtain the Fire Medallion_
 </pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158133.png">
-
-<big><pre>
-[Bring Me to the Bottom of the Oceans (5)](https://retroachievements.org/achievement/48254)
-_Obtain the Iron Boots_
-</pre></big>
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158177.png">
 
@@ -588,22 +730,6 @@ _Obtain the Iron Boots_
 _Obtain the services of Pierre the Scarecrow_
 </pre></big>
     
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158134.png">
-
-<big><pre>
-[A Breath of Fresh Air (5)](https://retroachievements.org/achievement/48941)
-_Obtain a Zora Tunic_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158182.png">
-
-<big><pre>
-[Kiss That Frog (5)](https://retroachievements.org/achievement/48942)
-_Get a kiss from King Zora_
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158135.png">
 
@@ -629,8 +755,13 @@ _Obtain the Fire Arrow_
 
 
 # Act 6 - Shadow & Spirt Temples 
+
+<img width="22" height="22" alt="OoT_Shadow_Medallion_Icon" src="https://github.com/user-attachments/assets/4b0579c0-2b45-47ee-89bd-f382e26cf753" />
+<img width="22" height="22" alt="OoT_Spirit_Medallion_Icon" src="https://github.com/user-attachments/assets/11c77aab-e00e-4932-bee8-f6405cb7ffbe" />
     
-    
+_[1 Missable Boss Achievement]_
+
+_[1 Missable Achievement]_    
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158185.png">
 
@@ -789,6 +920,10 @@ _Catch the rare Hyrule Loach_
 </pre></big>
     
 # Act 8 -Final Fight
+
+_[1 Missable Boss Achievement]_
+
+_[1 Missable Achievement]_
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158143.png">
 
@@ -843,20 +978,6 @@ _Banish Ganon to the void of the Evil Realm_
 # Collectable Roundup 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
-
-<big><pre>
-[Secrets Detector (5)](https://retroachievements.org/achievement/48244)
-_Collect 20 Gold Skulltulas and obtain your reward_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
-
-<big><pre>
-[A Woman's Best Friend (5)](https://retroachievements.org/achievement/48245)
-_Collect 30 Gold Skulltulas and obtain your reward_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
@@ -890,6 +1011,9 @@ _Obtain all 20 hearts_
 </pre></big>
 
 # 3 Heart Challenge 
+
+![Banner](https://cdn2.steamgriddb.com/hero_thumb/4da04049a062f5adfe81b67dd755cecc.jpg)
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158205.png">
 
