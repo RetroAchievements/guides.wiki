@@ -85,7 +85,7 @@ After getting the Kokiri Sword and Deku Shield, head up top to the Lost Woods. F
 _Defeat Queen Gohma before she can retreat to the ceiling_
 </pre></big>
 
-[Missable]Deku Sticks are the key to killing this boss in one rotation. sticks hold more damage between the Kokiri Sword. As soon as the boss starts, use your sling shot on the bosses eye to stun the boss while on the ground. Jump slash with a stick out to do double damage, then mash the stick button to hit the boss three times with the deku stick.
+[Missable]Deku Sticks are the key to defeating this boss in one rotation. sticks hold more damage between the Kokiri Sword. As soon as the boss starts, use your sling shot on the bosses eye to stun the boss while on the ground. Jump slash with a stick out to do double damage, then mash the stick button to hit the boss three times with the deku stick.
 
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
@@ -97,7 +97,7 @@ _Defeat Queen Gohma before she can retreat to the ceiling_
 _Receive the Spiritual Stone of the Forest_
 </pre></big>
 
-[Story Progression] After killing Gohma in the Deku Tree.
+[Story Progression] After defeating Gohma in the Deku Tree.
 
 ### Meeting Zelda 
 
@@ -299,7 +299,7 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 _Receive the Spiritual Stone of Fire_
 </pre></big>
 
-[Story Progression] After killing King Dodongo. 
+[Story Progression] After defeating King Dodongo. 
 
 # Act 2 - Inside Jabu-Jabu's Belly
 <img width="42" height="42" alt="OoT3D_Spiritual_Stone_of_Water_Icon" src="https://github.com/user-attachments/assets/2120f782-076a-4176-b161-bee20edb5af1" />
@@ -442,7 +442,7 @@ Stock up on Deku nuts and sticks, you can use Farore's Wind to start in the room
 _Receive the Spiritual Stone of Water_
 </pre></big>
 
-[Story Progression] - After killing Barinade.
+[Story Progression] - After defeating Barinade.
 
 # Act 3 - Child Link Cleanup 
 
@@ -560,7 +560,7 @@ _[1 Missable Achievement]_
 _Obtain the Hookshot_
 </pre></big>
 
-After going forward in time seven years, head to Kakariko Village's graveyard. Near the soft soil bean location there is a grave you push to head to "???" Follow Dampe all the way to the end to revive your hookshot!  
+After going forward in time seven years, head to Kakariko Village's graveyard. Near the soft soil bean location there is a grave you push to head to Dampé's Crypt. Follow Dampe all the way to the end to revive your hookshot!  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158180.png">
 
@@ -695,18 +695,14 @@ _Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
 _Awake Saria and obtain the Forest Medallion_
 </pre></big>
 
-[Story Progression] After killing Phantom Ganon.
+[Story Progression] After defeating Phantom Ganon.
 
 # Act 5 - Fire & Water Temples
-
+### Fire Temple
 <img width="22" height="22" alt="OoT_Fire_Medallion_Icon" src="https://github.com/user-attachments/assets/f2aa3fb4-3090-4873-8512-877b5da1d776" />
-<img width="22" height="22" alt="OoT_Water_Medallion_Icon (1)" src="https://github.com/user-attachments/assets/8767957f-52a8-4bcb-aee0-ccbfb969ce0c" />
-
 
 _[1 Missable Boss Achievement]_
-
-_[1 Missable Achievement]_
-   
+ 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158131.png">
 
@@ -715,6 +711,15 @@ _[1 Missable Achievement]_
 _Defeat Volvagia without wearing the Goron Tunic_
 </pre></big>
 
+[Missable] At this point you should have enough hearts with three bottles with fairies you should be fine. If you are worried you could start the fourth bottle quest, but you should only need two or less. 
+
+1. At the start of the fight the boss will come out of a random hole out of the nine placed on the ground, wait for it to spin then run up and Jump slash with a Biggoron Sword or hammer. 
+2. As soon as the second phase starts pull out the bow, lock on and hit the boss for the round to end quickly. If you miss your chance, circle around while still locked on to shoot with your bow. 
+3. The same phase as the start, it wait until the boss chooses the spot the go forward with a jump slash.
+4. The third phase you have to wait for the rocks to stop falling, watch the shadows on the ground and run the opposite direction. 
+5. Should be the final stage, same as step 1 and 3. 
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158132.png">
 
@@ -722,14 +727,24 @@ _Defeat Volvagia without wearing the Goron Tunic_
 [Eternal Brothers (5)](https://retroachievements.org/achievement/48915)
 _Awake Darunia and obtain the Fire Medallion_
 </pre></big>
-    
+
+[Story Progression] After defeating Volvagia. 
+
+### Water Temple
+
+<img width="22" height="22" alt="OoT_Water_Medallion_Icon (1)" src="https://github.com/user-attachments/assets/8767957f-52a8-4bcb-aee0-ccbfb969ce0c" />
+
+_[1 Missable Boss Achievement]_
+
+       
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158177.png">
 
 <big><pre>
 [Pierre the Wanderer (5)](https://retroachievements.org/achievement/48820)
 _Obtain the services of Pierre the Scarecrow_
 </pre></big>
-    
+
+As young Link head to Lake Hylia, talk to Pierre the Scarecrow and make up a song you will remember on your own. Come back as adult Link to that same scarecrow and play the same song to unlock the "scarecrow" song. Now you play that song and the scarecrow will show in certain places allowing you to hookshot into secret areas.    
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158135.png">
 
@@ -738,6 +753,9 @@ _Obtain the services of Pierre the Scarecrow_
 _Defeat Morpha without falling into the water or getting captured by its tentacle_
 </pre></big>
 
+[Missable] As soon as the boss starts, make your way to the corner of the map. If you stay in that corner Morpha will never be able to reach you, use Biggoron's sword to your advantage. Hook shot Morpha as it goes through the tentacles, either spin attack or if you are brave enough as soon you hookshot Morpha go around and keep slashing Morpha in the corner for an easy defeat.  
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158136.png">
 
@@ -746,6 +764,8 @@ _Defeat Morpha without falling into the water or getting captured by its tentacl
 _Obtain the Water Medallion from Princess Ruto_
 </pre></big>
 
+[Story Progression] After Defeating Morpha. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158183.png">
 
 <big><pre>
@@ -753,11 +773,12 @@ _Obtain the Water Medallion from Princess Ruto_
 _Obtain the Fire Arrow_
 </pre></big>
 
+After obtaining the Water Medallion you will be teleported to Lake Hyila, stand on the stone and shoot an arrow at the sun. Doing so will unlock the Fire arrow for you to obtain.  
 
 # Act 6 - Shadow & Spirt Temples 
 
+### Shadow Temple
 <img width="22" height="22" alt="OoT_Shadow_Medallion_Icon" src="https://github.com/user-attachments/assets/4b0579c0-2b45-47ee-89bd-f382e26cf753" />
-<img width="22" height="22" alt="OoT_Spirit_Medallion_Icon" src="https://github.com/user-attachments/assets/11c77aab-e00e-4932-bee8-f6405cb7ffbe" />
     
 _[1 Missable Boss Achievement]_
 
@@ -769,9 +790,8 @@ _[1 Missable Achievement]_
 [Seeing Is Believing (5)](https://retroachievements.org/achievement/48951)
 _Obtain the Lens of Truth_
 </pre></big>
-
     
-
+[Story Progression] In Kakariko Village after learning the Song of Storms, Under the Well. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158137.png">
 
@@ -780,6 +800,13 @@ _Obtain the Lens of Truth_
 _Defeat Bongo Bongo without using the Lens of Truth or getting trapped by his hands_
 </pre></big>
 
+[Missable] Set up Farore's Wind to save massive time on the walk back if you fail. The Target to stun Bongo Bongo is inbetween the hands after shooting both. You should get the go get the Ice arrows to make this fight easier but I don't think to go that far. 
+
+1. Wear the Hover Boots as soon as the boss starts Z target on the hand from left or right side. Once one hand is down, be aware of the second hand, line up your shot and get ready for the boss. 
+2. The boss will slam itself on the ground charge forward, if you aim in-between the hands or if you want to play it safe spin attack on your sword. 
+3. Jump slash over until the boss rises up to repeat the same actions again until the boss is dead. 
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158138.png">
 
@@ -788,7 +815,14 @@ _Defeat Bongo Bongo without using the Lens of Truth or getting trapped by his ha
 _Awake Impa and obtain the Shadow Medallion_
 </pre></big>
 
-    
+[Story Progression] After defeating Bongo Bongo.    
+
+### Spirt Temple    
+
+<img width="22" height="22" alt="OoT_Spirit_Medallion_Icon" src="https://github.com/user-attachments/assets/11c77aab-e00e-4932-bee8-f6405cb7ffbe" />
+
+_[1 Missable Boss Achievement]_
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158139.png">
 
 <big><pre>
@@ -796,7 +830,7 @@ _Awake Impa and obtain the Shadow Medallion_
 _Obtain the Gerudo's Membership Card_
 </pre></big>
 
-    
+[Story Progression] Free all four craftsmen in jail, to roam free in Gerudo's Fortress.    
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158187.png">
 
@@ -805,7 +839,7 @@ _Obtain the Gerudo's Membership Card_
 _Complete the Horseback Archery minigame and obtain the top reward_
 </pre></big>
 
-    
+1,500 points from the Archery Minigame to obtain the Upgrade. Shoot all the pots on the bottom then when you are turning around shoot the first target on the left middle as much as you can. You will find a good rhythm and feel for the minigame, takes practice.    
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158189.png">
@@ -815,6 +849,7 @@ _Complete the Horseback Archery minigame and obtain the top reward_
 _Learn Nayru's Love_
 </pre></big>
 
+As soon as you enter to Desert Colossus you will a cracked wall on your right side. Blow up to reveal a hidden Fairy Fountain. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158190.png">
 
@@ -823,7 +858,18 @@ _Learn Nayru's Love_
 _Learn all 12 songs_
 </pre></big>
 
-    
+- [ ] Zelda's Lullaby 
+- [ ] Saria's Song 
+- [ ] Epona's Song 
+- [ ] Sun's Song [Graveyard.
+- [ ] Song of Time 
+- [ ] Song of Storms 
+- [ ] Minuet of Forest
+- [ ] Bolero of Fire
+- [ ] Serenade of Water
+- [ ] Nocturne of Shadow
+- [ ] Requiem of Spirit
+- [ ] Prelude of Light   
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158140.png">
 
@@ -832,6 +878,7 @@ _Learn all 12 songs_
 _Obtain the Silver Gauntlets from the Spirit Temple_
 </pre></big>
 
+[Story Progression] Young Link in the Spirit Temple. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158141.png">
 
@@ -840,7 +887,12 @@ _Obtain the Silver Gauntlets from the Spirit Temple_
 _Defeat the Twinrova Sisters without falling from the platform or reviving [you have 12 sec to hook to the top for any attempt after the 1st]_
 </pre></big>
 
-    
+[Missable] This is very easy if you use the hookshot on the final form of the boss when she is down. 
+
+1. Don't lock on the targets, walk away in the corners till you still the witches at a view straight ahead. Once one of the witches fires their shot, use your shield to bring the blast to the other witch flying around. The key is to never z lock targert the witches. 
+2. Get three fires or ices in a row, then jump slash over or if you feel unsafe use a hookshot to her. Always lock on to her when cycling through fire/ice, jump strafe for a better view. 
+
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158142.png">
@@ -849,6 +901,8 @@ _Defeat the Twinrova Sisters without falling from the platform or reviving [you 
 [Brainwashed (5)](https://retroachievements.org/achievement/49263)
 _Awake Nabooru and obtain the Spirit Medallion_
 </pre></big>
+
+[Story Progression] After defeating Twinrova Sisters.
 
 # Act 7 -Adult CleanUp 
 
@@ -859,12 +913,29 @@ _Awake Nabooru and obtain the Spirit Medallion_
 _Complete the Gerudo's Training Ground and obtain your reward_
 </pre></big>
 
+Each room holds a key in the Gerudo's Training Ground, use the items you obtained to grab all they keys for the Ice arrow in the middle of the Training Ground.  
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158178.png">
 
 <big><pre>
 [Poe Collector (10)](https://retroachievements.org/achievement/48821)
 _Catch all 10 Big Poes and obtain your reward_
 </pre></big>
+
+Big Poes spawn day/night. Use this map as a guide to mark off the big poes, you need to turn in all ten to get the fourth bottle. 
+
+![Poe-Map](https://github.com/user-attachments/assets/b138778b-c68a-46f1-8397-6a4646442b94)
+
+1. At the entrance of Hyrule Castle, at the Y split in the road. 
+2. Next to Lon Lon Ranch entrance, right side next to to tree. 
+3. Left side of Hyrule Castle next to river, by a tree. 
+4. Next to Gerudo Valley Entrance, ground level. Left side, start of road leading to Lon Lon Ranch.  
+5. Next to Gerudo Valley Entrance, Ground level. Right side, Start of road leading to Lake Hylia
+6. At the end of the road, south side Lake Hylia. In between two trees leading to the Castle. 
+7. Next to #6 in the tree's south side, pass by the tree on left side. 
+8. Next to Lon Lon Ranch on right side, at the Y split in the road. 
+9. In between # 1 and # 8, on the ground level near the cliff.
+10. Near the entrance of Kakariko Village, ground level walk near water to trigger. 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158179.png">
@@ -874,12 +945,19 @@ _Catch all 10 Big Poes and obtain your reward_
 _Obtain all 4 Bottles_
 </pre></big>
 
+- [ ] Finding all seven Cuccos for Anju in Kakariko Village
+- [ ] Playing the Super Cucco Game at Lon Lon Ranch 
+- [ ] Finding Ruto's Letter in Lake Hylia as Young Long
+- [ ] Finding all ten big poes in Hyrule Field. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158176.png">
 
 <big><pre>
 [Jump Over (5)](https://retroachievements.org/achievement/48585)
 _Complete the obstacle course at Lon Lon Ranch and obtain a reward_
 </pre></big>
+
+Go back to Lon Lon Ranch to finish an obstacle course to win a the best prize in the whole game. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158192.png">
 
@@ -888,6 +966,7 @@ _Complete the obstacle course at Lon Lon Ranch and obtain a reward_
 _Finish the Running Man challenge in less than 1:30_
 </pre></big>
 
+Summon Epona before the Challenge and should be easy win.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158175.png">
 
@@ -896,12 +975,16 @@ _Finish the Running Man challenge in less than 1:30_
 _Complete Dampe's race in 1 minute or less_
 </pre></big>
 
+Go back to Dampé's Crypt and race under 1:30, you can use your longshot at the end to hook on the light to gain enough time. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158562.png">
 
 <big><pre>
 [Expert Angler (5)](https://retroachievements.org/achievement/48943)
 _Catch a large fish and obtain a golden reward as Adult Link_
 </pre></big>
+
+Same goal when you are Young Link, just grab a bigger fish than before. 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158202.png">
@@ -911,6 +994,8 @@ _Catch a large fish and obtain a golden reward as Adult Link_
 _Have the pond owner lose his hat permanently_
 </pre></big>
 
+This is very tricky to pull off, but you want to stand in front of the pond owner and eventually you will grab his hat with your fishing pole. From there you want to cast it out into the pond to have his hat permanently go away. 
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158203.png">
 
@@ -918,7 +1003,14 @@ _Have the pond owner lose his hat permanently_
 [Accomplished Angler (10)](https://retroachievements.org/achievement/48945)
 _Catch the rare Hyrule Loach_
 </pre></big>
-    
+
+The rare Hyrule Loach is tricky, but you can do a major trick to make this very easy. 
+
+1. Enter the pond and check the lily pads to the left if Loach is there. [Long big fish]
+2. If fish is not there song of days till you find fish. 
+3. Once you fish in lily pads, go to Water Temple and save the game. 
+4. Keep on trying to catch the Hyrule Loach near the lily pads, if you you fail first try rest save. 
+   
 # Act 8 -Final Fight
 
 _[1 Missable Boss Achievement]_
@@ -932,6 +1024,8 @@ _[1 Missable Achievement]_
 _Meet Princess Zelda one last time before the final showdown_
 </pre></big>
 
+[Story Progression] Temple of Time. 
+
     
 
     
@@ -942,6 +1036,8 @@ _Meet Princess Zelda one last time before the final showdown_
 _Enhance your defensive power, reducing any damage received by half_
 </pre></big>
 
+Get the gauntlet upgrade in Ganon Castle, go back outside move rock with gauntlet to find hidden Fairy Fountain. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158204.png">
 
 <big><pre>
@@ -949,6 +1045,7 @@ _Enhance your defensive power, reducing any damage received by half_
 _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 </pre></big>
 
+Track List Here. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158145.png">
 
@@ -956,6 +1053,8 @@ _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 [King of Thieves (10)](https://retroachievements.org/achievement/49290)
 _Defeat Ganondorf without falling or climbing down the Platform and without using Fairies_
 </pre></big>
+
+Use Hover Boots. [More info]
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158146.png">
@@ -987,6 +1086,7 @@ _Banish Ganon to the void of the Evil Realm_
 _Collect 40 Gold Skulltulas and obtain your reward_
 </pre></big>
 
+[See 100 Gold Skulltula For tracklist]
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158198.png">
 
@@ -995,6 +1095,7 @@ _Collect 40 Gold Skulltulas and obtain your reward_
 _Collect 50 Gold Skulltulas and obtain your reward_
 </pre></big>
 
+[See 100 Gold Skulltula For tracklist]
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158199.png">
 
@@ -1003,12 +1104,16 @@ _Collect 50 Gold Skulltulas and obtain your reward_
 _Collect 100 Gold Skulltulas and obtain your final reward_
 </pre></big>
 
+Track list here
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158191.png">
 
 <big><pre>
 [Plenty of Hearts (10)](https://retroachievements.org/achievement/49287)
 _Obtain all 20 hearts_
 </pre></big>
+
+Heart Track List here
 
 # 3 Heart Challenge 
 
@@ -1022,6 +1127,8 @@ _Obtain all 20 hearts_
 _Defeat King Dodongo before he breathes fire without using Bombs from your bag or taking damage, with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/240846.png">
 
 <big><pre>
@@ -1029,7 +1136,7 @@ _Defeat King Dodongo before he breathes fire without using Bombs from your bag o
 _Defeat Barinade in less than 1:51 with 3 hearts only_
 </pre></big>
 
-
+[See Damageless boss achievement for boss tips] 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158207.png">
 
@@ -1038,6 +1145,8 @@ _Defeat Barinade in less than 1:51 with 3 hearts only_
 _Defeat Phantom Ganon without healing and with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158739.png">
 
 <big><pre>
@@ -1045,12 +1154,16 @@ _Defeat Phantom Ganon without healing and with 3 hearts only_
 _Defeat Volvagia using only the Megaton Hammer and without healing with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158209.png">
 
 <big><pre>
 [Tentacles of the Deep (10)](https://retroachievements.org/achievement/48948)
 _Defeat Morpha without falling into water or taking damage with 3 hearts only_
 </pre></big>
+
+[See Damageless boss achievement for boss tips] 
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158210.png">
@@ -1060,6 +1173,8 @@ _Defeat Morpha without falling into water or taking damage with 3 hearts only_
 _Defeat Bongo Bongo without using the Lens of Truth and without healing with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158211.png">
 
@@ -1068,6 +1183,8 @@ _Defeat Bongo Bongo without using the Lens of Truth and without healing with 3 h
 _Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield without using Fairies and with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158212.png">
 
 <big><pre>
@@ -1075,12 +1192,16 @@ _Defeat the Twinrova Sisters using only the Master Sword and Mirror Shield witho
 _Defeat Ganon without getting hit and with 3 hearts only_
 </pre></big>
 
+[See Damageless boss achievement for boss tips] 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158213.png">
 
 <big><pre>
 [Blind Explorer (25)](https://retroachievements.org/achievement/49293)
 _Complete the Game without getting any Map or Compass, without skipping any medallion and with 3 hearts only_
 </pre></big>
+
+Check List here
 
 
     
