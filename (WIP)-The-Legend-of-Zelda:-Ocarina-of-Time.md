@@ -180,7 +180,11 @@ After Obtaining Zelda's Lullaby go to Kakariko Village Graveyard and obtain the 
 _Obtain a reward from Anju for catching her cuccos in Kakariko Village_
 </pre></big>
 
+<img width="42" height="42" alt="OoT3D_Cucco_Icon" src="https://github.com/user-attachments/assets/2d5996d0-bae9-48b2-98ae-7f7239389987" />
+
 Talk to Anju at Kakariko Village to help her find her lost seven Cuccos are the village
+
+
 - [ ] Next to Anju/Graveyard Entrance 
 - [ ] Entrance to the Village 
 - [ ] Inside a crate leading next to the stairs leading up to Death Mountain Trail
@@ -530,9 +534,64 @@ I highly recommend getting 30 Gold Skulltulas before you go to the Temple of Tim
 _Listen to all 32 rumors from the Gossip Stones around the world in one session_
 </pre></big>
 
+
+<img width="112" height="112" alt="283198@112" src="https://github.com/user-attachments/assets/21081ae0-b27b-481a-a1c1-ce5da6e30e67" />
+
+
 _[Need all Warp Songs to unlock]_
 
-WIP for Check List
+Kokiri Forest/Lost Woods
+
+1. Near entrance to Lost Woods
+2. Southeast of the Deku Tree
+3. Northwest of the Deku Tree
+4. In the Lost Woods beneath the bridge
+5. In Sacred Forest Meadow on top of maze near Lost Woods
+6. In Sacred Forest Meadow on top of maze near the Forest Temple
+7. In Sacred Forest Meadow near the Forest Temple
+
+Hyrule Castle 
+
+8. Outside of Temple of Time [1/4]
+9. Outside of Temple of Time [2/4]
+10. Outside of Temple of Time [3/4]
+11. Outside of Temple of Time [4/4]
+12. Climb the vines at Hyrule Courtyard outside of Castle Market
+13. On the path that leads to Hyrule Castle 
+14. Outside Hyrule Castle play the song of storms for hidden grotto
+
+Goron City 
+
+15. Inside Dodongo's Cavern on the northweast corner of the room 
+16. Goron City back in the boulder room
+17. Goron City inside with the big goron
+18. On the Death Mountain Trail as you are climbing up the top
+19. Inside Death Mountain Crater in the southeast corner
+
+Zora's River
+
+20. In the middle of the Zora's River on the pillar
+21. Next to Zora's Domain entrance on the floor bottom of the waterfall 
+22. In King Zora's Chambers
+23. Near the Great Fairy in Zora's Fountain
+24. North of Lord Jabu Jabu
+
+Lake Hylia 
+
+25. Next to the ledge of the river that comes from Gerudo Valley
+26. Far southwest corner of Lake Hylia against the wall
+27. Far southest corner of Lake Hylia against the wall
+
+Gerudo Valley 
+
+28. Before Gerudo Valley go inside the hidden grotto before it  
+29. In Gerudo Valley on the bottom area next to waterfall
+
+The Rest
+
+30. Use Nocturne of Shadow, next to graveyard
+31. In Desert Colossus, south of the spirit temple entrance 
+32. [Any generic grotto found anywhere. In Hyrule field, left of castle entrance 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158127.png">
@@ -569,7 +628,7 @@ After going forward in time seven years, head to Kakariko Village's graveyard. N
 _Obtain a reward at the Shooting Gallery as Adult Link_
 </pre></big>
 
-The Gallery is in Kakriko Village now, same set up as child link, refer to [Act 0 - Deku Tree and meeting Zelda](#Act-0-Deku-Tree-and-meeting-Zelda)
+The Gallery is in Kakriko Village now, same set up as child link, refer to Sniper Fury for more details. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158128.png">
 
@@ -861,7 +920,7 @@ _Learn all 12 songs_
 - [ ] Zelda's Lullaby 
 - [ ] Saria's Song 
 - [ ] Epona's Song 
-- [ ] Sun's Song [Graveyard.
+- [ ] Sun's Song 
 - [ ] Song of Time 
 - [ ] Song of Storms 
 - [ ] Minuet of Forest
@@ -926,6 +985,9 @@ Big Poes spawn day/night. Use this map as a guide to mark off the big poes, you 
 
 ![Poe-Map](https://github.com/user-attachments/assets/b138778b-c68a-46f1-8397-6a4646442b94)
 
+<img width="112" height="112" alt="114px-OoT_Poe_Model@112 (1)" src="https://github.com/user-attachments/assets/6d969b27-0759-45fc-bf90-b55dcdb6fd6a" />
+
+
 1. At the entrance of Hyrule Castle, at the Y split in the road. 
 2. Next to Lon Lon Ranch entrance, right side next to to tree. 
 3. Left side of Hyrule Castle next to river, by a tree. 
@@ -944,6 +1006,12 @@ Big Poes spawn day/night. Use this map as a guide to mark off the big poes, you 
 [Drunkard (5)](https://retroachievements.org/achievement/48822)
 _Obtain all 4 Bottles_
 </pre></big>
+
+<img width="42" height="42" alt="OoT3D_Bottle_Icon" src="https://github.com/user-attachments/assets/984a9318-6348-475b-8856-cdc6de957b51" />
+<img width="42" height="42" alt="OoT3D_Lon_Lon_Milk_Icon" src="https://github.com/user-attachments/assets/0d2edf17-702e-4d94-b2c4-b10959ed1941" />
+<img width="42" height="42" alt="OoT3D_Ruto&#39;s_Letter_Icon" src="https://github.com/user-attachments/assets/bb274454-2d98-4542-99f3-5d3b7a06e8cb" />
+<img width="42" height="42" alt="OoT3D_Big_Poe_Soul_Icon" src="https://github.com/user-attachments/assets/318296b6-e771-4ece-ac54-ea2865b01b5e" />
+
 
 - [ ] Finding all seven Cuccos for Anju in Kakariko Village
 - [ ] Playing the Super Cucco Game at Lon Lon Ranch 
@@ -1045,8 +1113,23 @@ Get the gauntlet upgrade in Ganon Castle, go back outside move rock with gauntle
 _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 </pre></big>
 
-Track List Here. 
-    
+<img width="24" height="24" alt="OoT_Dungeon_Map_Icon" src="https://github.com/user-attachments/assets/82feb80a-f82c-47d3-8b75-4900e3988478" />
+<img width="24" height="24" alt="OoT_Compass_Icon" src="https://github.com/user-attachments/assets/a33f5634-1887-4827-8cfa-f311f7b388ad" />
+<img width="24" height="24" alt="OoT_Boss_Key_Icon" src="https://github.com/user-attachments/assets/6d8f273b-7273-4a1b-a832-6a6f4cd0fc58" />
+
+- [ ]  Inside the Deku Tree (2) (Compass, Map)
+- [ ] Dodongo's Cavern (2) (Compass, Map)
+- [ ] Inside Jabu-Jabu's Belly (2) (Compass, Map)
+- [ ] Forest Temple (3) (Compass, Map, Boss Key)
+- [ ] Fire Temple (3) (Compass, Map, Boss Key)
+- [ ] Ice Cavern (2) (Compass, Map)
+- [ ] Water Temple (3) (Compass, Map, Boss Key)
+- [ ] Bottom of the Well (2) (Compass, Map)
+- [ ] Shadow Temple (3) (Compass, Map, Boss Key)
+- [ ] Spirit Temple (1) (Map) "Child Link"
+- [ ] Spirit Temple (2) (Compass, Boss Key) "Adult Link"
+- [ ] Ganon's Castle (1) (Boss Key)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158145.png">
 
 <big><pre>
@@ -1054,7 +1137,7 @@ Track List Here.
 _Defeat Ganondorf without falling or climbing down the Platform and without using Fairies_
 </pre></big>
 
-Use Hover Boots. [More info]
+Equip the hover boots as soon as possible and walk over to the corner. You can get it hit, just make sure you always have the boots equipped so you don't fall down the ledge. It's really not too hard just make sure you hit him with a light arrow before you walk over to the other side when attacking ganon.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158146.png">
@@ -1064,14 +1147,14 @@ Use Hover Boots. [More info]
 _Defeat Ganon with 1 heart or less remaining without using Fairies or Bombs_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158144.png">
+At this point you should have more than enough hearts, maybe even maxed out twenty hearts. You should have the amour defense boost and be well equipped to where you don't even need fairies. It's okay to get hurt on the fight. This is the easiest fight known to zelda, all you do is roll right before ganon is about to swing in between his legs. Attack his tail , rinse and repeat. IF you wanted to only use deku nuts as flex you could. The biggest take away is rolling right before ganon swings.
 
 <big><pre>
 [Home Sweet Home (25)](https://retroachievements.org/achievement/48275)
 _Banish Ganon to the void of the Evil Realm_
 </pre></big>
 
-    
+[Story progression] After defeating ganon.    
 
 
 # Collectable Roundup 
@@ -1104,7 +1187,59 @@ _Collect 50 Gold Skulltulas and obtain your reward_
 _Collect 100 Gold Skulltulas and obtain your final reward_
 </pre></big>
 
-Track list here
+<img width="42" height="42" alt="OoT3D_Golden_Skull_Token_Icon" src="https://github.com/user-attachments/assets/aae4ee6d-0d01-4c8a-92a6-011407dc5446" />
+
+Once you obtain all the skulltulas on the map a golden icon will appear next to the name. 
+
+The Lost Woods 
+- Lost Woods [4]
+- Forest Temple [5]
+
+Kokiri Forest
+- Kokiri Forest [3] 
+- Inside the Deku Tree [4] 
+
+Lon Lon Ranch
+- Lon Lon Ranch [4] 
+
+Hyrule Field
+- Hyrule Field [2] 
+
+Hyrule Castle
+- Hyrule Castle/Market/Ganon Castle [4] 
+
+
+Death Mountain 
+- Kakariko Village [6] 
+- Kakariko Graveyard [2]
+- Bottom of the Well [3]
+- Shadow Temple [5] 
+- Goron City [2] 
+- Dodongo's Cavern [4]
+- Death Mountain Trail [4] 
+- Death Mountain Crater [2]
+- Fire Temple [5]
+
+
+Zora's Domain
+- Zora's River [4]
+- Zora's Domain [1] 
+- Zora's Fountain [3]
+- Inside Jabu-jabu's Belly [4] 
+- Ice Cavern [3] 
+
+Lake Hylia
+- Lake Hylia [5] 
+- Water Temple [5] 
+
+Geurodo Valley
+- Gerudo Valley [4]
+- Gerudo Fortress [2] 
+- Haunted Wasteland [1] 
+- Desert Colossus [3] 
+- Spirt Temple [5] 
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158191.png">
 
@@ -1113,11 +1248,71 @@ Track list here
 _Obtain all 20 hearts_
 </pre></big>
 
-Heart Track List here
+<img width="42" height="42" alt="OoT3D_Piece_of_Heart_Icon" src="https://github.com/user-attachments/assets/9a7fcbbf-1267-4a15-9b72-47076c9988a8" />
+
+36 heart pieces in total for 20 hearts. 
+
+Lost Woods 
+1. Skull Kid’s sarah song
+2. Skull Kid’s Musical Challenge
+
+Hyrule Castle 
+3. Richard’s Rescue
+4. Treasure Chest Gamble
+5. Bombchu Bowling 
+
+Kakariko Village
+6. Cow in the Cage
+7. 10 Gold Skulltula 
+8. Windmill Wonder [Adult] 
+9. Rooftop Reward [Adult]
+
+Kakariko Graveyard
+10. ReDead’s Tomb
+11. Dampe’s Digging
+12. Bean Plant Platform [adult] 
+13. Dampe’s Ghost Race [adult] 
+14. Bean spot next to Dodongo's Carven [adult] 
+15. Death Crater climb down to hearth piece [adult]
+16. Bean sprout in death crater [adult]
+
+Goron City 
+17. Spinning Urn
+
+Zora’s River 
+18. Cucco Flight to the Ledge
+19. Second Cucco Glide 
+20. Frog songs
+21. Frog 2nd mini game
+22. Zora Domain: Torch Lighting 
+23. Ice Platform [adult]
+24. Fountain floor [adult] 
+25. Ice cavern red ice [adult]
+
+Hyrule Field 
+26. Grotto Busincess Scrub [Lake Hyila]
+27. Lon Lon Ranch Cow Space
+28. Hidden grotto use iron boots [adult] 
+
+Lake Hylia 
+29. Fishing Prize [Young Like] 
+30. Diving Challenge
+31. Bean sprout [adult] 
+
+Geurdo Valley 
+32. Cucco flight down 
+33. Behind the water fall
+34. Gerudo Horseback archery minigame [adult]
+35. Roottop chest on Gerudo Foretress [adult]
+36. Colosses Bean Sprout [adult] 
+
+
 
 # 3 Heart Challenge 
 
 ![Banner](https://cdn2.steamgriddb.com/hero_thumb/4da04049a062f5adfe81b67dd755cecc.jpg)
+
+The main advice that you really can take is after you 100% the game, you should gained a knowledge of where to go or what to be aware of. You need bottles as soon as possible to stock up on fairies. Really the biggest take away from this challenge is go at your own pace. Save often and don't be afraid to get as many bottles or upgrades as soon as possible to help you along your three heart challenge. If you pick up a heart piece it's okay, just don't pick up the 4th heart piece to increase your health further. 
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158205.png">
@@ -1201,7 +1396,7 @@ _Defeat Ganon without getting hit and with 3 hearts only_
 _Complete the Game without getting any Map or Compass, without skipping any medallion and with 3 hearts only_
 </pre></big>
 
-Check List here
+Make sure to save before the opening the chests and reset if you accidently got a map or compass. 
 
 
     
