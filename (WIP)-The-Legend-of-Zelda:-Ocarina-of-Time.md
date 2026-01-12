@@ -1257,17 +1257,20 @@ Lost Woods
 2. Skull Kid’s Musical Challenge
 
 Hyrule Castle 
+
 3. Richard’s Rescue
 4. Treasure Chest Gamble
 5. Bombchu Bowling 
 
 Kakariko Village
+
 6. Cow in the Cage
 7. 10 Gold Skulltula 
 8. Windmill Wonder [Adult] 
 9. Rooftop Reward [Adult]
 
 Kakariko Graveyard
+
 10. ReDead’s Tomb
 11. Dampe’s Digging
 12. Bean Plant Platform [adult] 
@@ -1277,9 +1280,11 @@ Kakariko Graveyard
 16. Bean sprout in death crater [adult]
 
 Goron City 
+
 17. Spinning Urn
 
 Zora’s River 
+
 18. Cucco Flight to the Ledge
 19. Second Cucco Glide 
 20. Frog songs
@@ -1290,16 +1295,19 @@ Zora’s River
 25. Ice cavern red ice [adult]
 
 Hyrule Field 
+
 26. Grotto Busincess Scrub [Lake Hyila]
 27. Lon Lon Ranch Cow Space
 28. Hidden grotto use iron boots [adult] 
 
 Lake Hylia 
+
 29. Fishing Prize [Young Like] 
 30. Diving Challenge
 31. Bean sprout [adult] 
 
 Geurdo Valley 
+
 32. Cucco flight down 
 33. Behind the water fall
 34. Gerudo Horseback archery minigame [adult]
