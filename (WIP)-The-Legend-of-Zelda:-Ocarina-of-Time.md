@@ -58,7 +58,7 @@ Few helpful tips below:
 - Young link: Link's House[Kokiri Forest] 
 - Adult Link: Temple of Time 
 2. If you are struggling with the game, the guide will help you become better equipped with items. Don't be afraid to use fairy's as an extra life system, using a fairy doesn't count towards the death count so the more bottles you have the more extra lives you are holding!  
-3. Before going to a boss, save before you go into the boss room. If you failed the missable, reset the game and go back to the save to try again. Use the three save files to your advantage if you are stuck on a boss to take a break and come back to the missable if needed.
+3. Before going to a boss, save before you go into the boss room and use Farore's Wind to shorten runbacks.. If you failed the missable, reset the game and go back to the save to try again. Use the three save files to your advantage if you are stuck on a boss to take a break and come back to the missable if needed.
 
 # Act 0 - Deku Tree and Meeting Zelda
 ### Deku Tree 
@@ -171,7 +171,7 @@ _[1 Missable Boss Achievement]_
 _Obtain the Hylian Shield for free instead of buying it_
 </pre></big>
 
-After Obtaining Zelda's Lullaby go to Kakariko Village Graveyard and obtain the Sun Song. Once it's night soon as you enter the graveyard go to the graves up the hill and push the grave with the flowers in front of the grave to find a hidden grotto with the Hylian Shield.
+After Obtaining Zelda's Lullaby go to Kakariko Village Graveyard and obtain the Sun Song. Enter the graveyard at night and pull the gravestone with the flowers in front of it to reveal a hidden grotto. A chest with a Hylian Shield is inside.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158158.png">
 
@@ -187,7 +187,7 @@ Talk to Anju at Kakariko Village to help her find her lost seven Cuccos are the 
 
 - [ ] Next to Anju/Graveyard Entrance 
 - [ ] Entrance to the Village 
-- [ ] Inside a crate leading next to the stairs leading up to Death Mountain Trail
+- [ ] Inside a create leading next to the stairs leading up to Death Mountain Trail
 - [ ] Next to the Guard at the Entrance Death Mountain Trail 
 - [ ] Next to Skulltula house [Use chicken to fly to it]
 
@@ -223,7 +223,7 @@ At this point you should have more than 10 Golden Skulluas, "Check list"
 _Visit Darunia in Goron City and obtain a gift_
 </pre></big>
 
-[Story Progression] Inside Goron City after learning Sara's Song in the Lost Woods.
+[Story Progression] Inside Goron City after learning Saria's Song in the Sacred Forest Meadow.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158154.png">
 
@@ -232,7 +232,7 @@ _Visit Darunia in Goron City and obtain a gift_
 _Obtain the Bullet Bag upgrade in the Lost Woods_
 </pre></big>
 
-As soon as you enter the Lost Woods from Kokiri Forest turn left and shoot the circle target holding by the tree in the middle three times.
+As soon as you enter the Lost Woods from Kokiri Forest turn right and shoot the circle target holding by the tree in the middle three times.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158155.png">
 
@@ -251,6 +251,8 @@ _Obtain a reward from the Lon Lon Ranch minigame_
 </pre></big>
 
 Go to the Lon Lon Rach and the enter the first door on the left to find Malon's dad with Cuccos. For this mini game, the Cuccos always are throw in the same area. Watch where they are thrown, grab a few Cuccos in that area and once you got the right Cucco move on the next area. 
+
+Huge Tip:  You can shield drop the cuccos to drop them faster (that's just pressing shield while holding something). Also, if you've already picked up a cucco a green arrow will be above it, so you know not to pick it up again. -  [SqueezeNSquirt] 
 
 _Based on Location when talking to Malon's Father_
 
@@ -330,7 +332,7 @@ _Open any chest in Goron City's boulder room without destroying the entrance blo
 
 [Missable] On the top of Goron City there is tightrope, slowly make your way around till you see an area with tons of rocks. Use your bombs in that room to reach the chest. 
 
-<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Blowing up the rocks on to the left of the tightrope. Blowing up the rocks inside the room where the chest is located at is fine. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Blowing up the rocks on the left of the tightrope voids this achievement and they do not respawn. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158160.png">
 
@@ -351,7 +353,11 @@ _Obtain the Bomb Bag upgrade at the Bombchu Bowling Alley_
 
 While in Hyrule Castle there is a mini game that is unlocked after obtaining the bombs where you can get bomchus, bomb bag upgrade and a heart piece. Save before you play this minigame, if you don't like your pick after the clerk shows you the item leave the store and come back for a different item pull. If you ran out of money, reset from your last save to get that RNG flowing. 
 
-As for the Minigame, all you want to do is stand in the middle and time out the throws. If the target cycles to the left or right try to position your throws at at an angle to get it perfect. It can be a little tricky to get the timing down but at the end of the day your biggest worry will be the massive cucco at the end.      
+As for the Minigame, all you want to do is stand in the middle and time out the throws. If the target cycles to the left or right try to position your throws at at an angle to get it perfect. It can be a little tricky to get the timing down but at the end of the day your biggest worry will be the massive cucco at the end.   
+
+Posted a video, for visual learners. 
+
+https://www.youtube.com/watch?v=9v7XoAvtc7k&t=107s  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158164.png">
 
@@ -472,7 +478,7 @@ _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 
 [Missable] Grab the Mask of Truth through the Happy Mask quest line and go down the hidden Grotto in the Lost Woods. The same as you did with the skull mask, once down the hole using the Mask of Truth will grant you your Final Deku Nut upgrade.
 
-<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Due to a game bug if you don't get this before you turn into an adult you will be locked out this item the whole game. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? Due to a game bug once you grab the poacher's saw as an adult through the trading side quest it becomes missable. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158126.png">
@@ -482,7 +488,7 @@ _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 _Witness Zelda's great escape and obtain a royal heirloom_
 </pre></big>
 
-[Story Progression] After obtaining the three spirt stones, a cutscene will trigger at the Hyrule Castle gate.
+[Story Progression] After obtaining the three spiritual stones stones, a cutscene will trigger at the TCastle Town gate.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158171.png">
@@ -492,7 +498,7 @@ _Witness Zelda's great escape and obtain a royal heirloom_
 _Receive some news from a dying guard in his final moments_
 </pre></big>
 
-[Missable] After talking obtaining the ocarina from Zelda, go to Hyrule Castle in back ally there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
+[Missable] After talking obtaining the ocarina from Zelda, go to Hyrule Castle in back alley there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? After you trigger the temple of time cut scenes the guard never appears again. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
@@ -527,72 +533,6 @@ _Collect 30 Gold Skulltulas and obtain your reward_
 
 I highly recommend getting 30 Gold Skulltulas before you go to the Temple of Time, because you won't be able to turn back into young link till after the Forest Temple.
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
-
-<big><pre>
-[Lifestyle and Stones (10)](https://retroachievements.org/achievement/48515)
-_Listen to all 32 rumors from the Gossip Stones around the world in one session_
-</pre></big>
-
-
-<img width="112" height="112" alt="283198@112" src="https://github.com/user-attachments/assets/21081ae0-b27b-481a-a1c1-ce5da6e30e67" />
-
-
-_[Need all Warp Songs to unlock]_
-
-Kokiri Forest/Lost Woods
-
-1. Near entrance to Lost Woods
-2. Southeast of the Deku Tree
-3. Northwest of the Deku Tree
-4. In the Lost Woods beneath the bridge
-5. In Sacred Forest Meadow on top of maze near Lost Woods
-6. In Sacred Forest Meadow on top of maze near the Forest Temple
-7. In Sacred Forest Meadow near the Forest Temple
-
-Hyrule Castle 
-
-8. Outside of Temple of Time [1/4]
-9. Outside of Temple of Time [2/4]
-10. Outside of Temple of Time [3/4]
-11. Outside of Temple of Time [4/4]
-12. Climb the vines at Hyrule Courtyard outside of Castle Market
-13. On the path that leads to Hyrule Castle 
-14. Outside Hyrule Castle play the song of storms for hidden grotto
-
-Goron City 
-
-15. Inside Dodongo's Cavern on the northweast corner of the room 
-16. Goron City back in the boulder room
-17. Goron City inside with the big goron
-18. On the Death Mountain Trail as you are climbing up the top
-19. Inside Death Mountain Crater in the southeast corner
-
-Zora's River
-
-20. In the middle of the Zora's River on the pillar
-21. Next to Zora's Domain entrance on the floor bottom of the waterfall 
-22. In King Zora's Chambers
-23. Near the Great Fairy in Zora's Fountain
-24. North of Lord Jabu Jabu
-
-Lake Hylia 
-
-25. Next to the ledge of the river that comes from Gerudo Valley
-26. Far southwest corner of Lake Hylia against the wall
-27. Far southest corner of Lake Hylia against the wall
-
-Gerudo Valley 
-
-28. Before Gerudo Valley go inside the hidden grotto before it  
-29. In Gerudo Valley on the bottom area next to waterfall
-
-The Rest
-
-30. Use Nocturne of Shadow, next to graveyard
-31. In Desert Colossus, south of the spirit temple entrance 
-32. [Any generic grotto found anywhere. In Hyrule field, left of castle entrance 
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158127.png">
 
@@ -621,14 +561,6 @@ _Obtain the Hookshot_
 
 After going forward in time seven years, head to Kakariko Village's graveyard. Near the soft soil bean location there is a grave you push to head to Dampé's Crypt. Follow Dampe all the way to the end to revive your hookshot!  
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158180.png">
-
-<big><pre>
-[Sniper Elite (5)](https://retroachievements.org/achievement/48823)
-_Obtain a reward at the Shooting Gallery as Adult Link_
-</pre></big>
-
-The Gallery is in Kakriko Village now, same set up as child link, refer to Sniper Fury for more details. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158128.png">
 
@@ -676,9 +608,9 @@ Head back to Zoro's Domain with blue flame from the Ice Carven, use it on the sh
 _Get a kiss from King Zora_
 </pre></big>
 
-[Missable] Make sure you wear the Zora tunic, use the blue fire from the Ice Carven on King Zora. Once you talk to him he will blow you a kiss for saving him, if you are wearing Zora tunic. 
+[Missable] Make sure to buy a Zora tunic and equip the Zora tunic before unfreezing the King from red ice. If you talk to the king while wearing the Zora tunic he will blow you a kiss. 
 
-<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? If you don't wear the Zora tunic, he will give you a Zora F instead not a kiss. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? If you don't wear the Zora tunic, he will give you a Zora tunic instead not a kiss. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158186.png">
 
@@ -742,7 +674,7 @@ _Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
 
 [Missable] This challenge may seem difficult, but have no fear it really isn't bad once you realize you can get hurt, you will need the practice with the bottle for the actual fight later! 
 
-1. Look on the floor you will see lines leading the corners, stand in the middle of the those corners by doing so you won't get hit by his attack if you miss the shot. Turn up the volume, you want will see two ganon's inside the painting coming towards you. Once you hear the footsteps coming closer to you, you know that is the real painting what ever is the loudest. Wait until the portal appears then shoot your arrow, rinse and repeat three times. 
+1. Look on the floor you will see lines leading the corners, stand in the middle of the those corners by doing so you won't get hit by his attack if you miss the shot. Turn up the volume, you want will see two ganon's inside the painting coming towards you. Once you hear the footsteps coming closer to you, you know that is the real painting what ever is the loudest. You can also tell which is the fake Ganon by the color, the darker Ganon is the real one. Wait until the portal appears then shoot your arrow, rinse and repeat three times. 
 2. Make sure you have an empty bottle equipped and it's easier to hit the ball than you realize. May take a little practice to understand the timing, the bottle has a shorter swing and reach than the master sword. Keep on hitting the boss with the empty bottle until  the boss reaches 1 hp to get your achievement.
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
@@ -761,6 +693,16 @@ _Awake Saria and obtain the Forest Medallion_
 <img width="22" height="22" alt="OoT_Fire_Medallion_Icon" src="https://github.com/user-attachments/assets/f2aa3fb4-3090-4873-8512-877b5da1d776" />
 
 _[1 Missable Boss Achievement]_
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158180.png">
+
+<big><pre>
+[Sniper Elite (5)](https://retroachievements.org/achievement/48823)
+_Obtain a reward at the Shooting Gallery as Adult Link_
+</pre></big>
+
+The Gallery is in Kakriko Village now, same set up as child link, refer to Sniper Fury for more details. 
  
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158131.png">
@@ -803,7 +745,7 @@ _[1 Missable Boss Achievement]_
 _Obtain the services of Pierre the Scarecrow_
 </pre></big>
 
-As young Link head to Lake Hylia, talk to Pierre the Scarecrow and make up a song you will remember on your own. Come back as adult Link to that same scarecrow and play the same song to unlock the "scarecrow" song. Now you play that song and the scarecrow will show in certain places allowing you to hookshot into secret areas.    
+As young Link head to Lake Hylia, talk to Bonooru the Scarecrow and make up a song you will remember on your own. Come back as adult Link to that same scarecrow and play the same song to unlock the "scarecrow" song. Now you play that song and the scarecrow will show in certain places allowing you to hookshot into secret areas.    
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158135.png">
 
@@ -1075,10 +1017,14 @@ _Catch the rare Hyrule Loach_
 The rare Hyrule Loach is tricky, but you can do a major trick to make this very easy. 
 
 1. Enter the pond and check the lily pads to the left if Loach is there. [Long big fish]
-2. If fish is not there song of days till you find fish. 
+2. If fish is not there go outside, play song of sun re enter. The Loach appears every 4th time. 
 3. Once you fish in lily pads, go to Water Temple and save the game. 
 4. Keep on trying to catch the Hyrule Loach near the lily pads, if you you fail first try rest save. 
    
+Notes: 
+- You have to pay to find out if the loach is near the lily pads so save before to not waste ruppees
+- If the fish bits then gets off the hook, you won't be able to try again for 15 mins. Reset to save time.
+
 # Act 8 -Final Fight
 
 _[1 Missable Boss Achievement]_
@@ -1160,6 +1106,71 @@ _Banish Ganon to the void of the Evil Realm_
 # Collectable Roundup 
 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
+
+<big><pre>
+[Lifestyle and Stones (10)](https://retroachievements.org/achievement/48515)
+_Listen to all 32 rumors from the Gossip Stones around the world in one session_
+</pre></big>
+
+
+<img width="112" height="112" alt="283198@112" src="https://github.com/user-attachments/assets/21081ae0-b27b-481a-a1c1-ce5da6e30e67" />
+
+
+_[Need all Warp Songs to unlock]_
+
+Kokiri Forest/Lost Woods
+
+1. Near entrance to Lost Woods
+2. Southeast of the Deku Tree
+3. Northwest of the Deku Tree
+4. In the Lost Woods beneath the bridge
+5. In Sacred Forest Meadow on top of maze near Lost Woods
+6. In Sacred Forest Meadow on top of maze near the Forest Temple
+7. In Sacred Forest Meadow near the Forest Temple
+
+Hyrule Castle 
+
+8. Outside of Temple of Time [1/4]
+9. Outside of Temple of Time [2/4]
+10. Outside of Temple of Time [3/4]
+11. Outside of Temple of Time [4/4]
+12. Climb the vines at Hyrule Courtyard outside of Castle Market
+13. On the path that leads to Hyrule Castle 
+14. Outside Hyrule Castle play the song of storms for hidden grotto
+
+Goron City 
+
+15. Inside Dodongo's Cavern on the northweast corner of the room 
+16. Goron City back in the boulder room
+17. Goron City inside with the big goron
+18. On the Death Mountain Trail as you are climbing up the top
+19. Inside Death Mountain Crater in the southeast corner
+
+Zora's River
+
+20. In the middle of the Zora's River on the pillar
+21. Next to Zora's Domain entrance on the floor bottom of the waterfall 
+22. In King Zora's Chambers
+23. Near the Great Fairy in Zora's Fountain
+24. North of Lord Jabu Jabu
+
+Lake Hylia 
+
+25. Next to the ledge of the river that comes from Gerudo Valley
+26. Far southwest corner of Lake Hylia against the wall
+27. Far southest corner of Lake Hylia against the wall
+
+Gerudo Valley 
+
+28. Before Gerudo Valley go inside the hidden grotto before it  
+29. In Gerudo Valley on the bottom area next to waterfall
+
+The Rest
+
+30. Use Nocturne of Shadow, next to graveyard
+31. In Desert Colossus, south of the spirit temple entrance 
+32. [Any generic grotto found anywhere. In Hyrule field, left of castle entrance 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
@@ -1253,7 +1264,7 @@ _Obtain all 20 hearts_
 36 heart pieces in total for 20 hearts. 
 
 Lost Woods 
-1. Skull Kid’s sarah song
+1. Skull Kid’s Saria's song
 2. Skull Kid’s Musical Challenge
 
 Hyrule Castle 
@@ -1302,7 +1313,7 @@ Hyrule Field
 
 Lake Hylia 
 
-29. Fishing Prize [Young Like] 
+29. Fishing Prize [Young Link] 
 30. Diving Challenge
 31. Bean sprout [adult] 
 
