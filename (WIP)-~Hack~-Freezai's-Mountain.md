@@ -88,14 +88,14 @@ Freezai's Mountain's progression is linear, however it does require some backtra
 <br>
 <br>A burned Cresselia is completely useless, but if you really want to, you can burn it using Moonlight on the Crabominable battle..* </sub> |
 
-ðŸ”— [Back to Table of Contents](#ToC)
+— [Back to Table of Contents](#ToC)
 
-ðŸ”— [Back to Top of Achievement Category](#Progressions)
+— [Back to Top of Achievement Category](#Progressions)
 
 ---
 
 <h1 id=Missable>
-    ðŸ† Missable <i><sub><sup>(8 achievements - 46 points)</sup></sub></i>
+    Missable <i><sub><sup>(8 achievements - 46 points)</sup></sub></i>
 </h1>
 
 ### Missable Achievement List
@@ -112,14 +112,14 @@ Freezai's Mountain's progression is linear, however it does require some backtra
 | <h3 id=522699>**Alignment of Stars**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/592056.png "Achievement badge icon") | Defeat PKMN Trainer Freezai while having Cresselia on the field.<br><br>Follow Enjoy the Freezy View's guide first, then reload the save.<br>Once your save file is reloaded, directly battle against Freezai.<br><br>Use Wish and Headlong Rush on Arcanine.<br>Use Air Slash on Medicham and Detect.<br>Use Extreme Speed on Medicham and Close Combat on Darkrai.<br>Use Wish and Close Combat on Melmetal.<br>Switch Togekiss for Cresselia, and use Close Combat on Melmetal.<br><br><h4>Fail Conditions</h4>- Defeat Freezai while Cresselia is not on the field. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) While Cresselia is on the field against Freezai. |
 | <h3 id=522836>**Warm-Keeping Movement**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/592166.png "Achievement badge icon") | Escape from Mt. Glacia within 60 minutes in a single session.<br><br>Do the whole thing, fast.<br><br>No reload allowed, so you need to limit your RNG and your backtracking.<br>Frankly, if you follow the guide (don't forget to pause your emulation while reading), you shouldn't have any issue unless you mess up.<br>There are a lot of wiggle room here. However, here's some tips:<br>- Do NOT touch that fast forward button. I know it's tempting, some textboxes are horrifyingly slow even by turboing through them with both 'A' and 'B', but DON'T do it. I lost my first attempt by 20 seconds by doing so.<br>- Following this, do turbo 'A' and 'B' at the same time for NPC dialogs. It will go faster this way.<br>- Also, change your settings so that text speed is set on "Fast", and remove battle animations.<br>- If you are going for a single playthrough, use the Lethal Exorcism battle guide instead of This Gives Us Views. I didn't see any RNG differences in my attempts, but this battle was reported as unreliable. Caution is advised.<br><br><h4>Fail Conditions</h4>- Once in-game time is over 60 minutes. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) While in-game time is under 60 minutes. |
 
-ðŸ”— [Back to Table of Contents](#ToC)
+— [Back to Table of Contents](#ToC)
 
-ðŸ”— [Back to Top of Achievement Category](#Missable)
+— [Back to Top of Achievement Category](#Missable)
 
 ---
 
 <h1 id=LeaderboardGuide>
-    ðŸ¥‡ Leaderboard Guide 
+    Leaderboard Guide 
 </h1>
 
 This section provides a detailed breakdown of the various leaderboards featured in the game, helping players understand how to compete, measure progress, and achieve high scores. Each leaderboard is thoroughly explained, covering its purpose, requirements, and how scores are calculated.
@@ -140,22 +140,22 @@ With this guide, the player will not only understand the mechanics behind each l
 |:---:|---|
 | <h3 id=LB_CompletionTime>**Completion Time**</h3> | - Fastest Time to escape Mt. Glacia in a single session.<br><br><h4>Start Requirements</h4> - After the intro sequence, as soon as you have control of the playable character.<br><br><h4>Cancel Conditions</h4> - Save file is reloaded.<br><br><h4>Submit Conditions</h4> - Talk to Freezai after its battle. |
 
-ðŸ”— [Back to Table of Contents](#ToC)
+— [Back to Table of Contents](#ToC)
 
-ðŸ”— [Back to Top of Leaderboard Guide](#LeaderboardGuide)
+— [Back to Top of Leaderboard Guide](#LeaderboardGuide)
 
 ---
 
 <h1 id=Credits>
-    ðŸ“œ Credits
+    Credits
 </h1>
 
 | RA-User | Role |
 |:---:|---|
-| <h4>[Meowdoleon](https://retroachievements.org/user/Meowdoleon)</h4> <img src="https://media.retroachievements.org/UserPic/medoli900.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> ðŸŸ‰ *Contributor* \| *RA-Guide Author* </b> <br><br> - Hey there!<br>- Made this for The Unwanted. |
-| <h4>[SporyTike](https://retroachievements.org/user/SporyTike)</h4> <img src="https://media.retroachievements.org/UserPic/SporyTike.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> ðŸŸ‰ *Achievement Set Developer* \| *Badge Design* </b> |
-| <h4>[ASolidSnack](https://retroachievements.org/user/ASolidSnack)</h4> <img src="https://media.retroachievements.org/UserPic/ASolidSnack.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> ðŸŸ‰ *Contributor* \| *RA-Guide Design* </b> <br><br> - Provided the comprehensive guide template. |
-| <h4>[CySlaytor](https://retroachievements.org/user/CySlaytor)</h4> <img src="https://media.retroachievements.org/UserPic/CySlaytor.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> ðŸŸ‰ *Contributor* \| *RA-Guide Design* </b> <br><br> - Made the [RetroAchievements Guide Designer](https://github.com/CySlaytor/RAGuideDesigner) which was used for the creation of this guide. |
+| <h4>[Meowdoleon](https://retroachievements.org/user/Meowdoleon)</h4> <img src="https://media.retroachievements.org/UserPic/medoli900.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> *Contributor* \| *RA-Guide Author* </b> <br><br> - Hey there!<br>- Made this for The Unwanted. |
+| <h4>[SporyTike](https://retroachievements.org/user/SporyTike)</h4> <img src="https://media.retroachievements.org/UserPic/SporyTike.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> *Achievement Set Developer* \| *Badge Design* </b> |
+| <h4>[ASolidSnack](https://retroachievements.org/user/ASolidSnack)</h4> <img src="https://media.retroachievements.org/UserPic/ASolidSnack.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> *Contributor* \| *RA-Guide Design* </b> <br><br> - Provided the comprehensive guide template. |
+| <h4>[CySlaytor](https://retroachievements.org/user/CySlaytor)</h4> <img src="https://media.retroachievements.org/UserPic/CySlaytor.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> *Contributor* \| *RA-Guide Design* </b> <br><br> - Made the [RetroAchievements Guide Designer](https://github.com/CySlaytor/RAGuideDesigner) which was used for the creation of this guide. |
 
 <h1 id=Footnotes>
     âœï¸ Footnotes
