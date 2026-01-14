@@ -66,7 +66,7 @@ Freezai's Mountain's progression is linear, however it does require some backtra
 > However... There is no move deleter, so once an HM is learned, it is impossible to remove it.  
 > It shouldn't cause any softlock, but be mindful of this.
 
-> [!IMPORTANT]
+> [!WARNING]
 > The game saves automatically after talking to Freezai at the end.  
 > This is important if you are trying to do every achievements in one playthrough, including the speedrun achievement.  
 > It might be possible to make a backup of your save if you have some way to flush the save RAM while having the game opened (Bizhawk does for instance). Just reaload the backup save file after getting the speedrun achievement.  
