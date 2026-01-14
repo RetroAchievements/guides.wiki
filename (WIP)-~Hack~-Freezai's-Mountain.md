@@ -6,6 +6,7 @@
 
 ---
 
+|   |   |
 |:--|:--|
 |Set Difficulty|6/10|
 |Approximate time to master|2~5 hours|
