@@ -17,17 +17,17 @@
 
 Freezai's Mountain is a puzzle game set within Pokémon Emerald Expanded's battle rules, with some randomization removal. The player has to escape the mountain by defeating a series of five trainer battles, and some traversal puzzles.
 
-<h3 id=ToC> ðŸ“‘ Table of Contents</h3>
+<h3 id=ToC>Table of Contents</h3>
 
-- ðŸ’Ž **[Achievement Guide](#AchievementGuide)**
-    - ðŸ† *[Progressions](#Progressions)*
-    - ðŸ† *[Missable](#Missable)*
-- ðŸ¥‡ **[Leaderboard Guide](#LeaderboardGuide)**
-- ðŸ“œ **[Credits](#Credits)**
-- âœï¸ **[Footnotes](#Footnotes)**
+- **[Achievement Guide](#AchievementGuide)**
+    - *[Progressions](#Progressions)*
+    - *[Missable](#Missable)*
+- **[Leaderboard Guide](#LeaderboardGuide)**
+- **[Credits](#Credits)**
+- **[Footnotes](#Footnotes)**
 
 <h1 id=AchievementGuide>
-    ðŸ’Ž Achievement Guide
+    Achievement Guide
 </h1>
 
 <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/112706.png" alt="~Hack~ Freezai's Mountain - RetroAchievements Mastery Icon">
@@ -39,19 +39,19 @@ Set released on DD MMMM YYYY
 ```
 
 <h3 id=WalkthroughsResources>
-    ðŸ“œ Walkthroughs & Resources
+    Walkthroughs & Resources
 </h3>
 
-#### ðŸ“š Guides & Walkthroughs
+#### Guides & Walkthroughs
 - **[Solution video (Hard to follow cuts)](https://www.youtube.com/watch?v=IfdltJwf-Yg)**
 
-#### ðŸŽ® Playthroughs & Longplays
+#### Playthroughs & Longplays
 - **[Full playthrough](https://www.youtube.com/playlist?list=PLp8R_GblMVFEBeI17Fma91HP0aCJ-VZHP)**
 
 ---
 
 <h1 id=Progressions>
-    ðŸ† Progressions <i><sub><sup>(5 achievements - 26 points)</sup></sub></i>
+    Progressions <i><sub><sup>(5 achievements - 26 points)</sup></sub></i>
 </h1>
 
 Freezai's Mountain's progression is linear, however it does require some backtracking as part of the puzzle. Be prepared to go back to the foot of the mountain a handful of time.
