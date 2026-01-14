@@ -158,10 +158,10 @@ With this guide, the player will not only understand the mechanics behind each l
 | <h4>[CySlaytor](https://retroachievements.org/user/CySlaytor)</h4> <img src="https://media.retroachievements.org/UserPic/CySlaytor.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> *Contributor* \| *RA-Guide Design* </b> <br><br> - Made the [RetroAchievements Guide Designer](https://github.com/CySlaytor/RAGuideDesigner) which was used for the creation of this guide. |
 
 <h1 id=Footnotes>
-    âœï¸ Footnotes
+    Footnotes
 </h1>
 
-<h4 id=RA_Trigger> â€¢ Triggered Indicator </h4>
+<h4 id=RA_Trigger> Triggered Indicator </h4>
 
 An indicator displayed by the RetroAchievements overlay, typically used to show when a challenge achievement is available for unlocking or when it is currently active. If this indicator disappears before the achievement unlocks, it often signals a failure, indicating that a retry is necessary.
 > **Examples**: 
