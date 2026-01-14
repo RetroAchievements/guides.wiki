@@ -1,4 +1,4 @@
-# **Retro Achievements Guide** <br> ðŸ”¶ ***~Hack~ Freezai's Mountain*** <sub><sup> (GBA) </sup></sub>
+# **Retro Achievements Guide** <br> ***\~Hack\~ Freezai's Mountain*** <sub><sup> (GBA) </sup></sub>
 
 <p align="center">
   <img width="600" height="280" src="https://media.retroachievements.org/Images/111616.png">
