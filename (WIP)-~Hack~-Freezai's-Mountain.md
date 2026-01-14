@@ -13,7 +13,7 @@
 |Minimum numbers of playthroughs needed|1, but 2 is most likely|
 |Number of missable achievements|8|
 |Does difficulty affect achievements?|N/A|
-|Hardest achievement of the set|Every Time Trials, but especially [Warm-Keeping Movement](https://retroachievements.org/achievement/522836)|
+|Hardest achievement of the set|[Warm-Keeping Movement](https://retroachievements.org/achievement/522836)|
 
 Freezai's Mountain is a puzzle game set within PokÃ©mon Emerald Expanded's battle rules, with some randomization removal. The player has to escape the mountain by defeating a series of five trainer battles, and some traversal puzzles.
 
