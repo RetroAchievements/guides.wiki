@@ -35,7 +35,7 @@ Freezai's Mountain is a puzzle game set within Pokémon Emerald Expanded's battl
 ```
 Set consists of 13 achievements worth 72 points
 
-Set released on DD MMMM YYYY
+Set released on 28 May 2025
 ```
 
 <h3 id=WalkthroughsResources>
