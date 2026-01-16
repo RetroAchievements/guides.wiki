@@ -31,6 +31,7 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
   * [Generation 1 Differences](#generation-1-differences)
   * [Glitches](#Glitches)
   * [Achievement Set Tips](#achievement-set-tips)
+  * [Available Subsets](#available-subsets)
   * [Useful Resources](#useful-resources)
 * [4) Walkthrough](#4-walkthrough)
   * [Step 1: Story | **Total points: 336**](#step-1-story--total-points-336)
@@ -59,13 +60,15 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 2) Introduction
 
-[Pokemon Red Version](https://retroachievements.org/game/724) is one of the two Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide (to this day, still the best-selling Pokemon games)! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
+[Pokemon Red Version](https://retroachievements.org/game/724) is one of the two Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide. To this day, they are still the best-selling Pokemon games! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
 
 Generation 1, as it's known, is beloved by fans for its relatively simple mechanics and classic Pokemon designs. The games hold up decently well today, although various QoL and balance changes made over the years mean that [FireRed](https://retroachievements.org/game/515) and [LeafGreen](https://retroachievements.org/game/788) may be a better experience if you've never played a Pokemon game before. Still, the games are by no means unplayable, and some even find that the *unique* mechanics of Generation 1 actually enhance the experience. In fact, this generation has a thriving competitive scene filled with players who love exploring the idiosyncrasies of the Generation 1 battle system.
 
 This set, developed by [Blazekickn](https://retroachievements.org/user/Blazekickn) and [dude1286](https://retroachievements.org/user/dude1286), is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
-This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokemon before, I've included a [Pokemon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
+This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I have also created a [Pokemon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) that lists all items and trainers, which will hopefully be very helpful for your run! I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokemon before, I've included a [Pokemon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. 
+
+As always, feel free to message me with any suggestions or corrections!
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -177,6 +180,18 @@ This section will pick up where that video left off and explain some intermediat
     * The achievement Smogon still uses this older logic to detect item use (as of time of writing), so be careful.
   * Make sure you save before challenging the Gym Leader. The Gym Leader achievements now have challenge indicators in the corner which should appear when they send their first Pokemon out. If you don't see it, reset to your save and make sure that you have Set Mode on and no Pokemon in your party are above the level cap.
 * After you complete the Pokemon Tower, the game actually opens up quite a bit, and you can actually do Gyms out of order. In this guide, I've routed Silph Co. and Sabrina before Koga, as that's the route the Bulbapedia and StrategyWiki guides (linked below) follow. Feel free to do Koga first if you'd like! Just remember that the level cap is 43 for both of them, and that there's a missable achievement in the Safari Zone.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+## Available Subsets
+
+There are two available subsets for this game. With the advent of Multiset, you can earn subset and main set achievements at the same time!
+
+* The [Professor Oak Challenge](https://retroachievements.org/game/724?set=6385) subset requires you to catch and fully evolve every possible Pokemon before each Gym Leader. Prepare for a lot of grinding, especially in the early game before Brock. The relative open-ness of this game after the first few Gyms makes it a pretty intersesting challenge in the midgame. If you're trying to do the main set achievements, the level cap for Gym Leaders may not synergize well with having to evolve certain Pokemon early. That being said, it's definitely not impossible, but you may have to bench some of your favorites for a little while. [Here is a link](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) to several resources and guides if you're interested!
+* The [Bonus](https://retroachievements.org/game/724?set=4827) subset has achievements for taking advantage of glitches, as well as a challenge run for only using Rattata throughout the game. Several achievements (most notably the Pokedex one) don't synergize well with the base game achievements, but there are a few that are doable.
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
