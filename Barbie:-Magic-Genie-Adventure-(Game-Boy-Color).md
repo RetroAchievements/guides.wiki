@@ -287,7 +287,7 @@ Now save Marid
 
 | Title | Guidance & Insights | Points | 
 |:---:|---|---|
-|![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") |  <b id=555124>**Save Marid**</b><br>Collect Marid's Ring and save Marid |
+|![Achievement badge icon](https://media.retroachievements.org/Badge/630287.png "Achievement badge icon") |  <b id=555124>**Save Marid**</b><br>Collect Marid's Ring and save Marid | 10 |
 
 Timer is now active, lets get delivering these items. Navigate back to Atlantis go to the far right where the shipwreck is and work your way to the left. Talk to this lady and she will take Mermaid's Gift from you, which the man by the shore gave you, and in return she will give you the Bracelet (12/14).
 
