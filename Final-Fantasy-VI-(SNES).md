@@ -787,10 +787,22 @@ There are 8 chests in the collapsing house and all of them are in plain sight.  
 ✅**Character 2 out of 14**  
 Sabin will join your party after the Collapsing House event.
 
+### Serpent's Trench
+
+|![image](https://user-images.githubusercontent.com/120497130/223925308-05cdd86e-eb5b-4f21-9c0c-60e07e2f55ef.png) Enemy|Alt Name| Notes|
+|--|--|--|
+|Bloompire|Vampire Thorn|
+|Lizard||
+|Delta Bug|Detla Beetle|
+|Buffalax|Devoahan|
+
 ### South Figaro Cave & Figaro Castle
 
 |![image](https://user-images.githubusercontent.com/120497130/223925308-05cdd86e-eb5b-4f21-9c0c-60e07e2f55ef.png) Enemy|Alt Name| Notes|
 |--|--|--|
+|Latimeria|Oceanus|World Map|
+|Nohrabbit|Desert Hare|World Map|
+|Maliga|Cancer|World Map|
 |NeckHunter|Neck Hunter|
 |Cruller|
 |Humpty|
