@@ -893,6 +893,8 @@ Break the entrance to the Turbo Track, but go back and grab the Hover Nozzle bef
 
 [Video Guide](https://youtu.be/QvbalntqXqI)
 
+## Bianco Hills
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449886.png">
 
 <big><pre>
@@ -919,8 +921,6 @@ _Collect both 1-Ups in The Secret of the Dirty Lake in one visit_
 </pre></big>
 
 [Video Guide](https://youtu.be/kIsrjiIz3l0?si=h4ieSz-cJQWGJUvx)
-
-## Bianco Hills
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448816.png">
 
