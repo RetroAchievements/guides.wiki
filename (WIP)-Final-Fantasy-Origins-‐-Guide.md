@@ -19,6 +19,9 @@ This remaster features improved graphics, an enhanced soundtrack and many QoL ch
 Some of the glitches that occured in the original FC/NES versions of these games are still present in this version, and I'll go through some of them later on.
 
 
+***
+
+
 There's 2 difficulty settings in both versions, but I think they're pretty dumb;
  
 **In FF1:**
@@ -43,3 +46,12 @@ So, as long as you don't mess up with the final dungeon and the clear save data,
 Final Fantasy II, on the other hand, contains 10 missable achievements. Most of them are tied to one-time dungeons or enemies that only spawn during specific windows of the story.
 There is also a missable achievement related to learning a specific keyword, which can only be obtained within a narrow timeframe between story events.
 
+Don't worry, if you follow this guide, you shouldn't miss anything! :)
+
+# 3) Final Fantasy I
+
+## Beginning of the Game
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193450.png"> | We're Here to Kill Chaos... | Defeat Garland |10||
