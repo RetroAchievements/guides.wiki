@@ -28,7 +28,7 @@ There's 2 difficulty settings in both versions, but I think they're pretty dumb;
 Easy mode makes shops cheaper, XP is gained faster and stats grow more rapidly. There's no changes on enemy or boss stats, so playing on Normal just guarantees that you're gonna have to grind for longer. (yes, that's what's considered "difficult" here, which should actually just be "tedious")
 The only reason you should play Normal over Easy is that some images on the photo gallery are only available after completing the game on Normal, but those images are not tied to achievements, so they aren't necessary.
 
-**In FF2: **
+**In FF2:**
 You don't unlock Normal mode until you have finished a run on Easy mode... OK? that's weird.
 Normal mode just outright removes QoL that was added in this remaster. You can't sprint, attacks don't get retargeted if an enemy has died, and any non-offensive items can only be used on the character that uses them.
 This is the dumbest difficulty setting I've seen in my life. Removing QoL doesn't make the game harder, it just makes the game more boring and bothersome.
@@ -55,3 +55,41 @@ Don't worry, if you follow this guide, you shouldn't miss anything! :)
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/193450.png"> | We're Here to Kill Chaos... | Defeat Garland |10||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193451.png"> | Crystal Prelude | Cross Cornelia's bridge and start your Final Fantasy |2||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193453.png"> | The Mushroomery | Arrive at Master Matoya's Cave |1||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193453.png"> | Pirates Ahoy! | Defeat Biken's Pirates and acquire the ship |5||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193454.png"> | Troll Face | Defeat the dark elf Astos |5||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193454.png"> | Matoya's Miracles | Collect all the treasures in Matoya's Cave |2||
+
+https://www.retrowalkthroughs.com/final-fantasy-1/maps/matoyas-cave
+
+## The Earth Crystal
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/193453.png"> | Pirates Ahoy! | Defeat Biken's Pirates and acquire the ship |5||
