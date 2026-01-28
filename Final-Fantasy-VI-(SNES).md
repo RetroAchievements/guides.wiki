@@ -680,6 +680,8 @@ This is your last opportunity to learn magic and earn GP on the Veldt without ea
 * Defeat the Intangir on Triangle Island.
 * Find any Veldt encounters that you missed (some may be inaccessible now)
 
+⚠️ Make sure you have purchased a Flash tool for Edgar in Figaro Castle as it's required for an achievement early on in the World of Ruin and this is your last chance to get it before the fight.
+
 ### Floating Continent
 
 ⚠️ **Add Locke to your party before heading to the Floating Continent to unlock an upcoming achievement.**
@@ -885,7 +887,7 @@ The remaining limited items can now be purchased at the Auction House in Jidoor.
 * Hero's Ring (WoR only)
 * Zephyr Cape (WoR only)
 
-While in Jidoor, stop by Owzer's mansion at the top of town.  Inside the mansion, interact with the painting of flowers to encounter NightShade (Rafflesia).  This is a one time only encounter, but grants Gau his most broken Rage.  It will charm any creature, including bosses, making them attack themselves.  This is very helpful for LLG runs.  Do not continue into the mansion, as you will need to do it solo with Shadow for [I Work Alone (10)](https://retroachievements.org/achievement/7128)
+While in Jidoor, stop by Owzer's mansion at the top of town.  Inside the mansion, turn on the lights at the bottom of the stairs then head up and interact with the painting of flowers to encounter NightShade (Rafflesia).  This is a one time only encounter, but grants Gau his most broken Rage.  It will charm any creature, including bosses, making them attack themselves.  This is very helpful for LLG runs.  Do not continue into the mansion, as you will need to do it solo with Shadow for [I Work Alone (10)](https://retroachievements.org/achievement/7128)
 
 |![image](https://user-images.githubusercontent.com/120497130/223925308-05cdd86e-eb5b-4f21-9c0c-60e07e2f55ef.png) Enemy|Alt Name| Notes|
 |--|--|--|
