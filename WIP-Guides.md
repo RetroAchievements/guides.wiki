@@ -69,7 +69,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Dreamcast
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|South Park Rally|[Waiting for Jr. Review](South-Park-Rally-(Dreamcast))|[6675](https://retroachievements.org/game/6675)
+
 
 ## NEC
 
