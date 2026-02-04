@@ -31,7 +31,7 @@ If you see any errors, contact me on retroachievements.org or Discord! ty :3
     * [Chapter 6: Sunflower Fields](#chapter-6-sunflower-fields)
     * [Chapter 7: The Seven Needles](#chapter-7-the-seven-needles)
     * [Chapter 8: All Things...](#chapter-8-all-things)
-* [Final Thoughts & Acknowledgements](#final-thoughts--acknowledgements)
+* [Acknowledgements](#acknowledgements)
 
 </details>
 
