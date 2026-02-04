@@ -321,3 +321,29 @@ Fail to complete Job 55 - Trainee Monk's Romance Trouble.
 ```
 
 If this doesn't come naturally, just don't bother to misdirect the monks until the job fails.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
+
+```
+Alec the Codebreaker [5]
+Complete Job 57 - Decode the Mysterious Memo.
+```
+
+To complete this job successfully there are two things that need to be done:
+
+1. Figure out the correct location
+2. Win the battle
+
+The codes are generally acronyms of the words in the memo.  If you mess up, there are three chances in total.  First one is at Tolarika Ruins, second is in Parute Desert, last is in Dartanelle Beach.  The scenes all play out the same, so it doesn't matter if you get it wrong at first.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658477.png">
+
+```
+All Coded Out [3]
+Fail to complete Job 57 - Decode the Mysterious Memo.
+```
+
+This can happen in one of two ways:
+
+1. Get the location right, but lose the battle.
+2. Get the location wrong three times.
