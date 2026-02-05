@@ -347,3 +347,14 @@ This can happen in one of two ways:
 
 1. Get the location right, but lose the battle.
 2. Get the location wrong three times.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
+
+```
+A Generous Donation [5]
+Complete Job 58 - Stop Illegal Monster Card Buying.
+```
+
+Find the rich guy at the inn first.  You'll automatically be sent to Tolarika Ruins.  Win both battles and this job is a success.
+
+No failure achievement since the incomplete is just a shorter version and the fail abruptly ends the job.
