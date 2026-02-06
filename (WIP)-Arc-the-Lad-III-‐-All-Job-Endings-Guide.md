@@ -358,3 +358,14 @@ Complete Job 58 - Stop Illegal Monster Card Buying.
 Find the rich guy at the inn first.  You'll automatically be sent to Tolarika Ruins.  Win both battles and this job is a success.
 
 No failure achievement since the incomplete is just a shorter version and the fail abruptly ends the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/659136.png">
+
+```
+An Unpredictable Monster [5]
+Complete Job 59 - Monster Extermination at Tolarka.
+```
+
+This job is simple, just win the two battles and the job is a success.
+
+No failure achievement since the ending is about the same with a small variance of Alba gloating if you fail.
