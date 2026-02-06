@@ -322,8 +322,6 @@ Fail to complete Job 55 - Trainee Monk's Romance Trouble.
 
 If this doesn't come naturally, just don't bother to misdirect the monks until the job fails.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/647067.png">
 
 ```
@@ -334,6 +332,8 @@ Complete Job 56 - Archmonk Iga's Special Delivery.
 Progression and cannot be failed.  Get the letter from Iga first, then hop on the boat.  Head to Paltos first to figure out where to find Leshalt and then head to the Mountain Retreat and finish the job.
 
 Note: The achievement will unlock a decent amount after the game says the job is complete.  This is because the game itself doesn't change the memory indicating successful completion until after the scene with Velhart.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
 
 ```
 Alec the Codebreaker [5]
