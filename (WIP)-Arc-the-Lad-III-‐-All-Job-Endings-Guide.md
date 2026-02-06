@@ -324,6 +324,17 @@ If this doesn't come naturally, just don't bother to misdirect the monks until t
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/647067.png">
+
+```
+A New Town and a New Worry [5]
+Complete Job 56 - Archmonk Iga's Special Delivery.
+```
+
+Progression and cannot be failed.  Get the letter from Iga first, then hop on the boat.  Head to Paltos first to figure out where to find Leshalt and then head to the Mountain Retreat and finish the job.
+
+Note: The achievement will unlock a decent amount after the game says the job is complete.  This is because the game itself doesn't change the memory indicating successful completion until after the scene with Velhart.
+
 ```
 Alec the Codebreaker [5]
 Complete Job 57 - Decode the Mysterious Memo.
