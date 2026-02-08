@@ -164,14 +164,11 @@ By now you should have 9/170 enemy sprites and 3/144 alternative sprites.
 
 ### 1.5 - After the Caribou
 
-Lucas and Claus are now safe around a campfire.
-
-Before you talk to your kids, look around for:
+When you're around a campfire, look around for:
 
 > 1 present near the campfire (15/26)
 
-
-Attend the funeral and **DON'T** look in Thomas's Bazaar! Save immediately!
+After the emotional scene, save immediately!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -500,7 +497,7 @@ After the introductory cutscene, look around the desert for:
 
 - Battle Memory: ![](https://cdn.wikibound.info/6/6f/DungBeetle.png) ![](https://cdn.wikibound.info/d/d7/DungBeetle2.png) Dung Beetle
 
-You don't have Duster anymore, but Salsa's Dance ability can sometimes flip enemies.
+You don't have Duster anymore, so you'll have to do the old green swirl method. Salsa's Dance ability can also flip enemies at a 20% chance, so it's an unreliable but decent alternative.
 
 > 1 present northwest of the oasis (1/19)
 
