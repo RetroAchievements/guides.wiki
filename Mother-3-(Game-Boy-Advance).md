@@ -496,11 +496,11 @@ You should have 48/140 enemy sprites and 38/144 alt sprites.
 
 ## Chapter 3: The Suspicious Peddler
 
-You don't have Duster anymore, so you have to do the old fashioned green swirl method.
-
 After the introductory cutscene, look around the desert for:
 
 - Battle Memory: ![](https://cdn.wikibound.info/6/6f/DungBeetle.png) ![](https://cdn.wikibound.info/d/d7/DungBeetle2.png) Dung Beetle
+
+You don't have Duster anymore, but Salsa's Dance ability can sometimes flip enemies.
 
 > 1 present northwest of the oasis (1/19)
 
@@ -1892,6 +1892,8 @@ I want to thank:
 [Blais](https://retroachievements.org/user/Blais): for guiding me through my first playthrough, helping with writing this guide and being one of the best people I've ever met
 
 [Spud](https://retroachievements.org/user/Spudskii): for playtesting this guide
+
+SilverLeaf and [3xmm](https://retroachievements.org/user/3xmm): for miscellaneous info
 
 [Wikibound.info](https://wikibound.info): for additional help and enemy sprites
 
