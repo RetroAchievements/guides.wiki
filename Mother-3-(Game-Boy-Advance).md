@@ -601,7 +601,7 @@ You will now go to Osohe Castle with Fassad. You may try to get to the top floor
 
 - Battle Memory: ![](https://cdn.wikibound.info/6/66/CheerySkeleton.png) ![](https://cdn.wikibound.info/0/05/CheerySkeleton2.png) Cheery Skeleton
 
-<ins>For the back sprite, run while going down the ladder and spin around the skeleon while it's getting up.</ins>
+<ins>For the back sprite, run while going down the ladder and spin around the Skeleton while it's getting up.</ins>
 
 - Battle Memory: ![](https://cdn.wikibound.info/5/59/LilBigBro.png) ![](https://cdn.wikibound.info/4/4c/LilBigBro2.png) Li'l Big Bro
 
