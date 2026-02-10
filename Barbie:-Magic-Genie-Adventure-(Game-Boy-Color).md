@@ -410,7 +410,7 @@ Once that plays, we can also grab the Master Alchemist challenge in the Activity
 ***
 <h3 id=SecondRun>Are We Forgetting Someone?/Sylvia's Challenge</h3>
 
-So now we can do our second play through and complete these challenges. Seeing as you most likely know how to interact with the game well enough, you may be able to knock both off. That said, I would recommend focusing on :Are We Forgetting Someone?" firstly as it will help you refine your pathing.
+So now we can do our second play through and complete these challenges. Seeing as you most likely know how to interact with the game well enough, you may be able to knock both off. That said, I would recommend focusing on "Are We Forgetting Someone?" firstly as it will help you refine your pathing.
 
 Advice to complete both of these achievements, here's the mandatory things you need:
 * All 4 Crystals
