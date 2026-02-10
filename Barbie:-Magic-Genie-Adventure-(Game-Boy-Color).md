@@ -19,10 +19,7 @@ This guide provides comprehensive details on how to unlock each achievement with
     - [Kardal's Palace/Clean Up](#Kardal)
     - [Are We Forgetting Someone?/Sylvia's Challenge](#SecondRun)
 
-    - 🏆 *[Challenges](#Challenges)*
-- 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
 - 📜 **[Credits](#Credits)**
-- ✏️ **[Footnotes](#Footnotes)**
 
 <h1 id=AchievementGuide>
     💎 Achievement Guide
