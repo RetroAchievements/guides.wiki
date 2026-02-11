@@ -95,7 +95,7 @@ While Aerial Fortress Eulalia doesn’t have any treasure chests, it does have f
 74. Mim’krilu Skyway – same screen as #72, use a Duplo – Pocketbook (badge)
 75. Mim’krilu Skyway – same screen as #72 –Smart Bomb 25 x4
 76. Desolate Railway – first screen, can’t miss it – Hi-Break x8 (gem)
-77. Desolate Railway – second screen, contains Black Box. **_This will always be the final chest to open in the whole game. It’s a very difficult fight unless you prepare well_** – gear that boosts how fast the Force Gauge is built up
+77. Desolate Railway – second screen, contains Black Box. **_This will always be the final chest to open in the whole game. It’s a very difficult fight unless you prepare well_** – Alter Parts
 78. Desolate Railway – third screen – Laurel Crown (badge)
 79. Etemenanki – left side of entrance – Potion Berry x4
 80. Etemenanki – second screen, drop down left to lower level – Wing Amulet (badge)
