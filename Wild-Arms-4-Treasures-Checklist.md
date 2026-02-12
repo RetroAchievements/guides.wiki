@@ -191,7 +191,7 @@ Both sections of Garra de Leon are one-time dungeons that both share five unique
 161. Illsveil Prison – defeat Cyanoides, then proceed onward two screens, use Detector to reveal red chest – 10,000 gella
 162. Illsveil Prison – next screen on upper left, use a Duplo – Lucky Bird (badge)
 163. Illsveil Prison – after party reunites, proceed west two screens, then take west path at intersection – Exodus Orb
-164. Illsveil Prison – from BP, take east path to next screen, use Mist Clock to go through floor fence and right fence, use a Duplo – Hen Badge
+164. Illsveil Prison – from BP, take east path to next screen, use Mist Cloak to go through floor fence and right fence, use a Duplo – Hen Badge
 165. Illsveil Prison – from #163, mist through two floor fences and another right fence, use a Duplo – Silver Moon (badge)
 
 Now that you have the Detector, it’s time to backtrack to some previous dungeons to reveal chests and platforms that couldn’t be seen before. No, these don’t include the previously mentioned chests with the notation ‘DETECTOR REQUIRED’. These ones are specifically locked behind hidden platforms and entrances.
