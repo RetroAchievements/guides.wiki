@@ -272,7 +272,7 @@ After you defeat it, you'll get your sixth melody.
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241332.png"> | Your Last Resort | Obtain the Last Weapon | 5 | Normal |
 
-A teacher in Twinkle Elementary will sell gag items, including the Last Resort.
+A teacher in Twinkle Elementary will sell gag items, including the Last Weapon.
 
 ### Mt. Itoi
 
