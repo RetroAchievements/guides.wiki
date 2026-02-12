@@ -168,7 +168,7 @@ Head all the way west, past Reindeer and reach the second corner in the train tr
 
 ### Yucca Desert
 
-Keep at least $60 on hand as you'll need them.
+Keep at least $60 on hand as you'll need the money.
 
 Go all the way back to the Merrysville train station. You can get past the broken bridge by going around it. You'll reach Yucca Desert.
 
@@ -206,7 +206,7 @@ Interact with the psychic baby in one of the houses using Telepathy to learn fas
 
 Bash into a wall when using Teleport.
 
-Now for the second most infamous part of this game: the swamp.
+Head east for the second most infamous part of this game: the swamp.
 
 ![Swamp map](https://github.com/blushfulcorn/mother-1-guide/blob/main/swamp.png)
 
@@ -226,7 +226,7 @@ Enter the Live House, sing on stage, beat up Teddy and say no when he asks to jo
 
 Note: this achievement is currently broken. You'll have to say no twice for it to pop.
 
-Note 2: you can't have Teddy with you at all for a certain achievement later on, so don't let him join
+Note 2: you can't have Teddy with you at all for a certain achievement later on, so don't let him join.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
@@ -346,6 +346,10 @@ Found in the first room of Mt. Itoi caves.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
+|<img align="middle" src="https://media.retroachievements.org/Badge/241342.png"> | Strongest in the World | Reach level 30 with Teddy | 25 | Missable |
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241343.png"> | No One Stands in Your Way! | Reach level 40 with Ninten | 25 | Normal |
 
 Now, time to grind. Stay near the Healer house (still don't go through the door) and fight all the lake enemies.
@@ -368,6 +372,6 @@ Talk to Queen Mary and approach the final boss.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
-|<img align="middle" src="https://media.retroachievements.org/Badge/241316.png"> | The Root of Evil | The Root of Evil | 25 | Win Condition |
+|<img align="middle" src="https://media.retroachievements.org/Badge/241316.png"> | The Root of Evil | Kick Giegue out of the planet | 25 | Win Condition |
 
 And that's all! Mother 1 is a rather special game, especially for its time. I hope you enjoyed the game!
