@@ -1088,7 +1088,7 @@ By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 7: The Seven Needles
 
-IMPORTANT NOTE: When you get this area, don't talk to the Mole Cricket or else you'll miss a Battle Memory entry.
+IMPORTANT NOTE: When you get this area, don't talk to the Mole Cricket until the game tells you to or else you'll miss a Battle Memory entry.
 
 ![Mole Cricket Hole entrance](https://github.com/blushfulcorn/mother-3-guide/blob/main/mole%20cricket%20hole%202.png?raw=true)
 
