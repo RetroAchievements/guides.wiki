@@ -916,8 +916,6 @@ On the highway you'll find:
 
 - Battle Memory: ![](https://cdn.wikibound.info/b/b5/ScrappedRobot.png) ![](https://cdn.wikibound.info/0/0b/ScrappedRobot2.png) Scrapped Robot
 
-- Battle Memory: ![](https://cdn.wikibound.info/b/b0/AtomicPowerRobot.png) ![](https://cdn.wikibound.info/1/1d/AtomicPowerRobot2.png) Atomic Power Robot
-
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204983.png"> | Grab the Hog by the Horns | Defeat the Fierce Pork Trooper | 5 | Progression
@@ -951,6 +949,8 @@ Rarely spawns in tunnels. I recommend looking for it in the south-western tunnel
 <ins>It may look like a Scrapped Robot at first, but they're different enemies!</ins>
 
 Turn around, since this leads to Candrum Underpass.
+
+- Battle Memory: ![](https://cdn.wikibound.info/b/b0/AtomicPowerRobot.png) ![](https://cdn.wikibound.info/1/1d/AtomicPowerRobot2.png) Atomic Power Robot
 
 - Battle Memory: ![](https://cdn.wikibound.info/5/51/Rhinocerocket.png) ![](https://cdn.wikibound.info/d/d2/Rhinocerocket2.png) Rhinocerocket
 
@@ -995,7 +995,7 @@ By now you should have 91/170 enemy sprites, 77/144 alt sprites and 11/18 presen
 
 ### 5.3 - Thunderous indeed
 
-If you see a vending machine, don't buy the Rubber Cape!
+If you see vending machines, don't buy rubber items!
 
 Let's take a tour of the Thunder Tower:
 
