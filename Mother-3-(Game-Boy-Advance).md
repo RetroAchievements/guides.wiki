@@ -916,6 +916,8 @@ On the highway you'll find:
 
 - Battle Memory: ![](https://cdn.wikibound.info/b/b5/ScrappedRobot.png) ![](https://cdn.wikibound.info/0/0b/ScrappedRobot2.png) Scrapped Robot
 
+- Battle Memory: ![](https://cdn.wikibound.info/b/b0/AtomicPowerRobot.png) ![](https://cdn.wikibound.info/1/1d/AtomicPowerRobot2.png) Atomic Power Robot
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204983.png"> | Grab the Hog by the Horns | Defeat the Fierce Pork Trooper | 5 | Progression
@@ -1890,7 +1892,7 @@ I want to thank:
 
 [Spud](https://retroachievements.org/user/Spudskii): for playtesting this guide
 
-SilverLeaf and [3xmm](https://retroachievements.org/user/3xmm): for miscellaneous info
+SilverLeaf, [3xmm](https://retroachievements.org/user/3xmm) and [Cooldoggo](https://retroachievements.org/user/Cooldoggo): for miscellaneous info
 
 [Wikibound.info](https://wikibound.info): for additional help and enemy sprites
 
