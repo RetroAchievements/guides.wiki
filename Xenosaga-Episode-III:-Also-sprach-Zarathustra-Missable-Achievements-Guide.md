@@ -49,7 +49,7 @@ This will occur on Fifth Jerusalem at the beginning of Chapter 2. You need to fi
 
 ![](https://media.retroachievements.org/Badge/258574.png) [She’s Coming Back (25)](https://retroachievements.org/achievement/233192)
 
-**Rescue KOS-MOS without alerting a guard or using a trap with less than 6 battles**
+**Rescue KOS-MOS without alerting a guard or using a trap with less than 7 battles**
 
 If you’re familiar with **Under Cover of Night** from _Episode I_, then here we go again. Yet another stealth section shoehorned into a JRPG not designed for stealth mechanics, and at nearly the beginning of the game too. This is the achievement I finally decided not to try and get, as the requirement and RNG involved is too ridiculous for my liking. I could go on all day about the problems with this challenge, but I’ll spare you my whining. If you’re interested in giving this a go, then read further.
 
