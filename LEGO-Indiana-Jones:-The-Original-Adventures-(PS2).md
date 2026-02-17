@@ -1,2 +1,2 @@
 ![LEGO Indiana Jones: The Original Adventures Banner](https://www.stonewars.de/tag/indiana-jones/)
-![PS2 Banner](https://logos-world.net/ps2-logo/)
+![PS2 Banner](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswSEyCp4c6iJupOHlHMsNZZ3A_Py1yfgq-w&s)
