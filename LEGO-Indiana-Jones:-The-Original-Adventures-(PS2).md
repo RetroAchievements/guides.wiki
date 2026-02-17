@@ -1,2 +1,0 @@
-![LEGO Indiana Jones: The Original Adventures Banner](https://www.stonewars.de/wp-content/uploads/2023/02/lego-indiana-jones-banner.jpg)
-![PS2 Banner](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/PlayStation_2_logo.svg/960px-PlayStation_2_logo.svg.png)
