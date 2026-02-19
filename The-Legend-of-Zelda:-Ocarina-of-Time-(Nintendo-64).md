@@ -1261,6 +1261,8 @@ _Obtain all 20 hearts_
 
 <img width="42" height="42" alt="OoT3D_Piece_of_Heart_Icon" src="https://github.com/user-attachments/assets/9a7fcbbf-1267-4a15-9b72-47076c9988a8" />
 
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? This achievement can be lost in the dampe excavation minigame. If you dig up the heart piece and leave the area without collecting it, the heart piece will be lost forever and in exchange you will get 50 rupees. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+
 36 heart pieces in total for 20 hearts. 
 
 Lost Woods 
