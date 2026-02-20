@@ -1102,6 +1102,7 @@ _Complete the Frog minigame on Zora's River_
 </pre></big>
 
 _[Need all six regular songs to complete]_
+[Play Song of Storms after playing the other 5 regular songs to get your first heart piece] 
 
 After completing the first section of the frog minigame, the second one requires you to look at the frogs as they are croaking in real time. It's pretty difficult I would recommend just reading off this play the notes according to win the minigame. 
 
