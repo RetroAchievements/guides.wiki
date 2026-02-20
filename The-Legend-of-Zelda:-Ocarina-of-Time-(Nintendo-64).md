@@ -20,6 +20,7 @@
 - [Act 0 - Deku Tree and meeting Zelda](#Act-0-Deku-Tree-and-meeting-Zelda)
 - [Act 1 - Dodongo's Cavern](#Act-1-Dodongo's-Cavern)
 - [Act 2 - Inside Jabu-Jabu's Belly](#Act-2-Inside-Jabu-Jabu's-Belly)
+- [Act 3 - Child Link Cleanup](#Act-3-Child-Link-Cleanup)
 - [Act 4 - Seven Years Later](#Act-4-Seven-Years-Later)
 - [Act 5 - Fire & Water Temples](#Act-5-Fire-&-Water-Temples)
 - [Act 6 - Shadow & Spirt Temples](#Act-6-Shadow-&-Spirt=Temples)
@@ -498,22 +499,10 @@ _Witness Zelda's great escape and obtain a royal heirloom_
 _Receive some news from a dying guard in his final moments_
 </pre></big>
 
-[Missable] After talking obtaining the ocarina from Zelda, go to Hyrule Castle in back alley there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
+[Missable] After obtaining the ocarina from Zelda, go to Hyrule Castle in back alley there is a guard you can talk too. Hear his dying words to obtain this hidden Dialogue.
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [m]? After you trigger the temple of time cut scenes the guard never appears again. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158184.png">
-
-<big><pre>
-[The Fabulous Froggish Tenors (5)](https://retroachievements.org/achievement/48950)
-_Complete the Frog minigame on Zora's River_
-</pre></big>
-
-_[Need all regular songs to complete]_
-
-After completing the first section of the from minigame, the second one requires you to look at the frogs as they are croaking in real time. It's pretty difficult I would recommend just reading off this play the notes according to win the minigame. 
-
-**[A, L, R, D, L, R, D, A, D, A, D, R, L, A]**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158195.png">
 
@@ -1105,6 +1094,18 @@ _Banish Ganon to the void of the Evil Realm_
 
 # Collectable Roundup 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158184.png">
+
+<big><pre>
+[The Fabulous Froggish Tenors (5)](https://retroachievements.org/achievement/48950)
+_Complete the Frog minigame on Zora's River_
+</pre></big>
+
+_[Need all six regular songs to complete]_
+
+After completing the first section of the frog minigame, the second one requires you to look at the frogs as they are croaking in real time. It's pretty difficult I would recommend just reading off this play the notes according to win the minigame. 
+
+**[A, L, R, D, L, R, D, A, D, A, D, R, L, A]**
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158173.png">
 
