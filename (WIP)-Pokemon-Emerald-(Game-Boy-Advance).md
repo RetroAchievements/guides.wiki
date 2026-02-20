@@ -4,14 +4,14 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                |
-|----------------------------------------|----------------|
-| Set Difficulty                         |                |
-| Approximate time to master             |                |
-| Minimum numbers of playthroughs needed |                |
-| Number of missable achievements        |                |
-| Does difficulty affect achievements?   | Not Applicable |
-| Hardest achievement of the set         |                |
+|                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 3/10 to beat, 7/10 to master, click for details</summary> Like many entries in the Pokemon series, beating the game is not too difficult, especially if you catch Rayquaza before the Pokemon League. In terms of mastery, this game is probably the hardest of the Gen 1-3 Pokemon games.  This difficulty is primarily due to the Battle Frontier. To master the set, you'll have to get the Gold Symbol at all facilities, which is widely regarded as one of the most difficult tasks in the Pokemon series. Still, the difficulty is mostly strategy and grind-based instead of being mechanically difficult (with the possible exception of RNG manipulation).</details> |
+| Approximate time to master             | 70-100 hours (median time: 83 hours)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Number of missable achievements        | 28                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Hardest achievement of the set         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 
 ---
@@ -56,6 +56,12 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 2) Introduction
 
+[Pokemon Emerald Version](https://retroachievements.org/game/668) is the final Generation 3 entry in the long-running Pokemon series. Released in 2004, the game serves as a sort of "definitive edition" of 2002's Pokemon [Ruby](https://retroachievements.org/game/790) and [Sapphire](https://retroachievements.org/game/791). Players will once again find themselves in the Hoenn region, a tropical archipelago filled with bustling cities, treetop villages, an active volcano, and plenty of ocean. For the first time in the series, Pokemon Emerald introduces the Battle Frontier, a massively revamped postgame area where you can take on the toughest trainers in the game under challenging rulesets.
+
+This set, originally developed by Blazekickn and Brian and revised by Gudra, has a whopping 197 achievements, worth a total of 2086 points. Needless to say, the set is very comprehensive and covers pretty much everything you can encounter in the game. Included is the main story, defeating all trainers and collecting all items, catching all of the available Pokemon, completing the game's sdequests, conquering the Battle Frontier, and 
+
+If you've never played Pokemon before, this might not be the best set to start out with. I might instead recommend Pokemon [Red](https://retroachievements.org/game/724), [Blue](https://retroachievements.org/game/586), [Yellow](https://retroachievements.org/game/723), or [LeafGreen](https://retroachievements.org/game/788). Of the four, LeafGreen is typically considered to be an entry-level Pokemon set and a great choice for beginners. Pokemon [Red](https://github.com/RetroAchievements/guides/wiki/Pokemon-Red-Version-(Game-Boy)) and [Yellow](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Yellow-(Game-Boy)) also have RAGuides, as does Pokemon [Crystal](https://github.com/RetroAchievements/guides/wiki/Pokemon-Crystal-(Game-Boy-Color)).
+
 ## Style Notes
 
 * I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
@@ -75,6 +81,65 @@ You'll probably be able to figure out most of the mechanics by playing the game,
 
 
 ### Catching Pokemon
+
+#### Safari Zone
+
+The Safari Zone is located near Lilycove City, and has a unique catching mechanic. See [this Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Hoenn_Safari_Zone#Safari_Game) for the specific details, and see [this document](https://www.docdroid.net/oiHhrwd/hoenn-safari-zone-research-pdf) for even more in-depth strategies.
+
+In a nutshell, in the Safari Zone you will not use your own Pokemon, and instead face wild Pokemon yourself. You can't damage the wild Pokemon, and you can't use any Poke Balls besides the Safari Balls (equivalent to Great Balls) you are given at the beginning. 
+
+Once you enter the Safari Zone, you'll have 30 Safari balls to work with, and you'll only be allowed to take 500 steps on the overworld. If you run out of Safari Balls or steps, your safari will end, and you'll automatically return to the entrance.
+
+When you encounter a Pokemon, you'll have four options. You can throw a Safari Ball, flee, throw a Pokeblock, or go near the Pokemon. The first two options are pretty self-explanatory, but the second two require some explanation.
+
+Going near the Pokemon will make it more likely to be captured, but will also make it more likely to flee. Because of the way the math works out, this is almost never worth it. 
+
+Throwing a Pokeblock will decrease the Pokemon's flee chance. The amount the flee chance is decreased depends on how much the Pokemon likes the flavor (which depends on the Pokemon's Nature).
+
+You can also place Pokeblocks into the Pokeblock feeders located near the grass in order to attract Pokemon with specific Natures who like the flavor. The programming on this is kinda weird, though, and it can be exploited to make catching Pokemon easier. More on that later.
+
+So what's the most effective strategy for catching Pokemon? There are three main options:
+
+##### Option 1: Brute Force
+
+Those who [had fun](https://retroachievements.org/achievement/108177) in Pokemon Red may be familiar with this strategy. Basically, once you encounter a Pokemon, just throw balls until you catch it or it runs away. Don't bother going near, as this will make you less likely to catch the Pokemon overall. 
+
+This strategy isn't as bad as it may seem. Even with the hardest-to-catch Pokemon, you'll have about a 37% chance to catch them before they run away. For unevolved Pokemon (besides ones that don't evolve), this chance jumps to at least 67%. 
+
+<details><summary>For this list of Pokemon (click to expand), the brute force strategy has an 82+% chance to work, making it probably the most efficient strategy.</summary> Pikachu, Psyduck, Doduo, Natu, Marill, Pineco, Snubbull, Shuckle, Remoraid, Mareep, Sunkern, Oddish, Geodude, Goldeen, Magikarp, Hoothoot, Ledyba, Spinarak, Wooper </details>
+
+##### Option 2: The Pokeblock Exploit
+
+This strategy is a little more complex. If you want to fully understand how it works, [this video](https://www.youtube.com/watch?v=ML3pCoHjMhk) and especially [this document](https://www.docdroid.net/oiHhrwd/hoenn-safari-zone-research-pdf) by Professor Rex shows the underlying mechanics. If you just want the best strategy, here it is:
+
+Make some purple Pokeblocks Using any of these combinations. They don't need to be high-quality, so you can just speed up the emulator and skip the inputs to make it easier.
+
+1 NPC: Pomeg Berry
+2 NPC: Wepear Berry
+3 NPC: Pomeg Berry, Leppa Berry, Razz Berry, Figy Berry, Spelon berry
+
+There are other potential recipes, but these are the berries I'd recommend. Next, make some red Pokeblocks by using Cheri Berries with any number of NPCs.
+
+Once you enter the Safari Zone, go to the section for the Pokemon you're looking for, and put the purple Pokeblock into the feeder. It will only last for 100 steps. If you find the Pokemon you're looking for in those 100 steps, throw a red Pokeblock at them. If all went well, there's a 99.99+% chance that the Pokemon's flee rate is now 0%, and you can chuck as many balls at it as you like.
+
+In all honesty, if your goal is just to capture a Pokemon for the Pokedex, this is probably less efficient than just brute-forcing additional encounters as described above. Still, if you don't like getting frustrated and want a more consistent method, it might be worth giving it a try.
+
+<details><summary>Here's the list of Pokemon with lower catch rates that are likely the best candidates for this method and the follwoing method (click to expand)</summary> Dodrio, Pinsir, Aipom, Wobbuffet, Heracross, Stantler, Miltank, Seaking, Girafarig, Gligar, Golduck, Xatu, Octillery</details>
+
+##### Option 3: Single Pokeblocks
+
+This strategy is a decent middle ground. Make 2 different types of Pokeblocks (just use basic berries like Cheri, Rawst, etc.). When you encounter a Pokemon, throw a Pokeblock. If it ignores the Pokeblock, throw one of a different flavor, otherwise begin throwing balls. This strategy will make the flee chance either 0% or 5%.
+
+
+##### My Recommendation
+
+Ultimately, if your goal is just to catch Pokemon for the Pokedex, I would suggest using the brute-force method for most Pokemon, and make a few Pokeblocks for Option 3 for the Pokemon that are rare and hard to catch (Heracross, Pinsir, Gligar, Stantler, Aipom, Miltank, and Shuckle mostly). 
+
+
+---
+
+
+
 
 ### Evolution
 
@@ -115,7 +180,7 @@ You'll probably be able to figure out most of the mechanics by playing the game,
 * HP determines a Pokemon's Hit Points, which is how much damage they can take before fainting.
 * Attack and Defense determine the damage dealt and taken by Physical moves, while Special Attack and Special Defense determine the damage dealt and taken by Special Moves.
 * Whichever Pokemon has the higher Speed stat typically moves first. The only exception are moves that have a different ["priority."](https://bulbapedia.bulbagarden.net/wiki/Priority#Generation_III) Moves with a higher priority will happen before moves with a lower priority. For example, a Pokemon using Quick Attack will always move before a Pokemon using Tackle, regardless of which has the higher Speed.
-  * If two Pokemon use a move in the same priority tier, the Pokemon with the highest Speed will move first, as normal. For example let's say two opposing Pokemon use Quick Attack and ExtremeSpeed. Because both moves have a priority of +1 (in this generation), the one with the higher Speed will move first.
+  * If two Pokemon use a move in the same priority tier, the Pokemon with the highest Speed will move first, as normal. For example, let's say two opposing Pokemon use Quick Attack and ExtremeSpeed. Because both moves have a priority of +1 (in this generation), the one with the higher Speed will move first.
 * Each Pokemon species has a set of Base Stats ranging from 1-255 that determine what its stats will be. For instance, Chansey's base HP is 250, meaning it will have a lot of HP, but its base Attack is 5, meaning it will have a very low Attack stat. This makes certain Pokemon species suitable for certain roles.
   * A Pokemon's Base Stat Total (the sum of all six stats) is a good approximation of how powerful they are. For instance, Weedle/Caterpie, very weak early-game Pokemon, have BSTs of 195, while Mewtwo, a strong legendary Pokemon, has a BST of 680.
   * Typically, when a Pokemon evolves, its Base Stats will go up, making it more powerful.
@@ -349,9 +414,9 @@ Ditto (mudkip) 3430/3431?
 
 ## Achievement Set Tips
 
-* The [Gotta Catch 'Em All](https://retroachievements.org//achievement/57275) achievement is set up in such a way that **if you obtain a Pokemon you're not supposed to have (e.g. a Pokemon that's unobtainable in Emerald, or two different starters), it will lock you out of the achievement.** Trading Pokemon in from another save file is also at the very least a gray area rules-wise, so it might not be advisable anyways.
+* The [Gotta Catch 'Em All](https://retroachievements.org//achievement/57275) achievement is set up in such a way that **if you obtain a Pokemon you're not supposed to have (e.g. a Pokemon that's unobtainable in Emerald, or two different starters), it will lock you out of the achievement.** Trading Pokemon in from another save file is also a gray area rules-wise, so it might not be advisable anyways.
 
-
+---
 
 ### Battle Frontier Preparation
 * Preparing for the Battle Frontier is something you're going to want to keep in mind throughout the run. Getting the Gold Symbols at the Frontier is one of the most challenging tasks in the series, and knowledge of [advanced mechanics](#advanced-mechanics) is essential for success.
@@ -366,6 +431,10 @@ Ditto (mudkip) 3430/3431?
 
 ---
 
+### Missable Achievements
+
+---
+
 ## Useful Resources
 
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough and accessible source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which might not be accurate for Generation 3. Usually there will be a button to view information for different generations, if applicable.
@@ -377,15 +446,16 @@ Ditto (mudkip) 3430/3431?
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
+---
+
 # 4) Walkthrough
 
 [**Step 1: Story**](#step-1-story--total-points-336)
 
+This section goes through the story and the vast majority of the achievements that can be earned along the way.
 
 
-There are no level cap or other arbitrary requirements for Gym battles, so feel free to battle however you see fit. It's very possible to steamroll the entire game using Swampert (or [Mudkip](https://retroachievements.org/game/22853)) if you want. I'll make suggestions for fights, but if you find something that works for you, feel free to use that instead.
-
-
+**MISSABLE ACHIEVEMENTS**
 
 Things to remember:
 
@@ -394,15 +464,19 @@ Things to remember:
 
 ***
 
-[**Step 2: Contests**](#)
+[**Step 2: Post-game**](#)
 
 ***
 
-[**Step 3: Battle Frontier**](#)
+[**Step 3: Contests**](#)
 
 ***
 
-[**Step 4: Catch 'em All/Miscellaneous**](#)
+[**Step 4: Battle Frontier**](#)
+
+***
+
+[**Step 6: Catch 'em All/Miscellaneous**](#)
 
 
 
@@ -413,7 +487,11 @@ Things to remember:
 
 ---
 
-## Step 1: Story | **Total points: **
+## Step 1: Story
+
+### Story Introduction
+
+
 
 
 ### Stone Badge
@@ -798,7 +876,7 @@ Finally, head back to south Route 104 and talk to Mr. Briney in his hut to take 
 | Trainers     | 0/23                |
 | New Pokemon  | Magikarp, Tentacool |
 
-In Dewford Town, you might notice some people talking about a "trendy phrase" in all-caps (like "GOING GAME" in my case). Make a note of it, but whatever you do, **DO NOT CHANGE IT** at this point, as you can use it to make catching a specific Pokemon much easier. If you'd like, you can change it to get the achievement and then quit without saving.
+In Dewford Town, you might notice some people talking about a "trendy phrase" in all-caps (like "GOING GAME" in my case). Make a note of it, but whatever you do, **DO NOT CHANGE IT** at this point, as you can use it to make catching Feebas much easier. If you really want to get the achievement right now, you can save before changing the trend and then reload to that save once you change it. If you want to change the trend, talk to the man directly north of the Pokemon Center.
 
 Right when you get to Dewford Town, you can talk to the guy inside the house next to the pier to get a Silk Scarf (5/27).
 
@@ -1333,11 +1411,11 @@ The Pokemon encountered in this mode will all be at least Level 30, so if you're
 | Trainers    | 13/16             |
 | New Pokemon | Illumise, Volbeat |
 
-Volbeat is a rare encounter (1%) on this route. You can alternatively get one by breeding an Illumise (which creates both Illumise and Volbeat eggs).
+Volbeat is a rare encounter (1%) on this route. You can alternatively get one by breeding an Illumise (which creates both Illumise and Volbeat eggs). Try and get one while you're here, as you'll need it for a trade later on.
 
 Speaking of breeding, the Day Care is on this route. If you'd like, you can breed Illumise with any Pokemon in the [Bug](https://bulbapedia.bulbagarden.net/wiki/Bug_(Egg_Group)) or [Human-like](https://bulbapedia.bulbagarden.net/wiki/Human-Like_(Egg_Group)) egg groups.
 
-In any case, there are plenty of Trainers on this route, and a few items. Behind a Cut tree north of the northern flower patch, there is a **Revive**. South of the southern patch, there is a path leading to a **Great Ball**, and on the other side a hidden **Repel**.
+There are plenty of Trainers on this route, and a few items. Behind a Cut tree north of the northern flower patch, there is a **Revive**. South of the southern patch, there is a path leading to a **Great Ball**, and on the other side a hidden **Repel**.
 
 ![](https://i.imgur.com/sHEphio.png)
 
@@ -1776,7 +1854,7 @@ You can choose whichever you like - the Root Fossil will give the Rock/Grass Lil
 
 ---
 
-Our next goal is the Gym in Petalburg City, so head back there however you like. If you head south through Mauville and onto Route 110, you can visit the [Trick House](#trick-house) and do the third puzzle while the EXP is still useful!
+At this point, if you'd like, you can make the trek north to Fallarbor Town to drop off the Meteorite with Professor Cozmo. It's probably easier to wait until you have access to Fly, though. Otherwise, our next goal is the Gym in Petalburg City, so head back there however you like. If you head south through Mauville and onto Route 110, you can visit the [Trick House](#trick-house) and do the third puzzle while the EXP is still useful!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609890.png">
 
@@ -1849,7 +1927,7 @@ Immediately after defeating Norman, Wally's dad will give you the Surf HM. At 95
 
 Surf opens up a lot of places to explore. If you'd like, you can head back to previously-explored areas and finish up a few item/trainer achievements!
 
-If you just want to get on with the story, feel free to skip this and the [Sidequest: New Mauville](#sidequest-new-mauville) section. There aren't any missable encounters or anything, so it's completely up to you!
+If you just want to get on with the story, feel free to skip this and the [Sidequest: New Mauville](#sidequest-new-mauville) section. There aren't any missable encounters or anything, so it's completely up to you! I would recommend swinging by Littleroot town at the very least to pick up the Amulet Coin, though.
 
 ---
 
@@ -2121,8 +2199,9 @@ Route 119 is to the north, but it's probably worth visiting Route 123 to the eas
 |-------------|------------|
 | Items       | 2/34       |
 | Trainers    | 4/26       |
-| New Pokemon | Carvanha   |
+| New Pokemon | Wailmer    |
 
+Using the Good Rod, you can catch Wailmer in the water. You'll need a Wailord for a puzzle later in the game, so it might not be a bad idea to train it up. Alternatively, you can wait until you get the Super Rod to get one at a higher level.
 
 Here, you can find the Berry Master's house. Not only does he have a large plot perfect for growing Berries, but he will also give out two free berries every day. 
 
@@ -2294,7 +2373,7 @@ _Defeat the invisible obstacle with the help of the Devon Scope_
 
 Not too far down the route, you'll come across Steven standing on a bridge. Talk to him, and he'll trigger a battle with an invisible Kecleon. This is a good opportunity to catch one if you haven't already (although there are quite a few more Kecleons to find, so don't sweat it if you can't catch it).
 
-After defeating the Kecleon, he'll give you the Devon Scope, which will allow you to identify and defeat invisible Pokemon blocking the way. This will open the way to Fortree City Gym. Head back to challenge it. 
+After defeating the Kecleon, he'll give you the Devon Scope, which will allow you to identify and defeat invisible Pokemon blocking the way. This will open the way to Fortree City Gym. You don't technically have to beat it now (in fact, you can get through the rest of the game before beating it), but having access to Fly will make your life a lot easier. Head back to challenge it. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611459.png">
 
@@ -2335,65 +2414,479 @@ After the fight, Winona will give you TM40 Aerial Ace. Shortly after exiting the
 
 ---
 
-**END OF CURRENTLY WRITTEN REVISION CONTENT**
-
 ### Mind Badge
 
 ![](https://archives.bulbagarden.net/media/upload/3/36/Ruby_Sapphire_Tate_Liza.png)
 
-Next, continue the story until you get to Mt. Pyre. Inside you will find a Sea Incense - **DO NOT sell it or toss it, as you need it to breed an Azurill for the Pokedex!**
+Now that we have access to Fly, there's a few things we can do before we move on. First of all, fly back to Dewford Town to change the trendy phrase.
 
-After that, head to the Magma Hideout.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315503.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609852.png">
 
 <big><pre>
-[Visiting Magma's Hideout (5)](https://retroachievements.org/achievement/27606)
-_Defeat Maxie in Team Magma's hideout_
+[Everyone Knows (1)](https://retroachievements.org/achievement/537205)
+_Set a new trendy phrase_
 </pre></big>
 
-While traversing the deeper part of the Hideout, watch out for Graveler - it knows Selfdestruct, which can likely KO one of your Pokemon.
+**If you've already caught Feebas,** you can set a new trendy phrase in Dewford Town without making things harder for yourself. Still, if you want to have a predictable Feebas location for whatever reason, you can save before changing the trend and then reload your save afterwards.
 
-This time, Maxie brings a level 37 Mightyena, a level 38 Crobat, and a level 39 Camerupt. None of them can stand up very well to Swampert's Surf, especially Camerupt. If you don't have Swampert, a fully-evolved Water type will do.
+To set a new phrase, talk to the man directly north of the Pokemon Center. When he asks you if the current trendy phrase is the biggest happening thing, select "No." He'll then ask you for a new phrase. Input whatever you'd like, and the trend will be changed. [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Trend#Generation_III) seems to say that it's possible for the change to not be accepted if it's not trendy enough, so if one phrase doesn't work, try another. 
 
 ---
 
-After returning to Slateport City, head to Lilycove City. There you'll find your **missable** fifth and final Rival fight.
+Next, you can head to Route 110 to do the next Trick House puzzle, if you'd like. There's no achievement for this specific puzzle and no Trainers to fight, so you won't miss out on much if you save it for later.
+
+To start the puzzle, search the left plant.
+
+There are actually no items/trainers in this puzzle, so there's no individual achievement for it.
+
+![](https://archives.bulbagarden.net/media/upload/0/00/Trick_House_puzzle_room_5_E.png)
+
+(From Bulbapedia)
+
+Each person seen in the picture above is a robot that will ask you a trivia question. You'll have to answer them all correctly to pass. The answers can be found [here on Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/Trick_House#Pok%C3%A9mon_Emerald)
+
+For solving the puzzle, Trick Master will give you TM12 Taunt.
+
+---
+
+Finally, you can Fly back to Fallarbor Town to give the Meteorite back to Prof. Cozmo if you haven't already.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609864.png">
+
+<big><pre>
+[I Found This Rock and Thought About You (3)](https://retroachievements.org/achievement/537217)
+_Return the stolen meteor to Professor Cozmo_
+</pre></big>
+
+In Fallarbor Town, Cozmo is in the southwestern house, west of the Poke Mart. Simply talk to him to give him the Meteroite in exchange for TM27 Return.
+
+---
+
+Once you're ready to continue the story, fly back to Fortree City. Before moving on, there are a few hidden Kecleon in the surrounding area that we can defeat to progress an achievement. See this excellent map, courtesy of zeras13:
+
+![](https://i.imgur.com/82oGwpl.png)
+
+It may help to open the image in a new tab to zoom in more. There are two Kecleon to find on Route 119, and five on Route 120 (not counting the one on the bridge). The Kecleon in Fortree City on the path to the Gym doesn't count for the achievement either, as DragonCurse4 notes. If you defeated all three Voltorb in New Mauville, defeating all of these Kecleon should put you at 10/13 for the [Eagle Eye](https://retroachievements.org/achievement/537137) achievement.
+
+---
+
+| Route 120   | Welcome to the Jungle |
+|-------------|-----------------------|
+| Items       | 21/31                 |
+| Trainers    | 30/40                 |
+| New Pokemon | Absol                 |
+
+Before the bridge, there are two trainers (as well as Gabby and Ty, who aren't included in the count). You may have fought them the last time you were here. You'll also find two Kecleon: one north of the sign, and one at the top of the stairs south of the tall grass.
+
+For items, there is a path on the north side of this area with a few trees to Cut. At the end of the path is a hidden **Rare Candy**.
+
+![](https://i.imgur.com/YUPumXH.png)
+
+In the southenmost one-tile clearing in the tall grass is a hidden **Revive.**
+
+![](https://i.imgur.com/IVSkt4a.png)
+
+Head down the stairs south of the grass (where you found a Kecleon) to find a **Nest Ball**. Then, you can Surf across the pond to a cave opening. Inside the cave, you'll find **TM11 Sunny Day.** There's nothing else inside this cave (not even Pokemon), so head back out to the route.
+
+After crossing the bridge, you'll come across an area with a lot of puddles. In this area, you can find six trainers and a **Revive** near one of the puddles.
+
+Next is a maze through tall grass. At the first intersection, head west to find a hidden **Zinc.**
+
+![](https://i.imgur.com/WiigyUU.png)
+
+There's another hidden Kecleon on the western path, and a **Nugget** in the southwestern corner.
+
+After crossing the second bridge, you'll find Bug Maniac Jeffrey. He's one of the trainers you need to rematch a few times (to steal his Silver Powder), so make sure to battle him!
+
+Near Jeffrey, there's a **Hyper Potion** north of a patch of grass. After that, head southwest and up some stairs to an elevated area. Surf across the pond to find a **Full Heal** in the open and a hidden **Rare Candy** on the southwest side of the pond.
+
+![](https://i.imgur.com/OgZtUoI.png)
+
+North of the berry patch is another hidden Kecleon. After defeating it, head northeast to find a Ninja Boy, then head through the grass an up the stairs to find a Ruin Maniac, and the final Kecleon north of the stone structure. If you defeated all of the Voltorb in New Mauville and all of the Kecleon, you should be at 10/13 for the [Eagle Eye](https://retroachievements.org/achievement/537137) achievement!
+
+
+---
+
+| Route 121   | Welcome to the Jungle |
+|-------------|-----------------------|
+| Items       | 29/31                 |
+| Trainers    | 40/40                 |
+| New Pokemon | Shuppet               |
+
+As you enter Route 121, head south of the fence to find a hidden **HP Up** in the empty spot of grass.
+
+![](https://i.imgur.com/7CQIDe7.png)
+
+As you go east, you'll come across a stone dock. East of the dock is a **Zinc.** Continue east to a fence maze area. Near two trainers, you'll find a **Revive**. Past an old man, you'll find a **Carbos.** North of a Poke Fan, there's an area blocked by a Cut tree. Enter that area, and search the southwest corner for a hidden **Nugget.**
+
+![](https://i.imgur.com/9bqPRFq.png)
+
+East of the Poke Fan, search the bare spot for a hidden **Full Heal.**
+
+![](https://i.imgur.com/uCjNfgb.png)
+
+Finally, search the bare spot near the two Cooltrainers for a hidden **Max Revive.**
+
+![](https://i.imgur.com/XGfZPtc.png)
+
+There are ten trainers on this route, and defeating them all should earn you the Welcome to the Jungle Trainer achievement!
+
+For whatever reason, my progress on the item achievement went from 21 to 29 despite only picking up 7 items. It may be possible that one of the Berry plants or a story event on the route counts for the items achievement.
+
+This route also contains the Safari Zone, an area with plenty of new Pokemon and items of its own. Before we go there, though, let's head to Lilycove City for a little bit.
+
+---
+
+| Lilycove City | Finisterre |
+|---------------|------------|
+| Items         | 6/34       |
+| Trainers      | 4/26       |
+| New Pokemon   |            |
+
+The most pressing thing to do in Lilycove City is to head to the Cove Lily motel in the southeast part of the city. On the second floor, you'll find Scott, in a **MISSABLE** encounter (11/13).
+
+After that, there are a few things you can do. If you head to the Lilycove Department store, you'll find your rival sitting out front. Talk to them for the fifth and final Rival battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315488.png">
 
 <big><pre>
-[Long Time No See! (5)](https://retroachievements.org/achievement/27595)
+[I'll Battle with You (5)](https://retroachievements.org/achievement/27595)
 _Defeat your Rival in Lilycove City_
 </pre></big>
 
 **MISSABLE**
 
-This achievement is apparently missable, as your Rival will disappear at some point. I'm not sure at what point they disappear - you can at least beat the Aqua Hideout and Tate and Liza and they'll still be there. Selecting "No" or losing the fight also doesn't seem to make them disappear, either.
+*This achievement is apparently missable, as your Rival will disappear at some point. I'm not sure at what point they disappear - you can at least beat the Aqua Hideout and Tate and Liza and they'll still be there. Selecting "No" or losing the fight also doesn't seem to make them disappear, either.*
 
 In any case, this is the final fight with May/Brendan. If you chose Mudkip, they will bring a level 31 Tropius, a level 32 Slugma and Pelipper, and a level 34 Grovyle. Again, as long as you have an answer for Grass types, this fight shouldn't be too hard. You can also abuse Pelipper's love for Protect to try and set up.
 
-After your Rival, Surf to the northeast to enter the Aqua Hideout.
+---
+
+Lilycove is also the home of the Pokemon Contest Hall. I've put all information about Contests in [Step 3](#step-3-contests). If you'd like, you can get started on them now, but it might be better to wait so you can have access to things like the cloning glitch. For now, you can talk to one of the receptionists in the Hall to get a Pokeblock Case, which will let you enter the Safari Zone. 
+
+There are a few items to pick up in Lilycove. First, head to the south side of the city and follow the path to a shrine. In front of it will be a **Max Repel.**
+
+Next, head to the northeast part of the city and jump down the nearby ledge. In the nearby house, there's a sleepy man who will give you TM44 Rest (19/27).
+
+Next, head south down the stairs to a beach area. There, you can head north to find a hidden **PP Up** in a rock.
+
+![](https://i.imgur.com/B0Bsqme.png)
+
+Head to the southeast side of the beach and search a rock for a hidden **Poke Ball** (how useful):
+
+![](https://i.imgur.com/3oVDjCY.png)
+
+On the southwest side of the beach, search the rock for a hidden **Heart Scale**:
+
+![](https://i.imgur.com/tpuNCb4.png)
+
+There's not much else to do in Lilycove right now, so head back to Route 121 to explore the Safari Zone.
+
+---
+
+| Safari Zone | Finisterre                                                                                                                                                            |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Items       | 9/34                                                                                                                                                                  |
+| Trainers    | 4/26                                                                                                                                                                  |
+| New Pokemon | <details> <summary> A lot (click to expand) </summary> Pikachu, Doduo, Dodrio, Natu, Xatu, Girafarig, Psyduck, Golduck, Rhyhorn, Pinsir, Heracross, Phanpy </details> |
+
+The Emerald Safari Zone is divided into six areas. Here's a map, courtesy of Bulbapedia:
+
+![](https://archives.bulbagarden.net/media/upload/9/99/Hoenn_Safari_Zone_numbered_E.png)
+
+Areas 5 and 6 are inaccessible until after defeating the Pokemon League. Area 3 requires the Mach Bike to access, and Area 4 requires the Acro Bike. There's an item in both area 3 and 4, so you'll have to make a few trips if you want both of them.
+
+For information on Safari Zone mechanics and strategies, check out the [Safari Zone](#safari-zone) section of this guide.
+
+I'll go through each Area, and note which new Pokemon and items you can find.
+
+**AREA 1/2**
+
+The grass Pokemon in Area 1 and 2 are the same as each other. The new Pokemon you can find are Pikachu, Doduo, Natu, Girafarig, and Wobbuffet (if you didn't evolve your Wynaut from earlier).
+
+In Area 2, you can find Psyduck while surfing on the water.
+
+In Area 2, you can Surf across the water in the southwest to find a **Max Revive.**
+
+**AREA 3**
+
+Area 3 is located in the northwest, and is only accessible with the Mach Bike. In the grass, you can find Dodrio, Rhyhorn, and Pinsir, and Surfing on the water you can find Golduck. Golduck and Dodrio are 5% encounters and are a bit harder to catch, so I'll leave it up to you if you'd rather catch them here or evolve their lower forms. Doduo evolves at 31, and Psyduck evolves at 33, so there aren't too many levels to grind. Pinsir is also a 5% encounter and hard to catch, but it's exclusive to the Safari Zone, so you don't really have a choice.
+
+Surf across the lake in the northern part to find **TM22 SolarBeam.**
+
+**AREA 4**
+
+Area 4 is north of Area 1, and is only accessible with the Acro Bike. In the grass, you can now find Xatu, Heracross, and Phanpy. Again, Xatu is a 5% encounter and hard to catch, so you might want to evolve a Natu instead (especially since Natu evolves at only level 25!). Heracross is also 5%, but like Pinsir is a Safari Zone exclusive.
+
+In the northern part of the area, you can find a **Calcium** in a patch of grass.
+
+Once you've caught all the Pokemon you'd like, head southe of Route 121 to Route 122 to continue the story. You should bring a Grass Pokemon with you, as well as one that knows Cut.
+
+---
+
+| Route 122   | Finisterre |
+|-------------|------------|
+| Items       | 9/34       |
+| Trainers    | 4/26       |
+| New Pokemon |            |
+
+Route 122 is pretty short, with no new Pokemon or items. Head into Mt. Pyre.
+
+---
+
+| Mt. Pyre    | Finisterre                |
+|-------------|---------------------------|
+| Items       | 20/34                     |
+| Trainers    | 15/26                     |
+| New Pokemon | Duskull, Vulpix, Chimecho |
+
+Head north from the entrance and talk to the old woman in the northeast corner to be gifted a Cleanse Tag (20/27).
+
+Go up the northern stairs to continue on the interior of the building. On the second floor, in the southwest corner you can find an **Ultra Ball.**.
+
+On the third floor, you can find a **Super Repel** to the west.
+
+On floors 4-6, you can find Duskull as a 10% encounter
+
+Head up to the sixth floor, and in the southern portion you'll find **TM30 Shadow Ball.** Drop through the nearby hole to return to the fifth floor. Near where you land, you'll find a **Lax Incense**. Next, head through the southern hole to go to the fourth floor. Along the path, you'll find a **Sea Incense.** Importantly, **DO NOT sell the Sea Incense or toss it, as you need it to breed an Azurill for the Pokedex!**
+
+Once you've collected all the items, head back to the first floor and use the western exit with the red carpet to go to the exterior portion of Mt. Pyre. In this section, you can find Vulpix in the grass.
+
+Continuing along, you'll find **TM48 Skill Swap** and a **Max Potion** slightly off the path. From where you found the Max Potion, head west past the stairs. The southern grassy path leads to a headstone with a hidden **Max Ether.** 
+
+![](https://i.imgur.com/1FJNSqA.png)
+
+The northern path leads to a headstone with a hidden **Ultra Ball.**
+
+![](https://i.imgur.com/pq90J9e.png)
+
+Finally, head up the stairs to the summit. On the summit, you can find Chimecho as a rare 2% encounter. This is the only area they appear, so you might as well get one while you're here!
+
+Follow the path west of the first grunt to find an area with four headstones. Search the southwest one for a hidden **Zinc.**
+
+![](https://i.imgur.com/ter0v84.png)
+
+In the northeast corner, past a female Aqua grunt, you'll find a patch of grass with a hidden **Rare Candy**. If the grunt is in the way, just talk to Archie and she'll leave.
+
+![](https://i.imgur.com/8qXB90y.png)
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609839.png">
+
+<big><pre>
+[Orbs of Power (5)](https://retroachievements.org/achievement/537192)
+_Witness the events on Mt. Pyre's summit_
+</pre></big>
+
+
+After talking to Archie, he'll leave with the Red Orb. Once you've grabbed all the items, head back out of Mt Pyre, and head south to Route 123.
+
+---
+
+| Route 123   | Finisterre |
+|-------------|------------|
+| Items       | 27/34      |
+| Trainers    | 26/26      |
+| New Pokemon |            |
+
+After entering the route, use Cut to cut down a tree to the east. You'll find a path with three branches. The southern branch leads to a hidden **Rare Candy.**
+
+![](https://i.imgur.com/M4pe8uw.png)
+
+The middle branch leads to a trainer battle and a hidden **PP Up.**
+
+![](https://i.imgur.com/vHXblZU.png)
+
+The northern branch leads to another trainer.
+
+Head west, and next to the berry patch you'll find a girl. Speak to her with a Grass-type Pokemon, and she'll give you TM19 Giga Drain (21/27).
+
+Head west past a grass patch, and check the nearby rock for a hidden **Hyper Potion.**
+
+![](https://i.imgur.com/UHhtO5o.png)
+
+Head north to find another berry patch, and jump down the ledge to the west to find an **Elixir** and a hidden **Super Repel** in the empty spot in the grass.
+
+![](https://i.imgur.com/9XsnkGR.png)
+
+Next, jump down the ledge to the west. Here you have two different paths. You can head through the grass patch at the southeast and continue on the southern road, or jump down the ledge to the southwest and continue on the northern path. You'll have to do both eventually, so let's go north first.
+
+Jump down the ledge, and you'll see a cooltrainer to your left. Battle him, and continue past the ledges to your west to reach a pond area. West of the pond, you'll find a **Calcium.** To go down the southern path, you'll have to fly back to Lilycove and make your way to the entrance of Route 123 again.
+
+Once you get back to Route 123, follow the dirt road on the south side of the route to take the other path. You'll find a few extra trainers, a **Revival Herb,** and a **PP Up** at the end of the path. You should also unlock the Finisterre trainer achievement!
+
+Next, Fly to Lavaridge Town and make your way to Jagged Pass to enter the Magma Hideout. You'll need a Pokemon with Strength.
+
+---
+
+
+| Magma Hideout | Earth Exterminator |
+|---------------|--------------------|
+| Items         | 7/7                |
+| Trainers      | 16/16              |
+| New Pokemon   |                    |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609841.png">
+
+<big><pre>
+[Earth Exterminator (10)](https://retroachievements.org/achievement/537194)
+_Defeat every grunt and find every item in the Magma Hideout_
+</pre></big>
+
+**MISSABLE**
+
+*Once you defeat Maxie, all of the grunts will disappear, making this achievement missable. Items will still remain, though.*
+
+
+In the entrance area, you'll fight 1 Magma grunt. Head through the southeast exit.
+
+In this cliffside area, you'll fight four grunts. Head down the stairs, and enter the first cave you see facing north.
+
+In this area, there are four grunts on either side of a lava pool, as well as a **Full Restore** and a **Max Elixir** nearby. Head east and into the door to return to the entrance area.
+
+Follow this path around to find a grunt and a **Rare Candy**. Backtrack through the lava pool room, and head south through the cliffside area, exiting  through the door at the very bottom.
+
+Fight the first grunt you see in this room, and head east to a doorway.
+
+In this room with a lot of machinery, you'll find a grunt at the back, and a **PP Max** in the west, Return to the previous room.
+
+Head down the stairs to face another grunt. Head west to find a **Nugget**, then head south through the nearby door.
+
+Follow the path. You'll fight three more grunts, and then Magma Admin Tabitha. Tabitha won't count towards the trainers. Continue on the path, and pick up a **Max Revive.** At this point, **you should be at 22/23.** Head south and you'll find Maxie. Don't worry, the last item we need is on the way out! When you're ready, go ahead and talk to him.
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611414.png">
+
+<big><pre>
+[Expanding the Earth (5)](https://retroachievements.org/achievement/27606)
+_Defeat Maxie in Team Magma's hideout_
+</pre></big>
+
+This time, Maxie brings a level 37 Mightyena, a level 38 Crobat, and a level 39 Camerupt. None of them can stand up very well to Swampert's Surf, especially Camerupt. If you don't have Swampert, a fully-evolved Water type will do.
+
+After defeating Maxie, head through the nearby door. To your west,  you'll find an **Escape Rope,** which should be the last item you need. Either use it right away to get out, or take the shortcut to the north to end up back in the entrance area. 
+
+---
+
+Once you exit the Magma Hideout, Fly to Slateport City (make sure you've met Scott in Lilycove City first, though). Northeast of the Pokemon Center, you'll see a commotion. Talk to Capt. Stern in the center, and Team Aqua will steal his submarine in a cutscene. Archie will give a *very subtle* hint that Team Aqua's base is in Lilycove City. 
+
+Head to Lilycove City, and surf northeast of the beach to find the Aqua Hideout.
+
+---
+
+| Aqua Hideout | Valiant Vigilante |
+|--------------|-------------------|
+| Items        | 4/4               |
+| Trainers     | 8/8               |
+| New Pokemon  |                   |
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609842.png">
+
+<big><pre>
+[Valiant Vigilante (5)](https://retroachievements.org/achievement/537195)
+_Defeat every grunt and find every item in the Aqua Hideout_
+</pre></big>
+
+**MISSABLE**
+
+*After you defeat Archie in the Seafloor Cavern, all grunts will disappear, making this achievement missable. Items will still be there, though.*
+
+As you enter the Hideout, you'll find a grunt circling around a barrier. Defeat him, then head through the door in the northeast.
+
+In this room, you'll find two teleporters. Take the eastern one to find a **Max Elixir,** then head through the western one to find a room with three grunts. Defeat them, then take the portal in the southwest corner.
+
+You'll find a room with several portals. Take them in this order: Left, Center, Left, and Left. You'll reach Archie's office, where you'll find four items. Two are actually Electrode - defeat or capture them to make progress (12/13) in the [Eagle Eye](https://retroachievements.org/achievement/537137) achievement. The other two are a **Nugget,** and the **Master Ball.** I highly recommend you save the Master Ball for Latios, especially if you're going to reset or [RNG manipulate](#rng-manipulation) for a better Nature/IVs. 
+
+Backtrack to the room with the three grunts, and head through the eastern portal. Head down the stairs, and you'll find a room with machinery and a single grunt. defeat him, and enter the southwestern portal. This will bring you to a **Nest Ball.** Return to the machinery room, and take the eastern portal, then head up the stairs.
+
+You'll enter a room with computers and a single grunt. Beat him, then head down the northeastern stairs to reach a room with a grunt Double Battle. Defeating them should pop the Valiant Vigilante achievement. Make sure you have it before continuing.
+
+Head through the portal, and talk to Matt to challenge him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315504.png">
 
 <big><pre>
-[Visiting Aqua's Hideout (5)](https://retroachievements.org/achievement/27607)
+[Expanding the Seas (5)](https://retroachievements.org/achievement/27607)
 _Defeat the Admin in Team Aqua's hideout_
 </pre></big>
 
-While traversing the Aqua Hideout, you'll find the game's Master Ball. I highly recommend you use it for Latios, especially if you're going to reset or [RNG manipulate](#rng-manipulation) for a better Nature/IVs. 
+Matt at the end is pretty easy - he just brings a level 32 Mightyena and a level 34 Golbat. Swampert (or any Water type) with Surf should do just fine.
 
-Anyways, Matt at the end is pretty easy - he just brings a level 32 Mightyena and a level 34 Golbat. Swampert (or any Water type) with Surf should do just fine.
+After the fight, Archie will escape with the submarine.
 
 ---
 
-Next up is the Mossdeep City Gym.
+| Route 124   | Too Much Water |
+|-------------|----------------|
+| Items       | 0/17           |
+| Trainers    | 8/16           |
+| New Pokemon |                |
+
+With Team Aqua defeated, head east of Lilycove city onto Route 124.
+
+There are no items we can obtain quite yet, but there are eight trainers spread throughout this route.
+
+---
+
+| Mossdeep City | Too Much Water |
+|---------------|----------------|
+| Items         | 4/17           |
+| Trainers      | 8/16           |
+| New Pokemon   | Sharpedo       |
+
+
+Welcome to Mossdeep City! Before you do anything else, head towards the Mossdeep Space Center on the east side of town. On the way, you'll run into Scott, in a **MISSABLE** encounter (12/13)!
+
+South of where Scott was, you'll see an item on a lower ledge. Take the stairs to the west, and you'll see it's a **Net Ball.**
+
+In the lobby of the Space Center, you can talk to a sailor, who will give you a Sun Stone (22/27).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609869.png">
+
+<big><pre>
+[Fishing Master (4)](https://retroachievements.org/achievement/537222)
+_Receive the Super Rod in Mossdeep City_
+</pre></big>
+
+Northwest of the Space Center, and east of the Gym, there is a house on a ledge. Talk to the fisherman inside to get the Super Rod.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609870.png">
+
+<big><pre>
+[Wingull Postal Service (4)](https://retroachievements.org/achievement/537223)
+_Receive a Mental Herb for checking on the successful return of Wingull_
+</pre></big>
+
+Next to the Space Center's stairs, there's a house. Talk to the Wingull inside, and it will fly back to Fortree City. Quickly Fly back there yourself. Check the northeast house to talk to the man inside to get a Mental Herb, and this achievement!
+
+Go ahead and fly back to Mossdeep City. Northwest of the Pokemon Center, a boy will give you a King's Rock (23/27).
+
+Once you're ready, head to the Mossdeep City Gym.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611460.png">
+
+<big><pre>
+[Battle Addict - Mossdeep (10)](https://retroachievements.org/achievement/537122)
+_Defeat every trainer in Mossdeep gym_
+</pre></big>
+
+**MISSABLE**
+
+*You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
+
+![](https://archives.bulbagarden.net/media/upload/thumb/4/49/Mossdeep_Gym_E.png/320px-Mossdeep_Gym_E.png)
+
+(from Bulbapedia)
+
+There are a total of 12 trainers within the Mossdeep Gym. To challenge them all, you'll have to press the colored buttons on the ground to rotate them to face you. All of the trainers are on the critical path, so it shouldn't be too difficult to face them all.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315499.png">
 
 <big><pre>
-[Brainiacs (10)](https://retroachievements.org/achievement/27602)
+[Mystic Duo (10)](https://retroachievements.org/achievement/27602)
 _Defeat Tate and Liza to earn the Mind Badge_
 </pre></big>
 
@@ -2411,6 +2904,8 @@ Tate and Liza are unique in that their Gym Battle is a Double Battle! They bring
 
 
 ---
+
+**END OF CURRENTLY-WRITTEN REVISION CONTENT**
 
 
 ### Rain Badge
@@ -2645,7 +3140,7 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 #### Sidney
 
 * Most of Sidney's Pokemon have pretty pitiful Special Defense (55-70), so a special attacker could make pretty short work of them. Their Defense isn't that much better, either.
-* Sidney leads with a level 46 Mightyena, whose intimidate will lower the power of physical attacks. You may want to start with a special attacker, or just switch out to reset the debuff.
+* Sidney leads with a level 46 Mightyena, whose Intimidate will lower the power of physical attacks. You may want to start with a special attacker, or just switch out to reset the debuff.
 * Shiftry doesn't know any Grass moves, so Swampert can pretty safely stay in against him. Cacturne, on the other hand, does know Needle Arm, so watch out.
 * Crawdaunt and Absol both know Swords Dance, so try and take them down quickly.
 
@@ -2655,7 +3150,7 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 
 * Phoebe's first Dusclops knows Curse, so don't try to set up against it, as you might need to switch.
 * The second Dusclops and Sableye aren't too much of a threat, as their attacking stats are pretty pitiful. They might be good to set up on, if you'd like. Just watch out for the type coverage the second Dusclops has. 
-* Banette has a respectable 115 Attack, so watch out for its Shadow Ball (which is physical in this gen).
+* Banette has a respectable 115 Attack, so watch out for its Shadow Ball (which is physical in this generation).
 
 ---
 
@@ -2682,14 +3177,21 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 
 ---
 
-## Step 2: Post-game | **Total points: **
+## Step 2: Post-game
 
 ### Catching Latios
 
 Right after you defeat the Pokemon League, you'll
 
 
-## Step 3: Contests | **Total points: **
+### Gym Leader Rematches
+
+### Special Events
+
+
+
+
+## Step 3: Contests
 
 ### Contest Preparation
 
@@ -2716,13 +3218,13 @@ Hondew (Dry + Bitter)
 
 ### Beauty
 
-## Step 4: Battle Frontier | **Total points: **
+## Step 4: Battle Frontier
 
 ### Battle Frontier Preparation
 
 
 
-## Step 5: Item/Trainer Achievements | **Total points: **
+## Step 5: Item/Trainer Achievements
 
 ### Items
 
@@ -2741,6 +3243,16 @@ Hondew (Dry + Bitter)
 | Item | Location | Requires |
 |------|----------|----------|
 |      |          |          |
+
+
+</details>
+
+<details>
+  <summary>
+    (hidden, click for image)
+  </summary>
+
+![]()
 
 
 </details>
@@ -2993,7 +3505,18 @@ _Defeat every trainer in Pacifidlog Town, Route 130, Route 131, Route 132, Route
 
 ## Step 6: Catch 'em All / Miscellaneous Achievements
 
+### Catch 'em All Achievements
+
+### Secret Base Decorations
+
 
 
 
 # Acknowledgements
+
+
+This guide was written with the assistance of the [Achievement Block Generator](https://raguides-template-generator.vercel.app/), created by Wes Copeland.
+
+No generative AI was used in the creation of this guide.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
