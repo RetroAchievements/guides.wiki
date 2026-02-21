@@ -2832,7 +2832,7 @@ There are no items we can obtain quite yet, but there are eight trainers spread 
 
 | Mossdeep City | Too Much Water |
 |---------------|----------------|
-| Items         | 4/17           |
+| Items         | 1/17           |
 | Trainers      | 8/16           |
 | New Pokemon   | Sharpedo       |
 
@@ -2905,68 +2905,317 @@ Tate and Liza are unique in that their Gym Battle is a Double Battle! They bring
 
 ---
 
-**END OF CURRENTLY-WRITTEN REVISION CONTENT**
+
 
 
 ### Rain Badge
 
 ![](https://archives.bulbagarden.net/media/upload/d/d0/Emerald_Juan.png)
 
-Next, head to the Mossdeep Space Center to challenge Team Magma.
+While we're still in Mossdeep City, head to the Mossdeep Space Center to challenge Team Magma.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609849.png">
+
+<big><pre>
+[Not the Space, Not the Time (4)](https://retroachievements.org/achievement/537202)
+_Defeat every grunt at the Space Center_
+</pre></big>
+
+There are four grunts on the first floor, and three on the second. They're pretty difficult to miss. The grunts on the second floor will automatically challenge you back-to-back once you walk up the stairs, so be prepared!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315505.png">
 
 <big><pre>
-[Space Center (5)](https://retroachievements.org/achievement/27608)
+[The Planet from Above (5)](https://retroachievements.org/achievement/27608)
 _Help Steven Stone in the Mossdeep Space Center_
 </pre></big>
 
-A Sailor in the lobby will give you a Sun Stone, so make sure you talk ot him.
+
 
 When you talk to Steven, you'll select three Pokemon to use. This is a Multi Battle - you'll bring three Pokemon and Steven will bring three to use in a Double Battle against Maxie and Tabitha.
 
 Steven shows up with a few powerful Steel types, so this battle shouldn't be too hard. Surf will do work against the enemy Pokemon (and absolutely wreck the Camerupt that both Tabitha and Maxie bring). 
 
-Steven will give you the HM for Dive when you visit him in his house on the northwest part of the island. 
+
+After clearing the Space Center, Steven will give you HM08 Dive when you visit him in his house on the northwest part of the island. 
 
 ---
 
-Before you continue, you can head north of Mossdeep City to get started on the Shoal Cave achievement.
+Now that we have Dive, there are quite a few things that are unlocked.
+
+First of all, you can head north of Mossdeep City to Route 125 and Shoal Cave.
+
+| Route 125   | Too Much Water |
+|-------------|----------------|
+| Items       | 2/17           |
+| Trainers    | 16/16          |
+| New Pokemon |                |
+
+
+There are 8 trainers spread throughout Route 25. Defeating them all should earn you the Too Much Water trainer achievement.
+
+On an eastern island with a Bird Keeper and an Expert, you can find a **Big Pearl.**
+
+Once you've cleared the route, head into Shoal Cave.
+
+---
+
+| Shoal Cave  | Too Much Water  |
+|-------------|-----------------|
+| Items       | 7/17            |
+| Trainers    | 16/16           |
+| New Pokemon | Spheal, Snorunt |
+
+
+Shoal Cave has two forms: high-tide and low-tide. The items available depend on which form is currently active.
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315520.png">
 
 <big><pre>
-[Crafty Hands (5)](https://retroachievements.org/achievement/57272)
+[Chime of the Sea (5)](https://retroachievements.org/achievement/57272)
 _Craft a Shell Bell in Shoal Cave_
 </pre></big>
+ 
+To craft the Shell Bell, you'll need to grab 4 Shoal Shells, available at high tide, and 4 Shoal Salts, available at low tide. The cave changes between the 2 forms every 6 hours, at 3:00 and 9:00. The ingredients respawn every day, so you can actually get multiple Shell Bells if you'd like.
 
-[Shoal Cave](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15#Shoal_Cave_(optional)) has two forms: a High Tide form and a Low tide form. To craft the Shell Bell, you'll need to grab 4 Shoal Shells, available at high tide, and 4 Shoal Salts, available at low tide. The cave changes between the 2 forms every 6 hours, at 3:00 and 9:00. The ingredients respawn every day, so you can actually get multiple Shell Bells if you'd like.
+
+The Shoal Salts and Shoal Shells don't count towards Too Much Water, but there are a few items that do.
+
+**High tide:**
+
+In the second room, you can find four Shoal Shells, as well as a **Rare Candy** in the middle of the room. South of the southeast Shoal Shell, there is a door back to the entrance room, which will put you on a ledge with a **Big Pearl.**
+
+**Low tide:**
+
+The startingg path through the cave is mostly linear.
+
+An **Ice Heal** can be found near a Shoal Salt.
+
+After crossing some bridges and going down a ladder, you can talk to a Black Belt to receive a Focus Band (24/27). After getting the nearby Shoal Salt, head through the western doorway to find an area with the final two Shoal Salts. Then, head back to the Black Belt and head northeast (using Strength to move a boulder). 
+
+Descend the ladder to enter the Ice Cavern. Slide across the ice, and you can find a **NeverMeltIce** and **TM07 Hail**. This is also the only place in the game to catch Snorunt, so grab one while you're here!
+
+If you've collected all four Shoal Shells and Shoal Salts, you should be able to have the old man make you a Shell Bell at this point.
 
 ---
 
+Before moving on, you can head back to Route 124 to get some items and Pokemon from underwater areas using Dive.
+
+| Route 124   | Too Much Water                |
+|-------------|-------------------------------|
+| Items       | 17/17                         |
+| Trainers    | 16/16                         |
+| New Pokemon | Clamperl, Chinchou, Relicanth |
+
+All items located underwater are hidden.
+
+It's a little difficult to convey where the items are by text, so I made an accompanying image (from Bulbapedia's maps) that shows the underwater paths overlaid on the surface route. Items in white text are underwater, and items in black text are above water.
+
+![](https://i.imgur.com/XXKjWxN.png)
+
+Underwater, you'll be able to find Clamperl, Chinchou, and Relicanth. You'll need to catch a Relicanth in order to find the Regi trio, so keep that in mind. That being said, the underwater encounters are the same on every route, so you have a little bit of time.
+
+In the first Dive spot coming from Mossdeep City, you can find a hidden **Heart Scale**.
+
+![](https://i.imgur.com/9LvU4gP.png)
+
+Northwest of that dive spot, Dive down near the island with the house to find a hidden **Big Pearl**.
+
+![](https://i.imgur.com/BXv1vwb.png)
+
+Southwest of that spot, Dive down to find a short trench. Follow it and surface on the other side to find yourself in an enclosed area. This will lead onto Route 126. Dive through another path and surface again to find a **Green Shard** (that counts for Diving Expedition, not Too Much Water).
+
+Return to the main area of Route 124. The Dive spot directly north is completely empty. 
+
+Head to the northernmost of the two Dive spots northeast of the islands to find **Pearl** underwater.
+
+![](https://i.imgur.com/PiHk04J.png)
+
+Head north from where you found the Pearl to Dive into an underwater chasm. Follow it to the other side, and on the surface you'll find an island with a **Yellow Shard.**
+
+Return to the main area, and head southwest. You'll find a Dive spot that leads to an underwater chasm that leads north and west. Immediately after diving, you'll find a **Heart Scale.**
+
+![](https://i.imgur.com/bTXETg6.png)
+
+In the northern part of this chasm, you'll find a **Calcium** in a light area. There's nothing on the surface here, so keep moving to the northwest.
+
+![](https://i.imgur.com/tIkKmIY.png)
+
+Surface at the northwest, and on a nearby island you'll find a **Red Shard**.
+
+Return to the main area. A little bit to the northwest, you'll see a Dive spot that leads to a chasm heading south. Head east at the first fork to come across a patch of seaweed. In the empty spot is a **Carbos.**
+
+![](https://i.imgur.com/3amFTdS.png)
+
+Follow this chasm to the end (ignoring the middle dive spot), and surface to find another island with a **Blue Shard.**
+
+Head back to the main area, and then head west to find a small dive spot that leads to a large circular underwater area. South of the dive spot, there's an empty patch of seaweed that contains a **Green Shard**. This should be the last item for Too Much Water!
+
+(I apparently forgot to get a screenshot of this one. Oops. If you remember to get a screenshot, feel free to send it to me and I'll put it in the guide with credit.)
+
+
+---
+
+The next Trick House puzzle has also opened, so fly to Slateport to challenge it. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609892.png">
+
+<big><pre>
+[Trick Master Is My Life (3)](https://retroachievements.org/achievement/537245)
+_Defeat every trainer and find every item in the sixth Trick House puzzle_
+</pre></big>
+
+![](https://archives.bulbagarden.net/media/upload/9/93/Trick_House_puzzle_room_6_E.png)
+
+(From Bulbapedia)
+
+To start the puzzle, examine the cupboard in the northeast corner.
+
+
+There are three trainers and just one item in this puzzle (a Glitter Mail in the southeast corner)
+
+For defeating the puzzle, Trick Master will give you a Magnet.
+
+---
+
+
 You can also fully explore the Abandoned Ship on Route 108 east of Dewford Town now that you have Dive.
 
+| Abandoned Ship | Surfing Shores |
+|----------------|----------------|
+| Items          | 26/26          |
+| Trainers       | 23/23          |
+| New Pokemon    |                |
+
+There's a Dive spot in one of the cabins on the B1 floor of the Abandoned Ship. Dive and follow the path to enter a new area. Several of the doors in this area are locked, and we need to find the keys to them. In this area, Rooms 1-3 are in the south, and 4-6 are in the north.
+
+Enter Room 3. On the ground, you will see a **Water Stone**, and a blinking light to the northeast that is the hidden **Room 1 Key** (which counts towards Surfing Shores)
+
+![](https://i.imgur.com/xpRUVJw.png)
+
+Head to Room 1. There is **TM18 Rain Dance** out in the open, and two blinking lights. The western one is the **Room 4 Key**, while the northeastern one is nothing.
+
+![](https://i.imgur.com/68XByrC.png)
+
+Head to Room 4. There are three flashes, but the only one that's real is the **Room 6 Key** located in the northwest trash can.
+
+(I forgot this one too, but hopefully it should be obvous enough)
+
+In Room 6, there's a **Luxury Ball**, and head west into Room 5. In Room 5, the **Room 2 Key** is hidden a few steps south of the left trashcan.
+
+![](https://i.imgur.com/y4y6n9p.png)
+
+Finally, in Room 2, you will find the **Scanner,** which should also be the final item for Surfing Shores! Leave the Abandoned Ship, and head back to Slateport City.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315518.png">
 
 <big><pre>
-[Delivery Mission (5)](https://retroachievements.org/achievement/57270)
+[Salvaging Mission (5)](https://retroachievements.org/achievement/57270)
 _Retrieve the Scanner from the Abandoned Ship and deliver it to Captain Stern_
 </pre></big>
 
-To find the Scanner, follow the instructions in the [Bulbapedia guide](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15#Abandoned_Ship).
 
 Captain Stern is located in the Slateport Harbor northeast of the Pokemon Center in Slateport City. Hand the Scanner to him, and choose either the tooth or the scale - we can't trade Clamperl to evolve, so it doesn't matter too much.
 
 ---
 
-When you're done exploring with Dive, head to Route 128 south of Mossdeep City. In the underwater trench, you'll find the Seafloor Cavern, where Team Aqua has taken the submarine they stole.
+When you're done exploring with Dive, head to Route 127 south of Mossdeep City. 
+
+
+| Route 127   | Diving Expedition |
+|-------------|-------------------|
+| Items       | 8/16              |
+| Trainers    | 8/16              |
+| New Pokemon |                   |
+
+Note that the item count includes the Green Shard from Route 126, which we got while exploring Route 124.
+
+Again, I've created an image to help explain where items are:
+
+![](https://i.imgur.com/alhghy8.png)
+
+In the northwest corner of the route, there is an island with trees. On this island are two trainers, and a **Rare Candy.** North of that island is another island with a **Zinc.**
+
+South of the island with the trees, you can dive into a trench which has a **Star Piece** hidden in a rock.
+
+![](https://i.imgur.com/XvMmV2R.png)
+
+Next, head to the large trench in the middle of the map. Inside the trench, you can find a **Heart Scale** inside a rock to the south:
+
+![](https://i.imgur.com/OWoxqte.png)
+
+In the trench directly to the east of the large one, you can find an **HP Up.**
+
+![](https://i.imgur.com/i8j1gAZ.png)
+
+In the southeast part of the route, you can find a sandy island with a Black Belt. Slightly northeast, you can dive through a short passage to get to an area with a **Carbos** on an island.
+
+Finally, head to the northeastern part of the route to find an island with several Fishermen. East of this island is a final trench which contains a hidden **Red Shard**.
+
+![](https://i.imgur.com/0k14j0h.png)
+
+Once you've cleared the route, continue south to Route 128.
+
+---
+
+| Route 128   | End of the Line  |
+|-------------|------------------|
+| Items       | 5/13             |
+| Trainers    | 7/28             |
+| New Pokemon | Corsola, Luvdisc |
+
+You can catch Corsola and Luvdisc with the Super Rod in this route.
+
+On a small island with a Cooltrainer, there's a hidden **Heart Scale**.
+
+![](https://i.imgur.com/95T8URv.png)
+
+On an island east of the ring-shaped island in the middle, there's another hidden **Heart Scale**.
+
+![](https://i.imgur.com/kiHGFGR.png)
+
+On a small island in the southwest of the route, there's yet another hidden **Heart Scale**.
+
+![](https://i.imgur.com/mJzDR9w.png)
+
+Underwater, you can dive in the middle of the ring-shaped island to find a **Protein**.
+
+![](https://i.imgur.com/2GpDy1q.png)
+
+On the eastern side of the route, you can dive to find a **Pearl.**
+
+(Forgot this one too.)
+
+Once you've fought all seven trainers (there are two along the path east to Ever Grande City), go ahead and enter the Seafloor Cavern.
+
+---
+
+| Seafloor Cavern | Ocean Obstructor |
+|-----------------|------------------|
+| Items           | 1/1              |
+| Trainers        | 5/5              |
+| New Pokemon     |                  |
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609843.png">
+
+<big><pre>
+[Ocean Obstructor (3)](https://retroachievements.org/achievement/537196)
+_Defeat every grunt and find every item in the Seafloor Cavern_
+</pre></big>
+
+**MISSABLE**
+
+*Once you defeat Archie, the grunts will disappear, making this achievement missable.*
+
+There are five grunts throughout the Seafloor Cavern (Aqua Admin Shelly doesn't count). If you'd like specific directions on how to get through, check out the [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15#Seafloor_Cavern) In a foggy room right before you fight Archie, you'll find **TM26 Earthquake**. Make sure you've earned the achievement before you continue!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315506.png">
 
 <big><pre>
-[Master Thief (5)](https://retroachievements.org/achievement/27609)
+[Submarine Showdown (5)](https://retroachievements.org/achievement/27609)
 _Defeat Archie in the Seafloor Cavern_
 </pre></big>
 
@@ -2977,7 +3226,146 @@ In the final battle, Archie brings a level 41 Mightyena and Golbat, and a level 
 
 ---
 
-After clearing the Seafloor cave, head to Sootopolis City to continue the story. You'll have to go to Sky Pillar to awaken Rayquaza. While you're there, try and catch a Claydol to use for Contests! After that, you can either head straight back to Sootopolis, or get started on catching the Regi trio and Rayquaza.
+After clearing the Seafloor Cavern, head to Route 126 to continue the story. 
+
+| Route 126   | Diving Expedition |
+|-------------|-------------------|
+| Items       | 16/16             |
+| Trainers    | 8/16              |
+| New Pokemon |                   |
+
+The final trainers and items for Diving Expedition are in this route.
+
+All items in this route are underwater. In the northeast of the large underwater area, you can find a **Stardust**.
+
+![](https://i.imgur.com/lyM8QUA.png)
+
+In the northern part of the large underwater area, you can find an **Ultra Ball**.
+
+![](https://i.imgur.com/b0ZSjwN.png)
+
+In the northwest of the large central area, you can find a **Heart Scale**.
+
+Surface in this area to enter an isolated western area with a trainer and an additional dive spot. In this dive spot, you can find a hidden **Yellow Shard,** 
+
+![](https://i.imgur.com/dohl9gN.png)
+
+a **Pearl,**
+
+![](https://i.imgur.com/gg8b5X6.png)
+
+and an **Iron!**
+
+![](https://i.imgur.com/8PGik9H.png)
+
+Returning to the large central underwater area, on the southeast side, you can find a **Big Pearl**.
+
+![](https://i.imgur.com/FBuo4TR.png)
+
+Finally, there's an isolated Dive spot in the southwest part of the route. Dive to find a **Blue Shard** in an empty spot among seaweed.
+
+![](https://i.imgur.com/dhiflGP.png)
+
+Fully exploring this route should award you the Diving Expedition trainer and item achievements! Once you're ready, you can Dive to enter Sootopolis City from the south part of the central underwater area.
+
+---
+
+| Sootopolis City | Diving Expedition |
+|-----------------|-------------------|
+| Items           | 16/16             |
+| Trainers        | 8/16              |
+| New Pokemon     |                   |
+
+In Sootopolis, there's not too much to do besides talking to Steven and continuing the story.
+
+
+You'll have to go to Sky Pillar to awaken Rayquaza. The first step is heading to Route 129.
+
+---
+
+
+| Route 129   | End of the Line |
+|-------------|-----------------|
+| Items       | 5/13            |
+| Trainers    | 12/28           |
+| New Pokemon |                 |
+
+Route 129 is short and simple. There are five trainers and no items.
+
+---
+
+| Route 130   | Southern Currents |
+|-------------|-------------------|
+| Items       | 0/7               |
+| Trainers    | 3/34              |
+| New Pokemon |                   |
+
+Another simple route. Three trainers, and no items (well, unless Mirage Island is there...)
+
+---
+
+| Route 131   | Southern Currents |
+|-------------|-------------------|
+| Items       | 0/7               |
+| Trainers    | 10/34             |
+| New Pokemon |                   |
+
+Yet another simple route. Seven trainers to fight, and yet again no items. The entrance to Sky Pillar is on this route, but we can keep going to Pacifidlog Town to unlock Flying there.
+
+---
+
+| Pacifidlog Town | Southern Currents |
+|-----------------|-------------------|
+| Items           | 0/7               |
+| Trainers        | 10/34             |
+| New Pokemon     |                   |
+
+There's one achievement we could potentially pick up here in Pacifidlog at the moment.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609871.png">
+
+<big><pre>
+[Ferocious Fiend (3)](https://retroachievements.org/achievement/537224)
+_Receive the TM21 Frustration by showing a wild and untamable Pokémon to a man in Pacifidlog Town_
+</pre></big>
+
+A man in the southwest house will measure the friendship between you and your lead Pokemon, and will give you TM27 Return if it is high, and TM21 Frustration if it is low.
+
+According to BodaciousBecc in the comments, any Pokemon with a friendship below 50 will give you Frustration. Several Pokemon have a [base friendship](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_friendship) level of 35, and many legendary Pokemon have a base friendship of 0. If you're looking for the easiest option, Sharpedo has a base friendship of 35 and can be caught right here in Pacifidlog Town with the Super Rod. Alternatively, you could bring any of the legendary Pokemon straight here after you catch them, as several users suggest.
+
+If you're trying to catch Sharpedo, you may also want to try to catch a Wailmer as close to level 40 as possible if you come across one.
+
+As WaveKnight notes in the comments, you can only get 1 TM per week, so save before you talk to the man. However, if he says your Pokemon's friendship is neither good nor bad, then you can try again immediately with a different Pokemon.
+
+In Pacifidlog Town, there's also a guy who wants to trade his Horsea for a Bagon (what a deal), but we can't catch a Bagon yet, so he'll have to wait.
+
+---
+
+| Routes 132/133/134 | Southern Currents |
+|--------------------|-------------------|
+| Items              | 7/7               |
+| Trainers           | 34/34             |
+| New Pokemon        | Horsea            |
+
+Routes 132/133/134 contain strong currents that sweep you along a predetermined path. Honestly, it's probably too difficult to describe in writing exactly how to get to the items and trainers on these routes, so I went ahead and edited [a map made by bigbeanos on Reddit](https://www.reddit.com/r/PokemonEmerald/comments/1nt9c4c/route_132134_currents_map/) to show the location of all items and trainers:
+
+![](https://i.imgur.com/rgBqLJ4.png)
+
+This map should hopefully show you how to get to all of the items and trainers on this route. You may want to open the image in a new tab to view it in full resolution.
+
+There are a few things that might still be a little tricky. To get onto the long island with the Carbos, you'll have to get to the northwestern part (via the green current), then surf south through the current marked in yellow. I put an arrow there to make it more obvious. To get to the small island with the Dragon Tamer and Cooltrainer, you have to go through the maze of rocks to the south, which you enter by following the yellow current from the east.
+
+---
+
+Also on Route 134 is the entrance to the Sealed Chamber, which unlocks the Regi trio for capture.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609872.png">
+
+<big><pre>
+[Ün Ün Ün (5)](https://retroachievements.org/achievement/537225)
+_Unlock the Sealed Chamber_
+</pre></big>
+
 
 In order to unlock the Regi trio, you'll need a Pokemon that knows Dig, a Wailord, and a Relicanth. You'll also need a Pokemon that knows Surf and Dive.
 
@@ -2987,11 +3375,11 @@ You'll also need a Wailord. Wailord evolves from Wailmer at level 40, or is a 1%
 
 Relicanth is found in patches of seaweed while Diving. Its catch rate is a little low, so you can buy some Dive Balls or Net Balls in Mossdeep City. Dive Balls have a 3.5x catch rate while underwater, and Net balls have a 3x catch rate on Water or Bug type Pokemon. Dive Balls are more useful for catching Relicanth specifically, but Net Balls are probably more useful in the long run.
 
-Once you have all the Pokemon you need, follow [these instructions](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17#To_the_Depths) to get to the Sealed Chamber and awake the Regi trio. You'll need to use Dig at the northern wall of the first room, and read the message in the northern wall of the second room while Wailord is first in your party and Relicanth is last.
+Once you have all the Pokemon you need, follow the map above to get to the Sealed Chamber and awake the Regi trio. You'll need to use Dig at the northern wall of the first room, and read the message in the northern wall of the second room while Wailord is first in your party and Relicanth is last.
 
 After that, three doors will open in the Route 111 desert, Route 105, and Route 120.
 
-Before getting ready to capture the trio, you should probably stock up on Revives, healing items, and Timer Balls (found in the Rustboro City Poke Mart). If there aren't any Timer Balls in Rustboro, you need to talk to the Devon researcher outside Rusturf Tunnel. Timer Balls give an increasing bonus depending on how many turns have passed, up to 4x at 30 turns. You can also pick up X Defends at the Rustboro Poke Mart, which you can use to boost up your defenses to tank the Regi's attacks.
+Before getting ready to capture the trio, you should probably stock up on Revives, healing items, and Timer Balls (found in the Rustboro City Poke Mart). If there aren't any Timer Balls in Rustboro, you need to talk to the Devon researcher outside Rusturf Tunnel. Timer Balls give an increasing bonus depending on how many turns have passed, up to 4x at 30 turns. You'll need quite a few for capturing the Regis and Rayquaza, so go ahead and buy 60+ of them if you can afford it. Thankfully, they're actually cheaper than Ultra Balls! You can also pick up X Defends at the Rustboro Poke Mart, which you can use to boost up your defenses to tank the Regi's attacks.
 
 ---
 
@@ -3010,7 +3398,7 @@ To catch Regirock, you'll need a Pokemon with Rock Smash. Head to the [Desert Ru
 
 **Make sure** you save before fighting Regirock, as it won't respawn if you KO it!
 
-To capture Regirock, I used a Lanturn to paralyze it with Thunder Wave, then used a combination of Surf / Normal type moves to whittle its HP down. If you have a Pokemon with False Swipe, that may be helpful. Once Regirock was low enough, I sent Swampert in, used 6 X Defends to tank Regirock's attacks, and chucked Timer Balls, healing as necessary. You may need a lot of Timer Balls (30+), so make sure you come prepared. Thankfully, they're actually cheaper than Ultra Balls!
+To capture Regirock, I used a Lanturn to paralyze it with Thunder Wave, then used a combination of Surf / Normal type moves to whittle its HP down. If you have a Pokemon with False Swipe, that may be helpful. Once Regirock was low enough, I sent Swampert in, used 6 X Defends to tank Regirock's attacks, and chucked Timer Balls, healing as necessary. You may need a lot of Timer Balls (30+), so make sure you come prepared. 
 
 ---
 
@@ -3053,8 +3441,33 @@ My strategy for Registeel was similar to the other two. Paralyze it, use Surf to
 
 ---
 
-At this point, you can either try and catch Rayquaza, or continue with the story.
+Anyway, weren't we supposed to be saving the world or something? Head to Sky Pillar on Route 131, and you'll meet Wallace. After the cutscene, make your way to the top of the tower to wake Rayquaza.
 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609840.png">
+
+<big><pre>
+[Ozone Peacekeeper (5)](https://retroachievements.org/achievement/537193)
+_Watch Rayquaza put an end to the legendary showdown in Sootopolis City_
+</pre></big>
+
+
+Fly back to Sootopolis, and the cutscene will start automatically, earning this achievement.
+
+For your trouble, Wallace will give you HM07 Waterfall.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609880.png">
+
+<big><pre>
+[Found Machines (5)](https://retroachievements.org/achievement/537233)
+_Obtain every Hidden Machine_
+</pre></big>
+
+Assuming you got every other HM, this achievement should pop now.
+
+---
+
+At this point, you can either challenge the Sootopolis Gym, or head back to Sky Pillar to catch Rayquaza.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315511.png">
 
@@ -3088,22 +3501,47 @@ Here is my strategy for the battle:
 
 ---
 
-The next story event is the Sootopolis City Gym, led by Juan. If you want to battle the Gym Trainers, you'll have to fail the ice puzzles. Some of them give great prize money, so it's not a bad idea, especially if you're hurting from buying too many Timer Balls!
+Next up is the Sootopolis City Gym, led by Juan.
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611461.png">
+
+<big><pre>
+[Battle Addict - Sootopolis (10)](https://retroachievements.org/achievement/537123)
+_Defeat every trainer in Sootopolis gym_
+</pre></big>
+
+![](https://archives.bulbagarden.net/media/upload/f/fe/Sootopolis_Gym_1F_E.png)
+
+(From Bulbapedia)
+
+There are 10 trainers total, located on the basement level.
+
+In order to challenge the gym trainers, you'll have to fail the puzzles. If you fail the last puzzle, you can face all of the trainers in one go.
+
+It's well worth using the Amulet Coin in these battles, as they pay a lot!
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315500.png">
 
 <big><pre>
-[Lord of the Sea (10)](https://retroachievements.org/achievement/27603)
+[Dandy Charm (10)](https://retroachievements.org/achievement/27603)
 _Defeat Juan to earn the Rain Badge_
 </pre></big>
 
+
 Juan has a level 41 Luvdisc and Whiscash, a level 43 Sealeo and Crawdaunt, and a level 46 Kingdra.
 
-If you caught Rayquaza, congratulations, you've won! If you haven't, then bringing Swampert and an electric type is probably your best bet. Swampert learns Earthquake at level 52, which will be pretty devastating to anything that doesn't resist it (so, everything on Juan's team). Luvdisc's moveset is a little annoying, but it's weak enough that you can set up with X Attacks if you so choose. Just watch out for confusion - if your Pokemon hurts itself, it uses the Attack stat to determine the damage! You can use a Persim berry to heal confusion if you have one.
+If you caught Rayquaza, congratulations, you've won! If you haven't, then bringing Swampert and an electric type is probably your best bet. Swampert learns Earthquake at level 52, which will be pretty devastating to anything that doesn't resist it (so, everything on Juan's team). Luvdisc's moveset is a little annoying, but it's weak enough that you can set up with X Attacks if you so choose. Just watch out for confusion - if your Pokemon hurts itself, it uses the boosted Attack stat to determine the damage! You can use a Persim berry to heal confusion if you have one.
+
+Kingdra likes to set up with Double Team, so try and KO it sooner rather than later (or bring a never-miss move).
 
 If you don't have Swampert, then an Electric type might be your best bet. At this point, you have access to quite a few, like Lanturn or Magneton. Just watch out for Whiscash.
 
+---
 
+**END OF CURRENTLY WRITTEN REVISION CONTENT**
 
 ### Pokemon League
 
@@ -3221,6 +3659,10 @@ Hondew (Dry + Bitter)
 ## Step 4: Battle Frontier
 
 ### Battle Frontier Preparation
+
+### On Save-Scumming
+
+Under normal circumstances in the Battle Frontier, you can 
 
 
 
@@ -3508,6 +3950,9 @@ _Defeat every trainer in Pacifidlog Town, Route 130, Route 131, Route 132, Route
 ### Catch 'em All Achievements
 
 ### Secret Base Decorations
+
+### Adventure Achievements
+
 
 
 
