@@ -208,7 +208,8 @@ There are two available subsets for this game. With the advent of Multiset, you 
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Bulbapedia lists the items in a single easy-to-parse box, while StrategyWiki tends to include them throughout the text, and has labeled maps for many areas. Choose which style you prefer. Bulbapedia also has the advantage of being specific to Red and Blue, whereas StrategyWiki includes Yellow, which may be slightly more confusing.
 * This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and additionally provides in-depth explanations of Gen 1 mechanics and glitches, and viability rankings for each Pokemon. It also has labeled maps for every area, which is excellent for keeping track of items and trainers.
 * [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 1 mechanics, as well as every other generation. Of particular interest for this set are the [Gen 1 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-i-catch-rate) and the [Gen 1 Safari Zone Calculator](https://www.dragonflycave.com/mechanics/gen-i-safari-zone).
-* [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) has created a customizable interactive map that you can use to track found items and battled trainers. Unfortunately, free users can only track up to 100 map items. Still, even to free users it may be useful in combination with my checklist linked above.
+* [NostaMap](https://nostamap.io/map/pokemon-red-blue-gb) has a fantastic interactive map that shows all trainers, items, and even achievements! What's more, it even has native RetroAchievements integration, allowing you to instantly sync achievements you already have (although it doesn't work for anything else like items and trainers).
+* [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) is an alternative option to NostaMap, although free users are limited to only checking off 100 entries.
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -2262,3 +2263,8 @@ Once you have your frozen Pokemon, you'll have to find a wild Fire-type Pokemon.
 * Thanks to Bulbapedia, StrategyWiki, Smogon, zerokid, and Fabio Attard for their excellent resources. I have used images from Bulbapedia and StrategyWiki in several achievements, as well as portions of Fabio Attard's checklist and Smogon's hidden items photos for the relevant achievements.
 * Thanks to the many RetroAchievements commenters who have shared tips and strategies in the comments. I've tried to cite users as appropriate, but with such a popular game it's inevitable that I've missed some.
 
+This guide was written with the assistance of the [Achievement Block Generator](https://raguides-template-generator.vercel.app/), created by Wes Copeland.
+
+No generative AI was used in the creation of this guide.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
