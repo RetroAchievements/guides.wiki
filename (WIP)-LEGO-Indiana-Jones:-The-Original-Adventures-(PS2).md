@@ -55,3 +55,23 @@ Complete the mission: "Well of Souls"(No Red Extras Allowed)
 Exclamation Ark [5]
 Complete the mission: "Pursuing the Ark"(No Red Extras Allowed)
 ```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309971.png">
+
+```
+Juice Reward [5]
+Complete the mission: "Opening the Ark"(No Red Extras Allowed)
+```
+[**Temple of Doom**]
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309972.png">
+
+```
+Parasite [5]
+Complete the mission: "Shanghai Showdown"(No Red Extras Allowed)
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309973.png">
+
+```
+Don't Tell [5]
+Complete the mission: "Pankot Secrets"(No Red Extras Allowed)
+```
