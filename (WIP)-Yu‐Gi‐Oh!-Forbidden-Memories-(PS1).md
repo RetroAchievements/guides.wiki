@@ -1,4 +1,18 @@
 ![Yu-Gi-Oh! Forbidden Memories](https://assets.altarofgaming.com/wp-content/uploads/2022/05/yu-gi-oh-forbidden-memories-game-cover-altar-of-gaming-1024x576.jpg)
-![PS1 Banner](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6tpPljN3kdh43lF44s28T7KCWON5RePEDw&s)
-
 <img align="center" width="1024" height="300" alt="PS1 Banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6tpPljN3kdh43lF44s28T7KCWON5RePEDw&s">
+
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Set Difficulty|9/10|
+|Approximate time to master|50-infinity hours(Farming for cards takes time)|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|8|
+|Does difficulty affect achievements?|No|
+|Hardest achievement of the set|Every Duel|
+
+# 2) Introduction
+
+# 3) Story Related
+
