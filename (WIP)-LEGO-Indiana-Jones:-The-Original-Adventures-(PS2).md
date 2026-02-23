@@ -75,3 +75,15 @@ Complete the mission: "Shanghai Showdown"(No Red Extras Allowed)
 Don't Tell [5]
 Complete the mission: "Pankot Secrets"(No Red Extras Allowed)
 ```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309974.png">
+
+```
+Kali Uchis' Temple [5]
+Complete the mission: "The Temple of Kali"(No Red Extras Allowed)
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309975.png">
+
+```
+Django [5]
+Complete the mission: "Free the Slaves"(No Red Extras Allowed)
+```
