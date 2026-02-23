@@ -63,7 +63,7 @@ You won’t have much choice but to fight some specific battles if you want to m
 2. Go north past the first orange elevator you’ll see into a room with another thin walkway and a soldier guarding a red button
 3. Solve the little bridge puzzle and go into a similar room as #2
 4. After releasing the giant Gnosis, you will enter a large room with two AGWSes. This will be the first mech…
-5. And this is the second. You can actually run around like an idiot around this one and it will never be alerted
+5. And this is the second. You can actually run around like an idiot in front of this one and it will never be alerted
 
 The first mech is what caused me a lot of problems because you need to rush up to it at a specific angle to make contact with its bent leg literally a hair's breath away from causing an alert. After getting off the elevator, you want to be just slightly to the right. For the final area, when you see a guard in a blue coat and red beret very late into the dungeon, stick close to him and walk from behind to see if he’s doing one of two animations. If he’s looking back and forth, stay close to the wall on his left and walk past him while he’s looking to his right. If he turns around, quickly walk back to the starting point and try following him again. He looks left first, then right. You want to slip by him to his left. Stay in the upper portion of that particular hangar and take the upper right stairs, and you should be okay from there.
 
