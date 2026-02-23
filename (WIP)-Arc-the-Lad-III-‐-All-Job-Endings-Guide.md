@@ -381,7 +381,7 @@ This job is simple, just win the two battles and the job is a success.
 
 No failure achievement since the ending is about the same with a small variance of Alba gloating if you fail.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/666386.png>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/666386.png">
 
 ```
 Alec the Commander [5]
@@ -392,7 +392,7 @@ This one can be a bit tricky since there are two major things to get right.  Fir
 
 If all is done right, you'll arrive to each location finding that the hunters had no issue with the monsters.  But you won't get off that easy, the intel was no good and once the newbie hunters leave the Desert some powerful monsters will arrive for you to clean up.  Defeat them and the job is completed.
 
-<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/666387.png">
 
 ```
 A Bratty Meeting [5]
