@@ -14,7 +14,7 @@ Not much else for me to say, so here you go.
 
 # CHECKLIST
 
-Right off the bat, the Sunlit Path has three missable enemies, being Earthbound Spirit, Earthen Figure, and Earth Lizard.
+Right off the bat, the Sunlit Path has some missable enemies and chests.
 
 1. Sunlit Path – double jump across two large rocks in the river to access two chests – Nectar x2 _(missable)_
 2. Sunlit Path – same as #1 – Heal Berry x3 _(missable)_
