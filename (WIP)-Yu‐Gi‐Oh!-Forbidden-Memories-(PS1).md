@@ -24,4 +24,18 @@ A Practice Duel [1]
 Defeat Teana at the Duel Ground.
 Teana is your first opponent and is easy to beat.
 ```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/91077.png">
+
+```
+Jurassic Showdown [3]
+Defeat Rex Raptor in the first preliminary match of the tournament.
+Rex Raptor is your first opponent in the Tournament.
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/91078.png">
+
+```
+An Army of Insects [3]
+Defeat Weevil Underwood in the second preliminary match of the tournament.
+Weevil Underwood is your second opponent in the Tournament.
+```
 
