@@ -8,11 +8,20 @@
 |Set Difficulty|9/10|
 |Approximate time to master|50-infinity hours(Farming for cards takes time)|
 |Minimum numbers of playthroughs needed|1|
-|Number of missable achievements|8|
+|Number of missable achievements|10|
 |Does difficulty affect achievements?|No|
 |Hardest achievement of the set|Every Duel|
 
 # 2) Introduction
 
 # 3) Story Related
+Instead of listening to Simon Muran choose to **run away** then go to the **Dueling Grounds**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/90975.png">
+
+```
+A Practice Duel [1]
+Defeat Teana at the Duel Ground.
+Teana is your first opponent and is easy to beat.
+```
 
