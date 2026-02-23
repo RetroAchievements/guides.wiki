@@ -380,3 +380,23 @@ Complete Job 59 - Monster Extermination at Tolarka.
 This job is simple, just win the two battles and the job is a success.
 
 No failure achievement since the ending is about the same with a small variance of Alba gloating if you fail.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/666386.png>
+
+```
+Alec the Commander [5]
+Complete Job 60 - Command a Monster Hunter Team!
+```
+
+This one can be a bit tricky since there are two major things to get right.  First you have to assign the correct hunters to the correct areas.  The easiest is Parute Desert, then Tolarka Ruins and then Dartanelle Beach.  Take each hunter at face value in how they describe their skills.  What can sound like boasting is going to be actual skill and you want those people at the beach.  There are six hunters to assign, two to each area.  Going from left to right you want to assign the hunters to the following locations: Beach, Desert, Ruins, Desert, Beach, Ruins.
+
+If all is done right, you'll arrive to each location finding that the hunters had no issue with the monsters.  But you won't get off that easy, the intel was no good and once the newbie hunters leave the Desert some powerful monsters will arrive for you to clean up.  Defeat them and the job is completed.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+A Bratty Meeting [5]
+Complete Job 61 - Help with the Tournament Prep!
+```
+
+Very easy progression job.  Gruga's home is in the SW corner of Paltos, go there and watch some scenes.  A battle will happen, win and you're done.
