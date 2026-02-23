@@ -51,7 +51,9 @@ This will occur on Fifth Jerusalem at the beginning of Chapter 2. You need to fi
 
 **Rescue KOS-MOS without alerting a guard or using a trap with less than 7 battles**
 
-If you’re familiar with **Under Cover of Night** from _Episode I_, then here we go again. Yet another stealth section shoehorned into a JRPG not designed for stealth mechanics, and at nearly the beginning of the game too. It was so bad for me that it took me much longer to master the set than I would've liked due to this achievement. I could go on all day about the problems with this challenge, but I’ll spare you my whining. If you’re interested in giving this a go, then read further.
+Make sure you read the wording for this description correctly. It says, "in LESS THAN 7 battles," so you actually only have SIX battles to work with. This is one more from the five mandatory fights to allow for at least one additional guard to be killed if they're causing trouble for you.
+
+Anyway, if you’re familiar with **Under Cover of Night** from _Episode I_, then here we go again. Yet another stealth section shoehorned into a JRPG not designed for stealth mechanics, and at nearly the beginning of the game too. It was so bad for me that it took me much longer to master the set than I would've liked due to this achievement. I could go on all day about the problems with this challenge, but I’ll spare you my whining. If you’re interested in giving this a go, then read further.
 
 After Shion meets with the party in the Durandal and prepares to go back to her hotel room, Allen will stop her and explain how to unlock Skills for this game. Speak to him again and answer with “Yes” to initiate the mission. There’s a save point at the entrance to the mission, so you’re able to retry this easily. I strongly suggest you go into softcore mode and practice this with savestates until you get comfortable with the guards’ line of sight and their movement patterns. An important thing to note is that you can make your character walk by holding down the L2 button.
 
