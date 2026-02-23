@@ -39,3 +39,12 @@ Defeat Weevil Underwood in the second preliminary match of the tournament.
 Weevil Underwood is your second opponent in the Tournament.
 ```
 
+# 4) Card Fusion
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/90018.png">
+
+```
+Tree Spirit [2]
+Fuse two or more cards with the result being 'Wood Remains'.
+1) any **Plant** + 2) any **Zombie**
+```
