@@ -7,9 +7,9 @@
 ## 📜Set Information
 
 ```
-🏆 Achievement Count: 74
+🏆 Achievement Count: 73
 🔢 Points: 561
-📅 Set Release Date: TBD
+📅 Set Release Date: February 21, 2026
 🎮 Game Release Date: November 11, 2002
 ```
 
@@ -64,7 +64,7 @@ _Collect 1000 isotopes_
 
 <big><pre>
 [An Ocean Full of Isotopes (10)](https://retroachievements.org/achievement/568100)
-_Collect 2184 isotopes_
+_Collect 2182 isotopes_
 </pre></big>
 </div>
 
@@ -73,7 +73,7 @@ _Collect 2184 isotopes_
 
 <big><pre>
 [An Atmosphere Full of Isotopes (10)](https://retroachievements.org/achievement/568101)
-_Collect 3784 isotopes_
+_Collect 3782 isotopes_
 </pre></big>
 </div>
 
@@ -82,7 +82,7 @@ _Collect 3784 isotopes_
 
 <big><pre>
 ![Static Badge](https://img.shields.io/badge/Missable-red) [A Solar System Full of Isotopes (25)](https://retroachievements.org/achievement/568102)
-_Collect all 4234 isotopes_
+_Collect all 4232 isotopes_
 </pre></big>
 </div>
 
@@ -201,7 +201,7 @@ _Capture DNA from all 16 Monkeys_
 
 <big><pre>
 [Swimming with Sharks (10)](https://retroachievements.org/achievement/568138)
-_Capture DNA from all 39 Charks_
+_Capture DNA from all 38 Charks_
 </pre></big>
 </div>
 
@@ -736,7 +736,7 @@ _Complete Cut the Chains without knocking down the steel girders in The Furnaces
 > <i>From the <b>Furnace Interior</b> transloader, in the opposite corner of the room, across the lava, is a doorway. Hop across the islands to reach a platform directly beneath the doorway. There is a Chopper enemy patrolling on the ledge above. Using the ArachniDoc morph, grapple up to the Chopper and collect the terra.</i>
 > </details>
 
-### Easter Eggs, Mistakes, and Secrets <sub><sup>(5 achievements, 3 points)</sup></sub>
+### Easter Eggs, Mistakes, and Secrets <sub><sup>(4 achievements, 3 points)</sup></sub>
 
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645957.png">
@@ -791,15 +791,6 @@ _Find the lost transloader on Flotos_
 > <summary><i>Spoiler | Location of the lost transloader</i></summary>
 > <i>From the <b>Jupiter City Ending</b> transloader, there is a cave just below the nearest conveyor belt. There are two conveyors coming out from this cave, one above and to the right of the other. Land on the platform to the right of the upper conveyor. Stand about halfway between the conveyor and the edge of the platform and walk towards the cave. The rocks framing the cave entrance should be just slightly to your left. Before you reach those rocks, you will see your morph indicator get jammed, and the prompt to activate a transloader will appear.</i>
 > </details>
-
-<div style="background-color: #f0f0f0; padding: 10px;">
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645961.png">
-
-<big><pre>
-[Wrong Emulator (0)](https://retroachievements.org/achievement/568157)
-_Try to enable the RALIBRETRO cheat_
-</pre></big>
-</div>
 
 ## 🥇Leaderboards
 
@@ -870,11 +861,18 @@ By entering passwords into the cheat menu, a variety of different effects can be
 _Set Developer | Badge Designer | RA-Guide Author_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/Excessiveiser.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/UsedForks.png">
 
 <big><pre>
-[Excessiveiser](https://retroachievements.org/user/Excessiveiser)
+[UsedForks](https://retroachievements.org/user/UsedForks)
 _Game Page Artwork_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/Souzooka.png">
+
+<big><pre>
+[Souzooka](https://retroachievements.org/user/Souzooka)
+_Code Reviewer_
 </pre></big>
 
 ### Special Thanks
