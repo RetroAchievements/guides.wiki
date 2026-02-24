@@ -1426,7 +1426,7 @@ In the room with the holes:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204947.png"> | My Home! | Return the Hermit Crab Shell to the Hermit Crab. | 3 | Misssable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204947.png"> | My Home! | Return the Hermit Crab Shell to the Hermit Crab. | 3 | Missable
 
 The first hole you see has the Hermit Crab Shell, backtrack to the junction while staying left and you'll find it.
 
