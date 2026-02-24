@@ -1380,7 +1380,7 @@ A Pigmask will blow up the way out of Saturn Valley. Interact with the rubble th
 
 Catch a β⟟ꭱɗ⟟⋲ and fly back to Tazmily Village.
 
-### 7.4 - Thank the H2O machines!
+### 7.4 - Thank the O2 Machines!
 
 The Sea Floor Dungeon has a lot of goodies.
 
