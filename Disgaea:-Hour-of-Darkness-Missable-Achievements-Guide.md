@@ -36,11 +36,11 @@ Some humanoid classes can only be unlocked after meeting certain thresholds with
 * Rogue: a Brawler and a Warrior (gender doesn’t matter) at level 5 or higher each
 * Scout: same as Rogue, meaning you’ll get two classes for the price of one
 * Archer: level 3 Bow mastery on anyone
-* Knight: Female Warrior and Female Mage at level 10 or higher each
+* Rune Knight: Female Warrior and Female Mage at level 10 or higher each
 * Ronin: Female Brawler and Female Warrior with levels adding up to 20 
 * Ninja: Male Brawler and Male Warrior with levels adding up to 20
 * EDF Soldier: level 30 Gun mastery on anyone
-* Celestial Host: have a level 100 Cleric (Female Healer), Female Warrior, and Archer simultaneously
+* Celestial Host: have a level 100 Cleric (Female Healer), Rune Knight, and Archer simultaneously
 * Majin: have a level 200 Male Warrior, Male Brawler, Ninja, Scout, and Rogue simultaneously
 
 There are a couple of humanoid units you can thus avoid making for mastering the set. You don’t need a Skull (Male Mage) or Priest (Male Healer) for any reason, but you do want Female Mage and Cleric for unlocking classes, as well as getting their tier 6 variants unlocked for those achievements. While you’ll only get one tier 6 achievement per Brawler and Warrior, both genders do need to be created for unlocking classes. All other humanoid classes need to be made at some point to be able to create their tier 6 versions. Monster classes also need to be made for their tier 6 variants, but those can be found just by defeating them at least once. Diving deep into strong items in the Item World will take care of this.
