@@ -28,7 +28,7 @@ There are four sections in this guide
     * [Chapter VI] Deadly Dark Dhoulmagus Dialogue
     * [Chapter VII] Jessica Left Us on Read...
     * [Chapter VIII] Carrie and Cash's Casino Chat
-    * [Chapter IX] Tired of Talking, Let's Text
+    * [Chapter IX] Ghosted by Red
     * [Chapter X] Muting Marcello
     * [Chapter XI] Rhapthorne's Raging Rant
     * [Chapter XII] Dragontalk
@@ -228,7 +228,7 @@ The Casino Quest! With this upcoming sequence, you will have the option of choos
 | [![Angelo](https://media.retroachievements.org/Badge/542407.png "There's No Poker Here!?")](https://retroachievements.org/achievement/462205) | <p align="center">[There's No Poker Here!?](https://retroachievements.org/achievement/462205)</p> <p align="center">_[Angelo] Viewed a party chat where Angelo laments the lack of poker._</p> | After finishing the event in the Dragon Graveyard and once you are back in Baccarat, the twins will give you a measly 600 casino tokens for all your troubles of helping them. Leave the mansion and immediately head towards the newly opened casino. Once inside, check the party chat for a message from Angelo. I agree – where is the poker at? This is a casino afterall! **Note – This achievement can be gotten after you help Carrie as well, but I figured I’d save it here just to finish up this section of the achievement guide.** |
 | | | <p align="center">**The Casino Quest is now complete and you can reload another save file or just keep playing.**</p> <p align="center">Feel free to take a break and play some roulette and try getting the Gringham Whip or the Liquid Metal Armor for your group. You will eventually need these for obtaining all items achievements.</p> <p align="center">**After you've spent some time gambling away, let’s continue!**</p> |
 
-* ## <u>[Chapter IX] Tired of Talking, Let's Text</u>
+* ## <u>[Chapter IX] Ghosted by Red</u>
 
 With the Casino Quest completed, we can now head back to Orkuskt to finish up the events there. If you made a fortune from gambling then you should have some of the best weapons and armor available at this point. Let's finally head to the Herb Grotto to rescue Marek - it's not like he's been sitting there freezing to death waiting for us anyways - whoops! We got a little side-tracked buddy! **There are a total of 10 Achievements in the nineth Chapter.**
 
