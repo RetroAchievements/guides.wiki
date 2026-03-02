@@ -1574,8 +1574,6 @@ Grind for it here:
 
 1 present in the corner.
 
-By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting the boss won't let you go back.
-
 - Battle Memory: ![](https://cdn.wikibound.info/3/34/PigmaskColonel.png) Pigmask Colonel (forced) (front)
 
 | Badge                               | Title | Description | Points | Type      |
@@ -1586,7 +1584,7 @@ By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting t
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205005.png"> | The Seven Needles | Complete Chapter 7 | 1 | Progression
 
-You should have 150/170 enemy sprites and 125/144 alt sprites.
+You should have 150/170 enemy sprites and 125/144 alt sprites. Using the Waters of Time won't let you go back.
 
 ## Chapter 8: All Things...
 
