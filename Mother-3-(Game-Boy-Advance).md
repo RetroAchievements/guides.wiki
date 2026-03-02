@@ -1580,11 +1580,11 @@ Grind for it here:
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205004.png"> | Ride the Lightning | Defeat the Masked Man. | 10 | Progression
 
+You should have 150/170 enemy sprites and 125/144 alt sprites. Using the Waters of Time won't let you go back.
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205005.png"> | The Seven Needles | Complete Chapter 7 | 1 | Progression
-
-You should have 150/170 enemy sprites and 125/144 alt sprites. Using the Waters of Time won't let you go back.
 
 ## Chapter 8: All Things...
 
