@@ -1574,13 +1574,15 @@ Grind for it here:
 
 1 present in the corner.
 
+You should have 148/170 enemy sprites and 125/144 alt sprites before fighting the boss.
+
 - Battle Memory: ![](https://cdn.wikibound.info/3/34/PigmaskColonel.png) Pigmask Colonel (forced) (front)
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205004.png"> | Ride the Lightning | Defeat the Masked Man. | 10 | Progression
 
-You should have 150/170 enemy sprites and 125/144 alt sprites. Using the Waters of Time won't let you go back.
+This is your last chance to get things you missed! Using the Waters of Time is a point of no return.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
