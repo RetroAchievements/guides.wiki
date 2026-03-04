@@ -4,14 +4,14 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|:---------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Set Difficulty                         | <details> <summary> 3/10 to beat, 6/10 to master, click for details</summary> The game is a pretty straightforward turn-based RPG, so you shouldn't find it too hard to beat. Mastering the game is mostly just 100% completing the game, which isn't that much more difficult than beating the game (maybe 4-5/10). However, there are two achievements that require difficult execution. The first is [Advanced Aviation](https://retroachievements.org/achievement/430317), which requires you to get a very high score at the Plane Game in the Pianta Parlor. The second is [I Like That Jump!](https://retroachievements.org/achievement/430336), which requires you to get 15 jumps in a single Power Bounce (requiring 5 frame-perfect inputs in a row).  </details> |
-| Approximate time to master             | 40-60 hours (Median time: 51.5 hours)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| Number of missable achievements        | 28                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| Does difficulty affect achievements?   | Not applicable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Hardest achievement of the set         | [I Like That Jump!](https://retroachievements.org/achievement/430336)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+|                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+|:---------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 3/10 to beat, 6/10 to master, click for details</summary> The game is a pretty straightforward turn-based RPG, so you shouldn't find it too hard to beat. Mastering the game is mostly just 100% completing the game, which isn't that much more difficult than beating the game (maybe 4-5/10). However, there are two achievements that require difficult execution. The first is [Advanced Aviation](https://retroachievements.org/achievement/430317), which requires you to get a very high score at the Plane Game in the Pianta Parlor. See the [Pianta Parlor](#pianta-parlor) section for details. The second is [I Like That Jump!](https://retroachievements.org/achievement/430336), which requires you to get 15 jumps in a single Power Bounce (requiring 5 frame-perfect inputs in a row). See the [Battle Achievements](#battle-achievements) section for further details.  </details> |
+| Approximate time to master             | 40-60 hours (Median time: 51.5 hours)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Number of missable achievements        | 28                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Does difficulty affect achievements?   | Not applicable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Hardest achievement of the set         | [I Like That Jump!](https://retroachievements.org/achievement/430336)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 <details>
 <summary>
@@ -26,6 +26,7 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 * [2) Introduction](#2-introduction)
 * [3) General Tips / Strategy](#3-general-tips--strategy)
     * [Useful Resources](#useful-resources)
+    * [Missable Achievement Guide](#missable-achievement-guide)
 * [4) Walkthrough](#4-walkthrough)
   * [Step 1: Story](#step-1-story--total-points-377)
     * [Prologue](#prologue)
@@ -55,9 +56,22 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 [Paper Mario: The Thousand-Year Door](https://retroachievements.org/game/4000) is a classic turn-based RPG developed by Intelligent Systems for the Gamecube featuring simple yet addictive gameplay, charming visuals, and unforgettable characters and setting. The sequel to [Paper Mario](https://retroachievements.org/game/10154) on the Nintendo 64, TTYD polishes and perfects the mechanics introduced in that game, including simple inputs that increase your damage called Action Commands, a highly customizable Badge system that lets you tailor Mario's attacks and bonuses to your liking, and a group of Partners who unlock overworld abilities and powerful battle techniques. The game is on the easy side as RPGs go, but the iconic Badge system leaves plenty of room for experimenting, strategizing, and for players of all skill levels to challenge themselves. Fearing stagnation in the series, following TTYD's release Nintendo decided to take the Paper Mario series in new directions, for [better](https://retroachievements.org/game/187) or [worse](https://retroachievements.org/game/5223). But to those who grew up with the Gamecube, TTYD remains the peak of the series, and probably the Mario RPG series as a whole (and possibly the _Mario_ series as a whole, although that's more debatable). If you have any doubt as to how iconic this game is, [just look at the effect](https://www.youtube.com/watch?v=YvWtTD0gdhY) _the first three seconds of the intro_ have on a whole generation of Nintendo streamers (and it had about the same effect on me).
 
-This set, developed by LogicalFallacy and Pie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for many boss fights in the game that will have players trying out unique playstyles or challenges. There are achievements for obscure interactions that even veteran players may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that isn't too challenging (with perhaps one or two notable exceptions).
+This set, developed by LogicalFallacy and Pie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for many boss fights in the game that will have players trying out unique playstyles or challenges. There are achievements for obscure interactions that even veteran players may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. The set is easily masterable in only one run, as long as you stay on top of missable achievements. Overall, it is a very well-rounded set that isn't too challenging (with perhaps one or two notable exceptions).
 
-I've written this guide to be thorough (maybe a little *too* thorough in some parts) and friendly to new players. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
+## Using The Guide
+
+I've written this guide to be thorough (maybe a little *too* thorough in some parts) and friendly to new players. If you would prefer a spoiler-light experience and just want a heads-up for missable achievements, check out the [Missable Achievement Guide](#missable-achievement-guide) section!
+
+I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The [Story section](#step-1-story--total-points-377) of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. 
+
+The [Pit of 100 Trials section](#step-2-pit-of-100-trials--total-points-125) has tips and strategies for conquering the Pit of 100 Trials. This can be done at any point in the game, but I would recommend saving it for after you complete the main story.
+
+The [100% Completion / Overworld Items](#step-3-100-completion--overworld-items--total-points-277) section contains information on collecting items, badges, Tattles, recipes, and so on. For the achievements for collecting every overworld item in a chapter, links are provided to the Mario Wiki pages for that chapter, which contain a helpful list of all items.
+
+The [Cleanup/Misc](#step-4-cleanupmisc--total-points-221) section contains achievements for Pianta Parlor minigames, battle achievements, and other miscellaneous achievements. These achievements can be done at any time assuming you meet the prerequisites.
+
+
+I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please let me know if you have any suggestions or corrections to make!
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -95,10 +109,163 @@ I've written this guide to be thorough (maybe a little *too* thorough in some pa
 
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?usp=sharing) by Rytsuko is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
+* User Galaxius has created a helpful [video guide](https://www.youtube.com/watch?v=rbzMBtCRLcw) for this set, if you prefer video to text.
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
+
+## Missable Achievement Guide
+
+This section will simply detail the missable achievements in the game, as well as when they become unavailable. Most missable achievements are **story challenges** tied to certain events (like boss fights) that you will naturally come across. They will be missed if you progress past the story event without earning the achievement. 
+
+This section is designed as a relatively spoiler-free experience for those who prefer less guidance and only want a heads-up for missable achievements. Click each section to expand. If you would like more detailed strategies on how to earn these achievements, check out the full guide.
+
+There is one missable achievement that is *very* easy to miss, and warrants special attention:
+
+* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303) 
+  * This achievement requires you to defeat the Chapter 5 Boss with the Hammerman badge equipped. The Hammerman badge is exclusively purchased from Charlieton in Rogueport. The problem is that you will be unable to return to Rogueport after beginning Chapter 5, so **IF YOU HAVEN'T BOUGHT THE HAMMERMAN BADGE BEFORE STARTING CHAPTER 5, YOU WILL BE UNABLE TO EARN THIS ACHIEVEMENT, AND YOUR ONLY RECOURSE IS STARTING THE WHOLE GAME OVER AGAIN!** Judging by the comments, this is the most-missed achievement in the set, so make sure you're prepared. In the full guide, I have gone **COMPLETELY OVERBOARD** in making sure to remind you of this achievement once Chapter 5 comes around. You may think it's excessive, but you'd be surprised.
+
+<details>
+  <summary>
+Prologue
+</summary>
+
+* [He Knows About Timed Hits!](https://retroachievements.org/achievement/446746) - Defeat Crump in only 2 attacks.
+  * This achievement is a story challenge during the first fight of the game against Lord Crump.
+* [Reverse Robbing](https://retroachievements.org/achievement/430330) - Find the Bandit that stole your coins and get them back.
+  * At some point during the story, the Bandit will stop giving you your coins back. I'm not exactly sure when that is, but to be safe it's probably best to do it during the Prologue if you can.
+* [An Early Bird](https://retroachievements.org/achievement/446748t) - Defeat Gus before beating the Blooper.
+  * Gus is the bird-looking guy in East Rogueport who blocks the path. As the description says, this achievement will be missed if you defeat Blooper before defeating Gus.
+* [Two for One Sushi Special](https://retroachievements.org/achievement/446747) - Defeat the Blooper in Rogueport Sewers while defeating his tentacles at the same time every time. 
+  * This achievement is a story challenge during the fight against Blooper at the end of the Prologue.
+
+</details>
+
+<details>
+  <summary>
+Chapter 1
+</summary>
+
+* [Brawns over Brain](https://retroachievements.org/achievement/430290) - Fail the 65th Super Fun Quirk Quiz and win the fight afterwards. 
+  * This achievement is a story challenge you will encounter traversing Shhwonk Fortress. Note: you must **fail** the quiz.
+* [Guarding for Gold](https://retroachievements.org/achievement/430285) - Defeat the Gold Fuzzy in the Petalburg Sewers without sustaining 3 or more HP worth of damage.
+  * This achievement is a story challenge during the Gold Fuzzy battle in Shhwonk Fortress.
+* [Muted Massacre](https://retroachievements.org/achievement/430282) - Defeat Hooktail without utilizing the sound of a cricket. 
+  * This achievement is a story challenge during the Hooktail fight at the end of Chapter 1.
+
+</details>
+
+
+
+<details>
+  <summary>
+Chapter 2
+</summary>
+
+* [What's the Rabble, Jabble?](https://retroachievements.org/achievement/446752) - Recruit Jabble into your ranks.
+  * Inside the Great Tree, you will be running around with a large group of Punies. You will have to find and recruit Jabble before you encounter the Crystal Star in this chapter.
+* [In Numbers, We Are Strong](https://retroachievements.org/achievement/446756) - Reach Magnus von Grapple in The Great Tree with all your punies by your side. 
+  * After you encounter the Crystal Star, Crump will start a countdown and you'll have to return to the entrance of the tree. If you don't bring all 101 Punies with you, you will miss this achievement.
+* [Magnus von Grapple's Got Hands](https://retroachievements.org/achievement/446755) - Defeat Magnus von Grapple without destroying his hands while they're on the field. 
+  * This achievement is a story challenge tied to the Magnus von Grapple fight at the end of Chapter 2.
+* [I Guess He's Part Dragon?](https://retroachievements.org/achievement/446757) - Collect all 12 coins in World 1-1. 
+  * This achievement is a story challenge during the Bowser interlude between chapters 2 and 3.
+
+</details>
+
+<details>
+  <summary>
+Chapter 3
+</summary>
+
+* [The Spoils of Champions (5)](https://retroachievements.org/achievement/430292) - Collect all items in Chapter 3 areas.
+  * This achievement isn't technically missable, but you can save yourself a lot of effort by collecting one item in the Major League locker room and two items in Grubba's office during the course of the chapter.
+* [Suck Around and Find Out](https://retroachievements.org/achievement/430299) - Win a match against the Wings of Night team in the Glitz Pit. 
+  * This achievement is missable if you don't do it before finishing Chapter 3, as the Wings of Night do not appear in the Glitz Pit rematches.
+* [Surprise Showdown](https://retroachievements.org/achievement/430293) - Defeat Bowser in the Glitz Pit.
+  * Bowser will appear in a surprise ambush after a Glitz Pit fight. If you lose to him, this achievement will be missed.
+* [Scuffling Solo](https://retroachievements.org/achievement/430294) - Win a fight in the Glitz Pit after eating the Poisoned Cake.
+  * If you don't eat the Poisoned Cake when it is first available, this achievement will be missed.
+* [Winners Don't Use Drugs](https://retroachievements.org/achievement/430298) - Defeat Macho Grubba without having him buff his Fast Status more than once.
+  * This achievement is a story challenge during the Macho Grubba fight at the end of Chapter 3. Note that after investigating the noise in the Champion's Room, you won't be able to leave the Glitz Pit hallway, so make any preparations you need to before then.
+
+</details>
+
+
+<details>
+  <summary>
+Chapter 4
+</summary>
+
+* [Raising the Stakes](https://retroachievements.org/achievement/430308) - Receive the maximum amount of coins from investing in Lumpy. 
+  * You must fully invest with Lumpy before traveling to Twilight Town in the beginning of Chapter 4.
+* [Let's Eat, Grandma](https://retroachievements.org/achievement/446759) - Recieve a Shooting Star as a reward for helping a single mother feed her kids. 
+  * This achievement must be completed before the midpoint of Chapter 4 when the curse is lifted.
+* [Ouch, I Got a Boo-Boo](https://retroachievements.org/achievement/446760) - Defeat the Atomic Boo with only Mario in your party. 
+  * This achievement must be earned after the initial fight with ???, but before you recruit your next partner in Twilight Town.
+* [I Fight My Friends](https://retroachievements.org/achievement/446758) - Defeat Doopliss in Chapter 4 after defeating all your partners. 
+  * This achievement is a story challenge during the Doopliss fight at the end of Chapter 4.
+
+</details>
+
+<details>
+  <summary>
+Chapter 5
+</summary>
+
+* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303) - Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight. 
+  * Again, this achievement requires you to buy the Hammerman badge **before you begin Chapter 5.** Otherwise, it is a story challenge during the fight against Cortez at the end of Chapter 5.
+
+</details>
+
+<details>
+  <summary>
+Chapter 6
+</summary>
+
+* [Deadly Diary](https://retroachievements.org/achievement/446763) - Didn't anyone ever tell you not to read through other people's things? 
+  * This achievement must be earned before returning the ghost's diary on the Excess Express.
+* [It's Just Like a Real RPG](https://retroachievements.org/achievement/446762) - Defeat Smorg without landing any successful Action Commands. 
+  * This achievement is a story challenge during the Smorg fight aboard the Excess Express near the end of Chapter 6.
+
+</details>
+
+<details>
+  <summary>
+Chapter 7
+</summary>
+
+* [Dunce Destroyer](https://retroachievements.org/achievement/430313) - Fail the 66th Annual Quirk Quiz and win the fight afterwards. 
+  * This achievement is a story challenge you will encounter traversing the X-Naut base. Note: you must **fail** the quiz.
+
+</details>
+
+<details>
+  <summary>
+Chapter 8
+</summary>
+
+* [Thousand Year Old Treasures](https://retroachievements.org/achievement/446765) - Collect all items in Chapter 8 areas.
+  * After the Gloomtail fight in Chapter 8, you must use Bobbery to blow up the rightmost wall. Inside, there will be a chamber with several items. These items are missable, as after you activate the tower in the Palace of Shadow, Gloomtail's lair will become inaccessible. Make sure they actually enter your inventory - toss something else out if you need to!
+* [Non-Contractual Boss Immunity](https://retroachievements.org/achievement/446767) - Defeat Bowser or Kammy with the Showstopper special move. 
+  * This achievement is a story challenge during the Bowser fight near the end of Chapter 8.
+* [And Make it Double](https://retroachievements.org/achievement/446768) - Defeat the Shadow Queen with the Double Pain badge equipped. 
+  * This achievement is a story challenge in the final battle against the Shadow Queen.
+
+</details>
+
+
+<details>
+  <summary>
+Pit of 100 Trials
+</summary>
+
+* [Trials and Tribulations](https://retroachievements.org/achievement/430320) - Defeat the terror at the bottom of the Pit of 100 Trials without using Special Moves or equipping any Danger-related badges during the entire pit. 
+  * This achievement is a challenge during the entire run of the Pit of 100 Trials. The final boss of the Pit will not respawn, so you will miss this achievement if you don't do it on your first run!
+
+</details>
+
 
 # 4) Walkthrough
 
@@ -143,11 +310,11 @@ You can complete the Pit of 100 Trials at any point during or after the story (e
 
 Some tips about the Pit:
 
+* There are two troubles involving the Pit: one to get to level 20 after Chapter 2, and one to get to Level 50 after beating the game. For that reason alone, it's probably worth saving your full run until after the game so that you don't have to go through half of it again.
 * You can challenge the Pit as many times as you like, but you can only beat the final boss **ONCE.** This is why the [Trials and Tribulations](https://retroachievements.org/achievement/430320) achievement is missable.
 * Each 10 levels you go in the Pit, you get a reward chest. Several of these rewards are exclusive badges, and the level 50 reward is a key item doubling the size of your inventory. Very useful! Every reward room has a pipe to the entrance to bail out - the only other way to exit is death or victory.
 * Dying in the Pit is a full Game Over. You go back to your last save, with all your progress wasted.
 * It may be worth doing more than one partial run of the pit (in fact, it's required for 100% completion), as the rewards can be very useful outside of it. The Strange Sack on Level 50 is particularly useful, and Fire Drive (Level 20) and Zap Tap (Level 30) are decently useful as well.
-* There are two troubles involving the Pit: one to get to level 20 after Chapter 2, and one to get to Level 50 after beating the game. For that reason alone, it's probably worth saving your full run until after the game so that you don't have to go through half of it again.
 * There are many enemies that only appear in the Pit that are required for the Tattle Log. For the love of God, **MAKE SURE** that when fighting the Dark Lakitu from floors 61-69 that you tattle him **AND** the blue spiny that he throws. That one's very easy to miss.
 * The enemies on the later floors (~80-99) can be very nasty. You may not want to spend a turn Tattling them, so what you can do is just Tattle with Goombella and run away with Mario. Depending on your confidence, it might also be worth running away if you don't get a First Strike - every bit helps!
 * Every so often you may find a small guy called the Mover who will move you down 2 floors for 10 coins or 5 floors for 30. This is almost always worth it, especially on the later floors. Just make sure you don't skip past a reward you haven't obtained, or the target of a trouble (floors 18 and 50).
@@ -163,7 +330,7 @@ This section will focus on collection achievements, such as collecting all the T
 
 Notes:
 * Tattles are thankfully not missable. Any Tattles of one-time enemies that you miss will be found in Professor Frankly's garbage can.
-* Generally try to get as many items as you can on your first run through, but don't sweat it if you miss some. All necessary areas can be revisited after the game if you need to (with one exception in Chapter 8). What's more, some items can't be collected without certain partners or abilities, so you can't finish some chapters' achievements on your first run anyways.
+* Generally try to get as many items as you can on your first run through, but don't sweat it if you miss some. All necessary areas can be revisited after the game if you need to (with one exception in Chapter 8). What's more, some items can't be collected without certain partners or abilities, so you can't finish some chapters' achievements on your first run anyways. You will also have to backtrack quite a bit for Troubles and story events, so there's plenty of opportunities to find what you missed.
 * Some items can be found by hitting trees with your hammer or searching bushes. Others can be found by hitting blocks (red blocks are Badges) or hidden blocks. I would try to search every tree and bush on your first pass through to try not to miss anything.
 * There are some Hidden Blocks placed in pretty obtuse locations. BlessedGamer7 shared [this video](https://www.youtube.com/watch?v=l0aLr9MunOM) showing all of their locations. I'll also post some images under the relevant achievements, courtesy of the Mario Wiki.
 * Star Pieces count as items, as do badges and Shine Sprites. Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
@@ -204,7 +371,7 @@ _Defeat Crump in only 2 attacks._
 
 **MISSABLE**
 
-*This achievement is missable if you attack more than twice*
+*This achievement is missable if you attack more than twice.*
 
 To defeat him in only 2 attacks, you will need to successfully hit both of the Action Commands. For new players, the Hammer is probably easier - hold the stick left until the big circle lights up. That will get you to 4 out of 5 damage. The last point of damage comes from a Superguard. To execute the Superguard, press B just as Crump hits you - the timing is pretty tight. If you miss it and you've already done 2 attacks, you can choose Defend under the Tactics menu to try again (the achievement is 2 attacks, not 2 turns). Crump won't be able to hurt you if you're defending, so you can try as many times as you'd like.
 
@@ -248,7 +415,7 @@ _Defeat Gus before beating the Blooper._
 
 *This achievement is missable if you defeat the Blooper before defeating Gus.*
 
-Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. Before fighting him, stop by the Rogueport store and buy a Mushroom and a Honey Syrup. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat and items to replenish HP and FP as needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
+Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. Before fighting him, stop by the Rogueport store and buy a Mushroom and a Honey Syrup. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat and items to replenish HP and FP as needed. If you're really having trouble, you can use some Fire Flowers with Goombella for extra damage (just save some for Blooper).
 
 You can also Tattle with Goombella if you would like, but it's OK if you don't. If you miss a Tattle on a one-time enemy, their Tattle Log entry will be in Professor Frankly's trash can.
 
@@ -593,7 +760,9 @@ _Defeat Macho Grubba without having him buff his Fast Status more than once._
 
 Grubba will use his Fast buff on the first turn and then buff himself and attack for three more turns, before using the fast buff again on the fifth turn. Essentially, then, what we have to do is defeat him within the first five turns. The easiest and most consistent way to do this is to use the Peril Strat (see General Tips / Strategy section). I would recommend Yoshi - even without any upgrades or additional badges, he will do 6-5-4-3 (18) damage to Grubba. With that kind of damage, Mario can pretty much do whatever he wants, but it might be a good idea to try Soft Stomp. Soft won't lower defense past 0, but it will proactively cancel out Grubba's defense buff it he decides to use it (and if he does, it will crater Yoshi's damage). Luckily, Grubba has a 90% chance of being affected by Soft, so it shouldn't take too many tries to affect him.
 
-If you can't or don't want to do the Peril Strat, the achievement comments have several alternative strategies you can try. I myself used JaxonH99's proposed strategy of stacking several Charges and Charge Ps and unleashing a massive Power Bounce and Multibonk, which was admittedly incredibly satisfying. It might be difficult to pull off if you don't have the Power Bounce timing down, but the Simplifier available in the Rogueport Badge shop can help with that. And trust me, if you want to master this set, you will need to become _very_ familiar with the Power Bounce timing.
+Grubba is also decently susceptible to Sleep and Stop (50% and 40% chance, respectively). In his video, [Galaxius outlines another strategy](https://youtu.be/rbzMBtCRLcw?t=782), using either a Stopwatch or Clock Out to Stop Grubba, allowing you to easily get damage in. This is a great alternative if you don't want to go through the trouble of getting Yoshi down to 1 HP. Also, Clock Out is a great option if you're stuck unprepared in the Glitz Pit hallway, as you are guaranteed to have access to it. If you hit Clock Out twice during the fight (a 16% chance), it should give you more than enough time to take Grubba down, regardless of your badge setup.
+
+If you can't or don't want to do either of those strategies, the achievement comments have several alternatives you can try. I myself used JaxonH99's proposed strategy of stacking several Charges and Charge Ps and unleashing a massive Power Bounce and Multibonk, which was admittedly incredibly satisfying. It might be difficult to pull off if you don't have the Power Bounce timing down, but the Simplifier available in the Rogueport Badge shop can help with that. And trust me, if you want to master this set, you will need to become _very_ familiar with the Power Bounce timing.
 
 
 Whatever you choose, please note that once you confront Grubba in his office, **you're not able to leave the Glitz Pit hallway.** Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
@@ -613,11 +782,11 @@ _Receive the maximum amount of coins from investing in Lumpy._
 
 **MISSABLE**
 
-*This achievement is missable if you don't invest 300 coins with Lumpy before the midpoint of Chapter 4.*
+*This achievement is missable if you don't invest 300 coins with Lumpy before the beginning of Chapter 4.*
 
 Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Ranking back up through the Glitz Pit again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
 
-Lumpy will leave after Chapter 4 ends, but you'll be unable to return to Rogueport halfway through the chapter, so it's probably best to pay him the coins before you leave for Twilight Town.
+Lumpy will leave after Chapter 4 begins, so pay him the coins before you leave for Twilight Town.
 
 When he comes back after Chapter 6, he will completely fill your wallet with 999 coins, and this achievement will pop. Any excess coins you may have already had will be wasted, so make sure to spend as much as you can before talking to him.
 
@@ -667,6 +836,8 @@ Anyways, after Macho Grubba, this boss doesn't put up too much of a fight. He ha
 
 If you want to try something different, the boss is 50% susceptible to Freeze and 60% susceptible to Stop, so you could try the Ice Smash Hammer move (conveniently found in Creepy Steeple) or the Clock Out special move. If he's affected by either of those, you'll be able to whale on him with no resistance. Not that he was putting up much resistance to begin with.
 
+---
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505853.png">
@@ -686,7 +857,7 @@ _Defeat the Atomic Boo with only Mario in your party._
 
 **MISSABLE**
 
-*This achievement is missable if you don't defeat the Atomic Boo before recruiting your next partner, which will happen shortly.*
+*This achievement is missable if you don't defeat the Atomic Boo before recruiting your next partner, which will happen upon returning to Twilight Town.*
 
 Immediately after waking up from your fight with ???, you should save and heal. You won't need to go far to challenge the Atomic Boo, and if you want to get the Ouch, I Got a Boo-Boo achievement, you'll have to do it now while you have no partners. To fight the Atomic Boo, return to the main hall of Creepy Steeple, where Boos will start floating around you. Eventually the Boos will start to latch on to Mario, at which point you should use the Super Hammer's spin move to knock them off. If too many of them latch on, they will toss you outside the building, but you can just re-enter and try again. After a few Hammer spins, the Boos will come together into the Atomic Boo, and the fight will begin.
 
@@ -747,7 +918,7 @@ When you return to Rogueport, **make sure** that you have the Hammerman badge fr
 _Complete the anonymous trouble for a special reward..._
 </pre></big>
 
-After Chapter 4, you can complete the "Elusive badge!" Trouble from the Trouble Center in order to unlock Ms. Mowz. This Trouble requires you to go all the way back to Hooktail's lair, and use Flurrie to uncover a hidden chest in the middle of the room. If you really wanted, you could combine this with the trip back for the Up Arrow available after Chapter 5, but Ms. Mowz' ability is so useful for the "collect all items' achievements, that I would recommend getting her as soon as you can. Besides, you'll need to make a trip back for the "Try to find me!" Trouble anyways. Unfortunately, you can't do that trouble while doing the Ms. Mowz one, as you can only have one Trouble active at a time, and the badge for Ms. Mowz is not spawned unless the Trouble is active.
+After Chapter 4, you can complete the "Elusive badge!" Trouble from the Trouble Center in order to unlock Ms. Mowz. This Trouble requires you to go all the way back to Hooktail's lair, and use Flurrie to uncover a hidden chest in the middle of the room. If you really wanted, you could combine this with the trip back for the Up Arrow available after Chapter 5, but Ms. Mowz' ability is so useful for the "collect all items' achievements, that I would recommend getting her as soon as you can. Besides, you'll need to make yet another trip back for the "Try to find me!" Trouble anyways. Unfortunately, you can't do that trouble while doing the Ms. Mowz one, as you can only have one Trouble active at a time, and the badge for Ms. Mowz is not spawned unless the Trouble is active.
 
 Ms. Mowz is not exceptional in combat, although her ability to pierce defense can come in handy sometimes. Her overworld ability is absolutely invaluable for this run, though, as stated above. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down on a different floor. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by. Finally, if there are any items (coins, hearts, flowers) from an enemy battle, Mowz will count that as an item, so either collect them or wait for them to despawn.
 
@@ -895,7 +1066,7 @@ _Didn't anyone ever tell you not to read through other people's things?_
 
 **MISSABLE**
 
-*This achievement is missable if you return the ghost's diary.
+*This achievement is missable if you return the ghost's diary.*
 
 After retrieving the ghost's diary from the baggage car, you can read it by going to your key items in your inventory. Note that this will instantly give you a Game Over, so save before you do. If you give the diary back to the ghost without reading it, you will miss this achievement.
 
@@ -1030,7 +1201,7 @@ Once Magnus gets to low health, he will unleash the most ludicrous attack in the
 
 ### Chapter 8
 
-**Before starting Chapter 8,** make sure you buy the Double Pain badge (36 coins) from Charlieton if you haven't already. Unlike Chapter 5, you can go back and get it, but it is much more convenient if you buy it before entering the Palace of Shadow.
+**Before starting Chapter 8,** make sure you buy the Double Pain badge (36 coins) from Charlieton if you haven't already. Unlike Chapter 5, you can return to Rogueport and get it at any time, but it is much more convenient if you buy it before entering the Palace of Shadow.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505932.png">
 
@@ -1052,7 +1223,7 @@ _Defeat Gloomtail in the Palace of Shadow._
 
 Again, there are no special conditions, so use whatever strategy you're comfortable with. Gloomtail's attacks are quite damaging and his Poison Breath and Earthquake attacks target both party members, so make sure to keep your HP up. He is also susceptible (70%) to Soft, so a Soft Stomp could eliminate his 2 defense if you need to. When he charges up for his Megabreath attack, use Vivian's Veil to avoid it.
 
-**AFTER DEFEATING GLOOMTAIL, IMMEDIATELY GO TO THE RIGHT SIDE OF THE ROOM AND BLOW IT UP USING BOBBERY.** This will lead to a room with a few item blocks. These items are **MISSABLE,** as once you activate the keys in the tower, Gloomtail's lair will become inaccessible. Make sure they actually enter your inventory - if it's full, throw something else away.
+**AFTER DEFEATING GLOOMTAIL, IMMEDIATELY GO TO THE RIGHT SIDE OF THE ROOM AND BLOW IT UP USING BOBBERY.** This will lead to a room with a few item blocks. These items are **MISSABLE,** as once you activate the keys in the tower, Gloomtail's lair will become inaccessible. **Make sure they actually enter your inventory, or else it won't count! If it's full, throw something else away.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505867.png">
 
@@ -1192,7 +1363,7 @@ First, let's clarify the terms of this achievement. You cannot use Mario's Speci
 
 These two conditions have several implications. First, the Peril Strat (and other Danger-related strats) are out. Second, Power Lift is out, meaning we lose our easiest buff. Finally, and most pressingly, not being able to use Sweet Treat and Sweet Feast means that we will be severely limited in terms of recovering HP and FP. Basically, our only source of healing will be the hearts and flowers dropped after battle, levelups, and items that you bring down or find in the Pit (Bingos, too, but those aren't exactly consistent). All this may seem pretty daunting, but with some savvy badge choices and good preparation, it's very manageable.
 
-You can challenge the Pit whenever you like, but if you want to have the easiest time, you'll probably want to do it after you complete the main story. If you're going for 100%, it's even pretty efficient to wait until after the story, as the "Erase that graffiti!" Trouble that requires you to reach floor 50 of the Pit is only unlocked after you finish Chapter 8 (if you're going for it, *make sure* you accept the trouble AND talk to the guy in Fahr Outpost before you enter the Pit). The later rewards (60+) from the Pit are pretty underwhelming, so you're not missing out on much if you wait until the end. But if you want to try earlier, it's very much possible. Some hardcore people even do the whole Pit in the Prologue, so you definitely can do it earlier than the postgame if you'd like. That being said, my guide will assume that you're in the postgame, have all partners fully upgraded, have access to all badges, and that you have the Strange Sack unlocked already. 
+You can challenge the Pit whenever you like, but if you want to have the easiest time, you'll probably want to do it after you complete the main story. If you're going for 100%, it's even pretty efficient to wait until after the story, as the "Erase that graffiti!" Trouble that requires you to reach floor 50 of the Pit is only unlocked after you finish Chapter 8 (if you're going for it, *make sure* you accept the trouble AND talk to the guy in Fahr Outpost before you enter the Pit). The later rewards (60+) from the Pit are pretty underwhelming, so you're not missing out on much if you wait until the end. But if you want to try earlier, it's very much possible. Some hardcore people even do the whole Pit in the Prologue, so you definitely can do it earlier than the postgame if you'd like. That being said, my guide will assume that you're in the postgame, have all partners fully upgraded, have access to all badges, and that you have the Strange Sack (found on Level 50 of the Pit) unlocked already. 
 
 To start with, let's get our inventory ready. As this is our final challenge, we'll want to go all-out with our healing items - if you have any Ultra Shrooms or Jammin' Jellies left over, now's the time to bring them. You might want to use them in a Recipe first, though, just so you don't have to buy more than you need to later. Whacka Bumps are also a good choice - cook them with a Golden Leaf to create a Zess Deluxe, which heals 40 HP and 40 FP. Bringing an attack item or two could also be a good idea, just in case you need to get yourself out of a bad situation. Shooting Stars or a Zess Dynamite (just don't throw it at a Bob-ulk)
 are probably your best bet. Also, make sure you bring several (3-5) Life Shrooms. If you have the Strange Sack, you should be able to bring more than enough healing items - I myself barely used any until the Bonetail fight (albeit thanks to an incredibly clutch Mover on Floor 91).
@@ -1201,15 +1372,15 @@ You can also go to Merlee in the Rogueport Underground and get the Special Path.
 
 Next, we'll need to work on our badge setup. Here are some notes on Badges:
 
-* I would recommend, if you haven't already, pressing Z in the badge menu to sort by BP required. This will group all of the Danger badges next to each other, to help you remember NOT to equip them.
+* If you haven't sold your Danger Badges, I would recommend pressing Z in the badge menu to sort by BP required. This will group all of the Danger badges next to each other, to help you remember NOT to equip them.
 * As I've stated before, I usually like to run a Jump-focused build. Power Bounce is fantastic, as always. Multibounce is very useful here - often enough, a Multibounce and Power Shell / Shell Slam combo will wipe the whole enemy team. Power Jump is also worth bringing for high-Defense enemies.
-* If you're going to use a Jump build, Spike Shield is a must. Some enemies, especially the flying Spiky Parabuzzy OR Dark Koopatrol are awful to deal with without Spike Shield, and Power Bounce is very useful for taking down tough spiky enemies like the Piranha Plant or Dark Bristle. Ice Power is useful too, although to a more limited extent.
+* If you're going to use a Jump build, Spike Shield is a must. Some enemies, especially the flying Spiky Parabuzzy or Dark Koopatrol are awful to deal with without Spike Shield, and Power Bounce is very useful for taking down tough spiky enemies like the Piranha Plant or Dark Bristle. Ice Power is useful too, although to a more limited extent.
 * You're going to want to equip some sort of power-boosting badge. I myself like Jumpman and P-Up D-Down (and P), as they require less BP. 
 * Heart Finder and Flower Finder are VERY helpful (borderline essential, even) for this run. These will drop increased hearts and flowers after battle, which will probably be our main source of healing. 
 * Flower Saver and Flower Saver P are also VERY helpful. Over the course of the run, they will save you dozens (if not hundreds) of FP. I usually run 1 Flower Saver and 2 Flower Saver Ps. This will make a Multibounce + Power Shell combo (which will get you quite far) only 2 FP.
 * Quick Change is very good, as always. Being able to switch partners on the fly to deal with different situations is especially valuable in the Pit.
-* Simplifiers can help with making Power Bounce and running away more consistent. And we don't need SP anyways, so the downside doesn't matter.
-* I usually don't equip Defense badges, but they could be very useful in reducing the damage you take on the earlier floors, where defense-piercing attacks are less common. Depending on your level, you'll likely be going from floor 1-70 with 0 or 1 levelups, so shaving 1 damage off of every attack you take might really add up in the long run. Damage Dodge might also be a good option for fewer BP, if you're good at Guarding. Just don't equip Defense Plus with P-up D-Down - you might as well just equip Power Plus and save a BP.
+* Simplifiers can help with making Power Bounce and running away more consistent. Because we're not using special moves, we don't need SP and the downside doesn't matter.
+* I usually don't equip Defense badges, but they could be useful in reducing the damage you take on the earlier floors, where defense-piercing attacks are less common. Depending on your level, you'll likely be going from floor 1-70 with 0 or 1 levelups, so shaving 1 damage off of every attack you take might really add up in the long run. Damage Dodge might also be a good option for fewer BP, if you're good at Guarding. Just don't equip Defense Plus with P-up D-Down - you might as well just equip Power Plus and save a BP.
 * HP Plus and FP Plus are obviously very useful if you can spare the BP. Just note that they don't heal you when you equip them.
 * Pretty Lucky or Pretty Lucky P could be useful - they'll effectively reduce the total damage you take by 10%. On Floor 90, you'll find Lucky Day, which reduces the enemies' chance to hit by 25%. At 7 BP, though, it's probably too steep a price to consider using. (You can get a 19% chance to miss for 4 BP with 2 Pretty Luckys, anyway). Remember, **DO NOT USE CLOSE CALL.**
 * Double Dip might be good in a pinch, but is probably less useful when clearing the floors, as we will not be using items as much. It could be worth equipping it for Bonetail, though.
@@ -1237,7 +1408,7 @@ Floors 1-60 are probably not going to cause you too much trouble at this point. 
 
 Floors 61-79 aren't too much harder, but things definitely start to pick up. Here's some tips for them:
 
-* When fighting the Dark Lakitu, **MAKE SURE** you Tattle both him and the blue Spiny that he throws. It's very easy to miss (no, I'm not mad).
+* When fighting the Dark Lakitu, **MAKE SURE** you Tattle both him **and the blue Spiny that he throws.** It's very easy to miss (no, I'm not mad).
 * Depending on your level going in, you'll probably start gaining SP in the 70s (Chapter 8 enemies), which will honestly help a lot. 
 * Depending on your badge setup, you might still be able to use the Multibounce / Power Shell combo to defeat all enemies in one turn. At this point (especially in the 70s), enemies may start having higher Defense, so Shell Slam might be a better option. Remember, *DO NOT* use Earth Tremor.
 
@@ -1280,7 +1451,7 @@ Once you're prepared and healed, go down the pipe to challenge Bonetail. The fig
 * Bonetail has 3 attacks: a quick bite, a slower stomp, and a breath attack that hits both party members, pierces Defense, and can inflict a few nasty statuses (sleep, confuse, shrink, and freeze, depending on the color). Thankfully, Bonetail's damage output isn't as high per turn as the floors we've been trekking through, so getting any of these conditions isn't automatically run-ending. It's not ideal, though, so try and Guard Bonetail's breath attack if you can. 
 * On the first turn, go ahead and Tattle with Goombella. The Tattle isn't missable, but being able to see Bonetail's HP will be nice.
 * After that, put Flurrie in front and have her use Lip Lock. Lip Lock pierces Defense and heals Flurrie for the damage dealt. What that means is that she will be able to tank Bonetail's attacks, keep herself reasonably healthy, and do decent damage all at the same time. If you have 2 Flower Saver Ps on, it will only cost 1 FP, and depending on your partner's power boost, it will do 6+ damage. 
-* While she's doing that, have Mario whale away with Power Bounce or Spin Jump, whichever you prefer. If Mario or Flurrie get low, or you get low on FP, go ahead and heal. This is the final battle, so don't be afraid to go all-out with healing items.
+* While she's doing that, have Mario whale away with Power Bounce or Spin Jump, whichever you prefer. If Mario or Flurrie get low, or you get low on FP, go ahead and heal with items (**and not Sweet Treat/Feast!**). This is the final battle, so don't be afraid to go all-out with healing items.
 * And that's pretty much it! Guard the fire breath, use Lip Lock with Flurrie, Power Bounce / Spin Jump with Mario, and heal as needed, and you'll have it in the bag. You'll have to keep it up for a while to whittle down Bonetail's 240 HP, but there aren't any more surprises or nasty tricks.
 * If you're running low on healing items, consider using Dodgy Fog on Mario, which will allow him to avoid 50% of attacks.
 
@@ -1333,7 +1504,7 @@ Chapter 1 areas:
 [Shhwonk Fortress](https://www.mariowiki.com/Shhwonk_Fortress#Items)
 [Hooktail Castle](https://www.mariowiki.com/Hooktail_Castle#Items)
 
-This achievement can first be earned after Chapter 3, as apparently you need Yoshi to grab a coin in Petal Meadows. Furthermore, there are a few Star Pieces that require Spin Jump. The game really loves making you go back to Hooktail Castle, though, so you might as well  wait until after Chapter 5 when you go grab the Up Arrow to get all the things you missed. As key items don't count, the Up Arrow doesn't count for this achievement, and I'm pretty sure the badge Ms. Mowz asks you to get doesn't count either (it is a key item until she gives it back to you). 
+This achievement can first be earned after Chapter 3, as apparently you need Yoshi to grab a coin in Petal Meadows. Furthermore, there are a few Star Pieces that require Spin Jump. The game really loves making you go back to Hooktail Castle, though, so you might as well wait until after Chapter 5 when you go grab the Up Arrow to get all the things you missed. As key items don't count, the Up Arrow doesn't count for this achievement, and I'm pretty sure the badge Ms. Mowz asks you to get doesn't count either (it is a key item until she gives it back to you). 
 
 No Hidden Blocks in this Chapter!
 
@@ -1555,7 +1726,11 @@ To earn this, you'll need to obtain at least 1 copy of every badge in the game. 
 _Cook every recipe in the game._
 </pre></big>
 
-This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?usp=sharing) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
+This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients.
+
+First things first: you must complete the "Seeking legendary book!" Trouble (first available after Chapter 4) in order to unlock the ability to use 2 items in recipes. 
+
+Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1fkx-fPq-3DpAWsmu5PfEeJOibiHfb9DGpR29Ambw1xQ/edit?usp=sharing) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. You can check which recipes you've already cooked in the in-game Journal, and you can even sort alphabetically to make it easier to fill out the spreadsheet.
 
 User blueYOSHMIN has created [an excellent guide](https://gist.githubusercontent.com/blueYOSHI9000/5a54b45c4c9271a9a1b7732001d20fb2/raw/321346e173b58eb905dc8e2cf534ee63c1e6e97d/PMTTYD_Cooking_Guide.txt) for cooking all the recipes in the most efficient manner possible. I've also reproduced in in Markdown below, if you'd prefer.
 
@@ -1564,7 +1739,9 @@ User blueYOSHMIN has created [an excellent guide](https://gist.githubusercontent
     blueYOSHMIN's Recipe Guide
   </summary>
   
-  
+
+**[Note from Paradise1: blueYOSHMIN's original guide (linked above) includes some information pertinent to the Switch remake. For clarity's sake, I have removed anything not relevant to the original Gamecube game.]**
+
 
 #### Prerequisites 
 
@@ -1593,6 +1770,8 @@ Q: I don't have enough Ultra Shrooms/Jammin Jellies, what do?
 A: Ultra Shrooms & Jammin Jellies can be gotten for 120 coins each from Charlieton, for 200 each in the Deepdown Depot or for 67 Piantas (80 in remake) in the Pianta Parlor.
    Up to you how you get them, but they're only required late into the guide so if you're missing some you can check in with Charlieton every now and then throughout the guide.
 
+**[Note from Paradise1: Charlieton only sells one Ultra Shroom and Jammin' Jelly, so if you've already bought one from him you'll have to get them from the other sources listed.]**
+
 Q: I don't have 2 Whacka Bumps, what do?
 
 A: If you don't have them, here's the alternative recipes:
@@ -1608,7 +1787,6 @@ The guide doesn't mention the alternatives so either do them now or afterwards.
 
 This only lists the (imo) ideal recipe, you can check Mariowiki for the rest: https://www.mariowiki.com/List_of_recipes_in_Paper_Mario:_The_Thousand-Year_Door
 
-Note that the switch remake shifts all entries after the remake-exclusive Hottest Dog (#20), the list here uses the GameCube numbers so beware when playing on the remake.
 
 The $ column does NOT include the price for Ultra Shrooms, Jammin Jellies & Zess T. creations since the guide expects you to have those already.
 It also doesn't count the Piantas required for the Casino.
@@ -2068,9 +2246,9 @@ _Upgrade every partner to Super Rank._
 _Upgrade every partner to Ultra Rank._
 </pre></big>
 
-You are able to get all of the Shine Sprites by the time you reach Fahr Outpost in Chapter 7. You have enough to Ultra-rank all of your partners, so don't worry about missing out on anyone. If you're missing any Shine Sprites, Merluvlee in the Rogueport Underground can help you find them.
+You are able to get all of the Shine Sprites by the time you reach Fahr Outpost in Chapter 7. You have enough to Ultra-rank all of your partners, so don't worry about missing out on anyone. If you're missing any Shine Sprites, Merluvlee in the Rogueport Underground can help you find them. [The Mario Wiki](https://www.mariowiki.com/List_of_Shine_Sprites_in_Paper_Mario:_The_Thousand-Year_Door) also provides a handy list.
 
-Keep in mind that you'll also have to have recruited Ms. Mowz to get both of these achievements.
+Keep in mind that recruiting Ms. Mowz is required for both of these achievements.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505968.png">
@@ -2382,7 +2560,7 @@ As you can see, the first hit of Power Bounce normally requires you to hit an 8-
 * The first Simplifier is available from the start, but the second seems to only be available after Chapter 6. If you played on the USA version like I did and are thinking about starting over, keep that in mind. I'll leave it up to you to decide if it's worth it.
 * I would recommend practicing a lot, but not necessarily grinding a lot. What I mean by that is, while you're doing other things like Troubles, recipes or the Story, try Power Bouncing enemies on your way, but don't just sit in Petal Meadows massacring Goombas for hours on end. One, you'll burn yourself out, and two, you might as well make some progress on the other parts of the set. 
 * What helped me most was focusing on the audio cues and getting into a rhythm. Either focus on the EXCELLENT! chime, or the noise that the crowd makes, and try and press A rhythmically. See [this video](https://www.youtube.com/watch?v=S8QbzK2ZGF0) of someone sitting in Petal Meadows massacring Goombas to see what I mean (note: this is the 60Hz timing). 
-* The visual cue shouldn't be neglected, though. Some enemies are harder to visualize it on than others (or at least they were for me). I had particular trouble with Koopas and other enemies who flip over, as well as Spanias, who go into a weird shaking pose when you hit them that makes it difficult to see where thier hitbox is at. I had the most success with enemies that stay relatively still when you hit them, like Goombas, Hammer Bros, and Magikoopas (I eventually got mine on a Magikoopa in the Rogueport Sewers). User dericobanjo in the comments recommends trying a Spiky Goomba (you can always find one in the sewers under East Rogueport), as his spike hat serves as a good visual cue. Make sure you equip the Spike Shield badge, though.
+* The visual cue shouldn't be neglected, though. Some enemies are harder to visualize it on than others (or at least they were for me). I had particular trouble with Koopas and other enemies who flip over, as well as Spanias, who go into a weird shaking pose when you hit them that makes it difficult to see where their hitbox is at. I had the most success with enemies that stay relatively still when you hit them, like Goombas, Hammer Bros, and Magikoopas (I eventually got mine on a Magikoopa in the Rogueport Sewers). User dericobanjo in the comments recommends trying a Spiky Goomba (you can always find one in the sewers under East Rogueport), as his spike hat serves as a good visual cue. Make sure you equip the Spike Shield badge, though.
 * All bosses have a soft cap on bounces. You usually won't be able to get more than 5-10 bounces even if your timing is perfect. No other enemies have a cap (well, technically it's 9999), so use it on whoever you'd like.
 * Eventually, you'll probably get to the point where you're able to do 9 or 10 bounces pretty consistently. Maybe 10% of the time, you'll get 11 bounces, maybe 5% of the time you'll get 12 or more.  Trust me, this means you're _almost_ there. When I got my 15 bounces, ~80% of my bounces were still ending at 10 (if that), but every once in a while I would have enough good vibes and good luck to get into the zone and go beyond 11. I failed at 14 once or twice before I got 15, and when I finally got it I even made it up to 16. So don't give up hope. If you're able to get to 11, 12, 13, or 14, you've definitely got the skills to make it to 15.
 * If you're getting stressed or burned out, definitely take a break. Getting the timing right is only going to get harder the more stressed you are. Do something else in game, play a different game, or, like Distort8936 recommends in the comments, get a good night's sleep and try again later.
@@ -2398,7 +2576,7 @@ _Perform any action in battle that awards more than 3 full bars of Star Power._
 
 There are two ways to do this: the foolproof method and the smart method.
 
-The foolproof method is just stacking a whole bunch of Super Appeal badges and having Mario Appeal. Infinite Super Appeals are sold at the Pianta Parlor. Depending on your crowd size, you might need 8-10 of them to get three whole bars. You should probably do this after you reach level 30 to have the biggest crowd. 
+The foolproof method is just stacking a whole bunch of Super Appeal badges and having Mario Appeal. Infinite Super Appeals are sold at the Pianta Parlor. Depending on your crowd size, you might need 8-10 of them to get three whole bars. You should probably do this after you reach level 30 to have the biggest crowd. This approach also has the added benefit of allowing you to easily grind SP for special move achievements if you haven't earned them already. In the long run it may actually be better than the smart method outlined below.
 
 The smart method requires understanding [the mechanics behind SP calculation](https://www.mariowiki.com/Star_Power#Star_Power_calculation). To make a long story short, there are 4 factors that affect SP gain:
 
@@ -2412,7 +2590,7 @@ Therefore, to maximize SP gain, we'll want to hit a high Action Command while Ma
 * Mario in Peril, Yoshi in Peril. Use Ground Pound (Great Action Command), and hit at least 1 Stylish. 
 * Mario in Peril, Yoshi in Danger. Use Power Bounce to get an Excellent Action Command, and hit at least 1 Stylish.
 
-You can easily get Mario in Peril by taking some damage in battle and then going down the rest of the way by falling in the water repeatedly. You can get your partner in Peril by either calculating the damage they need to take, and Defending and/or Guarding appropriately, or by having them faint (just make sure you don't have a Life Shroom) and picking up a single heart on the Overworld. I did this in Petalburg / Petal Meadows. Make sure you save once you've got your setup ready.
+You can easily get Mario in Peril by taking some damage in battle and then going down the rest of the way by falling in the water repeatedly, which does 1 damage each time. You can get your partner in Peril by either calculating the damage they need to take, and Defending and/or Guarding appropriately, or by having them faint (just make sure you don't have a Life Shroom) and picking up a single heart on the Overworld. I did this in Petalburg / Petal Meadows. Make sure you save once you've got your setup ready.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506742.png">
@@ -2422,7 +2600,7 @@ You can easily get Mario in Peril by taking some damage in battle and then going
 _Afflict Mario with the Allergic status._
 </pre></big>
 
-You can get the Allergic status by having Mario eat some Space Food. It's not a 100% chance, so if it doesn't happen, try again. You can easily get Space Food by staying at the inn in Fahr Outpost (make sure you pick it up before you leave). Otherwise you can (and will, for 100%) cook it by using a Dried Bouquet with almost any healing item. The Allergic status will prevent any other status conditions, positive or negative.
+You can get the Allergic status by having Mario eat some Space Food. It's not a 100% chance, so if it doesn't happen, try again. You can easily get Space Food by staying at the inn in Fahr Outpost (make sure you pick it up before you leave). Otherwise, you can (and will, for 100%) cook it by using a Dried Bouquet with almost any healing item. The Allergic status will prevent any other status conditions, positive or negative.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506743.png">
 
@@ -2490,6 +2668,11 @@ Once you defeat them, enjoy a boatload of Star Points.
 * Thanks to the RA set developers, LogicalFallacy and Pie345 for making a seriously awesome set.
 * Thanks to the many commenters who have shared tips and strategies. I've tried to credit them as much as I can within the guide.
 * Thanks to Mario Wiki, which was an invaluable resource. All pictures of Hidden Blocks are pulled from Mario Wiki, as well as the banner logo at the top.
+
+This guide was written with the assistance of the [Achievement Block Generator](https://raguides-template-generator.vercel.app/), created by Wes Copeland.
+
+No generative AI was used in the creation of this guide.
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
