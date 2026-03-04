@@ -273,7 +273,9 @@ Pick up Claus's shoe.
 
 The last 2 presents are found in the room with the Child's Shoe.
 
-Before you fight the imminent boss, unequip everything you have for...
+You should have 20/170 enemy sprites and 13/144 alt sprites before fighting the boss.
+
+Before you fight it, unequip everything you have for...
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -288,8 +290,6 @@ Bombs are your best friend.
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204964.png"> | Night of the Funeral | Complete Chapter 1 | 1 | Progression
-
-You should have 21/170 enemy sprites and 13/144 alt sprites.
 
 ## Chapter 2: Thief Adventure
 
@@ -433,7 +433,7 @@ Keep advancing.
 
 - Battle Memory: ![](https://cdn.wikibound.info/d/d0/Pseudoor.png) ![](https://cdn.wikibound.info/d/d0/Pseudoor2.png) Pseudoor
 
-You should have 41/170 normal sprites, 32/144 alternative sprites and 19/24 presents.
+By now should have 41/170 normal sprites, 32/144 alternative sprites and 19/24 presents.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -475,7 +475,9 @@ After the dance party, you'll finally meet Kumatora who will join you.
 
 1 present at the end of the final hallway.
 
-Get ready for the boss, you cannot use Kumatora's PSI.
+You should have 47/140 enemy sprites and 37/144 alt sprites before fighting the boss.
+
+You cannot use Kumatora's PSI during the fight.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -488,8 +490,6 @@ Get ready for the boss, you cannot use Kumatora's PSI.
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204970.png"> | Thief Adventure | Complete Chapter 2 | 1 | Progression
-
-You should have 48/140 enemy sprites and 38/144 alt sprites.
 
 ## Chapter 3: The Suspicious Peddler
 
@@ -614,7 +614,9 @@ You will now go to Osohe Castle with Fassad. You may try to get to the top floor
 
 When Kumatora rescues you from Fassad, run into the forest.
 
-No boss challenge achievement this time.
+You should have 57/170 enemy sprites and 45/144 alt sprites before fighting the boss.
+
+No challenge this time.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -623,8 +625,6 @@ No boss challenge achievement this time.
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204974.png"> | The Suspicious Peddler | Complete Chapter 3 | 1 | Progression
-
-You should have 58/170 enemy sprites and 46/144 alt sprites.
 
 ## Chapter 4: Club Titiboo
 
@@ -816,6 +816,8 @@ When you're ready, go left.
 
 1 present behind the Beaten Drum.
 
+You should have 75/170 enemy sprites and 58/144 alt sprites before fighting the boss.
+
 I hope you counted your level ups until now!
 
 | Badge                               | Title | Description | Points | Type      |
@@ -831,8 +833,6 @@ There's no shame in resetting if you run out of bombs.
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204981.png"> | Club Titiboo | Complete Chapter 4. | 1 | Progression
-
-You should have 76/170 enemy sprites and 58/144 alt sprites.
 
 ## Chapter 5: Tower of Thunder
 
@@ -1049,7 +1049,6 @@ The top-most present will attack you.
 
 3 presents in King P's room.
 
-
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204989.png"> | Maid to Order | Defeat Li'l Miss Marshmallow | 5 | Missable
@@ -1066,6 +1065,8 @@ Continuing:
 
 - Battle Memory: ![](https://cdn.wikibound.info/c/c8/ShortCircuitZap%21.png) ![](https://cdn.wikibound.info/6/69/ShortCircuitZap%212.png) Short Circuit Zap!
 
+You should have 100/170 enemy sprites and 83/144 alt sprites before fighting the boss.
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204990.png"> | Circuit Breaker | Defeat Mr. Genetor | 10 | Progression
@@ -1077,8 +1078,6 @@ Continuing:
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204991.png"> | Tower of Thunder | Complete Chapter 5. | 1 | Missable
-
-By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 6: Sunflower Fields
 
