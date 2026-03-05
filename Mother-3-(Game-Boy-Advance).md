@@ -74,6 +74,8 @@ Complete the running tutorial and fight your first enemy.
 
 Battles use the "Sound System". Pressing A to the beat of the song during a bash will start a combo up to 16 hits.
 
+Note for the guide: rarely some enemy sprites won't show up. I don't know why but if it does happen refresh the page and it should appear.
+
 ## Chapter 1: Night of the Funeral
 
 | Badge                               | Title | Description | Points | Type      |
@@ -363,7 +365,7 @@ Enter the left door for:
 
 > 1 present (15/24)
 
-Now enter the middle door and buy the Rope Snake with 1 Rotten Eclair dropped from Stinky Ghosts
+Now enter the middle door and buy the Rope Snake with 1 Rotten Eclair dropped from Stinky Ghosts.
 
 Go up a floor and enter the closest door for:
 
@@ -407,7 +409,7 @@ Before you enter the door blocked by the ghost, go left to save. You'll probably
 
 > 1 present in the Knight room (19/24)
 
-Before you fight the entire armor, get the sprites (back, too) for the singular pieces. Yes, they have unique sprites.
+Before you fight the entire armor, get the sprites for the singular pieces. Yes, they have unique sprites.
 
 - Battle Memory: ![](https://cdn.wikibound.info/0/07/GhostShield.png) ![](https://cdn.wikibound.info/6/65/GhostShield2.png) Ghost Shield
 
@@ -425,13 +427,15 @@ You can do this later if you want, but if you want an extra challenge you can do
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205040.png"> | Dairy Expert | Eat some Yogurt outside of battle. | 3 | Missable
 
-The Ghost Knight will drop Yogurt 70% of the time, otherwise later on obtain Fresh Milk, then wait 5 minutes for it to turn into Rotten Milk, then wait another 30 minutes for it to turn into Yogurt (or refight the miniboss).
+The Ghost Knight will drop Yogurt 70% of the time. If you don't get it, it's fine. I'll remind you later. (You can also refight the miniboss)
 
 Keep advancing.
 
 - Battle Memory: ![](https://cdn.wikibound.info/5/53/RockinGhost.png) ![](https://cdn.wikibound.info/b/b1/RockinGhost2.png) Rockin' Ghost
 
 - Battle Memory: ![](https://cdn.wikibound.info/d/d0/Pseudoor.png) ![](https://cdn.wikibound.info/d/d0/Pseudoor2.png) Pseudoor
+
+<ins> Shown during the fight.</ins>
 
 By now should have 41/170 normal sprites, 32/144 alternative sprites and 19/24 presents.
 
@@ -592,7 +596,7 @@ When you're done, rush back to Fassad.
 
 ### 3.3 - Monkey business at Osohe Castle
 
-You will now go to Osohe Castle with Fassad. You may try to get to the top floor for flavor text, but the game will tell you to go to the basement anyway.
+You will now go to Osohe Castle with Fassad. Try to go to the top floor and be told you have to go to the basement instead.
 
 > 1 present right by the basement entrance ladder (16/19)
 
@@ -612,8 +616,6 @@ You will now go to Osohe Castle with Fassad. You may try to get to the top floor
 
 1 present to the left.
 
-When Kumatora rescues you from Fassad, run into the forest.
-
 You should have 57/170 enemy sprites and 45/144 alt sprites before fighting the boss.
 
 No challenge this time.
@@ -628,7 +630,7 @@ No challenge this time.
 
 ## Chapter 4: Club Titiboo
 
-**IMPORTANT NOTE**: By the end of the chapter, your party must have every member's level sum be 35 or less, watch your level ups closely!
+**IMPORTANT**: By the end of the chapter, your party must have every member's level sum be 35 or less, watch your level ups closely!
 
 3 years have passed since the last chapter, so the village has changed quite a lot.
 
@@ -1057,7 +1059,7 @@ The top-most present will attack you.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205028.png"> | Faded Memory | Obtain the Friend's Yo-Yo from King P's room | 3 | Missable
 
-- Battle Memory: ![](https://cdn.wikibound.info/d/d2/LilMissMarshmallow.png) ![](https://cdn.wikibound.info/c/c6/LilMissMarshmallow2.png) Li'l Miss Marshmallow (alt sprite shown during the fight)
+- Battle Memory: ![](https://cdn.wikibound.info/d/d2/LilMissMarshmallow.png) ![](https://cdn.wikibound.info/c/c6/LilMissMarshmallow2.png) Li'l Miss Marshmallow
 
 Interact with the yo-yo to start the fight. You may find Saltwater Guns helpful.
 
@@ -1098,6 +1100,8 @@ Now onto the chapter.
 |<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise. | 1 | Normal
 
 Talk to Ionia and take the boat.
+
+If you missed the Yogurt in Chapter 2, a nearby cow will give you Fresh Milk. Wait 35 minutes for it to turn into Yogurt.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1503,7 +1507,7 @@ Past the Magypsy House:
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205003.png"> | Three's a Crowd | Defeat the Barrior Trio  without using consumable items. | 5 | Missable
 
-Look out for when they call out poses:
+Watch for when they call out poses:
 
 | Barrier caller | Weakness |
 |---------------|-------------|
@@ -1813,7 +1817,7 @@ By now you should have 165/170 enemy sprites, 140/144 alt sprites and 23/25 pres
 
 > 1 present with the Pencil Eraser (24/25)
 
-After an achievement-less boss fight you'll now be sent down to the Final Area.
+After an achievement-less boss fight you'll be sent down to the Final Area.
 
 Send Flint ahead.
 
