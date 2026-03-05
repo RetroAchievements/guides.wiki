@@ -400,3 +400,21 @@ Complete Job 61 - Help with the Tournament Prep!
 ```
 
 Very easy progression job.  Gruga's home is in the SW corner of Paltos, go there and watch some scenes.  A battle will happen, win and you're done.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/670893.png">
+
+```
+Gengal's Back! [5]
+Complete Job 62 - Help Hunter Back from Darkside.
+```
+
+Win all the battles and the completion is yours.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/670894.png">
+
+```
+Double the Loss [3]
+Fail to complete Job 62 - Help Hunter Back from Darkside.
+```
+
+Lose either of the first two battles before you face Gengal.  Both have the same outcome either way.
