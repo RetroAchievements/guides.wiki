@@ -6,7 +6,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Hack~ Pokémon STRIKE! Yellow Version|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Pok%C3%A9mon-STRIKE!-Yellow-Version)|[6684](https://retroachievements.org/game/6684)
-|\~Homebrew~ Sacred Meat|[WIP]((WIP)-~Homebrew~-Sacred-Meat-(Game-Boy))|[29783](https://retroachievements.org/game/29783)
 
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
