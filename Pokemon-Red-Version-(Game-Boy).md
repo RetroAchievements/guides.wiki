@@ -33,6 +33,7 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
   * [Achievement Set Tips](#achievement-set-tips)
   * [Available Subsets](#available-subsets)
   * [Useful Resources](#useful-resources)
+  * [Missable Achievement Guide](#missable-achievement-guide)
 * [4) Walkthrough](#4-walkthrough)
   * [Step 1: Story | **Total points: 336**](#step-1-story--total-points-336)
     * [Boulder Badge](#boulder-badge)
@@ -162,7 +163,7 @@ This section will pick up where that video left off and explain some intermediat
 ## Glitches
 
 * Pokemon Red is [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
-* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! This will likely lock you out of the Pokedex completion achievement. See the Gotta Catch 'em All guide in [Catch 'em All Achievements](#catch-em-all-achievements) for more details.
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -189,8 +190,8 @@ This section will pick up where that video left off and explain some intermediat
 
 There are two available subsets for this game. With the advent of Multiset, you can earn subset and main set achievements at the same time!
 
-* The [Professor Oak Challenge](https://retroachievements.org/game/724?set=6385) subset requires you to catch and fully evolve every possible Pokemon before each Gym Leader. Prepare for a lot of grinding, especially in the early game before Brock. The relative open-ness of this game after the first few Gyms makes it a pretty intersesting challenge in the midgame. If you're trying to do the main set achievements, the level cap for Gym Leaders may not synergize well with having to evolve certain Pokemon early. That being said, it's definitely not impossible, but you may have to bench some of your favorites for a little while. [Here is a link](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) to several resources and guides if you're interested!
-* The [Bonus](https://retroachievements.org/game/724?set=4827) subset has achievements for taking advantage of glitches, as well as a challenge run for only using Rattata throughout the game. Several achievements (most notably the Pokedex one) don't synergize well with the base game achievements, but there are a few that are doable.
+* The [Professor Oak Challenge](https://retroachievements.org/game/724?set=6385) subset requires you to catch and fully evolve every possible Pokemon before each Gym Leader. Prepare for a lot of grinding, especially in the early game before Brock. The relative open-ness of this game after the first few Gyms makes it a pretty interesting challenge in the midgame. If you're trying to do the main set achievements, the level cap for Gym Leaders may not synergize well with having to evolve certain Pokemon early. That being said, it's definitely not impossible, but you may have to bench some of your higher-level Pokemon for a little while. [Here is a link](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) to several resources and guides if you're interested!
+* The [Glitch Showcase](https://retroachievements.org/game/724?set=4827) subset has achievements for taking advantage of glitches. Several achievements don't synergize well with the base game achievements, but there are a few that are doable.
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -211,6 +212,92 @@ There are two available subsets for this game. With the advent of Multiset, you 
 * [NostaMap](https://nostamap.io/map/pokemon-red-blue-gb) has a fantastic interactive map that shows all trainers, items, and even achievements! What's more, it even has native RetroAchievements integration, allowing you to instantly sync achievements you already have (although it doesn't work for anything else like items and trainers).
 * [Map Genie](https://mapgenie.io/pokemon-red-blue/maps/kanto) is an alternative option to NostaMap, although free users are limited to only checking off 100 entries.
 
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+## Missable Achievement Guide
+
+This section will simply detail the missable achievements in the game, as well as when they become unavailable.
+
+This section is designed as a relatively spoiler-free experience for those who prefer less guidance and only want a heads-up for missable achievements. Click each section to expand. If you would like more detailed strategies on how to earn these achievements, check out the full guide.
+
+Missable achievements are split into a few major categories:
+
+<details>
+  <summary>
+    Gym Leader Challenge Achievements
+  </summary>
+  
+  As stated before, Gym Leader challenge achievements have three main requirements:
+  
+* Set Mode must be on. If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
+* While the gym music is playing (i.e. before the battle), if any Pokemon **in your party** is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will still prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle it won't prevent you from earning the achievement, despite what the first forum post says.
+* During the fight, if you use an item, it will prevent you from earning the achievement. It used to be that pressing A at all (even to hit cancel) in the item menu would prevent the achievement, but that is not the case anymore.
+
+If you fail to meet all three requirements, you will miss the Gym Leader challenge achievements. A challenge icon should be present in the corner if all conditions are met.
+
+
+* [Rock Smash](https://retroachievements.org/achievement/108058) - Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14 at the beginning of the battle.
+* [Pool's Closed](https://retroachievements.org/achievement/108059) - Defeat Misty on Set Mode without using items in battle and without using Pokémon above level 21 at the beginning of the battle.
+* [One Man Army](https://retroachievements.org/achievement/108060) - Defeat Lt. Surge on Set Mode without using items in battle and without using Pokémon above level 24 at the beginning of the battle.
+* [Kicking Some Grass](https://retroachievements.org/achievement/108061) - Defeat Erika on Set Mode without using items in battle and without using Pokémon above level 29 at the beginning of the battle.
+* [Ninja Gaiden](https://retroachievements.org/achievement/108062) - Defeat Koga on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle.
+* [Brawn Over Brains](https://retroachievements.org/achievement/108063) - Defeat Sabrina on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle.
+* [Fire Fighter](https://retroachievements.org/achievement/108065) - Defeat Blaine on Set Mode without using items in battle and without using Pokémon above level 47 at the beginning of the battle.
+* [Blasting Off Again](https://retroachievements.org/achievement/108068) - Defeat Giovanni in the Viridian Gym on Set Mode 
+without using items in battle and without using Pokémon above level 50 at the beginning of the battle.
+
+
+</details>
+
+<details>
+  <summary>
+    Missable Pokemon
+  </summary>
+  
+Static encounter Pokemon are missable if you KO them or run from them, as they will not respawn in this generation. This includes the following three achievements:
+
+* [The Sleeper Awakens](https://retroachievements.org/achievement/4419) - Use the Poké Flute to awaken and catch a Snorlax.
+* [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420) - Catch the three legendary birds.
+* [The Strongest Pokemon Ever!](https://retroachievements.org/achievement/4421) - Catch the fabled Mewtwo.
+
+
+* [A Fair Fight](https://retroachievements.org/achievement/108176) - Catch Mewtwo without using the Master Ball.
+  * This achievement is missable if you KO Mewtwo or catch it with the Master Ball.
+* [Gotta Catch 'em All](https://retroachievements.org/achievement/4425) - Catch all 124 Pokémon that are available in Red Version.
+  * This achievement is missable if you:
+    * Fail to catch any of: Mewtwo, Articuno, Zapdos, Moltres, or both Snorlaxes. 
+    * Use or lose all of your Moon Stones without obtaining Nidoking, Nidoqueen, and Clefable (Wigglytuff appears in Cerulean Cave). 
+    * Do something silly like releasing your starter, Eevee, or Omanyte/Kabuto before you evolve them.
+
+</details>
+
+<details>
+  <summary>
+    Miscellaneous Missables
+  </summary>
+  
+* [Parting Gift](https://retroachievements.org/achievement/108023) - Obtain 5 Poké Balls from Prof. Oak.
+  * This achievement is at the beginning of the game, and is missable if you have more than one Pokemon registered in your Pokedex (including evolving your starter).
+* [Sleeping Giant](https://retroachievements.org/achievement/108138) - e told about a legendary Pokémon that sleeps a lot.
+  * This achievement is found aboard the S.S. Anne, which will leave after you obtain HM01 Cut.
+* [My Heart Will Go On](https://retroachievements.org/achievement/108029) - Collect every optional item and defeat every optional trainer on the S.S. Anne.
+  * This achievement is found aboard the S.S. Anne, which will leave after you obtain HM01 Cut.
+* [Dearly Beloved](https://retroachievements.org/achievement/108040) - Gift the Ghost at the top of Lavender Tower a Poké Doll to calm it without using the Silph Scope.
+  * This achievement is missable if you defeat the Ghost as intended using the Silph Scope.
+* [No Item Left Behind](https://retroachievements.org/achievement/108045) - Without resetting, collect all optional items in the Safari Zone within a single Safari Hunt.
+  * This achievement is missable if you collect some, but not all items during a single Safari Zone hunt.
+* [Ekans Dilos](https://retroachievements.org/achievement/108069) -Reach the Rival in Silph Co. without defeating more than 1 trainer.
+  * This achievement is missable if you encounter more than one trainer before reaching your rival in Silph Co.
+* [Hostage Situation](https://retroachievements.org/achievement/108051) - Find every item, defeat every trainer, and open every door in Silph Co.
+  * This achievement is missable if you don't defeat every trainer in Silph Co. before defeating Giovanni. Items and doors will still be available, though!
+* [2000 IQ Super Quiz](https://retroachievements.org/achievement/108056) - Without resetting and without leaving the building, complete all of the quizzes in the Cinnabar Island Gym without fighting any trainers.
+  * This achievement is missable if you fail any of the quizzes, fight any of the trainers, or if you leave the Gym after answering any questions, including via saving and reloading (as you must do them all in one go).
+
+  
+  </details>
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -1949,7 +2036,7 @@ Here are the version exclusives:
 
 <big><pre>
 [Gotta Catch 'em All (50)](https://retroachievements.org/achievement/4425)
-_Catch all 124 Pokémon that are available in Red Version without outside trading and without acquiring any other Pokémon through any method._
+_Catch all 124 Pokémon that are available in Red Version._
 </pre></big>
 
 **MISSABLE**
@@ -1972,7 +2059,7 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
   * i.e. Sandshrew, Sandslash, Vulpix, Ninetales, Meowth, Persian, Bellsprout, Weepinbell, Victreebell, Magmar, and Pinsir
 * Mew
 
-If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from Blue, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
+If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. The achievement has been revised so that catching extra Pokemon through glitches will not prevent you from earning this achievement, but they still won't count *towards* the achievement. For example, even if you use glitches to catch Mew, that doesn't mean you get to skip catching another Pokemon. The achievement still expects you to catch every Pokemon available in Red version. It doesn't just look at the number in the Pokedex.
 
 
 You'll likely need to grind up levels on several Pokemon to fully evolve them. The best way to do that is probably to run through the Elite 4 with one Pokemon that can sweep and the Exp. All. Try to only bring Pokemon you need XP for, as that will maximize the amount of XP per Pokemon. Alternatively, you could train on wild Pokemon in Cerulean Cave. You'll get less XP per Pokemon, but you won't have to deal with all of the text boxes and flying back to Indigo Plateau that comes with the Elite 4.
