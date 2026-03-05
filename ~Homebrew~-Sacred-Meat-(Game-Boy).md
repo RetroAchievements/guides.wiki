@@ -11,8 +11,8 @@ This guide provides a step-by-step walkthrough to complete the two required play
 <h3 id=ToC> 📑 Table of Contents</h3>
 
 - 💎 **[Achievement Guide](#AchievementGuide)**
-    - 🏆 *[Playthrough 1: Bad Ending, Paranormal Events, and Hidden Scene](#Playthrough_1:_Bad_Ending,_Paranormal_Events,_and_Hidden_Scene)*
-    - 🏆 *[Playthrough 2: Good Ending and Hidden Doll](#Playthrough_2:_Good_Ending_and_Hidden_Doll)*
+    - 🏆 *[Playthrough 1: Bad Ending, Paranormal Events, and Hidden Scene](#-----playthrough-1-bad-ending-paranormal-events-and-hidden-scene-9-achievements---25-points)*
+    - 🏆 *[Playthrough 2: Good Ending and Hidden Doll](#-----playthrough-2-good-ending-and-hidden-doll-2-achievements---5-points)*
 - 📜 **[Credits](#Credits)**
 
 <h1 id=AchievementGuide>
@@ -73,7 +73,7 @@ We'll unlock most of the achievements in this set during the first playthrough, 
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Playthrough_1:_Bad_Ending,_Paranormal_Events,_and_Hidden_Scene)
+🔗 [Back to Top of Achievement Category](#-----playthrough-1-bad-ending-paranormal-events-and-hidden-scene-9-achievements---25-points)
 
 ---
 
@@ -92,7 +92,7 @@ We'll be following a similar, more minimal set of steps during this second playt
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Playthrough_2:_Good_Ending_and_Hidden_Doll)
+🔗 [Back to Top of Achievement Category](#-----playthrough-2-good-ending-and-hidden-doll-2-achievements---5-points)
 
 ---
 
