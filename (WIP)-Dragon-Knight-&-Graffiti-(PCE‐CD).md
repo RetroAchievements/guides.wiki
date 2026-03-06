@@ -34,6 +34,8 @@ If you select Sword, you'll get one additional choice (presumably to avoid havin
 <img width="320" height="auto" alt="trans_weap-3" src="https://github.com/user-attachments/assets/a38f34c1-ea31-4470-b3a0-c70fbb087b3c" /><br>
 <br>
 
+The tables below include all equipment and their benefits... however, I'm wondering if character Level affects those stat gains? At Level 1, the Leather Hat didn't seem to do anything, but I got a +1 DEF boost at Level 3. Maybe a mistake on my part. In any case, just keep working your way up to better equipment.
+
 **Swords**
 
 | Image | Name | STR | Cost |
@@ -49,8 +51,8 @@ If you select Sword, you'll get one additional choice (presumably to avoid havin
 
 | Image | Name | DEF | Cost |
 | :-- | :-: | :-: | :-: |
-| <img width="125" height="auto" alt="image" src="https://github.com/user-attachments/assets/29dae78c-c8d6-41e3-9ba3-48e677dac02d" /> | Leather Hat | ? | 50G |
-| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/0447a8e3-134c-4daa-8a74-50682b716b69" /> | Copper Helmet | ? | 250G |
+| <img width="125" height="auto" alt="image" src="https://github.com/user-attachments/assets/29dae78c-c8d6-41e3-9ba3-48e677dac02d" /> | Leather Hat | +1 | 50G |
+| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/0447a8e3-134c-4daa-8a74-50682b716b69" /> | Copper Helmet | +2 | 250G |
 | <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/bcb6b922-151c-4f88-abd9-57549eb9fb13" /> | Iron Helmet | ? | 900G |
 
 **Armor**
@@ -65,7 +67,7 @@ If you select Sword, you'll get one additional choice (presumably to avoid havin
 
 | Image | Name | DEF | Cost |
 | :-- | :-: | :-: | :-: |
-| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4d56783-ebf7-46fb-bea0-c32f671e0b0d" /> | Wooden Shield | ? | 60G |
+| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4d56783-ebf7-46fb-bea0-c32f671e0b0d" /> | Wooden Shield | +1 | 60G |
 | <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/dcfd8328-7481-4bed-93f4-2152f56def80" /> | Leather Shield | ? | 300G |
 | <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/d81a513e-6bea-41ee-aeb6-87809049be11" /> | Scale Shield | ? | 950G |
 
@@ -75,18 +77,22 @@ Your current equipment will show up under the status window:<br>
 ### Temple
 The priestesses at the temple will tell you how many experience points you need to reach the next level:<br>
 <img width="330" height="auto" alt="image" src="https://github.com/user-attachments/assets/5caca5ee-1a7b-45fb-a2bf-e6c31813767a" /><br>
-In this case, 20 points.
+In this case, 20 points.<br>
+You should also visit the Temple after a dungeon visit in order to heal up:<br>
+<img width="490" height="auto" alt="trans_temp" src="https://github.com/user-attachments/assets/3816d07c-9429-41ac-8301-f11a1fa99a37" /><br>
+This screenshot is only for HP recovery; there is a separate prompt for MP recovery. You'll be paying 1G per point either way.
+- Since the Healing spell is so cheap, you might only want to pay to restore MP.
 
 ### Castle
-Visiting the castle will let you speak with the Queen, who only gives you some words of encouragement.
+Visiting the castle will let you speak with the Queen, who offers different bits of info about the tower and your quest as the game goes on. However, none of it seems to matter much for your progression.
 
 ### Prophet
-The Prophet claims to be able to see the future, and suggests that you visit again when you have questions.
+The Prophet claims to be able to see the future, and suggests that you visit again when you have questions. You'll need to visit her to advance further in the dungeon - notes on that will be included in Section 4.
 
 
 # 3) Dungeon Crawling
 
-Select "Move > Climb the Tower" while in the city to access the dungeon. You'll start at coordinate X:0 Y:0 - return to this spot if you'd like to exit to the city. The left side of the screen is a map panel which fills in as you explore.
+Select "Move > Climb the Tower" while in the city to access the dungeon. You'll start at coordinate X00 Y00 on Floor 1 - return to this spot if you'd like to exit to the city. The left side of the screen is a map panel which fills in as you explore.
 
 As you move around the dungeon, you'll run into random encounters. Battling isn't complicated, but the encounters increase in difficulty as you level up, rather than only getting harder as you progress through the dungeon. Early on, you'll need to spend a lot of time grinding near the exit so that you can quickly heal up. Death will require you to load your last save - there are no retry options.
 
@@ -113,6 +119,69 @@ You'll then be prompted to equip the contents:<br>
 <img width="240" height="auto" alt="trans_chest-2" src="https://github.com/user-attachments/assets/5ebd95ce-522d-4486-aa4b-89a82eaa30d5" /><br>
 
 
+# 4) Tower Dungeon Walkthrough
 
-# 4) Items and Shops
+## Floor 1
+
+[[[add map]]]
+
+Points of interest:
+- EX: Exit - your starting point of the tower. Return here to go back to the city
+- LT: Lightning trap tiles - step on these and take damage (sometimes unavoidable)
+- HC: Hidden Chest - contains a Copper Sword
+- G: Golem - the first time you visit this room, you'll be unable to damage the Golem. Leave the dungeon and visit the Prophet, who will give you some medicine to put the Golem to sleep. You'll receive a key.<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306830.png">
+
+<big><pre>
+[Slumbering Oaf (2)](https://retroachievements.org/achievement/277113)
+_Put the golem to sleep and claim the key._
+</pre></big>
+- GV: Girl's Voice - standing outside of this cell, you'll hear a girl's voice. Use the Golem's key to open the door and start a battle with a ton of Goblins. No big deal, though - if you're Level 3 with a full set of equipment, they may not even be able to damage you. After speaking with the girl and getting some info about the tower, you'll unlock an achievement:<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306831.png">
+
+<big><pre>
+[Anne Rescued (5)](https://retroachievements.org/achievement/277114)
+_Rescued Anne from the goblins._
+</pre></big>
+- EL: Elevator - looks like a way to get to other floors, but you'll need a permit to use it.
+- TC: Torture Chamber - the north door here can only be opened after saving Anne (she provides the password). Entering puts you into combat with six Orcs... but like the Goblins, they can't do much to you if you're around Level 4 with up-to-date equipment.<br>
+You'll rescue Annie by winning this battle. She'll tell you about the elevator, and suggest that another floor has a place where you can get a permit. For now, you'll need to take the stairs, which are hidden in the room with eight pillars (centered on X04 Y14). Find them by 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306833.png">
+
+<big><pre>
+[Annie Rescued (5)](https://retroachievements.org/achievement/277116)
+_Rescued Annie from the orcs._
+</pre></big>
+- RD: Riddle Door - a voice poses a riddle and hits you with a Lightning Trap if you don't yet know the answer. Revisit later.
+- W: Waterway - a couple of pipes with no water flowing through. The protagonist remembers that the Queen mentioned "Goddess Water" flowing through here. Revisit later.
+- S2: Stairs to 2F - after rescuing Annie, pass through the false wall to reach the steps to the next floor.
+
+
+## Floor 2
+
+
+
+
+
+
+
+
+
+Notes:
+- MP cost per spell seems to have a weird formula<br>
+| LV | ATT | HEAL |
+| :-: | :-: | :-: |
+| 1 | 3 | 1 |
+| 2 | 5 | 2 | 
+| 3 | 7 | 2 |
+| 4 | 9 | 3 |
+| 5 | x | 3 |
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265861.png">
+
+<big><pre>
+[True Title Hero (50)](https://retroachievements.org/achievement/239166)
+_Earn 100 titles in Hero 30 mode_
+</pre></big>
 
