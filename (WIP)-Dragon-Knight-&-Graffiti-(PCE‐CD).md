@@ -34,43 +34,6 @@ If you select Sword, you'll get one additional choice (presumably to avoid havin
 <img width="320" height="auto" alt="trans_weap-3" src="https://github.com/user-attachments/assets/a38f34c1-ea31-4470-b3a0-c70fbb087b3c" /><br>
 <br>
 
-The tables below include all equipment and their benefits... however, I'm wondering if character Level affects those stat gains? At Level 1, the Leather Hat didn't seem to do anything, but I got a +1 DEF boost at Level 3. Maybe a mistake on my part. In any case, just keep working your way up to better equipment.
-
-**Swords**
-
-| Image | Name | STR | Cost |
-| :-- | :-: | :-: | :-: |
-| <img width="80" height="auto" alt="image" src="https://github.com/user-attachments/assets/9f8f0012-3e6f-42ab-871f-582ef106332d" /> | Dagger | +2 | 30G |
-| <img width="110" height="auto" alt="image" src="https://github.com/user-attachments/assets/cba433e3-a77a-4e9f-85f1-c7896dd111b5" /> | Copper Sword | +4 | 250G |
-| <img width="160" height="auto" alt="image" src="https://github.com/user-attachments/assets/1f8b4b95-7e40-45a5-a9bc-a9ee181d8049" /> | Long Sword | ? | 1000G |
-| <img width="160" height="auto" alt="image" src="https://github.com/user-attachments/assets/21027572-360c-4f5e-9192-a5dd1a3d0aa6" /> | Power Sword | ? | 3000G |
-| <img width="175" height="auto" alt="image" src="https://github.com/user-attachments/assets/a3d28217-a233-4ec7-9a55-52a5537f4d25" /> | Silver Sword | ? | 6500G |
-| <img width="195" height="auto" alt="image" src="https://github.com/user-attachments/assets/a2ee050c-666d-411c-be92-0f9f77a28681" /> | Crystal Sword | ? | 11000G |
-
-**Helmets**
-
-| Image | Name | DEF | Cost |
-| :-- | :-: | :-: | :-: |
-| <img width="125" height="auto" alt="image" src="https://github.com/user-attachments/assets/29dae78c-c8d6-41e3-9ba3-48e677dac02d" /> | Leather Hat | +1 | 50G |
-| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/0447a8e3-134c-4daa-8a74-50682b716b69" /> | Copper Helmet | +2 | 250G |
-| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/bcb6b922-151c-4f88-abd9-57549eb9fb13" /> | Iron Helmet | ? | 900G |
-
-**Armor**
-
-| Image | Name | DEF | Cost |
-| :-- | :-: | :-: | :-: |
-| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/9bcf8a5f-a5c1-42e7-81ad-002e261e8524" /> | Leather Armor | +2 | 70G |
-| <img width="140" height="auto" alt="image" src="https://github.com/user-attachments/assets/1bd05250-534a-41b3-a1de-484e08f79caf" /> | Scale Armor | ? | 550G |
-| <img width="175" height="auto" alt="image" src="https://github.com/user-attachments/assets/68a96e11-aba2-4f80-8ccb-e0be13a2da81" /> | Chain Mail | ? | 2000G |
-
-**Shields**
-
-| Image | Name | DEF | Cost |
-| :-- | :-: | :-: | :-: |
-| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4d56783-ebf7-46fb-bea0-c32f671e0b0d" /> | Wooden Shield | +1 | 60G |
-| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/dcfd8328-7481-4bed-93f4-2152f56def80" /> | Leather Shield | ? | 300G |
-| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/d81a513e-6bea-41ee-aeb6-87809049be11" /> | Scale Shield | ? | 950G |
-
 Your current equipment will show up under the status window:<br>
 <img width="285" height="189" alt="image" src="https://github.com/user-attachments/assets/f70c270d-9841-4e7c-b714-3853b3d61228" />
 
@@ -159,12 +122,202 @@ _Rescued Annie from the orcs._
 
 ## Floor 2
 
+[[[add_map]]]
+
+Points of interest:
+- S: Start - you'll begin at point X01 Y15 after climbing the stairs from 1F (but there are no stairs going back down!)
+- O: Ogres - one step from the start, you'll see a girl being dragged away by an Ogre. As before, you'll fight six of them, and they won't be able to do much to you if you're at Level 5.<br>
+You've just rescued Mel, who will tell you the password to the Riddle Door back on 1F. This is actually where the first Dragon Knight is hiding - Mel wants revenge, and will join your party for a while. She equips herself with the Short Sword you won from the Ogres.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306834.png">
+
+<big><pre>
+[Mel Rescued (5)](https://retroachievements.org/achievement/277117)
+_Rescued Mel from the ogres._
+</pre></big>
+
+Mel is Level 8 with good strength and excellent defense, but the enemies on 2F are also much improved. Head back down the stairs and back to the tower's exit. Restore MP, upgrade equipment, and head back to point RD on 1F. You'll be able to open the door and face the Red Dragon boss - tougher than the previous multi-monster battles, but still nothing dangerous. You'll take back a gem from the Dragon Knight and unlock:<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306835.png">
+
+<big><pre>
+[Red Gem Bearer (10)](https://retroachievements.org/achievement/277118)
+_Defeat the red knight on floor one._
+</pre></big>
+
+You'll find a note after the battle - apparently, someone is trapped in a spiral on 2F... and the dial number is 1175?
+
+Back to 2F:
+- GL: Golden Leaf - in the warehouse area, your characters will have a chat if they enter this room. Eventually, they notice a Golden Leaf and add it to the inventory.<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306836.png">
+
+<big><pre>
+[Golden Magic (2)](https://retroachievements.org/achievement/277119)
+_Find the golden leaf in the warehouse._
+</pre></big>
+- EE: Evil Earrings - another room in the warehouse holds another item, so grab it.<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306837.png">
+
+<big><pre>
+[Silver Hearing (2)](https://retroachievements.org/achievement/277120)
+_Find the silver earring in the warehouse._
+</pre></big>
+- HC: Hidden Chest - contains an MP recovery medicine, which will fully restore your MP if you choose to use it there (you can't take it with you for later).
+- LM: Lizardmen - the southwest quadrant of 2F contains the "spiral" mentioned in the earlier note. Follow it all the way around and pass through the false wall at the end (shown in green). You'll automatically input the dial code, so continue towards point LM in the center. You'll battle six Lizardmen, who (as usual) are much weaker than their randomly-encountered counterparts.
+You'll rescue Zion here, and she'll tell you the secret of the Evil Earrings: The wearer will be able to understand and speak monster languages. She also tells you that the elevator permit office is located somewhere in the northeast of Floor 3... but unfortunately the stairs up are blocked with magic, and you need to defeat the spellcaster to open them up.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306838.png">
+
+<big><pre>
+[Zion Rescued (5)](https://retroachievements.org/achievement/277121)
+_Rescued Zion from the lizardmen._
+</pre></big>
+- MC: Monster Conversation - knowing the secret of the earrings, you can eavesdrop on this chat. The Ogre will berate the Orc for forgetting the password to this floor's Dragon Knight room, and will repeat it loud enough for you to hear.
+- RD: Riddle Door - Open this door with the password and face the Blue Dragon. At Level 8, he'll hit you hard, but you should have enough MP to keep healed up and outlast him.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306839.png">
+
+<big><pre>
+[Blue Gem Bearer (10)](https://retroachievements.org/achievement/277122)
+_Defeat the blue knight on floor two._
+</pre></big>
+
+Mel will leave your party at this point. It seems that the magic blocking the stairs is dispelled after beating the Blue Dragon, so you can head up to Floor 3 at point X00 Y00.
 
 
+## Floor 3
+
+[[[add_map]]]
+
+Points of interest:
+- 2F: Stairs back down to 2F
+- L: Lulu - looks like an Orc at first glance, but is actually one of the Queen's warriors in disguise. She'll tell you that you can transform if you hold a Golden Leaf while touching the Demon Statue on this floor. She'll fight alongside you on this floor, as well.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306840.png">
+
+<big><pre>
+[Monster Girl (2)](https://retroachievements.org/achievement/277123)
+_Have Lulu teach you monster magic._
+</pre></big>
+- DS: Demon Statue - Now that Lulu has told you its secret, you can visit the statue to transform into an Orc. This will let you interact with the demons in the offices around the floor, but you'll have to visit them in the right order.
+- SO: Security Employment Office - start with the office in the southwest. You'll impress the Imp with your sword skills in exchange for a letter of recommendation.
+- GT: Guard Training Center - in the northwest office, show off the letter of recommendation to be hired on as a tower guard. However, you need to be a senior guard to get an elevator permit, so re-enter this office (possibly after visiting points EP and VS?) to have the Troll explain the rules for the senior guard test. You'll fight three battles in a row against groups of six easy enemies - this should be no problem if you're around Level 12.
+- EP: Elevator Permit Issuing Office - in the northeast office, the Ghost will acknowledge your senior guard status and hand over an elevator permit.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306841.png">
+
+<big><pre>
+[Permitted Elevation (2)](https://retroachievements.org/achievement/277124)
+_Obtain an elevator pass._
+</pre></big>
+- VS: Vocational Training School - in the southwest office, the Gargoyle will see the elevator pass as proof of your senior guard status. He'll give you a key to the torture room, which is supposedly "in the back".
+- TR: Torture Room - this is technically just one square north of point VS, but to reach it, you have to go around the back and pass through the false wall. With the key in hand, you can get inside and confront a group of six easily-defeated Minotaurs. You'll rescue Jane, who will tell you that there's a hidden armory in the tower containing an ultimate armor set. She'll also tell you how to reach the Dragon Knight's chamber, and (more importantly) the password to get past its door. Lastly, she'll enchant your Gold Plate (something given to you by the Queen, I guess?) to power up your Attack spell.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306842.png">
+
+<big><pre>
+[Rescued Jane (5)](https://retroachievements.org/achievement/277125)
+_Rescued Jane from the minotaurs._
+</pre></big>
+- RD: Riddle Door - make your way through the Lightning Traps to battle the Green Dragon. I was overleveled at this point, but I figure this is doable around Level 13 or so. Once you deplete its HP, the Dragon Knight will reveal the password for Floor 4's Riddle Doors before the battle ends.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306843.png">
+
+<big><pre>
+[Green Gem Bearer (10)](https://retroachievements.org/achievement/277126)
+_Defeat the green knight on floor three._
+</pre></big>
+
+You'll revert to your human form at this point, and Lulu will leave the party.
 
 
+## Floor 4
+
+[[[add_map]]]
+
+Points of interest:
+- 3F: Stairs down to 3F
+- EL: Elevator - whether you reach Floor 4 with the steps or the elevator, access to the important stuff is blocked by Riddle Doors. You can only explore the "pyramid" area once the 3F Dragon Knight is defeated.
+- RS & BS: Red & Blue Sarcophagi - each side of the pyramid has a room with a red or blue sarcophagus, adorned with a jewel of the opposite color. You'll need to visit both rooms (order doesn't matter). In the second sarcophagus room, the protagonist gets an idea, and takes the jewel from the sarcophagus. Head back to the other sarcophagus room to swap jewels, then hike back once more to make everything match up. Once the jewels are lain into their matching sarcophagi, you'll hear a dull sound from afar.
+- LR & LB: Locked Red & Blue Doors - these are what open after completing the sarcophagi puzzle. Go through point LR (west) first to advance the plot.
+- D: Demons - another group of six weak monsters to beat. You'll free the armorer Lara (Laala?), who does not know the password for this floor, but suggests her captured friend Layla might. Laala (Lara?) also mentions a sword hidden in a pillar on this floor before heading back to town to reopen her shop.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306845.png">
+
+<big><pre>
+[Laala Rescued (5)](https://retroachievements.org/achievement/277128)
+_Rescued Laala from the demons._
+</pre></big>
+- FS: Food Storage - here's where you'll rescue Layla from another group of six weak monsters. She'll give you the password to this floor's Dragon Knight room, as well as tag along to help you beat him.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306846.png">
+
+<big><pre>
+[Layla Rescued (5)](https://retroachievements.org/achievement/277129)
+_Rescued Layla from the berserkers._
+</pre></big>
+
+Now's a good time to go back to the city and check out the re-opened armor shop. It's now the third option under the Move menu, after "Climb the Tower" and "Weapon Store"; "Temple" has been pushed into the second row alongside "Castle" and "Prophet". The menus are largely identical to the weapon shop's, but there are no swords available - instead, there are more powerful armors than can be had at the weapon store. Skip the Steel Armor, you'll get one for free in a moment.
+
+When you return, take the stairs up to 4F to more easily reach the pillars area. All pillars have false walls (shown in green), now passable with Lara's info. You can find:
+- LT: Lightning Traps (bad)
+- HC: Hidden Chest - contains a set of Steel Armor
+- G: Graffiti - mentions the hidden White Sword, and suggests that it should be brought to the Dwarf blacksmith on Floor 5 if found
+- WS: White Sword (the most important thing to find here)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306844.png">
+
+<big><pre>
+[Legendary Sword (2)](https://retroachievements.org/achievement/277127)
+_Find the hidden white sword._
+</pre></big>
+
+Now for the Dragon Knight door - head through point LB to reach it. I had become overleveled through basic exploration at this point, so the Yellow Dragon didn't stand a chance.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306847.png">
+
+<big><pre>
+[Yellow Gem Bearer (10)](https://retroachievements.org/achievement/277130)
+_Defeat the yellow knight on floor four._
+</pre></big>
 
 
+# 5) Tables and Notes
+
+The tables below include all equipment and their benefits... however, I'm wondering if character Level affects those stat gains? At Level 1, the Leather Hat didn't seem to do anything, but I got a +1 DEF boost at Level 3. Maybe a mistake on my part. In any case, just keep working your way up to better equipment.
+
+**Swords**
+
+| Image | Name | STR | Cost |
+| :-- | :-: | :-: | :-: |
+| <img width="80" height="auto" alt="image" src="https://github.com/user-attachments/assets/9f8f0012-3e6f-42ab-871f-582ef106332d" /> | Dagger | +2 | 30G |
+| <img width="110" height="auto" alt="image" src="https://github.com/user-attachments/assets/cba433e3-a77a-4e9f-85f1-c7896dd111b5" /> | Copper Sword | +4 | 250G |
+| <img width="160" height="auto" alt="image" src="https://github.com/user-attachments/assets/1f8b4b95-7e40-45a5-a9bc-a9ee181d8049" /> | Long Sword | +9 | 1000G |
+| <img width="160" height="auto" alt="image" src="https://github.com/user-attachments/assets/21027572-360c-4f5e-9192-a5dd1a3d0aa6" /> | Power Sword | +19 | 3000G |
+| <img width="175" height="auto" alt="image" src="https://github.com/user-attachments/assets/a3d28217-a233-4ec7-9a55-52a5537f4d25" /> | Silver Sword | +48 | 6500G |
+| <img width="195" height="auto" alt="image" src="https://github.com/user-attachments/assets/a2ee050c-666d-411c-be92-0f9f77a28681" /> | Crystal Sword | ? | 11000G |
+
+**Helmets**
+
+| Image | Name | DEF | Cost |
+| :-- | :-: | :-: | :-: |
+| <img width="125" height="auto" alt="image" src="https://github.com/user-attachments/assets/29dae78c-c8d6-41e3-9ba3-48e677dac02d" /> | Leather Hat | +1 | 50G |
+| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/0447a8e3-134c-4daa-8a74-50682b716b69" /> | Copper Helmet | +2 | 250G |
+| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/bcb6b922-151c-4f88-abd9-57549eb9fb13" /> | Iron Helmet | +5 | 900G |
+| | Steel Helmet | +21 | 2000G | 
+| | Silver Helmet | ? | 5500G |
+| | Evading Beetle | ? | 9500G |
+(The last one is a strange translation, no idea what this is supposed to be called if not "Crystal Helmet")
+
+**Armor**
+
+| Image | Name | DEF | Cost |
+| :-- | :-: | :-: | :-: |
+| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/9bcf8a5f-a5c1-42e7-81ad-002e261e8524" /> | Leather Armor | +2 | 70G |
+| <img width="140" height="auto" alt="image" src="https://github.com/user-attachments/assets/1bd05250-534a-41b3-a1de-484e08f79caf" /> | Scale Armor | +5 | 550G |
+| <img width="175" height="auto" alt="image" src="https://github.com/user-attachments/assets/68a96e11-aba2-4f80-8ccb-e0be13a2da81" /> | Chain Mail | +12 | 2000G |
+| | Steel Armor | +27 | 5500G |
+| | Silver Armor | ? | 9000G |
+| | Crystal Armor | ? | 15000G |
+
+**Shields**
+
+| Image | Name | DEF | Cost |
+| :-- | :-: | :-: | :-: |
+| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4d56783-ebf7-46fb-bea0-c32f671e0b0d" /> | Wooden Shield | +1 | 60G |
+| <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/dcfd8328-7481-4bed-93f4-2152f56def80" /> | Leather Shield | +3 | 300G |
+| <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/d81a513e-6bea-41ee-aeb6-87809049be11" /> | Scale Shield | +7 | 950G |
+| | Steel Shield | +23 | 2500G |
+| | Silver Shield | ? | 5000G | 
+| | Crystal Shield | ? | 10000G |
 
 
 Notes:
@@ -176,6 +329,7 @@ Notes:
 | 3 | 7 | 2 |
 | 4 | 9 | 3 |
 | 5 | x | 3 |
+| 6 | x | 4 |
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265861.png">
