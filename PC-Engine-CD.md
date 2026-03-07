@@ -2,7 +2,4 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
-|Title|Type of guide with link to it|RA Game ID with link to page
-
-**Currently nothing, but you can fix that.** \:\-\)  
-_Please replace the template line and remove all text below when you do. \<3_
+| Dragon Knight & Graffiti | [Full](https://github.com/RetroAchievements/guides/wiki/Dragon-Knight-&-Graffiti-(PCE%E2%80%90CD)) | [22065](https://retroachievements.org/game/22065)
