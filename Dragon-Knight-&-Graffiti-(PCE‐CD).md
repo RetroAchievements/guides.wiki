@@ -10,7 +10,7 @@ A cutscene will play upon booting the game. After this, the title screen will sh
 <img width="350" height="auto" alt="trans_title" src="https://github.com/user-attachments/assets/c2e9c883-fa16-4d69-abb4-3f29f97e7c23" /><br>
 - Start begins a new game
 - Continue lets you load a saved game
-- Graffiti Mode lets you view game artwork
+- Graffiti Mode lets you view game artwork - there are no achievements associated with this mode
 
 Another cutscene will play (or you can skip it), and you'll be at the top-level menu for "The City of Departure" (a rough Google translation):<br>
 <img width="475" height="auto" alt="trans_city-1" src="https://github.com/user-attachments/assets/66fbd6d7-8ae0-4fec-a8a8-4a7d28d4e3c0" /><br>
