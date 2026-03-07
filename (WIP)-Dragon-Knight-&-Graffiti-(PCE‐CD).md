@@ -261,7 +261,7 @@ When you return, take the stairs up to 4F to more easily reach the pillars area.
 _Find the hidden white sword._
 </pre></big>
 
-Now for the Dragon Knight door - head through point LB to reach it. I had become overleveled through basic exploration at this point, so the Yellow Dragon didn't stand a chance.
+Now for the Dragon Knight door - head through point LB to reach it. I had become overleveled through basic exploration at this point, so the Yellow Dragon didn't stand a chance.<br>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306847.png">
 
 <big><pre>
@@ -269,6 +269,47 @@ Now for the Dragon Knight door - head through point LB to reach it. I had become
 _Defeat the yellow knight on floor four._
 </pre></big>
 
+Layla will leave you here. Use the elevator to reach Floor 5.
+
+## Floor 5
+
+[[[add_map]]]
+
+Points of interest:
+- DC: Demon City Entrance - walk all the way around to this door so that you can learn that it's locked. After that, return to the city and visit the Temple. The priestess Rusa will tell you that her daughter Luna has been kidnapped - she'll give you the key that the monsters dropped on their way out (plus a free MP refill). Return to point DC and use the key to enter.
+- M: Maria - find her in the bathhouse and rescue her from some more weak enemies. She'll tell you the rumor about a little girl selling matches in town, and that women are being forced to work at a nearby establishment.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/307531.png">
+
+<big><pre>
+[Maria Rescued (5)](https://retroachievements.org/achievement/277513)
+_Rescue Maria from the skeletons and giants._
+</pre></big>
+- MG: Little Match Girl - she's at the end of the alley just behind the bathhouse. This isn't much of a rescue... just watch the scene to unlock:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306848.png">
+
+<big><pre>
+[Match Girl Rescued (2)](https://retroachievements.org/achievement/277131)
+_Rescued Match Girl from the darkness._
+</pre></big>
+- LS: "Legitimate Store" - this is the place Maria was referring to. Walk up to this door and a monster will stop you (no humans allowed, apparently). Battle six weak demons and barge your way in.
+- S: Sheila - find Sheila in the back, held hostage by another six enemies. Rescue her and she'll tell you about another woman (the Prophet's granddaughter, apparently) needing rescued from "Club Ogeman".
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306849.png">
+
+<big><pre>
+[Sheila Rescued (5)](https://retroachievements.org/achievement/277132)
+_Rescued Sheila from the berserkers and skeletons._
+</pre></big>
+- DB: Dwarf Blacksmith - enter the blacksmith shop to learn some of the history behind the White Sword. The Dwarf also saw Luna being taken into the nearby temple - he gives you a passphrase to open up a secret area inside.
+- CO: Just like point LS, you'll be sent into an easy battle as you approach this door. Go inside the building afterwards.
+- SO: Another battle, another rescue. Sosha will give you a haraigushi (a Shinto tool used for demon purification rituals), which she says is useful for removing curses and magical seals.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/306850.png">
+
+<big><pre>
+[Sosha Rescued (5)](https://retroachievements.org/achievement/277133)
+_Rescued Sosha from the chaos and skeletons._
+</pre></big>
+- A: Altar - approach this spot and the protagonist will use the passphrase provided by the Dwarf. This opens the door allowing you deeper into the temple area.
+- DK: Dragon Knight - in the depths of the temple, you'll find the fifth Dragon Knight performing some kind of ritual on Luna. After some back and forth, the battle with the Black Dragon will commence... and he's really tough! At Level 21, I got wiped in a few attacks.
 
 # 5) Tables and Notes
 
@@ -293,7 +334,7 @@ The tables below include all equipment and their benefits... however, I'm wonder
 | <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/0447a8e3-134c-4daa-8a74-50682b716b69" /> | Copper Helmet | +2 | 250G |
 | <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/bcb6b922-151c-4f88-abd9-57549eb9fb13" /> | Iron Helmet | +5 | 900G |
 | | Steel Helmet | +21 | 2000G | 
-| | Silver Helmet | ? | 5500G |
+| | Silver Helmet | +40 | 5500G |
 | | Evading Beetle | ? | 9500G |
 (The last one is a strange translation, no idea what this is supposed to be called if not "Crystal Helmet")
 
@@ -316,7 +357,7 @@ The tables below include all equipment and their benefits... however, I'm wonder
 | <img width="100" height="auto" alt="image" src="https://github.com/user-attachments/assets/dcfd8328-7481-4bed-93f4-2152f56def80" /> | Leather Shield | +3 | 300G |
 | <img width="135" height="auto" alt="image" src="https://github.com/user-attachments/assets/d81a513e-6bea-41ee-aeb6-87809049be11" /> | Scale Shield | +7 | 950G |
 | | Steel Shield | +23 | 2500G |
-| | Silver Shield | ? | 5000G | 
+| | Silver Shield | +42 | 5000G | 
 | | Crystal Shield | ? | 10000G |
 
 
