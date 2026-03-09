@@ -418,3 +418,21 @@ Fail to complete Job 62 - Help Hunter Back from Darkside.
 ```
 
 Lose either of the first two battles before you face Gengal.  Both have the same outcome either way.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/672129.png">
+
+```
+Survived the Monster Gauntlet [5]
+Complete Job 63 - Scout the Site of a New Inn!
+```
+
+This should be familiar enough after multiple requests from this family, but yet again the party will fall for it and all will take the tonic.  Win all three battles and you'll complete this.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/672130.png">
+
+```
+Too Many Monsters [3]
+Fail to complete Job 63 -Scout the Site of a New Inn!
+```
+
+Lose any of the battles and the party will fail.  The ending is the same no matter which battle is lost.
