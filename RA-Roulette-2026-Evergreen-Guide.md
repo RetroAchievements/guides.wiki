@@ -126,6 +126,7 @@ _Obtain the Ryu Book II_
 _Max out the experience points for the Polar Star._
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339197.png">
 
@@ -134,7 +135,16 @@ _Max out the experience points for the Polar Star._
 _Destroy all the boxes in "Lido-Deck Dash" with no cheats enabled_
 </pre></big>
 
-    
+Estimated Time: 4-6 hours | Difficulty: 3/10
+
+This one requires beating the entire game, which will unlock a bonus stage at the very end. In that stage, use Eve to destroy every box.
+
+You can skip all the boxes and artifacts in the rest of the game, even if you want to 100% it, as you can always re-play the level. But, if you want to rush through to get to the end, you can just play normally.
+
+Tip from [foiebump](https://retroachievements.org/user/foiebump): If you wanna hurry things along a little, the fastest way through most of the levels is to go in and out of your box form repeatedly as it gives you alot of speed.
+
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459552.png">
 
 <big><pre>
