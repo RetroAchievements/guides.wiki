@@ -1,0 +1,151 @@
+Welcome to the RA Roulette 2026 Evergreen Guide. As the event is currently ongoing, this is a work in progress until the event concludes in January 2027.
+
+Below are mostly compiled from various users of the RetroAchievements Discord server.
+
+It is highly recommended to do <kbd>CTRL</kbd>+<kbd>F</kbd> (or <kbd>CMD</kbd>+<kbd>F</kbd>) to find the achievement you need help with. These  should be in display order as well. Maybe!
+
+[View the current event here!](https://retroachievements.org/event/200-ra-roulette-2026)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/08862.png">
+
+<big><pre>
+[Heavenly Trial](https://retroachievements.org/achievement/579123) from [Jackie Chan's Action Kung Fu (NES)](https://retroachievements.org/game/1758)
+_Visit the cloud-jumping special stage_
+</pre></big>
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/24073.png">
+
+<big><pre>
+[Rajah](https://retroachievements.org/achievement/579124) from [Shaq-Fu (SNES)](https://retroachievements.org/game/1150)
+_Finish Duel mode as Rajah on Easy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/537445.png">
+
+<big><pre>
+[Kudos](https://retroachievements.org/achievement/579125) from [\~Homebrew~ Wordyl (GB)](https://retroachievements.org/game/21929)
+_Guess the word on the third try_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185282.png">
+
+<big><pre>
+[Rare View](https://retroachievements.org/achievement/579126) from [Mega Man Zero 4 (GBA)](https://retroachievements.org/game/784)
+_Get through the Area Zero in pursuit of Dr.Weil_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/413338.png">
+
+<big><pre>
+[Fisherman](https://retroachievements.org/achievement/579127) from [Rainy Day Games (A2)](https://retroachievements.org/game/25207)
+_Win a game of Go Fish on Smart or higher difficulty_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/635194.png">
+
+<big><pre>
+[Land of the Dead](https://retroachievements.org/achievement/579128) from [Shin Megami Tensei (SNES)](https://retroachievements.org/game/819)
+_Help Ozuno in underworld_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/533459.png">
+
+<big><pre>
+[Let's Get Outta Here!](https://retroachievements.org/achievement/579129) from [The Goonies (MSX)](https://retroachievements.org/game/25185)
+_Complete Stage 2_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/555684.png">
+
+<big><pre>
+[Special Green Perfection](https://retroachievements.org/achievement/579130) from [Sonic Mega Collection Plus (PS2)](https://retroachievements.org/game/20255)
+_[S3] Get a Perfect on Special Stage 1 without using level select or debug mode_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
+
+<big><pre>
+[Don't Worry Teddy!](https://retroachievements.org/achievement/579131) from [Mr. Bean (PS2)](https://retroachievements.org/game/22609)
+_Congratulations! You have saved Teddy and completed the game!_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309177.png">
+
+<big><pre>
+[A True Leader](https://retroachievements.org/achievement/579132) from [Pokémon Mystery Dungeon: Red Rescue Team (GBA)](https://retroachievements.org/game/2816)
+_Recruit 150 Pokémon to your team._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497022.png">
+
+<big><pre>
+[Stay Ahead of the Game](https://retroachievements.org/achievement/579133) from [Car Race (ELEK)](https://retroachievements.org/game/24684)
+_Pass your 40th opponent._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/522831.png">
+
+<big><pre>
+[Aztec Power](https://retroachievements.org/achievement/579134) from [~Hack~ The Legend of Zelda: Time Lost (N64)](https://retroachievements.org/game/30717)
+_Complete the Aztec Grotto dungeon_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263403.png">
+
+<big><pre>
+[Ryu Book II](https://retroachievements.org/achievement/579135) from [.hack//Infection (PS2)](https://retroachievements.org/game/19021)
+_Obtain the Ryu Book II_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560245.png">
+
+<big><pre>
+[Welcome to the Polar Express](https://retroachievements.org/achievement/579136) from [\# ~Homebrew~ Cave Story (PSP)](https://retroachievements.org/game/29730)
+_Max out the experience points for the Polar Star._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339197.png">
+
+<big><pre>
+[Lido-Deck Dash Box Destroyer](https://retroachievements.org/achievement/579137) from [Wall-E (PS2)](https://retroachievements.org/game/20617)
+_Destroy all the boxes in "Lido-Deck Dash" with no cheats enabled_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459552.png">
+
+<big><pre>
+[Artwork 9 - Sponge Van Gogh](https://retroachievements.org/achievement/579138) from [SpongeBob SquarePants: Lights, Camera, Pants! (PS2)](https://retroachievements.org/game/20249)
+_Get 120 or more points in Mother of Pearl (Bronze)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221996.png">
+
+<big><pre>
+[Rock the Boat](https://retroachievements.org/achievement/579139) from [\~Hack~ Final Fantasy ++ (NES)](https://retroachievements.org/game/7924)
+_Obtain the Canoe_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/608353.png">
+
+<big><pre>
+[Drunken Brawling](https://retroachievements.org/achievement/579140) from [Fatal Fury F-Contact (NGP)](https://retroachievements.org/game/14249)
+_Beat the game using only Joe on default settings._
+</pre></big>
