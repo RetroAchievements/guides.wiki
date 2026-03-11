@@ -6,6 +6,8 @@ It is highly recommended to do <kbd>CTRL</kbd>+<kbd>F</kbd> (or <kbd>CMD</kbd>+<
 
 [View the current event here!](https://retroachievements.org/event/200-ra-roulette-2026)
 
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/08862.png">
 
 <big><pre>
@@ -13,7 +15,7 @@ It is highly recommended to do <kbd>CTRL</kbd>+<kbd>F</kbd> (or <kbd>CMD</kbd>+<
 _Visit the cloud-jumping special stage_
 </pre></big>
 
-
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/24073.png">
 
@@ -22,6 +24,7 @@ _Visit the cloud-jumping special stage_
 _Finish Duel mode as Rajah on Easy_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/537445.png">
 
@@ -30,6 +33,11 @@ _Finish Duel mode as Rajah on Easy_
 _Guess the word on the third try_
 </pre></big>
 
+Estimated Time: < 5 minutes | Difficulty: Easy
+
+You just need to play Wordle and get the answer on the third try. Simple!
+
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185282.png">
 
