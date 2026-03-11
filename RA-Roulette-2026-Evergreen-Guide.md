@@ -46,6 +46,7 @@ You just need to play Wordle and get the answer on the third try. Simple!
 _Get through the Area Zero in pursuit of Dr.Weil_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/413338.png">
 
@@ -54,6 +55,7 @@ _Get through the Area Zero in pursuit of Dr.Weil_
 _Win a game of Go Fish on Smart or higher difficulty_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/635194.png">
 
@@ -62,6 +64,7 @@ _Win a game of Go Fish on Smart or higher difficulty_
 _Help Ozuno in underworld_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/533459.png">
 
@@ -70,6 +73,7 @@ _Help Ozuno in underworld_
 _Complete Stage 2_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/555684.png">
 
@@ -78,6 +82,7 @@ _Complete Stage 2_
 _[S3] Get a Perfect on Special Stage 1 without using level select or debug mode_
 </pre></big>
 
+---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
 
@@ -86,6 +91,7 @@ _[S3] Get a Perfect on Special Stage 1 without using level select or debug mode_
 _Congratulations! You have saved Teddy and completed the game!_
 </pre></big>
 
+---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309177.png">
 
@@ -94,6 +100,7 @@ _Congratulations! You have saved Teddy and completed the game!_
 _Recruit 150 Pokémon to your team._
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497022.png">
 
@@ -102,6 +109,7 @@ _Recruit 150 Pokémon to your team._
 _Pass your 40th opponent._
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/522831.png">
 
@@ -110,6 +118,7 @@ _Pass your 40th opponent._
 _Complete the Aztec Grotto dungeon_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263403.png">
 
@@ -118,11 +127,12 @@ _Complete the Aztec Grotto dungeon_
 _Obtain the Ryu Book II_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560245.png">
 
 <big><pre>
-[Welcome to the Polar Express](https://retroachievements.org/achievement/579136) from [\# ~Homebrew~ Cave Story (PSP)](https://retroachievements.org/game/29730)
+[Welcome to the Polar Express](https://retroachievements.org/achievement/579136) from [\~Homebrew~ Cave Story (PSP)](https://retroachievements.org/game/29730)
 _Max out the experience points for the Polar Star._
 </pre></big>
 
@@ -152,6 +162,7 @@ Tip from [foiebump](https://retroachievements.org/user/foiebump): If you wanna h
 _Get 120 or more points in Mother of Pearl (Bronze)_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221996.png">
 
@@ -160,6 +171,7 @@ _Get 120 or more points in Mother of Pearl (Bronze)_
 _Obtain the Canoe_
 </pre></big>
 
+---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/608353.png">
 
