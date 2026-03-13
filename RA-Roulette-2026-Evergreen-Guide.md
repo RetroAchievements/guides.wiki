@@ -179,3 +179,7 @@ _Obtain the Canoe_
 [Drunken Brawling](https://retroachievements.org/achievement/579140) from [Fatal Fury F-Contact (NGP)](https://retroachievements.org/game/14249)
 _Beat the game using only Joe on default settings._
 </pre></big>
+
+Estimated time: 5-10 minutes | Difficulty: 1/10
+
+A tip from [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes this cheevo trivial. Simply set your turbo button to A (with a period of 3 and cycle half period) and mash/hold forward. The AI can do little to fight back, and soon enough, the cheevo is yours.
