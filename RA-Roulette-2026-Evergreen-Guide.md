@@ -169,11 +169,15 @@ The mini game in this achievement is unlocked in the game's "audition mode" afte
 This game is not the most complex in the world, and you do not even have to win the minigames to beat the campaign, but there is a way to speed things up.
 
 The AFK method:
--Set the AI to the hardest (smart) difficulty (I do not know if player difficulty alters anything, so set that to the highest difficulty as well).
--Fast forward through the minigames, and with little to no further input, let the AI win.
--At least one character needs to cross the given score threshold to progress the story (~12,000 points over three minigames).
--If the AI with the most points is on the 2 player game on your side, restart the game until they are no longer your teammate.
--For the soccer game in particular: make sure to score your own goals, as the AI struggles to enough goals to meet the point requirements.
+* Set the AI to the hardest (smart) difficulty (I do not know if player difficulty alters anything, so set that to the highest difficulty as well).
+* Fast forward through the minigames, and with little to no further input, let the AI win.
+* At least one character needs to cross the given score threshold to progress the story (~12,000 points over three minigames).
+* If the AI with the most points is on the 2 player game on your side, restart the game until they are no longer your teammate.
+* For the soccer game in particular: make sure to score your own goals, as the AI struggles to enough goals to meet the point requirements.
+
+Some other things to note:
+* There has been several accounts of this game crashing frequently. This is usually after the game has saved, so thankfully no progress has been undone, but it could be an annoyance.
+* As [SnowWolf](https://retroachievements.org/user/SnowWolf) pointed out, there were flashing lights observed within one of Mrs. Puff's levels. Please be aware if you are sensitive to flashing lights.
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221996.png">
