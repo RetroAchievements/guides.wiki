@@ -162,6 +162,18 @@ Tip from [foiebump](https://retroachievements.org/user/foiebump): If you wanna h
 _Get 120 or more points in Mother of Pearl (Bronze)_
 </pre></big>
 
+Estimated Time: 2-3 hours | Difficulty: 4/10 | **Missable**
+
+The mini game in this achievement is unlocked in the game's "audition mode" after beating the bronze story campaign. **Make sure not to progress onto the silver story campaign, as doing so will make the cheevo unavailable.**
+
+This game is not the most complex in the world, and you do not even have to win the minigames to beat the campaign, but there is a way to speed things up.
+
+The AFK method:
+-Set the AI to the hardest (smart) difficulty (I do not know if player difficulty alters anything, so set that to the highest difficulty as well).
+-Fast forward through the minigames, and with little to no further input, let the AI win.
+-At least one character needs to cross the given score threshold to progress the story (~12,000 points over three minigames).
+-If the AI with the most points is on the 2 player game on your side, restart the game until they are no longer your teammate.
+-For the soccer game in particular: make sure to score your own goals, as the AI struggles to enough goals to meet the point requirements.
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221996.png">
@@ -180,6 +192,6 @@ _Obtain the Canoe_
 _Beat the game using only Joe on default settings._
 </pre></big>
 
-Estimated time: 5-10 minutes | Difficulty: 1/10
+Estimated Time: 5-10 minutes | Difficulty: 1/10
 
 A tip from [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes this cheevo trivial. Simply set your turbo button to A (with a period of 3 and cycle half period) and mash/hold forward. The AI can do little to fight back, and soon enough, the cheevo is yours.
