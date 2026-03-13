@@ -187,6 +187,26 @@ Some other things to note:
 _Obtain the Canoe_
 </pre></big>
 
+Estimated Time: 2-4 hours | Difficulty: 5/10
+
+This achievement is story progression based, so it may be easier or harder depending on how much Final Fantasy 1 knowledge is present coming in. While the hack is mostly similar to retail FF1, there are a few notable differences in class, equipment, etc that are catalogued in the hack's supplemental material.
+
+For this guide, the party members consisted of three moogles (which replace the original game's monks) and a fighter, although different combinations may be faster.
+
+A step by step guide for this achievement was provided by [Olafur](https://retroachievements.org/user/Olafur):
+
+1. Go into town, suit up, then head northwest and kill Garland
+2. Talk to king to open bridge, then head towards the next town.
+3. Suit up, kill the pirates to get boat.
+4. Sail south, head to Marsh Cave in the southwest to find the Crown [Level ~8].
+5. Head to castle north of the cave and kill Astos to get Eye.
+6. Go to the place located northeast of the starting town, give Eye to get Herb.
+7. Go to castle south of the starting town, talk to the NPC next to the sleeping prince. Then, talk to sleeping prince to get Magic Key.
+8. Go to the starting castle, find the door with six chests. Open the leftmost one to get T.N.T.
+9. Sail west and enter the Mount Duergar. Talk to the southernmost one to open the rest of the sea and the ability to lazy level grind. Pack a bunch of sleeping bags if you want to grind a bunch while doing as little as possible [Level ~16].
+10. When ready, go to the Earth Cave, get to the bottom and purify the first crystal.
+11. Finally, head to the southeastern most town, talk to the wizards on the right side and you should get the canoe.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/608353.png">
