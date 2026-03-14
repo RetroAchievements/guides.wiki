@@ -279,4 +279,13 @@ For the end of level sections with the lower perspective, allow the cars to appr
 
 A crucial strategy that [Olafur](https://retroachievements.org/user/Olafur) point out was to exploit car passing mechanics. Whenever you pass a car in front of you, you gain 500 points, yet you do not lose any points by falling behind. Thus, repeatedly slowing down to drop a position only to speed back up to pass the vehicle once more can easily rack up some points. This could be done with two cars, but is only recommended at the start of stage 1 as the two cars are side by side with one another, other wise, just do this with one other car. For the first part of the stage 1, the left side of the track is the most clear, so you want to be at the left edge as you repeatedly pass the vehicle. The most optimal timing was to stop pressing A as soon as the position increased, then start holding A once again when the speedometer reads somewhere in the 70s, and repeat.
 
+Here are some movement tips from [MegaDriveCD32x](https://retroachievements.org/user/MegaDriveCD32x) which may help:
+
+Gas (A) = full speed
+Brake (B) = slows you down (never fully stops)
+Hold both A + B = perfect middle speed
+holding both buttons makes your speed exactly the same as the opposing cars. You can cruise through curves while sandwiched between two of them with zero trouble.
+Speed up behind a car, then instantly slam both buttons right before you reach it. Your speed matches theirs immediately, the other car loses all horizontal movement (it stops turning completely), and you can just swerve around and pass on either side.
+I used to try getting super close to freeze their turning, but the timing was always off — let off the gas even a little and they’d start turning again. Slamming both buttons solves that instantly by locking your speed to theirs.
+
 ---
