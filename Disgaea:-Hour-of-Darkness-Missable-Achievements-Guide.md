@@ -6,6 +6,8 @@ _Disgaea 1_ is the follow-up title to other entries from Nippon Ichi Software su
 
 The biggest downside to _Disgaea 1_ is that animations cannot be skipped, meaning you have to sit through all of the animations from movement, attacks, and spells. Later entries allow you to turn off these animations, but no such luck here. You’ll need a lot of patience to get through this without that quality of life feature present. Other than that, I’ll just cover some basic gameplay mechanics to help with your long-term planning, but I don’t intend on explaining every last minutia or else I’ll be here all day. If you’re a newcomer, it’s best to just ease into leveling up like in a standard JRPG, then discover what the game has to offer through your own research.
 
+**_There will be some story spoilers involved going forward, particularly with character recruitment. If you wish to enjoy the story for the first time, please stop reading here._**
+
 ***
 
 # BASIC GAMEPLAY & ROUTING
@@ -53,8 +55,6 @@ Another thing you will want to plan for is the various main story endings. Some 
 Remember that you must do the majority of the missable challenges in the first cycle of the story. If you get an ending and opt to start a new story cycle, you will lose out on these achievements. Should you get bad ending achievements like **Ah, My Magnificant Life** or **Tragic Marionette**, don’t write over your first cycle file! Either reset, or save in a different slot to preserve your first cycle run. Starting a new cycle only serves to keep these endings in the records. Keep this info in the back of your mind so I can avoid being redundant throughout the guide.
 
 I think those are all the basics I’ll cover. I’ll leave it up to you to learn the in-depth mechanics. Just be sure to specifically search for “Disgaea: Hour of Darkness”, since this game has several ports like _Disgaea: Afternoon of Darkness_ or _Disgaea DS_ that adapt the core mechanics, and you don’t want to get confused between them. Now let’s dive into the missable achievements themselves. Note that there are some non-missable challenges thrown in as well, so I’ve marked everything as either _Missable_ or _Not Missable_. I’m writing these strategies with the assumption that you haven’t grinded like crazy and want to progress through the story with standard levels.
-
-**_There will be some story spoilers involved going forward, particularly with character recruitment. If you wish to enjoy the story for the first time, please stop reading here._**
 
 ***
 
