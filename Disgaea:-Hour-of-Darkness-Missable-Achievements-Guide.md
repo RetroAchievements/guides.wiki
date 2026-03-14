@@ -17,6 +17,7 @@ You will want to look into numerous aspects such as unlocking generic units for 
 * leveling up a humanoid unit’s Fist weapon mastery to 20 to unlock Big Bang, which is easily one of the best skills in the entire game, but comes at a very high SP cost
 * likewise with Sword mastery to 10 to obtain Winged Slayer, though you need an empty panel three spaces behind the user
 * Jennifer comes with the exclusive skill Cosmic Arrow which is functionally the same as Big Bang, but it is only for her. She is able to equip any weapon she wants and still be able to use this though, plus the SP cost is a lot lower compared to Big Bang’s
+* Kurtis also has the exclusive skill Nuclear Fusion, which has the same drawback as Winged Slayer of needing three empty spaces open directly behind him. Since he's a Prinny, he can't be thrown around to adjust his position, or else he will explode
 * mages leveling up magic to acquire the 3 x 3 range as the spell’s final range selection. This is the only option for monster units since the skills they learn are fixed, depending on what class they are. I generally don’t use monsters other than units the story gives, so I don’t bother with this
 
 **Desirable Specialists**
