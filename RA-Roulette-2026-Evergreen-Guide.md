@@ -219,3 +219,32 @@ _Beat the game using only Joe on default settings._
 Estimated Time: 5-10 minutes | Difficulty: 1/10
 
 A tip from [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes this cheevo trivial. Simply set your turbo button to A (with a period of 3 and cycle half period) and mash/hold forward. The AI can do little to fight back, and soon enough, the cheevo is yours.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/656615.png">
+
+<big><pre>
+[Raceway Rampage](https://retroachievements.org/achievement/579141) from [Shin Combat Choro Q (PS2)](https://retroachievements.org/game/20743)
+_Achieve victory in every Bacherit arena_
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158622.png">
+
+<big><pre>
+[Birthright](https://retroachievements.org/achievement/579142) from [Wolverine: Adamantium Rage (SNES)](https://retroachievements.org/game/1329)
+_Make your way through the Hand HQ and defeat Lady Deathstrike_
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/29020.png">
+
+<big><pre>
+[25k](https://retroachievements.org/achievement/579143) from [Zippy Race (NES)](https://retroachievements.org/game/4788)
+_Get 25.000 points!_
+</pre></big>
+
+---
