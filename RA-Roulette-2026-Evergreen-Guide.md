@@ -15,6 +15,10 @@ It is highly recommended to do <kbd>CTRL</kbd>+<kbd>F</kbd> (or <kbd>CMD</kbd>+<
 _Visit the cloud-jumping special stage_
 </pre></big>
 
+Estimated Time: < 5 minutes | Difficulty: Easy
+
+This is a secret section right at the beginning.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/24073.png">
@@ -23,6 +27,16 @@ _Visit the cloud-jumping special stage_
 [Rajah](https://retroachievements.org/achievement/579124) from [Shaq-Fu (SNES)](https://retroachievements.org/game/1150)
 _Finish Duel mode as Rajah on Easy_
 </pre></big>
+
+Estimated Time: Long | Difficulty: Normal/Hard
+
+Thankfully you only need to play on Easy! Make sure you set it to Easy as well. Here's some various tips provided from players:
+
+* [ArtikSkarab](https://retroachievements.org/user/ArtikSkarab): Holding towards your opponent and mashing A should allow you to stunlock most of your fights, especially the later rounds one.
+* [Olafur](https://retroachievements.org/user/Olafur): A small addition to that, pay a little extra attention to the mummy, because he can teleport behind you.
+* [Jabbawocky](https://retroachievements.org/user/Jabbawocky): Also if you're using a jump kick strategy, the Mummy also has an air attack that counters your own and damages you quite badly. Try to keep the fight on the ground.
+* [Ghosty](https://retroachievements.org/user/Ghosty): Set the difficulty to Easy and the round time limit to 10 seconds in the settings before you start. All you need is more damage on them than you when the timer runs out.
+* [ChrisBGR](https://retroachievements.org/user/ChrisBGR): I found it pretty easy to win by KO with: Jump kick (light kick with B, or heavy kick with A didn't seem to make a huge difference), Crouching kick until the enemy is out of range, repeat. This worked even against the final boss (Mummy), but I had to be mindful of dodging his attacks. Rajah's attacks come out pretty quick, so you should be pressing kick immediately after your jump. For all non-mummy enemies, this will damage the enemy at least as much as you get hurt if you both jump kick, and they won't do this every time.  With the mummy, I found that he doesn't use his jump attack that frequently (at least on Easy). 
 
 ---
     
