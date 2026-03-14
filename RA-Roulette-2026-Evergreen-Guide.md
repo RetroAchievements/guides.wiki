@@ -247,4 +247,14 @@ _Make your way through the Hand HQ and defeat Lady Deathstrike_
 _Get 25.000 points!_
 </pre></big>
 
+Estimated Time: 0.5-2 hours | Difficulty: 5/10
+
+In this game, you progress through the different races when you have enough fuel, with the placements largely being end of level point bonuses. Every time you crash, you're going to lose a chunk of fuel. As such, it is crucial to pick up fuel canisters (the blue barrels) as well as avoid crashing (generally two was the maximum amount of crashes that would have enough fuel to continue).
+
+The achievement is usually unlocked either the second or third stage. This game's stages are the same every time, so remember the path to maximize your fuel efficiency. On stage 1, the fuel cans are all towards the right, while stage 2's fuel alternates between left and right, etc.
+
+For the end of level sections with the lower perspective, allow the cars to approach close enough before swerving away. Accelerating may help with this timing.
+
+A crucial strategy that [Olafur](https://retroachievements.org/user/Olafur) point out was to exploit car passing mechanics. Whenever you pass a car in front of you, you gain 500 points, yet you do not lose any points by falling behind. Thus, repeatedly slowing down to drop a position only to speed back up to pass the vehicle once more can easily rack up some points. This could be done with two cars, but is only recommended at the start of stage 1 as the two cars are side by side with one another, other wise, just do this with one other car. For the first part of the stage 1, the left side of the track is the most clear, so you want to be at the left edge as you repeatedly pass the vehicle. The most optimal timing was to stop pressing A as soon as the position increased, then start holding A once again when the speedometer reads somewhere in the 70s, and repeat.
+
 ---
