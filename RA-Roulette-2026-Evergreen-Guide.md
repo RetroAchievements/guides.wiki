@@ -245,6 +245,12 @@ A tip from [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) m
 _Achieve victory in every Bacherit arena_
 </pre></big>
 
+Estimated Time: ~1 hour | Difficulty: 3/10
+
+The Bacherit area is unlocked fairly early on in the story mode, so generally follow a walkthrough up until unlocking the area. Some of the biggest takeaways is to buy a CPU 2 as well as strong armor early on, as well as the single missile for the boss fight in Naldnick. Keep in mind you have to equip the items in the garage (as well as save your game). Also, you can press the select button to skip cutscenes.
+
+For the arena missions, [Verros](https://retroachievements.org/user/Verros) reccomended to use the MachCharge Engine and 16-Missile Sub Weapon B. With these items equipped, the expert racing arena as well as the battle arena are pretty simple.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158622.png">
