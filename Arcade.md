@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Bomber Man World|[Full](Bomber-Man-World-(Arcade))|[11995](https://retroachievements.org/game/11995)
 |Crazy Kong|[Full](Crazy-Kong-(Arcade))|[15758](https://retroachievements.org/game/15758)
 |Defender|[Full](Defender-(Arcade))|[15020](https://retroachievements.org/game/15020)
 |Super Locomotive|[Full](Super-Locomotive-(Arcade))|[12446](https://retroachievements.org/game/12446)
