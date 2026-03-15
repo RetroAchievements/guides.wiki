@@ -36,14 +36,15 @@ Be aware that if your account has been made recently and you receive an error up
 List of platforms with guides:
 
 ### Nintendo
-* [Game Boy](Game-Boy)
-* [Game Boy Color](Game-Boy-Color)
-* [Game Boy Advance](Game-Boy-Advance)
 * [NES/Famicom](NES)
+* [Famicom Disk System](Famicom-Disk-System)
 * [SNES/Super Famicom](SNES)
 * [Nintendo 64](Nintendo-64)
 * [GameCube](GameCube)
 * [Wii](Wii)
+* [Game Boy](Game-Boy)
+* [Game Boy Color](Game-Boy-Color)
+* [Game Boy Advance](Game-Boy-Advance)
 * [Nintendo DS](Nintendo-DS)
 * [Virtual Boy](Virtual-Boy)
 
@@ -59,11 +60,11 @@ List of platforms with guides:
 ### Sega
 * [SG-1000](SG-1000)
 * [Master System](Master-System)
-* [Game Gear](Game-Gear)
 * [Genesis/Mega Drive](Mega-Drive)
 * [Sega CD](Sega-CD)
 * [Saturn](Saturn)
 * [Dreamcast](Dreamcast)
+* [Game Gear](Game-Gear)
 
 ### NEC
 * [PC Engine/TurboGrafx-16](PC-Engine)
