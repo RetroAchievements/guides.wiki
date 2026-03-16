@@ -6,6 +6,7 @@ Guide written by [Kryle](https://retroachievements.org/User/Kryle)
 
 - v1.6 (2/24/2026): Initial release
 - v1.7 (3/11/2026): Revision - 7 new achievements added / 1 achievement removed
+- v1.8 (16/3/2026): Added additional formatting on request of Kryle
 
 ## About
 
@@ -21,18 +22,18 @@ There are four sections in this guide
 
 * **I. King Trode's Battle Menu Achievements**
 * **II. Main Storyline Achievements**
-    * [Chapter I] Let’s Start Chatting
-    * [Chapter II] Chat Pickin' Thieves
-    * [Chapter III] Trode's Tunnel Tunes
-    * [Chapter IV] Holy Chat!
-    * [Chapter V] Chitty Chatty Charmles
-    * [Chapter VI] Deadly Dark Dhoulmagus Dialogue
-    * [Chapter VII] Jessica Left Us on Read...
-    * [Chapter VIII] Carrie and Cash's Casino Chat
-    * [Chapter IX] Ghosted by Red
-    * [Chapter X] Muting Marcello
-    * [Chapter XI] Rhapthorne's Raging Rant
-    * [Chapter XII] Dragontalk
+    * [[Chapter I] Let’s Start Chatting](#chapter-i-lets-start-chatting)
+    * [[Chapter II] Chat Pickin' Thieves](#chapter-ii-chat-pickin-thieves)
+    * [[Chapter III] Trode's Tunnel Tunes](#chapter-iii-trodes-tunnel-tunes)
+    * [[Chapter IV] Holy Chat!](#chapter-iv-holy-chat)
+    * [[Chapter V] Chitty Chatty Charmles](#chapter-v-chitty-chatty-charmles)
+    * [[Chapter VI] Deadly Dark Dhoulmagus Dialogue](#chapter-vi-deadly-dark-dhoulmagus-dialogue)
+    * [[Chapter VII] Jessica Left Us on Read...](#chapter-vii-jessica-left-us-on-read)
+    * [[Chapter VIII] Carrie and Cash's Casino Chat](#chapter-viii-carrie-and-cashs-casino-chat)
+    * [[Chapter IX] Ghosted by Red](#chapter-ix-ghosted-by-red)
+    * [[Chapter X] Muting Marcello](#chapter-x-muting-marcello)
+    * [[Chapter XI] Rhapthorne's Raging Rant](#chapter-xi-rhapthornes-raging-rant)
+    * [[Chapter XII] Dragontalk](#chapter-xii-dragontalk)
 * **III. The Dragon Drubber Achievement**
 * **IV. Extra Notes / Thanks**
 
@@ -72,6 +73,12 @@ As previously stated, these achievements are listed in order the fastest way I c
 
 * ## <u>[Chapter I] Let's Start Chatting</u>
 
+<details>
+<summary>
+
+### Guide
+</summary>
+
 Our first chapter of the lengthy chat adventure begins at Farebury and will eventually end after the events at Maella Abbey. There will be a couple of achievements which are mandatory for skipping ahead without Angelo present in the party, but I will let you know when that occurs. For now, collect all items and battle every enemy you encounter to get a jump on gaining experience. Collect everything and win all of your fights! **There are a total of 9 Achievements in this first Chapter.**
 
 | Badge | Title | Strategy |
@@ -86,7 +93,15 @@ Our first chapter of the lengthy chat adventure begins at Farebury and will even
 | [![Jessica and Yangus](https://media.retroachievements.org/Badge/542319.png "Mourning Begets Mourning")](https://retroachievements.org/achievement/462116) | <p align="center">[Mourning Begets Mourning](https://retroachievements.org/achievement/462116)</p> <p align="center">_[Jessica and Yangus] Viewed a party chat where Jessica comments on everyone dressed in black._</p> | Check party chat once entering Ascantha the first time. Exit Ascantha once getting this achievement. **NOTE** while this can be achieved without Angelo, **DO NOT** continue on and start the scene with Emma the Maid as Angelo is required for this in a later achievement. Let's head to Pickham now! |
 | [![King Trode](https://media.retroachievements.org/Badge/542324.png "Raised by Baboons")](https://retroachievements.org/achievement/462121) | <p align="center">[Raised by Baboons](https://retroachievements.org/achievement/462121)</p> <p align="center">_[Yangus, Jessica] Viewed a party chat where Yangus and Jessica talk about his home town._</p> | <p align="left">Check party chat upon entering Pickham the first time without Angelo present. This is the achievement where Angelo cannot be present in your party at all (even if he is dead).</p> <p align="center">**You are now free to Zoom back to Maella Abbey or just reload a previous save should you choose to do so. As long as you did not activate any party chats that require Angelo to be present, you should be good with simply Zooming back!**</p> | 
 
+</details>
+
 * ## <u>[Chapter II] Chat Pickin' Thieves</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 We've come but just a short distance on our journey in obtaining all necessary chats to master the set. By now, you should be used to frequently checking not only the Party Chat Menu, but the Battle Menu option as well. This chapter will begin with the conclusion of the Maella Abbey sequence and will follow along until we are able to finally make our way to Trodain Kingdom. **There are a total of 19 Achievements in the second Chapter.**
 
@@ -111,7 +126,15 @@ We've come but just a short distance on our journey in obtaining all necessary c
 | [![Trode and Yangus](https://media.retroachievements.org/Badge/542328.png "We Gotta Play It Cool")](https://retroachievements.org/achievement/462125) [![Yangus and Angelo](https://media.retroachievements.org/Badge/542330.png "Honor Among Thieves")](https://retroachievements.org/achievement/462127) | <p align="center">[We Gotta Play It Cool](https://retroachievements.org/achievement/462125)</p> <p align="center">_[Trode, Yangus] Viewed a cutscene where Trode doesn't understand why Yangus didn't hand something over._</p> <p align="center">[Honor Among Thieves](https://retroachievements.org/achievement/462127)</p>  <p align="center">_[Angelo and Yangus] Viewed a party chat where Angelo suspects foul play, which angers Yangus_</p> | After obtaining the Venus Tear, head to Red’s place and speak with her. Exit her place and you will automatically get a cutscene with Trode for the first achievement. Turn back around and go straight to Red’s once again (don’t go inside her house yet). Open the party chat to get next achievement. |
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542331.png "'urry up, Brains!")](https://retroachievements.org/achievement/462128) | <p align="center">['urry up, Brains!](https://retroachievements.org/achievement/462128)</p> <p align="center">_[Yangus, Jessica, Angelo] Viewed a party chat hoping Brains is home this time._</p> | After getting Medea back, enter Pickham and check the party chat. |
 
+</details>
+
 * ## <u>[Chapter III] Trode's Tunnel Tunes</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 After we have wrapped up the events in Pickham, we'll now make our way back home to Trodain Kingdom. We're making good progress thus far, but there are still many more chatty achievements to acquire. This chapter will end after the events of Trodain and once we have obtained the legendary Ancient Ship from the wastelands near the Hilltop Hut. **There are a total of 12 Achievements in the third Chapter.**
 
@@ -129,7 +152,15 @@ After we have wrapped up the events in Pickham, we'll now make our way back home
 | [![Trode and Jessica](https://media.retroachievements.org/Badge/542342.png "He Lives In My Castle, Doesn't He?")](https://retroachievements.org/achievement/462140) | <p align="center">[He Lives In My Castle, Doesn't He?](https://retroachievements.org/achievement/462140)</p> <p align="center">_[King Trode, Jessica] View a party chat where King Trode declares Ishimari his subject._</p> | After defeating Don Mole, use Evac to go outside the Mole Hole and check party chat. |
 | [![Trode and Medea horse](https://media.retroachievements.org/Badge/542343.png "My Brave Princess")](https://retroachievements.org/achievement/462141) | <p align="center">[My Brave Princess](https://retroachievements.org/achievement/462141)</p> <p align="center">_[King Trode, Medea] View a party chat where King Trode praises Medea for getting the party shipborne._</p> | As soon as you are in control of the ancient ship, immediately check the party chat. |
 
+</details>
+
 * ## <u>[Chapter IV] Holy Chat!</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 Before progressing any further – now that you have the ancient ship you are free to traverse wherever you want. I will try to keep these next achievements listed in order as how the game is intended to be played. You may do whatever you want from here on out, but this is how I played the set and what worked for me and the best way to grab the achievements quickly. For now, let's sail to Neos!  **There are a total of 10 Achievements in the fourth Chapter.**
 
@@ -144,7 +175,15 @@ Before progressing any further – now that you have the ancient ship you are fr
 | [![Trode and Savella Cathedral](https://media.retroachievements.org/Badge/542354.png "Peculier Chimney Thingamabob")](https://retroachievements.org/achievement/462152) | <p align="center">[Peculier Chimney Thingamabob](https://retroachievements.org/achievement/462152)</p> <p align="center">_[King Trode] Viewed a party chat where King Trode Marvels at an invention._</p> | Exit Savella Cathedral after the cutscene with Marcello and immediately check the party chat once you are back on the world map. **Note – If you have already visited Dark Ruins and was told about the Sun Mirror then another message from King Trode will take priority over this one.** If this happens, reload an older save file and try again. This is why I have these listed in order the way I do. |
 | [![Yangus and Jessica](https://media.retroachievements.org/Badge/542350.png "Blimey Lummy")](https://retroachievements.org/achievement/462148) [![The entire party](https://media.retroachievements.org/Badge/542351.png "Worrying About Appearances")](https://retroachievements.org/achievement/462149) | <p align="center">[Blimey Lummy](https://retroachievements.org/achievement/462148)</p> <p align="center">_[Yangus, Jessica] Viewed a party chat where Yangus and Jessica talk about catching up to the villain._</p> <p align="center">[Worrying About Appearances](https://retroachievements.org/achievement/462149)</p>  <p align="center">_[Yangus, Angelo, Jessica, Trode] Viewed a party chat where the gang wonders if ol' Toad-face and the 'orse princess be changed back when they win?_</p> | Zoom back to Seaview Church and take the ship to the Dark Ruins island. Talk to Golding’s guard by their ship to begin a short cutscene. Afterwards, make your way to the Dark Ruins to get another scene where Dhoulmagus enters the ruins. Check the party chat after for **Blimey Lummy achievement.** Now go inside the ruins and run until you get teleported out. Talk to Golding’s guard once more for another cutscene. Now immediately exit this area back to the world map and check your party chat for the **Worry About Appearances achievement.** |
 
+</details>
+
 * ## <u>[Chapter V] Chitty Chatty Charmles</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 While the main set requires us to first visit the Mystical Spring before the Royal Hunting Ground sequence to obtain all of Medea spring scenes – This is **NOT required** for this subset. In fact, if you visit the Mystical Spring before, you will miss out on one particular achievement later on and will have to reload from an old save. Having said that, **DO NOT visit the Mystical Spring yet.** We will do that a little later on from here. For now, just head into the Argonia castle. The quickest way to get to Argonia would just be going from Princess Minnie's Castle to the outer ledge west of Neos. **There are a total of 18 Achievements in the fifth Chapter.**
 
@@ -168,7 +207,15 @@ While the main set requires us to first visit the Mystical Spring before the Roy
 | [![Entire party](https://media.retroachievements.org/Badge/542372.png "Are Ya Reconsiderin'?")](https://retroachievements.org/achievement/462170) | <p align="center">[Are Ya Reconsiderin'?](https://retroachievements.org/achievement/462170)</p> <p align="center">_[Angelo, Trode, Jessica, Yangus] Viewed a party chat where Angelo asks if Trode may reconsider a decision._</p> | After obtaining the Magic Mirror, exit Argonia and check the party chat on the world map. |
 | [![Yangus and Trode](https://media.retroachievements.org/Badge/672772.png "Odd Bunch of Flea-bitten, ill-begotten, Ne'er-do-well Weirdos")](https://retroachievements.org/achievement/580001) | <p align="center">[Odd Bunch of Flea-bitten, ill-begotten, Ne'er-do-well Weirdos](https://retroachievements.org/achievement/580001)</p> <p align="center">_Viewed a cutscene where you are heavily insulted trying to head through a gate._</p> | From here, make your way towards Arcadia. You will get a cutscene with two guards at the gate entrance who will scold you for traveling with a monster and refuse to let you enter. This achievement will only pop if you have not visited the Mystical Spring yet. |
 
+</details>
+
 * ## <u>[Chapter VI] Deadly Dark Dhoulmagus Dialogue</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 After wrapping up the events at Argonia, we are now ready to restore the Magic Mirror to finally gain access to the Dark Ruins. Before doing so however, we need to take care of a few more one-time party chats. This chapter also includes another boss battle in which we are forced to lose. As a reminder, make sure you are checking your Battle Menu frequently for achievements from King Trode as well. I may sound like a broken record at this point but make BACK-UP saves! This chapter will end once we defeat Dhoulmagus once and for all! **There are a total of 15 Achievements in the sixth Chapter.**
 
@@ -190,7 +237,15 @@ After wrapping up the events at Argonia, we are now ready to restore the Magic M
 | | | <p align="center">**This next achievement requires you to die.**</p> <p align="center">If you are the type like me who wants a perfect battle record, now would be a good time to make another back-up save. This is yet another of a few other boss battles which require you to die for one-time unique party chats.  </p> <p align="center">**Create a back-up save should you choose to do so!**</p> |
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542382.png "We Can't Let Him Slip Away This Time")](https://retroachievements.org/achievement/462180) | <p align="center">[We Can't Let Him Slip Away This Time](https://retroachievements.org/achievement/462180)</p> <p align="center">_[Jessica, Yangus, Angelo] Viewed a party chat where the gang discusses their roles in their next battle in the Dark Ruins_</p> | **Note – This requires you to die.** After being wiped out by Dhoulmagus, re-enter the Dark Ruins and immediately check the party chat. I believe this can be done before or after Dhoulmagus transforms. **To play it safe – just let Dhoulmagus wipe the party out on his first form.** |
 
+</details>
+
 * ## <u>[Chapter VII] Jessica Left Us on Read...</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 Phew! Goodness gracious! We are now halfway through the entirety of the main story-line achievements after our victory over Dhoulmagus. This chapter begins immediately after obtaining the sceptre and will end during the middle of the Orkustk sequences. Particularly, before we enter the Herb Grotto and attempt to rescue Marek. Pour yourself some hot cocoa, things are about to get chilly. **There are a total of 15 Achievements in the seventh Chapter.**
 
@@ -210,7 +265,15 @@ Phew! Goodness gracious! We are now halfway through the entirety of the main sto
 | [![Jessica and Angelo](https://media.retroachievements.org/Badge/672773.png "A Nudge in the Right Direction")](https://retroachievements.org/achievement/580002) | <p align="center">[A Nudge in the Right Direction](https://retroachievements.org/achievement/580002)</p> <p align="center">_[Jessica, Angelo] Viewed a party chat where Jessica scolds Angelo for impresonating the Goddess._</p> | Head to Orkustk and enter. From here, follow the path on the right to enter the church area. Talk to the man praying in the back to initiate a cutscene where Angelo pretends to be a Goddess to give some lovingly advice. Afterwards, check the party chat. |
 | [![Yangus and Jessica](https://media.retroachievements.org/Badge/542394.png "A Fine Way to Repay a Favor")](https://retroachievements.org/achievement/462192) | <p align="center">[A Fine Way to Repay a Favor](https://retroachievements.org/achievement/462192)</p> <p align="center">_[Yangus, Jessica] Viewed a party chat where Yangus suggests a dishonorable action and is scolded by Jessica._</p> | From here, make your way down to the underground maze. Once you find Marek’s room, open the door to his bedroom and check the party chat. Make sure you get this achievement to pop before exiting his bedroom. ***NOTE - this is his actual bedroom with the bookshelves. It is the smaller room behind the pot.** |
 
+</details>
+
 * ## <u>[Chapter VIII] Carrie and Cash's Casino Chat</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 The Casino Quest! With this upcoming sequence, you will have the option of choosing either Cash or Carrie to protect while making your way through the Dragon Graveyard. Obviously, there will be unique dialogue depending on whom you pick so this **will require two runs through the entire graveyard and beating Red Horn and Blue Fang twice as well.** Before going any further, best make a back-up save now. **There are actually two achievements before we select a sibling to assist.** After we get these, then we will proceed to first help Carrie. We will help Cash a bit later. This chapter will end once we've completed the quest for each sibling.  **There are a total of 15 Achievements in the eighth Chapter.**
 
@@ -232,7 +295,15 @@ The Casino Quest! With this upcoming sequence, you will have the option of choos
 | [![Angelo](https://media.retroachievements.org/Badge/542407.png "There's No Poker Here!?")](https://retroachievements.org/achievement/462205) | <p align="center">[There's No Poker Here!?](https://retroachievements.org/achievement/462205)</p> <p align="center">_[Angelo] Viewed a party chat where Angelo laments the lack of poker._</p> | After finishing the event in the Dragon Graveyard and once you are back in Baccarat, the twins will give you a measly 600 casino tokens for all your troubles of helping them. Leave the mansion and immediately head towards the newly opened casino. Once inside, check the party chat for a message from Angelo. I agree – where is the poker at? This is a casino afterall! **Note – This achievement can be gotten after you help Carrie as well, but I figured I’d save it here just to finish up this section of the achievement guide.** |
 | | | <p align="center">**The Casino Quest is now complete and you can reload another save file or just keep playing.**</p> <p align="center">Feel free to take a break and play some roulette and try getting the Gringham Whip or the Liquid Metal Armor for your group. You will eventually need these for obtaining all items achievements.</p> <p align="center">**After you've spent some time gambling away, let’s continue!**</p> |
 
+</details>
+
 * ## <u>[Chapter IX] Ghosted by Red</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 With the Casino Quest completed, we can now head back to Orkuskt to finish up the events there. If you made a fortune from gambling then you should have some of the best weapons and armor available at this point. Let's finally head to the Herb Grotto to rescue Marek - it's not like he's been sitting there freezing to death waiting for us anyways - whoops! We got a little side-tracked buddy! **There are a total of 10 Achievements in the nineth Chapter.**
 
@@ -249,7 +320,15 @@ With the Casino Quest completed, we can now head back to Orkuskt to finish up th
 | | | <p align="center">**This next achievement requires you to die.**</p> <p align="center">If you are the type like me who wants a perfect battle record, now would be a good time to make another back-up save. This is yet another of a few other boss battles which require you to die for one-time unique party chats.  </p> <p align="center">**Create a back-up save should you choose to do so!**</p> |
 | [![Trode and Medea horse](https://media.retroachievements.org/Badge/542418.png "Teach This Popinjay a Lesson!")](https://retroachievements.org/achievement/462216) | <p align="center">[Teach This Popinjay a Lesson!](https://retroachievements.org/achievement/462216)</p> <p align="center">_[Trode, Yangus] Viewed a party chat where King Trode demands you drill some respect into a bird._</p> | **Note – This will require you to lose the fight against Empyrea.** After you lose, go back to the world map on the Dark World and check the party chat. |
 
+</details>
+
 * ## <u>[Chapter X] Muting Marcello</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 After the events in the Dark World and obtaining the Godbird's Soulstone, we are now free to finally take flight once and for all! The bulk of achievements in this chapter will revolve around Angelo and Marcello's brotherly relationship. We are closing in on our adventure but there is still a bit left to do. The chapter will end once we put a stop to Marcello's reign and the Black Citadel arises. **There are a total of 14 Achievements in the tenth Chapter.**
 
@@ -266,7 +345,15 @@ After the events in the Dark World and obtaining the Godbird's Soulstone, we are
 | [![Jessica](https://media.retroachievements.org/Badge/542427.png "I Don't Understand!")](https://retroachievements.org/achievement/462225) [![Angelo](https://media.retroachievements.org/Badge/542428.png "My Mind's Elsewhere")](https://retroachievements.org/achievement/462226) | <p align="center">[I Don't Understand!](https://retroachievements.org/achievement/462225)</p> <p align="center">_[Jessica] Viewed a party chat where Jessica doesn't understand why Marcello walked away._</p> <p align="center">[My Mind's Elsewhere](https://retroachievements.org/achievement/462226)</p>  <p align="center">_[Angelo] Viewed a party chat where Angelo wants to be left alone._</p> | After defeating Marcello, check the party chat before leaving Neos. |
 | [![Trode and Medea horse](https://media.retroachievements.org/Badge/542429.png "Look Elsewhere")](https://retroachievements.org/achievement/462227) | <p align="center">[Look Elsewhere](https://retroachievements.org/achievement/462227)</p> <p align="center">_[Angelo] Viewed a party chat where Angelo brushes you off._</p> | Exit Neos. Check the party chat once you are on the world map. |
 
+</details>
+
 * ## <u>[Chapter XI] Rhapthorne's Raging Rant</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 We are closing in on the final stretch of our lenghty chit-chatty adventure! We will be doing a lot of backtracking to numerous towns we've come across as well as wrapping things up with Rhapthorne once and for all. We've come a long way - our journey is almost over. **There are a total of 16 Achievements in the eleventh Chapter.**
 
@@ -288,7 +375,15 @@ We are closing in on the final stretch of our lenghty chit-chatty adventure! We 
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542442.png "Pretty Depressin'")](https://retroachievements.org/achievement/462240) | <p align="center">[Pretty Depressin'](https://retroachievements.org/achievement/462240)</p> <p align="center">_[Yangus, Angelo, Jessica] Viewed a party chat where Yangus is chided for having negative thoughts by Angelo and Jessica._</p> | **Note – This achievement requires you to die.** Make a save prior if necessary, then continue to fight the little version of Rhapthorne and intentionally lose. Afterwards, fly back to the Black Citadel via the Godbird's Soulstone. Once you land, check the party chat. |
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542443.png "We Done It")](https://retroachievements.org/achievement/462241) | <p align="center">[We Done It](https://retroachievements.org/achievement/462241)</p> <p align="center">_[Yangus, Jessica, Angelo] Viewed a party chat where the party may just have saved the world?_</p> | **CHECK THE PARTY CHAT IMMEDIATELY AFTER DEFEATING LITTLE RHAPTHORNE.** The timing on this is very strict! This has to be done before you trigger the building falling apart otherwise it will be missed. |
 
+</details>
+
 * ## <u>[Chapter XII] Dragontalk</u>
+
+<details>
+<summary>
+
+### Guide
+</summary>
 
 **Congratulations!** You have beaten the main game. If you might have missed any of the main storyline achievements prior to reaching this point (minus King Trode’s Battle Menu stuff), I would suggest going back on previous saves and trying to get what you missed. Feel free to ask any questions or send me a message if you are stumped or confused on how to get a certain achievement. With Rhapthorne finally defeated, we will now focus on the post-game achievements. It's been a long journey but we are not quite done yet! **There are a total of 6 Achievements in the final Chapter.**
 
@@ -300,6 +395,8 @@ We are closing in on the final stretch of our lenghty chit-chatty adventure! We 
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542447.png "Wot a whopper!")](https://retroachievements.org/achievement/462245) | <p align="center">[Wot a whopper!](https://retroachievements.org/achievement/462245)</p> <p align="center">_[Yangus, Angelo, Jessica] Viewed a party chat where Yangus is impressed by the size of their upcoming foe._</p> | After making your way through the Heavenly Dais, check the party chat before engaging combat with the Lord of Dragovians in his first dragon form. |
 | [![Yangus, Jessica and Angelo](https://media.retroachievements.org/Badge/542448.png "A Family Found")](https://retroachievements.org/achievement/462246) [![Jessica and Angelo](https://media.retroachievements.org/Badge/542449.png "He's So Handsome")](https://retroachievements.org/achievement/462247) | <p align="center">[A Family Found](https://retroachievements.org/achievement/462246)</p> <p align="center">_[Yangus, Angelo, Jessica] Viewed a party chat where the party discusses your heritage._</p> <p align="center">[He's So Handsome](https://retroachievements.org/achievement/462247)</p> <p align="center">_[Jessica, Angelo] Viewed a party chat where Jessica swoons and Angelo is a bit jealous._</p> <p align="center"> | After restoring the Lord of Dragovian's back to his senses, you will be teleported back to Chen Mui's house. Once there, you will learn of the Hero's heritage. After the cutscene, head down the steps and check the party chat for **A Family Found** achievement. From there, we will now make our way back to the Lord of Dragovians. Once you enter his altar, check the party chat before speaking with him to initiate the **He's So Handsome** achievement. |
 | | | <p align="center">**Congratulations!** The Main Storyline Achievements are now fully completed and we can focus on the last (and most difficult) Battle Menu chat to obtain. The next section is definitely not for the faint of heart and will require you to fully utilize all your skills and experience for this next upcoming achievement. Believe in yourself - we've worked this hard to get to this point so let's finish this set!</p> |
+
+</details>
 
 ## III. The Dragon Drubber Achievement
 
