@@ -436,3 +436,14 @@ Fail to complete Job 63 -Scout the Site of a New Inn!
 ```
 
 Lose any of the battles and the party will fail.  The ending is the same no matter which battle is lost.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/675472.png">
+
+```
+The Aura of Success [10]
+Complete Job 64 - Safeguard the Tournament Prize.
+```
+
+This job is progression and cannot be failed.  Win the battles, then navigate the dungeon and defeat the boss.
+
+Note: After this you must accept job 69, that's fine because you can accept other jobs while it's in progress.  Make sure to talk to the receptionist again to get access to jobs 65-68.  Obtaining the hovercraft is a point of no return and the end of disc one.  Make sure to complete these remaining jobs in Parute and hunt the wanted monsters before you obtain the hovercraft.
