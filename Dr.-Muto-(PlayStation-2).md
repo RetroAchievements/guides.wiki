@@ -90,7 +90,7 @@ _Collect all 4232 isotopes_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645907.png">
 
 <big><pre>
-[Lost but Not Forgotten (5)](https://retroachievements.org/achievement/568103)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Lost but Not Forgotten (5)](https://retroachievements.org/achievement/568103)
 _Collect "all" 282 isotopes in the Hydro Station on Aqeum_
 </pre></big>
 </div>
@@ -357,7 +357,7 @@ _Collect all terra, isotopes, and DNA in The Oil Rig on Aqeum_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/645968.png">
 
 <big><pre>
-[Hydro Station Completionist (10)](https://retroachievements.org/achievement/568164)
+![Static Badge](https://img.shields.io/badge/Missable-red) [Hydro Station Completionist (10)](https://retroachievements.org/achievement/568164)
 _Collect all terra, isotopes, and DNA in the Hydro Station on Aqeum_
 </pre></big>
 </div>
