@@ -101,7 +101,7 @@ _Collect "all" 282 isotopes in the Hydro Station on Aqeum_
 > If you find any of the lost isotopes, please contact me!_
 
 > [!CAUTION]
-> In the second area of the Hydro Station you will need to break open some crates on top of gas vents to retrieve a terra. Each of these crates contains 5 isotopes. Be warned, if you break open a crate but die before collecting the isotopes inside both the crate and the isotopes will be gone when you return. Much like a Splizz Crate, once these isotopes are gone they are gone forever!
+> _In the second area of the Hydro Station you will need to break open some crates on top of gas vents to retrieve a terra. Each of these crates contains 5 isotopes. Be warned, if you break open a crate but die before collecting the isotopes inside both the crate and the isotopes will be gone when you return. Much like a Splizz Crate, once these isotopes are gone they are gone forever!_
 
 #### Terra
 
