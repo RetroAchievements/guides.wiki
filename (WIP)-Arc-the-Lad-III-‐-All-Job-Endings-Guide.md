@@ -447,3 +447,21 @@ Complete Job 64 - Safeguard the Tournament Prize.
 This job is progression and cannot be failed.  Win the battles, then navigate the dungeon and defeat the boss.
 
 Note: After this you must accept job 69, that's fine because you can accept other jobs while it's in progress.  Make sure to talk to the receptionist again to get access to jobs 65-68.  Obtaining the hovercraft is a point of no return and the end of disc one.  Make sure to complete these remaining jobs in Parute and hunt the wanted monsters before you obtain the hovercraft.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/675817.png">
+
+```
+A Safe Rainbow Free Beach [5]
+Complete Job 65 - Make Dartanelle Beach Safe Again.
+```
+
+Yep, the bandits are back and yes they have gained no levels since your last encounter.  Only the leader will be any threat but this will be much easier than the last time.  Win the battle and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/675818.png">
+
+```
+One Saucy Win [3]
+Fail to complete Job 65 - Make Dartanelle Beach Safe Again.
+```
+
+Lose the battle, which may actually take some effort since the bandits at this point can be killed in a single attack even by your weak physical characters.  To speed it up, feel free to attack the bandits and leave the leader so there is less time wasted on attacks that won't do much when only the leader is any threat.
