@@ -46,8 +46,10 @@ interested in tracking their progress and competing at higher levels.
 ```
 Set consists of 160 achievements worth 1110 points
 
-Set released on DD MMMM YYYY
+Set released on March 19, 2026
 ```
+
+This set, as well as many others, were part of the [Wii Rollout on March 19, 2026](https://retroachievements.org/forums/topic/34940).
 
 <h3 id=WalkthroughsResources>
     📜 Walkthroughs & Resources
