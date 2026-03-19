@@ -465,3 +465,12 @@ Fail to complete Job 65 - Make Dartanelle Beach Safe Again.
 ```
 
 Lose the battle, which may actually take some effort since the bandits at this point can be killed in a single attack even by your weak physical characters.  To speed it up, feel free to attack the bandits and leave the leader so there is less time wasted on attacks that won't do much when only the leader is any threat.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676632.png">
+
+```
+Caught the Kitty [3]
+Complete Job 66 - Crisis at the Rochefort Manor.
+```
+
+The only crisis here is a spoiled child.  Catch Anrietta's cat three times and the job is complete.  If you have trouble catching the cat make sure to direct it towards a corner so it can't run.  No fail since the ending is about the same either way.
