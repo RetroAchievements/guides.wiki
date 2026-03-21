@@ -77,6 +77,7 @@ Just evolve **Nidorina** (female) into **Nidoqueen** with using Moon Stone and t
 | <img width="160" height="144" src="https://github.com/user-attachments/assets/8021dd11-16dd-48ed-b6b8-c6b8d8844e54" /> | Mushroom in the grass on Route 65 |
 | <img width="160" height="144" src="https://github.com/user-attachments/assets/a74c8efc-fafb-4e2f-b060-b1e840373a67" /> | Ether in a tree in the Castro Forest |
 | <img width="160" height="144" src="https://github.com/user-attachments/assets/377fb6a0-b4bf-4fd5-a90a-f5e50f194f70" /> | Elixier in the fence of Hayward City |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/4afc3c11-ab29-4950-ad1c-206a765c1be1" /> | PP Up near a table in the Mansion
 | <img width="160" height="144" src="https://github.com/user-attachments/assets/84eb34a9-76f4-4b54-86d4-c192bf5ff3ed" /> | PP Up on the ground in the Power Plant |
 | <img width="160" height="144" src="https://github.com/user-attachments/assets/25b0a7ae-e1de-41e7-9d8d-3b9b338693b0" /> | Pearl in the Underground Path between Moraga Town and Route 56 |
 </details>
