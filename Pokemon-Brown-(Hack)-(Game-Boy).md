@@ -14,7 +14,6 @@ Pokémon [Brown](https://retroachievements.org/game/7317) game page
 * **Mew** or **Mewtwo** (You may only choose 1 of these 2 Pokémon, the other is unobtainable.)
 * **Suicune** or **Articuno** (You may only choose 1 of these 2 Pokémon, the other is unobtainable.)
 * **Lugia** or **Ho-Oh** (You may only choose 1 of these 2 Pokémon, the other is unobtainable.)
-* **Clefable**, **Wigglypuff** (There is only one Moon Stone in Brown Version, and for maximum Pokédex completion you must use that Moon Stone on a **Nidorina** to obtain a **Nidoqueen** so that you can trade **Nidoqueen** for **Nidoking** in Moraga Town House.)
 
 # **New Evolutions: 32**
 * **Electabuzz** -> **Electivire** (use Electrizer)
@@ -65,8 +64,22 @@ Just evolve **Nidorina** (female) into **Nidoqueen** with using Moon Stone and t
 
 * [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/86158.png)](https://retroachievements.org/achievement/79741)
 
-210 of 225 Pokémon are obtainable and other 15 Pokémon are unobtainable, just remember and don't forget. Also never delete/toss/sell items like **Electrizer**, **Magmarizer**, **Protector**, **Up-Grade**, **Dubious Disk**, **2x Metal Coat**, **Razor Claw**, **Razor Fang**, **Coronet Stone**, **2x Dusk Stone**, **4x Trade Stone**, **Shiny Stone**, **2x King's Rock**, **Dragon Scale**, **Magic Wand** and **Moon Stone**. Also you can buy **Rare Candy** from MART in 5th floor in Hayward City. If you stumble upon a seemingly infinite amount of **TM55 (Flash)**, **DON'T** sell it. It'll ruin your inventory and erase items. So, be careful.
+212 of 225 Pokémon are obtainable and other 13 Pokémon are unobtainable, just remember and don't forget. Also never delete/toss/sell items like **Electrizer**, **Magmarizer**, **Protector**, **Up-Grade**, **Dubious Disk**, **2x Metal Coat**, **Razor Claw**, **Razor Fang**, **Coronet Stone**, **2x Dusk Stone**, **4x Trade Stone**, **Shiny Stone**, **2x King's Rock**, **Dragon Scale**, **Magic Wand** and **3x Moon Stone**. Also you can buy **Rare Candy** from MART in 5th floor in Hayward City. If you stumble upon a seemingly infinite amount of **TM55 (Flash)**, **DON'T** sell it. It'll ruin your inventory and erase items. So, be careful.
 
+**Important Note:** There are three Moon Stones in the game which are all required to obtain all 212 Pokémon in the game. However, due to the hack creator using the same item flags for multiple items there are several item locations that lock you out of getting all Moon Stones if you collect those items. The following list shows all known item locations that should be avoided at all cost or else will permanently lock you out of completing the Pokédex.
+
+<details>
+  <summary>Item Locations that lock you out of the Moon Stones</summary>
+
+| Image | Location |
+| ----- | -------- |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/1a7b8168-9b0a-4927-9099-89f644956c5d" /> | Rare Candy inside a tree on Route 61 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/8021dd11-16dd-48ed-b6b8-c6b8d8844e54" /> | Mushroom in the grass on Route 65 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/a74c8efc-fafb-4e2f-b060-b1e840373a67" /> | Ether in a tree in the Castro Forest |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/377fb6a0-b4bf-4fd5-a90a-f5e50f194f70" /> | Elixier in the fence of Hayward City |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/84eb34a9-76f4-4b54-86d4-c192bf5ff3ed" /> | PP Up on the ground in the Power Plant |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/25b0a7ae-e1de-41e7-9d8d-3b9b338693b0" /> | Pearl in the Underground Path between Moraga Town and Route 56 |
+</details>
 
 # **Quick Walkthrough**
 [CLICK HERE](https://rijon.fandom.com/wiki/Pok%C3%A9mon_Brown_Quick_Walkthrough) to read Quick Walkthrough
