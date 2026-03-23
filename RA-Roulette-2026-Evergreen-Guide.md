@@ -291,3 +291,43 @@ Speed up behind a car, then instantly slam both buttons right before you reach i
 I used to try getting super close to freeze their turning, but the timing was always off — let off the gas even a little and they’d start turning again. Slamming both buttons solves that instantly by locking your speed to theirs.
 
 ---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138758.png">
+
+<big><pre>
+[The Future Was Wrong](https://retroachievements.org/achievement/579144) from [Pokémon HeartGold Version | Pokémon SoulSilver Version (DS)](https://retroachievements.org/game/7212)
+_Defeat Sabrina for the Marsh Badge._
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/655473.png">
+
+<big><pre>
+[Bob-omb Blaster](https://retroachievements.org/achievement/579145) from [Super Mario 64 (N64)](https://retroachievements.org/game/10003)
+_Reach and defeat King Bob-omb in Bob-omb Battlefield without getting grabbed or taking damage._
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/100565.png">
+
+<big><pre>
+[Sky Warrior](https://retroachievements.org/achievement/579146) from [Super Mario 64 DS (DS)](https://retroachievements.org/game/9983)
+_Beat Bowser in the Sky as Mario without taking damage or using any Caps at any point during the stage_
+</pre></big>
+
+---
+
+## Bonus
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/668958.png">
+
+<big><pre>
+[Probably Useless](https://retroachievements.org/achievement/579279) from [La-Mulana (Wii)](https://retroachievements.org/game/144)
+_Collect the Key Sword_
+</pre></big>
+
+---
