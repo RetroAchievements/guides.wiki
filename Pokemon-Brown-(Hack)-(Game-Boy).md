@@ -69,17 +69,29 @@ Just evolve **Nidorina** (female) into **Nidoqueen** with using Moon Stone and t
 **Important Note:** There are three Moon Stones in the game which are all required to obtain all 212 Pokémon in the game. However, due to the hack creator using the same item flags for multiple items there are several item locations that lock you out of getting all Moon Stones if you collect those items. The following list shows all known item locations that should be avoided at all cost or else will permanently lock you out of completing the Pokédex.
 
 <details>
-  <summary>Item Locations that lock you out of the Moon Stones</summary>
+  <summary>Item Locations of the Moon Stones</summary>
 
 | Image | Location |
 | ----- | -------- |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/1a7b8168-9b0a-4927-9099-89f644956c5d" /> | Rare Candy inside a tree on Route 61 |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/8021dd11-16dd-48ed-b6b8-c6b8d8844e54" /> | Mushroom in the grass on Route 65 |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/a74c8efc-fafb-4e2f-b060-b1e840373a67" /> | Ether in a tree in the Castro Forest |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/377fb6a0-b4bf-4fd5-a90a-f5e50f194f70" /> | Elixier in the fence of Hayward City |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/4afc3c11-ab29-4950-ad1c-206a765c1be1" /> | PP Up near a table in the Mansion
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/84eb34a9-76f4-4b54-86d4-c192bf5ff3ed" /> | PP Up on the ground in the Power Plant |
-| <img width="160" height="144" src="https://github.com/user-attachments/assets/25b0a7ae-e1de-41e7-9d8d-3b9b338693b0" /> | Pearl in the Underground Path between Moraga Town and Route 56 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/302b467e-8516-4bfd-95d4-b06731964bb6" /> | Moon Stone hidden on the ground in the Final Dungeon |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/712c0381-e0c5-4811-8432-984a05a44365" /> | Moon Stone on the ground in Merson Cave
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/c580cbbf-ac47-4c5d-a44e-40ccd3d84cc3" /> | Moon Stone hidden inside the wall of the Undeground Path between Route 52 and Route 55 |
+</details>
+
+<details>
+  <summary>Item Locations of other items, that lock you out of Moon Stones</summary>
+
+| Image | Location |
+| ----- | -------- |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/1a7b8168-9b0a-4927-9099-89f644956c5d" /> | Rare Candy hidden inside a tree on Route 61 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/8021dd11-16dd-48ed-b6b8-c6b8d8844e54" /> | Mushroom hidden in the grass on Route 65 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/a74c8efc-fafb-4e2f-b060-b1e840373a67" /> | Ether hidden in a tree in the Castro Forest |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/377fb6a0-b4bf-4fd5-a90a-f5e50f194f70" /> | Elixer hidden in the fence of Hayward City |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/d78cbf67-bd46-4c36-b2e3-85771651d269" /> | Rare Bone hidden on the ground in the International Tunnel |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/4afc3c11-ab29-4950-ad1c-206a765c1be1" /> | PP Up hidden near a table in the Mansion |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/84eb34a9-76f4-4b54-86d4-c192bf5ff3ed" /> | PP Up hidden on the ground in the Power Plant |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/25b0a7ae-e1de-41e7-9d8d-3b9b338693b0" /> | Pearl hidden on the ground in the Underground Path between Moraga Town and Route 56 |
+| <img width="160" height="144" src="https://github.com/user-attachments/assets/14f3b653-e136-46a1-a12e-5ab314986d49" /> | Elixer hidden on the ground in the Underground Path between Route 52 and Route 55 |
 </details>
 
 # **Quick Walkthrough**
