@@ -474,3 +474,48 @@ Complete Job 66 - Crisis at the Rochefort Manor.
 ```
 
 The only crisis here is a spoiled child.  Catch Anrietta's cat three times and the job is complete.  If you have trouble catching the cat make sure to direct it towards a corner so it can't run.  No fail since the ending is about the same either way.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/677258.png">
+
+```
+The Strength of Bravery [5]
+Complete Job 67 - Gruga's Surveillance Request.
+```
+
+This is easier to complete than job 65.  Only 3 bandits and two of them are even lower levels.  Win the battle and the job is successfully completed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/677259.png">
+
+```
+A Lesson Learned [3]
+Fail to complete Job 67 - Gruga's Surveillance Request.
+```
+
+Just lose the battle instead to get this ending.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+Achievement name [Points]
+Achievement description
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/678038.png">
+
+```
+Caught By Love [5]
+Complete Job 68 - Catch Mamaman's Depression.
+```
+
+This job has a few steps for a completion.  First Catch has to be given a good idea.  To ensure you get Catch Them All listen to Cheryl's idea last.  After that you have to interview people to make possible pairs.  Pick Zenden and Pamela.  Then pick any pair among your own party and win the battle.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+One Sad Catch [3]
+Fail to complete Job 68 - Catch Mamaman's Depression.
+```
+
+To fail all you have to do is pick anyone but Pamela and Zenden when coming up with the pair for the battle.
