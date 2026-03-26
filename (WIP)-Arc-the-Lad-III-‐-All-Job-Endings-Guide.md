@@ -493,15 +493,6 @@ Fail to complete Job 67 - Gruga's Surveillance Request.
 
 Just lose the battle instead to get this ending.
 
-<img align="left" width="72" height="72" src="Unlocked achievement icon link">
-
-```
-Achievement name [Points]
-Achievement description
-```
-
-Here you can put the guide (text, GIFs, and videos) for the achievement.
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/678038.png">
 
 ```
@@ -511,7 +502,7 @@ Complete Job 68 - Catch Mamaman's Depression.
 
 This job has a few steps for a completion.  First Catch has to be given a good idea.  To ensure you get Catch Them All listen to Cheryl's idea last.  After that you have to interview people to make possible pairs.  Pick Zenden and Pamela.  Then pick any pair among your own party and win the battle.
 
-<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/678037.png">
 
 ```
 One Sad Catch [3]
