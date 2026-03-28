@@ -41,7 +41,7 @@ For this and the other 2 similar achievements, if you're spotted, you can leave 
 
 ```
 Get Off My Train [10]
-Defeat all of the enemies in Car 14 without getting hit more than once
+[No Special Stage] Defeat all of the enemies in Car 14 without getting hit more than once
 ```
 One thing I want to mention here is that if you keep staying still hiding behind the box, the enemies will come to you. They won't get near you keep showing yourself, shoot them or, if you roll back and forth every once in a while behind cover (towards the back, not towards outside cover). How you choose to proceed is up to you.
 #
@@ -106,7 +106,7 @@ Getting one or the other depends on whether you shot down less than 5 helicopter
 
 ```
 Gun Survivor [50]
-Finish the game without picking up the machine gun or the assault rifle
+[No Special Stage] Finish the game without picking up the machine gun or the assault rifle
 ```
 You're allowed to use anything, as long as you don't pick those weapons mentioned.
 
