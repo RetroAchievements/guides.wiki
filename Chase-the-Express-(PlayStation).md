@@ -18,6 +18,7 @@ The set covers the Normal difficulty's NG and S Scenario (NG+) and Expert diffic
 * Special Stage is similar to NG except that you get the stronger weapon early on with infinite ammunition
 * Achievements that are meant for first playthrough are locked out from NG+
 * Some achievements that aren't affected by your weaponry are allowed on Special Stage, like the collectibles and the F~B Scenario ranks. So you can leave your endings grind to this mode if you want to
+* After [Explosive Escape Denied](https://retroachievements.org/achievement/567651), you won't be able to access most of the train since you're close to the end. In case you want to go back and pick up a file you forgot
 
 # 3) Achievements Clarifications
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/675033.png">
