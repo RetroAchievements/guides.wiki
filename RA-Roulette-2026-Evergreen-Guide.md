@@ -319,6 +319,33 @@ _Beat Bowser in the Sky as Mario without taking damage or using any Caps at any 
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/342871.png">
+
+<big><pre>
+[Fifty In 505 Letters (1)](https://retroachievements.org/achievement/579147)
+_Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options][1P]_
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/256859.png">
+
+<big><pre>
+[Sword Laser (1)](https://retroachievements.org/achievement/579148)
+_Obtain the Sword Laser power up._
+</pre></big>
+
+---
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/232972.png">
+
+<big><pre>
+[Why Were We Here Again? (1)](https://retroachievements.org/achievement/579149)
+_Reach 10,000 points without picking up an artifact._
+</pre></big>
+
+---
+
 ## Bonus
 
 ---
