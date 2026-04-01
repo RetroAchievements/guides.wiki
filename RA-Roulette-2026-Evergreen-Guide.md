@@ -311,6 +311,7 @@ _Reach and defeat King Bob-omb in Bob-omb Battlefield without getting grabbed or
 Estimated Time: ~5 minutes | Difficulty: 2/10
 
 Rather simple achievement as it is in the first star of the first level (Bob-omb Battlefield). The only real useful piece of advice needed for King Bob-omb is to let him walk for a little bit before going into grab him, as trying to grab him too soon will put you at risk of getting grabbed.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/100565.png">
