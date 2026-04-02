@@ -316,7 +316,7 @@ Now, when you press "Start," a 5 second timer will count down, and will beep 6 t
 
 Once it hits 0, it will begin the countdown until the target frame. As it approaches the target frame, it will beep 6 times again. This is exactly when you should press A on "BLUE" in the cutscene. If you did it correctly, the Latios with the Frame 4571 stats should spawn and roam around Hoenn!
 
-Before you start the manipulation, run the timer a once or twice to get used to the timing of the beeps. Then, when you're ready, load up your save. Start the timer, press A+B+START+SELECT when it hits 0, and then load your save. Make sure you don't use speedup at all after resetting, as this will make the manipulation fail!
+Before you start the manipulation, run the timer once or twice to get used to the timing of the beeps. Then, when you're ready, load up your save. Start the timer, press A+B+START+SELECT when it hits 0, and then load your save. Make sure you don't use speedup at all after resetting, as this will make the manipulation fail!
 
 Once you load your save, head downstairs and progress the scene until you get to the choice between "RED" or "BLUE:"
 
@@ -703,7 +703,7 @@ Next, there's a pink-haired boy who gives you a gift Premier Ball (3/27) on the 
 
 West of the Pokemon Center, you'll find the Cutter's House, where you can get HM01 Cut.
 
-**Before you head to the Gym,** head to the Trainer's School east of the Pokemon Center. In the corner, you'll find Scott, in his **MISSABLE** second appearance. Make sure you talk to him *before* you beat Roxanne!
+**Before you head to the Gym,** head to the Trainer's School east of the Pokemon Center. In the corner, you'll find Scott, in his **MISSABLE** second appearance. Make sure you talk to him and see the progress update to 2/13 *before* you beat Roxanne!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609851.png">
 
@@ -721,8 +721,11 @@ After talking to Scott, talk to the teacher to get a free Quick Claw. This held 
 _Trade a Ralts for a Seedot in Rustboro City_
 </pre></big>
 
-Finally, the last thing we can do in Rustboro City before the gym is trade Ralts for Seedot. If you caught an extra one, head to the house east of the gym and talk to the guy with the green hat.
+Finally, the last thing we can do in Rustboro City before the gym is trade Ralts for Seedot. If you caught an extra Ralts, head to the house east of the gym and talk to the guy with the green hat.
 
+It may be worth keeping DOTS as a Seedot for now to make an achievement close to the end of the game a little easier.
+
+---
 
 Once you're ready, head to the Gym. Roxanne is a Rock-type trainer, meaning Water and Grass types will be helpful.
 
@@ -1499,7 +1502,7 @@ There's one tricky trainer on this route - Black Belt Daisuke is on the rocky le
 ---
 | Route 113   | Cinder Path      |
 |-------------|------------------|
-| Items       | 5/17             |
+| Items       | 6/17             |
 | Trainers    | 10/24            |
 | New Pokemon | Spinda, Skarmory |
 
@@ -1521,14 +1524,8 @@ Continue down the route. East of the twins, you'll find a **Max Ether.**
 
 Pretty soon you'll come across a building. Talk to the man inside to get a Soot Sack. 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611465.png">
 
-<big><pre>
-[Melodies of the Ashen One (10)](https://retroachievements.org/achievement/537152)
-_Obtain and own every flute by trading soot for them on Route 113_
-</pre></big>
-
-While walking through soot-covered grass, you'll automatically collect it in your sack. If you want every flute, you'll have to collect 3250 steps' worth of soot. That's a bit of a grind, so don't think you need to do it all now. You might want to wait until you have money to burn on Repels.
+While walking through soot-covered grass, you'll automatically collect it in your sack. If you want every flute, you'll have to collect 3250 steps' worth of soot. That's a bit of a grind, so don't think you need to do it all now. You might want to wait until the postgame, where you'll have to grind wild encounters anyways.
 
 After that, you'll still need to get 14000 steps' worth of soot to get the base decorations, which are also required for mastery.
 
@@ -1538,12 +1535,14 @@ Head west from the workshop and hop down a ledge to find another pile of ash con
 
 ![](https://i.imgur.com/wPalPOo.png)
 
+Finally, right before the soot ends, there is a sneaky **Hyper Potion** in the trees to the south.
+
 ---
-| Fallarbor Town | Cinder Path   |
-|----------------|---------------|
-| Items          | 6/17          |
-| Trainers       | 10/24         |
-| New Pokemon    |               |
+| Fallarbor Town | Cinder Path |
+|----------------|-------------|
+| Items          | 7/17        |
+| Trainers       | 10/24       |
+| New Pokemon    |             |
 
 In Fallarbor Town, you can find a hidden **Nugget** in the crater in the southeast of town.
 
@@ -1568,19 +1567,19 @@ Because of the points system, all-out offense will likely work better than playi
 
 This tent wasn't too bad - I managed to get though with a level 29 Breloom, Level 27 Marshtomp, and Level 27 Kirlia. If you have fully-evolved Pokemon and good moves it should be a breeze.
 
-(Funnily enough, there's a girl in the tent who says she wants to put all her faith in her Pokemon. Sounds like she needs to visit Verdanturf town.)
+(Funnily enough, there's a girl in the tent who says she wants to put all her faith in her Pokemon. Sounds like she needs to visit Verdanturf Town.)
 
 ---
 
 | Route 114   | Cinder Path              |
 |-------------|--------------------------|
-| Items       | 10/17                    |
+| Items       | 11/17                    |
 | Trainers    | 22/24                    |
 | New Pokemon | Swablu, Seviper, Nuzleaf |
 
 Nuzleaf is a rare encounter (1%) on this route, but there's nowhere else you can catch it.
 
-As you enter Route 114, you'll come across the Fossil Maniac's house. Head inside and visit his brother, who will give you TM28 Dig (15/27). Whatever you do, **MAKE SURE** you hold onto it until later in the game, as you'll need a Pokemon with Dig for a puzzle.
+As you enter Route 114, you'll come across the Fossil Maniac's house. Head inside and visit his brother, who will give you TM28 Dig (15/27). Whatever you do, **MAKE SURE** you hold onto it until later in the game. You'll need a Pokemon with Dig for a puzzle, and it can be a little painful if you don't have the TM.
 
 Next, you can get TM05 Roar (16/27) from an old man with a Poochyena. Head east from the north end of the bridge to find a double battle, and beyond it, an **Energy Powder.**
 
@@ -1608,11 +1607,11 @@ Finally, enter the cave at the end of the Route to reach Meteor Falls.
 
 ---
 
-| Meteor Falls | Cinder Path   |
-|--------------|---------------|
-| Items        | 12/17         |
-| Trainers     | 22/24         |
-| New Pokemon  | Solrock       |
+| Meteor Falls | Cinder Path |
+|--------------|-------------|
+| Items        | 13/17       |
+| Trainers     | 22/24       |
+| New Pokemon  | Solrock     |
 
 Upon entering Meteor Falls, head north to find a **Full Heal**.
 
@@ -3541,24 +3540,223 @@ If you don't have Swampert, then an Electric type might be your best bet. At thi
 
 ---
 
-**END OF CURRENTLY WRITTEN REVISION CONTENT**
+
 
 ### Pokemon League
 
-After defeating Juan, continue the story until you get to [Victory Road](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18#Victory_Road). While traversing the dungeon, Wally will challenge you to the final Rival battle of the game. He brings a level 44 Altaria, a level 43 Delcatty, a level 44 Roselia, a level 41 Magneton, and a level 45 Gardevoir.
+After defeating Juan, a few things open up in Sootopolis City:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609873.png">
+
+<big><pre>
+[Size Matters (10)](https://retroachievements.org/achievement/537226)
+_Break the records of both size-obsessed brothers in Sootopolis City_
+</pre></big>
+
+Northeast of the Pokemon Center, there's a house with two brothers arguing whether Seedot or Lotad is bigger. You'll have to bring them a bigger-than-average Seedot and Lotad. One would imagine there's a 50% chance of a Pokemon being bigger than average, and [it seems that is indeed how it works.](https://bulbapedia.bulbagarden.net/wiki/Size_and_weight_variation#Generations_III_and_IV,_Pok%C3%A9mon_Brilliant_Diamond_and_Shining_Pearl) Basically, you have a 50/50 chance that each Lotad or Seedot will be big enough for them.
+
+As DarbazMahmood suggests in the comments, you can use the traded Seedot from Rustboro Town. DOTS the Seedot has fixed IVs and a fixed Nature, so it may in fact be guaranteed that he's bigger than average.
+
+As Johan suggests, you can also breed Seedot if you already have a Nuzleaf or Shiftree. Otherwise, the only place to get Seedot is as a 1% encounter on Routes 102, 117, and 120.
+
+Lotad is much easier to find, as Johan suggests in the comments. Lotad is a common encounter on Routes 102 and 114.
+
+---
+
+In the house east of the two brothers, a woman will give you a Wailmer Doll (25/27)
+
+In a house in the far northwest of the city, a Black Belt will give you TM31 Brick Break (26/27).
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609883.png">
+
+<big><pre>
+[Thank You Berry Much (5)](https://retroachievements.org/achievement/537236)
+_Receive every daily berry gift_
+</pre></big>
+
+We now have access to every daily Berry gift. To earn this achievement, you'll have to get all of them in one day. As firkinblin notes in the comments, the locations are:
+
+* Kiri, in the western grassy area in Sootopolis City
+* The Berry Master on Route 123
+* The Berry Master's Wife, in the same house on Route 123
+* One of the girls inside the Flower Shop on Route 104
+* A woman on the northern part of Route 111, north of the Old Lady's Rest Stop, near the berry patch.
+* The Beauty in the southwest corner of Route 120, near the Berry patch
+* The guy in front of Lanette's house on Route 114
+* An old man in a suit in the northeast corner of Lilycove City
+
+---
+
+The next Trick House Puzzle has also opened up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609893.png">
+
+<big><pre>
+[Trick Master Is Huggable (3)](https://retroachievements.org/achievement/537246)
+_Defeat every trainer and find every item in the seventh Trick House puzzle_
+</pre></big>
+
+![](https://archives.bulbagarden.net/media/upload/a/a0/Trick_House_puzzle_room_7_E.png)
+
+To start the puzzle, examine the rightmost window on the back wall.
+
+There are six trainers, and one item (a Tropic Mail).
+
+The puzzle isn't too bad. Make sure you move the statue out of the way using the blue switch.
+
+For your efforts, the Trick Master will give you a PP Max.
+
+---
+
+Now that we can use Waterfall, we can finish up a few item and trainer achievements. Grab the Acro Bike from Mauville, and head to Route 119 first.
+
+
+
+| Route 119   | Welcome to the Jungle |
+|-------------|-----------------------|
+| Items       | 31/31                 |
+| Trainers    | 40/40                 |
+| New Pokemon |                       |
+
+Coming from Fortree City, go down to the river and up the northern waterfall. Across some Acro Bike platforms, you'll find a **Nugget** and a **Rare Candy**. This should unlock the Welcome to the Jungle items achievement! Next, head to Route 114.
+
+
+---
+
+| Route 114   | Cinder Path |
+|-------------|-------------|
+| Items       | 14/17       |
+| Trainers    | 22/24       |
+| New Pokemon |             |
+
+Just west of Fallarbor Town, there's a waterfall. Climb up it to find a **Rare Candy.**
+
+Continue down Route 114 to Meteor Falls.
+
+---
+
+| Meteor Falls | Cinder Path |
+|--------------|-------------|
+| Items        | 17/17       |
+| Trainers     | 24/24       |
+| New Pokemon  | Bagon       |
+
+Go down to the water, and up the waterfalls to the top of the room. Enter the door to be taken to the back room. Climb down the nearby ladder.
+
+In the next room, climb up the southern ladder to find **TM23 Iron Tail.**
+
+Return to the previous room, and climb up the northern ladder to find a Old Couple and a Dragon Tamer. These should be the last trainers required for the Cinder Path trainer achievement. Head down the ledges, sticking to the west to reach another ladder going down. This leads to an area with a northern and southern exit. 
+
+The northern exit contains **TM02 Dragon Claw**, as well as the only area in which you can catch Bagon. Try and catch 2 if you can, as you'll need one for a trade (however ill-advised, it is required for an achievement).
+
+The southern exit leads to a **PP Up**. This should be the last item for Cinder Path!
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611462.png">
+
+<big><pre>
+[Dragon Charity (4)](https://retroachievements.org/achievement/537135)
+_Trade a Bagon for a Horsea in Pacifidlog Town_
+</pre></big>
+
+If you caught an extra Bagon, you can head back to Pacifidlog Town and execute this terrible trade. The guy you're looking for is in the southernmost house.
+
+---
+
+At this point, it's possible to have completed all trainer and item achievements besides Finisterre - Items (there are items in the postgame area of the Safari Zone), and both the End of the Line and Beyond the End achievements.
+
+Once you're ready, head to Ever Grande City to continue. Stop by the Pokemon Center before Victory Road to talk to Scott one final time, in a **MISSABLE** encounter! 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609844.png">
+
+<big><pre>
+[Teacher's Pet (10)](https://retroachievements.org/achievement/537197)
+_Meet Scott on every possible occasion during your adventure_
+</pre></big>
+
+**MISSABLE**
+
+*Many of Scott's encounters are missable, making this achievement missable.*
+
+If you've been diligent about meeting Scott, this achievement should pop now. 
+
+As MalevolentMinun notes in the comments, these are the 13 encounters:
+
+
+
+1) Petalburg City, after the catching tutorial
+2) **(MISSABLE)**  Trainer School in Rustboro City **BEFORE** earning the Stone Badge
+3) **(MISSABLE)**  Trainer School in Rustboro City **AFTER** earning the Stone badge and before receiving the Devon Goods
+4) Slateport City, after defeating Team Aqua at the museum
+5) **(MISSABLE)**  Slateport City, in front of the Battle Tent after the museum
+6) Mauville City, after defeating Wally
+7) **(MISSABLE)**  Inside Verdanturf Battle Tent, after defeating Wattson, but before visiting the Fiery Path
+8) **(MISSABLE)**  Inside Fallarbor Battle Tent, before Team Magma steal the Meteorite
+9) Route 119, after battling your rival
+10) Phone call after beating Winona
+11) **(MISSABLE)**  Upstairs in the Lilycove City motel, before Team Aqua steals the submarine.
+12) **(MISSABLE)**  Mossdeep City, in front of the Space Center, before defeating Team Magma.
+13) **(MISSABLE)**  The Pokemon Center before Victory Road in Ever Grande City, before defeating the Pokemon League.
+
+---
+
+Once you're ready, head to Victory Road. You'll need to bring Pokemon with Surf, Strength, Rock Smash, and Waterfall, and you'll likely want to bring a Pokemon with Flash.
+
+| Victory Road | End of the Line |
+|--------------|-----------------|
+| Items        | 13/13           |
+| Trainers     | 28/28           |
+| New Pokemon  | Mawile          |
+
+Head north past two bridges, and then head up the northern staircase in this room. After crossing two bridges, you will come across a **Max Elixir**. Jump down the ledge and head west to battle a Cooltrainer. Head past him, and you should be back at the entrance.
+
+Head north from the entrance and walk up the first stairs you see. As you cross the bridge, Wally should appear to challenge you.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315507.png">
 
 <big><pre>
-[Moss Head (5)](https://retroachievements.org/achievement/27610)
+[Zero to Hero (5)](https://retroachievements.org/achievement/27610)
 _Defeat Wally on Victory Road_
 </pre></big>
 
-Swampert handles most of these pretty well. Altaria uses Dragon Dance, but its only physical move is Aerial Ace, so it shouldn't be too much of a problem. All in all, if you have a balanced team, this fight shouldn't be too bad.
+Swampert handles most of Wally's team pretty well. Altaria uses Dragon Dance, but its only physical move is Aerial Ace, so it shouldn't be too much of a problem. All in all, if you have a balanced team, this fight shouldn't be too bad.
 
 ---
 
-After traversing Victory Road, you'll find yourself at the Pokemon League. Before you challenge the League, note that the Latios event will happen immediately upon loading your save after defeating the League. Therefore, if you want to reset for a good Nature on Latios (or use [RNG Manipulation](#rng-manipulation)), make sure you're prepared. You should bring the Master Ball, loads of Max Repels, a few Rare Candies (if you want to test for IVs), and a Pokemon below level 40 to put in the front of your party. You can visit a PC before catching Latios to switch out items/Pokemon, but it will make resets slightly more tedious. If you've already used the Master Ball, you'll probably want to prepare a Pokemon that can trap Latios, like a fast Pokemon with Mean Look (such as Crobat).
+Continue past Wally to battle another Cooltrainer and take the ladder downstairs.
+
+Mawile exclusively appears in B1F and B2F of Victory Road, so try and catch one while you're down here!
+
+After moving the Strength boulders, you'll come across a fork. The northern path leads to a trainer battle and a ladder to 1F, where you can find a **PP Up** and a hidden **Ultra Ball** on the nearby ledge:
+
+Head back downstairs and jump the nearby ledge. Head north for a trainer fight and a **Full Restore** beyond some Strength boulders. The nearby stairs and bridge just lead back to the fork from earlier, so head back to the ledge in the southeast corner and head west to find a ladder to B2F.
+
+On B2F, head north to fight a trainer, and then Surf north (but don't go up the waterfall). Head up the northeast stairs, and follow the path to a nook in the northern wall, which contains a hidden **Max Repel**.
+
+Continue down the path, and go up the ladder in the north to find **TM29 Psychic.** Head back down the ladder, and then head south for another trainer battle. Head across the nearby bridge to trigger a Double Battle. Continue on the path to fight another trainer, and then you will be above a waterfall. Surf north then east, and you'll find another trainer and a **Full Heal**. East of that is a small indent in the wall that contains a hidden **Elixir.** This should be the final item for End of the Line.
+
+Surf back to the western waterfall and head down it to find another ladder back to B1F. There are three trainers here. After defeating them, head southeast to find a ladder to 1F behind some boulders.
+
+On 1F, there are three trainers on the way to the exit. Defeating them all should award you the End of the Line trainer achievement!
+
+---
+
+After traversing Victory Road, you'll find yourself at the Pokemon League. 
+
+Before you challenge the League, note that the Latios event will happen immediately upon loading your save after defeating the League. Therefore, if you want to reset for a good Nature on Latios (or use [RNG Manipulation](#rng-manipulation)), make sure you're prepared. You should bring the Master Ball, loads of Max Repels, a few Rare Candies (if you want to test for IVs), and a Pokemon below level 40 to put in the front of your party. You can visit a PC before catching Latios to switch out items/Pokemon, but it will make resets slightly more tedious. 
+
+If you've already used the Master Ball, catching Latios is a lot more difficult. You'll probably want to prepare a Pokemon (or several) that can trap Latios. Arena Trap doesn't work on Latios (as he has Levitate), so your best option is to bring a Pokemon with Mean Look or Shadow Tag. Basically, there are two options for that while staying below level 40:
+* Leveling Zubat (not Golbat!) up to 36, where it learns Mean Look, then evolving into Golbat then Crobat over the next two levels. You'll need to outspeed Latios for Mean Look to work, so evolving to Crobat is pretty essential.
+* Using Wobbuffet.
+
+Both approaches have their disadvantages: Crobat is weak to Latios' Psychic-type moves (which are even more powerful with the right Nature and IVs), and Wobbuffet has no method to inflict status (all Crobat has is Toxic via TM, though), and no means of dealing direct damage. Wobbuffet is probably the easier choice, as all of Latios' moves are Special, and you can use Encore (if you kept it from Wynaut) to lock Latios into a non-damaging move. You could even breed several of them to switch out if one of them gets too low (especially because Luster Purge causes SpD drops).
+
+You could also use a binding move (eg Wrap, Bind, Whirlpool, Fire Spin, Sand Tomb), which would also help whittle Latios' health down. However, if Latios is at low health, this would obviously not work.
+
+All that is to say, using the Master Ball is **by far** the best method to catch Latios, especially if you're trying to reset for a good Nature/IVs.
 
 Before that, though, we'll have to take down the Pokemon League itself. If you caught Rayquaza, it can sweep through the League without too much effort, especially if you're willing to use X items. Otherwise, you may need to strategize a litttle.
 
@@ -3617,14 +3815,111 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 
 ## Step 2: Post-game
 
-### Catching Latios
+Congratulations, Champion! Welcome to the post-game! When loading the game for the first time, you will wake up in your room. When you head downstairs, a cutscene will play, in which a TV report will play, saying an unidentified Pokemon has been seen. Your mom will ask you if it was red or blue - select Blue for Latios (recommended for the Battle Frontier), or red for Latias.
+
+**Note that Latios' IVs and Nature are set in stone when you press "BLUE" on the television! If you want to use RNG Manipulation or reset for a good Nature, then DO NOT SAVE until you catch the Latios you want!**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315515.png">
+
+<big><pre>
+[Flying Through the Eons (25)](https://retroachievements.org/achievement/30885)
+_Catch either Latias or Latios_
+</pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you KO Latios/Latias, as they will not respawn.*
+
+If you would like to learn how to RNG manipulate Latios, check out the [RNG Manipulation](#rng-manipulation) section. It's really not as hard as it seems!
+
+Latios is a "roaming" Pokemon. What this means is that every time you change maps, it will move to an adjacent route (or there's a small chance for it to teleport to a random route). Once you encounter it, it will attempt to run away during its turn. Therefore, you'll either need to use the Master Ball or trap the Pokemon.
+
+To find Latios most efficiently, follow these steps:
+
+* Put a Pokemon above level 13 but below level 40 in the first slot of your party.
+* Fly to Slateport City.
+* Slightly north of Slateport City, there is a patch of grass next to an entrance to Cycling Road. 
+* Apply a Max Repel, so the only Pokemon you can encounter is Latios.
+* Ride your Bike a few times through the patch of grass, then head into the Cycling Road entrance.
+* Going into Cycling Road and back will cause Latios to move. Ride your Bike through the grass patch a few times to see if Latios has moved to this Route.
+* If the Max Repel runs out, reapply.
+* Repeat checking the grass and moving back into the building until you encounter Latios.
+
+To catch Latios, use the Master Ball. This is by far the best use for it in the game, so don't feel bad about using it!
+
+If you don't have the Master Ball, things get a lot more difficult.
+
+* Latios will run away on its turn unless you trap it. Arena Trap doesn't work, as Latios has Levitate. That leaves three options: Mean Look, Shadow Tag, and binding moves like Wrap or Whirlpool.
+* Wobbuffet with Shadow Tag is probably your best bet. It's able to take 3-5 attacks from Latios (depending on IVs, EVs, and SpD drops), and Shadow Tag is a passive effect, so you don't have to worry about outspeeding Latios.
+* Use Mirror Coat to bring Latios' health down to a reasonable level, and then try and keep Wobbuffet healthy while you throw Timer Balls. You could use Encore (if you still have it from Wynaut) to lock Latios into a non-damaging move, but it's just as likely to lock Latios into a damaging move. There is no possible way for a level 39 Wobbuffet to outspeed a level 40 Latios, so you can't use Encore to lock in the move from the previous turn.
+* There is no X item for Special Defense in this generation, so you can't make Wobbuffet super tanky. What's more, Luster Purge also causes SpD drops 50% of the time, so attacks will do more and more damage as the fight goes on. If you bred multiple Wobbuffets, then you can switch between them to reset the stat drops. Otherwise, switching to another Pokemon will allow Latios to flee.
+
+After encountering Latios once, you will be able to track its movements via the Pokedex.
+
+
+
+
+
+
+
+### Post-game Objectives
+
+It can be a little daunting to try and figure out all the things you need to do to master the set after defeating the Pokemon League. To make things easier, here is an outline of the remaining requirements, divided into a few categories:
+
+**Simple Objectives:**
+
+These are miscellaneous objectives that are relatively simple to complete.
+
+* Catch Groudon/Kyogre
+* Collect all 4 special berries from the Berry Master's wife
+* Receive Beldum as a gift
+* Acquire the second Fossil
+* Defeat Gabby and Ty at their strongest
+* Receive 4BP from Scott
+* Trade Skitty for Meowth at the Battle Frontier
+* Catch Sudowoodo at the Battle Frontier
+* Defeat Steven Stone at Meteor Falls
+* Finish the Trick House puzzles and collect the final reward
+* Collect the items in the new Safari Zone Areas to finish Finisterre
+* Collect all items/trainers in the S.S. Tidal and the Battle Frontier for Beyond the End
+* Finish all matches at Trainer Hill
+
+**Grindy Objectives:**
+
+These objectives are more grindy. You'll probably be able to complete some of them passively by doing other things, but eventually you will likely need to grind them out. Try to save the active grinds for last if you can, and try to combine grinds if possible (e.g. leader rematches and ash collection).
+
+* Gym Leader rematches
+* Wally/Trainer rematches
+* Daily events
+* Collecting ash
+
+**Contests:**
+
+You'll need to win a Master Rank Contest of every type, with enough points to get a painting of each type. Full details are in the [Contests](#step-3-contests) section.
+
+**Battle Frontier:**
+
+In the Battle Frontier, you'll need to earn every Gold Symbol
+
+**Catch 'em all:**
+
+**Secret Base Decorations:**
+
+### Simple Objectives
+
+#### Postgame Pokemon
 
 Right after you defeat the Pokemon League, you'll
 
+### Grindy Objectives
 
-### Gym Leader Rematches
+#### Gym Leader Rematches
 
-### Special Events
+#### Wally/Trainer rematches
+
+#### Special Events
+
+#### Collecting Ash
 
 
 
