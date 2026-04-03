@@ -24,11 +24,6 @@ As always, use FinalBurn Neo in order to unlock achievements. Add your credits a
 [**Step 3: Winning the Bonus Game**](#step-3-dummy-step-3--total-points-999)
 [**Step 4: Multi-track drifting**](#step-3-dummy-step-3--total-points-999)
 
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
-
 ***
 
 ## Step 1: Beat the Game | **Total points: 45**
