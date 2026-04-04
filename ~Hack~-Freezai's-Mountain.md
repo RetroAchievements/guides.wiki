@@ -69,7 +69,7 @@ Freezai's Mountain's progression is linear, however it does require some backtra
 > [!CAUTION]
 > The game saves automatically after talking to Freezai at the end.  
 > This is important if you are trying to do every achievements in one playthrough, including the speedrun achievement.  
-> It might be possible to make a backup of your save if you have some way to flush the save RAM while having the game opened (Bizhawk does for instance). Just reaload the backup save file after getting the speedrun achievement.  
+> It might be possible to make a backup of your save if you have some way to flush the save RAM while having the game opened (Bizhawk does for instance). Just reload the backup save file after getting the speedrun achievement.  
 > Otherwise, you will need to reset the game AS SOON as the achievements triggers after talking to Freezai.  
 > The game will whine about corrupted savefile. Don't worry, it will then tell you that the last save file will be loaded instead, which is what you want.
 
