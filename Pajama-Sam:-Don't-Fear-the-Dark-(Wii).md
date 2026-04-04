@@ -100,6 +100,8 @@ Why did you want to do this? Recall the magnet hanging from the rotating bookshe
 
 I think you know what to do next. Return to Otto and ride him down the falls to the cavern where the lunch box is. Use the magnet on the lunch box to retrieve it, then go back up the geyser and backtrack to the elevator room in the house. This time, take the spiral staircase up. Once you enter Darkness’ room, you cannot leave, so be absolutely sure to do everything else before entering. You should have 19/20 socks, played the Nuggets minigame to 15 levels, and otherwise do the remaining missables.
 
+**_ADDENDUM:_** Finding the lunch box is actually a randomized element of the game that I wasn't aware of during my playthrough. Luckily, [MrHenryy](https://retroachievements.org/user/MrHenryy) was kind enough to provide me with the directions for the alternate route to getting the lunch box. If the magnet does not appear behind the bookshelf in the study, he says, "Go to the music room, jump on the piano, and click on the chandelier. From there, click on the paddles a few times and Sam will be launched onto them and collect them. Head to the second screen after the waterfall and use the paddles to get to the bucket, where Sam will ride it to the top. The lunchbox is next to the well to collect."
+
 Once you’re ready, enter Darkness’ bedroom. The final sock is found tucked in the dark leaves on the lower left (20/20). You can’t open the lock to the closet without the key, so interact with the cupboard next to the closet to have a pile of keys pour out. Open the same cupboard a second time to get the real key. After Sam unlocks the padlock, enter the closet, and you’re done. Watch the cutscenes and enjoy the ending.
 
 ***
