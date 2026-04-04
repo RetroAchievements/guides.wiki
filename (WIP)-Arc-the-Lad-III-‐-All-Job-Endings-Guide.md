@@ -5,6 +5,7 @@ Some general tips:
 * If you get a prompt when taking a job that it must be given your full attention, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.  It is also possible to say no, finish jobs and then go back to that one.
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  
 * Easiest way to lose a battle is to send your lowest HP character to fight alone and do not attack.
+* This guide is meant more to give a general rundown of how to get the endings because especially the fail and incomplete endings are not covered in any other guides.  For more detailed step by step on how to complete jobs, especially anything involving a dungeon, it is advised to consult a walkthrough or map.  Both of the walkthroughs on GameFAQs will get you through any troublesome spots.  Maps will be especially helpful during jobs 69, 72 and the final dungeon that have the most complex dungeons in the game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574851.png">
 
