@@ -510,3 +510,16 @@ Fail to complete Job 68 - Catch Mamaman's Depression.
 ```
 
 To fail all you have to do is pick anyone but Pamela and Zenden when coming up with the pair for the battle.
+
+Note: The point of no return for Parute is partially into the next job.  To be safe regarding missables make sure to complete all jobs and kill all wanted monsters before entering Cariote Cave since leaving the cave once you get decently far in will be very troublesome.
+
+Fun fact: Jobs 70, 72 and 75 also became available when job 69 was started but until you get the hovercraft, you have no way to get to the guilds they are in (they are in Paysus, Testa, and Renn respectively).  Once the hovercraft is obtained they can be done before completing job 69 if you wish or you can complete 69 first and then go and explore.  Once the hovercraft is obtained there also will be a new set of wanted monsters in each guild. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/679540.png">
+
+```
+A New Disaster [10]
+Complete Job 69 - Search Academy HQ.
+```
+
+This is a progression job and cannot be failed.  It is also the longest progression job in the game and covers three dungeons.  First, head west from Paltos to access Cariote Cave.  Navigate through the cave to the end to get the hovercraft.  This will be the end of disc one and the point of no return for Parute.  Next you will arrive in Ragnark.  After a scene you can freely explore the world if you wish but to finish this job head to Felator.  Explore the base here until you get to a door where you overhear a conversation between Sharon and Seville,  Keep in mind, you have to successfully evade the guards and intruder detection devices or you will be escorted to the entrance.  Getting to the end without being detected will net you Sneaky White Cat.  After some eavesdropping, head north.  You'll have to fight two battles on the way and then will arrive at Academy HQ.  Here you get a choice of taking the stairs or navigating a maze of elevators.  If you want all treasure, both routes will need to be traveled.  Get to the top, defeat the boss and then watch the scenes.  After that, return to Paltos and go to the guild's back room and speak with the people there to complete the job.
