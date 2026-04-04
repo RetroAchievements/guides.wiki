@@ -326,7 +326,7 @@ _Beat Bowser in the Sky as Mario without taking damage or using any Caps at any 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/342871.png">
 
 <big><pre>
-[Fifty In 505 Letters (1)](https://retroachievements.org/achievement/579147)
+[Fifty In 505 Letters](https://retroachievements.org/achievement/579147)
 _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options][1P]_
 </pre></big>
 
@@ -335,7 +335,7 @@ _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/256859.png">
 
 <big><pre>
-[Sword Laser (1)](https://retroachievements.org/achievement/579148)
+[Sword Laser](https://retroachievements.org/achievement/579148)
 _Obtain the Sword Laser power up._
 </pre></big>
 
@@ -344,7 +344,7 @@ _Obtain the Sword Laser power up._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/232972.png">
 
 <big><pre>
-[Why Were We Here Again? (1)](https://retroachievements.org/achievement/579149)
+[Why Were We Here Again?](https://retroachievements.org/achievement/579149)
 _Reach 10,000 points without picking up an artifact._
 </pre></big>
 
@@ -353,7 +353,7 @@ _Reach 10,000 points without picking up an artifact._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/503836.png">
 
 <big><pre>
-[Royal Rumble (1)](https://retroachievements.org/achievement/579150)
+[Royal Rumble](https://retroachievements.org/achievement/579150)
 _Clear Haena Hills (B)_
 </pre></big>
 
@@ -362,7 +362,7 @@ _Clear Haena Hills (B)_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/252296.png">
 
 <big><pre>
-[With Friends Like These, Who Needs Enemies (1)](https://retroachievements.org/achievement/579151)
+[With Friends Like These, Who Needs Enemies](https://retroachievements.org/achievement/579151)
 _Choose one of your friends to sacrifice for the cause_
 </pre></big>
 
@@ -371,9 +371,13 @@ _Choose one of your friends to sacrifice for the cause_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/129305.png">
 
 <big><pre>
-[Demolitionist (1)](https://retroachievements.org/achievement/579152)
+[Demolitionist](https://retroachievements.org/achievement/579152)
 _Acquire some Bombs_
 </pre></big>
+
+Estimated Time: 5-10 minutes | Difficulty: 2/10
+
+Pretty simple one. After bringing Zelda to the sanctuary at the beginning of the game, go out and towards the left to Kakariko Village. Once in the town, drop down the well that's towards the northwest end of town and the first chest should have bombs.
 
 ---
 
