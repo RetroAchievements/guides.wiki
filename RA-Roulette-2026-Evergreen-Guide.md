@@ -350,6 +350,33 @@ _Reach 10,000 points without picking up an artifact._
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/503836.png">
+
+<big><pre>
+[Royal Rumble (1)](https://retroachievements.org/achievement/579150)
+_Clear Haena Hills (B)_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/252296.png">
+
+<big><pre>
+[With Friends Like These, Who Needs Enemies (1)](https://retroachievements.org/achievement/579151)
+_Choose one of your friends to sacrifice for the cause_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/129305.png">
+
+<big><pre>
+[Demolitionist (1)](https://retroachievements.org/achievement/579152)
+_Acquire some Bombs_
+</pre></big>
+
+---
+
 ## Bonus
 
 ---
