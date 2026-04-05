@@ -80,8 +80,8 @@ This is where the bulk of the game’s investigation will occur. While you can f
 
 * at the crime scene, examine the projector and the screen
 * go to the next room on the right and examine the extension cord and the camera next to it, then speak to Shuuichi
-* swap to either Ran or Heiji, then from the main entrance, go onto the temple grounds and head left to find the Kikimuras’ home. Go into the kitchen and examine the fan. I’m not sure why Ran or Heiji are needed for this part, but the guides I’ve read say to use them. If this part can just be investigated with Conan, please let me know so I can drop this particular step. Otherwise, I’ll add a relevant step tied to this later on
-* this clue is the trickiest one to find. Swap back to Conan, then return to the temple grounds, but don’t go into the Kikimura house. Instead, head up one screen (you’re on the right side of the house) to be behind the main building where Heiji is located, then _immediately_ examine the veranda on the right. You should find a crossbow there. I’m not sure if you can only be Conan for this since he needs to crawl under the veranda, whereas the others would be too big for the job. If someone could confirm this for me, it’d be appreciated
+* swap to either Ran or Heiji, then from the main entrance, go onto the temple grounds and head left to find the Kikimuras’ home. Go into the kitchen and examine the fan. I'm told this is required because Conan is too short to see the cord tied to the fan, and so needs to be told about it by Ran or Heiji after they investigate
+* this clue is the trickiest one to find. Swap back to Conan, then return to the temple grounds, but don’t go into the Kikimura house. Instead, head up one screen (you’re on the right side of the house) to be behind the main building where Heiji is located, then _immediately_ examine the veranda on the right. You should find a crossbow there. Just like the previous step, I'm told that Conan is needed for this because the space is too narrow for any of the adults to reach it
 * go inside the main building where the head priest is and examine the upper left window, which is the only one covered with a bamboo screen
 * in the yard where Heiji is, there is a dead tree. It can be viewed from multiple angles, but only one has a relevant clue – examine the tree from the very upper left to find some odd scratches
 * you’ve gathered a bunch of Key Words by now, so consider “Shadows”, “Camera”, “Extension”, “Crossbow”, “Wound”, “Lines” and “Scratches”. All of this will open up new avenues for you to explore
@@ -117,6 +117,6 @@ This is a series of 12 questions you are asked that will help lead you to the tr
 
 With that, it’s case closed. Some more scenes will play after the credits, then you’ll receive a Sleuth Score. If you're going for the speedrun achievement, you need to wait for the credits to finish and see your score.
 
-That should be everything you need to know to quickly master this game, especially if you’re someone doing Peak Streak. Apologies if some of the information isn’t 100% accurate. I essentially whipped this guide up without looking into everything, so any clarification about things I didn’t understand would be great. Nothing else to say except happy cheevo hunting!
+That should be everything you need to know to quickly master this game, especially if you’re someone doing Peak Streak. Apologies if some of the information isn’t 100% accurate. I essentially whipped this guide up without looking into everything, so any clarification about things I didn’t understand would be great. Some of you folks have been helpful in that regard, so thank you so much. Nothing else to say except happy cheevo hunting!
 
 - benit149, August 2025
