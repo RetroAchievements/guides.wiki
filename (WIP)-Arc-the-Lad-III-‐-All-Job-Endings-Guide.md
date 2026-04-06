@@ -6,6 +6,7 @@ Some general tips:
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  
 * Easiest way to lose a battle is to send your lowest HP character to fight alone and do not attack.
 * This guide is meant more to give a general rundown of how to get the endings because especially the fail and incomplete endings are not covered in any other guides.  For more detailed step by step on how to complete jobs, especially anything involving a dungeon, it is advised to consult a walkthrough or map.  Both of the walkthroughs on GameFAQs will get you through any troublesome spots.  Maps will be especially helpful during jobs 69, 72 and the final dungeon that have the most complex dungeons in the game.
+* There will be instances of a small delay between the game displaying the status of the job and the achievement unlocking.  Normally this is just until a scene transition, but the achievements unlock when the memory updates indicating job completion which will be once all scenes for the job are viewed.  This guide will note any that have a cutscene between the completion dialog showing and the achievement trigger since there are some with a decent length scene before the job is truly complete according to the game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574851.png">
 
@@ -512,7 +513,7 @@ Fail to complete Job 68 - Catch Mamaman's Depression.
 
 To fail all you have to do is pick anyone but Pamela and Zenden when coming up with the pair for the battle.
 
-Note: The point of no return for Parute is partially into the next job.  To be safe regarding missables make sure to complete all jobs and kill all wanted monsters before entering Cariote Cave since leaving the cave once you get decently far in will be very troublesome.
+Note: The point of no return for Parute is partially into the next job.  To be safe regarding missables make sure to complete all jobs before entering Cariote Cave.
 
 Fun fact: Jobs 70, 72 and 75 also became available when job 69 was started but until you get the hovercraft, you have no way to get to the guilds they are in (they are in Paysus, Testa, and Renn respectively).  Once the hovercraft is obtained they can be done before completing job 69 if you wish or you can complete 69 first and then go and explore.  Once the hovercraft is obtained there also will be a new set of wanted monsters in each guild. 
 
@@ -524,3 +525,15 @@ Complete Job 69 - Search Academy HQ.
 ```
 
 This is a progression job and cannot be failed.  It is also the longest progression job in the game and covers three dungeons.  First, head west from Paltos to access Cariote Cave.  Navigate through the cave to the end to get the hovercraft.  This will be the end of disc one and the point of no return for Parute.  Next you will arrive in Ragnark.  After a scene you can freely explore the world if you wish but to finish this job head to Felator.  Explore the base here until you get to a door where you overhear a conversation between Sharon and Seville,  Keep in mind, you have to successfully evade the guards and intruder detection devices or you will be escorted to the entrance.  Getting to the end without being detected will net you Sneaky White Cat.  After some eavesdropping, head north.  You'll have to fight two battles on the way and then will arrive at Academy HQ.  Here you get a choice of taking the stairs or navigating a maze of elevators.  If you want all treasure, both routes will need to be traveled.  Get to the top, defeat the boss and then watch the scenes.  After that, return to Paltos and go to the guild's back room and speak with the people there to complete the job.
+
+After this jobs will be available in multiple areas so each job will also indicate which town's guild to go to to get the job.  Any instances where doing an earlier job can render a later job missable will be accounted for with ordering.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/680057.png">
+
+```
+A Changed Temple [5]
+Complete Job 70 - Changes at Amaidar Temple.
+```
+Accept this job at the Paysus Guild.  Head to Amidar Temple and speak with Iga first.  Then speak with the monks twice.  Iga then gives a choice, what you pick doesn't matter but saying "I'm sorry" leads to a slightly more interesting result.  Then choose two people to lecture the monks.  Alec's is recommended for the humor value, but it doesn't matter which is picked.  Then you will fight the monks with Velhart alone.  Win all six battles and the job will be complete.
+
+Note: This will not unlock until after the scene with Tikva at the gate because that is when the game acknowledges the completion in the memory.
