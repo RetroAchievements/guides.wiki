@@ -300,6 +300,18 @@ Just like with **The Messian** in the Law route, this is the Chaos route’s bap
 
 **_Fan Translation Gitch Alert #2:_** Here’s the second fan translation glitch to worry about. After leveling up to level 65 to be able to get the Tenma Gear, speaking to the High Priest will cause him to do nothing but complement you for spreading Chaos. He’s supposed to open the locked doors leading to the Tenma Gear, but the glitch prevents this. Save your game, close out of the patched ROM and load the original Japanese ROM instead, return to the High Priest, and he should behave as normal. Once the doors are open, you’re free to save and switch back to the patched ROM.
 
+If you try to just boot up the Japanese ROM though, you won't be able to load your save file from the patched ROM by default. You want to make a copy of the patched ROM, and rename it with the exact same name as the Japanese ROM. For instance, I have this file in my save folder:
+
+* Shin Megami Tensei (Japan) (En) (1.0) (Aeon Genesis) (Bug Fix) (Orden) (1.0).srm
+
+The Japanese ROM will not recognize it unless I rename it to the exact ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
+
+* Shin Megami Tensei (Japan).srm
+
+Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Once you've done that, go to the High Priest in Ueno and choose the first option to be initiated into the Gaian Temple (the second option declines the offer). Afterwards, turn around and re-enter the room for the High Priest to mention that he opened the doors to the Tenma Gear. All of the text will be in Japanese, but just follow those steps and you'll be fine. If you want to swap back to the patched ROM and continue from there, rename the Japanese SRM file to exactly match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
+
+Yes, I know this seems like a lot of work to get around this problem, but there's not much else that can be done short of playing the whole game in Japanese, where this issue doesn't exist whatsoever.
+
 ![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
 
 **Defeat Divine Haniel at Shinagawa (Chaos - Neutral)**
