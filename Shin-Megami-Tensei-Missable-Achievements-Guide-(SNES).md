@@ -1,4 +1,4 @@
-Set developed by MeCKooLL, maintained by Altomar, guide written by benit149
+Set developed by Altomar and MeCKooLL, guide written by benit149
 
 Hello, and welcome to my missable achievements guide for _Shin Megami Tensei_ (“True Reincarnation of the Goddess”), a dungeon-crawling JRPG released for the Super Famicom, and is itself a successor to _Digital Devil Story: Megami Tensei_ for MSX, FM-7 and PC-88. It was never released to the West, so the only source of an English translation is Aeon Genesis’ fan translation.
 
@@ -222,7 +222,7 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Defeat both Haniel and Echidna (Neutral)**
 
-![](https://media.retroachievements.org/Badge/635212.png) [True Neutral (10)](https://retroachievements.org/achievement/17919) 
+![](https://media.retroachievements.org/Badge/635212.png) [Taking the Middle Road (10)](https://retroachievements.org/achievement/17919) 
 
 **Find a way into the Cathedral while both Haniel and Echidna are dead (Neutral)**
 
