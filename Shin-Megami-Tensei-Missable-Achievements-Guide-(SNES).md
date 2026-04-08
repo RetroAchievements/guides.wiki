@@ -222,7 +222,7 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Defeat both Haniel and Echidna (Neutral)**
 
-![](https://media.retroachievements.org/Badge/635212.png) [Taking the Middle Road (10)](https://retroachievements.org/achievement/17919) 
+![](https://media.retroachievements.org/Badge/635212.png) [The Middle Road (10)](https://retroachievements.org/achievement/17919) 
 
 **Find a way into the Cathedral while both Haniel and Echidna are dead (Neutral)**
 
