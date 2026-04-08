@@ -64,7 +64,7 @@ Unfortunately, there is no in-game method of checking how far your alignment has
 
 **Fan Translation Glitch Alerts**
 
-Aeon Genesis’ fan translation has two notable glitches that you will need to deal with. This short section is more of a heads up than anything detailed. I will cover when each of them occur and what the workarounds are. One thing you want to do is have both the Japanese and Patched ROMs present in your game folder, since the vanilla Japanese version will be handy for getting around one of the glitches that’s exclusive to the Chaos route.
+Aeon Genesis’ fan translation has three notable glitches that you will need to deal with. This short section is more of a heads up than anything detailed. I will cover when each of them occur and what the workarounds are. One thing you want to do is have both the Japanese and Patched ROMs present in your game folder, since the vanilla Japanese version will be handy for getting around two of the glitches. One is in the Chaos route, the other is required in the Law route or optional in the Neutral route.
 
 I think that’s everything you need to know. I apologize if some of the information is a bit dodgy, but the vague nature of this game became quite overwhelming for me, so those are the basics that helped me get through some of the game’s hardest sections. Now it’s time to get into the missable achievements themselves.
 
@@ -168,6 +168,24 @@ This is not marked as missable, but should be. The Law and Chaos routes have a b
 
 **Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either ~join you or~ DEFEAT THEM**
 
+![](https://media.retroachievements.org/Badge/635214.png) [Octopus Rider (10)](https://retroachievements.org/achievement/17921) 
+
+**Obtain the Octopus Whistle (Law - Neutral)**
+
+Once YHVH floods Tokyo, you'll need a means of transport along the water. While in the south portion of the Cathedral (the Messian Encampment), you'll meet a Messian who is about to sacrifice a monster because it is an evil demon. You'll soon meet an Octopus who asks to be set free. A Messian will come in and ask what you're doing. Answer that you intend to free the Octopus and the Messian will let you go. Talk to the Octopus again and instead of eating you, he will give you the Octopus Whistle, which allows transport over water.
+
+**_Fan Translation Gitch Alert #2:_** The game will always think you're answering "No" to the Messian's question, which means you're unable to save the Octopus. You'll have to save, quit out of the patched ROM, and switch to the Japanese ROM to do this part. If you try to just boot up the Japanese ROM though, you won't be able to load your save file from the patched ROM by default. You want to make a copy of the patched ROM, and rename it with the exact same name as the Japanese ROM. For instance, I have this file in my save folder:
+
+* Shin Megami Tensei (Japan) (En) (1.0) (Aeon Genesis) (Bug Fix) (Orden) (1.0).srm
+
+The Japanese ROM will not recognize it unless I rename it to the exact ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
+
+* Shin Megami Tensei (Japan).srm
+
+Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Now do the sequence to get the whistle and save again. If you want to swap back to the patched ROM and continue from there, quit out of the Japanese ROM and rename the Japanese SRM file to exactly match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
+
+Yes, I know it's a lot of work to get around this and the Ueno High Priest glitch seen in **The Gaian**, but there's not much else that can be done short of playing the whole game in Japanese, where these issues don't exist whatsoever.
+
 ![](https://media.retroachievements.org/Badge/635217.png) [The Demon King and His Son (10)](https://retroachievements.org/achievement/17923) 
 
 **Defeat Ravana and Indrajit at the Tokyo Government Office (Law - Neutral)**
@@ -210,13 +228,13 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Defeat Lord Yama at Ikebukuro (Law - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
-
-**Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
-
 ![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
 
 **Defeat Divine Haniel at Shinagawa (Chaos - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
+
+**Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
 
 ![](https://media.retroachievements.org/Badge/635211.png) [Above Good and Evil (10)](https://retroachievements.org/achievement/17918) 
 
@@ -230,9 +248,13 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Obtain the Turtle Shell (Chaos - Neutral)**
 
+OR
+
 ![](https://media.retroachievements.org/Badge/635214.png) [Octopus Rider (10)](https://retroachievements.org/achievement/17921) 
 
 **Obtain the Octopus Whistle (Law - Neutral)**
+
+Once YHVH floods Tokyo, you'll need a means of transport along the water. As I outlined in the Law route, the Octopus Whistle has a glitch in the fan translation that you need the Japanese ROM to get around. I suggest getting the Turtle Shell instead to save yourself the hassle. If you want the Octopus Whistle, read the details in the Law route for that achievement. Otherwise, look up the Turtle Shell's details in the Chaos route.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
@@ -298,33 +320,27 @@ You get to skip fighting Kishin Nio and Lord Yama here, but might get punished b
 
 Just like with **The Messian** in the Law route, this is the Chaos route’s baptism ritual. You need to shift your alignment to be high Chaos, then find the High Priest at Ueno 3F to be baptised into the Gaian faction, locking you into the Chaos route.
 
-**_Fan Translation Gitch Alert #2:_** Here’s the second fan translation glitch to worry about. After leveling up to level 65 to be able to get the Tenma Gear, speaking to the High Priest will cause him to do nothing but complement you for spreading Chaos. He’s supposed to open the locked doors leading to the Tenma Gear, but the glitch prevents this. Save your game, close out of the patched ROM and load the original Japanese ROM instead, return to the High Priest, and he should behave as normal. Once the doors are open, you’re free to save and switch back to the patched ROM.
-
-If you try to just boot up the Japanese ROM though, you won't be able to load your save file from the patched ROM by default. You want to make a copy of the patched ROM, and rename it with the exact same name as the Japanese ROM. For instance, I have this file in my save folder:
-
-* Shin Megami Tensei (Japan) (En) (1.0) (Aeon Genesis) (Bug Fix) (Orden) (1.0).srm
-
-The Japanese ROM will not recognize it unless I rename it to the exact ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
-
-* Shin Megami Tensei (Japan).srm
-
-Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Once you've done that, go to the High Priest in Ueno and choose the first option to be initiated into the Gaian Temple (the second option declines the offer). Afterwards, turn around and re-enter the room for the High Priest to mention that he opened the doors to the Tenma Gear. All of the text will be in Japanese, but just follow those steps and you'll be fine. If you want to swap back to the patched ROM and continue from there, rename the Japanese SRM file to exactly match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
-
-Yes, I know this seems like a lot of work to get around this problem, but there's not much else that can be done short of playing the whole game in Japanese, where this issue doesn't exist whatsoever.
+**_Fan Translation Gitch Alert #3:_** Here’s the third fan translation glitch to worry about. After leveling up to level 65 to be able to get the Tenma Gear, speaking to the High Priest will cause him to do nothing but complement you for spreading Chaos. He’s supposed to open the locked doors leading to the Tenma Gear, but the glitch prevents this. Save your game, close out of the patched ROM and load the original Japanese ROM instead, return to the High Priest, and he should behave as normal. Follow the directions I outlined for **Octopus Rider** in the Law route to edit your save files. Once you're back at the High Priest's room, choose the first option to be initiated into the Gaian Temple (the second option declines the offer). Afterwards, turn around and re-enter the room for the High Priest to mention that he opened the doors to the Tenma Gear. All of the text will be in Japanese, but just follow those steps and you'll be fine. Once the doors are open, you’re free to save and switch back to the patched ROM.
 
 ![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
 
 **Defeat Divine Haniel at Shinagawa (Chaos - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635213.png) [Turtle Rider (10)](https://retroachievements.org/achievement/17920) 
-
-**Obtain the Turtle Shell (Chaos - Neutral)**
+I suggest leveling up at least Main Hero to 65 so he can equip the Tenma Gear. This makes fighting Haniel significantly easier, though he's more of a nuisance than a proper threat. He uses an ability that can potentially insta-kill any of your minions, but humans like Main Hero and Heroine are immune to it. My party consisted of Tamamo, Cerberus and Basilisk for attacking, and Shuten-Douji for casting Tarakaja to boost everyone's attacking power. Since the effect stacks, cast it as many times as you can while damaging Haniel, and he'll go down soon enough.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
 **Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either JOIN YOU ~or defeat them~**
 
-This is the only route where the Four Heavenly Kings will be joining your party, so disregard the “defeat them” clause in the description.
+This is the only route where the Four Heavenly Kings will be joining your party, so disregard the “defeat them” clause in the description. Another reason you want to level Main Hero to 65 is because the Four Heavenly Kings each have a level gate that you need to pass in order to recruit them. Zouchouten is level 55, Komokuten is level 57, Jikokuten is level 59, and Bishamonten is a whopping level 75. You most likely won't be able to recruit Bishamonten unless you've done a crazy amount of leveling, which is really difficult to do before the final dungeon. Unfortunately, recruiting Bishamonten from his manor needs to be done before the game's second no point of return, which happens right when you talk to Chaos Hero in the Cathedral after meeting the Four Heavenly Kings. My understanding is that you really do need to grind that much to recruit Bishamonten from his mansion prior to Tokyo getting flooded.
+
+If you defeated them in the Law or Neutral routes, it's one less thing to worry about here. The primary goals are to dispel the barrier protecting Tokyo, and to lead you into the next major story point.
+
+![](https://media.retroachievements.org/Badge/635213.png) [Turtle Rider (10)](https://retroachievements.org/achievement/17920) 
+
+**Obtain the Turtle Shell (Chaos - Neutral)**
+
+Once YHVH floods Tokyo, you'll need a means of transport along the water. While in the northern portion of the Cathedral (the Gaian Encampment), you'll meet a Gaian who wants to kill a monster and sell its meat. Enter the room and you'll see a turtle that has been captured. The Gaian will enter the room, but he'll quickly notice your awesome weaponry and will decide to let you have the Turtle. Talk to the Turtle again, who then gives you the Turtleshell Bell, which allows you to travel over water.
 
 ![](https://media.retroachievements.org/Badge/635216.png) [The Preserver (10)](https://retroachievements.org/achievement/17922) 
 
