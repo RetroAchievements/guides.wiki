@@ -206,19 +206,53 @@ _Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't p
 _Defeat Papu Papu_
 </pre></big>
 
-## **Level 7: Rolling Stones**
+### Rolling Stones
 
-Requires backtracking.
+**Rolling Stones contains 46 boxes, but requires the blue gem for full completion. This level also contains a Tawna bonus round and Brio bonus round.**
 
-No achievements.
+The rolling stone obstacles in this level become more complex, but nothing that can not be handled with patience and good timing. This will be the first level where you can enter a Brio bonus level. These bonuses are more challenging, and offer more lives in lieu of a save point. There is no risk to entering them, but it is up to you whether the rewards are worth it apart from the achievement. Again, we will only go into detail on the first one for the achievement, but completing any will do.
 
-## **Level 8: Hog Wild**
+ 1. After you make your way past the two rolling stones and reach the arrow crate, bounce on it until you break the bounce box. There will be a ? box above it and out of view containing this token.
+ 2. When you come to the 9 boxes containing alternating TNT boxes, you will find this token in a ? box on the far back-right box. Try and jump on this box without starting the TNT timers, but be warned that the TNT boxes will spin away the token if they go off.
+ 3. When you reach the exit teleporter, this token will be in the ? box on the right,
 
-Fully completable on your first time through.
+To start with, you will see four TNT boxes directly to your right, crossing over a chasm. You want to jump and land on the first TNT, and continue to hold jump while pushing right so that you keep high bouncing over the next TNT onto the third, and again over the fourth onto the metal crates. From here you can snag 3 lives.
 
-Achievements Unlocked:
+Jump across to the next platform, and you will see three stacks of TNT boxes, regular boxes and metal boxes. If you jump and spin to break the first regular box, the metal box will land on the TNT and start the countdown timer. If you are really quick, you can now jump over to the next stack and repeat this until you reach the end, but it is quicker to just jump on top of the first metal box and jump across the full stack to the end.
 
-**9/46** * [I don't like where this is going... - "Destroy all the boxes from Hog Wild and collect the gem"](https://retroachievements.org/achievement/82974)
+Quickly jump across the 3 Crash boxes to the end. It might be worth trying to just reach the end, rather than hitting all three boxes; there is no real benefit to stockpiling lives in this run. Once you reach the end, you will earn your next achievement. Exit through the teleporter, and exit the level as soon as you get back.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89303.png">
+
+<big><pre>
+[What are you doing in my secret mine? (5)](https://retroachievements.org/achievement/82998)
+_Collect 3 Brio's Tokens and reach at the end of his Bonus Round_
+</pre></big>
+
+### Hog Wild 
+
+**Hog Wild contains 24 boxes. There are no coloured gem paths or bonus levels, and in the NTSC-J version of the game, this level contains the green gem. Entering this level will remove all of your masks.**
+
+This is a 'race' level, where you will be constantly racing forward on a hog and will not be able to backtrack. As a result, it can be easier to miss boxes. Just make sure to properly steer into them, as 'nicking' them often will not pay off. If you miss a box, just return to the map and try again.
+
+There are two obstacles unique to these types of level:
+ * **Spiked Columns** return from the fortress levels, but this time, they are stationary. They can be blocking the sides, or fallen over and blocking the full path. Just steer around or jump over them.
+ * **Tribesman** also return from the fortress levels, and will move from side to side with their shields. You will need to steer around them.
+ * **Large Drums** will appear before large pits; you will need to jump on them to bounce across the gaps.
+ * **Hogs on Spits** will rotate around in place; depending on their position when you reach them, you will need to ride under them or jump over them.
+ 
+After the first large drum, you will probably encounter your first difficult boxes for this level; a box on the far right, immediately followed by a box on the far left. For easy, steer to the right as soon as you bounce, and be ready to steer hard to the left. Make sure to immediately steer right after breaking the second box to avoid the tribesman.
+
+Shortly after the next checkpoint, you will pass two more tribesman and come upon a series of boxes split between the left and right. Make sure to keep steering back and fourth, but ensure you steer hard to the right at the end to collect the last three boxes, as it can be easy to leave one of them behind.
+
+Keep to the right, at the end, to ride straight past the final Tribesman and into the exit teleporter for your next achievement.  
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89279.png">
+
+<big><pre>
+[I don't like where this is going... (10)](https://retroachievements.org/achievement/82974)
+_Destroy all the boxes from Hog Wild and collect the gem_
+</pre></big>
 
 ## **Level 9: Native Fortress**
 
