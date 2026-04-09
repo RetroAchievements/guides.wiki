@@ -156,8 +156,7 @@ This level is a little trickier than the last two, but should not be overly diff
 
 This is a chase level, where you will be constantly running forward trying to avoid a series of boulders. There will be intermittent rooms where the previous boulder will get stuck, and you will be safe; but for most of the level, you will be constantly moving towards the camera so as to not get squashed. The boulder will not break the boxes for you; if you miss any, you will need to restart.
 
-There are three obstacles unique to these types of level:
- * **Small Cliffs** can slow you down; so should be jumped over.
+There are two obstacles unique to these types of level:
  * **Wooden Fences** run along the entire ground, and will stop you entirely; so need to be jumped over. If one stops you even for a moment, it can be fatal.
  * **Wooden Barriers** stick out of the ground at certain spots, and will completely block movement. You can spin them over, but this can still cost you time, so it is best to run around them.
 
