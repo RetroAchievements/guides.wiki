@@ -1,0 +1,520 @@
+
+<img width="300" height="300" alt="Front cover of the NTSC-UC (USA) version of Crash Bandicoot on PlayStation" src="https://github.com/user-attachments/assets/b3315a60-378f-4fb6-80b6-c3a7c8e08c4e"/>
+
+# Overview
+
+**Number of Playthroughs:** 1 + Backtracking
+
+**Difficulty:** 7/10
+
+**Time to Master:** 3 - 20 Hours
+
+**Number of Achievements:** 46 achievements worth 460 points.
+
+**Number of Missable Achievements:** 1
+
+**Set Developers:** [GalacticSpear](https://retroachievements.org/user/GalacticSpear) and [TheJediSonic](https://retroachievements.org/user/TheJediSonic)
+
+**Guide Authors:** [Jacqueswez](https://retroachievements.org/user/Jacqueswez) and [Gnemlock](https://retroachievements.org/user/Gnemlock)
+
+# **Achievement Roadmap**
+
+At the time of writing this update, Crash Bandicoot has 46 achievements worth 460 points.
+
+* There are 26 achievements for completing each of the regular levels and collecting their respective gems. Level gems are earned by breaking every box and completing the level without dying. Bonuses do not count; nor does dying inside a bonus or before a checkpoint.
+* There are 12 achievements covering the 6 bosses; each boss has an achievement for beating them, and an achievement for beating them with a special condition.
+* There is an achievement for collecting all of the gems and seeing the secret ending via the gem path in the second last level. This is also considered a win condition, since it counts as beating the game, and does not include a fight with Cortex.
+* There are 4 achievements for entering and completing various bonus rounds. Note that the two achievements for completing the 'Cortex' bonuses are actually for collecting the keys he drops at the end - you must pick these up for them to count. These also unlock bonus levels.
+* There are 3 remaining achievements for completing additional tasks, including a single achievement which is missable.
+
+* **This guide will detail completing the game in this order:**
+    * First, we will play through the game from the first level to the last boss without backtracking, collecting *most* available gems along the way.
+    * Along the way, we will collect all of the boss achievements, and any other achievement unrelated to the gems we have yet to collect.
+    * *It is important to note that defeating Cortex takes you to the main menu; make sure you have saved your progress. There are options if you have not, which we will detail at the respective section.*
+    * Second, we will backtrack and collect the remaining gems that we could not complete during the standard playthrough.
+    * Along the way, we will visit the two bonus levels. These can be visited as soon as you collect the keys, but they have been placed here to mix things up a bit with new content.
+    * Finally, we will take the gem path out of the second last level to unlock the 100% ending and complete the game.
+
+## **Missable Achievements**
+
+Crash Bandicoot has a single missable achievement; ([Bandicoot Abuse](https://retroachievements.org/achievement/83004)) requires reaching a level completion screen while missing at least 50 boxes. If you have already collected the gem on a level, the level completion screen will not appear, thus if you have collected the gems on every level where this is possible you will no longer be able to unlock this achievement without restarting the game. The recommended level to complete this on is "Temple Ruins", but it should be achievable on any level containing at least 50 boxes. The higher the box count, the more room you have to move, but remember that you still need to complete the level without dying.
+
+# **Tips**
+ 
+ * Boxes are a big part of this game; and they come in many flavours:
+     * **Wumpa Boxes** are the standard unmarked boxes and contain 1 Wumpa fruit. Collect 100 of these guys to earn a life.
+     * **Witch Doctor Boxes** contain Aku Aku masks (seems he was only named in future games, since the manual just calls him "Witch Doctor"). These masks act as a shield against most damage. Collecting three provides a temporary invulnerability boost, but they can't protect from water or falls.
+     * **Bounce** boxes can be jumped on multiple times for up to 10 Wumpa fruit.
+     * **Arrow** boxes can be used to reach higher areas. Hold jump to jump higher, and spin them when you are ready to break them.
+     * **?** boxes can contain anything from Wumpa fruit to a bonus token to an extra life.
+     * **!** boxes trigger something in the level; usually the revealing of extra boxes. They will always be metal.
+     * **TNT** boxes will count down from 3 and explode when jumped on. Do not spin them unless you want to die.
+     * **Crash** boxes contain a life.
+     * **C** boxes act as checkpoints. Not that useful when your objective is to complete each level without dying.
+     * **Metal** boxes can not be broken, and do not count towards completion. Along with the ! variant, they also come in standard and arrow.
+     * **Outline** boxes can not be broken until something else reveals them. Look for a ! box somewhere in the level.
+
+ * Each level (except bosses and The Great Hall) will have a gem to collect. To collect a gem, you need to break all boxes within the level without dying. If you do die, you'll have to return to the island map and retry the level. 
+     * You do not need to collect the boxes in bonus levels.
+     * You can die inside a bonus level or before collecting the first checkpoint box.
+     * Some levels will have coloured gems that unlock secret paths in other levels, most of which lead to additional boxes, so backtracking is required.
+
+ * This game will only let you save when you collect a gem, or complete either the Tawna or Cortex bonuses. Save whenever possible. Alternatively, this game has a password system, with passwords generated at each save point. Regardless of how you save your progress, you will always reload with 5 lives - but since you are aiming to complete each level without dying, that shouldn't be a big disadvantage.
+
+ * Bonus levels are unlocked by collecting three tokens featuring the respective characters heads during a level. This should come automatically by breaking all of the boxes; however, be warned - tokens will be lost if Crash spins them away or they are caught in a TNT explosion.
+
+ * The two bonus levels are unlocked by picking up the keys Cortex drops in the two Cortex bonus levels.
+
+# **Start of Guide**
+
+Note that this guide will provide an overview of each level, and try to mention any hidden boxes. In general, you should be aiming to get from beginning to end of each level, collecting every box without dying. Simple completion is fine in cases where the gems can not currently be collected. In terms of backtracking, feel free to do so at your own discretion - the order completed in this guide is mostly based off author choice for optimal path. 
+
+## **N. Sanity Island**
+
+### N. Sanity Beach
+
+**N. Sanity Beach contains 49 boxes (though the Japanese version apparently only contains 48). There are no coloured gem paths or bonus levels. Note that as the easiest level containing three Witch Doctor boxes, you can replay this level to collect some masks if you should need the advantage when entering future levels**
+
+This level contains two types of enemy:
+ * **Crabs** are a generic enemy that move left and right, and can be spun away or jumped on.
+ * **Turtles** are a generic enemy that may move left and right or forward and back, and can be spun away or jumped on. Jumping on a turtle makes them withdraw into their shell, which can then be bounced on. You will need this to reach areas in later levels.
+
+This level acts as your 'tutorial', though the game does not explicitly tell you anything about how to play (back then, you were expected to read the manual). This level should be pretty easy, but make sure you are careful not to take any hits, as we need to keep all of our Aku Aku masks for an achievement at the end. Likewise, make sure you do collect the masks. If you spin one away by mistake, restart the level.
+
+After you encounter your first enemy, make sure you do not miss the Witch Doctor box on the left. Once you climb up the big steps, you should find your third Aku Aku mask in your right. This will unlock your first achievement, but more importantly, give you the temporary invulnerability you require for your second. You will need to make it to the end of the level before it wears off; don't worry, you are already almost there.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89266.png">
+
+<big><pre>
+[Rutabaga! (3)](https://retroachievements.org/achievement/82936)
+_With the power of Aku Aku, become invincible against anything!... or almost..._
+</pre></big>
+
+Keep running forward. Run straight through the enemies and boxes. Make sure you jump over the second stone block on the right and break the box that is hidden on the other side. When you reach the fork, take the right path, and you will come to a big pit. Hit the ! box and a bridge of boxes will appear. Wait until at least half of them have been revealed, and start running across (but do not stop or jump). Assuming you still have your invulnerability, you should make it to the other side while also breaking all of the boxes, earning your second achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89304.png">
+
+<big><pre>
+[Iron Boots (5)](https://retroachievements.org/achievement/82999)
+_Destroy all the straight line boxes at the end of  N. Sanity Beach without jumping_
+</pre></big>
+
+At the end of the path, backtrack along the left path and collect the remaining boxes. Assuming you collected all of the boxes before you took the right split path, there will only be two boxes before you reach a stone block. If you want to be absolutely sure, continue slowly back to ensure you avoid the turtles and pits. Complete this level to unlock your first gem, and your third achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89273.png">
+
+<big><pre>
+[An Easy Start for a not so Friendly Adventure (5)](https://retroachievements.org/achievement/82960)
+_Destroy all the boxes from N. Sanity Beach and collect the gem_
+</pre></big>
+
+### Jungle Rollers
+
+**Jungle Rollers contains 38 boxes, but requires the green gem for full completion. This level also contains a Tawna bonus round.**
+
+This level introduces two additional enemies and two additional obstacles:
+ * **Skunks** are a generic enemy that move forward, and can be spun away or jumped on. They often come in lines; so spinning is optimal, as you will often take out the lot.
+ * **Man-eating Plants** are stationary, but will reach out and grab you if you get too close. They can be jumped on, but it is safest to spin them away, as this will prevent them from grabbing you.
+ * **Rolling Stones** are disc-shaped stones that roll back and fourth along grooves. They need to be avoided; just watch for the timing and jump through when its open.
+ * **Falling Platforms** are platforms that fall shortly after you land on them. Look for the tell-tale shaking, and just make sure you do not stand on them for long.
+
+This level should be a breeze for several reasons. Firstly, you will need to come back for the gem, so you only need to get to the end. Secondly, you should be entering with two Witch Doctor masks, and a third one sits in a box at the very start. You should be able to reach each consecutive Witch Doctor box within the invulnerability time; but if you reach them early, wait out the remainder of your invulnerability to collect the next mask for another boost. This level contains the first Tawna bonus round; you should enter them whenever possible, since they give you save points, but this guide will only detail this one for the purpose of the achievement.
+
+ 1. The first Tawna token is in the ? box directly after the first rolling stone.
+ 2. The second Tawna token is in the ? box shortly after the C box with the wall of boxes, and just before your first double rolling stones.
+ 3. The third Tawna token is in the ? box shortly after the Crash box wedged between the two TNT crates.
+
+You will be hard pressed dying in this Tawna bonus level. Just move to the right, jumping the gap, and enter the teleporter. Make sure you do not move up, as you can still jump off the metal crates into the background. Completion will award you with one (or two) lives and your next achievement. *Note that while saving is recommended, it is not required.*
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89302.png">
+
+<big><pre>
+[Wait... but weren't you kidnapped? (2)](https://retroachievements.org/achievement/82997)
+_Collect 3 Tawna's Tokens and save your game in her Bonus Round_
+</pre></big> 
+
+Head towards the exit, and make sure to spin at the two man-eating plants, as jumping will ensure that at least one of them gets you.
+
+### The Great Gate
+
+**The Great Gate contains 26 boxes, but requires the yellow gem for full completion. This level also contains a Tawna bonus round.**
+
+This level introduces two additional enemies and three additional obstacles:
+ * **Monkeys** will roll along the ground between the start and end of long platforms, before stopping at either side to beat their chest. They can be spun at any time, but are only vulnerable to jumping when they are standing still.
+ * **Tribesman** will run at you with shields, and throw you back. They are not immediately dangerous, but will often throw you off platforms into other danger. You can jump on top of them to make them raise their shield, at which point you can bounce on them or spin them away.
+ * **Spiked Columns** are columns covered in spikes that will periodically stick out. You can only safely pass them when they have been withdrawn; look for the tell-tale shake shortly before they stick back out.
+ * **Torches** are sections that will periodically light on fire. They are often bouncy when extinguished, and will make a tell-tale sound shortly before igniting.
+ * **Spinning Platforms** are platforms that you will need to use to climb higher; their default state will be in the vertical position, but once spun, they will temporarily spin to a horizontal position to be used as platforms.
+
+This level is a little trickier than the last two, but should not be overly difficult. Just make your way to the exit, as there is nothing else you can do, yet. Take it slow when dealing with the new enemies and obstacles. If you need the mask at the start of the second story, you will need to bounce off the turtle that patrols underneath.
+
+*In effort of full disclosure, you do not technically need the yellow gem to get to the other side of the exit teleporter at the end of the level. You can make pixel perfect jumps to the right and left of the teleporter, to make it across without the gem platforms; but this is considered a speed-running strategy, and requires a great amount of skill and practice*.
+
+### Boulders
+
+**Boulders contains 14 boxes. There are no coloured gem paths or bonus levels. Entering this level will remove all of your masks.**
+
+This is a chase level, where you will be constantly running forward trying to avoid a series of boulders. There will be intermittent rooms where the previous boulder will get stuck, and you will be safe; but for most of the level, you will be constantly moving towards the camera so as to not get squashed. The boulder will not break the boxes for you; if you miss any, you will need to restart.
+
+There are three obstacles unique to these types of level:
+ * **Small Cliffs** can slow you down; so should be jumped over.
+ * **Wooden Fences** run along the entire ground, and will stop you entirely; so need to be jumped over. If one stops you even for a moment, it can be fatal.
+ * **Wooden Barriers** stick out of the ground at certain spots, and will completely block movement. You can spin them over, but this can still cost you time, so it is best to run around them.
+
+For most part of the level, just stick to the centre and keep pushing towards the camera. The boulder moves a little bit faster than you; so even one mistake can lead to a death if the boulder has enough time to catch up. A trail of Wumpa fruit will take you safely around your first set of wooden barriers; however, make sure to veer to the left after the second barrier to grab a box that is out of the way. Once you complete this level, you should unlock your second gem and the next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89276.png">
+
+<big><pre>
+[Indiana Bandicoot (5)](https://retroachievements.org/achievement/82971)
+_Destroy all the boxes from Boulders and collect the gem_
+</pre></big>
+
+### Upstream
+
+**Upstream contains 14 boxes, but requires the orange gem for full completion. This level also contains a Tawna bonus round.**
+
+This level introduces three water-variant enemies:
+ * **Fish** will jump back and forth in the water, and can be spun away. If in doubt, spin as you jump across to the next platform, and you will be safe.
+ * **Green-Leaved Venus Fly Traps** will snap shut shortly after you land on them. Make sure to jump off as soon as you land on one.
+ * **Grey-Leaved Venus Fly Traps** will periodically snap shut. Whenever you see one, stop and watch for the timing. They can be a little tricky to gauge; as long as you are quick, you are often safe to jump across just as they have opened.
+
+This is a water level. Water levels often have unique variants of their enemies and platforms, and most importantly, you will die if you fall into the water. I guess Crash forgot to take his swimming lessons. All in all, just take your time, but remember that you just need to get to the end. There is a Witch Doctor mask closer to the camera and just off screen when you enter the level; but remember that Aku Aku can not protect you from drowning. Be careful with your momentum when you jump across to small platforms, as it can be easy to slide off, especially if you are spinning as this adds a little extra speed.
+
+### Papu Papu
+
+Papu Papu is our first boss fight. Boss fights are unique in how they play out; but the one standard is that they will display their name inside a bar broken up into pieces. This is their health bar, and tells you how many times you will need to hit them to defeat them. We automatically start each boss fight with two masks, which is often very important for the achievements we are hunting.
+
+Normally, Papu Papu will sit in the middle of his hut and swing his staff around. You will need to jump over it until he slams it down, at which point you can jump on him from behind to take away some of his health. However; we are going to be doing things a little differently, here, since we are going for a timed achievement. It is worth noting that this achievement will automatically fail if you pause (including through an emulator in any way). Just quit to the map and try again if that happens.
+
+As soon as you take control of Crash, position yourself behind Papu Papu. He will start by slamming his staff down with his back turned to you; there is a split second where he is vulnerable, and you want to jump and try and land on his head during this moment. If done correctly, you will take a hit off his health bar without using up one of your masks. This is the most difficult hit to make - if you do not get it, just exit to the map and try again.
+
+<img width="624" height="445" alt="Landing on Papu Papu's head at the very start of the fight to score an early hit" src="https://github.com/user-attachments/assets/f0c88578-fb4f-4837-b5a6-9079a8c81dfe" />
+
+Now, twice more, you will need to try and jump directly onto his head as soon as he starts swinging his staff. The first hit should count as damage to Crash, and use up one of your masks; but if you immediately do it again, it should count as a hit to Papu Papu. As long as you defeat him within 15 seconds, the related achievement should pop shortly after Crash jumps into the air. Regardless, the achievement for defeating him will pop when you return to the map. If you did not manage to get the timed achievement, just return and try again.
+
+
+
+
+
+
+Achievements Unlocked: 
+
+**6/46** * [Papu Popped - "Defeat Papu Papu"](https://retroachievements.org/achievement/82937)
+
+**7/46** * [Putting Papu Papu to sleep - "Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't pause)"](https://retroachievements.org/achievement/83000)
+
+Achievements Unlocked:
+
+
+**8/46** * [I'm not Blue, but I can't swim either - "Destroy all the boxes from Upstream and collect the gem"](https://retroachievements.org/achievement/82972)
+
+## **Level 7: Rolling Stones**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 8: Hog Wild**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**9/46** * [I don't like where this is going... - "Destroy all the boxes from Hog Wild and collect the gem"](https://retroachievements.org/achievement/82974)
+
+## **Level 9: Native Fortress**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 10: Up The Creek**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**10/46** * [Gulp, Hulp - "Destroy all the boxes from Up The Creek and collect the gem"](https://retroachievements.org/achievement/82976)
+
+## **Level 11: Boss - Ripper Roo**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**11/46** * [Ripper Ruined -"Defeat Ripper Roo"](https://retroachievements.org/achievement/82938)
+
+**12/46** * [Jack the Ripper -"Defeat Ripper Roo in under 40 seconds"](https://retroachievements.org/achievement/138019)
+
+## **Level 12: The Lost City**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**13/46** * [Escape from the Temple - "Destroy all the boxes from The Lost City and collect the gem"](https://retroachievements.org/achievement/82977)
+
+## **Level 13: Temple Ruins**
+
+Fully completable, level requires 2 full playthroughs.
+
+This level includes the only missable achievement.
+
+Go for the missable achievement on your first time through, then go for the gem on your second time through.
+
+Achievements Unlocked:
+
+**14/46** * [The Lost Ruins - "Destroy all the boxes from Temple Ruins and collect the gem"](https://retroachievements.org/achievement/82978)
+
+**15/46** * [Bandicoot Abuse - "Complete a stage missing at least 50 boxes at the results screen"](https://retroachievements.org/achievement/83004)
+
+## **Level 14: Road To Nowhere**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 15: Boulder Dash**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 16: Sunset Vista**
+
+Fully completable on your first time through.
+
+This level includes the Cortex bonus which you need to complete to unlock one of the keys.
+
+Achievements Unlocked:
+
+**16/46** * [Cortex's Crazed Contest - "Find The Key in Sunset Vista"](https://retroachievements.org/achievement/82994)
+
+**17/46** * [The Gem of the Middle - "Destroy all the boxes from Sunset Vista and collect the gem"](https://retroachievements.org/achievement/82981)
+
+## **Level 17: Boss - Koala Kong**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**18/46** * [Never Skip Leg Day - "Defeat Koala Kong without jumping and without taking damage (don't press jump during intro)"](https://retroachievements.org/achievement/138020)
+
+**19/46** * [Koala Konked - "Defeat Koala Kong"](https://retroachievements.org/achievement/82941)
+
+## **Level 18: Heavy Machinery**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**20/46** * [Meavy Hachinery - "Destroy all the boxes from Heavy Machinery and collect the gem"](https://retroachievements.org/achievement/82982)
+
+## **Level 19: Cortex Power**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 20: Cortex Power**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 21: Generation Room**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**21/46** * [I am watching everything that you are doing - "Destroy all the boxes from Generator Room and collect the gem"](https://retroachievements.org/achievement/82984)
+
+## **Level 22: Toxic Waste**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**22/46** * [Donkey Kong 3D - "Destroy all the boxes from Toxic Waste and collect the gem"](https://retroachievements.org/achievement/82985)
+
+## **Level 23: Boss - Pinstripe Potoroo**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**23/46** * [No guns in my E Rated game - "Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times in the 2nd phase (Return to the map if fail)"](https://retroachievements.org/achievement/83001)
+
+**24/46** * [Pinstripe Patooey - "Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times in the 2nd phase (Return to the map if fail)"](https://retroachievements.org/achievement/82945)
+
+## **Level 24: The High Road**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**25/46** * [Javali's Revenge - "Destroy all the boxes from The High Road and collect the gem"](https://retroachievements.org/achievement/82986)
+
+## **Level 25: Slippery Climb**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**26/46** * [Rainy Towers - "Destroy all the boxes from Slippery Climb and collect the gem"](https://retroachievements.org/achievement/82987)
+
+## **Level 26: Lights Out**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 27: Jaws Of Darkness**
+
+Fully completable on your first time through.
+
+This level includes the Cortex bonus which you need to complete to unlock one of the keys.
+
+Achievements Unlocked:
+
+**27/46** * [Toasty - "Destroy all the boxes from Jaws Of Darkness and collect the gem"](https://retroachievements.org/achievement/82989)
+
+**28/46** * [Cortex's Terrifying Trial - "Find The Key in Jaws Of Darkness"](https://retroachievements.org/achievement/82995)
+
+## **Level 28: Castle Machinery**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**29/46** * [So Close... but yet so far... - "Destroy all the boxes from Castle Machinery and collect the gem"](https://retroachievements.org/achievement/82990)
+
+## **Level 29: Boss - N.Brio**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**30/46** * [Nitrus Broken - "Defeat Nitrus Brio"](https://retroachievements.org/achievement/82952)
+
+**31/46** * [Crashed and Smashed - "Defeat Nitrus Brio without pressing up and without taking damage (Return to the map if fail)"](https://retroachievements.org/achievement/83002)
+
+## **Level 30: The Lab**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**32/46** * [Tawna! Wait for me! - "Destroy all the boxes from The Lab and collect the gem"](https://retroachievements.org/achievement/82991)
+
+## **Level 31: The Great Hall**
+
+Requires backtracking.
+
+No achievements.
+
+## **Level 32: Boss - Neo Cortex**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**33/46** * [Cortex N. Capacitated - "Defeat Dr. Neo Cortex and Save Tawna"](https://retroachievements.org/achievement/82956)
+
+**34/46** * [Darn you, Crash Bandicoot - "Defeat Dr. Neo Cortex without taking damage (Return to the map if fail)"](https://retroachievements.org/achievement/83003)
+
+## **Bonus Level: Fumbling In The Dark**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**35/46** * [Aku Aku Light's Battery is not that high - "Destroy all the boxes from Fumbling In The Dark and collect the gem"](https://retroachievements.org/achievement/82993)
+
+## **Bonus Level 2: Whole Hog**
+
+Fully completable on your first time through.
+
+Achievements Unlocked:
+
+**36/46** * [Here We Go Again... - "Destroy all the boxes from Whole Hog and collect the gem"](https://retroachievements.org/achievement/82992)
+
+## **Backtracking (Completed in Any Order)**
+
+## **Revisiting Jungle Rollers**
+
+Achievements Unlocked:
+
+**37/46** * [Jungle Japes - "Destroy all the boxes from Jungle Rollers and collect the gem"](https://retroachievements.org/achievement/82966)
+
+## **Revisiting The Great Gate**
+
+Achievements Unlocked:
+
+**38/46** [Shield Attacker - "Destroy all the boxes from The Great Gate and collect the gem"](https://retroachievements.org/achievement/82970)
+
+## **Revisiting Upstream**
+
+Achievements Unlocked:
+
+**39/46** * [I'm not Blue, but I can't swim either - "Destroy all the boxes from Upstream and collect the gem"](https://retroachievements.org/achievement/82972)
+
+## **Revisiting Rolling Stones**
+
+Achievements Unlocked:
+
+**40/46** * [Paper Crash - "Destroy all the boxes from Rolling Stones and collect the gem"](https://retroachievements.org/achievement/82973)
+
+## **Revisiting Native Fortress**
+
+Achievements Unlocked:
+
+**41/46** * [I'm out of here - "Destroy all the boxes from Native Fortress and collect the gem"](https://retroachievements.org/achievement/82975)
+
+## **Revisiting Boulder Dash**
+
+Achievements Unlocked:
+
+**42/46** * [AHHHHHH I thought I got rid of you! - "Destroy all the boxes from Boulder Dash and collect the gem"](https://retroachievements.org/achievement/82980)
+
+## **Revisiting Road to Nowhere**
+
+Achievements Unlocked:
+
+**43/46** * [That sign won't stop me, because I can't read - "Destroy all the boxes from Road To Nowhere and collect the gem"](https://retroachievements.org/achievement/82979)
+
+## **Revisiting Cortex Power**
+
+Achievements Unlocked:
+
+**44/46** **[Cortex Got The Power! - "Destroy all the boxes from Cortex Power and collect the gem"](https://retroachievements.org/achievement/82983)**
+
+## **Revisiting Lights Out**
+
+Achievements Unlocked:
+
+**45/46** * [I Can't See Anything! - "Destroy all the boxes from Lights Out and collect the gem"](https://retroachievements.org/achievement/82988)
+
+## **Congratulations, you have completed Crash Bandicoot!**
+
+**46/46** * [A Shining Ending - "Collect all the 26 Gems and finish the game with the secret ending"](https://retroachievements.org/achievement/82996)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
