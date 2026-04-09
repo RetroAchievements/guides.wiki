@@ -193,21 +193,19 @@ As soon as you take control of Crash, position yourself behind Papu Papu. He wil
 
 Now, twice more, you will need to try and jump directly onto his head as soon as he starts swinging his staff. The first hit should count as damage to Crash, and use up one of your masks; but if you immediately do it again, it should count as a hit to Papu Papu. As long as you defeat him within 15 seconds, the related achievement should pop shortly after Crash jumps into the air. Regardless, the achievement for defeating him will pop when you return to the map. If you did not manage to get the timed achievement, just return and try again.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89305.png">
 
+<big><pre>
+[Putting Papu Papu to sleep (5)](https://retroachievements.org/achievement/83000)
+_Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't pause)_
+</pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89267.png">
 
-
-
-Achievements Unlocked: 
-
-**6/46** * [Papu Popped - "Defeat Papu Papu"](https://retroachievements.org/achievement/82937)
-
-**7/46** * [Putting Papu Papu to sleep - "Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't pause)"](https://retroachievements.org/achievement/83000)
-
-Achievements Unlocked:
-
-
-**8/46** * [I'm not Blue, but I can't swim either - "Destroy all the boxes from Upstream and collect the gem"](https://retroachievements.org/achievement/82972)
+<big><pre>
+[Papu Popped (10)](https://retroachievements.org/achievement/82937)
+_Defeat Papu Papu_
+</pre></big>
 
 ## **Level 7: Rolling Stones**
 
