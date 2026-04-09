@@ -1087,7 +1087,7 @@ Here are step-by-step instructions, adapted from MarvellousDazza's guide in the 
 * Enter the front door, and head straight to the elevator at the back. Head up to the 5th floor.
 * Walk left until you see two plant pots. Head south of them to avoid a Trainer to the west, and then follow the hallway south to the bottom.
 * There should be a Rocket Grunt standing next to a teleport pad. This is our one mandatory encounter - defeat him, then use the teleporter pad. Teleport back the way you came, and you should be able to folllow the hallway south and east to grab the Card Key.
-* Once you grab the Card Key, open the door to the northeast of the Rocket Grunt you just defeated. Inside that door, to the south of the boxes, is another teleporter. Take that one.
+* Once you grab the Card Key, open the door to the northwest of the Rocket Grunt you just defeated. Inside that door, to the south of the boxes, is another teleporter. Take that one.
 * Follow the hallway east and turn north as soon as you're able to. There will be a door on the west side of the hallway - go through that door, and step on the teleporter, and the fight with Blue should start, giving you the achievement!
 
 Once you earn this achievement, do note that you'll have to go back and battle all the trainers you missed before you fight Giovanni in order to get the next achievement.
