@@ -313,39 +313,77 @@ _Defeat Ripper Roo in under 40 seconds_
 _Defeat Ripper Roo_
 </pre></big>
 
-Achievements Unlocked:
+### The Lost City
 
-**11/46** * [Ripper Ruined -"Defeat Ripper Roo"](https://retroachievements.org/achievement/82938)
+**The Lost City contains 31 boxes. There are no coloured gem paths, and contains the green gem in the NTSC-U and PAL versions of the game, and the red gem in the NTSC-J version of the game. This level contains a Tawna bonus level and a Brio bonus level.**
 
-**12/46** * [Jack the Ripper -"Defeat Ripper Roo in under 40 seconds"](https://retroachievements.org/achievement/138019)
+There are three enemies and one obstacle introduced in this level:
+ * **Green Leaping Lizards** will jump between several spots. You can jump on them or spin them in the air; but on the ground, spinning will knock you back.
+ * **Red Leaping Lizards** behave similar to the green variety, except they will actively move towards you.
+ * **Bats** will fly between two spots, and are best completely avoided. The paths are always marked by two hanging bats; spin them away to stop the rest from respawning.
+ * **Iguanas** will move back and fourth along platforms, and will need to be jumped on, as spinning them will knock you back.
+ * **Pushing Walls** will push out from the wall, knocking you off the level. Easy to avoid in singles, but dangerous in multiples. Just be patient, and learn the patterns before proceeding.
+ * **Alternating Platforms** will pop in and out of the wall in sequence. The will always do this in alternating pattern, so it is just about learning the rhythm for jumping across them till the end.
+ * **Swinging Platforms** look like a bridge made up of disconnected pieces; however, they will quickly swing and knock you off. Either jump as soon as you land, or stick to the middle piece where it is stable.
+ * **Cascading Platforms** act like alternating platforms, but form a bridge, popping in and out in a cascading pattern. Just be quick crossing them, and be ready to jump when they start to withdraw.
 
-## **Level 12: The Lost City**
+This level starts with a difficult jump; to the left, you will see two boxes behind a wall of metal boxes. You will need to jump into the foreground and around the wall to reach them. Since you need to break both boxes, you will need to do this a second time to make your way back. Don't forget the mask in the hole in the wall directly behind you.
 
-Fully completable on your first time through.
+Keep moving to the right, and drop down into the open areas where applicable to hide from bats. When you do this the first time, make sure you don't miss the box slightly hidden to the right in the hole in the wall directly behind you, and the bounce box in the hole in the wall directly behind the second hanging bat.
 
-Achievements Unlocked:
+When climbing up the first set of alternating platforms, be sure to jump down onto the ! box to the left (watch out for the torch). Once at the top, you will be able to take a path into the background and to the right to break a bunch of boxes that have now been revealed.
 
-**13/46** * [Escape from the Temple - "Destroy all the boxes from The Lost City and collect the gem"](https://retroachievements.org/achievement/82977)
+After you pass the set of three and two pushing walls, you will reach a section with a green leaping lizard. You will need to high bounce off of it to reach the ? box, above. This is best done when it is directly underneath the box. After the pass the next green leaping lizard, the next one after is needed to hit the ! box, above. Again, this is best done when it is directly underneath. The boxes that appear will automatically break.
 
-## **Level 13: Temple Ruins**
+Reach the exit teleporter for the next achievement.
 
-Fully completable, level requires 2 full playthroughs.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89282.png">
 
-This level includes the only missable achievement.
+<big><pre>
+[Escape from the Temple (10)](https://retroachievements.org/achievement/82977)
+_Destroy all the boxes from The Lost City and collect the gem_
+</pre></big>
 
-Go for the missable achievement on your first time through, then go for the gem on your second time through.
+### Temple Ruins
 
-Achievements Unlocked:
+**Temple Ruins contains 67 boxes. There are no coloured gem paths or bonus levels, though in the NTSC-J version of the game, this level contains a Tawna bonus round. Since this is our first level with over 50 boxes, we will be going for the missable achievement on our first playthrough.**
 
-**14/46** * [The Lost Ruins - "Destroy all the boxes from Temple Ruins and collect the gem"](https://retroachievements.org/achievement/82978)
+This level introduces two enemies and two obstacles:
+ * **Spiders** will drop down from the ceiling, and can be spun away or jumped on. They are sometimes needed for platforming.
+ * **Snakes** will appear out of tell-tale spots in the ground, and will bite at you like the man-eating plants from earlier. They can be spun away or jumped on.
+ * **Spear Traps** are sections you have to move through with spears that will periodically stick out. Watch for the timing, and progress when it is safe.
+ * **Crushing Walls** appear in sections where you are moving towards the background, and will snap shut to crush you. Again; watch for the timing, and progress when it is safe.
 
-**15/46** * [Bandicoot Abuse - "Complete a stage missing at least 50 boxes at the results screen"](https://retroachievements.org/achievement/83004)
+Our first objective is to reach the end with at least 50 boxes left unbroken. We still need to do this without dying; but this shouldn't be too hard. Just take it slow, and watch the traps to work out the right times. Whenever possible, you want to jump on top of your enemies, so that you do not accidentally spin them into boxes.
 
-## **Level 14: Road To Nowhere**
+When you hit the end teleporter, you will unlock the only missable achievement. 
 
-Requires backtracking.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89309.png">
 
-No achievements.
+<big><pre>
+[Bandicoot Abuse (25)](https://retroachievements.org/achievement/83004)
+_Complete a stage missing at least 50 boxes at the results screen_
+</pre></big>
+
+### Road To Nowhere
+
+**Road to Nowhere contains 33 boxes, but requires the red gem for full completion. This level contains a Tawna bonus round.**
+
+This is one of the two levels where Crash has to progress along a broken bridge, which includes one unique enemy and one unique obstacle.
+ * **Hogs** may run back and forth along sections of the bridge, and are completely invulnerable. Time yourself and jump over them as the run at you.
+ * **The Bridge** is made up of four types of planks, which determine how you can maneuver it.
+     **Light Planks** are solid, and are safe to step on.
+     **Dark Planks** can only be stepped on for a moment before they fall. Either run across these quickly, or jump off as soon as you land.
+     **Cracked Planks** are completely unsafe. They will fall the second you touch them, taking you with them.
+     **Light-Blue Planks** are icy; if you stand on them for more than a moment, you will slide off.
+
+These levels will really test your platforming skills; but with practice, they are not too hard. If you are really good, you can even balance on the rope to the sides and run directly to the end of the section - just keep in mind that standing on them can be temperamental.
+
+You might find your first tricky TNT puzzle, here; since you will immediately come to a ? box wedged between two TNTs, with no real way around. With a jump and a well timed spin, you can break this box without breaking the TNT, but if you fail - that is what the Witch Doctor box just before it was for.
+
+Towards the end, you will need to high bounce off turtle shells to make the jumps. Some will already be prepared for you; others will come in the form of turtle enemies. Make sure you do not spin them away or you will be forced to use the ropes. If you bounce on a turtle that is too far away from the ledge, just give it a moment and it will come back out of its shell and keep moving.
+
+Keep moving forward until you reach the exit teleporter.
 
 ## **Level 15: Boulder Dash**
 
