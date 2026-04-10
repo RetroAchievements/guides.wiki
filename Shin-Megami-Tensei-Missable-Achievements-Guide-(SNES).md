@@ -148,7 +148,7 @@ So, now it’s time I split the missables into their three respective routes to 
 
 # LAW ROUTE MISSABLES
 
-This route has a rough start since you’ll be fighting Kishin Nio and Lord Yama at the start.
+This route has a rough start since you’ll be fighting Kishin Nio and Lord Yama from the get-go.
 
 ![](https://media.retroachievements.org/Badge/635204.png) [The Jailer (5)](https://retroachievements.org/achievement/17910) 
 
