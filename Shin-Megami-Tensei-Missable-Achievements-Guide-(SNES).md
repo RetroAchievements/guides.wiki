@@ -232,7 +232,7 @@ After acquiring the Octopus Whistle, swim due west from the Cathedral until you 
 
 # NEUTRAL ROUTE MISSABLES
 
-Of the three routes, Neutral has the most going on. Since you’re resisting both factions, this means you will be fighting every possible boss that’s available for the rest of the game. If you think this stretch of the game might be too difficult for you, try doing one of the other two to ease you into the overall story route before coming back to this.
+Of the three routes, Neutral has the most going on. Since you’re resisting both factions, this means you will be fighting every possible boss that’s available for the rest of the game. If you think this stretch of the game might be too difficult for you, try doing one of the other two routes to ease you into the overall story before coming back to this.
 
 ![](https://media.retroachievements.org/Badge/635204.png) [The Jailer (5)](https://retroachievements.org/achievement/17910) 
 
