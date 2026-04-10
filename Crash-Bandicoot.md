@@ -37,7 +37,12 @@ At the time of writing this update, Crash Bandicoot has 46 achievements worth 46
 
 ## **Missable Achievements**
 
-Crash Bandicoot has a single missable achievement; ([Bandicoot Abuse](https://retroachievements.org/achievement/83004)) requires reaching a level completion screen while missing at least 50 boxes. If you have already collected the gem on a level, the level completion screen will not appear, thus if you have collected the gems on every level where this is possible you will no longer be able to unlock this achievement without restarting the game. The recommended level to complete this on is "Temple Ruins", but it should be achievable on any level containing at least 50 boxes. The higher the box count, the more room you have to move, but remember that you still need to complete the level without dying.
+This game has one missable achievement; [Bandicoot Abuse](https://retroachievements.org/achievement/83004) earned by reaching a level completion screen with at least 50 boxes left unbroken. This achievement is missable because the level completion screen will not appear if the gem has already been collected.
+
+There are three levels where this achievement is possible:
+* **Temple Ruins**, which has a total of 67 boxes. This is the level we will use, since it comes up first and is technically the easiest level to earn this on (both by being an easier level, and by having 2 more boxes to act as a buffer).
+* **Jaws of Darkness**, which has a total of 65 boxes. This is also a recommended level to achieve this on.
+* **Sunset Vista**, which has a total of 50 boxes, meaning you can not break any box at all.
 
 # **Tips**
  
@@ -54,16 +59,16 @@ Crash Bandicoot has a single missable achievement; ([Bandicoot Abuse](https://re
      * **Metal** boxes can not be broken, and do not count towards completion. Along with the ! variant, they also come in standard and arrow.
      * **Outline** boxes can not be broken until something else reveals them. Look for a ! box somewhere in the level.
 
- * Each level (except bosses and The Great Hall) will have a gem to collect. To collect a gem, you need to break all boxes within the level without dying. If you do die, you'll have to return to the island map and retry the level. 
+ * Each level (except bosses and "The Great Hall") will have a gem to collect. To collect a gem, you need to break all boxes within the level without dying. If you do die, you'll have to return to the island map and retry the level. 
      * You do not need to collect the boxes in bonus levels.
      * You can die inside a bonus level or before collecting the first checkpoint box.
      * Some levels will have coloured gems that unlock secret paths in other levels, most of which lead to additional boxes, so backtracking is required.
 
- * This game will only let you save when you collect a gem, or complete either the Tawna or Cortex bonuses. Save whenever possible. Alternatively, this game has a password system, with passwords generated at each save point. Regardless of how you save your progress, you will always reload with 5 lives - but since you are aiming to complete each level without dying, that shouldn't be a big disadvantage.
+ * This game will only let you save when you collect a gem, or complete either the Tawna or Cortex bonuses. Save whenever possible. Alternatively, this game has a password system, with passwords generated at each save point. Regardless of how you save your progress, you will always reload with 3 lives - but since you are aiming to complete each level without dying, that shouldn't be a big disadvantage.
 
  * Bonus levels are unlocked by collecting three tokens featuring the respective characters heads during a level. This should come automatically by breaking all of the boxes; however, be warned - tokens will be lost if Crash spins them away or they are caught in a TNT explosion.
 
- * The two bonus levels are unlocked by picking up the keys Cortex drops in the two Cortex bonus levels.
+ * Two bonus levels are unlocked by picking up the keys Cortex drops in his bonus levels.
 
 # **Start of Guide**
 
@@ -372,10 +377,10 @@ _Complete a stage missing at least 50 boxes at the results screen_
 This is one of the two levels where Crash has to progress along a broken bridge, which includes one unique enemy and one unique obstacle.
  * **Hogs** may run back and forth along sections of the bridge, and are completely invulnerable. Time yourself and jump over them as the run at you.
  * **The Bridge** is made up of four types of planks, which determine how you can maneuver it.
-     **Light Planks** are solid, and are safe to step on.
-     **Dark Planks** can only be stepped on for a moment before they fall. Either run across these quickly, or jump off as soon as you land.
-     **Cracked Planks** are completely unsafe. They will fall the second you touch them, taking you with them.
-     **Light-Blue Planks** are icy; if you stand on them for more than a moment, you will slide off.
+    * **Light Planks** are solid, and are safe to step on.
+    * **Dark Planks** can only be stepped on for a moment before they fall. Either run across these quickly, or jump off as soon as you land.
+    * **Cracked Planks** are completely unsafe. They will fall the second you touch them, taking you with them.
+    * **Light-Blue Planks** are icy; if you stand on them for more than a moment, you will slide off.
 
 These levels will really test your platforming skills; but with practice, they are not too hard. If you are really good, you can even balance on the rope to the sides and run directly to the end of the section - just keep in mind that standing on them can be temperamental.
 
@@ -395,21 +400,17 @@ You only have single Wumpa fruits to help guide you through the wooden barriers;
 
 ### Sunset Vista
 
-**Sunset Vista contains 50 boxes. There are no gem paths. This level contains a Tawna bonus round and a Cortex bonus round**
+**Sunset Vista contains 50 boxes. There are no coloured gem paths. This level contains a Tawna bonus round and a Cortex bonus round.**
 
 This level contains the first Cortex bonus, which will give us the key for "Whole Hog". We will be unlocking this level, but we will not be completing it until the second half-playthrough. You could also theoretically use this level to unlock the missable achievement; but that would require breaking absolutely no boxes, which is an unnecessary challenge.
 
-To start with, make sure to grab the bounce box in the hole in the wall directly behind you. Keep moving forward, slowly, passing the various traps and breaking the boxes you come across (both in your path and in holes in the wall). Be especially patient with the flying bats; wait in the lower levels between each wave, and take your time to carefully deal with the iguanas. Remember, you can spin away both hanging bats to stop the flying bats from spawning.
+There are no new enemies or obstacles in this level. However, this level does add a lot of complexity by combining obstacles. As long as you take your time making your way through, you won't have too much trouble. Be patient - wait out bat patrols in the lower sections, and stop and observe obstacle patterns to work out the timing. Be sure to check the holes in the wall for boxes just out of view; most of the hidden boxes will come naturally by seeking out the Cortex bonus round.
 
-You will eventually come to a bridge of alternating platforms; just keep landing and immediately jumping to land on the next one just after it pops out of the wall. There is a hole in the wall, at the end, with a hidden mask you need to jump to reach at the end. 
+You will find the Cortex tokens in the following places:
 
-When you climb to the first story, make sure to grab the bounce crate in the hole in the wall. The next hole in the wall in contain a C box, and be followed by a deceptively simple obstacle combining cascading platforms and pushing walls. The platforms will start slowly popping out from the wall; shortly after, the pushing walls at the same section will pop out. You want to start moving across the platforms immediately after they pop out. They will keep the same rhythm across to the other side. If you have a mask, the torches underneath may help catch your fall if you miss a jump.
-
-As soon as you reach the top of the second story, you will find a red leaping lizard to your right. Coax it to the left, and use it to high bounce up and hit the ! box that is almost out of view in the sky. This will reveal a set of boxes in the background that you can get to, one of which will include the first Cortex symbol.
-
-Further ahead, you will run into a four-set of pushing walls. As soon as all four withdraw, push forward, and high bounce off the box ahead to the right. This will give you the height to reach the second Cortex symbol, and if you keep running, you should make it before the next set of pushing walls push you off the level.
-
-After the two sets of platforms that spin around, you will see a section in the background with a life. Jump across and collect it, and head left. You will find a hidden ? box with the third Cortex symbol.
+ 1. When you climb up to the second story, coax the red leaping lizard on the right across to the left, and high bounce off of it to hit the ! box that is slightly visible in the sky. This will reveal a group of boxes in the background, including a ? box with your first token.
+ 2. Further along, you will find a set of four pushing walls grouped together. As soon as the entire lot withdraw into the wall, run through, and high bounce along the boxes to jump up and over part of the next pushing wall, collecting the second Cortex symbol as you go. Keep moving to avoid the second half of the pushing wall set.
+ 3. After the two sets of platforms that spin around, you will see a section in the background with a life. Jump across and collect it, and head left. You will find a hidden ? box with the third Cortex symbol.
 
 The first Cortex level is actually not that hard. Just keep moving to the right, jumping the gaps, and bouncing along the platforms of TNT as you go. You will reach two walls of boxes; quickly jump and spin them until you get down to two boxes, so that you can jump on top and use them to jump across. When you get to the end, Cortex will fly off, dropping a key. **Make sure you grab the key before jumping into the teleporter**.
 
@@ -420,7 +421,7 @@ The first Cortex level is actually not that hard. Just keep moving to the right,
 _Find The Key in Sunset Vista_
 </pre></big>
 
-The rest of the level is pretty straight forward. You will run into a red leaping lizard just before the end; you can jump and spin at it as it lands on you, or jump to a previous platform as it jumps and jump back across to defeat it. Enter the exit teleporter to complete this level and unlock another achievement.
+Make your way to the end, breaking all the boxes along the way, for the next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89286.png">
 
@@ -457,49 +458,100 @@ _Defeat Koala Kong_
 
 ### Heavy Machinery
 
-Fully completable on your first time through.
+**Heavy Machinery contains 33 boxes. There are no coloured gem paths. This level contains a Tawna bonus round and a Brio bonus round.**
 
-Achievements Unlocked:
+This level introduces three new enemies, and two new obstacles.
+ * **Floating Cameras** will hover in the air, and can be spun away or avoided.
+ * **Platform Drones** will patrol platforms, and can be spun away or jumped on.
+ * **Spiked Drones** will hover either in place or in a small patrol, and are immune to damage. Avoid them.
+ * **Heated Red Pipes** will burn you if you touch them; and need to be jumped over. Do not confuse them with the cooled blue pipes, which are fine to step on,
+ * **Vents** will periodically vent steam, but are safe when there is no steam coming out of them.
 
-**20/46** * [Meavy Hachinery - "Destroy all the boxes from Heavy Machinery and collect the gem"](https://retroachievements.org/achievement/82982)
+Just follow through this level and you will mostly be fine. For the first level of the last island, it is rather easy. There is one secret area; when you come to a big gap with two spiked drones floating below, jump down between them. There is a section down there that includes some hidden boxes.
 
-## **Level 19: Cortex Power**
+You will see a Witch Doctor box after coming down some stairs with a platform drone underneath; you will need to high bounce off the drone to reach it. Directly after, you will find a red platform that springs you up into the air, where you will find some additional boxes.
 
-Requires backtracking.
+When you come to some more red platforms, stick to the left side where possible, as there is an additional Crash box you might otherwise miss. Exit through the teleporter at the top for the next achievement.
 
-No achievements.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89287.png">
 
-## **Level 20: Cortex Power**
+<big><pre>
+[Meavy Hachinery (10)](https://retroachievements.org/achievement/82982)
+_Destroy all the boxes from Heavy Machinery and collect the gem_
+</pre></big>
 
-Requires backtracking.
+### Cortex Power
 
-No achievements.
+**Cortex Power contains 41 boxes, but requires the blue gem for full completion. This level contains no bonus levels.**
 
-## **Level 21: Generation Room**
+This level contains 
+ * **Gunman** can be found in the full playthrough; and will periodically shoot around with tommy guns. Take cover to the side when they do this, and spin them away while they are reloading.
+ * **Tesla Coils** now stand on the ends of the heated and cooled pipes, exchanging electrical zaps between them. Time your jumps to avoid the electricity. Some will just sit on opposite sides of a walkway; the only difference is that you do not need to jump over a pipe.
 
-Fully completable on your first time through.
+This is the second level with multiple paths; we do not need to explore them all, since we can not get the gem yet. At the first path, head right, and at the second path, head left. You will eventually come to a bridge of mostly outline boxes; the middle few will be there. Use them to jump across and exit through the teleporter directly ahead.
 
-Achievements Unlocked:
+### Generator Room
 
-**21/46** * [I am watching everything that you are doing - "Destroy all the boxes from Generator Room and collect the gem"](https://retroachievements.org/achievement/82984)
+**Generator Room contains 44 boxes. This level contains no coloured gem paths, and contains the orange gem. This level contains a Tawna bonus round.**
 
-## **Level 22: Toxic Waste**
+Make your way through this level, taking care of the enemies and boxes as you go. When you reach the ! box, wait on top of it for the falling platform you came off to come back up.
 
-Fully completable on your first time through.
+Further along, you will find a platform of boxes leading out to the right. Only a few are breakable, leaving you some platform to make your way back. At the end is a large falling platform with some boxes. Make sure to grab them quickly.
 
-Achievements Unlocked:
+Make your way forward; being cautious of the rising and falling platforms. You always want to be jumping towards a platform that is lowered, and never raised. Reach the exit teleporter for the next achievement.
 
-**22/46** * [Donkey Kong 3D - "Destroy all the boxes from Toxic Waste and collect the gem"](https://retroachievements.org/achievement/82985)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89289.png">
 
-## **Level 23: Boss - Pinstripe Potoroo**
+<big><pre>
+[I am watching everything that you are doing (10)](https://retroachievements.org/achievement/82984)
+_Destroy all the boxes from Generator Room and collect the gem_
+</pre></big>
 
-Fully completable on your first time through.
+### Toxic Waste
 
-Achievements Unlocked:
+**Toxic Waste contains 26 boxes. This level contains no coloured gem paths, and contains the blue gem. This level contains a Tawna bonus round.**
 
-**23/46** * [No guns in my E Rated game - "Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times in the 2nd phase (Return to the map if fail)"](https://retroachievements.org/achievement/83001)
+This level introduces one enemy, which in turn will use two types of attacks.
 
-**24/46** * [Pinstripe Patooey - "Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times in the 2nd phase (Return to the map if fail)"](https://retroachievements.org/achievement/82945)
+ * **Barrel Throwers** will stand at the end of long sections and throw barrels at you. Just spin them away, once you reach them.
+     * **Regular Barrels** can be easily jumped over.
+     * **Bouncing Barrels** will bounce along their path. You need to avoid them appropriately. The best course of action is to see where they are landing, and let them bounce over you. These barrels are a bit darker; so when you are close, you can tell if they are about to be thrown and step out of the way.
+
+There is not much to this level. Just keep heading forwarding, avoiding the barrels, defeating the barrel throwers and collecting the boxes to the sides. The challenge here is more in avoiding the barrels than breaking the boxes, as there are none hidden out of the way. Get to the end and jump into the exit teleporter for the next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89290.png">
+
+<big><pre>
+[Donkey Kong 3D (10)](https://retroachievements.org/achievement/82985)
+_Destroy all the boxes from Toxic Waste and collect the gem_
+</pre></big>
+
+### Pinstripe Potoroo
+
+Pinstripe Potoroo is the next boss, and the last before we face off with the two doctors. This boss fight is by far the easiest - so much so that when I first beat him, I thought I had cheesed it. Pinstripe is going to jump around his office and take bursts off with his tommy gun. While he does this, we need to take cover behind furniture. Just stand still behind the furniture, and Crash will automatically duck to let you know you are safe. When Pinstripe reloads, we attack.
+
+For the bonus achievement, we have to make sure he does not charge his gun more than three times in the second phase. That is what the achievement says, at least. I won't lie - I am not entirely sure what this is suppose to mean. I assume it means reload, but there are varying reports that the text is not accurate. Either way, this is still the easiest bonus achievement to get, and as long as you hit him at every opportunity, it should unlock.
+
+<img width="624" height="445" alt="Taking cover from Pinstripes tommy gun during the first phase of his fight." src="https://github.com/user-attachments/assets/82104ba0-1fb3-408a-b748-e5695ebd374f" />
+
+When starting, just stay exactly where you are behind the chair on the left. Crash will automatically take cover. As soon as Pinstripe starts moving right, run over and spin him. Take cover behind the chair on the right. Wash and repeat twice, moving back and fourth between the two chairs.
+
+After the third hit, he will start jumping up to the table and back to the other chair. Just keep in cover behind the other chair, and as soon as his gun jams, run over and spin him.
+
+For the last hit point, the only difference is that his gun will jam on the table. Once you defeat him, the bonus achievement should unlock, with the standard achievement unlocking at the map. As always, retry if the bonus does not unlock.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89306.png">
+
+<big><pre>
+[No guns in my E Rated game (5)](https://retroachievements.org/achievement/83001)
+_Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times in the 2nd phase (Return to the map if fail)_
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89270.png">
+
+<big><pre>
+[Pinstripe Patooey (10)](https://retroachievements.org/achievement/82945)
+_Defeat Pinstripe Potoroo_
+</pre></big>
 
 ## **Level 24: The High Road**
 
