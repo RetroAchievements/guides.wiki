@@ -258,6 +258,12 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Find a way into the Cathedral while both Haniel and Echidna are dead (Neutral)**
 
+![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
+
+**Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either ~join you or~ DEFEAT THEM**
+
+Just like in the Law route, you'll be defeating the Four Heavenly Kings, but for a different reason - they will be testing your power. It's much easier to do this achievement either here or in the Law route, and significantly harder in the Chaos route which I explain in detail there.
+
 ![](https://media.retroachievements.org/Badge/635213.png) [Turtle Rider (10)](https://retroachievements.org/achievement/17920) 
 
 **Obtain the Turtle Shell (Chaos - Neutral)**
@@ -269,12 +275,6 @@ OR
 **Obtain the Octopus Whistle (Law - Neutral)**
 
 Once YHVH floods Tokyo, you'll need a means of transport along the water. As I outlined in the Law route, the Octopus Whistle has a glitch in the fan translation that you need the Japanese ROM to get around. I suggest getting the Turtleshell Bell instead to save yourself the hassle. If you want the Octopus Whistle, read the details in the Law route for that achievement. Otherwise, look up the Turtleshell Bell's details in the Chaos route.
-
-![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
-
-**Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either ~join you or~ DEFEAT THEM**
-
-Just like in the Law route, you'll be defeating the Four Heavenly Kings, but for a different reason - they will be testing your power. It's much easier to do this achievement either here or in the Law route, and significantly harder in the Chaos route which I explain in detail there.
 
 ![](https://media.retroachievements.org/Badge/635216.png) [The Preserver (10)](https://retroachievements.org/achievement/17922) 
 
