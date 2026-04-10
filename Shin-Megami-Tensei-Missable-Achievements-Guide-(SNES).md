@@ -292,17 +292,19 @@ AND
 
 **Defeat both Vishnu and Ravana at the Tokyo Government Office (Neutral)**
 
-After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up reach of their respective towers and fight them.
+After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up each of their respective towers and fight them.
 
-![](https://media.retroachievements.org/Badge/635223.png) [Masakado's Katana (10)](https://retroachievements.org/achievement/17929) 
+![](https://media.retroachievements.org/Badge/635245.png) [Masakado's Katana (10)](https://retroachievements.org/achievement/17952) 
 
 **Obtain and equip Masakado's Katana (Neutral)**
 
+![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
+
 **Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
-
 Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the lower floors first so you can meet Louis Cypher at B7F and have him direct you to Beelzebub. After that, you can defeat the Chaos-aligned bosses, warp out and find Beelzebub, then complete the upper floors.
+
+![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
 
 **Defeat Astaroth in the Cathedral (Law - Neutral)**
 
@@ -317,8 +319,6 @@ Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the
 ![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
 
 **Defeat Beelzebub (Law - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635245.png) [Masakado’s Katana (25)](https://retroachievements.org/achievement/17952) 
 
 ![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
 
