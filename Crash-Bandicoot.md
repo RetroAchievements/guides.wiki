@@ -3,7 +3,7 @@
 
 # Overview
 
-**Number of Playthroughs:** 1 + Backtracking
+**Number of Playthroughs:** 1.5 (Backtracking)
 
 **Difficulty:** 7/10
 
@@ -73,7 +73,7 @@ Note that this guide will provide an overview of each level, and try to mention 
 
 ### N. Sanity Beach
 
-**N. Sanity Beach contains 49 boxes (though the Japanese version apparently only contains 48). There are no coloured gem paths or bonus levels. Note that as the easiest level containing three Witch Doctor boxes, you can replay this level to collect some masks if you should need the advantage when entering future levels**
+**N. Sanity Beach contains 49 boxes. There are no coloured gem paths or bonus levels. Note that as the easiest level containing three Witch Doctor boxes, you can replay this level to collect some masks if you should need the advantage when entering future levels**
 
 This level contains two types of enemy:
  * **Crabs** are a generic enemy that move left and right, and can be spun away or jumped on.
@@ -231,7 +231,7 @@ _Collect 3 Brio's Tokens and reach at the end of his Bonus Round_
 
 ### Hog Wild 
 
-**Hog Wild contains 24 boxes. There are no coloured gem paths or bonus levels, and in the NTSC-J version of the game, this level contains the green gem. Entering this level will remove all of your masks.**
+**Hog Wild contains 24 boxes. There are no coloured gem paths or bonus levels. Entering this level will remove all of your masks.**
 
 This is a 'race' level, where you will be constantly racing forward on a hog and will not be able to backtrack. As a result, it can be easier to miss boxes. Just make sure to properly steer into them, as 'nicking' them often will not pay off. If you miss a box, just return to the map and try again.
 
@@ -315,7 +315,7 @@ _Defeat Ripper Roo_
 
 ### The Lost City
 
-**The Lost City contains 31 boxes. There are no coloured gem paths, and contains the green gem in the NTSC-U and PAL versions of the game, and the red gem in the NTSC-J version of the game. This level contains a Tawna bonus level and a Brio bonus level.**
+**The Lost City contains 31 boxes. This level contains no coloured gem paths, and the green geme. This level contains a Tawna bonus level and a Brio bonus level.**
 
 There are three enemies and one obstacle introduced in this level:
  * **Green Leaping Lizards** will jump between several spots. You can jump on them or spin them in the air; but on the ground, spinning will knock you back.
@@ -385,35 +385,77 @@ Towards the end, you will need to high bounce off turtle shells to make the jump
 
 Keep moving forward until you reach the exit teleporter.
 
-## **Level 15: Boulder Dash**
+### Boulder Dash
 
-Requires backtracking.
+**Boulder Dash contains 35 boxes, but requires the purple gem for full completion. There are no bonus rounds.**
 
-No achievements.
+This is another level where you are chased by boulders. It is a little more difficult than the previous chase level, but there are no new enemies or obstacles. Like before, you generally want to stay in the middle, jumping over the obstacles. You will start to run into some moving platforms that move side to side; but you should be able to accommodate for their position as you jump across.
 
-## **Level 16: Sunset Vista**
+You only have single Wumpa fruits to help guide you through the wooden barriers; but if you follow them, you will still find your way through without much difficulty. Just keep pushing forward until you hit the exit teleporter.
 
-Fully completable on your first time through.
+### Sunset Vista
 
-This level includes the Cortex bonus which you need to complete to unlock one of the keys.
+**Sunset Vista contains 50 boxes. There are no gem paths. This level contains a Tawna bonus round and a Cortex bonus round**
 
-Achievements Unlocked:
+This level contains the first Cortex bonus, which will give us the key for "Whole Hog". We will be unlocking this level, but we will not be completing it until the second half-playthrough. You could also theoretically use this level to unlock the missable achievement; but that would require breaking absolutely no boxes, which is an unnecessary challenge.
 
-**16/46** * [Cortex's Crazed Contest - "Find The Key in Sunset Vista"](https://retroachievements.org/achievement/82994)
+To start with, make sure to grab the bounce box in the hole in the wall directly behind you. Keep moving forward, slowly, passing the various traps and breaking the boxes you come across (both in your path and in holes in the wall). Be especially patient with the flying bats; wait in the lower levels between each wave, and take your time to carefully deal with the iguanas. Remember, you can spin away both hanging bats to stop the flying bats from spawning.
 
-**17/46** * [The Gem of the Middle - "Destroy all the boxes from Sunset Vista and collect the gem"](https://retroachievements.org/achievement/82981)
+You will eventually come to a bridge of alternating platforms; just keep landing and immediately jumping to land on the next one just after it pops out of the wall. There is a hole in the wall, at the end, with a hidden mask you need to jump to reach at the end. 
 
-## **Level 17: Boss - Koala Kong**
+When you climb to the first story, make sure to grab the bounce crate in the hole in the wall. The next hole in the wall in contain a C box, and be followed by a deceptively simple obstacle combining cascading platforms and pushing walls. The platforms will start slowly popping out from the wall; shortly after, the pushing walls at the same section will pop out. You want to start moving across the platforms immediately after they pop out. They will keep the same rhythm across to the other side. If you have a mask, the torches underneath may help catch your fall if you miss a jump.
 
-Fully completable on your first time through.
+As soon as you reach the top of the second story, you will find a red leaping lizard to your right. Coax it to the left, and use it to high bounce up and hit the ! box that is almost out of view in the sky. This will reveal a set of boxes in the background that you can get to, one of which will include the first Cortex symbol.
 
-Achievements Unlocked:
+Further ahead, you will run into a four-set of pushing walls. As soon as all four withdraw, push forward, and high bounce off the box ahead to the right. This will give you the height to reach the second Cortex symbol, and if you keep running, you should make it before the next set of pushing walls push you off the level.
 
-**18/46** * [Never Skip Leg Day - "Defeat Koala Kong without jumping and without taking damage (don't press jump during intro)"](https://retroachievements.org/achievement/138020)
+After the two sets of platforms that spin around, you will see a section in the background with a life. Jump across and collect it, and head left. You will find a hidden ? box with the third Cortex symbol.
 
-**19/46** * [Koala Konked - "Defeat Koala Kong"](https://retroachievements.org/achievement/82941)
+The first Cortex level is actually not that hard. Just keep moving to the right, jumping the gaps, and bouncing along the platforms of TNT as you go. You will reach two walls of boxes; quickly jump and spin them until you get down to two boxes, so that you can jump on top and use them to jump across. When you get to the end, Cortex will fly off, dropping a key. **Make sure you grab the key before jumping into the teleporter**.
 
-## **Level 18: Heavy Machinery**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89299.png">
+
+<big><pre>
+[Cortex's Crazed Contest (5)](https://retroachievements.org/achievement/82994)
+_Find The Key in Sunset Vista_
+</pre></big>
+
+The rest of the level is pretty straight forward. You will run into a red leaping lizard just before the end; you can jump and spin at it as it lands on you, or jump to a previous platform as it jumps and jump back across to defeat it. Enter the exit teleporter to complete this level and unlock another achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89286.png">
+
+<big><pre>
+[The Gem of the Middle (10)](https://retroachievements.org/achievement/82981)
+_Destroy all the boxes from Sunset Vista and collect the gem_
+</pre></big>
+
+### Koala Kong
+
+For this boss fight, Koala Kong will sit in the background, and throw boulders and TNT at you. To defeat him, you have to avoid both until he throws a particularly heavy boulder at you. Spin the boulder back at him to deal damage; but make sure he does not get shielded by the moving mine carts. Now to make things more interesting; for the second achievement, you need to do all of this without getting hit, and without jumping.
+
+This challenge can seem a little bit random, and in my opinion, is the hardest of the boss challenges. For one, the TNT does not always drop in the same place, so bad timing can literally get you stuck between two TNT. If this happens, all you can do is exit to the map and retry. The boulders Koala Kong throws (at least the fast ones) also appear to hit you a lot easier if you are running from the left of the screen to the right; so it helps to stick to the right, and run to the left as he throws.
+
+<img width="624" height="445" alt="Koala Kong flexing shortly before Crash spins the first heavy boulder ack at him." src="https://github.com/user-attachments/assets/a3deca4a-20b1-4cbe-9434-f2334636fe3a" />
+
+You can move the heavy boulders around by pushing them; but it does not matter. They will automatically be spun back at Koala Kong. Once you do this four times, he will be defeated. Just like the others, the bonus achievement should pop straight away, with the standard achievement popping back at the map. If you miss the bonus achievement, just retry until you get it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/197567.png">
+
+<big><pre>
+[Never Skip Leg Day (5)](https://retroachievements.org/achievement/138020)
+_Defeat Koala Kong without jumping and without taking damage (don't press jump during intro)_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89269.png">
+
+<big><pre>
+[Koala Konked (10)](https://retroachievements.org/achievement/82941)
+_Defeat Koala Kong_
+</pre></big>
+
+## Cortex Island
+
+### Heavy Machinery
 
 Fully completable on your first time through.
 
