@@ -254,23 +254,64 @@ Keep to the right, at the end, to ride straight past the final Tribesman and int
 _Destroy all the boxes from Hog Wild and collect the gem_
 </pre></big>
 
-## **Level 9: Native Fortress**
+### Native Fortress
 
-Requires backtracking.
+**Native Fortress contains 42 boxes, but requires the red gem for full completion. This level contains a Tawna bonus round.**
 
-No achievements.
+There are no new obstacles or enemies in this level.
 
-## **Level 10: Up The Creek**
+This level acts just like the previous fortress level; but with harder jumps, and more obstacles. There is a shortcut when you get to the second story; use the turtle to bounce into the foreground where you see a big gap between the spikes in the wall. You can jump into the background, and run along a safe passage to skip part of the level.
 
-Fully completable on your first time through.
+When you come to the line of three torches, you will not be able to bounce across all three in time to make it before they reignite; however, you will be able to jump into another gap in the wall in the background at the second torch. This also nets you a hidden life. Continue along and up to the exit teleporter to complete this level, and the first island.
 
-Achievements Unlocked:
+## **Wumpa Island**
 
-**10/46** * [Gulp, Hulp - "Destroy all the boxes from Up The Creek and collect the gem"](https://retroachievements.org/achievement/82976)
+### Up the Creek
 
-## **Level 11: Boss - Ripper Roo**
+**Up the Creek contains 15 boxes. There are no coloured gem paths. This level contains a Tawna bonus round.**
 
-Fully completable on your first time through.
+This is the second water level, but contains no new enemies or obstacles.
+
+For most part, just keep moving forward and breaking the boxes as you go. Time your jumps with the grey-leaved Venus fly traps, so you do not get caught when they snap shut. Note that the monkey returns in this level, but this time, he stops and beats his chest in the middle of the platform. When you come to the two Venus fly traps, start jumping across just as the grey-leaved plant snaps shut and you will make it through without issue.
+
+There is only two tricky boxes in this level; you will eventually cross a line of lily pads and come to a platform with a ! box to the left. Jump on the ! box, and stand on the very edge of the platform closest to the camera. We will need to backtrack a short distance; so wait for the lily pads to rise back out of the water, and return back to the slippery log.
+
+Directly below the waterfall, you will now see some lily pads, with a TNT box and an arrow box to the left. **Do not jump down from the top**, as Crash can clip straight through. Instead, slide half way down the log, and jump across to the right side of the lily pads. Head left under the log for an extra life, than jump on the TNT to start its countdown before immediately using the arrow box to high bounce back up to the slippery log. The TNT box explosion will break the arrow box.
+
+Make your way forward and into the exit teleporter for the next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89281.png">
+
+<big><pre>
+[Gulp, Hulp (10)](https://retroachievements.org/achievement/82976)
+_Destroy all the boxes from Up The Creek and collect the gem_
+</pre></big>
+
+### Ripper Roo
+
+Up next is our second boss fight. Normally, Ripper Roo will bounce around nine separate platforms while TNT boxes float down from the river. Your objective would be to start the countdown on one of the TNT boxes by bouncing on it, and timing it so it goes off while Ripper Roo is on an adjacent platform. Once again, we are going to be taking advantage of our masks to speed run this in 40 seconds. This is considerably easier than the Papu Papu fight, as it requires almost no skill at all.
+
+ 1. To start with, hop to the lower-left platform, and up to the middle-left platform. Ripper Roo should be standing in the centre; as soon as the TNT crate floats down, spin it. You will both take a hit.
+ 2.  Wait for Ripper Roo to recover, and jump over to your platform. At the same time, jump across to the centre platform (if you do not do this, he will take a different path). Stand on the right side, and wait for Ripper Roo to land on the middle-right platform. There should already be a TNT crate between you; spin it to deal another hit to both of you.
+ 3. This last one is where we need timing. Ripper Roo only has one hit point left; but so do you, so we have to do this properly. Stay in the middle, as Ripper Roo will only hop around the outside platforms. As Ripper Roo reaches the top-centre platform, a TNT crate should just be floating down to your left. Just as it docks to your left, you want to be triggering the count down. If done correctly, Ripper Roo will land on the middle-left platform just as it goes off (make sure you are not standing on the centre platform so you do not get caught in the blast), dealing the final hit point.
+
+<img width="624" height="445" alt="Spinning to immediately detonate the first TNT crate in order to score the first hit against Ripper Roo." src="https://github.com/user-attachments/assets/dbe6654f-9f8f-4217-ad5a-a5a29730776b" />
+
+As before, you should immediately unlock the achievement for defeating the boss in 40 seconds. The achievement for simply beating him should unlock when you get to the map. If you get to the map and have missed one, just replay the fight.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/197566.png">
+
+<big><pre>
+[Jack the Ripper (5)](https://retroachievements.org/achievement/138019)
+_Defeat Ripper Roo in under 40 seconds_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89268.png">
+
+<big><pre>
+[Ripper Ruined (10)](https://retroachievements.org/achievement/82938)
+_Defeat Ripper Roo_
+</pre></big>
 
 Achievements Unlocked:
 
