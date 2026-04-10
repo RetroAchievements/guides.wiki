@@ -42,6 +42,8 @@ So three of your allies have access to magic. Great! Unfortunately, figuring out
 
 This is why you don’t want to rely on the Auto Battle feature _too_ much unless you’re confident that you can defeat the enemies without many issues (the bullets I mentioned are fantastic for Auto Battle). One useful spell that could help you is Mapper, which shows a mini-map on the lower right corner for a set amount of time before it expires. I didn’t use it much other than dealing with darkened areas.
 
+As far as spells that alter stats like attack and defense, those effects do stack. This makes the offense-boosting spell Tarukaja worth its weight in gold. Have any characters who can cast it do so repeatedly during a boss fight, and they should go down very easily. Some demons I recruited in my initial run who had this spell included Hobgoblin, Shuten-Douji, Jikokuten, and Cu Chulainn. If you get a demon with that spell, keep it handy for as long as needed. There is a limit to how many times you can stack a buff, but it's so high that bosses will most likely die before you reach it. Combine that with Magic Bullets which can be purchased late in the game, and you're in business.
+
 **Demon Recruitment**
 
 While your allies use spells, Main Hero’s unique job is to negotiate with demons and recruit them as minions. You’re probably thinking that recruiting demons is easy if you just look up a guide and learn how each one behaves, right? Nope. It’s completely random. You start off with the choice of talking to a demon with either a friendly or threatening attitude, then it’s just a guessing game from there. If they’re interested in becoming your minion, you then need the appropriate amount of cash and/or magnetite plus any requested items (typically Life Stones or Beads) to negotiate with them. They usually ask over and over again for more resources, so oblige them as much as possible until they finally relent.
@@ -60,7 +62,7 @@ There _will_ be a three-way branching point about two-thirds into the story wher
 
 Other minor actions can affect the alignment such as fighting demons with the same type of demons you’ve recruited, or using Healer facilities that are geared towards a specific alignment. Neutral facilities are just plain Healers, Law facilities are Messian Temples, and Chaos facilities are Gaian Temples. Once you reach that specific point in the story, you will be finding more of the Messian and Gaian facilities to help you slightly shift your alignment. There’s also a late-game dungeon with a method of shifting your alignment. If you wish to remain Neutral, you need to backtrack to find regular Healers. I recommend the one in Shibuya since it’s practically right there.
 
-Unfortunately, there is no in-game method of checking how far your alignment has shifted. You will have to check the Most Recently Played section on your RA profile to see what your current alignment is. It’s represented by a range from 0 to 255, with 0 being True Law, about the 127 range being True Neutral, and 255 being True Chaos.
+Unfortunately, there is no in-game method of checking how far your alignment has shifted. You will have to check the Most Recently Played section on your RA profile to see what your current alignment is. It’s represented by a range from 0 to 255, with 0-111 being True Law, 112-143 being True Neutral, and 144-255 being True Chaos.
 
 **Fan Translation Glitch Alerts**
 
@@ -140,6 +142,8 @@ So, now it’s time I split the missables into their three respective routes to 
 
 **_WIP Notice - April 7:_** This part is a work in progress since I’m still playing through the story for the first time and thus don’t know the detailed strategies needed for handling all of these. As I learn more, I’ll update these appropriately. I’m doing Chaos first, then perhaps Law next, and Neutral last.
 
+**_April 9:_** Finally completed the Chaos route, so the strategies presented there are the most well fleshed out. I'll be taking a short break from this game to do some other gaming since I feel quite burned out, but I promise I'll come back to complete the Law route next.
+
 ***
 
 # LAW ROUTE MISSABLES
@@ -164,9 +168,13 @@ This is not marked as missable, but should be. The Law and Chaos routes have a b
 
 **Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
 
+After being baptised into the Law route, go to Tokyo Destiny Land and traverse the very obnoxious dungeon to reach Echidna and fight her.
+
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
 **Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either ~join you or~ DEFEAT THEM**
+
+You'll be defeating the Four Heavenly Kings to remove the barrier they're creating around Tokyo. It's much easier to do this achievement either here or in the Neutral route, and significantly harder in the Chaos route which I explain in detail there. These guys are pretty much pushovers, so get them done and advance the plot to reach the game's second point of no return, which is Flooded Tokyo.
 
 ![](https://media.retroachievements.org/Badge/635214.png) [Octopus Rider (10)](https://retroachievements.org/achievement/17921) 
 
@@ -190,9 +198,15 @@ Yes, I know it's a lot of work to get around this and the Ueno High Priest glitc
 
 **Defeat Ravana and Indrajit at the Tokyo Government Office (Law - Neutral)**
 
+After acquiring the Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Find the Terminal and transmit back to the Cathedral, then speak to Law Hero for him to task you with helping Vishnu and defeating Ravana. Return to the government office and head up the west tower to find Vishnu first. This is because you want to recruit him as a minion prior to challenging Ravana and Indrajit.
+
 ![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
 
 **Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
+
+**Defeat Astaroth in the Cathedral (Law - Neutral)**
 
 ![](https://media.retroachievements.org/Badge/635225.png) [The Fierce Lion (10)](https://retroachievements.org/achievement/17931) 
 
@@ -254,39 +268,43 @@ OR
 
 **Obtain the Octopus Whistle (Law - Neutral)**
 
-Once YHVH floods Tokyo, you'll need a means of transport along the water. As I outlined in the Law route, the Octopus Whistle has a glitch in the fan translation that you need the Japanese ROM to get around. I suggest getting the Turtle Shell instead to save yourself the hassle. If you want the Octopus Whistle, read the details in the Law route for that achievement. Otherwise, look up the Turtle Shell's details in the Chaos route.
+Once YHVH floods Tokyo, you'll need a means of transport along the water. As I outlined in the Law route, the Octopus Whistle has a glitch in the fan translation that you need the Japanese ROM to get around. I suggest getting the Turtleshell Bell instead to save yourself the hassle. If you want the Octopus Whistle, read the details in the Law route for that achievement. Otherwise, look up the Turtleshell Bell's details in the Chaos route.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
 **Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either ~join you or~ DEFEAT THEM**
 
+Just like in the Law route, you'll be defeating the Four Heavenly Kings, but for a different reason - they will be testing your power. It's much easier to do this achievement either here or in the Law route, and significantly harder in the Chaos route which I explain in detail there.
+
 ![](https://media.retroachievements.org/Badge/635216.png) [The Preserver (10)](https://retroachievements.org/achievement/17922) 
 
 **Defeat Deity Vishnu at Tokyo Government Office (Chaos - Neutral)**
+
+AND
 
 ![](https://media.retroachievements.org/Badge/635217.png) [The Demon King and His Son (10)](https://retroachievements.org/achievement/17923) 
 
 **Defeat Ravana and Indrajit at the Tokyo Government Office (Law - Neutral)**
 
+AND
+
 ![](https://media.retroachievements.org/Badge/635218.png) [Complete Annihilation (10)](https://retroachievements.org/achievement/17924) 
 
 **Defeat both Vishnu and Ravana at the Tokyo Government Office (Neutral)**
 
-![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
+After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up reach of their respective towers and fight them.
 
-**Defeat Uriel in the Cathedral (Chaos - Neutral)**
+![](https://media.retroachievements.org/Badge/635223.png) [Masakado's Katana (10)](https://retroachievements.org/achievement/17929) 
 
-![](https://media.retroachievements.org/Badge/635221.png) [The Guardian of the Tree of Life (10)](https://retroachievements.org/achievement/17927) 
-
-**Defeat Raphael in the Cathedral (Chaos - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635222.png) [Commander of Messian’s Army (10)](https://retroachievements.org/achievement/17928) 
-
-**Defeat Michael in the Cathedral (Chaos - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
+**Obtain and equip Masakado's Katana (Neutral)**
 
 **Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
+
+Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the lower floors first so you can meet Louis Cypher at B7F and have him direct you to Beelzebub. After that, you can defeat the Chaos-aligned bosses, warp out and find Beelzebub, then complete the upper floors.
+
+**Defeat Astaroth in the Cathedral (Law - Neutral)**
 
 ![](https://media.retroachievements.org/Badge/635225.png) [The Fierce Lion (10)](https://retroachievements.org/achievement/17931) 
 
@@ -296,13 +314,27 @@ Once YHVH floods Tokyo, you'll need a means of transport along the water. As I o
 
 **Defeat Lord Asura in the Cathedral (Law - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635245.png) [Masakado’s Katana (25)](https://retroachievements.org/achievement/17952) 
-
-**Obtain and equip Masakado's Katana (Neutral)**
-
 ![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
 
 **Defeat Beelzebub (Law - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635245.png) [Masakado’s Katana (25)](https://retroachievements.org/achievement/17952) 
+
+![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
+
+**Defeat Uriel in the Cathedral (Chaos - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635220.png) [The Left Hand of God (10)](https://retroachievements.org/achievement/17926) 
+
+**Defeat Gabriel in the Cathedral (Chaos - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635221.png) [The Guardian of the Tree of Life (10)](https://retroachievements.org/achievement/17927) 
+
+**Defeat Raphael in the Cathedral (Chaos - Neutral)**
+
+![](https://media.retroachievements.org/Badge/635222.png) [Commander of Messian’s Army (10)](https://retroachievements.org/achievement/17928) 
+
+**Defeat Michael in the Cathedral (Chaos - Neutral)**
 
 ![](https://media.retroachievements.org/Badge/635230.png) [True Neutral (10)](https://retroachievements.org/achievement/17936) 
 
@@ -332,47 +364,69 @@ I suggest leveling up at least Main Hero to 65 so he can equip the Tenma Gear. T
 
 **Visit the mansions of Zouchouten, Komokuten, Jikokuten and Bishamonten and have their occupants either JOIN YOU ~or defeat them~**
 
-This is the only route where the Four Heavenly Kings will be joining your party, so disregard the “defeat them” clause in the description. Another reason you want to level Main Hero to 65 is because the Four Heavenly Kings each have a level gate that you need to pass in order to recruit them. Zouchouten is level 55, Komokuten is level 57, Jikokuten is level 59, and Bishamonten is a whopping level 75. You most likely won't be able to recruit Bishamonten unless you've done a crazy amount of leveling, which is really difficult to do before the final dungeon. Unfortunately, recruiting Bishamonten from his manor needs to be done before the game's second no point of return, which happens right when you talk to Chaos Hero in the Cathedral after meeting the Four Heavenly Kings. My understanding is that you really do need to grind that much to recruit Bishamonten from his mansion prior to Tokyo getting flooded.
+This is the only route where the Four Heavenly Kings will be joining your party, so disregard the “defeat them” clause in the description. Another reason you want to level Main Hero to 65 is because the Four Heavenly Kings each have a level gate that you need to pass in order to recruit them. Zouchouten is level 55, Komokuten is level 57, Jikokuten is level 59, and Bishamonten is a whopping level 75. You won't be able to recruit Bishamonten unless you've done a crazy amount of leveling, which is really difficult to do before the final dungeon. Unfortunately, recruiting Bishamonten from his manor needs to be done before the game's second no point of return, which happens right when you talk to Chaos Hero in the Cathedral after meeting the Four Heavenly Kings. Altomar informed me that, yes, you do need to level up Main Hero to 75 to recruit Bishamonten at his mansion, since the achievement is checking for the flags at the four mansions. That's not easy to do since you don't have the Cathedral available as the best grinding spot, so you'd be forced to use other locations like Tokyo Destiny Land, Ueno or Ikebukuro.
 
-If you defeated them in the Law or Neutral routes, it's one less thing to worry about here. The primary goals are to dispel the barrier protecting Tokyo, and to lead you into the next major story point.
+If you defeated them in the Law or Neutral routes, it's one less thing to worry about here. In fact, I actually suggest you confront them in either of those routes to save yourself the hassle. Sure, you _can_ level up if you want to get this cheevo for the first time in the Chaos route, but I think that's a waste of time when you could just carry on with the other three demons here, plus you'll be getting Beelzebub who is level 99, and will join the party regardless of your level. A _much_ better tradeoff, I'll say. Otherwise, the primary goals for meeting the Four Heavenly Kings are to dispel the barrier protecting Tokyo, and to lead you into the next major story point.
 
 ![](https://media.retroachievements.org/Badge/635213.png) [Turtle Rider (10)](https://retroachievements.org/achievement/17920) 
 
 **Obtain the Turtle Shell (Chaos - Neutral)**
 
-Once YHVH floods Tokyo, you'll need a means of transport along the water. While in the northern portion of the Cathedral (the Gaian Encampment), you'll meet a Gaian who wants to kill a monster and sell its meat. Enter the room and you'll see a turtle that has been captured. The Gaian will enter the room, but he'll quickly notice your awesome weaponry and will decide to let you have the Turtle. Talk to the Turtle again, who then gives you the Turtleshell Bell, which allows you to travel over water.
+Once YHVH floods Tokyo, you'll need a means of transport along the water. While in the northern portion of the Cathedral (the Gaian Encampment), you'll meet a Gaian who wants to kill a monster and sell its meat. Enter the room and you'll see a turtle that has been captured. The Gaian will enter the room, but he'll quickly notice your awesome weaponry and will decide to let you have the Turtle. Talk to the Turtle again, who then gives you the Turtleshell Bell, allowing you to travel over water.
 
 ![](https://media.retroachievements.org/Badge/635216.png) [The Preserver (10)](https://retroachievements.org/achievement/17922) 
 
 **Defeat Deity Vishnu at Tokyo Government Office (Chaos - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
+After acquiring the Turtleshell Bell, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Go inside and use the Terminal to warp back to the Cathedral, then speak to Chaos Hero for him to task you with helping Ravana and defeating Vishnu. Return to the government office and find Ravana first. Why would you want to do that when you could just go straight to Vishnu and defeat him? Because you'll be recruiting Ravana as a minion. He's level 53, and has some high stats and decent spells at his disposal. Now Traport back to the Terminal and head up the west tower to find Vishnu and defeat him in battle. You should have plenty of levels and minions plus the Tenma Gear to help you dispose of him at this point.
 
-**Defeat Uriel in the Cathedral (Chaos - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635221.png) [The Guardian of the Tree of Life (10)](https://retroachievements.org/achievement/17927) 
-
-**Defeat Raphael in the Cathedral (Chaos - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635222.png) [Commander of Messian’s Army (10)](https://retroachievements.org/achievement/17928) 
-
-**Defeat Michael in the Cathedral (Chaos - Neutral)**
+Once you're done at the government office, it's time to dive into the Cathedral's two separate dungeons. There are some specific demons you will want to run away from without exception, since they can cause some nasty game overs or unwinnable situations. For the upper floors, run away from any Girimehkalas (one-eyed elephants) you come across, as they can insta-kill and cause paralysis. Trolls are another monster you want to flee from if there are a lot of them since they can freeze your allies. For the lower floors, stay away from Liches, Samaels, and Fleuritys. Lich and Samael are capable of one-shotting your allies, and a huge swath of Fleuritys can freeze your characters repeatedly like the Trolls can, which could get nasty if it lasts for too long. 
 
 ![](https://media.retroachievements.org/Badge/635247.png) [Kurikara’s Blade (25)](https://retroachievements.org/achievement/17954) 
 
 **Obtain and equip Kurikara's Blade (Chaos)**
 
-Kurikara’s Blade is found in B2F of the Cathedral, and you need to equip it for the achievement to trigger.
+Once Vishnu is dead, return to the Cathedral to report to Chaos Hero of your success. Now it's time to traverse this behemoth of a dungeon, which has seven upper levels and seven lower levels. You want to explore the lower levels first to find Chaos Hero and Asura, as well as acquire Kurikara's Blade and speak to Louis Cypher for the next achievement. The sword is found in B2F of the Cathedral, and you need to equip it for the achievement to trigger. You won't be fighting Surt, Astaroth, Arioch and Asura here, so exploring the lower levels should be a little easier for you. Another Chaos-aligned weapon you can find is the Peacemaker, the best gun for this route. Be warned that this part of the Cathedral is one of the most frustrating sections in the whole game because it involves a series of teleports and going through specific one-way doors to reach a secret section of B2F, and you need to do this twice if you want to get both weapons. The Peacemaker doesn't have an achievement like Kurikara's Blade does, so it's up to you if you want to get it. It only adds 20 attack power over the Rail Gun, which is easily bought in the armor shop.
+
+Continuing further into the lower levels lets you meet Chaos Hero, Lilith and Asura. Lilith gives you the Belial Pot, allowing you to fuse it with the Renki-no-Ken to create the Fire Dragon Sword, which is the best sword available for Heroine. Make sure you have space for the Belial Pot, or you could potentially lose it forever! Now Asura tasks you with acquiring items from the previous three bosses Surt, Astaroth and Arioch so he can give you the Devil Ring, allowing you to fight Michael. Yeah, that means backtracking to the bosses and returning to Asura **_ALL~LL_** over again, all on top of having to traverse the upper floors to reach Michael. Fun times, huh?
 
 ![](https://media.retroachievements.org/Badge/635244.png) [Lord of the Flies (10)](https://retroachievements.org/achievement/17951) 
 
 **Recruit Beelzebub (Chaos)**
 
-Be sure you have space to add Beelzebub to your collection of demons. Speak to Louis Cypher in B7F of the Cathedral, and Beelzebub will spawn in an island to the west of the cathedral island. Cast Traesto to leave the dungeon and head west to find the island where Beelzebub is.
+Be sure you have space to add Beelzebub to your collection of demons. Speak to Louis Cypher in B6F of the Cathedral (just before the stairs to B7F), and Beelzebub will spawn in an island to the west of the Cathedral island. Cast Traesto to leave the dungeon once you've done everything you want in the lower levels, and head west to find the island where Beelzebub is. You'll need to travel a bit west, but not all the way, then dip south a bit to find the island. Beelzebub is level 99, and you don't need Main Hero to be at that level, so have fun curb-stomping everything in your way from now on.
+
+![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
+
+**Defeat Uriel in the Cathedral (Chaos - Neutral)**
+
+With the lower levels done, you can now traverse the upper levels to defeat the Messian bosses. As long as you've done everything outlined above, it's essentially smooth sailing to the Chaos route's ending. Return to Asura with the three items to receive the Devil Ring, then proceed through the Cathedral's upper floors to reach these four bosses and defeat them.
+
+Uriel can throw up a barrier that reflects physical attacks, but guns with Magic Bullets won't be affected, so have Main Hero and Heroine use those. I had Cu Chulainn and Jikokuten casting Tarukaja, but Beelzebub and Ravana couldn't really do much other than defend. If the barrier isn't active and you have a bunch of Tarukaja casts going, Uriel will melt like butter on a hot day.
+
+![](https://media.retroachievements.org/Badge/635220.png) [The Left Hand of God (10)](https://retroachievements.org/achievement/17926) 
+
+**Defeat Gabriel in the Cathedral (Chaos - Neutral)**
+
+Of the upper level's four bosses, Gabriel won't be quite as easy to defeat since he's immune to Sword and basic Attacks, and takes only 12.5% from Ice damage and 25% from Electric damage. He does take full damage from Fire, Impact and Almighty damage however, plus Magic Bullets still work. Thus the Magic Bullets + Tarukaja strategy can work for this. You'll want a demon or two for healing, but other than that, Gabriel's AI isn't very impressive since he'll usually do regular attacks or a freezing spell. Your demons won't be able to attack him directly due to his immunity, so they play a support role for this fight.
+
+![](https://media.retroachievements.org/Badge/635221.png) [The Guardian of the Tree of Life (10)](https://retroachievements.org/achievement/17927) 
+
+**Defeat Raphael in the Cathedral (Chaos - Neutral)**
+
+Since you won't be exploring 4F thoroughly, unlike in the Law route, Raphael is practically a hop and a skip away from Gabriel. This guy is laughably easy. Since he has no immunity to physical attacks, just waste him with Magic Bullets + Tarukaja spam and move on. Reach the stairs to 8F, say good-bye to Chaos Hero, and fight Law Hero to get through to Michael.
+
+![](https://media.retroachievements.org/Badge/635222.png) [Commander of Messian’s Army (10)](https://retroachievements.org/achievement/17928) 
+
+**Defeat Michael in the Cathedral (Chaos - Neutral)**
+
+Since this is the final boss, he won't be quite as easy to defeat compared to his compatriots, but not by much. He's more of a damage sponge with 10,000 HP and can hit pretty hard with his physical attacks and AoE spells. As long as you use the Magic Bullets + Tarukaja strategy, along with some healing, you will be okay. There aren't any status effects or insta-kills to worry about here, so it's all about weathering his blows. I had Beelzebub dealing damage, Cu Chulainn casting Tarukaja before attacking, Jikokuten for Tarukaja and Diarama, and Shuten-Douji for Tarukaja as well as Rakukaja to boost physical defense.
 
 ![](https://media.retroachievements.org/Badge/635229.png) [Chaotic Evil (25)](https://retroachievements.org/achievement/17935) 
 
 **Ending 2 - Chaotic Path**
+
+Once Michael is down, just go straight ahead to automatically head up the stairs. That's it. Roll credits. You're done with the Chaos route. Give yourself a deserved pat on the back for surviving it, then go do one of the other routes if you haven't done so yet.
 
 ***
 
