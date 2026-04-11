@@ -81,7 +81,9 @@ There are three levels where this achievement is possible:
 
 # **Start of Guide**
 
-Note that this guide will provide an overview of each level, and try to mention any hidden boxes. In general, you should be aiming to get from beginning to end of each level, collecting every box without dying. Simple completion is fine in cases where the gems can not currently be collected. In terms of backtracking, feel free to do so at your own discretion - the order completed in this guide is mostly based off author choice for optimal path. 
+Note that this guide will provide an overview of each level, and try to mention any hidden boxes. In general, you should be aiming to get from beginning to end of each level, collecting every box without dying. Simple completion is fine in cases where the gems can not currently be collected. In terms of backtracking, feel free to do so at your own discretion - the order completed in this guide is mostly based off author choice for optimal path.
+
+It also needs to be stated that this guide was completed using the NTSC-U version of the game. There are minor version differences, especially with the NTSC-J version. Passwords *should* be the same - but this has not been confirmed.
 
 ## **N. Sanity Island**
 
@@ -656,7 +658,7 @@ _Destroy all the boxes from Jaws Of Darkness and collect the gem_
 
 ### Castle Machinery
 
-Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green **|** Bonuses: None
+Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green (Skip) **|** Bonuses: None
 
 This level is unique in that the gem path only acts as a shortcut. In order to provide more variety during the backtrack, we are going to take it. Take the green gem path as soon as you enter the level, and it will take you straight to the exit.
 
@@ -889,7 +891,7 @@ _Destroy all the boxes from Road To Nowhere and collect the gem_
 
 Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: None
 
-This is the first bonus level; you can branch off to it from "Boulder Dash" after unlocking the key from the Cortex bonus in "[Sunset Vista](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#sunset-vista)". This level is another hog riding level, so if you miss any boxes, you will need to exit to the map and restart the level.
+This is the first bonus level; you can branch off to it from "Boulder Dash" after unlocking the key from the Cortex bonus in "[Sunset Vista](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#sunset-vista)". This level is also another hog riding level, so if you miss any boxes, you will need to exit to the map and restart the level.
 
 This level requires a lot more darting left and right to collect all of the boxes; but once you get the hang of the movement, it is not that hard. Also remember to hold jump when bouncing for higher jumps - this is required at least once when bouncing on the drums.
 
@@ -921,103 +923,180 @@ _Destroy all the boxes from Boulder Dash and collect the gem_
 
 Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: None
 
+This level contains some split paths; so there will be backtracking to break all of the boxes.
+
+At the first split, take the right path. At the next path, take the right path, again. When you get to the end, break all of the boxes (including the ! box) and return to the last split. Take the left path, and you will quickly come to the end of another split. Return up the other path.
+
+When you reach the start of another split, take the blue gem down the left path. You can jump on a single TNT box in the box bridge to take out the entire lot; just don't run across with mask invulnerability - the TNT boxes will immediately explode, and you will fall into the waste.
+
+When you get to the end of the coloured gem path, slowly make your way back up the path to the right. When you hit the checkpoint, you can turn around and resume moving forward towards the exit.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89288.png">
+
+<big><pre>
+[Cortex Got The Power! (10)](https://retroachievements.org/achievement/82983)
+_Destroy all the boxes from Cortex Power and collect the gem_
+</pre></big> 
+
+### Fumbling in the Dark
+
+Boxes: 18 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: None
+
+This is the second bonus level; you can branch off to it from "Lights Out" after unlocking the key from the Cortex bonus in "[Jaws of Darkness](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jaws-of-darkness)". This level is another darkness level; so keep your masks active, or turn the brightness up.
+
+As soon as you grab the first mask, head towards the camera for a secret area. There is no floor; so you will have to stick to the sides, where you can stand. Head towards the camera on one side, than return on the other to ensure you have mask light to continue.
+
+There are no more hidden boxes, heading forward; just tricky platforming. You should have had plenty of practice by now, so hopefully it is not too difficult. You will have to use some spiders as bounce platforms; just make sure to high bounce off them for clearance.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89298.png">
+
+<big><pre>
+[Aku Aku Light's Battery is not that high (25)](https://retroachievements.org/achievement/82993)
+_Destroy all the boxes from Fumbling In The Dark and collect the gem_
+</pre></big>
+
+### Castle Machinery
+
+Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green (Skip)  **|** Bonuses: None
+
+Here we are at the final level. You may have decided to do this, earlier; but I decided to leave it until the end to give more variety with the previous backtracking. It should go without saying; but to start with, we want to head down the hole to the right.
+
+There are no hidden boxes in this level; but there are a bunch that might still provide some issues. You will eventually come across a bridge of regular boxes, with three Crash boxes underneath. The easiest way to do this one is to break each set of three regular boxes, before high bouncing on the Crash box below it to bounce back up onto the next lot.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89295.png">
+
+<big><pre>
+[So Close... but yet so far... (10)](https://retroachievements.org/achievement/82990)
+_Destroy all the boxes from Castle Machinery and collect the gem_
+</pre></big>
+
+### The Great Hall
+
+Once you enter this level, take the gem path to the right and onwards until you reach the red curtain. Walk through it, and it will open to reveal Tawna on an eagle. Walk up to her, and the last achievement will unlock.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89301.png">
+
+<big><pre>
+[A Shining Ending (25)](https://retroachievements.org/achievement/82996)
+_Collect all the 26 Gems and finish the game with the secret ending_
+</pre></big>
+
+Congratulations! You have beaten Crash Bandicoot with 100% completion. As your reward, a secret cutscene will play telling us what happens to all of the characters at the end of the game.
+
+# What Next?
+
+Want more Crash Bandicoot, and looking for what to do next? Well.. there are plenty of options:
+ * There is a secret level still hidden within the game files that was cut from the original game. "Stormy Ascent" is a much more difficult version of "Slippery Climb" - to access it, you need to have the relevant gameshark cheat enabled when the game restarts.
+     * **NTSC-U:** D0011DB2 3404 | 80011DB0 0022
+     * **NSTC-J:** D0011DFA 3404 | 80011DF8 0022
+     * **PAL:** D0011DD2 3404 | 80011DD0 0022
+     * You won't see them, but this level does have bonus tokens. There is no actual bonus round, so the game will freeze when you collect the third token.
+
+ * There are many more games in the [Crash Bandicoot Series](https://retroachievements.org/hub/5342?filter%5Bsubsets%5D=only-games&sort=-playersTotal) - the next one in the series is [Crash Bandicoot 2: Cortex Strikes Back](https://retroachievements.org/game/10432). It is worth noting that the next one reduces the difficulty quite a bit - no more deathless runs!
+
+ * There are actually some next-gen Crash Bandicoot games that have come out more recently!
+     * [Crash Bandicoot N. Sane Trilogy](https://en.wikipedia.org/wiki/Crash_Bandicoot_N._Sane_Trilogy) is a complete remake of the original three titles. There are a few minor changes - *they actually took away the deathless requirement for clear gems*.
+     * [Crash Team Racing Nitro-Fueled](https://en.wikipedia.org/wiki/Crash_Team_Racing_Nitro-Fueled) is a remaster of the racing spin-offs, including the entire first game and content from the other two.
+     * [Crash Bandicoot 4: It's About Time](https://us.shop.battle.net/en-us/product/crash-bandicoot-4) is a brand new game, and is arguably one of the largest and hardest in the series.
+
+# Index
+## Video Guide
+
+< This section will include a video of the playthrough as described, above. The video has been completed, and is just pending upload. >
+
+## Levels
+
+< This section will include an index of each level, the gem requirements and the bonus availabilities. >
+
+## Passwords
+
+The following passwords have been collected by completing the game as per the above guide. They can be entered from the main menu in lieu of using memory cards to save.
+
+1% Complete - N. Sanity Beach Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, X, CIRCLE, TRIANGLE, XX, SQUARE, X, CIRCLE, SQUARE, CIRCLE, SQUARE, CIRCLE, X, SQUARE, SQUARE, SQUARE, CIRCLE, CIRCLE, X, TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE
+
+3% Complete - Jungle Rollers Tawna Bonus - TRIANGLE, TRIANGLE, CIRCLE, X, X, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, SQUARE, CIRCLE, TRIANGLE, X, X, TRIANGLE, TRIANGLE, X
+
+7% Complete _ The Great Gate Tawna Bonus - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, SQUARE, SQUARE, TRIANGLE, SQUARE, X, CIRCLE, SQUARE, CIRCLE, X, X, X, CIRCLE, X, SQUARE, CIRCLE, CIRCLE, CIRCLE, TRIANGLE, TRIANGLE
+
+9% Complete - Boulders Gem - TRIANGLE, TRIANGLE, X, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, X, X, CIRCLE, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, SQUARE, CIRCLE, TRIANGLE, SQUARE, CIRCLE, TRIANGLE, SQUARE, SQUARE
 
 
+13% Complete - Upstream Tawna Bonus - TRIANGLE, TRIANGLE, CIRCLE, X, SQUARE, X, SQUARE, X, X, CIRCLE, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, X, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, X, CIRCLE, X, X, SQUARE
 
+14% Complete - Hog Wild Gem - TRIANGLE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, X, CIRCLE, SQUARE, X, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, SQUARE, TRIANGLE, X
 
+21% Complete - Native Fortress Tawna Bonus - TRIANGLE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, X, CIRCLE, SQUARE, TRIANGLE, X, CIRCLE, SQUARE, X, TRIANGLE, SQUARE, X, X, CIRCLE, SQUARE, SQUARE, CIRCLE, SQUARE 
 
+26% Complete - Up the Creek Tawna Bonus - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, X, X, CIRCLE, SQUARE, TRIANGLE, X, CIRCLE, CIRCLE, CIRCLE, CIRCLE, TRIANGLE, CIRCLE, CIRCLE, CIRCLE, X, CIRCLE, SQUARE, CIRCLE
 
+27% Complete - Up the Creek Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, X, X, TRIANGLE, X, X, CIRCLE, CIRCLE, SQUARE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, TRIANGLE, CIRCLE, CIRCLE, X, TRIANGLE, TRIANGLE, X, CIRCLE
 
-## **Bonus Level: Fumbling In The Dark**
+31% Complete - The Lost City Tawna Bonus - TRIANGLE, TRIANGLE, X, CIRCLE, X, SQUARE, SQUARE, TRIANGLE, X, CIRCLE, CIRCLE, SQUARE, CIRCLE, TRIANGLE, CIRCLE, CIRCLE, CIRCLE, X, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE
 
-Fully completable on your first time through.
+33% Complete - The Lost City Gem - TRIANGLE, TRIANGLE, X, X, X, TRIANGLE, X, X, X, SQUARE, CIRCLE, X, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, CIRCLE, X, TRIANGLE, TRIANGLE, X, SQUARE, CIRCLE, CIRCLE
 
-Achievements Unlocked:
+37% Complete - Road to Nowhere Tawna Bonus - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, SQUARE, CIRCLE, X, TRIANGLE, CIRCLE, SQUARE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, CIRCLE, TRIANGLE, TRIANGLE, CIRCLE
 
-**35/46** * [Aku Aku Light's Battery is not that high - "Destroy all the boxes from Fumbling In The Dark and collect the gem"](https://retroachievements.org/achievement/82993)
+40% Complete - Sunset Vista Cortex Bonus - TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, X, X, SQUARE, CIRCLE, X, TRIANGLE, X, SQUARE, TRIANGLE, -o, SQUARE, SQUARE, SQUARE, CIRCLE, CIRCLE, X, SQUARE
 
-## **Bonus Level 2: Whole Hog**
+45% Complete - Sunset Vista Tawna Bonus - TRIANGLE, TRIANGLE, X, CIRCLE, TRIANGLE, X, SQUARE, TRIANGLE, X, SQUARE, CIRCLE, X, TRIANGLE, TRIANGLE, X, SQUARE, SQUARE, SQUARE, X, TRIANGLE, SQUARE, TRIANGLE, X, TRIANGLE
 
-Fully completable on your first time through.
+46% Complete - Sunset Vista Gem - TRIANGLE, TRIANGLE, CIRCLE, SQUARE, X, X, X, X, SQUARE, TRIANGLE, CIRCLE, CIRCLE, CIRCLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, X, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, X, TRIANGLE
 
-Achievements Unlocked:
+48% Complete - Heavy Machinery Tawna Bonus - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, TRIANGLE, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, X, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, SQUARE
 
-**36/46** * [Here We Go Again... - "Destroy all the boxes from Whole Hog and collect the gem"](https://retroachievements.org/achievement/82992)
+50% Complete - Heavy Machinery Gem - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, X, TRIANGLE, X, TRIANGLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, SQUARE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, SQUARE
 
-## **Backtracking (Completed in Any Order)**
+54% Complete - Generator Room Tawna Bonus - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, X, TRIANGLE, X, TRIANGLE, SQUARE, TRIANGLE, X, X, SQUARE, SQUARE, X, SQUARE, X, X, CIRCLE, TRIANGLE, CIRCLE
 
-## **Revisiting Jungle Rollers**
+55% Complete - Generator Room Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, CIRCLE, SQUARE, CIRCLE, TRIANGLE, X, CIRCLE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, X, X, X, CIRCLE, CIRCLE, X, X, CIRCLE, TRIANGLE, CIRCLE
 
-Achievements Unlocked:
+60% Complete - Toxic Waste Tawna Bonus - TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, X, X, X, X, CIRCLE, CIRCLE, CIRCLE ,CIRCLE, X, SQUARE, TRIANGLE, SQUARE, X, SQUARE, SQUARE, SQUARE, X, X, TRIANGLE
 
-**37/46** * [Jungle Japes - "Destroy all the boxes from Jungle Rollers and collect the gem"](https://retroachievements.org/achievement/82966)
+61% Complete - Toxic Waste Gem - TRIANGLE, TRIANGLE, SQUARE, X, CIRCLE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, X, X, TRIANGLE, X, CIRCLE, CIRCLE, X,  X, TRIANGLE, CIRCLE, SQUARE, SQUARE, X, X, TRIANGLE
 
-## **Revisiting The Great Gate**
+65% Complete - The High Road Tawna Bonus - TRIANGLE, TRIANGLE, CIRCLE, SQUARE, SQUARE, TRIANGLE, X, TRIANGLE, SQUARE, X, X, TRIANGLE, X, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, X, X, TRIANGLE, X, X, SQUARE, TRIANGLE
 
-Achievements Unlocked:
+67% Complete - The High Road Gem - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, X, SQUARE, SQUARE, SQUARE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, SQUARE, SQUARE, X, TRIANGLE, X, X, SQUARE, TRIANGLE
 
-**38/46** [Shield Attacker - "Destroy all the boxes from The Great Gate and collect the gem"](https://retroachievements.org/achievement/82970)
+68% Complete - Slippery Climb Gem - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, X, SQUARE, SQUARE, X, SQUARE, CIRCLE, TRIANGLE, CIRCLE, X, CIRCLE, X, -d, X, TRIANGLE, CIRCLE, CIRCLE, X, TRIANGLE, CIRCLE
 
-## **Revisiting Upstream**
+71% Complete - Jaws of Darkness Cortex Bonus - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, X, SQUARE, X, SQUARE, X, SQUARE, CIRCLE, TRIANGLE, CIRCLE, CIRCLE, TRIANGLE, SQUARE, X, SQUARE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, SQUARE
 
-Achievements Unlocked:
+72% Complete - Jaws of Darkness Gem - TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, X, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, SQUARE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, X, SQUARE, CIRCLE, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, SQUARE
 
-**39/46** * [I'm not Blue, but I can't swim either - "Destroy all the boxes from Upstream and collect the gem"](https://retroachievements.org/achievement/82972)
+84% Complete - The Lab Tawna Bonus - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, CIRCLE, CIRCLE, SQUARE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, TRIANGLE, CIRCLE, SQUARE, SQUARE, X, SQUARE, SQUARE, TRIANGLE, X, TRIANGLE
 
-## **Revisiting Rolling Stones**
+85% Complete - The Lab Gem - TRIANGLE, TRIANGLE, TRIANGLE, -x, TRIANGLE, X, X, X, X, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, X, X, X, SQUARE, TRIANGLE, CIRCLE, CIRCLE, SQUARE, CIRCLE
 
-Achievements Unlocked:
+86% Complete - Lights Out Gem - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, X, TRIANGLE, SQUARE, SQUARE, X, CIRCLE, TRIANGLE, X, X, SQUARE, CIRCLE, CIRCLE, X, SQUARE, X, SQUARE, TRIANGLE
 
-**40/46** * [Paper Crash - "Destroy all the boxes from Rolling Stones and collect the gem"](https://retroachievements.org/achievement/82973)
+87% Complete - Jungle Rollers Gem - TRIANGLE, TRIANGLE, X, X, CIRCLE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, SQUARE, X, CIRCLE, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, X, X, SQUARE, X, CIRCLE
 
-## **Revisiting Native Fortress**
+88% Complete - The Great Gate Gem - TRIANGLE, TRIANGLE, X, CIRCLE, SQUARE, X, CIRCLE, X, TRIANGLE, X, TRIANGLE, CIRCLE, X, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, X, SQUARE, TRIANGLE, CIRCLE, X
 
-Achievements Unlocked:
+89% Complete - Upstream Gem - TRIANGLE, TRIANGLE, SQUARE, SQUARE, X, SQUARE, SQUARE, CIRCLE, CIRCLE ,CIRCLE, CIRCLE, TRIANGLE, X, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, SQUARE, SQUARE, TRIANGLE, CIRCLE, TRIANGLE, X
 
-**41/46** * [I'm out of here - "Destroy all the boxes from Native Fortress and collect the gem"](https://retroachievements.org/achievement/82975)
+90% Complete - Rolling Stones Gem - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, X, CIRCLE, CIRCLE, TRIANGLE, CIRCLE, TRIANGLE, CIRCLE, X, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, SQUARE, X, TRIANGLE, TRIANGLE, CIRCLE, X
 
-## **Revisiting Boulder Dash**
+92% Complete - Native Fortress Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, X, CIRCLE, SQUARE, SQUARE, X, CIRCLE, X, TRIANGLE, CIRCLE, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE, X, TRIANGLE, CIRCLE
 
-Achievements Unlocked:
+93% Complete - The Lost Ruins Gem - TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, SQUARE, CIRCLE, SQUARE, TRIANGLE, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, CIRCLE
 
-**42/46** * [AHHHHHH I thought I got rid of you! - "Destroy all the boxes from Boulder Dash and collect the gem"](https://retroachievements.org/achievement/82980)
+94% Complete - Road to Nowhere Gem - TRIANGLE, TRIANGLE, X, TRIANGLE, SQUARE, CIRCLE, TRIANGLE, X, SQUARE, TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, SQUARE, CIRCLE, SQUARE, X, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, CIRCLE
 
-## **Revisiting Road to Nowhere**
+95% Complete - Whole Hog Gem - TRIANGLE, TRIANGLE, X, TRIANGLE, S, CIRCLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, SQUARE, SQUARE, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, SQUARE, TRIANGLE, SQUARE, X, SQUARE, X
 
-Achievements Unlocked:
+96% Complete - Boulder Dash Gem - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, CIRCLE, SQUARE, X, X, SQUARE, SQUARE, CIRCLE, TRIANGLE, SQUARE, CIRCLE, CIRCLE, X, X, SQUARE, SQUARE, CIRCLE, TRIANGLE, SQUARE, CIRCLE, CIRCLE, X, SQUARE, SQUARE, SQUARE, TRIANGLE, SQUARE, X, SQUARE, X
 
-**43/46** * [That sign won't stop me, because I can't read - "Destroy all the boxes from Road To Nowhere and collect the gem"](https://retroachievements.org/achievement/82979)
+97% Complete - Cortex Power Gem - TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, SQUARE, X, X, TRIANGLE, SQUARE, CIRCLE, TRIANGLE, SQUARE, CIRCLE, SQUARE, C, SQUARE, SQUARE, SQUARE, TRIANGLE, SQUARE, X, SQUARE, X
 
-## **Revisiting Cortex Power**
+98% Complete - Fumbling in the Dark Gem - TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE, SQUARE, X, X, TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, TRIANGLE, CIRCLE, SQUARE, SQUARE, SQUARE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, CIRCLE
 
-Achievements Unlocked:
-
-**44/46** **[Cortex Got The Power! - "Destroy all the boxes from Cortex Power and collect the gem"](https://retroachievements.org/achievement/82983)**
-
-## **Revisiting Lights Out**
-
-Achievements Unlocked:
-
-**45/46** * [I Can't See Anything! - "Destroy all the boxes from Lights Out and collect the gem"](https://retroachievements.org/achievement/82988)
-
-## **Congratulations, you have completed Crash Bandicoot!**
-
-**46/46** * [A Shining Ending - "Collect all the 26 Gems and finish the game with the secret ending"](https://retroachievements.org/achievement/82996)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+100% Complete - Castle Machinery Gem - TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, X, SQUARE, TRIANGLE, TRIANGLE, TRIANGLE, TRIANGLE, SQUARE, X, TRIANGLE, CIRCLE, TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, X, X, X, X
