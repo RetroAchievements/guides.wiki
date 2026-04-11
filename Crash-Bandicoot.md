@@ -151,7 +151,7 @@ Head towards the exit, and make sure to spin at the two man-eating plants, as ju
 
 ### The Great Gate
 
-**The Great Gate contains 26 boxes, but requires the yellow gem for full completion. This level also contains a Tawna bonus round.**
+Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: Yellow  **|** Bonuses: Tawna
 
 This level introduces two additional enemies and three additional obstacles:
  * **Monkeys** will roll along the ground between the start and end of long platforms, before stopping at either side to beat their chest. They can be spun at any time, but are only vulnerable to jumping when they are standing still.
@@ -185,7 +185,7 @@ _Destroy all the boxes from Boulders and collect the gem_
 
 ### Upstream
 
-**Upstream contains 14 boxes, but requires the orange gem for full completion. This level also contains a Tawna bonus round.**
+Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: Orange **|** Bonuses: Tawna
 
 This level introduces three water-variant enemies:
  * **Fish** will jump back and forth in the water, and can be spun away. If in doubt, spin as you jump across to the next platform, and you will be safe.
@@ -222,7 +222,7 @@ _Defeat Papu Papu_
 
 ### Rolling Stones
 
-**Rolling Stones contains 46 boxes, but requires the blue gem for full completion. This level also contains a Tawna bonus round and Brio bonus round.**
+Boxes: 46 **|** Gem Colour: Clear **|** Gem Requirements: Blue  **|** Bonuses: Tawna + Brio
 
 The rolling stone obstacles in this level become more complex, but nothing that can not be handled with patience and good timing. This will be the first level where you can enter a Brio bonus level. These bonuses are more challenging, and offer more lives in lieu of a save point. There is no risk to entering them, but it is up to you whether the rewards are worth it apart from the achievement. Again, we will only go into detail on the first one for the achievement, but completing any will do.
 
@@ -270,7 +270,7 @@ _Destroy all the boxes from Hog Wild and collect the gem_
 
 ### Native Fortress
 
-**Native Fortress contains 42 boxes, but requires the red gem for full completion. This level contains a Tawna bonus round.**
+Boxes: 42 **|** Gem Colour: Clear **|** Gem Requirements: Red **|** Bonuses: Tawna
 
 There are no new obstacles or enemies in this level.
 
@@ -360,7 +360,9 @@ _Destroy all the boxes from The Lost City and collect the gem_
 
 ### Temple Ruins
 
-**Temple Ruins contains 67 boxes. There are no coloured gem paths or bonus levels, though in the NTSC-J version of the game, this level contains a Tawna bonus round. Since this is our first level with over 50 boxes, we will be going for the missable achievement on our first playthrough.**
+Boxes: 67 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
+
+This is our first level where we can earn the missable achievement; as such, we are going to avoid the boxes for this run. We are going to collect the gem during the backtracking section, but feel free to replay the level straight away.
 
 This level introduces two enemies and two obstacles:
  * **Spiders** will drop down from the ceiling, and can be spun away or jumped on. They are sometimes needed for platforming.
@@ -401,7 +403,7 @@ Keep moving forward until you reach the exit teleporter.
 
 ### Boulder Dash
 
-**Boulder Dash contains 35 boxes, but requires the purple gem for full completion. There are no bonus rounds.**
+Boxes: 35 **|** Gem Colour: Clear **|** Gem Requirements: Purple **|** Bonuses: None
 
 This is another level where you are chased by boulders. It is a little more difficult than the previous chase level, but there are no new enemies or obstacles. Like before, you generally want to stay in the middle, jumping over the obstacles. You will start to run into some moving platforms that move side to side; but you should be able to accommodate for their position as you jump across.
 
@@ -491,7 +493,7 @@ _Destroy all the boxes from Heavy Machinery and collect the gem_
 
 ### Cortex Power
 
-**Cortex Power contains 41 boxes, but requires the blue gem for full completion. This level contains no bonus levels.**
+Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: None
 
 This level contains 
  * **Gunman** can be found in the full playthrough; and will periodically shoot around with tommy guns. Take cover to the side when they do this, and spin them away while they are reloading.
@@ -766,7 +768,165 @@ _Destroy all the boxes from Lights Out and collect the gem_
 
 Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: Tawna
 
-There shouldn't be anything to this level. It is the second level of the game, and fairly easy. The only hidden boxes are behind the coloured gem path; which you should now be able to take after earning the green gem in "The Lost City".
+There shouldn't be anything to this level. It is the second level of the game, and fairly easy. The only hidden boxes are behind the coloured gem path; which you should now be able to take after earning the green gem in "[The Lost City](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lost-city)".
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89274.png">
+
+<big><pre>
+[Jungle Japes (10)](https://retroachievements.org/achievement/82966)
+_Destroy all the boxes from Jungle Rollers and collect the gem_
+</pre></big>
+
+### The Great Gate
+
+Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: Yellow  **|** Bonuses: Tawna
+
+Another simple level. This time, you will be able to follow the gem path over the first teleporter and make your way up to an additional story.
+
+Two arrow boxes let you jump behind the wall; the second leads to a passage with a hidden Crash box. Make sure you return to break the arrow box.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89275.png">
+
+<big><pre>
+[Shield Attacker (10)](https://retroachievements.org/achievement/82970)
+_Destroy all the boxes from The Great Gate and collect the gem_
+</pre></big>
+
+### Upstream
+
+Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: Orange **|** Bonuses: Tawna
+
+Starting off, make sure you head towards the camera for a hidden Witch Doctor box.
+
+You will eventually come to a coloured gem path leading behind a slippery trunk. Make sure to jump across the first few gems, as you can fall into the water. The platform at the base of the waterfall contains a hidden Crash box.
+
+When you reach the first exit teleporter, you will see another coloured gem path. Do not jump across the first two; wait on the first gem and it will move across to the second.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89277.png">
+
+<big><pre>
+[I'm not Blue, but I can't swim either (10)](https://retroachievements.org/achievement/82972)
+_Destroy all the boxes from Upstream and collect the gem_
+</pre></big>
+
+### Rolling Stones
+
+Boxes: 46 **|** Gem Colour: Clear **|** Gem Requirements: Blue  **|** Bonuses: Tawna + Brio
+
+There are no hidden boxes in this level, outside of the boxes at the end of the coloured gem path. When you hit the blue gem, take it down to the underground and break the six boxes, before returning and carrying on with the level.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89278.png">
+
+<big><pre>
+[Paper Crash (5)](https://retroachievements.org/achievement/82973)
+_Destroy all the boxes from Rolling Stones and collect the gem_
+</pre></big>
+
+### Native Fortress
+
+Boxes: 42 **|** Gem Colour: Clear **|** Gem Requirements: Red **|** Bonuses: Tawna
+
+Remember to use the sections behind the wall to skip the first part of the first story, and to later avoid the second torch.
+
+When you reach the coloured gem path, you can walk on the clouds. Continue left and upwards to a stack of boxes.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89280.png">
+
+<big><pre>
+[I'm out of here (10)](https://retroachievements.org/achievement/82975)
+_Destroy all the boxes from Native Fortress and collect the gem_
+</pre></big>
+
+### Temple Ruins
+
+Boxes: 67 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
+
+Despite the large number of boxes, there is only one hidden section. After some crushing walls and a rising platform, you will notice two Wumpa fruit leading off to the left. Follow this path, and a bridge of boxes will appear under you as you walk on them. Break the boxes at the end, than make sure you break the three regular boxes along the bridge as you return.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89283.png">
+
+<big><pre>
+[The Lost Ruins (10)](https://retroachievements.org/achievement/82978)
+_Destroy all the boxes from Temple Ruins and collect the gem_
+</pre></big>
+
+### Road to Nowhere
+
+Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: Red  **|** Bonuses: Tawna
+
+By now, this level should be fairly straight forward. The coloured gem path, however, has to be completed in a specific way.
+
+Once you reach the end of the coloured gem path, hit the boxes in this order:
+ 1. Hit the TNT box on the far right from underneath, and let the explosion trigger the ! box above it. 
+ 2. This will cause a regular box to appear on the far left; bounce off of it and spin to trigger the ! box above the TNT box.
+ 3. This will cause a regular box to appear in to your right; high bounce off of it to land on the cluster of hovering steel boxes - the one in the centre is a ! box. Jump on it.
+ 4. This will cause a stack of boxes to appear in the background to the right; as well as a final TNT box to the left.
+
+There will be another coloured gem path at the exit teleporter; this will take you directly behind the teleporter. There is a single invisible plank directly front of you; jump off it to land on another two planks, and keep going until you reach another group of boxes.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89284.png">
+
+<big><pre>
+[That sign won't stop me, because I can't read (10)](https://retroachievements.org/achievement/82979)
+_Destroy all the boxes from Road To Nowhere and collect the gem_
+</pre></big>
+
+### Whole Hog
+
+Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: None
+
+This is the first bonus level; you can branch off to it from "Boulder Dash" after unlocking the key from the Cortex bonus in "[Sunset Vista](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#sunset-vista)". This level is another hog riding level, so if you miss any boxes, you will need to exit to the map and restart the level.
+
+This level requires a lot more darting left and right to collect all of the boxes; but once you get the hang of the movement, it is not that hard. Also remember to hold jump when bouncing for higher jumps - this is required at least once when bouncing on the drums.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89297.png">
+
+<big><pre>
+[Here We Go Again... (25)](https://retroachievements.org/achievement/82992)
+_Destroy all the boxes from Whole Hog and collect the gem_
+</pre></big>
+
+### Boulder Dash
+
+Boxes: 35 **|** Gem Colour: Clear **|** Gem Requirements: Purple **|** Bonuses: None
+
+As the second boulder chase level, this level has no hidden boxes apart from those found during the coloured gem path. You will find this at the end of the level; take the purple gem underground, and travel to the end to break the remaining boxes and exit the level.
+
+Once you unlock the clear gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89285.png">
+
+<big><pre>
+[AHHHHHH I thought I got rid of you! (10)](https://retroachievements.org/achievement/82980)
+_Destroy all the boxes from Boulder Dash and collect the gem_
+</pre></big>
+
+### Cortex Power
+
+Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: None
+
+
+
+
+
+
+
 
 ## **Bonus Level: Fumbling In The Dark**
 
