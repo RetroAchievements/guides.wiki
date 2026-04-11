@@ -1,4 +1,13 @@
-<img width="300" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot on PlayStation" src="https://github.com/user-attachments/assets/b3315a60-378f-4fb6-80b6-c3a7c8e08c4e"/>
+<img width="1018" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot on PlayStation / Crash Bandicoot main menu / Crash giving a thumbs up to the camera before starting the first level" src="https://github.com/user-attachments/assets/949064af-4270-49b7-823c-a636c74f63e1" />
+
+Welcome to the RetroAchievements guide for Crash Bandicoot. Developed by Naughty Dog and published by Sony Computer Entertainment as an exclusive title for the PlayStation, this title was a game changer for 3D platformers. It is one of the highest selling titles on the PlayStation, and has spawned dozens of mainstream and spin-off titles, including several remakes on next-gen consoles. It all started here - we hope you enjoy playing through this as much as we did.
+
+# Table of Contents
+
+ 1. [Overview](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#overview)
+ 2. How to Use this Guide
+
+
 
 # Overview
 
@@ -15,6 +24,17 @@
 **Set Developers:** [GalacticSpear](https://retroachievements.org/user/GalacticSpear) and [TheJediSonic](https://retroachievements.org/user/TheJediSonic)
 
 **Guide Authors:** [Jacqueswez](https://retroachievements.org/user/Jacqueswez) and [Gnemlock](https://retroachievements.org/user/Gnemlock)
+
+# **How to Use this Guide**
+
+This page provides a full guide for completing Crash Bandicoot and unlocking all current retro achievements. However, you may find you prefer to simply use parts of the guide so as not to spoil gameplay.
+
+* The [Achievement Roadmap](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-roadmap) provides an overview of all of the achievements, and a rough plan for how this guide progresses through the game to accomplish them. You may want to just read this, in order to set yourself up on the optimal path.
+
+* [Missable Achievements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#missable-achievements) details the single achievement that can be missed. You may want to just read this to ensure you do not miss it.
+
+* [Tips](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#tips) provides useful information about the game. We would recommend you review this section, regardless; especially if you do not have access to the game manual, which is otherwise the only source for information you are expected to have.
+
 
 # **Achievement Roadmap**
 
@@ -79,7 +99,7 @@ There are three levels where this achievement is possible:
 
  * You can use Crash's shadow to gauge his landing position, especially when performing high bounces.
 
-# **Start of Guide**
+# **Achievement Guide**
 
 Note that this guide will provide an overview of each level, and try to mention any hidden boxes. In general, you should be aiming to get from beginning to end of each level, collecting every box without dying. Simple completion is fine in cases where the gems can not currently be collected. In terms of backtracking, feel free to do so at your own discretion - the order completed in this guide is mostly based off author choice for optimal path.
 
