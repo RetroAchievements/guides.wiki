@@ -381,7 +381,7 @@ Pretty simple one. After bringing Zelda to the sanctuary at the beginning of the
 
 ---
 
-<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/579153">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/262998.png">
 
 <big><pre>
 [Lets Start Digging](https://retroachievements.org/achievement/579153)
