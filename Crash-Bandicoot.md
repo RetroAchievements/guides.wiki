@@ -2,11 +2,20 @@
 
 Welcome to the RetroAchievements guide for Crash Bandicoot. Developed by Naughty Dog and published by Sony Computer Entertainment as an exclusive title for the PlayStation, this title was a game changer for 3D platformers. It is one of the highest selling titles on the PlayStation, and has spawned dozens of mainstream and spin-off titles, including several remakes on next-gen consoles. It all started here - we hope you enjoy playing through this as much as we did.
 
+Please note that this guide has been written for the NTSC-U version of the game. There are three versions (NTSC-U, PAL, NTSC-J), and there may be differences. Of note, the NTSC-J version is very different - some levels are in a different order, some levels have different box counts, and even the coloured gem locations are different.
+
 # Table of Contents
 
- 1. [Overview](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#overview)
- 2. How to Use this Guide
-
+ 1. [**Overview**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#overview)
+ 2. [**How to Use this Guide**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#how-to-use-this-guide)
+ 3. [**Achievement Roadmap**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-roadmap)
+ 4. [**Missable Achievements**(https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#missable-achievements)
+ 5. [**Tips**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#tips)
+ 6. [**Achievement Guide**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-guide)
+     6.1. [**N. Sanity Island**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#n-sanity-island) | [N. Sanity Beach](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#n-sanity-beach) | [Jungle Rollers](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jungle-rollers) | [The Great Gate](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-gate) | [Boulders](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulders) | [Upstream](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#upstream) | [Papu Papu](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#papu-papu) | [Rolling Stones](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#rolling-stones) | [Hog Wild](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#hog-wild) | [Native Fortress](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#native-fortress)
+     6.2. [**Wumpa Island**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#wumpa-island) | [Up the Creek](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#up-the-creek) | [Ripper Roo](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#ripper-roo) | [The Lost City](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lost-city) | [Temple Ruins](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#temple-ruins) | [Road to Nowhere](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#road-to-nowhere) | [Boulder Dash](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulder-dash) | [Sunset Vista](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#sunset-vista) | [Koala Kong](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#koala-kong)
+     6.3. [**Cortex Island**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#cortex-island) | [Heavy Machinery](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#heavy-machinery) | [Cortex Power](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#cortex-power) | [Generator Room](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#generator-room) | [Toxic Waste](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#toxic-waste) | [Pinstripe Potoroo](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#pinstripe-potoroo) | 
+     6.4. 
 
 
 # Overview
@@ -35,6 +44,14 @@ This page provides a full guide for completing Crash Bandicoot and unlocking all
 
 * [Tips](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#tips) provides useful information about the game. We would recommend you review this section, regardless; especially if you do not have access to the game manual, which is otherwise the only source for information you are expected to have.
 
+* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-guide) provides a walkthrough of the game. Note that we do not go into details for how to beat each level. You will find information on the first time dealing with enemies, tips for hidden boxes, tips for the required bonus tokens and tips for handling the boss fights.
+
+* [What Next](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next) provides some recommendations of what to do next, if you want more Crash after completing this set.
+
+* [Index](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#index) provides an index of useful information; 
+     * [A complete recording of the game in full, following the above guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#video-guide)
+     * [An index of each level with useful information, such as the number of boxes, and the gem requirements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#levels)
+     * [A list of passwords for progress made in the video guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#passwords)
 
 # **Achievement Roadmap**
 
@@ -54,7 +71,7 @@ At the time of writing this update, Crash Bandicoot has 46 achievements worth 46
     * Along the way, we will visit the two bonus levels. These can be visited as soon as you collect the keys, but they have been placed here to mix things up a bit with new content.
     * Finally, we will take the gem path out of the second last level to unlock the 100% ending and complete the game.
 
-## **Missable Achievements**
+# **Missable Achievements**
 
 This game has one missable achievement; [Bandicoot Abuse](https://retroachievements.org/achievement/83004) earned by reaching a level completion screen with at least 50 boxes left unbroken. This achievement is missable because the level completion screen will not appear if the gem has already been collected.
 
@@ -99,11 +116,9 @@ There are three levels where this achievement is possible:
 
  * You can use Crash's shadow to gauge his landing position, especially when performing high bounces.
 
+ * If you do not have access to the game manual, The Video Games Museum has uploaded a copy which can be accessed, [here](https://www.video-games-museum.com/en/manual/Playstation/11941_us-Crash-Bandicoot.pdf).
+
 # **Achievement Guide**
-
-Note that this guide will provide an overview of each level, and try to mention any hidden boxes. In general, you should be aiming to get from beginning to end of each level, collecting every box without dying. Simple completion is fine in cases where the gems can not currently be collected. In terms of backtracking, feel free to do so at your own discretion - the order completed in this guide is mostly based off author choice for optimal path.
-
-It also needs to be stated that this guide was completed using the NTSC-U version of the game. There are minor version differences, especially with the NTSC-J version. Passwords *should* be the same - but this has not been confirmed.
 
 ## **N. Sanity Island**
 
@@ -586,7 +601,7 @@ _Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times i
 _Defeat Pinstripe Potoroo_
 </pre></big>
 
-## **Level 24: The High Road**
+### The High Road
 
 Boxes: 18 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: Tawna
 
