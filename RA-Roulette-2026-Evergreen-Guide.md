@@ -381,6 +381,33 @@ Pretty simple one. After bringing Zelda to the sanctuary at the beginning of the
 
 ---
 
+<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/579153">
+
+<big><pre>
+[Lets Start Digging](https://retroachievements.org/achievement/579153)
+_Clear Levels 1-5 on easy_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/297250.png">
+
+<big><pre>
+[Stealing My Weight in Gold](https://retroachievements.org/achievement/579154)
+_Beat Underground Gold Bars on any difficulty_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/30069.png">
+
+<big><pre>
+[The Science of Picross](https://retroachievements.org/achievement/579155)
+_Complete Puzzles I, J, K and L in Level 3._
+</pre></big>
+
+---
+
 ## Bonus
 
 ---
