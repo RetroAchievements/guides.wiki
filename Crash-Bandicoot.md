@@ -1,5 +1,4 @@
-
-<img width="300" height="300" alt="Front cover of the NTSC-UC (USA) version of Crash Bandicoot on PlayStation" src="https://github.com/user-attachments/assets/b3315a60-378f-4fb6-80b6-c3a7c8e08c4e"/>
+<img width="300" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot on PlayStation" src="https://github.com/user-attachments/assets/b3315a60-378f-4fb6-80b6-c3a7c8e08c4e"/>
 
 # Overview
 
@@ -46,9 +45,9 @@ There are three levels where this achievement is possible:
 
 # **Tips**
  
- * Boxes are a big part of this game; and they come in many flavours:
+ * **Boxes** are the primary collectable of the game:
      * **Wumpa Boxes** are the standard unmarked boxes and contain 1 Wumpa fruit. Collect 100 of these guys to earn a life.
-     * **Witch Doctor Boxes** contain Aku Aku masks (seems he was only named in future games, since the manual just calls him "Witch Doctor"). These masks act as a shield against most damage. Collecting three provides a temporary invulnerability boost, but they can't protect from water or falls.
+     * **Witch Doctor Boxes** contain Aku Aku masks. One mask protects against a hit; three give temporary invulnerability.
      * **Bounce** boxes can be jumped on multiple times for up to 10 Wumpa fruit.
      * **Arrow** boxes can be used to reach higher areas. Hold jump to jump higher, and spin them when you are ready to break them.
      * **?** boxes can contain anything from Wumpa fruit to a bonus token to an extra life.
@@ -59,16 +58,26 @@ There are three levels where this achievement is possible:
      * **Metal** boxes can not be broken, and do not count towards completion. Along with the ! variant, they also come in standard and arrow.
      * **Outline** boxes can not be broken until something else reveals them. Look for a ! box somewhere in the level.
 
- * Each level (except bosses and "The Great Hall") will have a gem to collect. To collect a gem, you need to break all boxes within the level without dying. If you do die, you'll have to return to the island map and retry the level. 
-     * You do not need to collect the boxes in bonus levels.
-     * You can die inside a bonus level or before collecting the first checkpoint box.
-     * Some levels will have coloured gems that unlock secret paths in other levels, most of which lead to additional boxes, so backtracking is required.
+ * **Gems** are the secondary collectable of the game:
+     * Collecting every box inside a level without dying rewards you with a gem.
+     * If you die before hitting a checkpoint, than you are safe; otherwise, you will need to quit to the map and restart the level.
+     * Bonus levels do not count - you can die without penalty, and do not have to collect all the boxes.
+     * Some levels reward coloured gems, which unlock hidden paths in other levels.
+     * Since you often find the required colour gem in  future level, backtracking is required for 100% completion.
 
- * This game will only let you save when you collect a gem, or complete either the Tawna or Cortex bonuses. Save whenever possible. Alternatively, this game has a password system, with passwords generated at each save point. Regardless of how you save your progress, you will always reload with 3 lives - but since you are aiming to complete each level without dying, that shouldn't be a big disadvantage.
+ * You can save whenever you collect a gem, or complete a Tawna or Cortex bonus level. Save whenever you can.
 
- * Bonus levels are unlocked by collecting three tokens featuring the respective characters heads during a level. This should come automatically by breaking all of the boxes; however, be warned - tokens will be lost if Crash spins them away or they are caught in a TNT explosion.
+ * This game does not save lives - you will always load with 3. This should not be a big disadvantage.
+
+ * Bonus levels are unlocked by collecting three tokens featuring the respective characters heads during a level.
+
+ * Lives, Masks and Bonus Tokens can all be lost if you spin them, or if they are caught in TNT explosions.
 
  * Two bonus levels are unlocked by picking up the keys Cortex drops in his bonus levels.
+
+ * Holding jump when you bounce off objects will perform a high bounce, giving Crash additional height.
+
+ * You can use Crash's shadow to gauge his landing position, especially when performing high bounces.
 
 # **Start of Guide**
 
@@ -115,7 +124,7 @@ _Destroy all the boxes from N. Sanity Beach and collect the gem_
 
 ### Jungle Rollers
 
-**Jungle Rollers contains 38 boxes, but requires the green gem for full completion. This level also contains a Tawna bonus round.**
+Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: Tawna
 
 This level introduces two additional enemies and two additional obstacles:
  * **Skunks** are a generic enemy that move forward, and can be spun away or jumped on. They often come in lines; so spinning is optimal, as you will often take out the lot.
@@ -555,79 +564,209 @@ _Defeat Pinstripe Potoroo_
 
 ## **Level 24: The High Road**
 
-Fully completable on your first time through.
+Boxes: 18 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: Tawna
 
-Achievements Unlocked:
+This is the second bridge level. It adds no new enemies or obstacles, but the general platforming is far less forgiving.
 
-**25/46** * [Javali's Revenge - "Destroy all the boxes from The High Road and collect the gem"](https://retroachievements.org/achievement/82986)
+At the very start, there is a bridge leading to four hidden boxes. The bridge is made up of sets of two planks, before you have to jump to the next set; however, the planks are invisible until you stand on them. Walk out to the second plank, and perform a full jump to the next set. Wash and repeat until you hit the boxes.
 
-## **Level 25: Slippery Climb**
+When you reach the checkpoint with the TNT, ? and steel boxes stacked on the left, you may have noticed a second ? box high up in the sky. There are a couple of tricky ways to reach this; but the easiest way is to break the ? box on top of the TNT box, than stand on the steel box and jump up to the second ? box before the TNT box explodes.
 
-Fully completable on your first time through.
+Once you unlock the clear gem, you will earn your next achievement.
 
-Achievements Unlocked:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89291.png">
 
-**26/46** * [Rainy Towers - "Destroy all the boxes from Slippery Climb and collect the gem"](https://retroachievements.org/achievement/82987)
+<big><pre>
+[Javali's Revenge (10)](https://retroachievements.org/achievement/82986)
+_Destroy all the boxes from The High Road and collect the gem_
+</pre></big>
 
-## **Level 26: Lights Out**
+### Slippery Climb
 
-Requires backtracking.
+Boxes: 31 **|** Gem Colour: Red **|** Gem Requirements: None **|** Bonuses: Brio
 
-No achievements.
+Get ready for the hardest level in the entire game. If it makes you feel any better, they significantly reduced the difficulty. Don't believe us? Don't worry - we will show you how to play the cut "Stormy Ascent" version, at the end.
 
-## **Level 27: Jaws Of Darkness**
+This level introduces three new enemies, and two new obstacles:
+ * **Creepy Hands** stick out of grates at the floor, and swipe at the ground. Just spin them away.
+ * **Eagles** will hover in the air, and often need to be bounced on to reach platforms.
+ * **Mad Scientists** will periodically throw explosive beakers at the ground. Run up and spin them between throws.
+ * **Spikes** stick out from the walls, so make sure to avoid them.
+ * **Timed Staircases** will periodically revert to slopes, often sliding you down into traps. Time your jumps.
 
-Fully completable on your first time through.
+Just be patient as you work your way through this level, and make sure to duck into each alcove for the relevant boxes. Some alcoves will be in the middle of a series of rotating platforms; it is easiest to fall into these alcoves, and fall out onto another platform.
 
-This level includes the Cortex bonus which you need to complete to unlock one of the keys.
+While the spikes do hurt you, some of them block falls. If you have a mask, they may actually save you from dying, but be sure to jump off before the invulnerability frames end.
 
-Achievements Unlocked:
+Once you unlock the red gem, you will earn your next achievement.
 
-**27/46** * [Toasty - "Destroy all the boxes from Jaws Of Darkness and collect the gem"](https://retroachievements.org/achievement/82989)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89292.png">
 
-**28/46** * [Cortex's Terrifying Trial - "Find The Key in Jaws Of Darkness"](https://retroachievements.org/achievement/82995)
+<big><pre>
+[Rainy Towers (10)](https://retroachievements.org/achievement/82987)
+_Destroy all the boxes from Slippery Climb and collect the gem_
+</pre></big>
 
-## **Level 28: Castle Machinery**
+### Lights Out
 
-Fully completable on your first time through.
+Boxes: 15 **|** Gem Colour: Purple **|** Gem Requirements: Yellow **|** Bonuses: None
 
-Achievements Unlocked:
+This is the first dark level. The level, itself, has no actual light source. Instead, you must use masks as your source of light. 
 
-**29/46** * [So Close... but yet so far... - "Destroy all the boxes from Castle Machinery and collect the gem"](https://retroachievements.org/achievement/82990)
+This level introduces one new enemy, and one new obstacle:
+ * **Rats** will scurry out of the shadows in lines. Spin them away, as this usually deals with the line.
+ * **Swinging Blades** will block your path; just make sure to jump through when they have swung to the side.
 
-## **Level 29: Boss - N.Brio**
+Just make sure to keep your momentum going as you make your way through, as the masks will not stay around forever. If you want to cheese it, just throw up the brightness. You can still make out enough of the level to complete it without masks.
 
-Fully completable on your first time through.
+### Jaws Of Darkness
 
-Achievements Unlocked:
+Boxes: 65 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: Tawna + Cortex
 
-**30/46** * [Nitrus Broken - "Defeat Nitrus Brio"](https://retroachievements.org/achievement/82952)
+This level will probably contain your first coloured gem path; as it requires the blue gem that you should have unlocked, earlier. It also contains the second Cortex bonus to unlock "Fumbling in the Dark", and enough boxes to reasonably unlock [Bandicoot Abuse](https://retroachievements.org/achievement/83004) (if you had not already done so in "Temple Ruins").
 
-**31/46** * [Crashed and Smashed - "Defeat Nitrus Brio without pressing up and without taking damage (Return to the map if fail)"](https://retroachievements.org/achievement/83002)
+When you follow the blue gem path, you will first come to a series of boxes including two steel boxes. There is a box hidden above the steel boxes; make sure to jump up from them and break it.
 
-## **Level 30: The Lab**
+Just after you collect the second Cortex token, you will be jumping across some falling platforms. You will notice two Wumpa fruit hovering in the air to the left. This is a secret path you can f
 
-Fully completable on your first time through.
+You will find the Cortex tokens in the following locations:
+ 1. The first Cortex token is in a ? box stacked underneath a regular box and a TNT box, directly before your first checkpoint.
+ 2. The second Cortex token is in a ? box in a stack with a TNT, shortly after you return from the blue gem path and pass a series of spear traps. There is a snake just before you reach them; **do not spin the snake** or you risk hitting the TNT and blowing the token away.
+ 3. The third Cortex token is in a ? box you will find along a hidden path shortly after the second token. Look for the two Wumpa fruit floating to the left of a falling platform, and run along in this direction to the left to reach a hidden area.
 
-Achievements Unlocked:
+This Cortex bonus is far trickier than the first. You will need to bounce along some boxes to a TNT above a ! box. Trigger the countdown, and when it nears the end, start high bouncing on the boxes to the right to give the boxes under you time to appear. For the second bridge, you can quickly bounce along the TNT; but you can also do the same strategy as before and bounce along the boxes that spawn in. **Make sure to grab the key that Cortex drops before you exit**.
 
-**32/46** * [Tawna! Wait for me! - "Destroy all the boxes from The Lab and collect the gem"](https://retroachievements.org/achievement/82991)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89300.png">
 
-## **Level 31: The Great Hall**
+<big><pre>
+[Cortex's Terrifying Trial (5)](https://retroachievements.org/achievement/82995)
+_Find The Key in Jaws Of Darkness_
+</pre></big>
 
-Requires backtracking.
+Once you reach the end of the hidden area, head right and another hidden bridge will take you back to the level. Once you unlock the clear gem, you will earn your next achievement.
 
-No achievements.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89294.png">
 
-## **Level 32: Boss - Neo Cortex**
+<big><pre>
+[Toasty (10)](https://retroachievements.org/achievement/82989)
+_Destroy all the boxes from Jaws Of Darkness and collect the gem_
+</pre></big>
 
-Fully completable on your first time through.
+### Castle Machinery
 
-Achievements Unlocked:
+Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green **|** Bonuses: None
 
-**33/46** * [Cortex N. Capacitated - "Defeat Dr. Neo Cortex and Save Tawna"](https://retroachievements.org/achievement/82956)
+This level is unique in that the gem path only acts as a shortcut. In order to provide more variety during the backtrack, we are going to take it. Take the green gem path as soon as you enter the level, and it will take you straight to the exit.
 
-**34/46** * [Darn you, Crash Bandicoot - "Defeat Dr. Neo Cortex without taking damage (Return to the map if fail)"](https://retroachievements.org/achievement/83003)
+### Nitrus Brio
+
+Nitrus Brio is the penultimate boss, and the second in command to Dr. Neo Cortex. This boss fight consists of two different phases; and to unlock the bonus achievement, you need to defeat him without taking any hits of damage, and without pressing the up button. If you are using an analog controller, this might be a good time to use the directional pad.
+
+To start with, you want to stand to the side. If you stand closer to Brio, he will hold his arms up and not do anything. He will start by throwing down a green beaker, which will turn into a blob. Just jump on it, and it will damage Brio. Avoid the explosive pink beaker he throws, and than continue with dispatching two more green blobs. Brio will throw three more explosive pink beakers, followed be three green blob beakers. Continue as normal, avoiding the explosives, and jumping on the blobs. Make sure you do not press up; exit to the map and retry if you do.
+
+Brio will start throwing a bunch of pink beakers; so quickly run back and forth to avoid them. When he stops, he will down one of them, and turn into a hulking monster. He will start moving towards you; make your way towards the camera, looking out for blocks that fall down from the roof. You want to jump on the blocks, wait for him to get close, and jump so that you naturally land on his head as he pushes through. This will throw him back, and drop the next block. Do this three times to defeat Brio.
+
+You should immediately unlock the bonus achievement; and unlock the standard achievement back at the map. If you miss the bonus achievement, just try again until you get it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89307.png">
+
+<big><pre>
+[Crashed and Smashed (5)](https://retroachievements.org/achievement/83002)
+_Defeat Nitrus Brio without pressing up and without taking damage (Return to the map if fail)_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89271.png">
+
+<big><pre>
+[Nitrus Broken (10)](https://retroachievements.org/achievement/82952)
+_Defeat Nitrus Brio_
+</pre></big>
+
+### The Lab
+
+Boxes: 24 **|** Gem Colour: Yellow **|** Gem Requirements: None  **|** Bonuses: Tawna
+
+This is the last normal level before the end. This level has a unique gimmick; there are ! boxes along your path that will trigger doors and bridges. These ! boxes let you trigger them again, if the door closes or the bridge withdraws.
+
+This level introduces two new enemies:
+ * **Yellow Blobs** will periodically spawn and chase you. Spin them in the air or jump on them to defeat them.
+ * **Shock Scientists** will periodically shock themselves. You need to spin them when they are not shocking, and push them back into the pit behind them.
+
+This level contains no hidden boxes; but it can be tricky between all of the obstacles. Again, just be patient, and look ahead to work out the timing.
+
+Be careful when you come to the two sets of five boxes. The first set will have a ! box in the middle; but the second set has a TNT box in the middle - so don't spin at it.
+
+This is your last chance to save; so make sure you complete the bonus Tawna round and save your progress. The only challenge in this bonus is the bounce boxes hovering over a fall - there is no reason to need to break them, so just bounce straight through.
+
+You will come to a set of TNT boxes covering a ! box, with a timed bridge just before. It can be easy to get stuck too close to the TNT when you set them off; just remember that if the bridge is open, you can just jump to one of the sides.
+
+Once you unlock the yellow gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89296.png">
+
+<big><pre>
+[Tawna! Wait for me! (10)](https://retroachievements.org/achievement/82991)
+_Destroy all the boxes from The Lab and collect the gem_
+</pre></big>
+
+### The Great Hall
+
+This level only serves to provide passage to the secret ending; but you need to unlock all 26 gems, so we will need to come back. For now, just skip straight through to the teleporter, and get ready for the final boss.
+
+### Dr. Neo Cortex
+
+Here it is - the final boss. The bonus achievement for this fight is much simpler than the rest; we only need to defeat Cortex without being hit. This is not particularly hard to accomplish - but if you do get hit, just exit to the map and restart the fight.
+
+Throughout the fight, Cortex is going to hover Infront of Crash and shoot various rays at him.
+
+ * **Pink Rays** are shot directly at Crash. Just keep moving around to avoid them.
+ * **Blue Rays** will move across the screen, sometimes while moving up and down. Plot their path to avoid them.
+ * **Green Rays** will be shot at specific spots, and when spun, will combine into a counter attack that will damage Cortex.
+
+There really isn't much else to say about this fight. Once you get the hang of his attacks, he is not hard to avoid. He will shoot out enough green rays in one succession to form the counter attack - but if you miss any, your attack will remain charged. For his final hit, he will just shoot a single green ray, making this anti-climatically easy.
+
+Once you defeat Cortex, the ending will play. You have no way of exiting back to the map - it will eventually just take you to the start menu. Once the achievements unlock, reload your save from after "The Lab".
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89308.png">
+
+<big><pre>
+[Darn you, Crash Bandicoot! (10)](https://retroachievements.org/achievement/83003)
+_Defeat Dr. Neo Cortex without taking damage (Return to the map if fail)_
+</pre></big> 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89272.png">
+
+<big><pre>
+[Cortex N. Capacitated (25)](https://retroachievements.org/achievement/82956)
+_Defeat Dr. Neo Cortex and Save Tawna_
+</pre></big>
+
+## **Backtracking**
+
+At this point, we are almost ready to revisit every level and collect the remaining gems. This guide will be starting at the start, and progressing back to the end, but feel free to complete the levels in any order. Just make sure you complete "Lights Out", first, as this level contains our last coloured gem.
+
+### Lights Out
+
+Boxes: 15 **|** Gem Colour: Purple **|** Gem Requirements: Yellow **|** Bonuses: None
+
+Nothing really changes, going through this level. Move quickly; break all the boxes; and throw up the brightness if you want to cheese the darkness.
+
+Once you hit the yellow gem path, it will take you up into one of the castle turrets. Just grab the extra Crash boxes, and exit the level.
+
+Once you unlock the purple gem, you will earn your next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89293.png">
+
+<big><pre>
+[I Can't See Anything! (10)](https://retroachievements.org/achievement/82988)
+_Destroy all the boxes from Lights Out and collect the gem_
+</pre></big>
+
+### Jungle Rollers 
+
+Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: Tawna
+
+There shouldn't be anything to this level. It is the second level of the game, and fairly easy. The only hidden boxes are behind the coloured gem path; which you should now be able to take after earning the green gem in "The Lost City".
 
 ## **Bonus Level: Fumbling In The Dark**
 
