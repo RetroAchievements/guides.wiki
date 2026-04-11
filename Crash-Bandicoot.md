@@ -1057,6 +1057,16 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
 
 The following passwords have been collected by completing the game as per the above guide. They can be entered from the main menu in lieu of using memory cards to save.
 
+| Completion | Save Location | Password |
+|------------|---------------|----------|
+| Test       | One Two       | Threeeeeeeeeeee|
+
+<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" />
+<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />
+<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" />
+<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />
+
+
 1% Complete - N. Sanity Beach Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, X, CIRCLE, TRIANGLE, XX, SQUARE, X, CIRCLE, SQUARE, CIRCLE, SQUARE, CIRCLE, X, SQUARE, SQUARE, SQUARE, CIRCLE, CIRCLE, X, TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE
 
 3% Complete - Jungle Rollers Tawna Bonus - TRIANGLE, TRIANGLE, CIRCLE, X, X, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, X, CIRCLE, SQUARE, CIRCLE, TRIANGLE, TRIANGLE, SQUARE, SQUARE, CIRCLE, TRIANGLE, X, X, TRIANGLE, TRIANGLE, X
@@ -1092,7 +1102,7 @@ The following passwords have been collected by completing the game as per the ab
 
 50% Complete - Heavy Machinery Gem - TRIANGLE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, TRIANGLE, SQUARE, X, TRIANGLE, X, TRIANGLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, TRIANGLE, CIRCLE, SQUARE, SQUARE, SQUARE, TRIANGLE, TRIANGLE, SQUARE, SQUARE
 
-54% Complete - Generator Room Tawna Bonus - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, X, TRIANGLE, X, TRIANGLE, SQUARE, TRIANGLE, X, X, SQUARE, SQUARE, X, SQUARE, X, X, CIRCLE, TRIANGLE, CIRCLE
+54% Complete - Generator Room Tawna Bonus - TRIANGLE, TRIANGLE, TRIANGLE, CIRCLE, TRIANGLE, X, X, X, TRIANGLE, X, TRIANGLE, SQUARE, TRIANGLE, X, X, SQUARE, SQUARE, X, SQUARE, X, X, CIRCLE, TRIANGLE, CIRCLE 
 
 55% Complete - Generator Room Gem - TRIANGLE, TRIANGLE, SQUARE, CIRCLE, CIRCLE, SQUARE, CIRCLE, TRIANGLE, X, CIRCLE, CIRCLE, CIRCLE, CIRCLE, CIRCLE, X, X, X, CIRCLE, CIRCLE, X, X, CIRCLE, TRIANGLE, CIRCLE
 
