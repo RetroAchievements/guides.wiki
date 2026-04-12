@@ -80,9 +80,13 @@ At the time of writing this update, Crash Bandicoot has 46 achievements worth 46
 This game has one missable achievement; [Bandicoot Abuse](https://retroachievements.org/achievement/83004) earned by reaching a level completion screen with at least 50 boxes left unbroken. This achievement is missable because the level completion screen will not appear if the gem has already been collected.
 
 There are three levels where this achievement is possible:
-* **Temple Ruins**, which has a total of 67 boxes. This is the level we will use, since it comes up first and is technically the easiest level to earn this on (both by being an easier level, and by having 2 more boxes to act as a buffer).
-* **Jaws of Darkness**, which has a total of 65 boxes. This is also a recommended level to achieve this on.
-* **Sunset Vista**, which has a total of 50 boxes, meaning you can not break any box at all.
+* "**Temple Ruins**", which has a total of 67 boxes. This is the level we will use, since it comes up first and is technically the easiest level to earn this on (both by being an easier level, and by having 2 more boxes to act as a buffer).
+* "**Jaws of Darkness**", which has a total of 65 boxes. This is also a recommended level to achieve this on.
+* "**Sunset Vista**", which has a total of 50 boxes, meaning you can not break any box at all.
+
+***If you have already unlocked the gem from all three of these levels, the following password will take you back to the start of "[Temple Ruins](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#temple-ruins)".***
+
+<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" />
 
 # **Tips**
  
@@ -136,7 +140,7 @@ Boxes: 49 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: N
 
 The first level of the game; naturally one of the easiest. This level introduces you to a few concepts, and can be a good level to come back to if you want some easy masks. We will need all of our masks for an achievement; so if you lose one, exit to the map, and restart the level.
 
-This level contains two types of enemy:
+This level introduces two enemies:
  * **Crabs** are a generic enemy that move left and right, and can be spun away or jumped on.
  * **Turtles** are a generic enemy that may move left and right or forward and back, and can be spun away or jumped on. Jumping on a turtle makes them withdraw into their shell, which can then be bounced on. You will need this to reach areas in later levels.
 
@@ -180,7 +184,7 @@ Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: 
 
 The second level introduces three main concepts; TNT boxes, bonus rounds, and coloured gem paths. As such, it will be the first level you will need to come back to, later, for 100% completion.
 
-This level introduces two additional enemies and two additional obstacles:
+This level introduces two enemies and two obstacles:
  * **Skunks** are a generic enemy that move forward in lines. It is best to spin them away, as you will usually take out the lot.
  * **Man-eating Plants** are stationary, but can reach forward and grab you. It is best to spin them away, as you will be harder to hit.
  * **Rolling Stones** are disc-shaped stones that roll back and forth along grooves. Watch the timing, and jump through when it is clear.
@@ -208,7 +212,7 @@ Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: Yellow  **|** Bonuses:
 
 This is the first of two fortress levels. You will be scaling a fortress, moving back and forth and climbing up a series of floors. Remember to spin the vertical platforms, as you climb up; this will temporarily set them in the horizontal position for climbing.
 
-This level introduces two additional enemies and three additional obstacles:
+This level introduces two enemies and three obstacles:
  * **Monkeys** will roll along the ground, before stopping to beat their chest. They are only vulnerable to s1when they are standing still.
  * **Natives** will run at you with shields, and knock you back. You can jump on top of them to make them raise their shield, at which point you can bounce on them or spin them away.
  * **Spiked Pillars** are pillars covered in spikes that will periodically stick out. They will shake before sticking out.
@@ -225,7 +229,7 @@ Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: No
 
 This is the first of two boulder chase levels. You will be constantly chased by rolling boulders; they are slightly faster than you, so keep moving towards the camera. You will not be able to backtrack, so restart the level if you miss any boxes.
 
-There are two obstacles unique to these types of level:
+This level introduces two obstacles:
  * **Wooden Fences** run along the entire ground, and will stop you entirely; so need to be jumped over. If one stops you even for a moment, it can be fatal.
  * **Wooden Barricades** stick out of the ground at certain spots, and will completely block movement. You can spin them over, but this can still cost you time, so it is best to run around them.
 
@@ -248,7 +252,7 @@ Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: Orange **|** Bonuses: 
 
 This is the first of two water levels. Make sure you do not touch the water - Crash can not swim, and Aku Aku can not protect from it, either!
 
-This level introduces three water-variant enemies:
+This level introduces three enemies:
  * **Fish** will jump back and forth in the water. You can spin them away as you jump through.
  * **Green-Leaved Venus Fly Traps** will snap shut shortly after you land on them. Make sure to jump off as soon as you land on one.
  * **Grey-Leaved Venus Fly Traps** will periodically snap shut. Just watch and time your jumping, accordingly.
@@ -317,9 +321,9 @@ Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: N
 
 This is the first hog-riding level. You will be constantly racing forward on a hog, and unable to backtrack. As a result, if you miss any boxes, you should exit to the map and retry the level.
 
-There are four obstacles unique to these types of level:
- * **Spiked Pillars** make a return, but are stationary. Jump over or steer around them.
+This level introduces one enemy and three obstacles:
  * **Natives** also return, but move side to side in your path. Steer around them.
+ * **Spiked Pillars** make a return, but are stationary. Jump over or steer around them.
  * **Large Drums** will appear before large pits; you will need to jump on them to bounce across the gaps.
  * **Hogs on Spits** will rotate around in place; you will either need to jump over or ride under them, depending on their position.
  
@@ -409,7 +413,7 @@ Boxes: 31 **|** Gem Colour: Green **|** Gem Requirements: None  **|** Bonuses: T
 
 This will be your first coloured gem unlock; but be warned - the level is especially tricky. Just take your time as you make your way through, especially when dealing with the bats.
 
-There are three enemies and three obstacles introduced in this level:
+This level introduces four enemies and three obstacles:
  * **Green Leaping Lizards** will jump between several spots. Spinning them on the ground will knock you back.
  * **Red Leaping Lizards** behave similar to the green variety, except they will actively move towards you.
  * **Bats** will fly between two spots. Avoid them. They will stop appearing if you spin away the bats hanging on either side of their paths.
@@ -472,7 +476,7 @@ Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: Red  **|** Bonuses: Ta
 
 This is the first of two bridge levels, and will seriously test your platforming skills. Crash has to make it across a bridge that is falling apart. If you gotta go fast, you can run along the rope hand rails; but it is easy to fall off.
 
-This level introduces one unique enemy, and the bridge is made up of four different planks with most acting as obstacles:
+This level introduces one enemy, and the bridge is made up of four different planks with most acting as obstacles:
  * **Hogs** will run back and forth along sections of the bridge, and are completely invulnerable. Avoid at all costs.
  * **The Bridge** is made up of four types of planks:
     * **Light-Brown Planks** are solid, and are safe to step on.
@@ -560,20 +564,22 @@ _Defeat Koala Kong_
 
 ### Heavy Machinery
 
-**Heavy Machinery contains 33 boxes. There are no coloured gem paths. This level contains a Tawna bonus round and a Brio bonus round.**
+Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: Tawna + Brio
 
-This level introduces three new enemies, and two new obstacles.
+We are on the last island, now; so levels are about to get harder. As always, the key is patience.
+
+This level introduces three enemies and two obstacles:
  * **Floating Cameras** will hover in the air, and can be spun away or avoided.
- * **Platform Drones** will patrol platforms, and can be spun away or jumped on.
- * **Spiked Drones** will hover either in place or in a small patrol, and are immune to damage. Avoid them.
- * **Heated Red Pipes** will burn you if you touch them; and need to be jumped over. Do not confuse them with the cooled blue pipes, which are fine to step on,
- * **Vents** will periodically vent steam, but are safe when there is no steam coming out of them.
+ * **Drones** will patrol platforms, and can be spun away or jumped on.
+ * **Spiked Saucers** will hover either in place or in a small patrol, and are immune to damage. Avoid them.
+ * **Heated Red Pipes** will burn you if you touch them; and need to be jumped over. Blue pipes are harmless.
+ * **Steam Vents** will periodically vent steam, but are safe when there is no steam coming out of them.
 
-Just follow through this level and you will mostly be fine. For the first level of the last island, it is rather easy. There is one secret area; when you come to a big gap with two spiked drones floating below, jump down between them. There is a section down there that includes some hidden boxes.
+When you come to a big gap with two spiked saucers floating below, jump down between them. This will lead to a hidden area with boxes.
 
-You will see a Witch Doctor box after coming down some stairs with a platform drone underneath; you will need to high bounce off the drone to reach it. Directly after, you will find a red platform that springs you up into the air, where you will find some additional boxes.
+Make sure to grab the boxes above the red jump pads; including the Crash box on the left side as you use the red jump pads to climb to the exit.
 
-When you come to some more red platforms, stick to the left side where possible, as there is an additional Crash box you might otherwise miss. Exit through the teleporter at the top for the next achievement.
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89287.png">
 
@@ -582,25 +588,35 @@ When you come to some more red platforms, stick to the left side where possible,
 _Destroy all the boxes from Heavy Machinery and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash is falling down to the hidden area between the spiked saucers in 'Heavy Machinery' | Crash is using a red jump pad to reach a stack of boxes in 'Heavy Machinery'. | Crash has collected a life after breaking the Crash box on the left, as he climbs towards the exit in 'Heavy Machinery'." src="https://github.com/user-attachments/assets/ca7fc716-1722-4f52-b629-04ee45c8e6fc" />
+
 ### Cortex Power
 
 Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: None
 
-This level contains 
- * **Gunman** can be found in the full playthrough; and will periodically shoot around with tommy guns. Take cover to the side when they do this, and spin them away while they are reloading.
- * **Tesla Coils** now stand on the ends of the heated and cooled pipes, exchanging electrical zaps between them. Time your jumps to avoid the electricity. Some will just sit on opposite sides of a walkway; the only difference is that you do not need to jump over a pipe.
+This is the second level to contain branching paths. We don't need to worry about that, yet, since we can not unlock the gem until we have unlocked the blue gem path.
 
-This is the second level with multiple paths; we do not need to explore them all, since we can not get the gem yet. At the first path, head right, and at the second path, head left. You will eventually come to a bridge of mostly outline boxes; the middle few will be there. Use them to jump across and exit through the teleporter directly ahead.
+This level introduces one enemy and one obstacle:
+ * **Slim** can be found in the full playthrough; you will find him at the end of one of the paths. Take cover as he shoots, and spin him away when he reloads.
+ * **Tesla Coils** exchange electricity between each other, and may stand out by themselves or on the ends of pipes. Jump through when they are passive. You can jump over the electricity thrown by the coils on the floor.
+
+Just make your way through to the end of the level; taking the right path at the first fork, and the left path at the second.
+
+<img width="1097" height="260" alt="Crash waiting in the middle of heated pipes as a tesla coil charges in 'Cortex Power'. | Venturing up the left path at the second fork in 'Cortex Power'. | Crash is bouncing off a box to reach the exit teleporter in 'Cortex Power'." src="https://github.com/user-attachments/assets/701e5f5d-c74d-4b60-b1f1-72873048a365" />
 
 ### Generator Room
 
-**Generator Room contains 44 boxes. This level contains no coloured gem paths, and contains the orange gem. This level contains a Tawna bonus round.**
+Boxes: 44 **|** Gem Colour: Orange **|** Gem Requirements: None **|** Bonuses: Tawna
 
-Make your way through this level, taking care of the enemies and boxes as you go. When you reach the ! box, wait on top of it for the falling platform you came off to come back up.
+This level is sort of unique, as it mixes the enemies and obstacles of "Castle Machinery" with the low-light usually seen in the dark aztec levels. It also contains the orange gem. There are no new enemies or obstacles.
 
-Further along, you will find a platform of boxes leading out to the right. Only a few are breakable, leaving you some platform to make your way back. At the end is a large falling platform with some boxes. Make sure to grab them quickly.
+The first difficult box you will come to will be a ? box wedged between a steel arrow box and a TNT box. If you do not have a mask to tank the hit, hit jump and spin at the same time and you should break the ? box without breaking the TNT box. Jump back to the previous platform to avoid the blast.
 
-Make your way forward; being cautious of the rising and falling platforms. You always want to be jumping towards a platform that is lowered, and never raised. Reach the exit teleporter for the next achievement.
+Make sure to trigger the ! box. If you are quick, you can make it across to the next platform; but it is safest to stand on the ! box and wait for the falling platform to reappear.
+
+The ! box will trigger a bridge of boxes to appear, leading to a large falling platform. You have more time, but it won't last forever, so make sure to grab every box as quickly as you can.
+
+Once you unlock the orange gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89289.png">
 
@@ -609,17 +625,24 @@ Make your way forward; being cautious of the rising and falling platforms. You a
 _Destroy all the boxes from Generator Room and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Spinning at the exact same time as jumping lets you hit the box under the TNT box without setting off the TNT box in 'Generator Room'. | Crash is waiting for the falling platform to rise back up after triggering a ! box in 'Generator Room'. | The large platform has fallen after Crash collects all of the boxes it holds in 'Generator Room'." src="https://github.com/user-attachments/assets/d05f8193-54bb-41b6-a4ce-2d259b84f0eb" />
+
+***Now that you have the orange gem, you can return to "[Upstream](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#upstream-1)" and unlock the respective gem at any time.***
+
 ### Toxic Waste
 
-**Toxic Waste contains 26 boxes. This level contains no coloured gem paths, and contains the blue gem. This level contains a Tawna bonus round.**
+Boxes: 26 **|** Gem Colour: Blue **|** Gem Requirements: None  **|** Bonuses: Tawna
 
-This level introduces one enemy, which in turn will use two types of attacks.
+This is another unique level, where you will be moving forward trying to avoid the barrels that are being thrown at you.
 
- * **Barrel Throwers** will stand at the end of long sections and throw barrels at you. Just spin them away, once you reach them.
-     * **Regular Barrels** can be easily jumped over.
-     * **Bouncing Barrels** will bounce along their path. You need to avoid them appropriately. The best course of action is to see where they are landing, and let them bounce over you. These barrels are a bit darker; so when you are close, you can tell if they are about to be thrown and step out of the way.
+This level introduces one enemy, which in turn will introduce two obstacles:
+ * **Pinstripe's Minions** will stand at the end of long sections and throw barrels at you. When you reach them you will need to spin them away.
+     * **Rolling Barrels** can be easily jumped over, and are light in colour. Most minions only throw these barrels.
+     * **Bouncing Barrels** will bounce along their path. You need to avoid them appropriately. They are darker than the regular barrels, and are only thrown by minions towards the end of the level.
 
-There is not much to this level. Just keep heading forwarding, avoiding the barrels, defeating the barrel throwers and collecting the boxes to the sides. The challenge here is more in avoiding the barrels than breaking the boxes, as there are none hidden out of the way. Get to the end and jump into the exit teleporter for the next achievement.
+There are no hidden boxes; the challenge for this gem is simply getting to the end without dying. The bouncing barrels at the end should be the only real challenge. Use the sides to avoid them, where possible, and watch for their patterns so you know the safe spots to stand.
+
+Once you unlock the blue gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89290.png">
 
@@ -628,19 +651,23 @@ There is not much to this level. Just keep heading forwarding, avoiding the barr
 _Destroy all the boxes from Toxic Waste and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="One of Pinstripe's minions gets ready to throw a rolling barrel in 'Toxic Waste'. | Crash avoiding a rolling barrel by standing on a platform to the side in 'Toxic Waste'. | Crash avoiding a bouncing barrel by letting it bounce over him in 'Toxic Waste'." src="https://github.com/user-attachments/assets/3e899818-c8c9-4793-9520-0be864663af1" />
+
+***Now that you have the blue gem, you can return to "[Rolling Stones](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#rolling-stones-1)" and "[Cortex Power](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#cortex-power-1)", and unlock the respective gems at any time.***
+
 ### Pinstripe Potoroo
 
-Pinstripe Potoroo is the next boss, and the last before we face off with the two doctors. This boss fight is by far the easiest - so much so that when I first beat him, I thought I had cheesed it. Pinstripe is going to jump around his office and take bursts off with his tommy gun. While he does this, we need to take cover behind furniture. Just stand still behind the furniture, and Crash will automatically duck to let you know you are safe. When Pinstripe reloads, we attack.
+Pinstripe Potoroo is our fourth boss fight, and the last before the two doctors. Throughout the fight, Pinstripe Potoroo will shoot his tommy gun, and we will need to take cover. When we have openings, we need to run up and perform a spin attack.
 
-For the bonus achievement, we have to make sure he does not charge his gun more than three times in the second phase. That is what the achievement says, at least. I won't lie - I am not entirely sure what this is suppose to mean. I assume it means reload, but there are varying reports that the text is not accurate. Either way, this is still the easiest bonus achievement to get, and as long as you hit him at every opportunity, it should unlock.
+The bonus achievement requires us to do this without letting him charge up his gun more than three times in the second phase. There is debate in the comments on what this exactly means; but either way, it appears to be the easiest bonus challenge to complete.
 
-<img width="624" height="445" alt="Taking cover from Pinstripes tommy gun during the first phase of his fight." src="https://github.com/user-attachments/assets/82104ba0-1fb3-408a-b748-e5695ebd374f" />
+When starting, stay still and Crash will take cover behind the chair. When Pinstripe Potoroo starts moving, run up and hit him with a spin attack, before running behind the opposite chair for more cover. Do this three times.
 
-When starting, just stay exactly where you are behind the chair on the left. Crash will automatically take cover. As soon as Pinstripe starts moving right, run over and spin him. Take cover behind the chair on the right. Wash and repeat twice, moving back and fourth between the two chairs.
+After the third hit, he will jump up to the table instead of running between the chairs. Just wait and his gun will jam, giving you an opening.
 
-After the third hit, he will start jumping up to the table and back to the other chair. Just keep in cover behind the other chair, and as soon as his gun jams, run over and spin him.
+For the last hit point, nothing much changes; except his gun will jam after he takes his shits on the table.
 
-For the last hit point, the only difference is that his gun will jam on the table. Once you defeat him, the bonus achievement should unlock, with the standard achievement unlocking at the map. As always, retry if the bonus does not unlock.
+The bonus achievement should pop once you beat Pinstripe Potoroo; with the main achievement popping when you return to the map. If you miss the bonus achievement, just try again until you get it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89306.png">
 
@@ -654,6 +681,8 @@ _Defeat Pinstripe Potoroo without letting him charge his gun more than 3 times i
 [Pinstripe Patooey (10)](https://retroachievements.org/achievement/82945)
 _Defeat Pinstripe Potoroo_
 </pre></big>
+
+<img width="1097" height="260" alt="Pinstripe Potoroo laughing maniacally before entering the fight in 'Pinstripe Potoroo'. | Crash hitting Pinstripe Potoroo with a spin attack as he moves between his firing positions in 'Pinstripe Potoroo'. | Pinstripe Potoroo defeated in 'Pinstripe Potoroo'." src="https://github.com/user-attachments/assets/7ceebcd9-61de-431f-badb-b3ed22b436ce" />
 
 ### The High Road
 
@@ -674,18 +703,20 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from The High Road and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash standing at some hidden boxes at the start. Ahead, we see the bridge that has appeared in 'The High Road' after Crash landed on the planks. | Crash is jumping off a steel box to hit a hidden box in 'The High Road', before a TNT box underneath goes off. | 'The High Road' involves a lot more bouncing off of turtle shells." src="https://github.com/user-attachments/assets/d8bbd607-92dc-48a4-876e-a88ad7232582" />
+
 ### Slippery Climb
 
 Boxes: 31 **|** Gem Colour: Red **|** Gem Requirements: None **|** Bonuses: Brio
 
-Get ready for the hardest level in the entire game. If it makes you feel any better, they significantly reduced the difficulty. Don't believe us? Don't worry - we will show you how to play the cut "Stormy Ascent" version, at the end.
+Get ready for the hardest level in the entire game. If it makes you feel any better, they significantly reduced the difficulty. Don't believe us? Don't worry - we will show you how to play the cut "[Stormy Ascent](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next)" version, at the end.
 
-This level introduces three new enemies, and two new obstacles:
+This level introduces three enemies, and two obstacles:
  * **Creepy Hands** stick out of grates at the floor, and swipe at the ground. Just spin them away.
  * **Eagles** will hover in the air, and often need to be bounced on to reach platforms.
  * **Mad Scientists** will periodically throw explosive beakers at the ground. Run up and spin them between throws.
  * **Spikes** stick out from the walls, so make sure to avoid them.
- * **Timed Staircases** will periodically revert to slopes, often sliding you down into traps. Time your jumps.
+ * **Timed Staircases** will periodically revert to slopes, often sliding you down into traps. Time your jumps - you can not jump off once you hit the slope.
 
 Just be patient as you work your way through this level, and make sure to duck into each alcove for the relevant boxes. Some alcoves will be in the middle of a series of rotating platforms; it is easiest to fall into these alcoves, and fall out onto another platform.
 
@@ -700,6 +731,10 @@ Once you unlock the red gem, you will earn your next achievement.
 _Destroy all the boxes from Slippery Climb and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash waiting for a timed staircase in 'Slippery Climb'. | Crash standing in front of a mad scientist, avoiding the thrown explosive beakers in 'Slippery Climb'. | Crash is jumping towards a moving platform in 'Slippery Climb'; the platforms with the visible pulley systems move sporadically - he will not make this one." src="https://github.com/user-attachments/assets/cd2f2071-73ae-4d02-aec5-790d391809f5" />
+
+***Now that you have the green gem, you can return to "[Native Fortress](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#native-fortress-1)" and "[Road to Nowhere](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#road-to-nowhere)", and unlock the respective gems at any time.***
+
 ### Lights Out
 
 Boxes: 15 **|** Gem Colour: Purple **|** Gem Requirements: Yellow **|** Bonuses: None
@@ -710,7 +745,13 @@ This level introduces one new enemy, and one new obstacle:
  * **Rats** will scurry out of the shadows in lines. Spin them away, as this usually deals with the line.
  * **Swinging Blades** will block your path; just make sure to jump through when they have swung to the side.
 
-Just make sure to keep your momentum going as you make your way through, as the masks will not stay around forever. If you want to cheese it, just throw up the brightness. You can still make out enough of the level to complete it without masks.
+Just make sure to keep your momentum going as you make your way through, as masks only provide temporary light. If you get stuck without a light source, you can always try and fumble your way to the next mask.
+
+Candles generally mark pits; often just after a platform. Moving platforms, boxes and rats can generally be made out even in darkness - where there is rats or boxes, there is floor.
+
+The exit platform provides its own light source; so when you get close, you won't need the masks.
+
+<img width="1097" height="260" alt="'Lights Out' is naturally a perpetually dark level. | Crash has collected a mask at the start of 'Lights Out', using the light source to illuminate the level. | Even in darkness, some objects such as moving platforms can be made out in 'Lights Out'." src="https://github.com/user-attachments/assets/6e01c05d-cc60-4d83-889c-141b6da44aac" />
 
 ### Jaws Of Darkness
 
@@ -720,14 +761,12 @@ This level will probably contain your first coloured gem path; as it requires th
 
 When you follow the blue gem path, you will first come to a series of boxes including two steel boxes. There is a box hidden above the steel boxes; make sure to jump up from them and break it.
 
-Just after you collect the second Cortex token, you will be jumping across some falling platforms. You will notice two Wumpa fruit hovering in the air to the left. This is a secret path you can f
-
 You will find the Cortex tokens in the following locations:
  1. The first Cortex token is in a ? box stacked underneath a regular box and a TNT box, directly before your first checkpoint.
  2. The second Cortex token is in a ? box in a stack with a TNT, shortly after you return from the blue gem path and pass a series of spear traps. There is a snake just before you reach them; **do not spin the snake** or you risk hitting the TNT and blowing the token away.
  3. The third Cortex token is in a ? box you will find along a hidden path shortly after the second token. Look for the two Wumpa fruit floating to the left of a falling platform, and run along in this direction to the left to reach a hidden area.
 
-This Cortex bonus is far trickier than the first. You will need to bounce along some boxes to a TNT above a ! box. Trigger the countdown, and when it nears the end, start high bouncing on the boxes to the right to give the boxes under you time to appear. For the second bridge, you can quickly bounce along the TNT; but you can also do the same strategy as before and bounce along the boxes that spawn in. **Make sure to grab the key that Cortex drops before you exit**.
+This Cortex bonus is far trickier than the first. You will need to bounce along some boxes to a TNT above a ! box. Trigger the countdown, and when it nears the end, start high bouncing on the boxes to the right to give the boxes under you time to appear. For the second bridge, quickly bounce along the TNT boxes to the end. Before you exit, make sure you grab the key before jumping into the teleporter. This will unlock your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89300.png">
 
@@ -736,7 +775,9 @@ This Cortex bonus is far trickier than the first. You will need to bounce along 
 _Find The Key in Jaws Of Darkness_
 </pre></big>
 
-Once you reach the end of the hidden area, head right and another hidden bridge will take you back to the level. Once you unlock the clear gem, you will earn your next achievement.
+Once you reach the end of the hidden area, head right and another hidden bridge will take you back to the level. 
+
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89294.png">
 
@@ -745,21 +786,33 @@ Once you reach the end of the hidden area, head right and another hidden bridge 
 _Destroy all the boxes from Jaws Of Darkness and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash is jumping up from the steel boxes at the start of the blue gem path in 'Jaws of Darkness', to break a hidden Crash box. | Crash has collected the second Cortex token from a ? box next to a TNT box in 'Jaws of Darkness'. | Crash is walking left along a hidden bridge of falling platforms in 'Jaws of Darkness'. | Crash is bouncing off some boxes in the second Cortex bonus round, buying time as a TNT box to his left counts down to trigger the revealing of a bridge below him. | Crash is bouncing along a TNT bridge to the end of the second Cortex bonus round. | Cortex is fleeing, dropping the key to 'Fumbling in the Dark', in the second Cortex bonus round." src="https://github.com/user-attachments/assets/9ef7a7dd-abad-45a8-83dd-8be6dad88739" />
+
+***You now have the key to access "[Fumbling in the Dark](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#fumbling-in-the-dark)", which can be accessed by branching off from "Lights Out". We will come back to complete this, later, but feel free to complete it at any time.***
+
 ### Castle Machinery
 
 Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green (Skip) **|** Bonuses: None
 
 This level is unique in that the gem path only acts as a shortcut. In order to provide more variety during the backtrack, we are going to take it. Take the green gem path as soon as you enter the level, and it will take you straight to the exit.
 
+<img width="1097" height="260" alt="Crash is taking the green gem path shortcut in 'Castle Machinery' | Crash is running along the green gem path shortcut and collecting a bunch of bonus lives in 'Castle Machinery' | Crash is exiting the green gem path shortcut to the exit teleporter in 'Castle Machinery'." src="https://github.com/user-attachments/assets/45f7eec1-86b8-4505-890c-e0bf78d2a0c6" />
+
 ### Nitrus Brio
 
-Nitrus Brio is the penultimate boss, and the second in command to Dr. Neo Cortex. This boss fight consists of two different phases; and to unlock the bonus achievement, you need to defeat him without taking any hits of damage, and without pressing the up button. If you are using an analog controller, this might be a good time to use the directional pad.
+Nitrus Brio is our penultimate boss fight. This fight consists of two phases, and to unlock the bonus achievement, you need to defeat him without taking any hits of damage and without pressing the up button. If you are using an analog controller, this might be a good time to use the directional pad.
 
-To start with, you want to stand to the side. If you stand closer to Brio, he will hold his arms up and not do anything. He will start by throwing down a green beaker, which will turn into a blob. Just jump on it, and it will damage Brio. Avoid the explosive pink beaker he throws, and than continue with dispatching two more green blobs. Brio will throw three more explosive pink beakers, followed be three green blob beakers. Continue as normal, avoiding the explosives, and jumping on the blobs. Make sure you do not press up; exit to the map and retry if you do.
+To start with, you want to stand to the side. If you stand closer to Brio, he will hold his arms up and not do anything. He will start by throwing down a green beaker, which will turn into a blob. Just jump on it, and it will damage Brio. 
 
-Brio will start throwing a bunch of pink beakers; so quickly run back and forth to avoid them. When he stops, he will down one of them, and turn into a hulking monster. He will start moving towards you; make your way towards the camera, looking out for blocks that fall down from the roof. You want to jump on the blocks, wait for him to get close, and jump so that you naturally land on his head as he pushes through. This will throw him back, and drop the next block. Do this three times to defeat Brio.
+Avoid the explosive pink beaker Brio throws, and than continue with dispatching two more green blobs. Brio will throw three more explosive pink beakers, followed be three green blob beakers. Continue as normal, avoiding the explosives, and jumping on the blobs. 
 
-You should immediately unlock the bonus achievement; and unlock the standard achievement back at the map. If you miss the bonus achievement, just try again until you get it.
+Brio will finish his first phase by throwing a bunch of pink beakers; so quickly run back and forth to avoid them. When he stops, he will down one of them, and turn into a hulking monster. 
+
+Start moving towards the camera. As Brio smashes his way towards you, look out for a falling block. Jump onto the block, and jump as Brio nears so that you land on his head. 
+
+You will be thrown all the way forward, and another block will fall down. Repeat the process two more times to defeat Brio.
+
+The bonus achievement should pop once you beat Nitrus Brio; with the main achievement popping when you return to the map. If you miss the bonus achievement, just try again until you get it
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89307.png">
 
@@ -774,6 +827,8 @@ _Defeat Nitrus Brio without pressing up and without taking damage (Return to the
 [Nitrus Broken (10)](https://retroachievements.org/achievement/82952)
 _Defeat Nitrus Brio_
 </pre></big>
+
+<img width="1097" height="260" alt="Nitrus Brio mixing his potions before the fight in 'Nitrus Brio'. | Crash is jumping on the green blobs to damage Nitrus Brio during the first phase of 'Nitrus Brio'. | Nitrus Brio defeated in 'Nitrus Brio'." src="https://github.com/user-attachments/assets/a1e528d5-09fa-4462-93f9-5a9e3db5b7c8" />
 
 ### The Lab
 
@@ -802,13 +857,19 @@ Once you unlock the yellow gem, you will earn your next achievement.
 _Destroy all the boxes from The Lab and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash has triggered a ! box to open a door in 'The Lab'. | Crash has broken the two front boxes of a two clusters, revealing a ! box, and a TNT box in 'The Lab'. | Crash is looking forward to a shock scientist in 'The Lab'." src="https://github.com/user-attachments/assets/a27fe3b2-80ef-4699-9642-47cb6ac31dce" />
+
+***Now that you have the yellow gem, you can return to [The Great Gate](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-gate-1) and [Lights Out](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#lights-out-1), and unlock the respective gems at any time. Once you have the purple gem from Lights Out, you can return to [Boulder Dash](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulder-dash-1) and unlock the respective gem at any time.***
+
 ### The Great Hall
 
 This level only serves to provide passage to the secret ending; but you need to unlock all 26 gems, so we will need to come back. For now, just skip straight through to the teleporter, and get ready for the final boss.
 
+<img width="1097" height="260" alt="Unless you have unlocked all of the gems, there is nothing to do in 'The Great Hall' but jump straight into the exit teleporter." src="https://github.com/user-attachments/assets/b45b60b4-8a2f-4755-a724-a1926df44567" />
+
 ### Dr. Neo Cortex
 
-Here it is - the final boss. The bonus achievement for this fight is much simpler than the rest; we only need to defeat Cortex without being hit. This is not particularly hard to accomplish - but if you do get hit, just exit to the map and restart the fight.
+Dr. Neo Cortex is our last boss. He will stay in the background and shoot rays at you; all you need to do is avoid them and spin the green ones back at him. The bonus achievement for this fight is for defeating Cortex without being hit.
 
 Throughout the fight, Cortex is going to hover Infront of Crash and shoot various rays at him.
 
@@ -816,9 +877,9 @@ Throughout the fight, Cortex is going to hover Infront of Crash and shoot variou
  * **Blue Rays** will move across the screen, sometimes while moving up and down. Plot their path to avoid them.
  * **Green Rays** will be shot at specific spots, and when spun, will combine into a counter attack that will damage Cortex.
 
-There really isn't much else to say about this fight. Once you get the hang of his attacks, he is not hard to avoid. He will shoot out enough green rays in one succession to form the counter attack - but if you miss any, your attack will remain charged. For his final hit, he will just shoot a single green ray, making this anti-climatically easy.
+There really isn't much else to say about this fight. Once you get the hang of his attacks, he is not hard to avoid. The green blasts require different amounts of charge per hit phase, but will stay charged until you collect enough; he only shoots green ray blasts for the last hit phase.
 
-Once you defeat Cortex, the ending will play. You have no way of exiting back to the map - it will eventually just take you to the start menu. Once the achievements unlock, reload your save from after "The Lab".
+Once you defeat Cortex, the ending will play. Both achievements should pop at the same time; once they do, you can watch the credits, or exit back to the menu. Either way, that is where the game is heading.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89308.png">
 
@@ -833,6 +894,12 @@ _Defeat Dr. Neo Cortex without taking damage (Return to the map if fail)_
 [Cortex N. Capacitated (25)](https://retroachievements.org/achievement/82956)
 _Defeat Dr. Neo Cortex and Save Tawna_
 </pre></big>
+
+<img width="1097" height="260" alt="Cortex taunting Crash before the fight in 'Dr. Neo Cortex'. | Crash is avoiding the pink and blue ray blasts, with one charge of green ray blast ready to perform a counter attack in 'Dr. Neo Cortex'. | Dr. Neo Cortex defeated in 'Dr. Neo Cortex'." src="https://github.com/user-attachments/assets/ff137e95-b1c0-4b79-aee6-78d0fe4e2ba6" />
+
+***If you have not recently saved, you may now lose some progress. The following password will bring you back to just after "The Lab", with both keys and the gems you should have unlocked by following this guide."***
+
+<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" />
 
 ## **Backtracking**
 
@@ -1104,7 +1171,9 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
 
 ## Passwords
 
-The following passwords have been collected by completing the game as per the above guide. They can be entered from the main menu in lieu of using memory cards to save.
+The following passwords have been collected by completing the game as per the above guide. They can be entered from the main menu in lieu of using memory cards to save. Simply select 'Password' from the main menu and enter the code. Press left to delete buttons.
+
+Please note that the passwords can place you a bit more randomly than you would expect. For example, bonus round passwords generally complete the levels they were found in, and some gem passwords (such as Slippery Climb) will reward the gem for that level; but will not count the level as completed.
 
 | Completion | Save Location | Password |
 |------------|---------------|----------|
@@ -1136,7 +1205,7 @@ The following passwords have been collected by completing the game as per the ab
 | 72% Complete | Jaws of Darkness Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> |
 | 84% Complete | The Lab Tawna Bonus | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> |
 | 85% Complete | The Lab Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> |
-| 86% Complete | Lights Out Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> |
+| 86% Complete | Lights Out Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> |
 | 87% Complete | Jungle Rollers Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> |
 | 88% Complete | The Great Gate Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> |
 | 89% Complete | Upstream Gem | <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> <img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" /> <img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> |
