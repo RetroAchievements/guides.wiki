@@ -1192,7 +1192,42 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
 
 ## Level Index
 
-< This section will include an index of each level, the gem requirements and the bonus availabilities. >
+|Level|Boxes|Gem|Gem Paths|Bonuses|Text|Video|
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|
+|N. Sanity Beach|49|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#n-sanity-beach)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=138s)|
+|Jungle Rollers|38|Clear|Green|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jungle-rollers-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=6065s)|
+|The Great Gate|26|Clear|Yellow|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-gate-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=6210s)|
+|Boulders|16|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulders)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=624s)|
+|Upstream|14|Clear|Orange|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#upstream)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=6500s)|
+|**Papu Papu**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#papu-papu)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=886s)|
+|Rolling Stones|46|Clear|Blue|Tawna + Brio|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#rolling-stones-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=6651s)|
+|Hog Wild|24|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#hog-wild)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=1141s)|
+|Native Fortress|42|Clear|Red|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#native-fortress-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=6827s)|
+|Up the Creek|15|Clear|None|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#up-the-creek)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=1523s)|
+|**Ripper Roo**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#ripper-roo)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=1739s)|
+|The Lost City|31|Green|None|Tawna + Brio|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lost-city)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=1788s)|
+|Temple Ruins|67|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#temple-ruins-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=7165s)|
+|Road to Nowhere|33|Clear|Red|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#road-to-nowhere-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=7357s)|
+|Boulder Dash|35|Clear|Purple|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulder-dash-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=7690s)|
+|Whole Hog|24|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#whole-hog)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=7581s)|
+|Sunset Vista|50|Clear|None|Tawna + Cortex|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#sunset-vista)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=2653s)|
+|**Koala Kong**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#koala-kong)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=3168s)|
+|Heavy Machinery|33|Clear|None|Tawna + Brio|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#heavy-machinery)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=3272s)|
+|Cortex Power|41|Clear|Blue|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#cortex-power-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=7896s)|
+|Generator Room|44|Orange|None|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#generator-room)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=3746s)|
+|Toxic Waste|26|Blue|None|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#toxic-waste)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=4014s)|
+|**Pinstripe Potoroo**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#pinstripe-potoroo)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=4204s)|
+|The High Road|18|Clear|None|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-high-road)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=4285s)|
+|Slippery Climb|31|Red|None|Brio|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#slippery-climb)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=4494s)|
+|Lights Out|15|Purple|Yellow|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#lights-out)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=5888s)|
+|Fumbling in the Dark|18|Clear|None|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#fumbling-in-the-dark)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=8183s)|
+|Jaws of Darkness|65|Clear|None|Tawna + Cortex|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jaws-of-darkness)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=4927s)|
+|Castle Machinery|24|Clear|Orange (Skip)|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#castle-machinery-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=8373s)|
+|**Nitrus Brio**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#nitrus-brio)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=5396s)|
+|The Lab|24|Yellow|None|Tawna|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lab)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=5538s)|
+|The Great Hall|0|None|All (100%)|None|[LINK](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-hall-1)|[LINK](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=8655s)|
+|**Dr. Neo Cortex**|**0**|**None**|**None**|**None**|[**LINK**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#dr-neo-cortex)|[**LINK**](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=5756s)|
+|*Stormy Ascent*|*34*|*Clear*|*None*|*Cortex*|[*LINK*](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next)|[*LINK*](https://www.youtube.com/watch?v=oUWUDBJSUfc&t=8927s)|
 
 ## Passwords
 
