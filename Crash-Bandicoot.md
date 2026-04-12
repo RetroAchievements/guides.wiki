@@ -1,4 +1,4 @@
-<img width="1018" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot on PlayStation / Crash Bandicoot main menu / Crash giving a thumbs up to the camera before starting the first level" src="https://github.com/user-attachments/assets/949064af-4270-49b7-823c-a636c74f63e1" />
+<img width="1018" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot on PlayStation. | Crash Bandicoot main menu. | Crash giving a thumbs up to the camera before starting the first level." src="https://github.com/user-attachments/assets/949064af-4270-49b7-823c-a636c74f63e1" />
 
 Welcome to the RetroAchievements guide for Crash Bandicoot. Developed by Naughty Dog and published by Sony Computer Entertainment as an exclusive title for the PlayStation, this title was a game changer for 3D platformers. It is one of the highest selling titles on the PlayStation, and has spawned dozens of mainstream and spin-off titles, including several remakes on next-gen consoles. It all started here - we hope you enjoy playing through this as much as we did.
 
@@ -28,7 +28,7 @@ Please note that this guide has been written for the NTSC-U version of the game.
 
 **Difficulty:** 7/10
 
-**Time to Master:** 3 - 20 Hours
+**Time to Master:** 3 - 20 Hours (11 Hours Median)
 
 **Number of Achievements:** 46 achievements worth 460 points.
 
@@ -126,19 +126,26 @@ There are three levels where this achievement is possible:
 
 [A full video playthrough of this guide can be found on YouTube](https://www.youtube.com/watch?v=oUWUDBJSUfc). Unfortunately, GitHub does not support embedding YouTube videos.
 
+It is also worth noting that this guide was written while playing the NTSC-U version of the game on DuckStation 0.1-10903 (Windows 11). As previously mentioned, there are some small differences in the regional versions of the game (especially the NTSC-J); and there may be slight differences in how the game behaves on alternate platforms, emulators or DuckStation versions.
+
 ## **N. Sanity Island**
 
 ### N. Sanity Beach
 
-**N. Sanity Beach contains 49 boxes. There are no coloured gem paths or bonus levels. Note that as the easiest level containing three Witch Doctor boxes, you can replay this level to collect some masks if you should need the advantage when entering future levels**
+Boxes: 49 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
+
+The first level of the game; naturally one of the easiest. This level introduces you to a few concepts, and can be a good level to come back to if you want some easy masks. We will need all of our masks for an achievement; so if you lose one, exit to the map, and restart the level.
 
 This level contains two types of enemy:
  * **Crabs** are a generic enemy that move left and right, and can be spun away or jumped on.
  * **Turtles** are a generic enemy that may move left and right or forward and back, and can be spun away or jumped on. Jumping on a turtle makes them withdraw into their shell, which can then be bounced on. You will need this to reach areas in later levels.
 
-This level acts as your 'tutorial', though the game does not explicitly tell you anything about how to play (back then, you were expected to read the manual). This level should be pretty easy, but make sure you are careful not to take any hits, as we need to keep all of our Aku Aku masks for an achievement at the end. Likewise, make sure you do collect the masks. If you spin one away by mistake, restart the level.
+To start with, we need to collect the three Aku Aku masks; so make sure to collect them.
+ 1. The first mask is in the Witch Doctor box on the left, shortly after the first enemy.
+ 2. The second mask is in the Witch Doctor box as you climb the big steps.
+ 3. The third mask is on the right at the top of the big steps.
 
-After you encounter your first enemy, make sure you do not miss the Witch Doctor box on the left. Once you climb up the big steps, you should find your third Aku Aku mask in your right. This will unlock your first achievement, but more importantly, give you the temporary invulnerability you require for your second. You will need to make it to the end of the level before it wears off; don't worry, you are already almost there.
+Collecting the third mask will give you temporary invulnerability; we need to get to the end of the level with this still active, so make sure you leg it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89266.png">
 
@@ -147,7 +154,7 @@ After you encounter your first enemy, make sure you do not miss the Witch Doctor
 _With the power of Aku Aku, become invincible against anything!... or almost..._
 </pre></big>
 
-Keep running forward. Run straight through the enemies and boxes. Make sure you jump over the second stone block on the right and break the box that is hidden on the other side. When you reach the fork, take the right path, and you will come to a big pit. Hit the ! box and a bridge of boxes will appear. Wait until at least half of them have been revealed, and start running across (but do not stop or jump). Assuming you still have your invulnerability, you should make it to the other side while also breaking all of the boxes, earning your second achievement.
+Make sure you grab the box hiding behind the second fallen stone block, on the right, and continue right at the fork. Hit the ! box, and when the bridge of boxes start to appear, run across. The Aku Aku invulnerability should break the them as you run across, earning your second achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89304.png">
 
@@ -156,7 +163,7 @@ Keep running forward. Run straight through the enemies and boxes. Make sure you 
 _Destroy all the straight line boxes at the end of  N. Sanity Beach without jumping_
 </pre></big>
 
-At the end of the path, backtrack along the left path and collect the remaining boxes. Assuming you collected all of the boxes before you took the right split path, there will only be two boxes before you reach a stone block. If you want to be absolutely sure, continue slowly back to ensure you avoid the turtles and pits. Complete this level to unlock your first gem, and your third achievement.
+Backtrack up the left path to collect the remaining boxes. Assuming you broke all the boxes you ran into, before, there will only be two. Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89273.png">
 
@@ -165,23 +172,26 @@ At the end of the path, backtrack along the left path and collect the remaining 
 _Destroy all the boxes from N. Sanity Beach and collect the gem_
 </pre></big>
 
+<img width="1097" height="302" alt="Crash landing on a crab in \"N. Sanity Beach\". | Crash standing at the hidden box with Aku Aku invulnerability in \"N. Sanity Beach\". | Crash walking over the box bridge with Aku Aku invulnerability in \"N. Sanity Beach\"." src="https://github.com/user-attachments/assets/7a00e878-daf6-43aa-9ec1-3e3bb0a10747" />
+
 ### Jungle Rollers
 
 Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: Tawna
 
+The second level introduces three main concepts; TNT boxes, bonus rounds, and coloured gem paths. As such, it will be the first level you will need to come back to, later, for 100% completion.
+
 This level introduces two additional enemies and two additional obstacles:
- * **Skunks** are a generic enemy that move forward, and can be spun away or jumped on. They often come in lines; so spinning is optimal, as you will often take out the lot.
- * **Man-eating Plants** are stationary, but will reach out and grab you if you get too close. They can be jumped on, but it is safest to spin them away, as this will prevent them from grabbing you.
- * **Rolling Stones** are disc-shaped stones that roll back and fourth along grooves. They need to be avoided; just watch for the timing and jump through when its open.
- * **Falling Platforms** are platforms that fall shortly after you land on them. Look for the tell-tale shaking, and just make sure you do not stand on them for long.
+ * **Skunks** are a generic enemy that move forward in lines. It is best to spin them away, as you will usually take out the lot.
+ * **Man-eating Plants** are stationary, but can reach forward and grab you. It is best to spin them away, as you will be harder to hit.
+ * **Rolling Stones** are disc-shaped stones that roll back and forth along grooves. Watch the timing, and jump through when it is clear.
+ * **Falling Platforms** are platforms that fall shortly after you land on them. They will shake to give you a warning.
 
-This level should be a breeze for several reasons. Firstly, you will need to come back for the gem, so you only need to get to the end. Secondly, you should be entering with two Witch Doctor masks, and a third one sits in a box at the very start. You should be able to reach each consecutive Witch Doctor box within the invulnerability time; but if you reach them early, wait out the remainder of your invulnerability to collect the next mask for another boost. This level contains the first Tawna bonus round; you should enter them whenever possible, since they give you save points, but this guide will only detail this one for the purpose of the achievement.
-
+If done right, most of this level can be completed with Aku Aku invulnerability. There is no need to complete the level without dying, but you will want to collect the three Tawna tokens:
  1. The first Tawna token is in the ? box directly after the first rolling stone.
- 2. The second Tawna token is in the ? box shortly after the C box with the wall of boxes, and just before your first double rolling stones.
+ 2. The second Tawna token is in the ? box shortly after the checkpoint with the wall of boxes, and just before your first double rolling stones.
  3. The third Tawna token is in the ? box shortly after the Crash box wedged between the two TNT crates.
 
-You will be hard pressed dying in this Tawna bonus level. Just move to the right, jumping the gap, and enter the teleporter. Make sure you do not move up, as you can still jump off the metal crates into the background. Completion will award you with one (or two) lives and your next achievement. *Note that while saving is recommended, it is not required.*
+The first Tawna level is incredibly easy. Just jump the gap to the right and enter the teleporter for your next achievement. Continue on and to the exit teleporter.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89302.png">
 
@@ -190,34 +200,38 @@ You will be hard pressed dying in this Tawna bonus level. Just move to the right
 _Collect 3 Tawna's Tokens and save your game in her Bonus Round_
 </pre></big> 
 
-Head towards the exit, and make sure to spin at the two man-eating plants, as jumping will ensure that at least one of them gets you.
+<img width="1097" height="302" alt="Crash waiting for a rolling stone to pass by in \"Jungle Rollers\". | Crash looking ahead at a locked green gem path in \"Jungle Rollers\". | Completion of the Tawna bonus round in \"Jungle Rollers\"". src="https://github.com/user-attachments/assets/8039c29d-33d3-46ae-86e4-e8b82ac0e03e" />
 
 ### The Great Gate
 
 Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: Yellow  **|** Bonuses: Tawna
 
+This is the first of two fortress levels. You will be scaling a fortress, moving back and forth and climbing up a series of floors. Remember to spin the vertical platforms, as you climb up; this will temporarily set them in the horizontal position for climbing.
+
 This level introduces two additional enemies and three additional obstacles:
- * **Monkeys** will roll along the ground between the start and end of long platforms, before stopping at either side to beat their chest. They can be spun at any time, but are only vulnerable to jumping when they are standing still.
- * **Tribesman** will run at you with shields, and throw you back. They are not immediately dangerous, but will often throw you off platforms into other danger. You can jump on top of them to make them raise their shield, at which point you can bounce on them or spin them away.
- * **Spiked Columns** are columns covered in spikes that will periodically stick out. You can only safely pass them when they have been withdrawn; look for the tell-tale shake shortly before they stick back out.
- * **Torches** are sections that will periodically light on fire. They are often bouncy when extinguished, and will make a tell-tale sound shortly before igniting.
- * **Spinning Platforms** are platforms that you will need to use to climb higher; their default state will be in the vertical position, but once spun, they will temporarily spin to a horizontal position to be used as platforms.
+ * **Monkeys** will roll along the ground, before stopping to beat their chest. They are only vulnerable to s1when they are standing still.
+ * **Natives** will run at you with shields, and knock you back. You can jump on top of them to make them raise their shield, at which point you can bounce on them or spin them away.
+ * **Spiked Pillars** are pillars covered in spikes that will periodically stick out. They will shake before sticking out.
+ * **Moss-Covered Platforms** have green moss on them; you will automatically slide down them, so push against the slope to stay on top.
+ * **Torches** will periodically light on fire. They are often bouncy when extinguished.
 
-This level is a little trickier than the last two, but should not be overly difficult. Just make your way to the exit, as there is nothing else you can do, yet. Take it slow when dealing with the new enemies and obstacles. If you need the mask at the start of the second story, you will need to bounce off the turtle that patrols underneath.
+There is nothing to do but get to the end of this level; so make your way forward to the exit teleporter.
 
-*In effort of full disclosure, you do not technically need the yellow gem to get to the other side of the exit teleporter at the end of the level. You can make pixel perfect jumps to the right and left of the teleporter, to make it across without the gem platforms; but this is considered a speed-running strategy, and requires a great amount of skill and practice*.
+<img width="1097" height="302" alt="Crash spinning a platform to climb higher in \"The Great Gate\". | Crash being pushed back by a native in \"The Great Gate\". | Crash waiting for a torch to extinguish in \"The Great Gate\", with spiked pillars on either side." src="https://github.com/user-attachments/assets/e1bba3ef-3999-4603-b722-65e6da82a7cf" />
 
 ### Boulders
 
-**Boulders contains 14 boxes. There are no coloured gem paths or bonus levels. Entering this level will remove all of your masks.**
+Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: None **|** Bonuses: None
 
-This is a chase level, where you will be constantly running forward trying to avoid a series of boulders. There will be intermittent rooms where the previous boulder will get stuck, and you will be safe; but for most of the level, you will be constantly moving towards the camera so as to not get squashed. The boulder will not break the boxes for you; if you miss any, you will need to restart.
+This is the first of two boulder chase levels. You will be constantly chased by rolling boulders; they are slightly faster than you, so keep moving towards the camera. You will not be able to backtrack, so restart the level if you miss any boxes.
 
 There are two obstacles unique to these types of level:
  * **Wooden Fences** run along the entire ground, and will stop you entirely; so need to be jumped over. If one stops you even for a moment, it can be fatal.
- * **Wooden Barriers** stick out of the ground at certain spots, and will completely block movement. You can spin them over, but this can still cost you time, so it is best to run around them.
+ * **Wooden Barricades** stick out of the ground at certain spots, and will completely block movement. You can spin them over, but this can still cost you time, so it is best to run around them.
 
-For most part of the level, just stick to the centre and keep pushing towards the camera. The boulder moves a little bit faster than you; so even one mistake can lead to a death if the boulder has enough time to catch up. A trail of Wumpa fruit will take you safely around your first set of wooden barriers; however, make sure to veer to the left after the second barrier to grab a box that is out of the way. Once you complete this level, you should unlock your second gem and the next achievement.
+You generally want to keep to the centre, unless veering off to collect boxes. A trail of Wumpa fruit will take you safely around your first set of wooden barriers; however, make sure to veer to the left after the second barrier to grab a box that is out of the way.
+
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89276.png">
 
@@ -226,28 +240,34 @@ For most part of the level, just stick to the centre and keep pushing towards th
 _Destroy all the boxes from Boulders and collect the gem_
 </pre></big>
 
+<img width="1097" height="302" alt="Crash running from a boulder in \"Boulders\". | Crash taking a breather in a safe zone in \"Boulders\". | Crash following the Wumpa trail around some wooden barricades in \"Boulders\". Note the box out of the way on the left." src="https://github.com/user-attachments/assets/b56c3a7c-4b0d-43c3-8ad2-93573142c15e" />
+
 ### Upstream
 
 Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: Orange **|** Bonuses: Tawna
 
-This level introduces three water-variant enemies:
- * **Fish** will jump back and forth in the water, and can be spun away. If in doubt, spin as you jump across to the next platform, and you will be safe.
- * **Green-Leaved Venus Fly Traps** will snap shut shortly after you land on them. Make sure to jump off as soon as you land on one.
- * **Grey-Leaved Venus Fly Traps** will periodically snap shut. Whenever you see one, stop and watch for the timing. They can be a little tricky to gauge; as long as you are quick, you are often safe to jump across just as they have opened.
+This is the first of two water levels. Make sure you do not touch the water - Crash can not swim, and Aku Aku can not protect from it, either!
 
-This is a water level. Water levels often have unique variants of their enemies and platforms, and most importantly, you will die if you fall into the water. I guess Crash forgot to take his swimming lessons. All in all, just take your time, but remember that you just need to get to the end. There is a Witch Doctor mask closer to the camera and just off screen when you enter the level; but remember that Aku Aku can not protect you from drowning. Be careful with your momentum when you jump across to small platforms, as it can be easy to slide off, especially if you are spinning as this adds a little extra speed.
+This level introduces three water-variant enemies:
+ * **Fish** will jump back and forth in the water. You can spin them away as you jump through.
+ * **Green-Leaved Venus Fly Traps** will snap shut shortly after you land on them. Make sure to jump off as soon as you land on one.
+ * **Grey-Leaved Venus Fly Traps** will periodically snap shut. Just watch and time your jumping, accordingly.
+
+We just need to get to the end of this level, for now. Be careful with short platforms, as your momentum can still see you running off, especially if you are spinning as you land.
+
+<img width="1097" height="302" alt="Crash waiting for a fish to jump across his path in \"Upstream\". | Crash being ferried on a floating leaf in \"Upstream\". | Crash waiting for a grey-leaved Venus fly trap to open in \"Upstream\"." src="https://github.com/user-attachments/assets/688b227f-9c9c-4004-a05e-267861b82386" />
 
 ### Papu Papu
 
-Papu Papu is our first boss fight. Boss fights are unique in how they play out; but the one standard is that they will display their name inside a bar broken up into pieces. This is their health bar, and tells you how many times you will need to hit them to defeat them. We automatically start each boss fight with two masks, which is often very important for the achievements we are hunting.
+Papu Papu is our first boss fight. Bosses start with a health bar displaying their name, and the amount of hits they can take (represented by the number of pieces in the bar). Each boss has a unique way to defeat them.
 
-Normally, Papu Papu will sit in the middle of his hut and swing his staff around. You will need to jump over it until he slams it down, at which point you can jump on him from behind to take away some of his health. However; we are going to be doing things a little differently, here, since we are going for a timed achievement. It is worth noting that this achievement will automatically fail if you pause (including through an emulator in any way). Just quit to the map and try again if that happens.
+Normally, Papu Papu will swing his staff around while we jump over it. He would eventually smash it on the ground, leaving him open to being jumped on. However, we don't have time for that - we need to beat him in 15 seconds.
 
-As soon as you take control of Crash, position yourself behind Papu Papu. He will start by slamming his staff down with his back turned to you; there is a split second where he is vulnerable, and you want to jump and try and land on his head during this moment. If done correctly, you will take a hit off his health bar without using up one of your masks. This is the most difficult hit to make - if you do not get it, just exit to the map and try again.
+As soon as the fight starts, Papu Papu will bring his staff down. Immediately jump onto his chair (for height) and onto him. If you miss this one, or lose a mask, exit to the map and restart the fight.
 
-<img width="624" height="445" alt="Landing on Papu Papu's head at the very start of the fight to score an early hit" src="https://github.com/user-attachments/assets/f0c88578-fb4f-4837-b5a6-9079a8c81dfe" />
+As soon as he starts spinning his staff, jump on him, again. You can do this without needing the height; if you get hit, just jump on him again while you have invulnerability frames. Do this twice to win the fight.
 
-Now, twice more, you will need to try and jump directly onto his head as soon as he starts swinging his staff. The first hit should count as damage to Crash, and use up one of your masks; but if you immediately do it again, it should count as a hit to Papu Papu. As long as you defeat him within 15 seconds, the related achievement should pop shortly after Crash jumps into the air. Regardless, the achievement for defeating him will pop when you return to the map. If you did not manage to get the timed achievement, just return and try again.
+The bonus achievement should pop once you beat Papu Papu; with the main achievement popping when you return to the map. If you miss the bonus achievement, just try again until you get it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89305.png">
 
@@ -263,21 +283,24 @@ _Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't p
 _Defeat Papu Papu_
 </pre></big>
 
+<img width="1097" height="302" alt="Crash waiting for Papu Papu to wake up in \"Papu Papu\". | Crash moments before landing an early hit on Papu Papu in \"Papu Papu\". | Papu Papu defeated in \"Papu Papu\"." src="https://github.com/user-attachments/assets/298edb3d-b0bb-4d65-afa4-6b4f1e4877dd" />
+
 ### Rolling Stones
 
 Boxes: 46 **|** Gem Colour: Clear **|** Gem Requirements: Blue  **|** Bonuses: Tawna + Brio
 
-The rolling stone obstacles in this level become more complex, but nothing that can not be handled with patience and good timing. This will be the first level where you can enter a Brio bonus level. These bonuses are more challenging, and offer more lives in lieu of a save point. There is no risk to entering them, but it is up to you whether the rewards are worth it apart from the achievement. Again, we will only go into detail on the first one for the achievement, but completing any will do.
+This is the second level with the rolling stones; and they get more complex. Just take your time and you will have no trouble. This is also the first level with the Brio bonuses - they are generally more difficult, and provide no save point, but will usually give more lives.
 
- 1. After you make your way past the two rolling stones and reach the arrow crate, bounce on it until you break the bounce box. There will be a ? box above it and out of view containing this token.
- 2. When you come to the 9 boxes containing alternating TNT boxes, you will find this token in a ? box on the far back-right box. Try and jump on this box without starting the TNT timers, but be warned that the TNT boxes will spin away the token if they go off.
+Once again, there is no need to complete this level without dying, but you will want to collect the three Brio tokens:
+ 1. The first token is above the bounce box when you reach the first arrow box. Make sure you do not break the arrow box, early.
+ 2. The second token is in the ? box on the back-right of the set of nine you come across, mixed in with TNT boxes. Make sure you grab the token before setting the TNT off.
  3. When you reach the exit teleporter, this token will be in the ? box on the right,
 
-To start with, you will see four TNT boxes directly to your right, crossing over a chasm. You want to jump and land on the first TNT, and continue to hold jump while pushing right so that you keep high bouncing over the next TNT onto the third, and again over the fourth onto the metal crates. From here you can snag 3 lives.
+When you enter the Brio bonus, you will see four TNT boxes ahead of you. High bounce off the first TNT box onto the third, and again to the next platform.
 
-Jump across to the next platform, and you will see three stacks of TNT boxes, regular boxes and metal boxes. If you jump and spin to break the first regular box, the metal box will land on the TNT and start the countdown timer. If you are really quick, you can now jump over to the next stack and repeat this until you reach the end, but it is quicker to just jump on top of the first metal box and jump across the full stack to the end.
+You will now see stacks of TNT boxes, regular boxes and steel boxes. Jump and spin the first regular box to start the count down; you can jump on top of the first steel box, and jump over the rest of the stack.
 
-Quickly jump across the 3 Crash boxes to the end. It might be worth trying to just reach the end, rather than hitting all three boxes; there is no real benefit to stockpiling lives in this run. Once you reach the end, you will earn your next achievement. Exit through the teleporter, and exit the level as soon as you get back.
+Ahead there will be three Crash boxes floating in the air; just bounce off one to the end to earn your next achievement, and exit the level.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89303.png">
 
@@ -286,23 +309,25 @@ Quickly jump across the 3 Crash boxes to the end. It might be worth trying to ju
 _Collect 3 Brio's Tokens and reach at the end of his Bonus Round_
 </pre></big>
 
+<img width="1097" height="604" alt="Crash collecting the first Brio token above an arrow box in \"Rolling Stones\". | The second Brio token, sitting amongst some TNT boxes in \"Rolling Stones\". | Crash has collected all three Brio tokens in \"Rolling Stones"\. | Crash bouncing over the first set of TNT boxes in the first Brio bonus. | Crash jumping over the wall of TNT boxes in the first Brio bonus. | Crash has reached the end of the Brio bonus in \"Rolling Stones\"." src="https://github.com/user-attachments/assets/d7090604-ac60-4032-8bdd-795135c5bc70" />
+
 ### Hog Wild 
 
-**Hog Wild contains 24 boxes. There are no coloured gem paths or bonus levels. Entering this level will remove all of your masks.**
+Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
 
-This is a 'race' level, where you will be constantly racing forward on a hog and will not be able to backtrack. As a result, it can be easier to miss boxes. Just make sure to properly steer into them, as 'nicking' them often will not pay off. If you miss a box, just return to the map and try again.
+This is the first hog-riding level. You will be constantly racing forward on a hog, and unable to backtrack. As a result, if you miss any boxes, you should exit to the map and retry the level.
 
-There are two obstacles unique to these types of level:
- * **Spiked Columns** return from the fortress levels, but this time, they are stationary. They can be blocking the sides, or fallen over and blocking the full path. Just steer around or jump over them.
- * **Tribesman** also return from the fortress levels, and will move from side to side with their shields. You will need to steer around them.
+There are four obstacles unique to these types of level:
+ * **Spiked Pillars** make a return, but are stationary. Jump over or steer around them.
+ * **Natives** also return, but move side to side in your path. Steer around them.
  * **Large Drums** will appear before large pits; you will need to jump on them to bounce across the gaps.
- * **Hogs on Spits** will rotate around in place; depending on their position when you reach them, you will need to ride under them or jump over them.
+ * **Hogs on Spits** will rotate around in place; you will either need to jump over or ride under them, depending on their position.
  
-After the first large drum, you will probably encounter your first difficult boxes for this level; a box on the far right, immediately followed by a box on the far left. For easy, steer to the right as soon as you bounce, and be ready to steer hard to the left. Make sure to immediately steer right after breaking the second box to avoid the tribesman.
+The challenge in this level is hitting all of the boxes as you move forward. Most will be placed on alternate sides; so make sure you are ready to veer to the opposite side when you see them coming.
 
-Shortly after the next checkpoint, you will pass two more tribesman and come upon a series of boxes split between the left and right. Make sure to keep steering back and fourth, but ensure you steer hard to the right at the end to collect the last three boxes, as it can be easy to leave one of them behind.
+Towards the end, you will come to a series of boxes alternating to the left and right. Make sure to steer hard to the right, at the end; and make sure you collect all of them.
 
-Keep to the right, at the end, to ride straight past the final Tribesman and into the exit teleporter for your next achievement.  
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89279.png">
 
@@ -311,15 +336,22 @@ Keep to the right, at the end, to ride straight past the final Tribesman and int
 _Destroy all the boxes from Hog Wild and collect the gem_
 </pre></big>
 
+<img width="1097" height="302" alt="Crash is approaching a native and a spiked pillar in \"Hog Wild\". | Crash is jumping on a big drum in \"Hog Wild\". | Crash has collected a Crash box while steering through the line of difficult boxes towards the end of \"Hog Wild\"." src="https://github.com/user-attachments/assets/a49786b8-d68a-44ab-8218-7c9eebd1d127" />
+
 ### Native Fortress
 
 Boxes: 42 **|** Gem Colour: Clear **|** Gem Requirements: Red **|** Bonuses: Tawna
 
-There are no new obstacles or enemies in this level.
+This is the second fortress level. Rather than add new enemies or obstacles, it just combines them for more difficult challenge. Luckily, just need to get to the end of the level, for now.
 
-This level acts just like the previous fortress level; but with harder jumps, and more obstacles. There is a shortcut when you get to the second story; use the turtle to bounce into the foreground where you see a big gap between the spikes in the wall. You can jump into the background, and run along a safe passage to skip part of the level.
+As soon as you reach the third storey, you can bounce on a turtle to get behind the wall. There is a secret passage that will help you skip some of the level.
 
-When you come to the line of three torches, you will not be able to bounce across all three in time to make it before they reignite; however, you will be able to jump into another gap in the wall in the background at the second torch. This also nets you a hidden life. Continue along and up to the exit teleporter to complete this level, and the first island.
+When you come to the line of three torches, you will need to jump up on top of the wall at the second torch, as they will reignite before you can make it all the way through.
+
+When you complete this level, you will also move on to the second island.
+
+<img width="1097" height="302" alt="Crash climbing a set of vertical platforms to the first storey in \"Native Fortress\". | Crash jumping up from behind the wall after entering a secret passage on the third storey in \"Native Fortress\". | Crash waiting on the wall for the three torches to extinguish in \"Native Fortress\"." src="https://github.com/user-attachments/assets/f2deeb00-95fe-4bc3-b704-f5afb9d9760b" />
+
 
 ## **Wumpa Island**
 
