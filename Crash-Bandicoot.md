@@ -903,7 +903,7 @@ At this point, we are almost ready to revisit every level and collect the remain
 
 ### Lights Out
 
-Boxes: 15 **|** Gem Colour: Purple **|** Gem Requirements: Yellow **|** Bonuses: None
+Boxes: 15 **|** Gem Colour: Purple **|** Gem Requirements: [Yellow](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lab) **|** Bonuses: None
 
 Nothing really changes, going through this level. Move quickly; break all the boxes; and throw up the brightness if you want to cheese the darkness.
 
@@ -918,11 +918,13 @@ Once you unlock the purple gem, you will earn your next achievement.
 _Destroy all the boxes from Lights Out and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Entering the yellow gem path in 'Lights Out'. | Travelling up the castle turret on the yellow gem in 'Lights Out'. | The end of the yellow gem path in 'Lights Out', containing some hidden boxes and a secret exit teleporter." src="https://github.com/user-attachments/assets/e1ce9483-72c0-4264-b90c-9fe85ea56d52" />
+
 ### Jungle Rollers 
 
-Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: Green  **|** Bonuses: Tawna
+Boxes: 38 **|** Gem Colour: Clear **|** Gem Requirements: [Green](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lost-city) **|** Bonuses: Tawna
 
-There shouldn't be anything to this level. It is the second level of the game, and fairly easy. The only hidden boxes are behind the coloured gem path; which you should now be able to take after earning the green gem in "[The Lost City](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lost-city)".
+There shouldn't be anything to this level. It is the second level of the game, and fairly easy. The only hidden boxes are behind the green gem path.
 
 Once you unlock the clear gem, you will earn your next achievement.
 
@@ -933,11 +935,13 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Jungle Rollers and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Approaching the green gem path in 'Jungle Rollers'. | Travelling up on the green gem in 'Jungle Rollers'. | The top of the green gem path in 'Jungle Rollers', containing three Crash boxes." src="https://github.com/user-attachments/assets/8a125dd9-20cc-48e0-aaff-c90aab4f55c9" />
+
 ### The Great Gate
 
-Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: Yellow  **|** Bonuses: Tawna
+Boxes: 26 **|** Gem Colour: Clear **|** Gem Requirements: [Yellow](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-lab) **|** Bonuses: Tawna
 
-Another simple level. This time, you will be able to follow the gem path over the first teleporter and make your way up to an additional story.
+Another simple level. This time, you will be able to follow the yellow gem path over the first teleporter and make your way up to an additional story.
 
 Two arrow boxes let you jump behind the wall; the second leads to a passage with a hidden Crash box. Make sure you return to break the arrow box.
 
@@ -950,15 +954,17 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from The Great Gate and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="The yellow gem path in 'The Great Gate' takes you over the normal exit teleporter. | Crash is behind the wall breaking a hidden Crash box in the yellow gem path in 'The Great Gate'. | Crash is jumping up to the secret exit teleporter at the end of the yellow gem path in 'The Great Gate'." src="https://github.com/user-attachments/assets/abbe688c-fd46-42cd-bc42-e525512a6405" />
+
 ### Upstream
 
-Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: Orange **|** Bonuses: Tawna
+Boxes: 14 **|** Gem Colour: Clear **|** Gem Requirements: [Orange](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#generator-room) **|** Bonuses: Tawna
 
 Starting off, make sure you head towards the camera for a hidden Witch Doctor box.
 
-You will eventually come to a coloured gem path leading behind a slippery trunk. Make sure to jump across the first few gems, as you can fall into the water. The platform at the base of the waterfall contains a hidden Crash box.
+You will eventually come to an orange gem path leading behind a slippery trunk. Make sure to jump across the first few gems, as you can fall into the water. The platform at the base of the waterfall contains a hidden Crash box.
 
-When you reach the first exit teleporter, you will see another coloured gem path. Do not jump across the first two; wait on the first gem and it will move across to the second.
+When you reach the first exit teleporter, you will see another orange gem path. Do not jump across the first two; wait on the first gem and it will move across to the second.
 
 Once you unlock the clear gem, you will earn your next achievement.
 
@@ -969,11 +975,13 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Upstream and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Moving towards the camera in 'Upstream' to reveal a hidden Witch Doctor box. | The first orange gem path in 'Upstream' takes Crash behind a waterfall for a hidden Crash box. | The second orange gem path in 'Upstream' takes Crash around the normal exit teleporter." src="https://github.com/user-attachments/assets/c2793eb6-a9a3-4f9b-8294-2cb12871b82b" />
+
 ### Rolling Stones
 
-Boxes: 46 **|** Gem Colour: Clear **|** Gem Requirements: Blue  **|** Bonuses: Tawna + Brio
+Boxes: 46 **|** Gem Colour: Clear **|** Gem Requirements: [Blue](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#toxic-waste) **|** Bonuses: Tawna + Brio
 
-There are no hidden boxes in this level, outside of the boxes at the end of the coloured gem path. When you hit the blue gem, take it down to the underground and break the six boxes, before returning and carrying on with the level.
+There are no hidden boxes in this level, outside of the boxes at the end of the blue gem path. When you hit the blue gem, take it down to the underground and break the six boxes, before returning and carrying on with the level.
 
 Once you unlock the clear gem, you will earn your next achievement.
 
@@ -984,9 +992,11 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Rolling Stones and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash is approaching the blue gem path in 'Rolling Stones'. | Travelling down on the blue gem in 'Rolling Stones'. | The end of the blue gem path in 'Rolling Stones'; a dead end with six boxes." src="https://github.com/user-attachments/assets/181d7fd1-987e-40fd-aac8-1483e68b5333" />
+
 ### Native Fortress
 
-Boxes: 42 **|** Gem Colour: Clear **|** Gem Requirements: Red **|** Bonuses: Tawna
+Boxes: 42 **|** Gem Colour: Clear **|** Gem Requirements: [Red](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#slippery-climb) **|** Bonuses: Tawna
 
 Remember to use the sections behind the wall to skip the first part of the first story, and to later avoid the second torch.
 
@@ -1001,8 +1011,9 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Native Fortress and collect the gem_
 </pre></big>
 
-### The Lost Ruins
+<img width="1097" height="260" alt="Approaching the red gem path in 'Native Fortress'. | Climbing up the red gem path in 'Native Fortress'. | The end of the red gem path in 'Native Fortress' takes Crash among the clouds, where there is a steel arrow box and a series of bounce crates." src="https://github.com/user-attachments/assets/e5db60a1-d428-4c79-b38f-b4c05f4b5852" />
 
+### Temple Ruins
 Boxes: 67 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
 
 Despite the large number of boxes, there is only one hidden section. After some crushing walls and a rising platform, you will notice two Wumpa fruit leading off to the left. Follow this path, and a bridge of boxes will appear under you as you walk on them. Break the boxes at the end, than make sure you break the three regular boxes along the bridge as you return.
@@ -1016,19 +1027,21 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Temple Ruins and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="A Wumpa fruit to the left of Crash hinting at a hidden bridge in 'Temple Ruins'.| Crash walks along a hidden bridge that appears underneath his feet in 'Temple Ruins'. | A hidden area in 'Temple Ruins', containing a bunch of boxes." src="https://github.com/user-attachments/assets/5ff5ad76-3bbe-496e-9c70-f963e1ee953b" />
+
 ### Road to Nowhere
 
-Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: Red  **|** Bonuses: Tawna
+Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: [Red](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#slippery-climb)  **|** Bonuses: Tawna
 
-By now, this level should be fairly straight forward. The coloured gem path, however, has to be completed in a specific way.
+By now, this level should be fairly straight forward. The red gem path, however, has to be completed in a specific way.
 
-Once you reach the end of the coloured gem path, hit the boxes in this order:
+Once you reach the end of the red gem path, hit the boxes in this order:
  1. Hit the TNT box on the far right from underneath, and let the explosion trigger the ! box above it. 
  2. This will cause a regular box to appear on the far left; bounce off of it and spin to trigger the ! box above the TNT box.
  3. This will cause a regular box to appear in to your right; high bounce off of it to land on the cluster of hovering steel boxes - the one in the centre is a ! box. Jump on it.
  4. This will cause a stack of boxes to appear in the background to the right; as well as a final TNT box to the left.
 
-There will be another coloured gem path at the exit teleporter; this will take you directly behind the teleporter. There is a single invisible plank directly front of you; jump off it to land on another two planks, and keep going until you reach another group of boxes.
+There will be another red gem path at the exit teleporter; this will take you directly behind the teleporter. There is a single invisible plank directly front of you; jump off it to land on another two planks, and keep going until you reach another group of boxes.
 
 Once you unlock the clear gem, you will earn your next achievement.
 
@@ -1038,6 +1051,8 @@ Once you unlock the clear gem, you will earn your next achievement.
 [That sign won't stop me, because I can't read (10)](https://retroachievements.org/achievement/82979)
 _Destroy all the boxes from Road To Nowhere and collect the gem_
 </pre></big>
+
+<img width="1097" height="520" alt="Crash is travelling on the red gem towards the first red gem path in 'Road to Nowhere'. | Crash has triggered the first TNT box at the end of the first red gem path in 'Road to Nowhere'. | Crash has bounced off the recently revealed box to reach the second ! box, at the end of the first red gem path in 'Road to Nowhere'. | Crash has bounced off the second recently revealed box to reach the last ! box in the middle of a series of steel boxes, at the end of the first red gem path in 'Road to Nowhere'. In the background, a series of Crash boxes have revealed. | Crash is travelling on the second red gem towards the second red gem path in 'Road to Nowhere'. | The end of the second red gem path in 'Road to Nowhere', with the revealed bridge, and two Crash boxes." src="https://github.com/user-attachments/assets/67932608-9bb4-4a4e-bc67-a190bf9e64d8" />
 
 ### Whole Hog
 
@@ -1056,9 +1071,11 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Whole Hog and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash is riding on a hog, approaching a series of spiked pillars in 'Whole Hog'. | Crash is riding up to the first series of tricky boxes in 'Whole Hog'. | Crash has high bounced off a drum to leap a giant pit in 'Hog Wild'." src="https://github.com/user-attachments/assets/b14d8bc8-a9a9-420e-8f4f-b1c504c085ca" />
+
 ### Boulder Dash
 
-Boxes: 35 **|** Gem Colour: Clear **|** Gem Requirements: Purple **|** Bonuses: None
+Boxes: 35 **|** Gem Colour: Clear **|** Gem Requirements: [Purple](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#lights-out-1) **|** Bonuses: None
 
 As the second boulder chase level, this level has no hidden boxes apart from those found during the coloured gem path. You will find this at the end of the level; take the purple gem underground, and travel to the end to break the remaining boxes and exit the level.
 
@@ -1071,9 +1088,11 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Boulder Dash and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash is taking the purple gem to the purple gem path in 'Boulder Dash'. | Riding the purple gem down to the bottom of the purple gem path in 'Boulder Dash', we see some Crash boxes high up out of the camera view. | At the end of the purple gem path in 'Boulder Dash', we find a bunch of boxes and a secret exit teleporter." src="https://github.com/user-attachments/assets/3f658aac-59a5-4a51-a433-4bb4a1a9fa07" />
+
 ### Cortex Power
 
-Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: Blue **|** Bonuses: None
+Boxes: 41 **|** Gem Colour: Clear **|** Gem Requirements: [Blue](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#toxic-waste) **|** Bonuses: None
 
 This level contains some split paths; so there will be backtracking to break all of the boxes.
 
@@ -1091,6 +1110,8 @@ Once you unlock the clear gem, you will earn your next achievement.
 [Cortex Got The Power! (10)](https://retroachievements.org/achievement/82983)
 _Destroy all the boxes from Cortex Power and collect the gem_
 </pre></big> 
+
+<img width="1097" height="520" alt="The end of the second right fork in 'Cortex Power', where Crash finds Slim and some boxes. | Returning back from the second fork in 'Cortex Power'. | The blue gem path in 'Cortex Power'. | A bridge containing TNT boxes and regular boxes, along the blue gem path in 'Cortex Power'. | Crash reaches a checkpoint box when backtracking, the point where he can resume continuing forward in 'Cortex Power'. | The completed box bridge at the end of 'Cortex Power'." src="https://github.com/user-attachments/assets/8b0eed8d-88a0-4f74-94df-7690149dfebd" />
 
 ### Fumbling in the Dark
 
@@ -1111,6 +1132,8 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Fumbling In The Dark and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Moving towards the camera in 'Fumbling in the Dark' reveals a hidden area without any centre flooring. | Even in the darkness of 'Fumbling in the Dark', we can make out two swinging axes and the red eyes of a rat, ahead. | Crash is bouncing off a spider to progress forward in 'Fumbling in the Dark'." src="https://github.com/user-attachments/assets/84725327-a6eb-468a-a271-f09f9a41b6ef" />
+
 ### Castle Machinery
 
 Boxes: 24 **|** Gem Colour: Clear **|** Gem Requirements: Green (Skip)  **|** Bonuses: None
@@ -1128,6 +1151,8 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Castle Machinery and collect the gem_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash falls down to the right, in 'Castle Machinery' to access the regular level. | Crash jumps between rising platforms in 'Castle Machinery', avoiding heated pipes. | Crash jumps forward onto a complex bridge of boxes in 'Castle Machinery'." src="https://github.com/user-attachments/assets/11d791ea-1f75-456a-992d-3226e35d7df0" />
+
 ### The Great Hall
 
 Once you enter this level, take the gem path to the right and onwards until you reach the red curtain. Walk through it, and it will open to reveal Tawna on an eagle. Walk up to her, and the last achievement will unlock.
@@ -1139,7 +1164,11 @@ Once you enter this level, take the gem path to the right and onwards until you 
 _Collect all the 26 Gems and finish the game with the secret ending_
 </pre></big>
 
+<img width="1097" height="260" alt="The start of the 100% gem path in 'The Great Hall'. | Moving forward along the 100% gem path in 'The Great Hall', we see a banner featuring Tawna, ahead. | The end of the 100% gem path in 'The Great Hall', where Crash finds Tawna waiting with an eagle to escape the castle." src="https://github.com/user-attachments/assets/74bc087f-8c30-45e5-806d-d130ed12f930" />
+
 Congratulations! You have beaten Crash Bandicoot with 100% completion. As your reward, a secret cutscene will play telling us what happens to all of the characters at the end of the game.
+
+<img width="1097" height="780" alt="Crash and Tawna escape Cortex's castle on an eagle." src="https://github.com/user-attachments/assets/b8967909-54a4-4e96-9dce-ecc9b475a996" />
 
 # What Next?
 
