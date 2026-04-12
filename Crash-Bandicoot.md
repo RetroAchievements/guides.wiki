@@ -172,7 +172,7 @@ Backtrack up the left path to collect the remaining boxes. Assuming you broke al
 _Destroy all the boxes from N. Sanity Beach and collect the gem_
 </pre></big>
 
-<img width="1097" height="302" alt="Crash landing on a crab in \"N. Sanity Beach\". | Crash standing at the hidden box with Aku Aku invulnerability in \"N. Sanity Beach\". | Crash walking over the box bridge with Aku Aku invulnerability in \"N. Sanity Beach\"." src="https://github.com/user-attachments/assets/7a00e878-daf6-43aa-9ec1-3e3bb0a10747" />
+<img width="1097" height="302" alt="Crash landing on a crab in 'N. Sanity Beach'. | Crash standing at the hidden box with Aku Aku invulnerability in 'N. Sanity Beach'. | Crash walking over the box bridge with Aku Aku invulnerability in 'N. Sanity Beach'." src="https://github.com/user-attachments/assets/7a00e878-daf6-43aa-9ec1-3e3bb0a10747" />
 
 ### Jungle Rollers
 
@@ -200,7 +200,7 @@ The first Tawna level is incredibly easy. Just jump the gap to the right and ent
 _Collect 3 Tawna's Tokens and save your game in her Bonus Round_
 </pre></big> 
 
-<img width="1097" height="302" alt="Crash waiting for a rolling stone to pass by in \"Jungle Rollers\". | Crash looking ahead at a locked green gem path in \"Jungle Rollers\". | Completion of the Tawna bonus round in \"Jungle Rollers\"". src="https://github.com/user-attachments/assets/8039c29d-33d3-46ae-86e4-e8b82ac0e03e" />
+<img width="1097" height="302" alt="Crash waiting for a rolling stone to pass by in 'Jungle Rollers'. | Crash looking ahead at a locked green gem path in 'Jungle Rollers'. | Completion of the Tawna bonus round in 'Jungle Rollers'". src="https://github.com/user-attachments/assets/8039c29d-33d3-46ae-86e4-e8b82ac0e03e" />
 
 ### The Great Gate
 
@@ -217,7 +217,7 @@ This level introduces two additional enemies and three additional obstacles:
 
 There is nothing to do but get to the end of this level; so make your way forward to the exit teleporter.
 
-<img width="1097" height="302" alt="Crash spinning a platform to climb higher in \"The Great Gate\". | Crash being pushed back by a native in \"The Great Gate\". | Crash waiting for a torch to extinguish in \"The Great Gate\", with spiked pillars on either side." src="https://github.com/user-attachments/assets/e1bba3ef-3999-4603-b722-65e6da82a7cf" />
+<img width="1097" height="302" alt="Crash spinning a platform to climb higher in 'The Great Gate'. | Crash being pushed back by a native in 'The Great Gate'. | Crash waiting for a torch to extinguish in 'The Great Gate', with spiked pillars on either side." src="https://github.com/user-attachments/assets/e1bba3ef-3999-4603-b722-65e6da82a7cf" />
 
 ### Boulders
 
@@ -240,7 +240,7 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Boulders and collect the gem_
 </pre></big>
 
-<img width="1097" height="302" alt="Crash running from a boulder in \"Boulders\". | Crash taking a breather in a safe zone in \"Boulders\". | Crash following the Wumpa trail around some wooden barricades in \"Boulders\". Note the box out of the way on the left." src="https://github.com/user-attachments/assets/b56c3a7c-4b0d-43c3-8ad2-93573142c15e" />
+<img width="1097" height="302" alt="Crash running from a boulder in 'Boulders'. | Crash taking a breather in a safe zone in 'Boulders'. | Crash following the Wumpa trail around some wooden barricades in 'Boulders'. Note the box out of the way on the left." src="https://github.com/user-attachments/assets/b56c3a7c-4b0d-43c3-8ad2-93573142c15e" />
 
 ### Upstream
 
@@ -255,7 +255,7 @@ This level introduces three water-variant enemies:
 
 We just need to get to the end of this level, for now. Be careful with short platforms, as your momentum can still see you running off, especially if you are spinning as you land.
 
-<img width="1097" height="302" alt="Crash waiting for a fish to jump across his path in \"Upstream\". | Crash being ferried on a floating leaf in \"Upstream\". | Crash waiting for a grey-leaved Venus fly trap to open in \"Upstream\"." src="https://github.com/user-attachments/assets/688b227f-9c9c-4004-a05e-267861b82386" />
+<img width="1097" height="302" alt="Crash waiting for a fish to jump across his path in 'Upstream'. | Crash being ferried on a floating leaf in 'Upstream'. | Crash waiting for a grey-leaved Venus fly trap to open in 'Upstream'." src="https://github.com/user-attachments/assets/688b227f-9c9c-4004-a05e-267861b82386" />
 
 ### Papu Papu
 
@@ -283,7 +283,7 @@ _Defeat Papu Papu in less than 15 seconds (Return to the map if fail and don't p
 _Defeat Papu Papu_
 </pre></big>
 
-<img width="1097" height="302" alt="Crash waiting for Papu Papu to wake up in \"Papu Papu\". | Crash moments before landing an early hit on Papu Papu in \"Papu Papu\". | Papu Papu defeated in \"Papu Papu\"." src="https://github.com/user-attachments/assets/298edb3d-b0bb-4d65-afa4-6b4f1e4877dd" />
+<img width="1097" height="302" alt="Crash waiting for Papu Papu to wake up in 'Papu Papu'. | Crash moments before landing an early hit on Papu Papu in 'Papu Papu'. | Papu Papu defeated in 'Papu Papu'." src="https://github.com/user-attachments/assets/298edb3d-b0bb-4d65-afa4-6b4f1e4877dd" />
 
 ### Rolling Stones
 
@@ -309,7 +309,7 @@ Ahead there will be three Crash boxes floating in the air; just bounce off one t
 _Collect 3 Brio's Tokens and reach at the end of his Bonus Round_
 </pre></big>
 
-<img width="1097" height="604" alt="Crash collecting the first Brio token above an arrow box in \"Rolling Stones\". | The second Brio token, sitting amongst some TNT boxes in \"Rolling Stones\". | Crash has collected all three Brio tokens in \"Rolling Stones"\. | Crash bouncing over the first set of TNT boxes in the first Brio bonus. | Crash jumping over the wall of TNT boxes in the first Brio bonus. | Crash has reached the end of the Brio bonus in \"Rolling Stones\"." src="https://github.com/user-attachments/assets/d7090604-ac60-4032-8bdd-795135c5bc70" />
+<img width="1097" height="604" alt="Crash collecting the first Brio token above an arrow box in 'Rolling Stones'. | The second Brio token, sitting amongst some TNT boxes in 'Rolling Stones'. | Crash has collected all three Brio tokens in 'Rolling Stones"\. | Crash bouncing over the first set of TNT boxes in the first Brio bonus. | Crash jumping over the wall of TNT boxes in the first Brio bonus. | Crash has reached the end of the Brio bonus in 'Rolling Stones'." src="https://github.com/user-attachments/assets/d7090604-ac60-4032-8bdd-795135c5bc70" />
 
 ### Hog Wild 
 
@@ -336,7 +336,7 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Hog Wild and collect the gem_
 </pre></big>
 
-<img width="1097" height="302" alt="Crash is approaching a native and a spiked pillar in \"Hog Wild\". | Crash is jumping on a big drum in \"Hog Wild\". | Crash has collected a Crash box while steering through the line of difficult boxes towards the end of \"Hog Wild\"." src="https://github.com/user-attachments/assets/a49786b8-d68a-44ab-8218-7c9eebd1d127" />
+<img width="1097" height="302" alt="Crash is approaching a native and a spiked pillar in 'Hog Wild'. | Crash is jumping on a big drum in 'Hog Wild'. | Crash has collected a Crash box while steering through the line of difficult boxes towards the end of 'Hog Wild'." src="https://github.com/user-attachments/assets/a49786b8-d68a-44ab-8218-7c9eebd1d127" />
 
 ### Native Fortress
 
@@ -350,7 +350,7 @@ When you come to the line of three torches, you will need to jump up on top of t
 
 When you complete this level, you will also move on to the second island.
 
-<img width="1097" height="302" alt="Crash climbing a set of vertical platforms to the first storey in \"Native Fortress\". | Crash jumping up from behind the wall after entering a secret passage on the third storey in \"Native Fortress\". | Crash waiting on the wall for the three torches to extinguish in \"Native Fortress\"." src="https://github.com/user-attachments/assets/f2deeb00-95fe-4bc3-b704-f5afb9d9760b" />
+<img width="1097" height="302" alt="Crash climbing a set of vertical platforms to the first storey in 'Native Fortress'. | Crash jumping up from behind the wall after entering a secret passage on the third storey in 'Native Fortress'. | Crash waiting on the wall for the three torches to extinguish in 'Native Fortress'." src="https://github.com/user-attachments/assets/f2deeb00-95fe-4bc3-b704-f5afb9d9760b" />
 
 
 ## **Wumpa Island**
