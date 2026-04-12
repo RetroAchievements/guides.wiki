@@ -18,8 +18,8 @@ Please note that this guide has been written for the NTSC-U version of the game.
      4. [**Backtracking**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#backtracking) : [Lights Out](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#lights-out-1) | [Jungle Rollers](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jungle-rollers-1) | [The Great Gate](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-gate-1) | [Upstream](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#upstream-1) | [Rolling Stones](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#rolling-stones-1) | [Native Fortress](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#native-fortress-1) | [Temple Ruins](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#temple-ruins-1) | [Road to Nowhere](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#road-to-nowhere-1) | [Whole Hog](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#whole-hog) | [Boulder Dash](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#boulder-dash-1) | [Cortex Power](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#cortex-power-1) | [Fumbling in the Dark](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#fumbling-in-the-dark) | [Castle Machinery](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#castle-machinery-1) | [The Great Hall](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#the-great-hall-1)
  7. [**What Next?**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next)
  8. [**Index**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#index)
-      1. [**Video Guide**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#video-guide)
-      2. [**Levels**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#levels)
+      1. [**Achievement Index**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-index)
+      2. [**Level Index**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#level-index)
       3. [**Passwords**](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#passwords)
 
 # Overview
@@ -53,8 +53,8 @@ This page provides a full guide for completing Crash Bandicoot and unlocking all
 * [What Next](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next) provides some recommendations of what to do next, if you want more Crash after completing this set.
 
 * [Index](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#index) provides an index of useful information; 
-     * [A complete recording of the game in full, following the above guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#video-guide)
-     * [An index of each level with useful information, such as the number of boxes, and the gem requirements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#levels)
+     * [An index of each achievement, in case you want to review the full list in full or find a specific achievement in this guide.](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-index)
+     * [An index of each level with useful information, such as the number of boxes, and the gem requirements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#level-index)
      * [A list of passwords for progress made in the video guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#passwords)
 
 # **Achievement Roadmap**
@@ -123,6 +123,8 @@ There are three levels where this achievement is possible:
  * If you do not have access to the game manual, The Video Games Museum has uploaded a copy which can be accessed, [here](https://www.video-games-museum.com/en/manual/Playstation/11941_us-Crash-Bandicoot.pdf).
 
 # **Achievement Guide**
+
+[A full video playthrough of this guide can be found on YouTube](https://www.youtube.com/watch?v=oUWUDBJSUfc). Unfortunately, GitHub does not support embedding YouTube videos.
 
 ## **N. Sanity Island**
 
@@ -1045,11 +1047,10 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
      * [Crash Bandicoot 4: It's About Time](https://us.shop.battle.net/en-us/product/crash-bandicoot-4) is a brand new game, and is arguably one of the largest and hardest in the series.
 
 # Index
-## Video Guide
 
-< This section will include a video of the playthrough as described, above. The video has been completed, and is just pending upload. >
+## Achievement Index
 
-## Levels
+## Level Index
 
 < This section will include an index of each level, the gem requirements and the bonus availabilities. >
 
