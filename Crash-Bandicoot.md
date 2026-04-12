@@ -1186,7 +1186,7 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
      * [Crash Team Racing Nitro-Fueled](https://en.wikipedia.org/wiki/Crash_Team_Racing_Nitro-Fueled) is a remaster of the racing spin-offs, including the entire first game and content from the other two.
      * [Crash Bandicoot 4: It's About Time](https://us.shop.battle.net/en-us/product/crash-bandicoot-4) is a brand new game, and is arguably one of the largest and hardest in the series.
 
-# Indicies
+# Indices
 
 ## Achievement Index
 
