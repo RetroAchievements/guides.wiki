@@ -48,14 +48,14 @@ This page provides a full guide for completing Crash Bandicoot and unlocking all
 
 * [Tips](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#tips) provides useful information about the game. We would recommend you review this section, regardless; especially if you do not have access to the game manual, which is otherwise the only source for information you are expected to have.
 
-* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-guide) provides a walkthrough of the game. Note that we do not go into details for how to beat each level. You will find information on the first time dealing with enemies, tips for hidden boxes, tips for the required bonus tokens and tips for handling the boss fights.
+* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-guide) provides a walkthrough of the game. Note that we do not go into details for how to beat each level. You will find information on the first time dealing with enemies and obstacles, tips for hidden boxes, tips for the required bonus tokens and tips for handling the boss fights. Each level includes at least three screenshots which demonstrate main points; you can open the images to a new tab, and click on them to see them in larger resolution.
 
 * [What Next](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#what-next) provides some recommendations of what to do next, if you want more Crash after completing this set.
 
 * [Index](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#index) provides an index of useful information; 
-     * [An index of each achievement, in case you want to review the full list in full or find a specific achievement in this guide.](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-index)
-     * [An index of each level with useful information, such as the number of boxes, and the gem requirements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#level-index)
-     * [A list of passwords for progress made in the video guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#passwords)
+     * [An index of each achievement, in case you want to review the full list in full or find a specific achievement in this guide.](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#achievement-index).
+     * [An index of each level with useful information, such as the number of boxes, and the gem requirements](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#level-index).
+     * [A list of passwords for progress made in the video guide](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#passwords).
 
 # **Achievement Roadmap**
 
@@ -124,9 +124,9 @@ There are three levels where this achievement is possible:
 
 # **Achievement Guide**
 
-[A full video playthrough of this guide can be found on YouTube](https://www.youtube.com/watch?v=oUWUDBJSUfc). Unfortunately, GitHub does not support embedding YouTube videos.
-
 It is also worth noting that this guide was written while playing the NTSC-U version of the game on DuckStation 0.1-10903 (Windows 11). As previously mentioned, there are some small differences in the regional versions of the game (especially the NTSC-J); and there may be slight differences in how the game behaves on alternate platforms, emulators or DuckStation versions.
+
+[A full video playthrough of this guide can be found on YouTube](https://www.youtube.com/watch?v=oUWUDBJSUfc).
 
 ## **N. Sanity Island**
 
@@ -309,7 +309,7 @@ Ahead there will be three Crash boxes floating in the air; just bounce off one t
 _Collect 3 Brio's Tokens and reach at the end of his Bonus Round_
 </pre></big>
 
-<img width="1097" height="604" alt="Crash collecting the first Brio token above an arrow box in 'Rolling Stones'. | The second Brio token, sitting amongst some TNT boxes in 'Rolling Stones'. | Crash has collected all three Brio tokens in 'Rolling Stones"\. | Crash bouncing over the first set of TNT boxes in the first Brio bonus. | Crash jumping over the wall of TNT boxes in the first Brio bonus. | Crash has reached the end of the Brio bonus in 'Rolling Stones'." src="https://github.com/user-attachments/assets/d7090604-ac60-4032-8bdd-795135c5bc70" />
+<img width="1097" height="520" alt="Crash collecting the first Brio token above an arrow box in 'Rolling Stones'. | The second Brio token, sitting amongst some TNT boxes in 'Rolling Stones'. | Crash has collected all three Brio tokens in 'Rolling Stones"\. | Crash bouncing over the first set of TNT boxes in the first Brio bonus. | Crash jumping over the wall of TNT boxes in the first Brio bonus. | Crash has reached the end of the Brio bonus in 'Rolling Stones'." src="https://github.com/user-attachments/assets/d7090604-ac60-4032-8bdd-795135c5bc70" />
 
 ### Hog Wild 
 
@@ -357,17 +357,15 @@ When you complete this level, you will also move on to the second island.
 
 ### Up the Creek
 
-**Up the Creek contains 15 boxes. There are no coloured gem paths. This level contains a Tawna bonus round.**
+Boxes: 15 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: Tawna
 
 This is the second water level, but contains no new enemies or obstacles.
 
-For most part, just keep moving forward and breaking the boxes as you go. Time your jumps with the grey-leaved Venus fly traps, so you do not get caught when they snap shut. Note that the monkey returns in this level, but this time, he stops and beats his chest in the middle of the platform. When you come to the two Venus fly traps, start jumping across just as the grey-leaved plant snaps shut and you will make it through without issue.
+The only hidden boxes can be a bit tricky, and require backtracking. To start with, you will find a ! box that you will need to trigger after crossing a bridge of lily pads. Wait for the lily pads to raise back out of the water, and run back to the slippery log.
 
-There is only two tricky boxes in this level; you will eventually cross a line of lily pads and come to a platform with a ! box to the left. Jump on the ! box, and stand on the very edge of the platform closest to the camera. We will need to backtrack a short distance; so wait for the lily pads to rise back out of the water, and return back to the slippery log.
+Directly below the waterfall, you will see some new lily pads, and two boxes to the left. **Jump down from half way down the log**, as jumping from the top can lead to you clipping through the platforms. Trigger the TNT box, and quickly bounce back up to the slippery log.
 
-Directly below the waterfall, you will now see some lily pads, with a TNT box and an arrow box to the left. **Do not jump down from the top**, as Crash can clip straight through. Instead, slide half way down the log, and jump across to the right side of the lily pads. Head left under the log for an extra life, than jump on the TNT to start its countdown before immediately using the arrow box to high bounce back up to the slippery log. The TNT box explosion will break the arrow box.
-
-Make your way forward and into the exit teleporter for the next achievement.
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89281.png">
 
@@ -376,17 +374,18 @@ Make your way forward and into the exit teleporter for the next achievement.
 _Destroy all the boxes from Up The Creek and collect the gem_
 </pre></big>
 
+<img width="1097" height="290" alt="Crash waiting for the lily pads to return after triggering the ! box in 'Up the Creek'. | Walking back down the slippery log, we can see two new boxes have appeared to the left. | Crash bouncing back up to the slippery log after triggering the TNT box countdown on the hidden boxes in 'Up the Creek'." src="https://github.com/user-attachments/assets/efcd85b7-469f-46d3-a512-9f7bf2d33109" />
+
 ### Ripper Roo
 
-Up next is our second boss fight. Normally, Ripper Roo will bounce around nine separate platforms while TNT boxes float down from the river. Your objective would be to start the countdown on one of the TNT boxes by bouncing on it, and timing it so it goes off while Ripper Roo is on an adjacent platform. Once again, we are going to be taking advantage of our masks to speed run this in 40 seconds. This is considerably easier than the Papu Papu fight, as it requires almost no skill at all.
+Ripper Roo is our second boss fight. Normally, you will need to avoid him as he jumps between platforms, and time TNT explosions with his landing on neighboring platforms. However, once again we need to go fast, as we will need to defeat him in 40 seconds.
 
- 1. To start with, hop to the lower-left platform, and up to the middle-left platform. Ripper Roo should be standing in the centre; as soon as the TNT crate floats down, spin it. You will both take a hit.
- 2.  Wait for Ripper Roo to recover, and jump over to your platform. At the same time, jump across to the centre platform (if you do not do this, he will take a different path). Stand on the right side, and wait for Ripper Roo to land on the middle-right platform. There should already be a TNT crate between you; spin it to deal another hit to both of you.
- 3. This last one is where we need timing. Ripper Roo only has one hit point left; but so do you, so we have to do this properly. Stay in the middle, as Ripper Roo will only hop around the outside platforms. As Ripper Roo reaches the top-centre platform, a TNT crate should just be floating down to your left. Just as it docks to your left, you want to be triggering the count down. If done correctly, Ripper Roo will land on the middle-left platform just as it goes off (make sure you are not standing on the centre platform so you do not get caught in the blast), dealing the final hit point.
+Luckily, we can cheese the first two hits by immediately setting off the TNTs and tanking the explosions with our masks, and Ripper Roo's positions will always be the same:
+ 1. For the first hit, get to the centre-left platform, and spin the TNT as it floats between you and Ripper Roo.
+ 2. For the second hit, wait for Ripper Roo to jump from the middle platform to the platform you are on, and jump across to the middle to avoid him. Spin the TNT that floats down on the right once he is on the platform to your right.
+ 3. For the third hit, we need to do this the old fashioned way. Luckily, Ripper Roo will not jump to the middle platform, so stay where you are. Wait for Ripper Roo to jump from the platform above you to the platform on your right, and as he does this, jump on the TNT to your left. As Ripper Roo leaves the platform on the right, jump across to it to avoid the blast.
 
-<img width="624" height="445" alt="Spinning to immediately detonate the first TNT crate in order to score the first hit against Ripper Roo." src="https://github.com/user-attachments/assets/dbe6654f-9f8f-4217-ad5a-a5a29730776b" />
-
-As before, you should immediately unlock the achievement for defeating the boss in 40 seconds. The achievement for simply beating him should unlock when you get to the map. If you get to the map and have missed one, just replay the fight.
+The bonus achievement should pop once you beat Ripper Roo; with the main achievement popping when you return to the map. If you miss the bonus achievement, just try again until you get it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/197566.png">
 
@@ -402,29 +401,32 @@ _Defeat Ripper Roo in under 40 seconds_
 _Defeat Ripper Roo_
 </pre></big>
 
+<img width="1097" height="260" alt="Ripper Roo bouncing in to the fight in 'Ripper Roo'. | Crash has spun a TNT box to damage Ripper Roo in 'Ripper Roo'. | Ripper Roo defeated in 'Ripper Roo'. " src="https://github.com/user-attachments/assets/13d2e1bc-4077-4a0a-bfae-52b83463b9ac" />
+
 ### The Lost City
 
-**The Lost City contains 31 boxes. This level contains no coloured gem paths, and the green geme. This level contains a Tawna bonus level and a Brio bonus level.**
+Boxes: 31 **|** Gem Colour: Green **|** Gem Requirements: None  **|** Bonuses: Tawna + Brio
 
-There are three enemies and one obstacle introduced in this level:
- * **Green Leaping Lizards** will jump between several spots. You can jump on them or spin them in the air; but on the ground, spinning will knock you back.
+This will be your first coloured gem unlock; but be warned - the level is especially tricky. Just take your time as you make your way through, especially when dealing with the bats.
+
+There are three enemies and three obstacles introduced in this level:
+ * **Green Leaping Lizards** will jump between several spots. Spinning them on the ground will knock you back.
  * **Red Leaping Lizards** behave similar to the green variety, except they will actively move towards you.
- * **Bats** will fly between two spots, and are best completely avoided. The paths are always marked by two hanging bats; spin them away to stop the rest from respawning.
- * **Iguanas** will move back and fourth along platforms, and will need to be jumped on, as spinning them will knock you back.
- * **Pushing Walls** will push out from the wall, knocking you off the level. Easy to avoid in singles, but dangerous in multiples. Just be patient, and learn the patterns before proceeding.
- * **Alternating Platforms** will pop in and out of the wall in sequence. The will always do this in alternating pattern, so it is just about learning the rhythm for jumping across them till the end.
+ * **Bats** will fly between two spots. Avoid them. They will stop appearing if you spin away the bats hanging on either side of their paths.
+ * **Iguanas** will move back and forth along platforms. Spinning them will knock you back.
+ * **Pushing Walls** will push out from the wall, knocking you off the level. Watch for the patterns before tackling groups.
+ * **Alternating Platforms** will pop in and out of the wall in a sequence. Most just require you immediately hopping to the next in the pattern; but some will create bridges that you need to run across.
  * **Swinging Platforms** look like a bridge made up of disconnected pieces; however, they will quickly swing and knock you off. Either jump as soon as you land, or stick to the middle piece where it is stable.
- * **Cascading Platforms** act like alternating platforms, but form a bridge, popping in and out in a cascading pattern. Just be quick crossing them, and be ready to jump when they start to withdraw.
 
-This level starts with a difficult jump; to the left, you will see two boxes behind a wall of metal boxes. You will need to jump into the foreground and around the wall to reach them. Since you need to break both boxes, you will need to do this a second time to make your way back. Don't forget the mask in the hole in the wall directly behind you.
+To start with, you will need to get behind the wall of steel boxes to your left. The only way to do this is to towards the camera and back around; you will need to do this both ways, since you need to break the arrow box.
 
-Keep moving to the right, and drop down into the open areas where applicable to hide from bats. When you do this the first time, make sure you don't miss the box slightly hidden to the right in the hole in the wall directly behind you, and the bounce box in the hole in the wall directly behind the second hanging bat.
+As you keep moving, be sure to grab the boxes hidden in the alcoves in the wall. There is an alcove after your first set of bats with a bounce box - high bounce off it to reach a ! box hidden above, as it will reveal a box, ahead.
 
-When climbing up the first set of alternating platforms, be sure to jump down onto the ! box to the left (watch out for the torch). Once at the top, you will be able to take a path into the background and to the right to break a bunch of boxes that have now been revealed.
+When climbing up the first set of alternating platforms, be sure to jump down onto the ! box to the left. This will reveal a series of boxes in the background, at the top.
 
-After you pass the set of three and two pushing walls, you will reach a section with a green leaping lizard. You will need to high bounce off of it to reach the ? box, above. This is best done when it is directly underneath the box. After the pass the next green leaping lizard, the next one after is needed to hit the ! box, above. Again, this is best done when it is directly underneath. The boxes that appear will automatically break.
+There are two boxes in the second half of the level that can not be reached without jumping on leaping lizards. It is easiest to wait for the lizards to land directly underneath them.
 
-Reach the exit teleporter for the next achievement.
+Once you unlock the green gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89282.png">
 
@@ -433,21 +435,25 @@ Reach the exit teleporter for the next achievement.
 _Destroy all the boxes from The Lost City and collect the gem_
 </pre></big>
 
+<img width="1097" height="520" alt="Crash jumping behind a wall of steel boxes in 'The Lost City'. | Crash triggering a hidden ! box in an alcove in 'The Lost City'. | Crash landing on a ! box as he climbs to the next storey in 'The Lost City'. | Crash moving into the background to access some hidden boxes in 'The Lost City'. | A green leaping lizard lands directly underneath a box, the optimal position to bounce off it to reach the box in 'The Lost City'. | Crash has bounced off a green leaping lizard, and is about to hit a ! box directly above in 'The Lost City'." src="https://github.com/user-attachments/assets/82258b63-ef8f-4859-87dc-b6d22842a757" />
+
+***Now that you have the green gem, you can return to "[Jungle Rollers](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#jungle-rollers-1)" and unlock the respective gem at any time.***
+
 ### Temple Ruins
 
 Boxes: 67 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
 
-This is our first level where we can earn the missable achievement; as such, we are going to avoid the boxes for this run. We are going to collect the gem during the backtracking section, but feel free to replay the level straight away.
+This is our first level where we can earn the missable achievement; as such, we are going to avoid as many boxes as we can. Try to favour jumping on enemies, so as to not spin them into nearby boxes.
 
 This level introduces two enemies and two obstacles:
- * **Spiders** will drop down from the ceiling, and can be spun away or jumped on. They are sometimes needed for platforming.
- * **Snakes** will appear out of tell-tale spots in the ground, and will bite at you like the man-eating plants from earlier. They can be spun away or jumped on.
- * **Spear Traps** are sections you have to move through with spears that will periodically stick out. Watch for the timing, and progress when it is safe.
- * **Crushing Walls** appear in sections where you are moving towards the background, and will snap shut to crush you. Again; watch for the timing, and progress when it is safe.
+ * **Spiders** will drop down from the ceiling, and are sometimes needed for platforming.
+ * **Snakes** will appear out of holes in the ground, and act in the same way as the man-eating plants from earlier.
+ * **Spear Traps** are archways filled with spears that will periodically stick out.
+ * **Crushing Walls** are sections of wall that slam shut.
 
-Our first objective is to reach the end with at least 50 boxes left unbroken. We still need to do this without dying; but this shouldn't be too hard. Just take it slow, and watch the traps to work out the right times. Whenever possible, you want to jump on top of your enemies, so that you do not accidentally spin them into boxes.
+Just take it slow, and try not to hit any boxes. You can also avoid the checkpoints, since we still need to beat the level without dying to reach the completion screen.
 
-When you hit the end teleporter, you will unlock the only missable achievement. 
+Once you complete the level with 50 missed boxes, you will earn the next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89309.png">
 
@@ -456,49 +462,51 @@ When you hit the end teleporter, you will unlock the only missable achievement.
 _Complete a stage missing at least 50 boxes at the results screen_
 </pre></big>
 
+<img width="1097" height="260" alt="Crash jumping towards a snake in 'The Lost Ruins', to avoid spinning it into some nearby boxes. | Crash waiting for a crushing wall to open, with some bats flying above, in 'The Lost Ruins'. | The completion screen for 'The Lost Ruins' showing all 67 boxes as missed." src="https://github.com/user-attachments/assets/7779e372-4839-47f5-8619-ecdf5d17cd7c" />
+
+***This guide leaves the clear gem from this level until [later](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#temple-ruins-1), but there is nothing to stop you from earning it, now.***
+
 ### Road To Nowhere
 
-**Road to Nowhere contains 33 boxes, but requires the red gem for full completion. This level contains a Tawna bonus round.**
+Boxes: 33 **|** Gem Colour: Clear **|** Gem Requirements: Red  **|** Bonuses: Tawna
 
-This is one of the two levels where Crash has to progress along a broken bridge, which includes one unique enemy and one unique obstacle.
- * **Hogs** may run back and forth along sections of the bridge, and are completely invulnerable. Time yourself and jump over them as the run at you.
- * **The Bridge** is made up of four types of planks, which determine how you can maneuver it.
-    * **Light Planks** are solid, and are safe to step on.
-    * **Dark Planks** can only be stepped on for a moment before they fall. Either run across these quickly, or jump off as soon as you land.
-    * **Cracked Planks** are completely unsafe. They will fall the second you touch them, taking you with them.
-    * **Light-Blue Planks** are icy; if you stand on them for more than a moment, you will slide off.
+This is the first of two bridge levels, and will seriously test your platforming skills. Crash has to make it across a bridge that is falling apart. If you gotta go fast, you can run along the rope hand rails; but it is easy to fall off.
 
-These levels will really test your platforming skills; but with practice, they are not too hard. If you are really good, you can even balance on the rope to the sides and run directly to the end of the section - just keep in mind that standing on them can be temperamental.
+This level introduces one unique enemy, and the bridge is made up of four different planks with most acting as obstacles:
+ * **Hogs** will run back and forth along sections of the bridge, and are completely invulnerable. Avoid at all costs.
+ * **The Bridge** is made up of four types of planks:
+    * **Light-Brown Planks** are solid, and are safe to step on.
+    * **Dark-Brown Planks** can only be stepped on for a moment before they fall. Either run across these quickly, or jump off as soon as you land.
+    * **Cracked Planks** will fall the moment you step on them. Avoid them.
+    * **Light-Blue Planks** are icy; and act like slippery platforms. Jump off quickly or you will fall off.
 
-You might find your first tricky TNT puzzle, here; since you will immediately come to a ? box wedged between two TNTs, with no real way around. With a jump and a well timed spin, you can break this box without breaking the TNT, but if you fail - that is what the Witch Doctor box just before it was for.
+Towards the end, you will need to high bounce off turtle shells to make the jumps. Make sure you do not spin the shells away, or you will be forced to balance along the rope hand rails. If you set up a shell too far from where you need it to be, just wait and the turtle will resume walking around.
 
-Towards the end, you will need to high bounce off turtle shells to make the jumps. Some will already be prepared for you; others will come in the form of turtle enemies. Make sure you do not spin them away or you will be forced to use the ropes. If you bounce on a turtle that is too far away from the ledge, just give it a moment and it will come back out of its shell and keep moving.
-
-Keep moving forward until you reach the exit teleporter.
+<img width="1097" height="260" alt="Crash is looking forward at the four different plank types in 'Road to Nowhere' | Crash is standing on a rope hand rail in 'Road to Nowhere'. A hog is sitting and staring at him, unable to reach him at that height.' | High bouncing off a turtle shell in 'Road to Nowhere'." src="https://github.com/user-attachments/assets/1b1e0f40-25c3-4405-bedd-5b4fb9e7aa96" />
 
 ### Boulder Dash
 
 Boxes: 35 **|** Gem Colour: Clear **|** Gem Requirements: Purple **|** Bonuses: None
 
-This is another level where you are chased by boulders. It is a little more difficult than the previous chase level, but there are no new enemies or obstacles. Like before, you generally want to stay in the middle, jumping over the obstacles. You will start to run into some moving platforms that move side to side; but you should be able to accommodate for their position as you jump across.
+The second boulder chase level adds more complexity to the obstacles; but you do not need to collect all of the boxes or beat it without dying, for now.
 
 You only have single Wumpa fruits to help guide you through the wooden barriers; but if you follow them, you will still find your way through without much difficulty. Just keep pushing forward until you hit the exit teleporter.
 
+<img width="1097" height="260" alt="Crash using the Wumpa fruit as a guide to move between a complex series of wooden barricades in 'Bounder Dash'. | 'Boulder Dash' combines paths of wooden fences and barricades to add more difficulty to the level. | When the platforms start falling away as you pass them, you are nearing the end of 'Boulder Dash'." src="https://github.com/user-attachments/assets/06332943-4543-4842-8ce0-cd0350f494a0" />
+
 ### Sunset Vista
 
-**Sunset Vista contains 50 boxes. There are no coloured gem paths. This level contains a Tawna bonus round and a Cortex bonus round.**
+Boxes: 50 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: Tawna + Cortex
 
-This level contains the first Cortex bonus, which will give us the key for "Whole Hog". We will be unlocking this level, but we will not be completing it until the second half-playthrough. You could also theoretically use this level to unlock the missable achievement; but that would require breaking absolutely no boxes, which is an unnecessary challenge.
+This level contains the first Cortex bonus, which gives us the key for "Whole Hog". It also contains enough boxes to unlock [Bandicoot Abuse](https://retroachievements.org/achievement/83004), but since you need to leave every single box unbroken, we recommend completing this on [one of the other two levels](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#missable-achievements).
 
-There are no new enemies or obstacles in this level. However, this level does add a lot of complexity by combining obstacles. As long as you take your time making your way through, you won't have too much trouble. Be patient - wait out bat patrols in the lower sections, and stop and observe obstacle patterns to work out the timing. Be sure to check the holes in the wall for boxes just out of view; most of the hidden boxes will come naturally by seeking out the Cortex bonus round.
+As long as you ensure you grab the boxes in the alcoves in the wall, the hidden boxes will come naturally when collecting the Cortex tokens:
 
-You will find the Cortex tokens in the following places:
+ 1. The first token is in a ? box that is initially outlined in the background on the second storey. To the right, you will see the ! box in the sky. Lure the red leaping lizard closer from the right, and use it to bounce up and trigger the ! box.
+ 2. The second token is in the air above a group of pushing walls. As soon as you pass the group of four pushing walls, high bounce off the box in the middle to jump over the next group and reach the token.
+ 3. The third token is in a ? box that is hidden in the background. After the two sets of platforms that spin around, you will see a section in the background with a life. Jump across and collect it, and head left to find the box.
 
- 1. When you climb up to the second story, coax the red leaping lizard on the right across to the left, and high bounce off of it to hit the ! box that is slightly visible in the sky. This will reveal a group of boxes in the background, including a ? box with your first token.
- 2. Further along, you will find a set of four pushing walls grouped together. As soon as the entire lot withdraw into the wall, run through, and high bounce along the boxes to jump up and over part of the next pushing wall, collecting the second Cortex symbol as you go. Keep moving to avoid the second half of the pushing wall set.
- 3. After the two sets of platforms that spin around, you will see a section in the background with a life. Jump across and collect it, and head left. You will find a hidden ? box with the third Cortex symbol.
-
-The first Cortex level is actually not that hard. Just keep moving to the right, jumping the gaps, and bouncing along the platforms of TNT as you go. You will reach two walls of boxes; quickly jump and spin them until you get down to two boxes, so that you can jump on top and use them to jump across. When you get to the end, Cortex will fly off, dropping a key. **Make sure you grab the key before jumping into the teleporter**.
+The first Cortex level isn't that hard. Just keep moving to the right, jumping to spin and break and boxes that block your path. Do this quickly so you do not get caught in the TNT box explosions. Before you exit, **make sure you grab the key before jumping into the teleporter**. This will unlock your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89299.png">
 
@@ -507,7 +515,7 @@ The first Cortex level is actually not that hard. Just keep moving to the right,
 _Find The Key in Sunset Vista_
 </pre></big>
 
-Make your way to the end, breaking all the boxes along the way, for the next achievement.
+Once you unlock the clear gem, you will earn your next achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/89286.png">
 
@@ -516,15 +524,21 @@ Make your way to the end, breaking all the boxes along the way, for the next ach
 _Destroy all the boxes from Sunset Vista and collect the gem_
 </pre></big>
 
+<img width="1097" height="520" alt="Crash is luring a red leaping lizard closer to help reach a ! required to reveal some hidden boxes in the background in 'Sunset Vista'. | Crash is bouncing along some boxes to reach the second Cortex token in 'Sunset Vista'. | Crash is jumping into the background to collect a life in 'Sunset Vista'; directly to the left is a hidden ? box with the third Cortex token. | Crash is jumping away from the first bridge of TNT boxes in the first Cortex bonus round. | Crash is jumping away as the second bridge of TNT boxes explode in the first Cortex bonus round. | Cortex is fleeing, dropping the key to 'Whole Hog' in the first Cortex bonus round." src="https://github.com/user-attachments/assets/74cb8eb3-2b76-4d4d-837c-d153ad698aea" />
+
+***You now have the key to access "[Whole Hog](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot#whole-hog)", which can be accessed by branching off from "Boulder Dash". We will come back to complete this, later, but feel free to complete it at any time.***
+
 ### Koala Kong
 
-For this boss fight, Koala Kong will sit in the background, and throw boulders and TNT at you. To defeat him, you have to avoid both until he throws a particularly heavy boulder at you. Spin the boulder back at him to deal damage; but make sure he does not get shielded by the moving mine carts. Now to make things more interesting; for the second achievement, you need to do all of this without getting hit, and without jumping.
+Koala Kong is our third boss fight. Koala Kong will stay in the background, throwing boulders and TNT boxes at us. Periodically, he will throw a heavy boulder, which we can spin to throw back at him. We need to defeat him without jumping or getting hit for the bonus achievement; if you do either, just exit to the map and try again.
 
-This challenge can seem a little bit random, and in my opinion, is the hardest of the boss challenges. For one, the TNT does not always drop in the same place, so bad timing can literally get you stuck between two TNT. If this happens, all you can do is exit to the map and retry. The boulders Koala Kong throws (at least the fast ones) also appear to hit you a lot easier if you are running from the left of the screen to the right; so it helps to stick to the right, and run to the left as he throws.
+To start with, you want to always keep moving. The boulders are easier to avoid when running left; so try and run left as he throws them, and run back to the right immediately after.
 
-<img width="624" height="445" alt="Koala Kong flexing shortly before Crash spins the first heavy boulder ack at him." src="https://github.com/user-attachments/assets/a3deca4a-20b1-4cbe-9434-f2334636fe3a" />
+When the heavy boulders come at you, make sure to spin them back when there are no mine carts shielding Koala Kong. They will automatically hit back at him, so there is no need to push them around.
 
-You can move the heavy boulders around by pushing them; but it does not matter. They will automatically be spun back at Koala Kong. Once you do this four times, he will be defeated. Just like the others, the bonus achievement should pop straight away, with the standard achievement popping back at the map. If you miss the bonus achievement, just retry until you get it.
+The TNT boxes can drop at slight random; but if you get wedged between them, move towards the camera to walk around them. Hug the walls to avoid the blasts.
+
+The bonus achievement should pop once you beat Koala Kong; with the main achievement popping when you return to the map. If you miss the bonus achievement, just try again until you get it. This also marks the completion of Wumpa Island.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/197567.png">
 
@@ -539,6 +553,8 @@ _Defeat Koala Kong without jumping and without taking damage (don't press jump d
 [Koala Konked (10)](https://retroachievements.org/achievement/82941)
 _Defeat Koala Kong_
 </pre></big>
+
+<img width="1097" height="260" alt="Koala Kong flexing before the start of the fight in 'Koala Kong'. | Koala Kong carrying a heavy boulder to throw at Crash in 'Koala Kong'. | Koala Kong defeated in 'Koala Kong'." src="https://github.com/user-attachments/assets/b1454085-6f45-40ae-a70a-1c728dae60f7" />
 
 ## Cortex Island
 
@@ -922,7 +938,7 @@ Once you unlock the clear gem, you will earn your next achievement.
 _Destroy all the boxes from Native Fortress and collect the gem_
 </pre></big>
 
-### Temple Ruins
+### The Lost Ruins
 
 Boxes: 67 **|** Gem Colour: Clear **|** Gem Requirements: None  **|** Bonuses: None
 
