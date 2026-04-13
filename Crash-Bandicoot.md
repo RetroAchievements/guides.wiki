@@ -1179,7 +1179,7 @@ Want more Crash Bandicoot, and looking for what to do next? Well.. there are ple
      * **PAL:** D0011DD2 3404 | 80011DD0 0022
      * You won't see them, but this level does have bonus tokens. There is no actual bonus round, so the game will freeze when you collect the third token.
 
- * There are many more games in the [Crash Bandicoot Series](https://retroachievements.org/hub/5342?filter%5Bsubsets%5D=only-games&sort=-playersTotal) - the next one in the series is [Crash Bandicoot 2: Cortex Strikes Back](https://retroachievements.org/game/10432). It is worth noting that the next one reduces the difficulty quite a bit - no more deathless runs!
+ * There are many more games in the [Crash Bandicoot Series](https://retroachievements.org/hub/5342?filter%5Bsubsets%5D=only-games&sort=-playersTotal) - the next one in the series is [Crash Bandicoot 2: Cortex Strikes Back](https://retroachievements.org/game/10432). It is worth noting that the next one reduces the difficulty quite a bit - no more deathless runs! That is.. unless you are going for the achievements.
 
  * There are actually some next-gen Crash Bandicoot games that have come out more recently!
      * [Crash Bandicoot N. Sane Trilogy](https://en.wikipedia.org/wiki/Crash_Bandicoot_N._Sane_Trilogy) is a complete remake of the original three titles. There are a few minor changes - *they actually took away the deathless requirement for clear gems*.
