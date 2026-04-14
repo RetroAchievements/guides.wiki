@@ -1,111 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><!-- obsidian --><h1 data-heading="**Retro Achievements Guide** <br> 🔶 ***Jesus: Kyoufu no Bio Monster*** <sub><sup> (NES) </sup></sub>"><strong>Retro Achievements Guide</strong> <br> 🔶 <strong><em>Jesus: Kyoufu no Bio Monster</em></strong> <sub><sup> (NES) </sup></sub></h1>
-<p align="center">
-  <img width="600" height="280" src="https://s3.retroachievements.org/game/screenshots/183/1831037646/88a3427a3abfe6cb37ddb7f8c7e4ea1d9301b9be/backfill-qcj6050n23eg6BFBGEQ.png">
-</p>
-<hr>
-<p>This guide provides a step-by-step walkthrough of this short visual novel, along with passwords in case you encounter a softlock or game freeze, and simple maps of the ship layout for ease of navigation.</p>
-<h3 id=ToC> 📑 Table of Contents</h3>
-<ul>
-<li>💎 <strong><a href="#AchievementGuide" data-href="#AchievementGuide" class="internal-link">Achievement Guide</a></strong>
-<ul>
-<li>🏆 <em><a href="#Story_Walkthrough" data-href="#Story_Walkthrough" class="internal-link">Story Walkthrough</a></em></li>
-</ul>
-</li>
-<li>📜 <strong><a href="#Credits" data-href="#Credits" class="internal-link">Credits</a></strong></li>
-</ul>
-<h1 id=AchievementGuide>
-    💎 Achievement Guide
-</h1>
-<img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/108793.png" alt="Jesus: Kyoufu no Bio Monster - RetroAchievements Mastery Icon">
-<pre><code>Set consists of 12 achievements worth 35 points
-
-Set released on 16 February 2024
-</code></pre>
-<h3 id=WalkthroughsResources>
-    📜 Walkthroughs & Resources
-</h3>
-<h4 data-heading="📚 Guides &#x26; Walkthroughs">📚 Guides &#x26; Walkthroughs</h4>
-<ul>
-<li><strong><a href="https://gamefaqs.gamespot.com/nes/579413-jesus-kyoufu-no-bio-monster/faqs/45233" class="external-link" target="_blank" rel="noopener nofollow" aria-label="https://gamefaqs.gamespot.com/nes/579413-jesus-kyoufu-no-bio-monster/faqs/45233" data-tooltip-position="top">GameFAQs Guide and Walkthrough by odino</a></strong></li>
-</ul>
-<h4 data-heading="🎮 Playthroughs &#x26; Longplays">🎮 Playthroughs &#x26; Longplays</h4>
-<ul>
-<li><strong><a href="https://www.youtube.com/watch?v=9jrvuwBL5UM" class="external-link" target="_blank" rel="noopener nofollow" aria-label="https://www.youtube.com/watch?v=9jrvuwBL5UM" data-tooltip-position="top">Longplay by SaikyoMog</a></strong></li>
-</ul>
-<h3 data-heading="🧠 General Advice (Before Starting a New Game)">🧠 General Advice (Before Starting a New Game)</h3>
-<p>Jesus is a short visual novel / adventure during which you'll navigate and interact with the game through menus.</p>
-<p>Both a text walkthrough and video longplay guide are linked, though they both reference a different fan translation patch, so names of characters or menu options may be worded differently. For this RAGuide, I've tried to match the naming/language used throughout the RA-supported patch (3 Days Later Rev 2 by Stardust Crusaders).</p>
-<p>At most points throughout the game, you can press the SELECT button to receive a password. I've included passwords below for major story progression points, for use in the case that your game crashes or you encounter a softlock or game freeze (remember not to use passwords in hardcore unless you've reached that point yourself on hardcore).</p>
-<div class="callout" data-callout="important" data-callout-fold="" data-callout-metadata=""><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner">Important</div></div><div class="callout-content">
-<p>Be sure to grab the English translation and compatibility patch from RAPatches, as it is the only supported hash for this title.  </p>
-<p><a href="https://github.com/RetroAchievements/RAPatches/raw/main/NES/Translation/English/6295-Jesus-English.zip" class="external-link" target="_blank" rel="noopener nofollow">https://github.com/RetroAchievements/RAPatches/raw/main/NES/Translation/English/6295-Jesus-English.zip</a></p>
-</div></div>
-<h4 data-heading="🗺 Map of the Comet">🗺 Map of the Comet</h4>
-<p>There are four circular floors plus the airlock. As each floor is circular, continuing to walk in one direction will bring you back around. Elevator is always on the left and each room will be on the right.</p>
-<ul>
-<li>Floor 1
-<ul>
-<li>Elevator</li>
-<li>Control Room</li>
-<li>Cockpit</li>
-</ul>
-</li>
-<li>Floor 2
-<ul>
-<li>Elevator</li>
-<li>Sampling Room</li>
-<li>Machinery Room</li>
-<li>Research Lab</li>
-<li>Computer Room</li>
-</ul>
-</li>
-<li>Floor 3
-<ul>
-<li>Elevator</li>
-<li>Captain's Room</li>
-<li>Helene's Cabin</li>
-<li>Vargas' Cabin</li>
-<li>Bellini's Cabin</li>
-</ul>
-</li>
-<li>Floor 4
-<ul>
-<li>Elevator</li>
-<li>Engine Room</li>
-<li>Freezer</li>
-<li>Armory</li>
-<li>Storehouse</li>
-</ul>
-</li>
-<li>Airlock</li>
-</ul>
-<hr>
-<h1 id=Story_Walkthrough>
-    🏆 Story Walkthrough <i><sub><sup>(12 achievements - 35 points)</sup></sub></i>
-</h1>
-<p>All achievements are tied to story progression, with one missable which is tied to an optional scene. These are all covered in sequential order below, with step-by-step instructions to ensure you unlock them all along the way.<br><br>Note that this game can be pretty finnicky about you completing specific actions before progressing. If at any point you get stuck and unable to proceed, retrace your steps with this guide to ensure you've completed all actions exactly as specified.</p>
-<h3 data-heading="Story Walkthrough Achievement List">Story Walkthrough Achievement List</h3>
-
-Title | Guidance & Insights
--- | --
-Full Crew | Talk to every crew members and watch the ship launchUpon starting your playthrough, an introductory cutscene plays after which you'll be speaking to the commander.- Move > Rec Room- Give (gives ID card)- Move > Helene Room- Give (gives ID card to Helene)- Speak (listen to music)- Look- Move (interrupted by FOJY)- Move > Rec Room- Give (gives ID card to Roger Curzon)- Move > Helene Room- Look (notice FOJY gone)- Move > Sickbay- Give (gives ID card to Fanghua)- Move > Helene Room- Speak (interrupted by FOJY again)- Move > Lobby- Give (give ID cards to Wilhelm Heiler and Ivan Milakov)- Move > Sickbay- Look - repeat 3 times until she says you "look concerned"- Speak- Move > Bellini Room- Give (give ID card to Bellini)- Move > Ali's OfficeAt this point a cutscene will play and this achievement will unlock.
-First One Down | Find Vargas in the CometPassword at beginning of this section: PFZHK RKLON OEFCF EFGJN- Look > Floor- Search > Sirius' Shadow (find FOJY)- Speak - repeat 5x until FOJY mentions a terminal nearby where it can download data- Look > Left Wall- Search > Data Circuit- Use > Data Circuit- Speak- Move > Floor 2- D-Pad DOWN to the first door, and RIGHT to enter Sampling Room- Look > Desk- Take > Card- Look > Wall- Use > Records- Look > Floor- Look > Room- Search > Locker- Search > Slot- Use Card > Vargas CardScene will change to a view of Vargas' body, and this achievement will unlock.
-Captain, Oh My Captain | Find the Captain in the Comet and listen to him till the endPassword at beginning of this section: VDbHI RJafb MRTcD CDFXI- Look > Body- Search > Body- Move > Back- Move (return to Floor 2 corridor)- D-Pad UP to elevator, and LEFT to enter it; select Floor 1- D-Pad UP to first door, and RIGHT to enter Cockpit- Search > Cockpit- Speak - 4 times until it says "he's gone"After exhausting the dialogue while standing over the captain's body, this achievement will unlock.
-Different Hair, Same Results | Find Bellini in the Comet and inspect his bodyPassword at beginning of this section: WMLQJ SMbgc RSFdc DEFcP- Move > Back- Look > Floor- Take > Paper Note- Move (return to Floor 1 corridor)- D-Pad DOWN to elevator, LEFT to enter; select Floor 3- D-Pad DOWN to first door, RIGHT to enter Captain's Room- Use > Card- Take > Device- Move (return to Floor 3 corridor)- D-Pad UP past elevator to first door past it, RIGHT to enter Bellini's Cabin- Search > Console- Take > Card- Move (Return to Floor 3 corridor)- D-Pad DOWN to elevator, LEFT to enter; select Floor 4- D-Pad UP to the second door, RIGHT to enter Armory- Look - twice so FOJY suggests taking a weapon- Search > Guns- Take > Frost Gun- Return- Move (return to Floor 4 corridor)- D-Pad DOWN to elevator, LEFT to enter; select Floor 2- D-Pad UP to the first door, RIGHT to enter the Computer Room- Look > Floor- Take > Keyboard- Look > PrinterAs the scene changes to standing over Bellini's body, this achievement will unlock.
-Terrible End | Find out what happened to VargasPassword at beginning of this section: SNHlP UNchd SEeed UHGlI- Search > Body- Speak- Move > Back- Look > Floor- Search > Laser Blaster- Take > Enepak- Look > Console- Search > Console- Search > Slot- Use Card > Bellini CardThe console will play a message, a cutscene will play out, and this achievement will unlock.
-Cold Bothered Him Anyway | Use the Valve to make the Monster fleePassword at beginning of this section: eOHng VOnie EFffe dIHmO- Move (return to Floor 2 corridor)- D-Pad DOWN to elevator, LEFT to enter; select Floor 1- D-Pad DOWN to the first door, RIGHT to enter the Control Room- Look > Wall- Look > Switch- Move (return to Floor 1 corridor)- D-Pad UP to the elevator, LEFT to enter; select Floor 3- D-Pad DOWN to first door, RIGHT to enter Captain's Room- Search > Bio-sensor- Move (return to Floor 3 corridor)- D-Pad UP to elevator, LEFT to enter; select Floor 1- D-Pad DOWN to the first door, RIGHT to enter the Control Room- Search > Switch- Use > Switch (setting it to "On")- Move (return to Floor 1 corridor)- D-Pad UP to elevator, LEFT to enter; select Floor 2- D-Pad DOWN to the third door, RIGHT to enter Research Room- Look > Console- Search > Vent - repeat 3x until creature appears- Flee- D-Pad DOWN to elevator, LEFT to enter; select Floor 4- D-Pad DOWN to the first door, RIGHT to enter Engine Room- Search > Main Pipe (creature appears again)- Attack > Frost Gun- Move (return to Floor 4 corridor)- D-Pad DOWN to the next door, RIGHT to enter Freezer- Search > Wall- Look > WallAt this point, the text should mention noticing a valve. If it does not, you may have missed a previous action and should retrace your steps. Noticing the valve is required to progress from this point.- Search > Ceiling (creature should appear again - if not, then you did not notice the valve as mentioned above)- Attack > Frost Gun- Attack > Frost Gun (enepak dies)- Attack > Frost Gun (mentions can't use it without enepak)- Use > ValveAfter using the valve, the creature will flee and this achievement will unlock.
-Bubblegum Waifu | Find Helene and make your way back to the AirlockPassword at beginning of this section: bQOpi XspVR fIjhj fKJmZ- Move (return to Floor 4 corridor)- D-Pad UP to elevator, LEFT to enter; select Floor 2- D-Pad DOWN to second door, RIGHT to enter Machinery Room- Speak (find Helene)- Speak - repeat eleven times until you automatically leave the Machinery Room and move to the AirlockAfter making your way to the Airlock, this achievement will unlock.
-Detached Section | Remember the French Flag?Password at beginning of this section: UDXkd inkfL pi?ce eFEhI- Speak (a cutscene will play as Helene leaves)- Look > Bio-sensor- Look > Right Wall- Use > Sensor Panel- Blue Button- White Button- Red ButtonAfter pressing the blue, white, and red buttons in that order, the section will detach and this achievement will unlock.
-The Nightmare Continue | Confront the Monster on the Ship CoronaPassword at beginning of this section: UBVib glilZ ngrpr cfCgF- Move > Floor 1- D-Pad UP to first door, RIGHT to enter Cockpit- Use > Comm Device, repeat twice and you're told to retrieve a piece of the creature for Curzon to study- Move (return to Floor 1 corridor)- D-Pad DOWN to elevator, LEFT to enter; Floor 4- D-Pad DOWN to second door, RIGHT to enter Freezer- Search > By Pipe- Take > Monster Piece- Move (return to Floor 4 corridor)- D-Pad UP to elevator, LEFT to enter; select Airlock- Speak - repeat a second time to return to the Corona- Speak > Curzon - twice- Speak > Milakov- Speak > Fanghua- Speak > Helene- Speak > FOJY (notice they are missing)- Speak > Curzon (warning signal alarms go off - oh, I guess FOJY is back now)- Move > Mech Room- Search > Floor - twice to find the Enepak- Take > Enepak- Move (leave)- Move > Lab- Look > Room- Search > Case - twice to notice the sample is missing- Speak- Move (leave)- Move > Storage RoomAs you enter the Storage Room a cutscene will play out where you confront the creature, and this achievement will unlock.
-In Front of Your Eyes | After searching everywhere, find the Monster in the CoronaPassword at beginning of this section: Password no longer available (CONFIRM!)- Fanghua- Speak - twice- Hold Hand - twice- Look - three timesAfter a cutscene, we need to search the ship thoroughly.- Move > Cockpit- Look > Wall- Search > Comms Device- Look > Ceiling - twice- Search > Ceiling- Search > Floor- Search > Door- Search > Recorder- Speak- Move (leave)- Move > Common Room- Look > Wall- Search > Console - twice- Search > Tape - twice- Look > Ceiling- Look > Floor- Search > Water- Speak- Move (leave)- Move > Capsule Room- Look > Ceiling- Search > Plumbing- Speak - twice- Look > Wall- Search > Pipe- Search > Capsule- Move (leave)- Move > Storage Room- Look > Floor- Search > Blood - twice (find saliva)- Take > Saliva- Search > Floor- Speak- Look > Ceiling- Search > Boxes- Move (leave)- Move > Airlock- Look > Ceiling- Look > Wall- Look > Floor- Search > Crane - twice- Search > Sirius - three times- Search > Thunder - three times- Move (leave)- Move > Mech Room- Look > Wall- Search > Console - twice- Look > Ceiling- Search > Pipes- Speak- Look > Floor- Search > Cover- Move (leave)- Move > Lab- Speak- Speak > Paper- Speak > Spit- Speak - repeatedly speak to Curzon until Helene says you shouldn't get in the way of his work- Move (leave)At this point, the conditions to progress seem a bit arbitrary. As you re-enter the corridor, a "shipwide broadcast system" should turn on and the next section begins. If this doesn't happen, you'll have to continue visiting the various rooms, looking and searching things, until the broadcast happens. In my first playthrough I had to revisit a few rooms before this happened, but in my second playthrough while writing this guide the broadcast happened immediately after speaking with Curzon and leaving the Lab.- Move > Common Room- Look > Wall- Search > Console- Search > Tape- Move (leave)At this point, move to any room and leave, and just keep moving to other rooms and leaving until interrupted by a message from Milakov. This is another somewhat arbitrary point where the specific requirements aren't clear. You might only need to visit one room or might end up visiting them all before Milakov messages you.- Move > LabAs you enter the lab, you'll find the creature and unlock this achievement.
-A Soldier's End | Confront the Monster once again with the Captain and Helene at your sideNo password is available by this point in the game.- Talk to Milakov - three times (screen will change)- Talk to Milakov - two times- Search- Move > Common Room- Search > Tape- Search > Floor- Move (leave)- Move > Mech Room- Move - trying to leave, the lift won't work- Speak - three times- Speak > FOJY- Use > Frost Gun- Look > Rope- Search > Rope (will return to cockpit)- Look > Helene - three times- Talk to Milakov - Fanghua - twice- Talk to Milakov - Commander - twice- Talk to Milakov - Status - twice- Talk to Milakov - Curzon - three times- Talk to Milakov - What Now? - four times- Look > Helene- Talk to Helene - four times- Search > CeilingUpon searching the ceiling, the creature should appear once again. If not, continue talking to Milakov about various subjects then try searching the ceiling again.Once the creature appears, a cutscene will ensue and this achievement will be unlocked.
-Remembering Love | The Monster has been dealt with, but is it truly the end?No password is available by this point in the game.- Speak- Whose? > Curzon- Speak - twice- Communicate - repeat seven times until "the circuit's broken" and it's no longer an option- Speak - twice- Now What? > Escape - twice- Now What? > Deal - twice- Now What? > GiveIn - twice- Now What? > Bomb Corona - twice- Lure > Airlock- Recall > Milakov- Recall > Curzon- Recall > Fanghua- Recall > Bellini- Recall > Vargas- Recall > Heiler- Attack > Key Board- Attack > Unarmed- Attack > Knife- Attack > Pistol- Attack > Frost Gun- Attack > FOJY- Recall > Curzon- Topic 1 > DNA- Topic 2 > 6- Topic 3 > Frost Gun- Topic 4 > Music Started- Topic 5 > Monster- Topic 6 > Monster- Topic 7 > Helene Melody- Topic 8 > Key Board- Pull > Key Board- Ignore the black keys, and select the following in order: C, D, E, F, E, D, C, E (from the left: 1, 2, 3, 4, 3, 2, 1, 3)Enjoy the final cutscenes as this achievement unlocks. Congrats on your shiny new mastery!- This achievement counts as the win condition for beating the game.
-
-<!--EndFragment-->
-</body>
-</html># **Retro Achievements Guide** <br> 🔶 ***Jesus: Kyoufu no Bio Monster*** <sub><sup> (NES) </sup></sub>
+# **Retro Achievements Guide** <br> 🔶 ***Jesus: Kyoufu no Bio Monster*** <sub><sup> (NES) </sup></sub>
 
 <p align="center">
   <img width="600" height="280" src="https://s3.retroachievements.org/game/screenshots/183/1831037646/88a3427a3abfe6cb37ddb7f8c7e4ea1d9301b9be/backfill-qcj6050n23eg6BFBGEQ.png">
@@ -117,9 +10,9 @@ This guide provides a step-by-step walkthrough of this short visual novel, along
 
 <h3 id=ToC> 📑 Table of Contents</h3>
 
-- 💎 **[[Achievement Guide](https://github.com/RetroAchievements/guides/wiki/Jesus%3A-Kyoufu-no-Bio-Monster-%28NES%29/_edit#AchievementGuide)](#AchievementGuide)**
-    - 🏆 *[[Story Walkthrough](https://github.com/RetroAchievements/guides/wiki/Jesus%3A-Kyoufu-no-Bio-Monster-%28NES%29/_edit#Story_Walkthrough)](#Story_Walkthrough)*
-- 📜 **[[Credits](https://github.com/RetroAchievements/guides/wiki/Jesus%3A-Kyoufu-no-Bio-Monster-%28NES%29/_edit#Credits)](#Credits)**
+- 💎 **[Achievement Guide](#AchievementGuide)**
+    - 🏆 *[Story Walkthrough](#Story_Walkthrough)*
+- 📜 **[Credits](#Credits)**
 
 <h1 id=AchievementGuide>
     💎 Achievement Guide
@@ -138,10 +31,10 @@ Set released on 16 February 2024
 </h3>
 
 #### 📚 Guides & Walkthroughs
-- **[[GameFAQs Guide and Walkthrough by odino](https://gamefaqs.gamespot.com/nes/579413-jesus-kyoufu-no-bio-monster/faqs/45233)](https://gamefaqs.gamespot.com/nes/579413-jesus-kyoufu-no-bio-monster/faqs/45233)**
+- **[GameFAQs Guide and Walkthrough by odino](https://gamefaqs.gamespot.com/nes/579413-jesus-kyoufu-no-bio-monster/faqs/45233)**
 
 #### 🎮 Playthroughs & Longplays
-- **[[Longplay by SaikyoMog](https://www.youtube.com/watch?v=9jrvuwBL5UM)](https://www.youtube.com/watch?v=9jrvuwBL5UM)**
+- **[Longplay by SaikyoMog](https://www.youtube.com/watch?v=9jrvuwBL5UM)**
 
 ### 🧠 General Advice (Before Starting a New Game)
 
@@ -209,9 +102,9 @@ All achievements are tied to story progression, with one missable which is tied 
 |       <h3 id=399122>**A Soldier's End**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/451232.png "Achievement badge icon")        | Confront the Monster once again with the Captain and Helene at your side<br><br>No password is available by this point in the game.<br><br>- Talk to Milakov - three times (screen will change)<br>- Talk to Milakov - two times<br>- Search<br>- Move > Common Room<br>- Search > Tape<br>- Search > Floor<br>- Move (leave)<br>- Move > Mech Room<br>- Move - trying to leave, the lift won't work<br>- Speak - three times<br>- Speak > FOJY<br>- Use > Frost Gun<br>- Look > Rope<br>- Search > Rope (will return to cockpit)<br>- Look > Helene - three times<br>- Talk to Milakov - Fanghua - twice<br>- Talk to Milakov - Commander - twice<br>- Talk to Milakov - Status - twice<br>- Talk to Milakov - Curzon - three times<br>- Talk to Milakov - What Now? - four times<br>- Look > Helene<br>- Talk to Helene - four times<br>- Search > Ceiling<br><br>Upon searching the ceiling, the creature should appear once again. If not, continue talking to Milakov about various subjects then try searching the ceiling again.<br><br>Once the creature appears, a cutscene will ensue and this achievement will be unlocked.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |       <h3 id=399123>**Remembering Love**</h3> ![Achievement badge icon](https://media.retroachievements.org/Badge/451233.png "Achievement badge icon")       | The Monster has been dealt with, but is it truly the end?<br><br>No password is available by this point in the game.<br><br>- Speak<br>- Whose? > Curzon<br>- Speak - twice<br>- Communicate - repeat seven times until "the circuit's broken" and it's no longer an option<br>- Speak - twice<br>- Now What? > Escape - twice<br>- Now What? > Deal - twice<br>- Now What? > GiveIn - twice<br>- Now What? > Bomb Corona - twice<br>- Lure > Airlock<br>- Recall > Milakov<br>- Recall > Curzon<br>- Recall > Fanghua<br>- Recall > Bellini<br>- Recall > Vargas<br>- Recall > Heiler<br>- Attack > Key Board<br>- Attack > Unarmed<br>- Attack > Knife<br>- Attack > Pistol<br>- Attack > Frost Gun<br>- Attack > FOJY<br>- Recall > Curzon<br>- Topic 1 > DNA<br>- Topic 2 > 6<br>- Topic 3 > Frost Gun<br>- Topic 4 > Music Started<br>- Topic 5 > Monster<br>- Topic 6 > Monster<br>- Topic 7 > Helene Melody<br>- Topic 8 > Key Board<br>- Pull > Key Board<br>- Ignore the black keys, and select the following in order: C, D, E, F, E, D, C, E (from the left: 1, 2, 3, 4, 3, 2, 1, 3)<br><br>Enjoy the final cutscenes as this achievement unlocks. Congrats on your shiny new mastery!<br><br>- This achievement counts as the *win* condition for beating the game.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-🔗 [[Back to Table of Contents](https://github.com/RetroAchievements/guides/wiki/Jesus%3A-Kyoufu-no-Bio-Monster-%28NES%29/_edit#ToC)](#ToC)
+🔗 [Back to Table of Contents](#ToC)
 
-🔗 [[Back to Top of Achievement Category](https://github.com/RetroAchievements/guides/wiki/Jesus%3A-Kyoufu-no-Bio-Monster-%28NES%29/_edit#Story_Walkthrough)](#Story_Walkthrough)
+🔗 [Back to Top of Achievement Category](#Story_Walkthrough)
 
 ---
 
@@ -221,7 +114,8 @@ All achievements are tied to story progression, with one missable which is tied 
 
 | RA-User | Role |
 |:---:|---|
-| <h4>[[Sines](https://retroachievements.org/user/Sines)](https://retroachievements.org/user/Sines)</h4> <img src="https://media.retroachievements.org/UserPic/Sines.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* </b> <br><br> - Thanks to Sines for the set! |
-| <h4>[[32bitCrush](https://retroachievements.org/user/32bitCrush)](https://retroachievements.org/user/32bitCrush)</h4> <img src="https://media.retroachievements.org/UserPic/32bitCrush.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *Badge Design* </b> <br><br> - Thanks to 32bitCrush for the game badge artwork designs! |
-| <h4>[[defines](https://retroachievements.org/user/defines)](https://retroachievements.org/user/defines)</h4> <img src="https://media.retroachievements.org/UserPic/defines.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *RA-Guide Author* </b> <br><br> - Author of this guide. Thanks for reading! |
-| <h4>[[ASolidSnack](https://retroachievements.org/user/ASolidSnack)](https://retroachievements.org/user/ASolidSnack)</h4> <img src="https://media.retroachievements.org/UserPic/ASolidSnack.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *RA-Guide Design* </b> <br><br> - Developer of the RetroAchivements Guide Designer tool, used in the creation of this guide. |
+| <h4>[Sines](https://retroachievements.org/user/Sines)</h4> <img src="https://media.retroachievements.org/UserPic/Sines.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* </b> <br><br> - Thanks to Sines for the set! |
+| <h4>[32bitCrush](https://retroachievements.org/user/32bitCrush)</h4> <img src="https://media.retroachievements.org/UserPic/32bitCrush.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *Badge Design* </b> <br><br> - Thanks to 32bitCrush for the game badge artwork designs! |
+| <h4>[defines](https://retroachievements.org/user/defines)</h4> <img src="https://media.retroachievements.org/UserPic/defines.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *RA-Guide Author* </b> <br><br> - Author of this guide. Thanks for reading! |
+| <h4>[ASolidSnack](https://retroachievements.org/user/ASolidSnack)</h4> <img src="https://media.retroachievements.org/UserPic/ASolidSnack.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *RA-Guide Design* </b> <br><br> - Developer of the RetroAchivements Guide Designer tool, used in the creation of this guide. |
+
