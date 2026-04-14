@@ -44,7 +44,7 @@ This is why you don’t want to rely on the Auto Battle feature _too_ much unles
 
 As far as spells that alter stats like attack and defense, those effects do stack. This makes the offense-boosting spell Tarukaja worth its weight in gold. Have any characters who can cast it do so repeatedly during a boss fight, and they should go down very easily. Some demons I recruited in my initial run who had this spell included Hobgoblin, Shuten-Douji, Jikokuten, and Cu Chulainn. If you get a demon with that spell, keep it handy for as long as needed. There is a limit to how many times you can stack a buff, but it's so high that bosses will most likely die before you reach it. Combine that with Magic Bullets which can be purchased late in the game, and you're in business.
 
-Another crucial spell that speedrunners use is Estoma, which prevents all enemy encounters for the floor it is cast on. Chaos Hero can learn it at level 32, though it's not worth the trouble to get him that high for story reasons. The best monster you can fuse for this spell early on is Kushinada-Hime, a Megami-class demon, which has some recipes available. These aren't all of the possible combinations - they're just ones I found with some minimal research:
+Another crucial spell that speedrunners use is Estoma, which prevents all enemy encounters for the floor it is cast on. Chaos Hero can learn it at level 32, though it's not worth the trouble to get him that high for story reasons. The best monster you can fuse for this spell early on is Kushinada-Hime, a Megami-class demon, which has some fusion recipes available. These aren't all of the possible combinations - they're just ones I found with some minimal research:
 
 * Archangel + Rusalka
 * Kelpie + Rusalka
