@@ -325,7 +325,7 @@ Some ultimate items cannot be acquired this way. They have their own methods or 
 * **Super Robo Suit:** steal from Baal. Only one is available in any playthrough, so it’s **_highly missable_**. More can be obtained from Item Gods in the SRS itself
 * **Champion Belt, Providence, Universal Orb, Galactic Muscle, and Exodus:** from the Bonus Gauge, or stealing from Item Gods
 * **Hyperdrive:** steal from Item God 2 in Accelerator. This only works once, but more Hyperdrives can be acquired from Item Gods inside the initial Hyperdrive. **_This item is missable_**
-* **Arcadia:** either can be stolen from Item God in Exodus, or from Priere in Alternate Netherworld – Warrior Maiden. Arcadia doesn’t have an achievement tied to it, but it is well worth obtaining and leveling up regardless
+* **Arcadia:** either can be stolen from Item God in Exodus, or Priere comes with an Arcadia equipped (it can't be stolen from her in her stage). Arcadia doesn’t have an achievement tied to it, but it is well worth obtaining and leveling up regardless
 * **Horse Weiner, Mahogany’s Brain, and Hercules’ Body:** in Chapter 7, steal these from Aramis’ special Zombie in Salamander’s Breath – Ember of Dreams. **_These items are missable_**
 * **Astro Suit:** steal from General Carter in the Human World during the battle against him
 * **Rank 40 Weapons and Armor:** steal from Item Gods
