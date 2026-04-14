@@ -50,7 +50,7 @@ Another crucial spell that speedrunners use is Estoma, which prevents all enemy 
 * Kelpie + Rusalka
 * Azumi + Jack Frost + Dryad (speedrunners use this)
 
-If you're going for the Tenma or Jesus Gears in their respective routes though, you will need to level up to 65 to equip either set, so some grinding will be required to master the set. Otherwise, if you're generally fed up with the absurd encounter rate, Estoma is your lifeline.
+Note that Kushinada-Hime is a Law-aligned demon, so if you're on the Chaos route, you'll need a different demon to cover for you. If you're going for the Tenma or Jesus Gears in their respective routes though, you will need to level up to 65 to equip either set, so some grinding will be required to master the achievement set. Otherwise, if you're generally fed up with the absurd encounter rate, Estoma is your lifeline.
 
 **Demon Recruitment**
 
