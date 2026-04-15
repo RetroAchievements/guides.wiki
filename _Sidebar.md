@@ -46,7 +46,7 @@
 - [Apple II](Apple-II)
 - [Arcade](Arcade)
 - [Arcadia 2001](Arcadia-2001) (Nothing yet!)
-- [Arduboy](Arduboy) (Nothing yet!)
+- [Arduboy](Arduboy)
 - [ColecoVision](ColecoVision) (Nothing yet!)
 - [Elektor TV Games Computer](Elektor-TV-Games-Computer) (Nothing yet!)
 - [Fairchild Channel F](Fairchild-Channel-F) (Nothing yet!)
