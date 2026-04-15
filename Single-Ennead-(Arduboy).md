@@ -26,7 +26,7 @@ The players take turns placing cards on the grid from their hand.  If a card is 
 ```
 Set consists of 19 achievements worth 140 points
 
-Set released on DD MMMM YYYY
+Set released on 17 January 2023
 ```
 
 <h3 id=WalkthroughsResources>
