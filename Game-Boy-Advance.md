@@ -13,6 +13,7 @@ List of Guides (Alphabetical)
 |Mahjong Keiji|[Partial](https://github.com/RetroAchievements/guides/wiki/Mahjong-Keiji)|[9949](https://retroachievements.org/game/9949)
 |Monster Rancher Advance 2|[Encyclopedia](Monster-Rancher-Advance-2-(Game-Boy-Advance))|[7181](https://retroachievements.org/game/7181)
 |Mother 3|[Full](Mother-3-(Game-Boy-Advance))|[677](https://retroachievements.org/game/677)
+}Pirates of the Caribbean: Dead Man's Chest|[Treasures](https://github.com/RetroAchievements/guides/wiki/Pirates-of-the-Caribbean:-Dead-Man's-Chest-(GBA))|[9284](https://retroachievements.org/game/9284)|
 |Pokémon FireRed Version|[Gotta Catch 'Em All](https://github.com/RetroAchievements/guides/wiki/Pokemon-FireRed-Version-Gotta-Catch-Em-All-Achievement-Guide)|[515](https://retroachievements.org/game/515)
 |Pokémon Pinball: Ruby & Sapphire|[Full](https://github.com/RetroAchievements/guides/wiki/Pokemon-Pinball:-Ruby-and-Sapphire-(Game-Boy-Advance))|[789](https://retroachievements.org/game/789)
 |Summon Night: Swordcraft Story|[[m]](https://github.com/RetroAchievements/guides/wiki/Summon-Night:-Swordcraft-Story-Missable-Achievements-Guide)|[2588](https://retroachievements.org/game/2588)
