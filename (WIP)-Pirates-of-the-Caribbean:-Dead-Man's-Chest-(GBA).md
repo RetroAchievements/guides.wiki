@@ -118,7 +118,7 @@ Some rumors point you towards famous pirates, who will join your crew if you've 
 **Pirates**
 
 | Name | Rumor Location | Pirate Location | Treasure Requirement | Stat Bonus |
-| :-- | :-: | :-: | :-: |
+| :-- | :-- | :-- | :-- | :-- |
 | Black Eye Tichborne | Isle del Pelegostos | Santa Contresena - Salamander Swamp | Robert's Chalice & Jeweled Garland | ??? | 
 | Knobby Knees Siggins | Cruzan | Bolapelo - Fangwood Forest | Starlight Scepter & Golden Mayan Headdress | ??? | 
 | Jevery Juxton | San Loco | Cruzan - Cruzan Jungle | Drake's Gold Cane & Calthrope's Azure Tiara | ??? |
