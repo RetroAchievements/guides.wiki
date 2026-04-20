@@ -545,7 +545,7 @@ Spoiled by Love [5]
 Complete Job 71 - Rochefort Family Crisis.
 ```
 
-Win the battle and this completion is yours.  As long as Alec stays alive he can carry the battle alone so don't worry about keeping Anrietta out of KO status, though if you can and she can defeat one or both enemies she will gain a ton of levels which will help in a later job.
+Accept this job at the Paltos Guild.  Win the battle and this completion is yours.  As long as Alec stays alive he can carry the battle alone so don't worry about keeping Anrietta out of KO status, though if you can and she can defeat one or both enemies she will gain a ton of levels which will help in a later job.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/684079.png">
 
