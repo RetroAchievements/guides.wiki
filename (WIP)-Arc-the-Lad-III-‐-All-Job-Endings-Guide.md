@@ -537,3 +537,21 @@ Complete Job 70 - Changes at Amaidar Temple.
 Accept this job at the Paysus Guild.  Head to Amidar Temple and speak with Iga first.  Then speak with the monks twice.  Iga then gives a choice, what you pick doesn't matter but saying "I'm sorry" leads to a slightly more interesting result.  Then choose two people to lecture the monks.  Alec's is recommended for the humor value, but it doesn't matter which is picked.  Then you will fight the monks with Velhart alone.  Win all six battles and the job will be complete.
 
 Note: This will not unlock until after the scene with Tikva at the gate because that is when the game acknowledges the completion in the memory.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/684078.png">
+
+```
+Spoiled by Love [5]
+Complete Job 71 - Rochefort Family Crisis.
+```
+
+Win the battle and this completion is yours.  As long as Alec stays alive he can carry the battle alone so don't worry about keeping Anrietta out of KO status, though if you can and she can defeat one or both enemies she will gain a ton of levels which will help in a later job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/684079.png">
+
+```
+A Heartbroken Anrietta [3]
+Fail to complete Job 71 - Rochefort Family Crisis.
+```
+
+Fail to win the battle and this is yours.  Anrietta will go down in one hit, so that isn't hard.  Otherwise just don't have Alec act and he'll go down eventually as well.  The lower his starting HP is, the quicker this will go.
