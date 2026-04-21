@@ -61,6 +61,109 @@ Det. Jack Morton [10]
 Collect all of the files in the Blue Harvest
 ```
 Files can change depending on which Scenario you're in, but only their contents change, they stay in the same place except for a couple that might appear or disappear. But the achievement itself is achievable on all Scenario ranks except for F Scenario.
+
+<table>
+  <tr>
+    <th style="width:200px;">File</th>
+    <th style="width:200px;">Location</th>
+  </tr>
+
+  <tr> <td>List of Artwork</td> <td>Car 15, 1F</td> </tr>
+
+  <tr> <td>Armored Car Specs</td> <td>Car 15, 1F</td> </tr>
+
+  <tr> <td>Guard's Letter</td> <td>Car 13, 1F</td> </tr>
+
+  <tr> <td>NCO File 1</td> <td>Car 13, 1F</td> </tr>
+
+  <tr> <td>NCO File 2</td> <td>Car 13, 2F</td> </tr>
+
+  <tr> <td>Officer's Note</td> <td>Car 13, 2F</td> </tr>
+
+  <tr> <td>BH Train Info</td> <td>Car 13, 2F</td> </tr>
+
+  <tr> <td>NCO's Diary</td> <td>Car 12, 1F</td> </tr>
+
+  <tr> <td>Billy's Diary</td> <td>Car 12, 1F</td> </tr>
+
+  <tr> <td>Warnings</td> <td>Car 12, 1F</td> </tr>
+  
+  <tr> <td>Ambassador's Schedule</td> <td>Car 12, 2F</td> </tr>
+
+  <tr> <td>Wanted Terrorists</td> <td>Car 12, 2F</td> </tr>
+
+  <tr> <td>Communication Scrap 2</td> <td>Car 12, 2F</td> </tr>
+
+  <tr> <td>Chef's Memo</td> <td>Car 11, 1F</td> </tr>
+
+  <tr> <td>Communication Scrap 1</td> <td>Car 11, 2F</td> </tr>
+
+  <tr> <td>Passengers in VIP Car</td> <td>Car 11, 2F</td> </tr>
+
+  <tr> <td>Cook's Diary</td> <td>Car 10, 1F</td> </tr>
+
+  <tr> <td>Request to Ambassador</td> <td>Car 10, 2F</td> </tr>
+
+  <tr> <td>Ambassador's Note 1/2</td> <td>Car 10, 1F</td> </tr>
+
+  <tr> <td>BH Performance Chart</td> <td>Car 8, 2F</td> </tr>
+
+  <tr> <td>Missile Specifications</td> <td>Car 8, 2F</td> </tr>
+
+  <tr> <td>Domo & Sherry</td> <td>Car 7, 1F</td> </tr>
+
+  <tr> <td>Treatment Unit Report</td> <td>Car 6, 2F</td> </tr>
+
+  <tr> <td>Experiment Diary</td> <td>Car 6, 2F</td> </tr>
+
+  <tr> <td>Laboratory Warnings</td> <td>Car 6, 2F</td> </tr>
+
+  <tr> <td>Emergency Manual 1</td> <td>Car 4, 2F</td> </tr>
+
+  <tr> <td>Desk Note</td> <td>Car 4, 2F</td> </tr>
+
+  <tr> <td>Equipment Record</td> <td>Car 3, 1F</td> </tr>
+
+  <tr> <td>Power Reactor Note</td> <td>Car 2, 1F</td> </tr>
+
+  <tr> <td>Emergency Manual 2 / Driving Manual</td> <td>Car 1, 1F</td> </tr>
+
+  <tr> <td>Infrared Room Records / Infrared Room Guard List</td> <td>Car 5, 2F</td> </tr>
+
+  <tr> <td>Coded Message A</td> <td>Freight Train, Car 1</td> </tr>
+
+  <tr> <td>Coded Message B / Bug Report</td> <td>Car 4, 1F</td> </tr>
+
+  <tr> <td>Decoding Table A / Radiation Suit Manual / Philip's Memo</td> <td>Car 3, 2F</td> </tr>
+
+  <tr> <td>Decoding Table B</td> <td>Car 15, 1F</td> </tr>
+
+  <tr> <td>Synthetic Blood FCB Info</td> <td>Car 6, 2F</td> </tr>
+
+  <tr> <td>Maintenance Hatch Info</td> <td>Car 4, 1F</td> </tr>
+
+  <tr> <td>Microfilm A</td> <td>A boss drops this</td> </tr>
+
+  <tr> <td>Microfilm B</td> <td>A boss drops this</td> </tr>
+
+  <tr> <td>Microfilm C</td> <td>A boss drops this</td> </tr>
+
+</table>
+
+Scenario D or lower:
+
+<table>
+  <tr>
+    <th style="width:200px;">File</th>
+    <th style="width:200px;">Location</th>
+  </tr>
+
+  <tr> <td>Cargo Transport Manual / Car 2 Completion Plans</td> <td>Car 2, 1F</td> </tr>
+
+  <tr> <td>Coded Message C</td> <td>Car 3, 1F</td> </tr>
+
+</table>
+
 #
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/675110.png">
 
@@ -178,4 +281,22 @@ For those who like to see details, you probably noticed the landscape changing d
 
   <tr> <td>12</td> <td>Paris, Avignon - France</br>Milan - Italy</td> </tr>
   
+</table>
+
+#
+
+These files are either unused or they're replacements in lower Scenarios and missed them:
+
+<table>
+  <tr>
+    <th style="width:200px;">File</th>
+    <th style="width:200px;">Content</th>
+  </tr>
+
+  <tr> <td>SP Rook's Memo</td> <td>n/a</td> </tr>
+
+  <tr> <td>Rail Gun Instructions</td> <td>*Using an electro-magnetic linear rail within the gun body, it can fire 10mm bullets at 2 miles/sec.<br><br>Due to miniaturization of the high-output dynamo this can be carried by a single individual.<br><br>Thank you for purchasing our product.<br> &lt;Midguard Designs&gt;</td> </tr>
+
+  <tr> <td>Plan Document Folder</td> <td>Scrooge Design Bureau<br><br>This is a report of the major changes to the BH power engine.<br><br>Development of the diesel engine unit was abandoned due to the team's inability to achieve the desired performance.<br><br>Currently a new engine with much greater power output than the diesel one is being developed. Please carry out changes to the car design.<br> &lt;Engine Development Engineer: Bradinov&gt;</td> </tr>
+
 </table>
