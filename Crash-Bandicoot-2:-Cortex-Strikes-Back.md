@@ -132,7 +132,9 @@ Throughout each main level, this guide will focus on obtaining the achievements 
 
 # Introduction Level
 
-The game starts with Coco asking Crash to fetch her some batteries. Veterans may be ready to pause the game and 'exit to warp' out of muscle memory; **do not do this** as you need to complete this level for an achievement. This level is intended to give you a short venture to get use to the controls. Make your way forward, breaking every box until you are whisked away to the warp room. This unlocks your first missable achievement.
+<details>The game starts with Coco asking Crash to fetch her some batteries. Veterans may be ready to pause the game and 'exit to warp' out of muscle memory; **do not do this** as you need to complete this level for an achievement. This level is intended to give you a short venture to get use to the controls. Make your way forward, breaking every box until you are whisked away to the warp room. This unlocks your first missable achievement.
+
+*If for some reason you missed this achievement, just start a new game and go for it, again. You can load an existing save as soon as you hit the warp room.*</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613201.png">
 
@@ -140,8 +142,6 @@ The game starts with Coco asking Crash to fetch her some batteries. Veterans may
 [Good Habits Start Early (1)](https://retroachievements.org/achievement/539264)
 _Break all 10 crates and beat the Intro Level_
 </pre></big>
-
-*If for some reason you missed this achievement, just start a new game and go for it, again. You can load an existing save as soon as you hit the warp room.*
 
 # Jungle Warp Room
 
@@ -151,7 +151,11 @@ The first warp room is jungle themed. You can tackle any of the five levels in a
 
 Boxes: 62 **|** Secondary Gem: Blue **|** Gem Requirements: None  **|** Time Trial: 1:28
 
-The first thing you are going to want to do, when you enter your first level, is pause the game and exit to the warp room. Crash will exit the level empty handed, leading to a short cutscene where he gets a dressing down from Cortex. Wash and repeat this three times to unlock your second missable achievement.
+### Before We Start
+
+<details>The first thing you are going to want to do, when you enter your first level, is pause the game and exit to the warp room. Crash will exit the level empty handed, leading to a short cutscene where he gets a dressing down from Cortex. Wash and repeat this three times to unlock your second missable achievement.
+
+*This achievement can be achieved by performing this action three times across any level where you have not already collected the crystal. Pausing to exit the level is the quickest way to trigger these cutscenes, but exiting the level the normal way works, too. If for any reason you miss this achievement and collect all twenty-five crystals, you can do this from a new game quite easily.*</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613203.png">
 
@@ -159,8 +163,6 @@ The first thing you are going to want to do, when you enter your first level, is
 [An N.Furiating Nemesis (1)](https://retroachievements.org/achievement/539266)
 _Ignore Cortex's request to collect crystals for him 3 times._
 </pre></big>
-
-*This achievement can be achieved by performing this action three times across any level where you have not already collected the crystal. Pausing to exit the level is the quickest way to trigger these cutscenes, but exiting the level the normal way works, too. If for any reason you miss this achievement and collect all twenty-five crystals, you can do this from a new game quite easily.*
 
 ### Collecting the Gems
 
