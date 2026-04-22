@@ -96,6 +96,7 @@ There is a bit of controversy on the requirement to be able to pull off this tec
 This is the act of hitting your d-pad inputs left and right very quickly while airborne, which allows you to gain speed and cross gaps that you normally wouldn't make. There is a knack to it and it takes time, but if you imagine yourself to be panicking about falling to your death and mashing the buttons to try to save yourself, that's probably the most accurate way to sum it up.
 
 **Spinjump**
+
 This relates to TNT boxes. If you jump on a box, spin, then very quickly jump again away from it, you will blow up the TNT while not taking any damage. This is a muscle-memory thing and takes a while to get used to, and is by no means required, but is pretty cool to do once you get used to it.
 
 # Boxes
