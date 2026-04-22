@@ -12,6 +12,8 @@
 
 [](https://github.com/RetroAchievements/guides/wiki/Achievement-Guide-Template-(Full)#2-introduction)
 
+<blockquote>"Anyone who [masters this game] is cracked."</blockquote>
+
 <em>Kong Quest</em> is (to my knowledge) the first ever true DK64 mod/romhack, meant to showcase a program created by the hack's developer to make DK64 mods. While the toolset itself is quite technically impressive, the hack itself is a bit...lacking. Everything used is a recycled asset and the levels themselves feel fairly uncohesive, with obstacles and collectibles just kind of thrown all over. I can understand it is meant more as a tech demo of romhacking tools rather than a bonafide game, so I can cut it some slack. It is fairly playable all in all...with one very major exception at the very end, which is still playable but really stretches the boundaries of the definition of playable...buut we'll get to that later.
 
 # 3) Brief Roadmap and How to Use This Guide
