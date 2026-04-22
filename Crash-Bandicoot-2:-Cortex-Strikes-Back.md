@@ -1,16 +1,50 @@
-## Intro
-![Image](https://media.retroachievements.org/Images/081158.png)
+<img width="1018" height="300" alt="Front cover of the NTSC-U (USA) version of Crash Bandicoot 2 on PlayStation. | Crash Bandicoot 2 main menu. | Crash waiting at a split tunnel in one of the sewer levels. To the left, the path follows a trail of Wumpa fruit; to the right, a sweeper can be seen scrubbing the ceiling of the pipe." src="https://github.com/user-attachments/assets/a8d84a45-9e6b-4488-a3f2-1b6237281dcd" />
 
 Hi! Welcome to the achievement guide for [Crash Bandicoot 2: Cortex Strikes Back](https://retroachievements.org/game/10432)! This is my first time ever doing one of these, so I apologise in advance for any stupidity contained within. As one of my all-time favourite games, I felt it only right that I do this one.
 
-## Story 
+# Overview
+
+**Number of Playthroughs:** 2 (One playthrough, but you will need to play each level at least twice)
+
+**Difficulty:** 5/10
+
+**Time to Master:** 5 - 20 Hours (15 Hours Median)
+
+**Number of Achievements:** 80 achievements worth 852 points.
+
+**Number of Missable Achievements:** 3
+
+**Set Developers:** [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues) and [AmericanSlacker](https://retroachievements.org/user/AmericanSlacker)
+
+**Guide Authors:** [Kezisthename](https://github.com/Kezisthename) and [Gnemlock](https://retroachievements.org/user/Gnemlock)
+
+# How to Use this Guide
+
+*This will be updated once the additional components have been added.*
+
+# Achievement Roadmap
+
+To earn a majority of the achievements, you will need to visit each of the 25 levels (and 2 secret levels) and unlock the crystals for completion. You will also need to unlock all of the gems for 100% completion (mostly by breaking all of the boxes, but in some cases by completing additional tasks). For a majority of the completion achievements, you will need to break every box and complete the level without loading a checkpoint (i.e. dying in a bonus area or without breaking a checkpoint box doesn't count). Veterans may be quick to point out that this was always a requirement to unlock the gems in the first game; however, even so, this game is far easier to complete.
+
+You will also earn a select few achievements by beating each boss (fought between every five levels), and sometimes by defeating the boss with an additional restriction (such as limited attacks, or without using a certain ability).
+
+You will also earn one achievement per level by completing a time trial. This is where the second replay comes in - you will not be able to collect every box AND complete the level in the given time. These achievements also require a deathless run. Unlike the N Sane Trilogy, there are no time boxes to smash in this game: you must beat the time trials with no pausing of the timer. Most of these achievements are pretty easy with the strategies outlined in Advanced Controls.
+
+Finally, there are a few miscellaneous achievements we will run into along the way, such as breaking all boxes in the introduction level, and completing the dark levels without the help of the fireflies.
+
+# Missable Achievements
+
+There are three missable achievements in this game:
+ * [Good Habits Start Early](https://retroachievements.org/achievement/539264) requires you to break every box in the introduction level. This is incredibly easy; the only problem is that you can not return to this level once you reach the warp room. Worst case, you can just start a new game and complete this one without saving. It is literally the start of the game.
+ * [An N.Furiating Nemesis](https://retroachievements.org/achievement/539266) requires you to return from any level three times without having collected the crystal. The first three times you do this, you will experience cutscene with Cortex. This only triggers if you have not already collected that levels crystal, so you must do this before collecting all twenty-five crystals. Worst case, you can once again just start a new game and complete this one without saving. Once you hit the warp room you can unlock this in minutes by simply entering any incomplete level, and immediately exiting back to the warp room from the pause menu.
+ * [Roo Will Be Rading, Realizing You Robbed His Ruby](https://retroachievements.org/achievement/539265) requires you to collect the red gem from "Snow Go" without using the secret entrance. I am not going to lie - this is a very controversial achievement; just take a look at the comment wall if you don't believe us. You will need to utilise the slide spin jump to collect the gem; and will lock yourself out if you collect it the normal way. Worst case, this level is in the first warp room - so once again, you could do this from a new game quite easily. We will speak about the strategies more when we talk about it in the actual level guide.
+
+# Story 
 You, Crash Bandicoot, are the blue pants wearing creation of one Dr. Neo Cortex. Following the previous game where you set his castle on fire and knocked him off his weird floaty ship thing, he fell to what would ordinarily be certain death. Cortex discovered a power crystal within the cave he landed in, however, and realised he can use them to power his Cortex Vortex, a device that will turn the Earth into mindless slaves for him. One afternoon, Crash's sister Coco asks you to fetch her a laptop battery, and you venture on. Not far into the jungle, however, you are suddenly teleported to a Warp Room, to be met with Neo Cortex's hologram face telling you you need to help him save the world by collecting the crystals for him. And so, as this is a video game, you will do it.
 
-To complete the game, you need only to obtain all 25 crystals, 1 from each level. These are placed prominently and near-impossible to miss. If you want to go for 100%, you will need all of the gems. Some of these are obtained from smashing every box in the level, which we will call box gems. Some are obtained from completing certain parts of levels, and some are obtained in ways that make zero sense when you really think about it. But don't worry! We will cover every gem in great detail. 
+# Controls 
 
-Time trials were not a part of this game, however there are achievements related to it. As such, unlike the N Sane Trilogy, there are no time boxes to smash in this game: you must beat the time trials with no pausing of the timer. Some of these are pretty tough, I will not lie, but doable with practice.
-
-## Controls (Basic)
+## Basic Controls
 
 D-Pad moves you in the direction you push.
 
@@ -26,9 +60,9 @@ Pressing the O button while in the air will let you belly flop, this will break 
 
 If you prefer, R1 serves the same function as the O button.
 
-The triangle button will bring up your menu: this will show you your lives, your collected boxes, and your amount of wumpa fruit. Collecting 100 wumpa fruit gives you an extra life. You want those.
+The triangle button will bring up your menu: this will show you your lives, your collected boxes, and your amount of Wumpa fruit. Collecting 100 Wumpa fruit gives you an extra life. Helpful, but not important when most of your runs are going to need to be deathless.
 
-## Controls (Bear)
+## Polar Controls
 
 D-Pad moves you, X jumps.
 
@@ -36,7 +70,7 @@ Pushing O/R1 while riding Polar will let you charge forwards.
 
 Pushing O/R1 quickly followed by a jump (X) will give you a high jump.
 
-## Controls (Jetboard)
+## Jet Board Controls
 
 D-Pad moves you.
 
@@ -44,16 +78,18 @@ Square or O button allows you to boost.
 
 O button while you are airborne will let you flop on your belly. This can break normal boxes too but it's only really there to break iron boxes.
 
-## Controls (Advanced)
-**These are only for those wishing to aim for the time trial achievements, as they are speedrun strats and will take time to learn!!**
+## Advanced Controls
+**These are mostly only for those wishing to aim for the time trial achievements, as they are speedrun strats and will take time to learn!! They are mostly not required - but one technique (the slide-spin-jump) is required for one achievement, and might also help get you out of some tricky situations**
 
 **NSS, aka Neutral Slide Spin**
 
 Slide forwards, and upon doing so, let go of all directional inputs and hit the square button. You will move faster than you ordinarily would. This is the fastest movement method for the game, and will make most time trials a breeze. (Though some of them are still kinda evil.) 
 
-**Slide Jump**
+**Slide Spin Jump**
 
-Similar to the above. Slide forwards and then jump and spin at the same time while still in the slide, and you will be able to jump higher than usual. Not particularly useful for most of this game aside from one or two minor skips.
+Similar to the above. Slide forwards and then jump and spin at the same time while still in the slide, and you will be able to jump higher than usual. This isn't just used for skips, but can also be used to recover from certain sections where you would otherwise have locked yourself out of some boxes. This is also required to unlock [Roo Will Be Raging, Realizing You Robbed His Ruby](https://retroachievements.org/achievement/539265). 
+
+There is a bit of controversy on the requirement to be able to pull off this technique; however, it isn't all that hard. However; it is definitely much easier to perform on a controller. Assuming the standard PlayStation controller and mapping, you want to move your thumb across the slide button (O - not the shoulder) from the right, and keep moving it across the buttons in a way so that it fluidly proceeds across the jump button and onto the spin button. You want to perform this all in one motion - practice in Turtle Woods by trying to get out of or across the pits. This technique is at least easy to get 90% of the time, which is fine for the requirements of this guide. All skips or tips this guide mentions using this technique have been tested on the NTSC-U version, but if you can get your hands on the PAL version this technique also gives you slightly more heaight.
 
 **Zigzag**
 
@@ -62,48 +98,117 @@ This is the act of hitting your d-pad inputs left and right very quickly while a
 **Spinjump**
 This relates to TNT boxes. If you jump on a box, spin, then very quickly jump again away from it, you will blow up the TNT while not taking any damage. This is a muscle-memory thing and takes a while to get used to, and is by no means required, but is pretty cool to do once you get used to it.
 
-## Boxes
+# Boxes
 Boxes will be your biggest foe in this game, so here I will describe the different types you will encounter.
 
-Standard boxes are just that, standard. They can be either spun, jumped on, or slid into. They often contain one wumpa fruit.
+Standard boxes are just that, standard. They can be either spun, jumped on, or slid into. They often contain one Wumpa fruit.
 
-Question mark boxes contain several wumpa fruit. Same as above.
+? Boxes contain several Wumpa fruit. Same as above.
 
-Wumpa boxes are boxes that contain ten wumpa fruit if you jump on them repeatedly. If you spin these, you will get nothing from them. They often appear with one above another, so you can jump between them.
+Bounce Boxes are boxes that contain ten Wumpa fruit if you jump on them repeatedly. If you spin these, you will get nothing from them. They often appear with one above another, so you can jump between them.
 
-Checkpoint boxes will save your progress in a level when you break them. 
+C Boxes will save your progress in a level when you break them. 
 
-Iron boxes exist in order to justify the belly flop. You can only break them with your stomach. They normally appear in groups but some levels like to chuck one random one in there just to be annoying.
+Iron Boxes exist in order to justify the belly flop. You can only break them with your stomach. They normally appear in groups but some levels like to chuck one random one in there just to be annoying.
 
-Aku Aku boxes will give you an Aku Aku mask, this will protect you from damage once. You can get two masks, and getting a third mask will grant you invincibility for a short time. Please keep in mind, however, that if you are attempting time trials you absolutely do not want to get invincibility - WITH THE EXCEPTION of Hangin' Out, which I will address more when we get to it.
+Aku Aku (Witch Doctor's Mask) boxes will give you an Aku Aku mask, this will protect you from damage once. You can get two masks, and getting a third mask will grant you invincibility for a short time. Please keep in mind, however, that if you are attempting time trials you absolutely do not want to get invincibility - WITH THE EXCEPTION of Hangin' Out, which I will address more when we get to it.
 
-Exclamation mark boxes are plain grey boxes with a yellow exclamation mark on them. These do not count towards box counts of levels, however they usually activate other boxes in the level. If you see the outline of a boxes somewhere in a level, it's likely one of these is nearby which will turn them into actual boxes.
+! Boxes are plain grey boxes with a yellow exclamation mark on them. These do not count towards box counts of levels, however they usually activate other boxes in the level. If you see the outline of a boxes somewhere in a level, it's likely one of these is nearby which will turn them into actual boxes.
 
-Bouncy boxes are grey boxes with an upwards-pointing arrow, these will bounce you high in the air. If you hold the X button while bouncing on them, you can get extra height, which may sometimes be required.
+Arrow Crates come in breakable and grey varieties, and have an upwards-pointing arrow; these will bounce you high in the air. If you hold the X button while bouncing on them, you can get extra height, which may sometimes be required.
 
-TNT boxes, returning from the first game, are explosive boxes. If you spin these, you will die (unless you have a mask). Jump on these and you get three seconds before they explode. You can also spinjump off of them if you are experienced, but this takes practice to master.
+TNT Boxes, returning from the first game, are explosive boxes. If you spin these, you will die (unless you have a mask). Jump on these and you get three seconds before they explode. You can also spinjump off of them if you are experienced, but this takes practice to master.
 
-Nitro boxes are new to this game, and they are the worst. If you touch these you will die, unless you have a mask. If you're invincible you can just walk straight through them, though. But in general, avoid like the plague.
+Nitro Boxes are new to this game, and they are the worst. If you touch these you will die, unless you have a mask. If you're invincible you can just walk straight through them, though. But in general, avoid like the plague.
 
-Nitro detonators are green metal boxes with an exclamation mark on them, when hit, these will destroy every nitro in the entire level. These will be very needed for your box gems, and sometimes are in secret locations.
-
-## Achievement Summary
-
-There are currently **75 achievements** worth a total of **1,393 points**.
+Green ! Boxes (AKA Nitro Detonators) are green metal boxes with an exclamation mark on them; when hit, these will destroy every nitro in the entire level. These will almost always be needed for your box gems, and are sometimes in secret locations.
 
 ## Achievements Guide
 
-![Image](https://media.retroachievements.org/Badge/92189.png) **[Baby Blue](https://retroachievements.org/achievement/86085)** _~Obtain the Sapphire in Turtle Woods._
+It is worth noting that this guide was originally written by [Kezisthename](https://github.com/Kezisthename), and playtested and edited by [Gnemlock](https://retroachievements.org/user/Gnemlock) while playing the NTSC-U version of the game on DuckStation 0.1-10903 (Windows 11). There may be slight differences in how the game behaves on alternate platforms, emulators or DuckStation versions. There may be other version differences between the different regions, but the only major difference I am aware of is that the slide spin jump achieves a greater height in the PAL version.
 
-<details>Obtaining the Sapphire gem is simple enough: beat Turtle Woods without smashing any boxes. For the most part this is relatively easy: take the side paths around the sinking parts rather than jumping on the boxes stuck within. You will reach a section with a row of boxes stacked on top of each other blocking your way; to get past these, jump on the wumpa box: this box will not smash from being jumped on, so you can simply jump over it. Once you reach the end of the level with 0 boxes, the gem will be waiting for you inside the exit. I recommend turning around and jumping to your death after you have the gem, as you keep any gems or crystals you collect even if you die, so you can restart at the very beginning and get the box gem in the same go without having to re-enter the level. But ultimately it's your choice.</details>
+Throughout each main level, this guide will focus on obtaining the achievements related to gems and the time trials. However, each level also includes a crystal that will be needed to progress the main game. You will naturally run into them as you go - they are not exactly hidden. This guide will not explicitly state it, but you should obviously try to pick them up whenever you see them.
 
-![Image](https://media.retroachievements.org/Badge/94065.png) **[Turtle Power](https://retroachievements.org/achievement/86086)** _~Break every box in Turtle Woods without dying._
+# Introduction Level
 
-<details>Quite self-explanatory, just break every box in the level. Keep in mind to belly-flop the face on the ground shortly before the first checkpoint box, as this will take you to a secret area underneath the level that contains some boxes and a nitro detonator.</details>
+The game starts with Coco asking Crash to fetch her some batteries. Veterans may be ready to pause the game and 'exit to warp' out of muscle memory; **do not do this** as you need to complete this level for an achievement. This level is intended to give you a short venture to get use to the controls. Make your way forward, breaking every box until you are whisked away to the warp room. This unlocks your first missable achievement.
 
-![Image](https://media.retroachievements.org/Badge/94066.png) **[Shell Shocked](https://retroachievements.org/achievement/86087)** _~Get to the end of Turtle Woods in less than 1:28._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613201.png">
 
-<details>The first time trial. I suggest jumping on the sides of the swamp parts, avoiding you sinking into the mud. When you reach the pits where the rats emerge, you have two options for a quick way past. First, you can jump to the side and land on the terrain, allowing you to just jump again to clear it. Alternatively, if you fall in, if you do a spinjump against the exit of the pit, you can make it back out. With these two shortcuts, this time trial is fairly easy.</details>
+<big><pre>
+[Good Habits Start Early (1)](https://retroachievements.org/achievement/539264)
+_Break all 10 crates and beat the Intro Level_
+</pre></big>
+
+*If for some reason you missed this achievement, just start a new game and go for it, again. You can load an existing save as soon as you hit the warp room.*
+
+# Jungle Warp Room
+
+The first warp room is jungle themed. You can tackle any of the five levels in any order; however, for the purpose of this guide, you will at least want to unlock the blue gem from "Turtle Woods" before visiting "Hang Eight", as this unlocks a coloured gem path.
+
+## Turtle Woods
+
+Boxes: 62 **|** Secondary Gem: Blue **|** Gem Requirements: None  **|** Time Trial: 1:28
+
+The first thing you are going to want to do, when you enter your first level, is pause the game and exit to the warp room. Crash will exit the level empty handed, leading to a short cutscene where he gets a dressing down from Cortex. Wash and repeat this three times to unlock your second missable achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613203.png">
+
+<big><pre>
+[An N.Furiating Nemesis (1)](https://retroachievements.org/achievement/539266)
+_Ignore Cortex's request to collect crystals for him 3 times._
+</pre></big>
+
+*This achievement can be achieved by performing this action three times across any level where you have not already collected the crystal. Pausing to exit the level is the quickest way to trigger these cutscenes, but exiting the level the normal way works, too. If for any reason you miss this achievement and collect all twenty-five crystals, you can do this from a new game quite easily.*
+
+### Collecting the Gems
+
+<details>Obtaining the Sapphire gem is simple enough: beat Turtle Woods without smashing any boxes. For the most part this is relatively easy: take the side paths around the deep mud to help avoid the boxes stuck within. When you reach the wall of boxes, jump on the bounce box: you will be able to bounce on it to get over without breaking it - just be careful of the Aku Aku box directly behind it. Once you reach the end of the level with zero boxes, the blue gem will be waiting for you inside the exit, along with your next achievement. You can now exit the level and re-enter for the regular gem; but you keep collected gems on death, so it is quicker to simply backtrack and throw yourself down a hole.
+
+
+For the second run, you are going to want to be mindful of a few things:
+ * You will come across a section of floor that looks like a face in the ground, with an Aku Aku box directly ahead. Belly flop on it to reach a hidden area that contains additional boxes and the Nitro detonator.
+     * In this hidden area, there will be a section where you have to navigate a mine field of Nitro boxes. Instead of jumping down after breaking the breakable arrow box, you can slide spin jump over to the platform in the sky.
+     * Further along, you will come across some ostriches. After a short moment, they will crouch and stick their heads in the ground. This will normally make reaching the platforms in the sky impossible; but the slide spin jump will give you the height you need to reach these platforms even if you are slow.
+ * After the first pit where you will need to fight some moles (or not - see the time trial section for more on that), there will be a spiked turtle with a ? box high in the air. You need to high bounce off the turtle (by holding X as you land) to reach it. If you make a mistake and spin away the turtle, you can stand on the rock to the left and slide spin jump up to reach the box.
+
+<img width="1097" height="520" alt="Crash is stuck in the mud in 'Turtle Woods'. | Crash is belly flopping on the entrance to a hidden area in 'Turtle Woods'. | Crash is slide spin jumping off a crouched ostrich to reach some boxes he would otherwise have been locked out of in 'Turtle Woods'. | Crash is jumping on a bounce box to vault over a wall of boxes without breaking any in 'Turtle Woods'. | Crash is looking ahead at a spiked turtle, and a ? box high in the air in 'Turtle Woods'. | Crash is bouncing off a mushroom that has grown in a pit after defeating a group of moles in 'Turtle Woods'." src="https://github.com/user-attachments/assets/cb6d3b9d-9fbe-4159-83a5-cdb444f497ca" /></details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92189.png">
+
+<big><pre>
+[Baby Blue (5)](https://retroachievements.org/achievement/86085)
+_Obtain the Sapphire in Turtle Woods._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94065.png">
+
+<big><pre>
+[Turtle Power (5)](https://retroachievements.org/achievement/86086)
+_Break every box in Turtle Woods without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:28.
+
+* Jump along the sides of the level to get through the deep mud, as the mud will slow you down.
+* Make sure you do not enter the hidden area or bonus level. This goes without saying, but unless otherwise stated, avoid all coloured gem paths in future levels, too. Secret exits will also negate the achievements unless you still exit via a warp room.
+* There are multiple ways to quickly overcome the pits without having to fight all of the moles.
+    * A well placed slide spin jump can clear the pits; and can sometimes even be used to get out of them as soon as you fall in.
+    * The easiest way to bypass a pit is to use the slide spin jump to jump into the cavities to the sides, as this lets you clear the pit in two jumps.
+    * If you still get stuck, you can high bounce off the moles to get out of the pits early, instead of having to defeat them all and wait for the mushrooms to grow.
+
+<img width="1097" height="260" alt="Crash bypasses the mud by hopping along the sides in 'Turtle Woods'. | Crash bypasses a pit by slide spin jumping along the sides in 'Turtle Woods'. | Crash exits a pit early by high bouncing off a mole in 'Turtle Woods'." src="https://github.com/user-attachments/assets/855a60b5-d104-4e86-ac21-f00f69e9b643" /></details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94066.png">
+
+<big><pre>
+[Shell Shocked (10)](https://retroachievements.org/achievement/86087)
+_Get to the end of Turtle Woods in less than 1:28._
+</pre></big>
+
+## Snow Go
 
 ![Image](https://media.retroachievements.org/Badge/92192.png) **[Aka to Kuro](https://retroachievements.org/achievement/86088)** _~Obtain the Ruby in Snow Go._
 
