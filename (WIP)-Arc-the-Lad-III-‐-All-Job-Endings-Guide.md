@@ -555,3 +555,14 @@ Fail to complete Job 71 - Rochefort Family Crisis.
 ```
 
 Fail to win the battle and this is yours.  Anrietta will go down in one hit, so that isn't hard.  Otherwise just don't have Alec act and he'll go down eventually as well.  The lower his starting HP is, the quicker this will go.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/685599.png">
+
+```
+Hunting for Hunters [10]
+Complete Job 72 - Explore the Treasure Dungeon!
+```
+
+Accept this job in Testa's Hunter's Guild. It cannot be stressed enough how complex this dungeon is!  There is a great map on GameFAQs and the guides have good info as well.  This dungeon is full of passages that repeat forever, twisty warps that take you to the wrong places if you don't press the right panel and is generally long and complex and it is very unlikely you will successfully complete this without a guide or map.  To successfully complete this job, all the hunters need to be found.  There are 4 sets of hunters in total, with the last one being right before the final treasure room.  Make sure after meeting her to grab the treasure and then go back.  The last two sets won't count until the final hunter is reunited with the injured pair.  If you leave before finding all the hunters the job will be failed if none are found or incomplete if you only find some but not all.  There is a save and heal room in the middle, feel free to use it because a single session isn't required.  All treasure isn't required during the job because this dungeon can be revisited but with how long this dungeon is, it's highly recommended to get all treasure as well since it's all not too far out of the way from the hunters.
+
+This job is rather forgiving on when it becomes no longer available, so feel free to save it for later.  It definitely is still there after finishing Elbow Cape and accepting job 81.  Job 98 being accepted is likely when it stops being available.
