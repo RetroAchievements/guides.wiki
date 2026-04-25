@@ -408,6 +408,60 @@ _Complete Puzzles I, J, K and L in Level 3._
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/507753.png">
+
+<big><pre>
+[Time in Place](https://retroachievements.org/achievement/579156)
+_[X5] Acquire the Dark Hold_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/134104.png">
+
+<big><pre>
+[Human Resource Advisor](https://retroachievements.org/achievement/579157)
+_Recruit ten swabbies to your cause_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589000.png">
+
+<big><pre>
+[Meddling or Matchmaking?](https://retroachievements.org/achievement/579158)
+_Complete the "Meant To Be" event._
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/41072.png">
+
+<big><pre>
+[Lightning](https://retroachievements.org/achievement/579159)
+_Found and equipped Lightning_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579677.png">
+
+<big><pre>
+[Getaway Wagon](https://retroachievements.org/achievement/579160)
+_Escape from the sheriff on the wagon_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/571044.png">
+
+<big><pre>
+[Hey Boy! Come On!](https://retroachievements.org/achievement/579161)
+_Defeat Search Man and get the Homing Sniper_
+</pre></big>
+
+---
+
 ## Bonus
 
 ---
