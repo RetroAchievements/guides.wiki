@@ -14,7 +14,7 @@ Hey, guys, Gnemlock here! I have been performing some edits to add more content 
 
 **Number of Achievements:** 80 achievements worth 852 points.
 
-**Number of Missable Achievements:** 3
+**Number of Missable Achievements:** 4 (officially, there are three; but you can still miss a fourth)
 
 **Set Developers:** [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues) and [AmericanSlacker](https://retroachievements.org/user/AmericanSlacker)
 
@@ -40,6 +40,7 @@ There are three missable achievements in this game:
  * [Good Habits Start Early](https://retroachievements.org/achievement/539264) requires you to break every box in the introduction level. This is incredibly easy; the only problem is that you can not return to this level once you reach the warp room. Worst case, you can just start a new game and complete this one without saving. It is literally the start of the game.
  * [An N.Furiating Nemesis](https://retroachievements.org/achievement/539266) requires you to return from any level three times without having collected the crystal. The first three times you do this, you will experience cutscene with Cortex. This only triggers if you have not already collected that levels crystal, so you must do this before collecting all twenty-five crystals. Worst case, you can once again just start a new game and complete this one without saving. Once you hit the warp room you can unlock this in minutes by simply entering any incomplete level, and immediately exiting back to the warp room from the pause menu.
  * [Roo Will Be Rading, Realizing You Robbed His Ruby](https://retroachievements.org/achievement/539265) requires you to collect the red gem from "Snow Go" without using the secret entrance. I am not going to lie - this is a very controversial achievement; just take a look at the comment wall if you don't believe us. You will need to utilise the slide spin jump to collect the gem; and will lock yourself out if you collect it the normal way. Worst case, this level is in the first warp room - so once again, you could do this from a new game quite easily. We will speak about the strategies more when we talk about it in the actual level guide.
+ * [Most Miserable Life](https://retroachievements.org/achievement/86099) requires you to earn ten lives through a secret in the second warp room. This achievement is not currently flagged as missable; however - under a specific edge case, it is. You only have one chance to earn the lives; once they start being dropped, you can not trigger them again. If you hit the maximum number of lives before the full ten are given, you will have locked yourself out of this achievement. There are also bugs that can sometimes prevent the full ten from being given, so for safety, perform a save when you reach the second warp room. Worst case, you will need to collect the first five crystals and defeat Ripper Roo to get back to the second warp room on a new save.
 
 # Story 
 You, Crash Bandicoot, are the blue pants wearing creation of one Dr. Neo Cortex. Following the previous game where you set his castle on fire and knocked him off his weird floaty ship thing, he fell to what would ordinarily be certain death. Cortex discovered a power crystal within the cave he landed in, however, and realised he can use them to power his Cortex Vortex, a device that will turn the Earth into mindless slaves for him. One afternoon, Crash's sister Coco asks you to fetch her a laptop battery, and you venture on. Not far into the jungle, however, you are suddenly teleported to a Warp Room, to be met with Neo Cortex's hologram face telling you you need to help him save the world by collecting the crystals for him. And so, as this is a video game, you will do it.
@@ -215,9 +216,10 @@ _Get to the end of Turtle Woods in less than 1:28._
 
 ## Snow Go
 
-Boxes: 74 **|** Second Gem: Red**|** Gem Requirements: None  **|** Time Trial: 1:25
+Boxes: 74 **|** Second Gem: Red **|** Gem Requirements: None  **|** Time Trial: 1:25
 
 <details>This level contains the red gem. Normally, you would come back through a secret warp entrance to collect it; but for our next missable achievement, we are going to have to utilise the slide spin jump and some very specific movement as soon as we come to the red gem floating in the sky.
+
  1. Jump onto the steel arrow crate to the right. Spin as you land, and if you time it right, your spin will nullify the bouncing. This will allow you to slide off the crate.
  2. Perform a slide spin jump to the right, towards the red gem. This can be tricky, as you will probably fall short and hit the dropped ceiling on most attempts. At this stage, you should be coming up directly under the gem, but falling just a little bit short.
  3. For that last bit of extra height, you want to perform a body slam. This little bit of extra height is what you need to collect the gem.
@@ -225,35 +227,32 @@ Boxes: 74 **|** Second Gem: Red**|** Gem Requirements: None  **|** Time Trial: 1
 
 <img width="1097" height="260" alt="Crash spins as he lands on a steel arrow crate to nullify his bounce in 'Snow Go'. | Crash slide spin jumps up to reach just under the red gem in 'Snow Go'. | After reaching just under the red gem, Crash performs a body slam to gain the extra height needed to collect it in 'Snow Go'." src="https://github.com/user-attachments/assets/c9afc290-9054-4e97-94f6-410b2d5d7454" />
 
-
 *If you collected this gem the intended way, you have locked yourself out of the last missable achievement. Luckily, this is once again reachable from the start of a new game. Just head straight to the warp room, enter Snow Go and perform the above as required.*
 
 Once you fall down into the second section where you move forward, away from the camera, there are two hidden boxes:
  * Immediately after you fall down, head towards the camera for the nitro detonator.
- * When you reach the steel arrow crate with the bounce box above it, break the bounce box and high bounce higher for a hidden ! box. This will trigger the two outline boxes you past, shortly before.
+ * When you reach the steel arrow crate with the bounce box above it, break the bounce box and high bounce higher for a hidden ! box. This will trigger the two outline boxes you past, shortly before.</details>
 
-<img width="1097" height="260" alt="Crash skates across an icy area filled with boxes in 'Snow Go' | Crash moves back towards the camera in the last section of 'Snow Go' to find a hidden nitro detonator. | Crash slide spin jumps in front of two box outlines, in 'Snow Go', revealing the associated ! box that triggers them, further along and high above a bounce box." src="https://github.com/user-attachments/assets/232c317b-b314-4fdc-a3bc-db9fa2be3bb1" /></details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94069.png">
 
 <big><pre>
 [Buried in the Snow (5)](https://retroachievements.org/achievement/86089)
 _Break every box in Snow Go without dying._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613202.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92192.png">
 
 <big><pre>
 [Aka to Kuro (10)](https://retroachievements.org/achievement/86088)
 _Obtain the Ruby in Snow Go._
 </pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94069.png">
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613202.png">
 
 <big><pre>
 [Roo Will Be Raging, Realizing You Robbed His Ruby (10)](https://retroachievements.org/achievement/539265)
 _Collect the Ruby from Snow Go without using the secret entrance_
 </pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92192.png">
 
 ### Beating the Time Trial
 
@@ -273,7 +272,7 @@ _Get to the end of Snow Go in less than 1:25._
 </pre></big>
 
 ## Hang Eight
-Boxes: 74 **|** Second Gem: Clear**|** Gem Requirements: Blue Gem**|** Time Trial: 1:48
+Boxes: 74 **|** Second Gem: Clear **|** Gem Requirements: Blue Gem **|** Time Trial: 1:48
 
 ### Collecting the Gem
 
@@ -311,7 +310,7 @@ _Get to the end of Hang Eight in less than 1:48._
 
 ## The Pit
 
-Boxes: 53 **|** Secondary Gem: None**|** Gem Requirements: None  **|** Time Trial: 1:25
+Boxes: 53 **|** Secondary Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:25
 
 ### Collecting the Gem
 
@@ -330,9 +329,12 @@ _Break every box in The Pits without dying._
 
 <details>This time trial requires a completion time of 1:57.
 
-* 
+* There is nothing new to add for this level; the time savers are pretty much all on overcoming the pits.
+    * A well placed slide spin jump can clear the pits; and can sometimes even be used to get out of them as soon as you fall in.
+    * The easiest way to bypass a pit is to use the slide spin jump to jump into the cavities to the sides, as this lets you clear the pit in two jumps.
+    * If you still get stuck, you can high bounce off the moles to get out of the pits early, instead of having to defeat them all and wait for the mushrooms to grow.
 
-<details>The Pits is a rather annoying level, but there is a quickest, easiest way to do it. Ultimately if you wish to just adventure through it yourself, that's fine. If you are confident though, this is the quickest route. Once you reach the first split path, go right and hit the two boxes directly over the first gap, then turn back and go the left direction. Continue on through this way smashing everything along your way until you reach the end of the split. At this point, turn back and go right. There is a gap in this path, so go slowly if you are unsure. Jumping over this, you will reach the little hut area with 4 boxes to smash. You need to get these, then continue going backwards, avoiding the turtles, until you reach the Checkpoint box. Once you have the checkpoint box, you can go back the way you came, now able to actually see what you're doing. If you have 27 boxes when you leave the split path, you have everything. After that it's fairly straightforward, just a bonus round and a couple of pits.</details>
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94100.png">
 
@@ -341,27 +343,94 @@ _Break every box in The Pits without dying._
 _Get to the end of The Pits in less than 1:57._
 </pre></big>
 
-<details>Pretty clean, just take the left path for the safer route and jump over the pink birds. If you want to be cheeky, try spinning when you land on their backs when they attack you; you'll get a little boost.</details>
 
-![Image](https://media.retroachievements.org/Badge/94068.png) **[Dash-A-Long](https://retroachievements.org/achievement/86095)** _~Break every box in Crash Dash without dying._
+## Crash Dash
+Boxes: 74 **|** Secondary Gem: Red **|** Gem Requirements: None  **|** Time Trial: 1:25
 
-<details>I know these are the ones people will **hate** but once you are used to them they're not so bad. Muscle memory is the only real way to avoid death in these boulder chase levels, so the best advice I can give you here really is just to practice and practice. I promise that if you do, before you know it you will not even think about it when you beat these levels. Also, be aware that you need to have the four nitro boxes and the boulder breaking them actually ON SCREEN for the game to count them as smashed. If you run ahead and can't see them, the game deloads them. Many times i've gotten to the end of this level and been like "where did I miss 4 boxes?" So yeah, make sure to do that. You can stand pretty far back while still keeping them on screen, so no need to worry. Other than that, you just have to memorise it. It sucks, I know.</details>
+### Collecting the Gems
 
-![Image](https://media.retroachievements.org/Badge/94067.png) **[Mad Dash Melody](https://retroachievements.org/achievement/86096)** _~Get to the end of Crash Dash in less than 1:56._
+<details>This is your first boulder chase level; you will be running towards the camera, with a big boulder chasing you. You will not be able to back track; so if you miss a box, you will need to restart the level. You can actually get some pretty good leads on the boulders, compared to Crash Bandicoot; however, note that this level does not have a nitro detonator. You will need to let the boulder detonate the nitro boxes by rolling over them, so do not go too far, as they will de-spawn if they are not on screen. For the boulder straight after, you do want to get as far ahead as possible; so use your slide spins, take advantage of the boost pads and try not to hit any mines. Just before the exit warp room there are three electric fences that have boxes behind them, and stopping to collect them will cost you some time.
 
-<details>More of the above really, the only way to rush through these is to know where all the holes, mines and electric fences are. It really is just a case of practice. Other than that, you just gotta run. Don't stop, don't accidentally hit the bonus panel, take advantage of the arrows on the ground as they will make you speed up for a brief moment and put some distance between you and the big fat rock.</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/92208.png) **[Jungle Boogie](https://retroachievements.org/achievement/86097)** _~Obtain every clear gem in the Jungle Warp Room._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94068.png">
 
-<details>Get every gem from Turtle Woods, Snow Go, Hang Eight, The Pits and Crash Dash. Hang Eight has a clear gem you get for beating a timed challenge. When you enter the level, after the first checkpoint a timer will appear on screen: if you can reach the end of the level in time before this timer runs out, you will get the other clear gem. The rest are the obvious coloured gems and the box gems. You will soon make short work of these.</details>
+<big><pre>
+[Dash-A-Long (10)](https://retroachievements.org/achievement/86095)
+_Break every box in Crash Dash without dying._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/92226.png) **[Insane in the Brain](https://retroachievements.org/achievement/86098)** _~Defeat Ripper Roo._
+This should also be the last clear gem for this warp room.
 
-<details>Ripper Roo has become an educated gent since you blew him up in the first game, but all it takes is the sight of your face again for him to go back to his old ways. Ripper Roo will hop across the platform, setting up TNTs. There will be gaps where there is none, your goal is to stand there when he blows them up so that you avoid them. He will then do the same but with nitros; these are more dangerous and if you even walk across them before he blows them up, you are dead. The pattern is the same every time, so it may take a few tries before you have it down, but after that, you can defeat the guy with ease. Congrats, you're on your way to warp 2!</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92208.png">
 
-![Image](https://media.retroachievements.org/Badge/92227.png) **[Most Miserable Life](https://retroachievements.org/achievement/86099)** _~Obtain 10 extra lives from the warp room._
+<big><pre>
+[Jungle Boogie (10)](https://retroachievements.org/achievement/86097)
+_Obtain every clear gem in the Jungle Warp Room._
+</pre></big>
 
-<details>This achievement gave me a little bit of trouble, so you may have to take a shot at it a few times. The way to do this is once you enter warp room two, jump on the polar bear outside the level Bear It repeatedly. After a few, he will drop lives to you. Be aware that if you have a lot of lives already, he doesn't give as many, so I recommend doing it while low on lives. But with that, the achievement should pop. If it doesn't, you might just have to retry it a couple of times. There are helpful comments on the achievement itself, too, if you need more info.</details>
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:56.
+
+<details>
+ * Whenever you reach a safe spot, the boulder crashing into the arch behind you throws Crash forward to the ground, which will cost you a few seconds. You can prevent this with good timing by jumping forward and bouncing off a box as this happens. The checkpoint boxes are always good for this.
+ * Be sure to take advantage of the boost pads, and try not to hit any mines.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94067.png">
+
+<big><pre>
+[Mad Dash Melody (10)](https://retroachievements.org/achievement/86096)
+_Get to the end of Crash Dash in less than 1:56._
+</pre></big>
+
+## Ripper Roo
+
+<details>Ripper Roo is the first boss fight, and will automatically trigger when you first move to the second warp room. For those new to Crash Bandicoot boss fights, the name of the boss will appear on the screen with a broken up health bar to represent their hit points. Most bosses will have three. The arena is one giant mosaic of Ripper Roo's head. Ripper Roo will jump between the tiles and turn them into explosives - a wave of TNT boxes, than a wave of nitro boxes, always in that order. Every time the nitro boxes go off, they will stun Ripper Roo; run up and perform a spin attack to take out a piece of his health bar. The placements are always the same, so we just need to stand at the designated spots for safety. However; the second achievement is unlocked by beating this boss without jumping - so if you do jump, pause the game, exit and reload the fight.
+
+As mentioned, just move to these spots before he lays the explosives, and you will be fine. Just make sure to spin attack whenever he is stunned:
+
+ 1. To start, stay on the bottom left corner tile.
+ 2. Once the first wave of TNTs explode, move to the bottom right corner tile.
+ 3. Once you have performed your first attack on Ripper Roo, move to the very bottom middle tiles.
+ 4. Once the second wave of TNTs explode, move back to the bottom right corner tile.
+ 5. Once you have performed your second attack on Ripper Roo, move to the left side tile where his ear sticks out the most. This would be the far left column, three rows up from the bottom.
+ 6. Once the third wave of TNTs explode, move to the very bottom row, and stand between the third and fourth tile, right on top of the "/t" in the "a = v/t" equation.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92226.png">
+
+<big><pre>
+[Insane in the Brain (5)](https://retroachievements.org/achievement/86098)
+_Defeat Ripper Roo._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613204.png">
+
+<big><pre>
+[You Got the Dud! (5)](https://retroachievements.org/achievement/539267)
+_Defeat Ripper Roo without jumping_
+</pre></big>
+
+
+# Ice Warp Room
+
+As soon as you hit the second warp room, save your game. We are going to go for the last missable achievement; and it is only missable because it can be a bit unreliable.
+
+<details>Outside the level "Bear It", you will see a polar bear. Jump on him ten times, and he should start giving you some free lives. He will give a maximum of ten - and you need all ten for the achievement. If he stops giving lives, you are out of luck - he will not give any more. He seems to give less lives if you have a lot of lives already, so we recommend doing it while low on lives.
+
+*If you have locked yourself out of this achievement, your only option is to start a new game and complete the first warp room. This will be far simpler, since you do not need to collect anything except crystals. It is worth noting that this achievement is not currently listed as missable - it is most likely that the author intended it to always go off. A ticket has been logged to either flag this as missable, or correct the achievement logic and description text.*
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92227.png">
+
+<big><pre>
+[Most Miserable Life (5)](https://retroachievements.org/achievement/86099)
+_Obtain 10 extra lives from the Warp Room._
+</pre></big>
 
 ![Image](https://media.retroachievements.org/Badge/94077.png) **[Snowflakes](https://retroachievements.org/achievement/86100)** _~Break every box in Snow Biz without dying._
 
