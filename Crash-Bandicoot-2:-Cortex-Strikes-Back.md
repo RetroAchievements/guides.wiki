@@ -2,11 +2,13 @@
 
 Hi! Welcome to the achievement guide for [Crash Bandicoot 2: Cortex Strikes Back](https://retroachievements.org/game/10432)! This is my first time ever doing one of these, so I apologise in advance for any stupidity contained within. As one of my all-time favourite games, I felt it only right that I do this one.
 
+Hey, guys, Gnemlock here! I have been performing some edits to add more content to this guide, especially with the addition of some new achievements. I have been playing this game since it first come out, so hopefully I have been able to add some helpful content, especially for some of those newer achievements that seem to be giving everybody a hard time.
+
 # Overview
 
-**Number of Playthroughs:** 2 (One playthrough, but you will need to play each level at least twice)
+**Number of Playthroughs:** 1 (Although you will need to play each level at least twice)
 
-**Difficulty:** 5/10
+**Difficulty:** 5/10 (Between the tighter controls, new abilities and more forgiving levels, this is much easier than the original)
 
 **Time to Master:** 5 - 20 Hours (15 Hours Median)
 
@@ -56,7 +58,7 @@ Square button will spin, which will defeat most enemies.
 
 Pressing the O button while moving will let you slide, some enemies can only be defeated this way, such as lizards & robots in the late-game.
 
-Pressing the O button while in the air will let you belly flop, this will break reinforced boxes. (Other than that its only real use is to kill the plant-splitting flowers if you wish.)
+Pressing the O button while in the air will let you body slam, this will break reinforced boxes. (Other than that its only real use is to kill the plant-splitting flowers if you wish.)
 
 If you prefer, R1 serves the same function as the O button.
 
@@ -76,7 +78,7 @@ D-Pad moves you.
 
 Square or O button allows you to boost.
 
-O button while you are airborne will let you flop on your belly. This can break normal boxes too but it's only really there to break iron boxes.
+O button while you are airborne will let you perform a body slam. This can break normal boxes too but it's only really there to break iron boxes.
 
 ## Advanced Controls
 **These are mostly only for those wishing to aim for the time trial achievements, as they are speedrun strats and will take time to learn!! They are mostly not required - but one technique (the slide-spin-jump) is required for one achievement, and might also help get you out of some tricky situations**
@@ -110,9 +112,9 @@ Bounce Boxes are boxes that contain ten Wumpa fruit if you jump on them repeated
 
 C Boxes will save your progress in a level when you break them. 
 
-Iron Boxes exist in order to justify the belly flop. You can only break them with your stomach. They normally appear in groups but some levels like to chuck one random one in there just to be annoying.
+Iron Boxes exist in order to justify the body slam. You can only break them with your stomach. They normally appear in groups but some levels like to chuck one random one in there just to be annoying.
 
-Aku Aku (Witch Doctor's Mask) boxes will give you an Aku Aku mask, this will protect you from damage once. You can get two masks, and getting a third mask will grant you invincibility for a short time. Please keep in mind, however, that if you are attempting time trials you absolutely do not want to get invincibility - WITH THE EXCEPTION of Hangin' Out, which I will address more when we get to it.
+Aku Aku (Witch Doctor's Mask) boxes will give you an Aku Aku mask, this will protect you from damage once. You can get two masks, and getting a third mask will grant you invincibility for a short time.
 
 ! Boxes are plain grey boxes with a yellow exclamation mark on them. These do not count towards box counts of levels, however they usually activate other boxes in the level. If you see the outline of a boxes somewhere in a level, it's likely one of these is nearby which will turn them into actual boxes.
 
@@ -149,7 +151,7 @@ The first warp room is jungle themed. You can tackle any of the five levels in a
 
 ## Turtle Woods
 
-Boxes: 62 **|** Secondary Gem: Blue **|** Gem Requirements: None  **|** Time Trial: 1:28
+Boxes: 62 **|** Second Gem: Blue **|** Gem Requirements: None  **|** Time Trial: 1:28
 
 ### Before We Start
 
@@ -170,12 +172,12 @@ _Ignore Cortex's request to collect crystals for him 3 times._
 
 
 For the second run, you are going to want to be mindful of a few things:
- * You will come across a section of floor that looks like a face in the ground, with an Aku Aku box directly ahead. Belly flop on it to reach a hidden area that contains additional boxes and the Nitro detonator.
+ * You will come across a section of floor that looks like a face in the ground, with an Aku Aku box directly ahead. Body slam on it to reach a hidden area that contains additional boxes and the Nitro detonator.
      * In this hidden area, there will be a section where you have to navigate a mine field of Nitro boxes. Instead of jumping down after breaking the breakable arrow box, you can slide spin jump over to the platform in the sky.
      * Further along, you will come across some ostriches. After a short moment, they will crouch and stick their heads in the ground. This will normally make reaching the platforms in the sky impossible; but the slide spin jump will give you the height you need to reach these platforms even if you are slow.
  * After the first pit where you will need to fight some moles (or not - see the time trial section for more on that), there will be a spiked turtle with a ? box high in the air. You need to high bounce off the turtle (by holding X as you land) to reach it. If you make a mistake and spin away the turtle, you can stand on the rock to the left and slide spin jump up to reach the box.
 
-<img width="1097" height="520" alt="Crash is stuck in the mud in 'Turtle Woods'. | Crash is belly flopping on the entrance to a hidden area in 'Turtle Woods'. | Crash is slide spin jumping off a crouched ostrich to reach some boxes he would otherwise have been locked out of in 'Turtle Woods'. | Crash is jumping on a bounce box to vault over a wall of boxes without breaking any in 'Turtle Woods'. | Crash is looking ahead at a spiked turtle, and a ? box high in the air in 'Turtle Woods'. | Crash is bouncing off a mushroom that has grown in a pit after defeating a group of moles in 'Turtle Woods'." src="https://github.com/user-attachments/assets/cb6d3b9d-9fbe-4159-83a5-cdb444f497ca" /></details>
+<img width="1097" height="520" alt="Crash is stuck in the mud in 'Turtle Woods'. | Crash is body slamming on the entrance to a hidden area in 'Turtle Woods'. | Crash is slide spin jumping off a crouched ostrich to reach some boxes he would otherwise have been locked out of in 'Turtle Woods'. | Crash is jumping on a bounce box to vault over a wall of boxes without breaking any in 'Turtle Woods'. | Crash is looking ahead at a spiked turtle, and a ? box high in the air in 'Turtle Woods'. | Crash is bouncing off a mushroom that has grown in a pit after defeating a group of moles in 'Turtle Woods'." src="https://github.com/user-attachments/assets/cb6d3b9d-9fbe-4159-83a5-cdb444f497ca" /></details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92189.png">
 
@@ -196,7 +198,7 @@ _Break every box in Turtle Woods without dying._
 <details>This time trial requires a completion time of 1:28.
 
 * Jump along the sides of the level to get through the deep mud, as the mud will slow you down.
-* Make sure you do not enter the hidden area or bonus level. This goes without saying, but unless otherwise stated, avoid all coloured gem paths in future levels, too. Secret exits will also negate the achievements unless you still exit via a warp room.
+* Make sure you do not enter the hidden area or bonus level. This goes without saying, but unless otherwise stated, avoid all coloured gem paths in future levels, too. Secret exits will also negate the achievements unless you still exit via an exit warp room.
 * There are multiple ways to quickly overcome the pits without having to fight all of the moles.
     * A well placed slide spin jump can clear the pits; and can sometimes even be used to get out of them as soon as you fall in.
     * The easiest way to bypass a pit is to use the slide spin jump to jump into the cavities to the sides, as this lets you clear the pit in two jumps.
@@ -213,35 +215,131 @@ _Get to the end of Turtle Woods in less than 1:28._
 
 ## Snow Go
 
-![Image](https://media.retroachievements.org/Badge/92192.png) **[Aka to Kuro](https://retroachievements.org/achievement/86088)** _~Obtain the Ruby in Snow Go._
+Boxes: 74 **|** Second Gem: Red**|** Gem Requirements: None  **|** Time Trial: 1:25
 
-<details>The good old red gem. Ah, many an hour spent as a youth being taunted by that floating red object, dangling just out of reach. Inside level two, Snow Go, you will come across this red gem floating there, unable to reach it. The game wants you to get this by way of a secret warp that takes you to a secret path of the same level, located in Air Crash. When you hit the first checkpoint, you will see there are some boxes around a random panel of flooring. This panel is actually a secret warp, and if you jump on the boxes, you can bounce over to it and be teleported in front of the secret entrance to Snow Go.
+<details>This level contains the red gem. Normally, you would come back through a secret warp entrance to collect it; but for our next missable achievement, we are going to have to utilise the slide spin jump and some very specific movement as soon as we come to the red gem floating in the sky.
+ 1. Jump onto the steel arrow crate to the right. Spin as you land, and if you time it right, your spin will nullify the bouncing. This will allow you to slide off the crate.
+ 2. Perform a slide spin jump to the right, towards the red gem. This can be tricky, as you will probably fall short and hit the dropped ceiling on most attempts. At this stage, you should be coming up directly under the gem, but falling just a little bit short.
+ 3. For that last bit of extra height, you want to perform a body slam. This little bit of extra height is what you need to collect the gem.
+ 4. If you are playing the NTSC-U version, you may still be falling short. The height needed in this version is a little less forgiving. If you pay close attention, you will notice that the gem sort of hovers up and down. You need to catch it at the bottom of this movement loop. I have been told the aim is to start sliding just as it reaches the peak, but the loop is so small that I have performed this multiple times without deliberately trying to time it. If you are really still having a bad time, consider playing on the PAL version, where this last point is not applicable.
 
-But we have stuff to do, so there's actually a much simpler way to do it. There is a video I will link below that demonstrates this, as it will probably be easier to learn this way than by reading text. But this is a very good area to practice spin jumping, and I promise you will be able to do this every time easily after a bit of practice. Jump on the bouncy box, but spin as you land: this will stop you from bouncing. From there, slide off it to the left and do a spinjump so that you are underneath the red gem, then quickly belly flop and the added height will let you collect it. 
+<img width="1097" height="260" alt="Crash spins as he lands on a steel arrow crate to nullify his bounce in 'Snow Go'. | Crash slide spin jumps up to reach just under the red gem in 'Snow Go'. | After reaching just under the red gem, Crash performs a body slam to gain the extra height needed to collect it in 'Snow Go'." src="https://github.com/user-attachments/assets/c9afc290-9054-4e97-94f6-410b2d5d7454" />
 
-https://www.youtube.com/watch?v=loAVkVem67M</details>
 
-![Image](https://media.retroachievements.org/Badge/94069.png) **[Buried In The Snow](https://retroachievements.org/achievement/86089)** _~Break every box in Snow Go without dying._
+*If you collected this gem the intended way, you have locked yourself out of the last missable achievement. Luckily, this is once again reachable from the start of a new game. Just head straight to the warp room, enter Snow Go and perform the above as required.*
 
-<details>Fairly straightforward. Be aware when you fall down the level after the sideways section, you will need to look behind you, as the nitro detonator is hidden there just off screen. Near the end, when there is a seal and a bouncy box, you need to bounce and hold the X button in order to hit a box off screen: this will activate two boxes behind you that were previously inaccessible. Other than that, pretty much smooth sailing.</details>
+Once you fall down into the second section where you move forward, away from the camera, there are two hidden boxes:
+ * Immediately after you fall down, head towards the camera for the nitro detonator.
+ * When you reach the steel arrow crate with the bounce box above it, break the bounce box and high bounce higher for a hidden ! box. This will trigger the two outline boxes you past, shortly before.
 
-![Image](https://media.retroachievements.org/Badge/94059.png) **[Snowfalls](https://retroachievements.org/achievement/86090)** _~Get to the end of Snow Go in less than 1:25._
+<img width="1097" height="260" alt="Crash skates across an icy area filled with boxes in 'Snow Go' | Crash moves back towards the camera in the last section of 'Snow Go' to find a hidden nitro detonator. | Crash slide spin jumps in front of two box outlines, in 'Snow Go', revealing the associated ! box that triggers them, further along and high above a bounce box." src="https://github.com/user-attachments/assets/232c317b-b314-4fdc-a3bc-db9fa2be3bb1" /></details>
 
-<details>No real shortcuts to mention here, you just gotta go fast. NSS's will make cake out of this, but if you aren't doing those just run for it.</details>
+<big><pre>
+[Buried in the Snow (5)](https://retroachievements.org/achievement/86089)
+_Break every box in Snow Go without dying._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94071.png) **[Catch a Wave](https://retroachievements.org/achievement/86091)** _~Break every box in Hang Eight without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613202.png">
 
-<details>In order to get all the boxes in this level, you will first need the blue gem from Turtle Woods: this will activate a blue platform that will take you to a secret route containing the nitro detonator. The secret route can be pretty tough with the mines in the water. You will need to go near the end of the jetboard section, but not exit it: you will see a grey exclamation mark box. You need to hit this and then make it back to the start of the jetboard section, past the fast-moving mines. You will see that all the boxes have been activated and you can now break them. If you leave the secret area with 65 boxes, you are fine so far. Keep in mind that if you miss boxes in a jetboard section, you can't re-enter them once you are off the jetboard, so take care to make sure you hit them all.</details>
+<big><pre>
+[Aka to Kuro (10)](https://retroachievements.org/achievement/86088)
+_Obtain the Ruby in Snow Go._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94069.png">
 
-![Image](https://media.retroachievements.org/Badge/94099.png) **[Surfer's Stomp](https://retroachievements.org/achievement/86092)** _~Get to the end of Hang Eight in less than 1:48._
+<big><pre>
+[Roo Will Be Raging, Realizing You Robbed His Ruby (10)](https://retroachievements.org/achievement/539265)
+_Collect the Ruby from Snow Go without using the secret entrance_
+</pre></big>
 
-<details>With the jetboard boosting, you should be able to make this one relatively easily. Just beware the mines and you should be fine.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92192.png">
 
-![Image](https://media.retroachievements.org/Badge/94072.png) **[Down In The Hole](https://retroachievements.org/achievement/86093)** _~Break every box in The Pits without dying._
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:25.
+
+ * Make sure you grab the Aku Aku mask at the start of the level for safety.
+ * Make sure you are taking advantage of slide mechanics on ice. Sliding on ice naturally increases your speed. That mask you collected will let you slide straight through the nitro boxes at the end of the first section - how handy!
+ * You already want to go fast under the stone stompers; but if you are not going to make the log stompers that stomp on a timer, than wait. Even with an Aku Aku mask, you will be locked into an animation that takes more time than it does to wait for them to rise back up.
+
+<img width="1097" height="260" alt="Crash grabs the Aku Aku mask at the start of 'Snow Go'. | Crash slides through the ice for extra speed in 'Snow Go'. | Crash slides through some nitro boxes, tanking the damage with an Aku Aku mask that was collected earlier, in 'Snow Go'." src="https://github.com/user-attachments/assets/e55867ab-8607-47f1-8847-81f267c803dd" /></details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94059.png">
+
+<big><pre>
+[Snowfalls (10)](https://retroachievements.org/achievement/86090)
+_Get to the end of Snow Go in less than 1:25._
+</pre></big>
+
+## Hang Eight
+Boxes: 74 **|** Second Gem: Clear**|** Gem Requirements: Blue Gem**|** Time Trial: 1:48
+
+### Collecting the Gem
+
+<details>To start with, it is worth mentioning that this level has two gems. The second gem requires a time trial that is significantly less forgiving than the related achievement - so it will be covered under the 'Beating the Time Trial' section. For now, ignore the timer, if it appears.
+
+When on a jet board, make sure you grab all boxes in the water. Once you jump off at the dock, you can not go back, so any missed boxes will be lost. You can drift into boxes close to mines by moving towards them from a distance, and releasing any directional input. Turn around as soon as they break and you will be safe. You should have the blue gem from 'Turtle Woods' to gain access to the blue gem path; this is required for all of the boxes. This section is a little trickier, but with patience it is a piece of cake. Just make sure that you back track to collect all of the outline boxes in the water, once you trigger the ! box. You will need to boost off the ramps to hit them all. The end of the blue gem path also contains the nitro detonator.
+
+<img width="1097" height="260" alt="Crash drifts towards a box protected by mines in 'Hang Eight'. | Crash approaches a ! box along the blue gem path in 'Hang Eight'. | Crash boosts off a ramp to break a series of boxes along the blue gem path in 'Hang Eight'." src="https://github.com/user-attachments/assets/eb7a348f-8c84-4a9f-8e3e-3d8f4ec35f5b" /></details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94071.png">
+
+<big><pre>
+[Catch a Wave (10)](https://retroachievements.org/achievement/86091)
+_Break every box in Hang Eight without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:48. You also earn the second gem for completing the level in almost half that time, so you will actually be aiming for about 1:10 - 1:20 - the timer appears when you near the first jet board, but actually starts ticking when you enter the level. If you do not see the timer appear, restart the level.
+
+* You can slide spin jump across every section that would require using the platforms that fall into the water. This is helpful, but not required.
+* Make sure to grab both Aku Aku masks along the way, as this will all but guarantee easy jet board sections.
+* You can boost along the sides of the whirlpools - just don't boost straight over them. 
+* Assuming you have the two Aku Aku masks, you can pass both jet board sections with ease by mostly boosting while hugging the right. This will avoid most mines and get you over the whirlpools. There are only two spots where mines can hit you, which the Aku Aku masks will tank.
+
+<img width="1097" height="260" alt="Crash nears the first jet board, in 'Hang Eight'. A timer has appeared noting that he has 58 seconds to complete the level for the second clear gem. | Crash boosts along the side of a whirlpool to safely cross it in 'Hang Eight'. | Crash has reached the exit warp room in 'Hang Eight' with 14 seconds to spare. Ahead, we can see the second clear gem." src="https://github.com/user-attachments/assets/a430fb05-49db-4396-8885-a42f5b781877" />
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94099.png">
+
+<big><pre>
+[Surfer's Stomp (10)](https://retroachievements.org/achievement/86092)
+_Get to the end of Hang Eight in less than 1:48._
+</pre></big>
+
+## The Pit
+
+Boxes: 53 **|** Secondary Gem: None**|** Gem Requirements: None  **|** Time Trial: 1:25
+
+### Collecting the Gem
+
+<details>This level contains a split path; when you reach it, you want to start down the left path. This path contains a ! box that triggers boxes on the right side. Make sure to defeat each enemy, as this will make it easier to backtrack. Once you collect the crystal, slowly make your way back and complete the second path. In the bonus round, you will need to cross the section with the bounce boxes three times, backtracking to the outline boxes once you hit the ! box further along. Keep this in mind so as to not break them all - though a well placed slide spin jump will clear this gap if making your way to the right, as you already start from height.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94072.png">
+
+<big><pre>
+[Down in the Hole (10)](https://retroachievements.org/achievement/86093)
+_Break every box in The Pits without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:57.
+
+* 
 
 <details>The Pits is a rather annoying level, but there is a quickest, easiest way to do it. Ultimately if you wish to just adventure through it yourself, that's fine. If you are confident though, this is the quickest route. Once you reach the first split path, go right and hit the two boxes directly over the first gap, then turn back and go the left direction. Continue on through this way smashing everything along your way until you reach the end of the split. At this point, turn back and go right. There is a gap in this path, so go slowly if you are unsure. Jumping over this, you will reach the little hut area with 4 boxes to smash. You need to get these, then continue going backwards, avoiding the turtles, until you reach the Checkpoint box. Once you have the checkpoint box, you can go back the way you came, now able to actually see what you're doing. If you have 27 boxes when you leave the split path, you have everything. After that it's fairly straightforward, just a bonus round and a couple of pits.</details>
 
-![Image](https://media.retroachievements.org/Badge/94100.png) **[Hole to Feed](https://retroachievements.org/achievement/86094)** _~Get to the end of The Pits in less than 1:57._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94100.png">
+
+<big><pre>
+[Hole to Feed (10)](https://retroachievements.org/achievement/86094)
+_Get to the end of The Pits in less than 1:57._
+</pre></big>
 
 <details>Pretty clean, just take the left path for the safer route and jump over the pink birds. If you want to be cheeky, try spinning when you land on their backs when they attack you; you'll get a little boost.</details>
 
@@ -295,7 +393,7 @@ Starting from the secret entrance, move your jetboard carefully around the mines
 
 ![Image](https://media.retroachievements.org/Badge/94080.png) **[Rolling Rock](https://retroachievements.org/achievement/86106)** _~Break every box in Crash Crush without dying._
 
-<details>Similar to Crash Dash, you have to learn the layout to stand a chance of getting these boulder level achievements. There is no strategy to help you, it's all about muscle memory. Take note that you have to take the right turning when you reach the end of the path, as there's a couple of boxes hidden up there. Slide under the electric fences and take the platform back to continue on. When you reach the final stretch, get as much distance as you can from the boulder, as there's a box near the end that you need to belly flop, so you want as much distance as possible from the boulder so you have time to pull it off and not get crushed. Once you learn the level, you'll fly through this one though, as there's quite a long stretch of distance before the box. The speed arrows on the ground especially will help you there.</details>
+<details>Similar to Crash Dash, you have to learn the layout to stand a chance of getting these boulder level achievements. There is no strategy to help you, it's all about muscle memory. Take note that you have to take the right turning when you reach the end of the path, as there's a couple of boxes hidden up there. Slide under the electric fences and take the platform back to continue on. When you reach the final stretch, get as much distance as you can from the boulder, as there's a box near the end that you need to body slam, so you want as much distance as possible from the boulder so you have time to pull it off and not get crushed. Once you learn the level, you'll fly through this one though, as there's quite a long stretch of distance before the box. The speed arrows on the ground especially will help you there.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94104.png) **[Ready Set Roll](https://retroachievements.org/achievement/86107)** _~Get to the end of Crash Crush in less than 2:14._
 
@@ -307,7 +405,7 @@ Starting from the secret entrance, move your jetboard carefully around the mines
 
 ![Image](https://media.retroachievements.org/Badge/94081.png) **[Electric Feel](https://retroachievements.org/achievement/86109)** _~Break every box in The Eel Deal without dying._
 
-<details>When the water turns yellow, it will shock you and kill you if you have no mask, so make sure to wait for it to be clear before walking through it. Make sure when you get to the split you head to the right and break the one life box hidden amongst the first stack of nitro in the nitro room. If you hit the nitro detonator, the game decides not to blow up this box with it. When you pass the bonus round and the spinning fan, head left, there you will find a bunch of iron boxes you need to belly flop. Go back and head right, continuing on as normal. Make sure to still hit the nitro detonator before you cross the monkey bars. At the end, you may have to wait for the enemies at the end to lower themselves so you can jump over them. These are indestructible and will kill you instantly no matter what you do if you touch them, so yeah.. don't touch em. Unless you have an Aku Aku mask, then feel free. Lots of stuff in this level wants to kill you, so be persistent and you will eventually make it.</details>
+<details>When the water turns yellow, it will shock you and kill you if you have no mask, so make sure to wait for it to be clear before walking through it. Make sure when you get to the split you head to the right and break the one life box hidden amongst the first stack of nitro in the nitro room. If you hit the nitro detonator, the game decides not to blow up this box with it. When you pass the bonus round and the spinning fan, head left, there you will find a bunch of iron boxes you need to body slam. Go back and head right, continuing on as normal. Make sure to still hit the nitro detonator before you cross the monkey bars. At the end, you may have to wait for the enemies at the end to lower themselves so you can jump over them. These are indestructible and will kill you instantly no matter what you do if you touch them, so yeah.. don't touch em. Unless you have an Aku Aku mask, then feel free. Lots of stuff in this level wants to kill you, so be persistent and you will eventually make it.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94105.png) **[Electric Shock](https://retroachievements.org/achievement/86110)** _~Get to the end of The Eel Deal in less than 1:47._
 
@@ -387,7 +485,7 @@ You start in front of 32 boxes, with one of the boxes being a TNT. Don't go spin
 
 ![Image](https://media.retroachievements.org/Badge/94087.png) **[Dig It Up](https://retroachievements.org/achievement/86128)** _~Break every box in Diggin' It without dying._
 
-<details>Another harsh level. To start, head forwards and dodge the plants spitting bullets at you. The statues move randomly, so you will have to wait to see if they're going left or right, then run past them. When you reach the section with the Aku box next to nitros, do not spin the box, as it's very easy to hit the nitros too. Bounce on it instead. Up ahead you'll see two electric fences: you want to wait until it's about to finish it's cycle, then hit the speed arrow so you can get behind it before it comes back on. This way you will spend the least amount of time possible waiting. You can walk around the second electric fence by just going to the right. Following that you will reach the bonus round. Complete the bonus round as normal, but wait a moment after you resurface in order for the boxes to all be counted. Hitting the checkpoint before this is done can mess up your box count for the level. Head forwards and go to the left, onto the death platform. You must jump your way around these nitros, the left side area is the safest. Go ahead and break the two wumpa crates, then backtrack back onto the platform. This is difficult but the alternative is harder in my opinion. Go back and take the right route, continue as normal. Once you reach the end of the path, go back left and you can jump onto the left side of the stage, allowing you to jump across the gap. From here on out you should take it carefully, but this is a backwards death route so some practice will almost certainly be needed before you can do it. You want to go back, grab the gem, and get to the checkpoint. Once you've hit that checkpoint, you can go back through the death route and you will have all the boxes from it, meaning you merely need finish the rest of the stage at that point. Make your way to the end and grab your box gem. At this point you can either leave the stage or you can get yourself killed and discover the secret portal. By the final checkpoint, when you see the plant on the platform to your left, if you jump over and bellyflop it, you will be taken to Road to Ruin's alternate entrance, allowing you to get your warp 3 all-gems achievement. If the aforementioned strategy is too difficult for you to manage, you can of course attempt to do the death bonus route first and then backtrack the easier path. Unfortunately, regardless of which way you go, some backtracking is required. Good luck!</details>
+<details>Another harsh level. To start, head forwards and dodge the plants spitting bullets at you. The statues move randomly, so you will have to wait to see if they're going left or right, then run past them. When you reach the section with the Aku box next to nitros, do not spin the box, as it's very easy to hit the nitros too. Bounce on it instead. Up ahead you'll see two electric fences: you want to wait until it's about to finish it's cycle, then hit the speed arrow so you can get behind it before it comes back on. This way you will spend the least amount of time possible waiting. You can walk around the second electric fence by just going to the right. Following that you will reach the bonus round. Complete the bonus round as normal, but wait a moment after you resurface in order for the boxes to all be counted. Hitting the checkpoint before this is done can mess up your box count for the level. Head forwards and go to the left, onto the death platform. You must jump your way around these nitros, the left side area is the safest. Go ahead and break the two wumpa crates, then backtrack back onto the platform. This is difficult but the alternative is harder in my opinion. Go back and take the right route, continue as normal. Once you reach the end of the path, go back left and you can jump onto the left side of the stage, allowing you to jump across the gap. From here on out you should take it carefully, but this is a backwards death route so some practice will almost certainly be needed before you can do it. You want to go back, grab the gem, and get to the checkpoint. Once you've hit that checkpoint, you can go back through the death route and you will have all the boxes from it, meaning you merely need finish the rest of the stage at that point. Make your way to the end and grab your box gem. At this point you can either leave the stage or you can get yourself killed and discover the secret portal. By the final checkpoint, when you see the plant on the platform to your left, if you jump over and body slamit, you will be taken to Road to Ruin's alternate entrance, allowing you to get your warp 3 all-gems achievement. If the aforementioned strategy is too difficult for you to manage, you can of course attempt to do the death bonus route first and then backtrack the easier path. Unfortunately, regardless of which way you go, some backtracking is required. Good luck!</details>
 
 ![Image](https://media.retroachievements.org/Badge/94060.png) **[Dig! Dig! Dig!](https://retroachievements.org/achievement/86129)** _~Get to the end of Diggin' It in less than 2:55._
 
