@@ -162,15 +162,19 @@ This route has a rough start since you’ll be fighting Kishin Nio and Lord Yama
 
 **Defeat Kishin Nio while escaping from the Jail of Lord Yama (Law - Neutral)**
 
+Refuse Lord Yama's offer, get thrown into prison, and be let out by Chaos Hero. Go down to Floor 3 and find Stephen, who will heal you and save your game. You will need to confront Kishin Nio in order to access the stairs or elevator to Floor 2. The strategy I used involved Heroine constantly casting Mazio to keep Nio quiet with the Shock status, while Main Hero, Virtue and Tamamo performed regular attacks. Since my characters were level 46, Heroine had plenty of MP to last the fight, which may take a while since Nio has 1540 HP and you don't have access to particularly strong weapons yet. Note that once Nio is dead, Stephen will have left his cell should you try to go back and talk to him.
+
 ![](https://media.retroachievements.org/Badge/635205.png) [Lord Yama Downfall (10)](https://retroachievements.org/achievement/17911) 
 
 **Defeat Lord Yama at Ikebukuro (Law - Neutral)**
+
+Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to elemental damage. He's also resistant to gun attacks, so stick to Sword and demon physical attacks. Have Heroine and/or a demon respond accordingly to Lord Yama's attacks with appropriate healing. I had Virtue in my party since it has access to Mediarah, which is a stronger AoE healing spell than Heroine's Media. Tamamo was my other demon because any physical attacks that Lord Yama did to it would be reflected, which can take a nice chunk of HP off. Lord Yama has 1610 HP, so he doesn't take much longer to kill than Nio. This is more of a reactionary battle than a stalling one though, so pay attention. Since you couldn't save after defeating Nio, you wouldn't want to mess up and have to redo the whole thing.
 
 ![](https://media.retroachievements.org/Badge/635208.png) [The Messian (10)](https://retroachievements.org/achievement/17914) 
 
 **Complete the Baptism ritual at Shinagawa (Law)**
 
-This is not marked as missable, but should be. The Law and Chaos routes have a baptism ritual you have to undergo to officially be locked into those particular alignments. Neutral does not have one. For Law, you need to go to Shinagawa 3F and speak with Law Hero there with a high Law alignment to help the Messian Church. Afterwards, Main Hero and Heroine will be baptised as Law-aligned protagonists, locking you into the route. This must be done before fighting Echidna at Tokyo Destiny Land, or you will miss out on the baptism trigger.
+Since I had done the Chaos route first, this left me with the Law and Neutral routes to complete, starting with my pre-Ginza save and ending after escaping Ikebukuro. From there, this is the jumping-off point for firmly choosing the Law route. This is not marked as missable, but should be. The Law and Chaos routes have a baptism ritual you have to undergo to officially be locked into those particular alignments. Neutral does not have one. For Law, you need to go to Shinagawa 3F and speak with Law Hero there with a high Law alignment to help the Messian Church. Afterwards, Main Hero and Heroine will be baptised as Law-aligned protagonists, locking you into the route. This must be done before fighting Echidna at Tokyo Destiny Land, or you will miss out on the baptism trigger.
 
 ![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
 
@@ -246,9 +250,13 @@ Of the three routes, Neutral has the most going on. Since you’re resisting bot
 
 **Defeat Kishin Nio while escaping from the Jail of Lord Yama (Law - Neutral)**
 
+Unlike in the Law route, you do have the option of accepting Lord Yama's offer, but that means you would be skipping out on the massive amount of experience gained by fighting both Kishin Nio and Lord Yama, so I suggest you fight them. With the right strategy, they're not difficult bosses. Should you choose to refuse Lord Yama's offer, have Chaos Hero let you out, then go down to Floor 3 and find Stephen, who will heal you and save your game. You will need to confront Kishin Nio in order to access the stairs or elevator to Floor 2. The strategy I used involved Heroine constantly casting Mazio to keep Nio quiet with the Shock status, while Main Hero, Virtue and Tamamo performed regular attacks. Since my characters were level 46, Heroine had plenty of MP to last the fight, which may take a while since Nio has 1540 HP and you don't have access to particularly strong weapons yet. Note that once Nio is dead, Stephen will have left his cell should you try to go back and talk to him.
+
 ![](https://media.retroachievements.org/Badge/635205.png) [Lord Yama Downfall (10)](https://retroachievements.org/achievement/17911) 
 
 **Defeat Lord Yama at Ikebukuro (Law - Neutral)**
+
+Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to elemental damage. He's also resistant to gun attacks, so stick to Sword and demon physical attacks. Have Heroine and/or a demon respond accordingly to Lord Yama's attacks with appropriate healing. I had Virtue in my party since it has access to Mediarah, which is a stronger AoE healing spell than Heroine's Media. Tamamo was my other demon because any physical attacks that Lord Yama did to it would be reflected, which can take a nice chunk of HP off. Lord Yama has 1610 HP, so he doesn't take much longer to kill than Nio. This is more of a reactionary battle than a stalling one though, so pay attention. Since you couldn't save after defeating Nio, you wouldn't want to mess up and have to redo the whole thing.
 
 ![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
 
