@@ -170,17 +170,17 @@ Refuse Lord Yama's offer, get thrown into prison, and be let out by Chaos Hero. 
 
 Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to elemental damage. He's also resistant to gun attacks, so stick to Sword and demon physical attacks. Have Heroine and/or a demon respond accordingly to Lord Yama's attacks with appropriate healing. I had Virtue in my party since it has access to Mediarah, which is a stronger AoE healing spell than Heroine's Media. Tamamo was my other demon because any physical attacks that Lord Yama did to it would be reflected, which can take a nice chunk of HP off. Lord Yama has 1610 HP, so he doesn't take much longer to kill than Nio. This is more of a reactionary battle than a stalling one though, so pay attention. Since you couldn't save after defeating Nio, you wouldn't want to mess up and have to redo the whole thing.
 
+![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
+
+**Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
+
+I'm not positive if you need to talk to Law Hero in Shinagawa with a high Law alignment prior to this, but I did so anyway. It will affect Echidna's reaction to the party, so make preparations for it. Once ready, go to Tokyo Destiny Land and traverse the very obnoxious dungeon to reach Echidna and fight her. If you're strongly Law aligned, a cutscene with Chaos Hero will ensue where he questions your allegiance to God, which means Echidna should attack you for the same reason.
+
 ![](https://media.retroachievements.org/Badge/635208.png) [The Messian (10)](https://retroachievements.org/achievement/17914) 
 
 **Complete the Baptism ritual at Shinagawa (Law)**
 
 Since I had done the Chaos route first, this left me with the Law and Neutral routes to complete, starting with my pre-Ginza save and ending after escaping Ikebukuro. From there, this is the jumping-off point for firmly choosing the Law route. This is not marked as missable, but should be. The Law and Chaos routes have a baptism ritual you have to undergo to officially be locked into those particular alignments. Neutral does not have one. For Law, you need to go to Shinagawa 3F and speak with Law Hero there with a high Law alignment to help the Messian Church. Afterwards, Main Hero and Heroine will be baptised as Law-aligned protagonists, locking you into the route. This must be done before fighting Echidna at Tokyo Destiny Land, or you will miss out on the baptism trigger.
-
-![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
-
-**Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
-
-After being baptised into the Law route, go to Tokyo Destiny Land and traverse the very obnoxious dungeon to reach Echidna and fight her.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
