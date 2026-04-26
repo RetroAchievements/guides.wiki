@@ -152,6 +152,8 @@ So, now it’s time I split the missables into their three respective routes to 
 
 **_April 9:_** Finally completed the Chaos route, so the strategies presented there are the most well fleshed out. I'll be taking a short break from this game to do some other gaming since I feel quite burned out, but I promise I'll come back to complete the Law route next.
 
+**_April 26:_** After taking some time off, I got back to finishing the Law route. All that's left is the Neutral route, which has a couple of achievements exclusive to it that need to be covered.
+
 ***
 
 # LAW ROUTE MISSABLES
@@ -174,13 +176,15 @@ Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to 
 
 **Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
 
-I'm not positive if you need to talk to Law Hero in Shinagawa with a high Law alignment prior to this, but I did so anyway. It will affect Echidna's reaction to the party, so make preparations for it. Once ready, go to Tokyo Destiny Land and traverse the very obnoxious dungeon to reach Echidna and fight her. If you're strongly Law aligned, a cutscene with Chaos Hero will ensue where he questions your allegiance to God, which means Echidna should attack you for the same reason.
+I'm not positive if you need to talk to Law Hero in Shinagawa with a high Law alignment prior to this, but I did so anyway. It will affect Echidna's reaction to the party, so make preparations for it. Once ready, go to Tokyo Destiny Land and traverse the very obnoxious dungeon to reach Echidna and fight her. If you're strongly Law aligned, a cutscene with Chaos Hero will ensue where he questions your allegiance to God, which means Echidna should attack you for the same reason after explaining about YHVH's motivations. Echidna isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
 
 ![](https://media.retroachievements.org/Badge/635208.png) [The Messian (10)](https://retroachievements.org/achievement/17914) 
 
 **Complete the Baptism ritual at Shinagawa (Law)**
 
-Since I had done the Chaos route first, this left me with the Law and Neutral routes to complete, starting with my pre-Ginza save and ending after escaping Ikebukuro. From there, this is the jumping-off point for firmly choosing the Law route. This is not marked as missable, but should be. The Law and Chaos routes have a baptism ritual you have to undergo to officially be locked into those particular alignments. Neutral does not have one. For Law, you need to go to Shinagawa 3F and speak with Law Hero there with a high Law alignment to help the Messian Church. Afterwards, Main Hero and Heroine will be baptised as Law-aligned protagonists, locking you into the route. This must be done before fighting Echidna at Tokyo Destiny Land, or you will miss out on the baptism trigger.
+Since I had done the Chaos route first, this left me with the Law and Neutral routes to complete, starting with my pre-Ginza save and ending after escaping Ikebukuro. From there, this is the jumping-off point for firmly choosing the Law route. The Law and Chaos routes have a baptism ritual you have to undergo to officially be locked into those particular alignments. Neutral does not have one. For Law, you need to go to Shinagawa 3F and speak with Law Hero there with a high Law alignment to learn he's still alive, and also defeat Echidna afterward so you'll help the Messian Church. First, speak to Law Hero and Haniel of your success with defeating Echidna. This semi-locks you into the route, but not quite yet. Once that conversation is done, immediately re-enter that room and the Messian priest will offer to baptise you as members of their faction. Do so, and Main Hero and Heroine will be baptised as Law-aligned protagonists, finally locking you into the route and netting this achievement.
+
+Getting the Jesus Gear is optional for the achievement set, but if you want it, level up Main Hero to level 65 and return to the priest for him to declare that you've been a great warrior for God and will unlock the four doors on Shinagawa's third floor. You ideally want to do this before gaining access to the Cathedral since the Flooded Tokyo story event will permanently block access to these pieces of armor once it occurs. Note that in the translation, the priest will say he unlocked five doors, but this is a typo. There are four doors with a piece of gear each for Main Hero.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
@@ -198,47 +202,63 @@ Once YHVH floods Tokyo, you'll need a means of transport along the water. While 
 
 * Shin Megami Tensei (Japan) (En) (1.0) (Aeon Genesis) (Bug Fix) (Orden) (1.0).srm
 
-The Japanese ROM will not recognize it unless I rename it to the exact ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
+The Japanese ROM will not recognize it unless I rename it to the **_exact_** ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
 
 * Shin Megami Tensei (Japan).srm
 
-Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Now do the sequence to get the whistle and save again. If you want to swap back to the patched ROM and continue from there, quit out of the Japanese ROM and rename the Japanese SRM file to exactly match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
+Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Now do the sequence to get the whistle and save again. If you want to swap back to the patched ROM and continue from there, quit out of the Japanese ROM and rename the Japanese SRM file to **_exactly_** match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
 
-Yes, I know it's a lot of work to get around this and the Ueno High Priest glitch seen in **The Gaian**, but there's not much else that can be done short of playing the whole game in Japanese, where these issues don't exist whatsoever.
+Yes, I know it's a lot of work to get around this and the Ueno High Priest glitch seen in **The Gaian**, but there's not much else that can be done short of playing the whole game in Japanese, where these issues don't exist whatsoever. If you don't understand Japanese enough, just pick the first options both times.
 
 ![](https://media.retroachievements.org/Badge/635217.png) [The Demon King and His Son (10)](https://retroachievements.org/achievement/17923) 
 
 **Defeat Ravana and Indrajit at the Tokyo Government Office (Law - Neutral)**
 
-After acquiring the Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Find the Terminal and transmit back to the Cathedral, then speak to Law Hero for him to task you with helping Vishnu and defeating Ravana. Return to the government office and head up the west tower to find Vishnu first. This is because you want to recruit him as a minion prior to challenging Ravana and Indrajit.
-
-![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
-
-**Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
-
-**Defeat Astaroth in the Cathedral (Law - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635225.png) [The Fierce Lion (10)](https://retroachievements.org/achievement/17931) 
-
-**Defeat Arioch in the Cathedral (Law - Neutral)**
-
-![](https://media.retroachievements.org/Badge/635226.png) [Lord Asura (10)](https://retroachievements.org/achievement/17932) 
-
-**Defeat Lord Asura in the Cathedral (Law - Neutral)**
+After acquiring the Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Find the Terminal and transmit back to the Cathedral, then speak to Law Hero for him to task you with helping Vishnu and defeating Ravana. Return to the government office and head up the west tower to find Vishnu first. This is because you want to recruit him as a minion prior to challenging Ravana and Indrajit, and he is a very decent minion that you can use for the rest of the game. Now go up the east tower to face Ravana and Indrajit. You don't fight them together, but rather separately. Ravana is nothing to worry about compared to previous bosses. Indrajit might be a bit trickier since he has AoE lightning spells that can cause Shock to your allies, but it's nothing a little healing can't fix.
 
 ![](https://media.retroachievements.org/Badge/635246.png) [A Sword From Heavens (25)](https://retroachievements.org/achievement/17953) 
 
 **Obtain and equip Sword of Heaven (Law)**
 
+Your next objective is to report to Law Hero and Michael about your success with defeating Ravana, but you'll have to traverse the upper floors of the Cathedral first. You need to recruit Uriel, Gabriel and Raphael before meeting Michael, since they will be needed for fusing the Angel Ring in order to reach Asura in the lower floors. Trust me, it's a lot less of a pain compared to making the Devil Ring in the Chaos route. Along the way, you'll want to look for the Sword of Heaven found after traversing a secret area in 3F, which must be accessed via dropping through a hole on 4F. Carefully trek along the blue platform, being sure not to fall off, until you find the appropriate spot to jump down to 2F, where the Sword of Heaven will be in a chest. Equip it on Main Hero and you'll get this. There are other treasures that can be found through this secret, but I just didn't want to be bothered after all of that hassle. In fact, I went back and saved my game after getting the sword, but that's up to you.
+
+Back on the main path, find Law Hero on 8F and he'll babble about stuff before mentioning that you need to fuse the Angel Ring at a Mansion. Traport back to the Terminal, then exit the Cathedral. Your destination is the ruins of Ikebukuro. Once on the city map, summon the Octopus and start heading east, then north when you're able to. You'll see the submerged Tokyo Destiny Land off to the east as you head north. Continue north to the far edge of the city and eventually you'll reach Ueno. From Ueno, start heading west. When you come to the ruins of Ikebukuro, you'll notice that there's one building that is not fully submerged. Enter the building, then make your way to the old man who will sacrifice Uriel, Gabriel and Raphael as minions to fuse the Angel Ring. Fret not - Seraph fusions are now available if you want to get any of these guys back.
+
+![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
+
+**Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
+
+With the Angel Ring in hand, it's finally time to go down to the lower floors. For the purposes of this guide, I won't be fighting Asura just yet, but I will take down the first three bosses. This is because you want to meet with Louis Cypher in B6F of the Cathedral (just before the stairs to B7F), and he'll mention an item on an isolated island that can help you. Turns out that's a lie because it's the Beelzebub fight being unlocked, but we'll get there. We're just setting it up for now, but you can do this part however you want. As for this boss battle, Surt isn't much to write home about. I had Main Hero wailing away with the Sword of Heaven, Heroine using her gun with Magic Bullets, Vishnu doing regular attacks, and Cu Chulainn casting Tarukaja. Sword of Heaven + Tarukaja will destroy Surt pretty easily.
+
+![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
+
+**Defeat Astaroth in the Cathedral (Law - Neutral)**
+
+Astaroth is actually a bit weaker than Surt, but the biggest problem is that he has the potential to Charm an ally, so manually input your commands and have them Defend if that happens. Otherwise, hit him with your best attacks as usual.
+
+![](https://media.retroachievements.org/Badge/635225.png) [The Fierce Lion (10)](https://retroachievements.org/achievement/17931) 
+
+**Defeat Arioch in the Cathedral (Law - Neutral)**
+
+Arioch won't be quite as easy as the other two bosses since he's immune to Sword damage, so the Sword of Heaven won't be of any help here. Magic Bullets will work, and I also had Vishnu casting Megido and Cu Chulainn doing his usual Tarukaja routine.
+
 ![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
 
 **Defeat Beelzebub (Law - Neutral)**
 
+After speaking to Louis Cypher (and hopefully defeating every boss except Asura), Traport out and leave the Cathedral. Head west to find the island where Beelzebub is. You'll need to travel a bit west, but not all the way, then dip south a bit to find the island. With the Sword of Heaven + Tarukaja, Beelzebub should go down in no time at all. He'll poison your allies, but just like with Echidna, don't bother curing it until the fight is over.
+
+![](https://media.retroachievements.org/Badge/635226.png) [Lord Asura (10)](https://retroachievements.org/achievement/17932) 
+
+**Defeat Lord Asura in the Cathedral (Law - Neutral)**
+
+Here's the final boss of the Law route. Before that though, say good-bye to Law Hero and fight your way through Chaos Hero. For all of his talk about obtaining power, he's a total pushover. Right after _that_, you'll also get to fight Lilith, who is equally as easy. Upon defeating her, she'll hand over the Belial Pot she stole back in Roppongi, so make sure to have space in your inventory if you're looking for it, or else you'll lose it forever! With all of that out of the way, it's time to face Asura. He's more of a damage sponge with 10,000 HP, but Magic Bullets can Charm him so that any heavy attacks are diverted onto himself, plus Main Hero has the Sword of Heaven + Cu Chulainn's Tarukaja to help deal massive damage. It'll take a little longer than usual, but he'll go down soon.
+
 ![](https://media.retroachievements.org/Badge/635228.png) [Lawful Good (10)](https://retroachievements.org/achievement/17934) 
 
 **Ending 1 - Lawful Path**
+
+Once Asura is dead, go straight ahead and enjoy your Law route ending. If you still have other routes to do, go do them now.
 
 ***
 
@@ -265,6 +285,8 @@ Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to 
 ![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
 
 **Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
+
+Echidna isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
 
 ![](https://media.retroachievements.org/Badge/635211.png) [Above Good and Evil (10)](https://retroachievements.org/achievement/17918) 
 
@@ -309,6 +331,8 @@ AND
 **Defeat both Vishnu and Ravana at the Tokyo Government Office (Neutral)**
 
 After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up each of their respective towers and fight them.
+
+Ravana is nothing to worry about compared to previous bosses. Indrajit might be a bit trickier since he has AoE lightning spells that can cause Shock to your allies, but it's nothing a little healing can't fix. Vishnu has Mahanma which can dispatch your demon allies in a single blow, but Main Hero and Heroine are immune to it.
 
 ![](https://media.retroachievements.org/Badge/635245.png) [Masakado's Katana (10)](https://retroachievements.org/achievement/17952) 
 
