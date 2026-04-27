@@ -264,7 +264,9 @@ Once Asura is dead, go straight ahead and enjoy your Law route ending. If you st
 
 # NEUTRAL ROUTE MISSABLES
 
-Of the three routes, Neutral has the most going on. Since you’re resisting both factions, this means you will be fighting every possible boss that’s available for the rest of the game. If you think this stretch of the game might be too difficult for you, try doing one of the other two routes to ease you into the overall story before coming back to this.
+Of the three routes, Neutral has the most going on. Since you’re resisting both factions, this means you will be fighting every possible boss that’s available for the rest of the game. If you think this stretch of the game might be too difficult for you, try doing one of the other two routes to ease you into the overall story before coming back to this. But seriously, the bosses are not that scary as long as you have Magic Bullets plus a demon or two who can cast Tarukaja. The real problem is the sheer number of regular encounters, plus you're not able to recruit some of the best demons like you can in the other routes. You would also want to keep a sharp eye on your alignment so you don't shift in one extreme or the other. You need your alignment value to be between 112-143, so I tend to keep it at around 127 or 128 since that's the very center. Furthermore, while all of the boss achievements will be repeated here, this route has six achievements that are unique to it, so keep your eyes open for those. 
+
+There are two notable pros to this route though. One, since there's no Neutral equivalent to the Jesus or Tenma Gears, you don't have to waste time leveling Main Hero up to level 65 here; and two, you don't have to do any save file manipulation to work around any glitches in the fan translation, so long as you choose the Turtleshell Bell at the Cathedral.
 
 ![](https://media.retroachievements.org/Badge/635204.png) [The Jailer (5)](https://retroachievements.org/achievement/17910) 
 
