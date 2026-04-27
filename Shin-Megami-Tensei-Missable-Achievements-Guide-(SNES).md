@@ -340,7 +340,7 @@ After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the 
 
 Ravana is nothing to worry about compared to previous bosses. Indrajit might be a bit trickier since he has AoE lightning spells that can cause Shock to your allies, but it's nothing a little healing can't fix. Vishnu has Mahanma which can dispatch your demon allies in a single blow, but Main Hero and Heroine are immune to it.
 
-![](https://media.retroachievements.org/Badge/635245.png) [Masakado's Katana (10)](https://retroachievements.org/achievement/17952) 
+![](https://media.retroachievements.org/Badge/635245.png) [Masakado's Katana (25)](https://retroachievements.org/achievement/17952) 
 
 **Obtain and equip Masakado's Katana (Neutral)**
 
