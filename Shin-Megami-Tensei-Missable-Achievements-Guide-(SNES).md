@@ -382,7 +382,7 @@ Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the
 
 **Defeat Michael in the Cathedral (Chaos - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635230.png) [True Neutral (10)](https://retroachievements.org/achievement/17936) 
+![](https://media.retroachievements.org/Badge/635230.png) [True Neutral (25)](https://retroachievements.org/achievement/17936) 
 
 **Ending 3 - Neutral Path**
 
