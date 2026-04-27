@@ -378,15 +378,15 @@ Arioch won't be quite as easy as the other two bosses since he's immune to Sword
 
 **Defeat Lord Asura in the Cathedral (Law - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
-
 Asura is more of a damage sponge with 10,000 HP, but Magic Bullets can Charm him so that any heavy attacks are diverted onto himself, plus Main Hero has Masakado's Katana + Tarukaja to help deal massive damage. It'll take a little longer than usual, but he'll go down soon.
+
+![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
 
 **Defeat Beelzebub (Law - Neutral)**
 
-![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
-
 If you haven't fought Beelzebub in the Law route yet, you can do so here. After speaking to Louis Cypher and doing everything you want in the lower floors, Traport out and leave the Cathedral. Head west to find the island where Beelzebub is. You'll need to travel a bit west, but not all the way, then dip south a bit to find the island. With Masakado's Katana + Tarukaja, Beelzebub should go down in no time at all. He'll poison your allies, but just like with Echidna, don't bother curing it until the fight is over.
+
+![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
 
 **Defeat Uriel in the Cathedral (Chaos - Neutral)**
 
