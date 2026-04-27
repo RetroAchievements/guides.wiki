@@ -254,7 +254,7 @@ After speaking to Louis Cypher (and hopefully defeating every boss except Asura)
 
 Here's the final boss of the Law route. Before that though, say good-bye to Law Hero and fight your way through Chaos Hero. For all of his talk about obtaining power, he's a total pushover. Right after _that_, you'll also get to fight Lilith, who is equally as easy. Upon defeating her, she'll hand over the Belial Pot she stole back in Roppongi, so make sure to have space in your inventory if you're looking for it, or else you'll lose it forever! With all of that out of the way, it's time to face Asura. He's more of a damage sponge with 10,000 HP, but Magic Bullets can Charm him so that any heavy attacks are diverted onto himself, plus Main Hero has the Sword of Heaven + Cu Chulainn's Tarukaja to help deal massive damage. It'll take a little longer than usual, but he'll go down soon.
 
-![](https://media.retroachievements.org/Badge/635228.png) [Lawful Good (10)](https://retroachievements.org/achievement/17934) 
+![](https://media.retroachievements.org/Badge/635228.png) [Lawful Good (25)](https://retroachievements.org/achievement/17934) 
 
 **Ending 1 - Lawful Path**
 
@@ -280,19 +280,23 @@ Unlike in the Law route, you do have the option of accepting Lord Yama's offer, 
 
 Unfortunately, Mazio isn't going to work this time since Lord Yama is immune to elemental damage. He's also resistant to gun attacks, so stick to Sword and demon physical attacks. Have Heroine and/or a demon respond accordingly to Lord Yama's attacks with appropriate healing. I had Virtue in my party since it has access to Mediarah, which is a stronger AoE healing spell than Heroine's Media. Tamamo was my other demon because any physical attacks that Lord Yama did to it would be reflected, which can take a nice chunk of HP off. Lord Yama has 1610 HP, so he doesn't take much longer to kill than Nio. This is more of a reactionary battle than a stalling one though, so pay attention. Since you couldn't save after defeating Nio, you wouldn't want to mess up and have to redo the whole thing.
 
-![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
-
-**Defeat Divine Haniel at Shinagawa (Chaos - Neutral)**
-
 ![](https://media.retroachievements.org/Badge/635207.png) [The Nymph (5)](https://retroachievements.org/achievement/17913) 
 
 **Defeat Echidna at Tokyo Destiny Land (Law - Neutral)**
 
-Echidna isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
+AND
+
+![](https://media.retroachievements.org/Badge/635209.png) [The Archangel (10)](https://retroachievements.org/achievement/17915) 
+
+**Defeat Divine Haniel at Shinagawa (Chaos - Neutral)**
+
+AND
 
 ![](https://media.retroachievements.org/Badge/635211.png) [Above Good and Evil (10)](https://retroachievements.org/achievement/17918) 
 
 **Defeat both Haniel and Echidna (Neutral)**
+
+Echidna isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
 
 ![](https://media.retroachievements.org/Badge/635212.png) [The Middle Road (10)](https://retroachievements.org/achievement/17919) 
 
