@@ -154,6 +154,8 @@ So, now it’s time I split the missables into their three respective routes to 
 
 **_April 26:_** After taking some time off, I got back to finishing the Law route. All that's left is the Neutral route, which has a couple of achievements exclusive to it that need to be covered.
 
+**_April 27:_** Finally completed the Neutral route, thus wrapping up my own mastery of this game and the guide itself. If you've been sticking with me during this time, thank you for your patience. <3
+
 ***
 
 # LAW ROUTE MISSABLES
@@ -296,11 +298,15 @@ AND
 
 **Defeat both Haniel and Echidna (Neutral)**
 
-Echidna isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
+You will need to trek through Tokyo Destiny Land to speak to Echidna, and likewise find Law Hero and Haniel in Shinagawa. I went to T.D.L. first, then visited Shinagawa and chose "No" to Law Hero's request, which prompted the fight against Haniel. I'm sure you can do it the other way around - it's basically a matter of which dungeon you want to go through twice.
+
+Haniel can cause Charm, but as long as you manually input your commands and have that character Defend, it won't be a problem. It's basically just pounding away at him with sword and physical attacks, while Heroine heals as needed. As for Echidna, she isn't too different from Lord Yama, being resistant to elemental and gun attacks, so stick with sword and physical attacks while healing up the damage she causes. She'll very rarely cause paralysis to a single character, so bring some Dis-Paralyze with you. She also does a poison breath, but don't bother healing the poison status since she can potentially do it again. Otherwise, it's nothing you can't handle.
 
 ![](https://media.retroachievements.org/Badge/635212.png) [The Middle Road (10)](https://retroachievements.org/achievement/17919) 
 
 **Find a way into the Cathedral while both Haniel and Echidna are dead (Neutral)**
+
+Since Haniel and Echidna provide access to the Cathedral in their respective routes, you'll need to find a different way to get there. Go to Ginza's B3 level and find the old man from Inogashira Park. He claimed to provide assistance if "all other paths seemed closed", so now is that time. Talk to him, then pass through the basement hallways to emerge in the Cathedral's Basement One floor. Go straight ahead and speak to both Law Hero and Chaos Hero to learn of your objective to meet the Four Heavenly Kings. Be sure to stop by the two Terminals in the Cathedral so you can transmit back here.
 
 ![](https://media.retroachievements.org/Badge/635215.png) [Four Heavenly Kings (10)](https://retroachievements.org/achievement/17949) 
 
@@ -336,27 +342,37 @@ AND
 
 **Defeat both Vishnu and Ravana at the Tokyo Government Office (Neutral)**
 
-After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up each of their respective towers and fight them.
+After acquiring the Turtleshell Bell or Octopus Whistle, swim due west from the Cathedral until you hit deep water, then head north until you see the Tokyo Government Office's upper floors sticking out of the water. You need to transmit back to the Cathedral and talk to Law Hero and Chaos Hero in order to open the doors in the two towers leading to Ravana and Vishnu's boss battles. Since you'll be defeating both of them, and thus won't be recruiting them as minions, just go up each of their respective towers and fight them in whichever order you want.
 
-Ravana is nothing to worry about compared to previous bosses. Indrajit might be a bit trickier since he has AoE lightning spells that can cause Shock to your allies, but it's nothing a little healing can't fix. Vishnu has Mahanma which can dispatch your demon allies in a single blow, but Main Hero and Heroine are immune to it.
+Ravana is nothing to worry about compared to previous bosses. Indrajit might be a bit trickier since he has AoE lightning spells that can cause Shock to your allies, but it's nothing a little healing can't fix. Vishnu has Mahanma which can dispatch your demon allies in a single blow, but Main Hero and Heroine are immune to it. Report back to Chaos Hero and Law Hero of what you've done, and speak to the old man in the Heart of the Cathedral to wrap up this story arc.
 
 ![](https://media.retroachievements.org/Badge/635245.png) [Masakado's Katana (25)](https://retroachievements.org/achievement/17952) 
 
 **Obtain and equip Masakado's Katana (Neutral)**
 
+Before venturing into the Cathedral's two levels, it's a good idea to look for a better weapon. It resides in the Imperial Palace, which is accessed by leaving the Cathedral and swimming just a bit northwest to an island with a red building. It's not a long dungeon, although it has damage tiles plus dark areas to navigate. You'll eventually find Taira no Masakado, and he relinquishes his sword for Main Hero to equip.
+
+This is optional, but if you also want the best pieces of armor for Main Hero, you need to swim over the four Mansions where the Four Heavenly Kings once resided. Each location will give you a piece of armor. The North Mansion has Masakado's Helmet, the East Mansion has Masakado's Armor, the South Mansion has Masakado's Gauntlet, and the West Mansion has Masakado's Greaves.
+
 ![](https://media.retroachievements.org/Badge/635223.png) [Ruler of Muspelheim (10)](https://retroachievements.org/achievement/17929) 
 
 **Defeat Tyrant Surt in the Cathedral (Law - Neutral)**
 
-Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the lower floors first so you can meet Louis Cypher at B7F and have him direct you to Beelzebub. After that, you can defeat the Chaos-aligned bosses, warp out and find Beelzebub, then complete the upper floors.
+Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the lower floors first so you can meet Louis Cypher at B7F and have him direct you to Beelzebub. After that, you can defeat the Chaos-aligned bosses, warp out and find Beelzebub, then complete the upper floors to be the most efficient on time. I had already defeated Beelzebub in the Law route, so I didn't need to worry about that, but your situation may be different. I'll still cover it here just in case. Another benefit to the Neutral route is that you aren't messing around with secret passages to find ultimate weapons, so you can just make a beeline for the bosses.
+
+For the boss battle, Surt isn't much to write home about. I had Main Hero wailing away with Masakado's Katana, Heroine using her gun with Magic Bullets, and my demons either doing attacks or casting Tarukaja. Masakado's Katana + Tarukaja will destroy Surt pretty easily.
 
 ![](https://media.retroachievements.org/Badge/635224.png) [Duke of Hell (10)](https://retroachievements.org/achievement/17930) 
 
 **Defeat Astaroth in the Cathedral (Law - Neutral)**
 
+Astaroth is actually a bit weaker than Surt, but the biggest problem is that he has the potential to Charm an ally, so manually input your commands and have them Defend if that happens. Otherwise, hit him with your best attacks as usual.
+
 ![](https://media.retroachievements.org/Badge/635225.png) [The Fierce Lion (10)](https://retroachievements.org/achievement/17931) 
 
 **Defeat Arioch in the Cathedral (Law - Neutral)**
+
+Arioch won't be quite as easy as the other two bosses since he's immune to Sword damage, so the Sword of Heaven won't be of any help here. Magic Bullets will work, so the usual attacking + Tarukaja routine will do the job.
 
 ![](https://media.retroachievements.org/Badge/635226.png) [Lord Asura (10)](https://retroachievements.org/achievement/17932) 
 
@@ -364,27 +380,41 @@ Now it's time to explore the gigantic Cathedral dungeon, and I suggest doing the
 
 ![](https://media.retroachievements.org/Badge/635243.png) [Tyrant Beelzebub (10)](https://retroachievements.org/achievement/17950) 
 
+Asura is more of a damage sponge with 10,000 HP, but Magic Bullets can Charm him so that any heavy attacks are diverted onto himself, plus Main Hero has Masakado's Katana + Tarukaja to help deal massive damage. It'll take a little longer than usual, but he'll go down soon.
+
 **Defeat Beelzebub (Law - Neutral)**
 
 ![](https://media.retroachievements.org/Badge/635219.png) [The Flame of God (10)](https://retroachievements.org/achievement/17925) 
 
+If you haven't fought Beelzebub in the Law route yet, you can do so here. After speaking to Louis Cypher and doing everything you want in the lower floors, Traport out and leave the Cathedral. Head west to find the island where Beelzebub is. You'll need to travel a bit west, but not all the way, then dip south a bit to find the island. With Masakado's Katana + Tarukaja, Beelzebub should go down in no time at all. He'll poison your allies, but just like with Echidna, don't bother curing it until the fight is over.
+
 **Defeat Uriel in the Cathedral (Chaos - Neutral)**
+
+Uriel can throw up a barrier that reflects physical attacks, but guns with Magic Bullets won't be affected, so have Main Hero and Heroine use those combined with Tarukaja spam. If the barrier isn't active and you have a bunch of Tarukaja casts going, Uriel will melt like butter on a hot day.
 
 ![](https://media.retroachievements.org/Badge/635220.png) [The Left Hand of God (10)](https://retroachievements.org/achievement/17926) 
 
 **Defeat Gabriel in the Cathedral (Chaos - Neutral)**
 
+Of the upper level's four bosses, Gabriel won't be quite as easy to defeat since he's immune to Sword and basic Attacks, and takes only 12.5% from Ice damage and 25% from Electric damage. He does take full damage from Fire, Impact and Almighty damage however, plus Magic Bullets still work. Thus the Magic Bullets + Tarukaja strategy can work for this. You'll want a demon or two for healing, but other than that, Gabriel's AI isn't very impressive since he'll usually do regular attacks or a freezing spell. Your demons won't be able to attack him directly due to his immunity, so they play a support role for this fight.
+
 ![](https://media.retroachievements.org/Badge/635221.png) [The Guardian of the Tree of Life (10)](https://retroachievements.org/achievement/17927) 
 
 **Defeat Raphael in the Cathedral (Chaos - Neutral)**
+
+Since you won't be exploring 4F thoroughly, unlike in the Law route, Raphael is practically a hop and a skip away from Gabriel. This guy is laughably easy. He has no immunity to physical attacks, so just waste him with Magic Bullets + Tarukaja spam and move on.
 
 ![](https://media.retroachievements.org/Badge/635222.png) [Commander of Messian’s Army (10)](https://retroachievements.org/achievement/17928) 
 
 **Defeat Michael in the Cathedral (Chaos - Neutral)**
 
+Since this is the final boss, he won't be quite as easy to defeat compared to his compatriots, but not by much. He's more of a damage sponge with 10,000 HP and can hit pretty hard with his physical attacks and AoE spells. As long as you use the Magic Bullets + Tarukaja strategy, along with some healing, you will be okay. There aren't any status effects or insta-kills to worry about here, so it's all about weathering his blows.
+
 ![](https://media.retroachievements.org/Badge/635230.png) [True Neutral (25)](https://retroachievements.org/achievement/17936) 
 
 **Ending 3 - Neutral Path**
+
+That sure was a lot of work, wasn't it? But now balance has been restored and you get to enjoy your hard-earned ending. If you haven't done either of the other routes yet, go and do those.
 
 ***
 
