@@ -414,7 +414,7 @@ Since this is the final boss, he won't be quite as easy to defeat compared to hi
 
 **Ending 3 - Neutral Path**
 
-That sure was a lot of work, wasn't it? But now balance has been restored and you get to enjoy your hard-earned ending. If you haven't done either of the other routes yet, go and do those.
+That sure was a lot of work, wasn't it? But now balance has been restored, Laozi (the founder of Taoism) congratulates you, and you get to enjoy your hard-earned ending. If you haven't done either of the other routes yet, go and do those.
 
 ***
 
