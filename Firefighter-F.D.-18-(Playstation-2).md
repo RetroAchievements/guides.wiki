@@ -59,6 +59,7 @@ The ultimate test of your abilities. You'll have to utilize the time trial route
 * Spamming your quickstep is NOT faster than running.
 * You can interrupt anything you're doing by quickstepping.
 * You don't need to activate the ventilation in every gas-filled room. In fact, you can get away with running for a step or two, then walking for a step or two, and repeating this until you reach your destination.
+* The tiny robots can easily be kicked to death, if you're having trouble getting them with the axe.
 * The large, blocky robots can be defeated instantly with explosives. Dean Max McGregor has three water-activated bombs. Otherwise, swing the axe twice, then back away until they stop spinning. Repeat three times. Their electric attack can be dodged by crouching.
 
 ***
