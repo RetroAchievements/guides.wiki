@@ -267,7 +267,8 @@ _Complete a stage without using any continues._
 
 <big><pre>
 [A Super Great Friend to All (4)](https://retroachievements.org/achievement/405794)
-_Achieve "Super Play" by achieving a gold record time, not using any firefighter support, and not using any recovery items in a stage._
+_Achieve "Super Play" by achieving a gold record time, not using any firefighter support,
+and not using any recovery items in a stage._
 </pre></big>
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481045.png">
@@ -287,7 +288,7 @@ _Achieve 1 million extinguish points._
 
 ## Step 2: Lost Items | **Total points: 50**
 
-Every stage (except Stage 4-5) has a number of lost items scattered across the map. These are typically found in spots that are out of the way of the survivors you're meant to rescue. If you're going to search for lost items, it's best to do it on Easy mode. You don't have to collect all of the items in a stage in one run. Lost items already collected can be picked up again, but this has no effect.
+Every stage (except Stage 4-5) has a number of lost items scattered across the map. These are typically found in spots that are out of the way of the survivors you're meant to rescue. If you're going to search for lost items, it's best to do it on Easy mode. You don't have to collect all of the items in a stage in one run. In order for it to count, you must pick up the lost item and complete the stage. Lost items already collected can be picked up again, but this has no effect.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481224.png">
 
