@@ -547,6 +547,8 @@ Complete Job 71 - Rochefort Family Crisis.
 
 Accept this job at the Paltos Guild.  Win the battle and this completion is yours.  As long as Alec stays alive he can carry the battle alone so don't worry about keeping Anrietta out of KO status, though if you can and she can defeat one or both enemies she will gain a ton of levels which will help in a later job.
 
+Note: This must be completed before job 76.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/684079.png">
 
 ```
@@ -566,3 +568,31 @@ Complete Job 72 - Explore the Treasure Dungeon!
 Accept this job in Testa's Hunter's Guild. It cannot be stressed enough how complex this dungeon is!  There is a great map on GameFAQs and the guides have good info as well.  This dungeon is full of passages that repeat forever, twisty warps that take you to the wrong places if you don't press the right panel and is generally long and complex and it is very unlikely you will successfully complete this without a guide or map.  To successfully complete this job, all the hunters need to be found.  There are 4 sets of hunters in total, with the last one being right before the final treasure room.  Make sure after meeting her to grab the treasure and then go back.  The last two sets won't count until the final hunter is reunited with the injured pair.  If you leave before finding all the hunters the job will be failed if none are found or incomplete if you only find some but not all.  There is a save and heal room in the middle, feel free to use it because a single session isn't required.  All treasure isn't required during the job because this dungeon can be revisited but with how long this dungeon is, it's highly recommended to get all treasure as well since it's all not too far out of the way from the hunters.
 
 This job is rather forgiving on when it becomes no longer available, so feel free to save it for later.  It definitely is still there after finishing Elbow Cape and accepting job 81.  Job 98 being accepted is likely when it stops being available.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686399.png">
+
+```
+Making an Accurate Future Network [5]
+Complete Job 73 - Guild Staff: The Next Generation
+```
+
+Accept this job in the Paltos Guild. To complete this job, Alec needs to successfully guide the trainees into relaying the two messages' overall meaning.  Any errors with the messages will lead to an incomplete and pointing out errors on correct words three times with the same trainee will lead to a failure when the trainee leaves.  Most of the errors are pretty obvious and it's just a matter of pressing X before they go to the next message.  If this is done without causing the trainees to lose trust you'll also earn A Trustworthy Trainer.
+
+Note: This job must be done before completing job 76
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686592.png">
+
+```
+Helping an Old Friend [5]
+Complete Job 74 - Protect the Material Shipment.
+```
+
+Accept this job in the Itio Guild and then go to Ragnark to do it.  To successfully complete this job you need to not only win three battles, but you also need to make sure that none of the monsters sneak past to the area Shu points out.  Even one monster getting past you will fail the job.  To make this harder, for two battles you'll have less party members than usual.
+
+For the first battle, have Cheryl or Marsia join you.  Cheryl's normal attack can hit multiple targets and Marsia's Gaia Magic is a godsend here if she's well leveled.  Alec should use Force Ring to attack as many monsters as possible.  If they get confused as well, all the better because they will not try and sneak past while confused and may even attack other monsters for you.  Velhart should use Omega Breaker and try to get at least two monsters if possible.
+
+The second battle is the hardest since it's just Alec and Velhart.  Again, have Alec use Force Ring and hope any monsters that aren't defeated get confused.  If a monster is confused, do not have Velhart attack it.  If Velhart fails to defeat the monster, this will remove confuse and they may just make a run for it.  Have Velhart target non-confused monsters with Omega Breaker if you can get two or more monsters.  If not then any ability or a normal attack will suffice.
+
+The last battle is easier since you get a full party and Shu even joins up.  Use whoever has the best AoE attacks.  Alec should continue to use Force Ring and otherwise the others should try and target as many as possible.  A well leveled Marsia is a good pick for this since her Gaia Magic will have a good range to target multiple monsters.  Keep your party together, the monsters will often try to attack them and this will get more of them into the range of Force Ring and MArsia's magic.
+
+Note: If Marsia is not well leveled at this point, start bringing her along for jobs and wanted monster hunting since she will be required for a story job coming up soon and if she's lacking in levels then grinding will be needed to proceed with the story.
