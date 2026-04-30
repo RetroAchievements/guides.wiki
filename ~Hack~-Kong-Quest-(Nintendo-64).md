@@ -12,9 +12,11 @@
 
 [](https://github.com/RetroAchievements/guides/wiki/Achievement-Guide-Template-(Full)#2-introduction)
 
+**Note**: this guide was written prior to the discovery of a significantly improved strategy for the games final challenge. This makes this set exceptionally easier and less ridiculous to complete. I have updated the final section with an addendum to add the better strategy, but leaving the old way for those who want to torture themselves doing that.
+
 <blockquote>"Anyone who [masters this game] is cracked."</blockquote>
 
-<em>Kong Quest</em> is (to my knowledge) the first ever true DK64 mod/romhack, meant to showcase a program created by the hack's developer to make DK64 mods. While the toolset itself is quite technically impressive, the hack itself is a bit...lacking. Everything used is a recycled asset and the levels themselves feel fairly uncohesive, with obstacles and collectibles just kind of thrown all over. I can understand it is meant more as a tech demo of romhacking tools rather than a bonafide game, so I can cut it some slack. It is fairly playable all in all...with one very major exception at the very end, which is still playable but really stretches the boundaries of the definition of playable...buut we'll get to that later.
+<em>Kong Quest</em> is (to my knowledge) the first ever true DK64 mod/romhack, meant to showcase a program created by the hack's developer to make DK64 mods. While the toolset itself is quite technically impressive, the hack itself is a bit...lacking. Everything used is a recycled asset and the levels themselves feel fairly incohesive, with obstacles and collectibles just kind of thrown all over. I can understand it is meant more as a tech demo of romhacking tools rather than a bonafide game, so I can cut it some slack. It is fairly playable all in all...with one very major exception at the very end, which is still playable but really stretches the boundaries of the definition of playable...but we'll get to that later.
 
 # 3) Brief Roadmap and How to Use This Guide
 
@@ -203,6 +205,62 @@ _Collect all 25 of Tiny Kong's Bananas_
 Run through the end of the vent (DO NOT JUMP) and you'll walk right into the barrel for the next level. If you try to jump, there's a chance you will somehow miss the barrel and will have to redo the lamp jump again...d'oh.
 
 ## Stage 5 - Chunky Kong
+**UPDATE**: Thanks to player Pikur, there is a much better strategy than the previous plan I outlined. I'm keeping the old strategy at the bottom for posterity, but highly advise the following as a much more consistent route.
+
+You should be making fairly good time for meeting the speedrun. Run past Krusha and the gold banana floating just out of reach. There are 4 bananas in a line between your start and the entrance to another cave - grab them (4/25) and the two bananas in the tiny caves nearby (6/25).
+
+Break the ice wall with a Chunky Punch (hold Z and press attack near the cracked wall) and grab the green banana right past the broken wall (7/25). Now grab the metal barrel near you and backtrack to the golden banana near the start. Drop the barrel under said banana, then backflip jump on top of the barrel and again to grab the final golden banana.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272382.png">
+
+<big><pre>
+[This Kong's So Strong, It Isn't Funny (2)](https://retroachievements.org/achievement/245633)
+_Collect Chunky Kong's Golden Banana_
+</pre></big>
+
+Head back toward the lava cave and turn left to head up the ramp. Grab two green bananas in the mini-caves (9/25). Then head up the middle ramp where another lone barrel sits. Pick up the banana bunch hiding underneath the barrel (14/25), then look right to find some floating trees. Jump and jump attack for a little extra hover boost to grab the first tree. Climb and jump tree to tree, then jump to the floating metal platform. The smooth-looking platform is very slippery, but don't take that to mean you should take it slow and cautiously - it will sense your fear. Just keep moving forward while you jump and before you land and you should make it to the non-slippery metal grate walkway right next to it.
+
+Grab a 5 banana bunch (19/25) and jump down to the second platform. Go down until you are above where Chunky's coin is floating. You'll need to do a semi-tricky jump - jump attack hover to grab it before you fall. Get the coin and repeat the tree climbing, slippery platforming part to get back to this platform.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272384.png">
+
+<big><pre>
+[Can Pick up a Boulder With Relative Ease (1)](https://retroachievements.org/achievement/245635)
+_Collect Chunky Kong's Coin_
+</pre></big>
+
+Grab the stray banana at the end of the platform (20/25), then jump down to the last barrel near the final bunch of bananas (25/25). 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272383.png">
+
+<big><pre>
+[Can Make a Kremling Cry Out for Mummy (3)](https://retroachievements.org/achievement/245634)
+_Collect all 25 of Chunky Kong's Bananas_
+</pre></big>
+
+Pick up the barrel (you can use any of the barrels for the next part) and return to the lava cave entrance.
+
+While carrying the barrel, walk to the walk right next to the right ice crystal flanking the lava cave entrance. Make tiny movements to turn around until Chunky's back is touching the wall and he's facing out in the vague direction of the mini-caves. Drop the barrel, DON'T MOVE, and pick it up again. Repeat this several times, not moving at all, just pressing A to pick up the barrel, and eventually you will partially clip through the wall out of bounds. Eventually you can force the camera to track you out of bounds and travel (barrel still in hands) to the back behind where the level end barrel is in the lava cave. When you're close enough to the level end barrel and the platform it hovers over, set the metal barrel you're carrying down, take a small jump on top of it, and then jump-jump attack over to get to the barrel and finish the game. If you made it in 25 minutes, congrats!
+
+Just a note: if you mess up at any point and touch the lava, you will need to recollect everything in Chunky's stage again.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272385.png">
+
+<big><pre>
+[Grapes. Melons. Oranges and Coconut Shells! (10)](https://retroachievements.org/achievement/245636)
+_In a single session, from a new file, complete the game 100% in less than 25 minutes (Time starts when file is selected)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272386.png">
+
+<big><pre>
+[W-W-W-Walnuts. Peanuts. Pineapple Smells (10)](https://retroachievements.org/achievement/245637)
+_Beat the game having collected 100% of all bananas, golden bananas, and coins_
+</pre></big>
+
+<details>
+<summary>Old Chunky level strategy</summary>
 Good news - you've reached the final stage!
 Bad news - you are very likely to start really hating this hack.
 
@@ -212,8 +270,6 @@ Chunky's stage has several things going for it, and I don't mean that in a good 
 -The barrels you need can explode if you fall too far or drop them too much and won't respawn unless you die. Oh yeah, speaking of...
 -You can die in this stage! It's the only one in this hack where it will happen. If you do, you will respawn at the start of this stage, thankfully, but...
 -All your collectibles are reset for this level. So if you want to get that 100% achievement, you need to do everything in one life essentially. And do it under 25 minutes for the speedrun achievement...
-
-**AN IMPORTANT NOTE** I want to add here I found an unsubstantiated claim while putting this guide together that you can skip the terrible lava tunnel section by "ledge clip[ing] next to where the B. Locker normally is on Chunky's [level] and just walk[ing] out of bounds to the end." I attempted this to no avail, but in fairness I am not great at performing glitches or speedrun skips in DK64. I can't say for sure if it's a skill issue on my end or if something is different enough in this hack to make this skip not work. If you figure out a way to make this work, please let me know, as this would make this level much more consistent and less frustrating to complete!
 
 If you've been following this guide and have been doing at least a semi-decent job of not wasting any time, you should have time for at least two decently-length attempts at getting through this stage in under 25 minutes. When you get the speedrun achievement, you will likely be beating it by a lot, not a close call.
 
@@ -249,7 +305,7 @@ Once near it, drop the barrel on the ground, backflip on top, then backflip agai
 _Collect Chunky Kong's Golden Banana_
 </pre></big>
 
-Now pick up the barrel and grab the last two green bananas in the caves you pass toward the lava cave (25/25). Note: if you drop the barrel more than two times, it will explode and not respawn. You'll have to take a dip in the lava to restart, as I don't think there's a way to make the final jump withouut all four barrels.
+Now pick up the barrel and grab the last two green bananas in the caves you pass toward the lava cave (25/25). Note: if you drop the barrel more than two times, it will explode and not respawn. You'll have to take a dip in the lava to restart, as I don't think there's a way to make the final jump without all four barrels.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272383.png">
 
@@ -265,21 +321,8 @@ Return with the final barrel, carefully jump to the end, and drop the last one. 
 If you fail...scramble to try and redo this section as the guide says, and hope you have enough time to make it.
 
 Hopefully, you will have made it to the (fairly underwhelming) completion room screen in under 25 minutes. If that's the case, enjoy your mastery!
+</details>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272385.png">
-
-<big><pre>
-[Grapes. Melons. Oranges and Coconut Shells! (10)](https://retroachievements.org/achievement/245636)
-_In a single session, from a new file, complete the game 100% in less than 25 minutes (Time starts when file is selected)_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272386.png">
-
-<big><pre>
-[W-W-W-Walnuts. Peanuts. Pineapple Smells (10)](https://retroachievements.org/achievement/245637)
-_Beat the game having collected 100% of all bananas, golden bananas, and coins_
-</pre></big>
 
 
 
