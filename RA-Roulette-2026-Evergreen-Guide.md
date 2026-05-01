@@ -397,7 +397,7 @@ _Clear Levels 1-5 on easy_
 _Beat Underground Gold Bars on any difficulty_
 </pre></big>
 
-Estimated Time: 15-45 hour | Difficulty: 4/10
+Estimated Time: 15-45 minutes | Difficulty: 4/10
 
 This cheevo unlocks upon completing the fifth level in the game. Generally, best way to beat these levels is to have a good path for the treasure (which is indicated on the level map in the middle of the screen with a flashing icon), and want to generally avoid and evade combat unless the enemy is in your way. Moreover, the cheevo allows playing on the easier difficulty with the maximum amount of lives and continues if so desired.
 
@@ -410,6 +410,10 @@ This cheevo unlocks upon completing the fifth level in the game. Generally, best
 _Complete Puzzles I, J, K and L in Level 3._
 </pre></big>
 
+Estimated Time: 30 minutes | Difficulty: 2/10
+
+Level 3 is unlocked as soon as all level 1 puzzles are completed, with the I-L puzzles being on the bottom third row. The puzzles required are pretty basic picross puzzles, so having a little bit of Picross/ Nonagram knowledge should be more than sufficient. If not, the answers to each puzzle can be easily found online.
+ 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/507753.png">
