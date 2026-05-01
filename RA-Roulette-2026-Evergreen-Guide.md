@@ -397,6 +397,10 @@ _Clear Levels 1-5 on easy_
 _Beat Underground Gold Bars on any difficulty_
 </pre></big>
 
+Estimated Time: 15-45 hour | Difficulty: 4/10
+
+This cheevo unlocks upon completing the fifth level in the game. Generally, best way to beat these levels is to have a good path for the treasure (which is indicated on the level map in the middle of the screen with a flashing icon), and want to generally avoid and evade combat unless the enemy is in your way. Moreover, the cheevo allows playing on the easier difficulty with the maximum amount of lives and continues if so desired.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/30069.png">
