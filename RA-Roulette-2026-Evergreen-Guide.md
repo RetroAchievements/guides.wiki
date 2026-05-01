@@ -388,6 +388,10 @@ Pretty simple one. After bringing Zelda to the sanctuary at the beginning of the
 _Clear Levels 1-5 on easy_
 </pre></big>
 
+Estimated Time: 20-30 minutes | Difficulty: 3/10
+
+The objective for each level is to eat all of the pellets within the time limit. [DietDoctorFunk](https://retroachievements.org/user/DietDoctorFunk) pointed out how all enemies, except for the landmine, are killed by the snake's head, and can pass through the snake's body/tail without losing a life. There is also a fast and slow return to the beginning of the level, which can be useful in different contexts.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/297250.png">
