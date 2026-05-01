@@ -451,6 +451,29 @@ _Found and equipped Lightning_
 _Escape from the sheriff on the wagon_
 </pre></big>
 
+Estimated Time: 15-20 minutes | Difficulty: 2/10
+
+This is an early cheevo on a rather simple FMV game. The game does require fast inputs at certain points, but does not punish you for spamming the input before the prompt, meaning you can just look at a guide and can spam the next correct input.
+
+Here is the inputs for the fastest route through the game (which includes the achievement), provided by [Ghosty](https://retroachievements.org/user/Ghosty):
+
+House: left, right, right, left
+Skateboard: left, right, up (rapidly)
+Airport: right
+Airplane: right
+Rapids: up, right
+Bear: down
+Bar: left
+Jail: right, right, up, left
+Wagon: left, right, up, up (cheevo unlocks around here!)
+Dr Oja: left, up
+Car Chase: left, right, left, right, left, left, right, left, right, right, left
+On Ship: up, left, right, right, right, left, right, right, right, left, left, right, left
+Boat Dock: left
+Raft: right, left, left
+Dune Buggy: right, right, right, left, right, up, left, left, right, up
+The Times: A, B, A!
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/571044.png">
