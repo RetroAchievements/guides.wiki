@@ -483,6 +483,14 @@ Here is the inputs for the fastest route through the game (which includes the ac
 _Defeat Search Man and get the Homing Sniper_
 </pre></big>
 
+Estimated Time: 1-4 hours | Difficulty: 5/10
+
+Search Man's level is unlocked upon beating the first four robot masters and completing the intermission stage. Mega Man 8 is largely considered one of the easier games in the series, so even for newcomers it should be relatively straightforward. Getting the bolt upgrades are not required, but it is recommended to buy Quick Charge upgrade from Roll. It is also worth noting that if you follow the weakness order, you will beat two stages before facing Search Man, which could be skipped if desired (though it would be harder).
+
+Here is the full boss weakness order provided by [jhonen124](https://retroachievements.org/user/jhonen124):
+
+Intro -> Grenademan -> Frostman->Tenguman -> Clownman-> Mid-stage->Aquaman-> Swordman -> Searchman
+
 ---
 
 ## Bonus
