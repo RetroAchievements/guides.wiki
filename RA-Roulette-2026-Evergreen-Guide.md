@@ -419,6 +419,10 @@ _Complete Puzzles I, J, K and L in Level 3._
 _[X5] Acquire the Dark Hold_
 </pre></big>
 
+Estimated Time: 30 minutes | Difficulty: 3/10
+
+The Dark Hold is acquired by beating Dark Necrobat, with their stage unlocked right after beating the intro stage. Note that easy difficulty is not allowed for this achievement. Any playstyle could work in clearing the stage, however, [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) recommends using X as you could use his fourth armor (accessed through pressing left and right after picking a stage. The armor improves the charge shot as well as providing a mid-air hover move.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/134104.png">
@@ -493,7 +497,7 @@ Search Man's level is unlocked upon beating the first four robot masters and com
 
 Here is the full boss weakness order provided by [jhonen124](https://retroachievements.org/user/jhonen124):
 
-Intro -> Grenademan -> Frostman->Tenguman -> Clownman-> Mid-stage->Aquaman-> Swordman -> Searchman
+Intro -> Grenademan -> Frostman -> Tenguman -> Clownman -> Mid-stage -> Aquaman -> Swordman -> Searchman
 
 ---
 
