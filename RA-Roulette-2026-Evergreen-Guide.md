@@ -509,6 +509,33 @@ Intro -> Grenademan -> Frostman -> Tenguman -> Clownman -> Mid-stage -> Aquaman 
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/78880.png">
+
+<big><pre>
+[Frozen Frontier](https://retroachievements.org/achievement/579162)
+_Free Hamton and clear the Glacier_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/312022.png">
+
+<big><pre>
+[Slay the Battle Tower](https://retroachievements.org/achievement/579163)
+_Get the 3rd badge_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/549121.png">
+
+<big><pre>
+[Rupees Before Swine](https://retroachievements.org/achievement/579164)
+_[WW] Help find Dampa's pig for a reward_
+</pre></big>
+
+---
+
 ## Bonus
 
 ---
