@@ -534,6 +534,10 @@ _Get the 3rd badge_
 _[WW] Help find Dampa's pig for a reward_
 </pre></big>
 
+Estimated Time: < 5 minutes | Difficulty: 2/10
+
+Pretty simple one. Launch the Wind Waker demo, and select the island save file. Talk to the tall man on the pier with the red hat until he tells you to catch his pig in time limit. The pig he wants is randomized, but [Ghosty](https://retroachievements.org/user/Ghosty) pointed out that there are two pigs in the grassy beach area and one is up the grassy ridge to the right. Once you got the pig that fits his description (either sitnky, angry, etc), press the R button to drop the pig in front of him and claim your reward and cheevo.
+
 ---
 
 ## Bonus
