@@ -525,6 +525,10 @@ _Free Hamton and clear the Glacier_
 _Get the 3rd badge_
 </pre></big>
 
+Estimated Time: 30-60 minutes | Difficulty: 3/10
+
+This rom hack is a roguelike Pokémon experience, so it involves a some luck. Yet, the achievement is so eaely on in the game that not much intense PKMN knowledge is necessary to get the cheevo. All that is really necessary to have a vague notion on which moves are good and having your team cover common type advantages in battles. Easier routes to the gym leaders often have "calm" somewhere in their title, but either way, this achievement is simple enough to get with little to no complex strategy.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/549121.png">
