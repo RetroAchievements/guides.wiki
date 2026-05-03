@@ -516,6 +516,10 @@ Intro -> Grenademan -> Frostman -> Tenguman -> Clownman -> Mid-stage -> Aquaman 
 _Free Hamton and clear the Glacier_
 </pre></big>
 
+Estimated Time: 1-3 hours | Difficulty: 5/10
+
+Despite this cheevo being the second to last progression achievement, it is more than doable. No cheese strat really, but the game has infinite continues/ passwords for each level and the game is not too difficult as is. In the realm of 16 bit platformers the game is on the easier side, so having experience in any of its contemporaries will make this a pretty simple achievement to get.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/312022.png">
