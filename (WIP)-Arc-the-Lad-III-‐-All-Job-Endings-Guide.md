@@ -596,3 +596,27 @@ The second battle is the hardest since it's just Alec and Velhart.  Again, have 
 The last battle is easier since you get a full party and Shu even joins up.  Use whoever has the best AoE attacks.  Alec should continue to use Force Ring and otherwise the others should try and target as many as possible.  A well leveled Marsia is a good pick for this since her Gaia Magic will have a good range to target multiple monsters.  Keep your party together, the monsters will often try to attack them and this will get more of them into the range of Force Ring and Marsia's magic.
 
 Note: If Marsia is not well leveled at this point, start bringing her along for jobs and wanted monster hunting since she will be required for a story job coming up soon and if she's lacking in levels then grinding will be needed to proceed with the story.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/688339.png">
+
+```
+Way of the Earth [5]
+Complete Job 78 - Raia's Dream.
+```
+
+This job must be done before completing job 76 or it will be missed!!!!  Accept the job in the Paltos Guild and head to the reception area of the arena to start.  First complete a practice run of the dance part that will be done.  Don't worry about how you do here or memorizing the button prompts because they will change in the actual performance.
+
+To successfully complete this job Raia's group must score 35 or above.  Three of the judges will always give 10s no matter how badly you do, but the fourth judge will take off one point per error made so there is a max of 5 errors allowed before the job is failed.
+
+Note: This achievement will not unlock until the scene with Anrietta's birthday party is completed, which will have one more performance of the song that just has to be watched.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686401.png">
+
+```
+A Successful Interview [10]
+Complete Job 76 - Interview Magic Master Gogen
+```
+
+This job is part of the story and can't be missed.  Make sure before completing it to do all jobs in Paltos first.  Accept this just at the Paysus Guild.  Head to the spell institute for a hilarious scene involving an old acquaintance.  You'll then be advised that Gogen can be found at Elbow Cape.  With this, a new location opens up in Jiharta on the eastern side.  Traverse through the dungeon and its puzzles to find Gogen.  After a scene where with his information Alec comes up with an idea, the interview is complete.  Compared to the dungeons in jobs 69 and 72, this one is quite easy.
+
+To complete the job, head back to the Paltos Guild to report the results to the Guildmaster.  After this you will be forced to accept job 81 which will cause jobs 71, 73, and 78 to be missed.  If any of these are still incomplete, do not head into the back room until they are.
