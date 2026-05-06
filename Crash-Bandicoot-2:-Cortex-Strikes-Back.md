@@ -349,9 +349,7 @@ Boxes: 74 **|** Secondary Gem: Red **|** Gem Requirements: None  **|** Time Tria
 
 ### Collecting the Gems
 
-<details>This is your first boulder chase level; you will be running towards the camera, with a big boulder chasing you. You will not be able to back track; so if you miss a box, you will need to restart the level. You can actually get some pretty good leads on the boulders, compared to Crash Bandicoot; however, note that this level does not have a nitro detonator. You will need to let the boulder detonate the nitro boxes by rolling over them, so do not go too far, as they will de-spawn if they are not on screen. For the boulder straight after, you do want to get as far ahead as possible; so use your slide spins, take advantage of the boost pads and try not to hit any mines. Just before the exit warp room there are three electric fences that have boxes behind them, and stopping to collect them will cost you some time.
-
-</details>
+<details>This is your first boulder chase level; you will be running towards the camera, with a big boulder chasing you. You will not be able to back track; so if you miss a box, you will need to restart the level. You can actually get some pretty good leads on the boulders, compared to Crash Bandicoot; however, note that this level does not have a nitro detonator. You will need to let the boulder detonate the nitro boxes by rolling over them, so do not go too far, as they will de-spawn if they are not on screen. For the boulder straight after, you do want to get as far ahead as possible; so use your slide spins, take advantage of the boost pads and try not to hit any mines. Just before the exit warp room there are three electric fences that have boxes behind them, and stopping to collect them will cost you some time.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94068.png">
 
@@ -373,7 +371,6 @@ _Obtain every clear gem in the Jungle Warp Room._
 
 <details>This time trial requires a completion time of 1:56.
 
-<details>
  * Whenever you reach a safe spot, the boulder crashing into the arch behind you throws Crash forward to the ground, which will cost you a few seconds. You can prevent this with good timing by jumping forward and bouncing off a box as this happens. The checkpoint boxes are always good for this.
  * Be sure to take advantage of the boost pads, and try not to hit any mines.
 
@@ -397,9 +394,7 @@ As mentioned, just move to these spots before he lays the explosives, and you wi
  3. Once you have performed your first attack on Ripper Roo, move to the very bottom middle tiles.
  4. Once the second wave of TNTs explode, move back to the bottom right corner tile.
  5. Once you have performed your second attack on Ripper Roo, move to the left side tile where his ear sticks out the most. This would be the far left column, three rows up from the bottom.
- 6. Once the third wave of TNTs explode, move to the very bottom row, and stand between the third and fourth tile, right on top of the "/t" in the "a = v/t" equation.
-
-</details>
+ 6. Once the third wave of TNTs explode, move to the very bottom row, and stand between the third and fourth tile, right on top of the "/t" in the "a = v/t" equation.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92226.png">
 
@@ -422,8 +417,7 @@ As soon as you hit the second warp room, save your game. We are going to go for 
 
 <details>Outside the level "Bear It", you will see a polar bear. Jump on him ten times, and he should start giving you some free lives. He will give a maximum of ten - and you need all ten for the achievement. If he stops giving lives, you are out of luck - he will not give any more. He seems to give less lives if you have a lot of lives already, so we recommend doing it while low on lives.
 
-*If you have locked yourself out of this achievement, your only option is to start a new game and complete the first warp room. This will be far simpler, since you do not need to collect anything except crystals. It is worth noting that this achievement is not currently listed as missable - it is most likely that the author intended it to always go off. A ticket has been logged to either flag this as missable, or correct the achievement logic and description text.*
-</details>
+*If you have locked yourself out of this achievement, your only option is to start a new game and complete the first warp room. This will be far simpler, since you do not need to collect anything except crystals. It is worth noting that this achievement is not currently listed as missable - it is most likely that the author intended it to always go off. A ticket has been logged to either flag this as missable, or correct the achievement logic and description text.*</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92227.png">
 
