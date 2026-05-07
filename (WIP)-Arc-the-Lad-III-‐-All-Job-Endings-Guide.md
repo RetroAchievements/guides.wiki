@@ -597,6 +597,15 @@ The last battle is easier since you get a full party and Shu even joins up.  Use
 
 Note: If Marsia is not well leveled at this point, start bringing her along for jobs and wanted monster hunting since she will be required for a story job coming up soon and if she's lacking in levels then grinding will be needed to proceed with the story.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/688465.png">
+
+```
+Honorable Hunters Win the Day [5]
+Complete Job 77 - Where Is the Heinous Hunter?
+```
+
+Accept this job at the Gislem Guild.  Go to Sabi Wilds and listen to Melissa's story and then win the battle against the hunters.  Their levels are high so this could be tricky but should be doable for a party who has been keeping up with jobs and wanted monsters.  After that you will head to the Ruined City for another scene and battle.  Win this to complete the job.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/688339.png">
 
 ```
@@ -610,6 +619,24 @@ To successfully complete this job Raia's group must score 35 or above.  Three of
 
 Note: This achievement will not unlock until the scene with Anrietta's birthday party is completed, which will have one more performance of the song that just has to be watched.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/689056.png">
+
+```
+No More Hemo-jis [5]
+Complete Job 79 - Dreaded Village of Hemo-jis!
+```
+
+Accept this job in the Renn Hunter's Guild and head to Vernica Village.  Chaos is ensuing here and you'll see Portia trying to help.  There are two parts to this job.  First there is a minigame where Cheryl has to correctly shoot the Hemo-jis coming towards her.  Press X if it's wild and O if it's a villager.  If the Hemo-ji gets too close, one of the party will take the hit for her.  If no party members have to do so, this will net Perfect Aim.  After saving 10 villagers in the minigame, the party follows a wild Hemo-ji and then there is a battle.  Win to complete the job.  It is recommended to have a few Power Jellies on hand in case someone is turned into a Hemo-ji, but overall this battle should be pretty easy compared to the minigame.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/689065.png">
+
+```
+A Sneaky Savior [3]
+Fail to fully complete Job 79 - Dreaded Village of Hemo-jis! (Either fail or incomplete status is fine.)
+```
+
+Unlike most achievements of this sort, either fail or incomplete status will work because the endings are similar.  The fail ending is easier and slightly better.  To fail, just fail in the shooting minigame by doing nothing.  To get the incomplete, succeed in turning back the villagers in the shooting minigame but lose the battle with the Hemo-jis.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686401.png">
 
 ```
@@ -620,12 +647,3 @@ Complete Job 76 - Interview Magic Master Gogen
 This job is part of the story and can't be missed.  Make sure before completing it to do all jobs in Paltos first.  Accept this job at the Paysus Guild.  Head to the Spell Institute for a funny scene involving an old acquaintance.  You'll then be advised that Gogen can be found at Elbow Cape.  With this, a new location opens up in Jiharta on the eastern side.  Traverse through the dungeon and its puzzles to find Gogen.  After a scene where with his information Alec comes up with an idea, the interview is complete.  Compared to the dungeons in jobs 69 and 72, this one is quite easy.
 
 To complete the job, head back to the Paltos Guild to report the results to the Guildmaster.  After this you will be forced to accept job 81 which will cause jobs 71, 73, and 78 to be missed.  If any of these are still incomplete, do not head into the back room until they are.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/688465.png">
-
-```
-Honorable Hunters Win the Day [5]
-Complete Job 77 - Where Is the Heinous Hunter?
-```
-
-Accept this job at the Gislem Guild.  Go to Sabi Wilds and listen to Melissa's story and then win the battle against the hunters.  Their levels are high so this could be tricky but should be doable for a party who has been keeping up with jobs and wanted monsters.  After that you will head to the Ruined City for another scene and battle.  Win this to complete the job.
