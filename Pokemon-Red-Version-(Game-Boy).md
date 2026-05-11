@@ -27,7 +27,7 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
 * [2) Introduction](#2-introduction)
 * [3) General Information](#3-general-information)
-  * [Pokémon Basics](#pokemon-basics)
+  * [Pokémon Basics](#pokémon-basics)
   * [Generation 1 Differences](#generation-1-differences)
   * [Glitches](#Glitches)
   * [Achievement Set Tips](#achievement-set-tips)
@@ -67,7 +67,7 @@ Generation 1, as it's known, is beloved by fans for its relatively simple mechan
 
 This set, developed by [Blazekickn](https://retroachievements.org/user/Blazekickn) and [dude1286](https://retroachievements.org/user/dude1286), is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
-This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I have also created a [Pokémon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) that lists all items and trainers, which will hopefully be very helpful for your run! I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokémon before, I've included a [Pokémon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. 
+This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I have also created a [Pokémon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) that lists all items and trainers, which will hopefully be very helpful for your run! I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokémon before, I've included a [Pokémon Basics](#pokémon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. 
 
 As always, feel free to message me with any suggestions or corrections!
 
@@ -77,7 +77,6 @@ As always, feel free to message me with any suggestions or corrections!
 ## Style Notes
 
 * I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
-* I'll typically be spelling Pokémon without the accented e, just to make things easier for me (and to prevent weirdness with hyperlinks in some cases).
 * At the end of every section, I provide a link to [Return to the Table of Contents](#table-of-contents-click-to-expand), for easier navigation of the guide.
 
 # 3) General Information
