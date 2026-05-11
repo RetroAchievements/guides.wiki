@@ -61,6 +61,95 @@ This guide is intended to help players navigate important menus, dialogue choice
 
 <br>
 
+<img width="597" height="448" alt="CaF_1-1" src="https://github.com/user-attachments/assets/12f27fb0-8b82-4673-b575-c729b421f768" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 1 | 名前入力 | Enter Fighter's Name |
+
+<br>
+
+<img width="597" height="448" alt="CaF_2-2" src="https://github.com/user-attachments/assets/15397ccb-0156-4ce3-be90-3e9a4bab74cf" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 2 | 国籍選択 | Select Nationality |
+
+<br>
+
+<img width="597" height="448" alt="CaF_3-7" src="https://github.com/user-attachments/assets/0f1c5065-6d0f-47ce-b4e8-691e03d606c3" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 3 | キックボクシング | Fighter's Discipline
+| 4 | ボクシング | Boxing
+| 5 | キックボクシング | Kickboxing
+| 6 | ムエタイ | Muay Thai
+| 7 | 空手 | Karate |
+
+<br>
+
+<img width="597" height="448" alt="CaF_8-10" src="https://github.com/user-attachments/assets/7110ae0a-8a9a-4e98-8229-47fcfe9fca0a" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 8 | スタイル | Stance
+| 9 | オーソドックス | Orthodox
+| 10 | サウスポー | Southpaw |
+
+<br>
+
+<img width="597" height="448" alt="CaF_11-11 (5)" src="https://github.com/user-attachments/assets/41b1b890-df17-4ac1-b702-c94cfe4a147a" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 11 | 所属入力 | Enter Gym/Team Name |
+
+<br>
+
+<img width="597" height="448" alt="CaF_12-14" src="https://github.com/user-attachments/assets/c25aa375-8c6d-4819-8451-22c72c8dde10" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 12 | 容姿 | Appearance
+| 13 | オリジナル | Original Fighter
+| 14 | K-1ファイター | K-1 Fighter |
+
+<br>
+
+<img width="597" height="448" alt="CaF_15-25" src="https://github.com/user-attachments/assets/8d0dcf30-5e94-478e-a31a-74c67b45253c" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 15 | 容姿 | Appearance
+| 16 | 体型 | Body Type
+| 17 | 肌の色 | Skin Color
+| 18 | 顔 | Face
+| 19 | 髪型 | Hairstyle
+| 20 | 髪の色 | Hair Color
+| 21 | 髭 | Facial Hair
+| 22 | パンツ形状 | Trunks Style
+| 23 | パンツ柄 | Trunks Pattern
+| 24 | タトゥー胸 | Chest Tattoo
+| 25 | タトゥー右腕 | Right Arm Tattoo |
+
+<br>
+
+<img width="597" height="448" alt="CaF_26-27" src="https://github.com/user-attachments/assets/24e03020-46f3-4c7c-ad68-af7b0242cd08" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 26 | タトゥー左腕 | Left Arm Tattoo
+| 27 | タトゥー背中 | Back Tattoo |
+
+<br>
+
+<img width="597" height="448" alt="CaF_28-28" src="https://github.com/user-attachments/assets/6f94a1a6-45cc-4bf4-98f7-ca9cd35969e6" />
+
+| Number | Japanese | English |
+|:---:|---|---|
+| 28 | 入場曲選択 | Select Entrance Music |
+
 </details>
 
 <details>
@@ -131,7 +220,7 @@ This guide is intended to help players navigate important menus, dialogue choice
 ***
 # 📜 Credits
 
-| RA-User | Role |
+| RA User | Role |
 |:---:|:---:|
 | [RyCuLe](https://retroachievements.org/user/RyCuLe) <br> <img src="https://media.retroachievements.org/UserPic/RyCuLe.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> RA Set Developer <br> RA Guide Author </b> <br> |
 | [Raichi](https://retroachievements.org/user/Raichi) <br> <img src="https://media.retroachievements.org/UserPic/Raichi.png" alt="RA-User Avatar Image" width="96" height="96"> |  <b> RA Icon Artist </b> <br><br> |
