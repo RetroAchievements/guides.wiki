@@ -1,11 +1,11 @@
 < insert K-1 World GP 2006 banner >
 
-
+<br>
 
 <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/128986.png" />
 
 ```
-Set consists of XX achievements worth XX points
+Set consists of 100 achievements worth 1,124 points
 
 Set released on D MM YYYY
 ```
@@ -81,7 +81,7 @@ This guide is intended to help players navigate important menus, dialogue choice
 
 | Number | Japanese | English |
 |:---:|---|---|
-| 3 | キックボクシング | Fighter's Discipline
+| 3 | バックボーン | Discipline
 | 4 | ボクシング | Boxing
 | 5 | キックボクシング | Kickboxing
 | 6 | ムエタイ | Muay Thai
@@ -153,9 +153,94 @@ This guide is intended to help players navigate important menus, dialogue choice
 </details>
 
 <details>
-<summary><b>👑 K-1 Legend - Gym/Home Screen</b></summary>
+<summary><b>👑 K-1 Legend - Home Screen</b></summary>
 
 <br>
+
+#### Home Screen
+<img width="597" height="448" alt="Hub" src="https://github.com/user-attachments/assets/73da5ccb-6f20-413c-8c25-f1725ca2eeee" />
+
+| Number | Japanese | English |\| | Letter | Japanese | English |
+|:---:|---|---|:---:|:---:|---|---|
+| 1 | 日程進行 | Advance Calendar |\| | a | | Current Month
+| 2 | スケジュール | Schedule Management |\| | b | | Current Week
+| 3 | トレーニングメニュー | Training Management |\| | | |
+| 4 | トレーナー | Talk to Trainer |\| | | | 
+| 5 | 技&入場曲 | Customisation |\| | | | 
+| 6 | 対戦デー登録 | Save Fighter |\| | | |
+| 7 | 引退 | Retirement |\| | | |
+| 8 | セーブ&終了 | Save and Quit |\| | c | | Stats and Attributes |
+
+> **[1]** Complete any activities you have booked for the current week and in turn advance the calendar by one week. You may only advance the calendar if the current week's slot is filled with an activity (including Rest).
+
+> **[2]** Select which activities you would like to complete over the course of the next few months. You can reselect how this looks should you change your mind with the exception of booked bouts; these appear to be final.
+
+> **[3]** Spend training points and decide which attributes you would like to focus on when completing training.
+
+> **[4]** Have a brief conversation with your trainer. Whilst I could be wrong, this just felt like RPG-esque filler and didn't seem to impact anything.
+
+> **[5]** Customise certain aspects of your fighter such as his special moves and entrance song.
+
+> **[6]** Save your custom fighter for use in other modes such as Exhibition Match.
+
+> **[7]** Retire your fighter from K-1 Legend mode.
+
+> **[8]** Save your progress and quit to the main menu.
+
+<br>
+
+#### Stats and Attributes
+<img width="597" height="448" alt="Stats" src="https://github.com/user-attachments/assets/c11e5f65-ae67-417d-a722-98cca47b9b03" />
+
+| Number | Japanese | English |\| | Letter | Japanese | English |
+|:---:|---|---|:---:|:---:|---|---|
+| 1 | 名前 | Name |\| | a | 身長   体重 | Height   Weight
+| 2 | ニックネーム | Nickname |\| | b | Kー1ポイント | K-1 Points
+| 3 | 対戦成績 | Record |\| | c | 年数 | Date
+| 4 | ボティコンティション | Body Condition |\| | d | 流派レベル | Discipline Experience
+| 5 |トレーニングポイント | Training Points |\| | e | 疲労度 | Fatigue |
+
+> **[2]** Not something you can manually set as it is effectively your rank and will change naturally based upon your record.
+
+> **[3]** Displays your current record in the format of # Bouts - # Wins - # Losses. A golden crown will appear beneath the record for ever World GP you have won.
+
+> **[4]** The figure to the left shows how much damage each part of the body currently has. Light blue (as shown) is the healthiest.
+
+> **[5]** You can spend and refund these as often as you like. Increasing your K-1 Points appears to have an effect on the total number of Training Points you have. A yellow bar shows points that can be spent, whilst a white bar shows spent points.
+
+> **[b]** Increased by winning competitive bouts. Higher profile bouts earn a higher number of points.
+
+> **[c]** Date is presented as Year - Month - Week.
+
+> **[d]** Earn experience in a discipline by sparring an opponent of that type via the schedule. Earning these points will allow you to unlock new special moves. From top to bottom: Boxing, Kickboxing, Muay Thai and Karate.
+
+> **[e]** Reduce fatigue by resting via the schedule.
+
+<br>
+
+<img width="597" height="448" alt="Attributes" src="https://github.com/user-attachments/assets/37600117-a38d-4bb6-8254-51fae4d7616f" />
+
+| Number | Japanese | English |\| | Letter | Japanese | English |
+|:---:|---|---|:---:|:---:|---|---|
+| 1 | パックポーン | Discipline |\| | a | スタイル | Stance
+| 2 | 所属 | Gym/Team Name |\| | b | 国籍 | Nationality
+| 3 | パンチパワー | Punch Power |\| | c | スピード | Speed
+| 4 | パンチスピード | Punch Speed |\| | d | スタミナ | Stamina
+| 5 |キックパワー | Kick Power |\| | e | 頭部HP | Head Health
+| 6 | キックスピード | Kick Speed |\| | f | 腕部HP | Arm Health
+| 7 | テクニック | Technique |\| | g | 腹部HP | Body Health
+| 8 | コンビネーション | Combinations |\| | h | 脚部HP | Leg Health
+| 9 |ステップワーク | Footwork |\| | i | 回復力 | Recovery |
+
+#### Schedule Management
+
+#### Training Management
+
+#### Customisation
+
+#### Agent Conversations
+
+#### Coach Conversations
 
 </details>
 
