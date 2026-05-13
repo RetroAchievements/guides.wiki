@@ -238,6 +238,7 @@ Allwise Infinite Maze is a gate that some postgame overworld monsters are locked
 * Allocer - ??? (always appears in the dungeon where you choose your second Rogress)
 * Separ – Resolvent Iceberg
 * Wyvern – Flagship Percival
+* Allwise - Allwise Infinite Maze
 * Jormungandr – Allwise Infinite Maze
 * Fafnir – Gauss Tunnel
 * D-00 – Allwise Infinite Maze
