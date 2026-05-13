@@ -240,9 +240,11 @@ _Collect all 25 of Chunky Kong's Bananas_
 
 Pick up the barrel (you can use any of the barrels for the next part) and return to the lava cave entrance.
 
-This final part may be easier seeing in action rather than just having it described, so enjoy this [video of the wall clip in action from Pikur](https://www.youtube.com/watch?v=jjAImA77t2w).
+This final part may be easier seeing in action rather than just having it described, so enjoy this video of the wall clip in action from Pikur.
 
-While carrying the barrel, walk to the walk right next to the right ice crystal flanking the lava cave entrance. Make tiny movements to turn around until Chunky's back is touching the wall and he's facing out in the vague direction of the mini-caves. Drop the barrel, DON'T MOVE, and pick it up again. Repeat this several times, not moving at all, just pressing A to pick up the barrel, and eventually you will partially clip through the wall out of bounds. Eventually you can force the camera to track you out of bounds and travel (barrel still in hands) to the back behind where the level end barrel is in the lava cave. When you're close enough to the level end barrel and the platform it hovers over, set the metal barrel you're carrying down, take a small jump on top of it, and then jump-jump attack over to get to the barrel and finish the game. If you made it in 25 minutes, congrats!
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jjAImA77t2w?si=rRKMUf_KrssRYnOa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+For a more written breakdown: While carrying the barrel, walk to the walk right next to the right ice crystal flanking the lava cave entrance. Make tiny movements to turn around until Chunky's back is touching the wall and he's facing out in the vague direction of the mini-caves. Drop the barrel, DON'T MOVE, and pick it up again. Repeat this several times, not moving at all, just pressing A to pick up the barrel, and eventually you will partially clip through the wall out of bounds. Eventually you can force the camera to track you out of bounds and travel (barrel still in hands) to the back behind where the level end barrel is in the lava cave. When you're close enough to the level end barrel and the platform it hovers over, set the metal barrel you're carrying down, take a small jump on top of it, and then jump-jump attack over to get to the barrel and finish the game. If you made it in 25 minutes, congrats!
 
 Just a note: if you mess up at any point and touch the lava, you will need to recollect everything in Chunky's stage again.
 
