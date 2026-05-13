@@ -30,7 +30,7 @@ The _really_ tricky ones to watch out for are Alf’s Mystery Armor, Adele’s M
 
 You’ll be working towards this throughout the entire game, but there are certain areas that will become inaccessible after particular points in the story, so you want to comb every location as thoroughly as possible before moving on. Fortunately, there’s an in-game bestiary found in the Library section of the menu, though it isn’t available until you do a guild quest in Antrax Parish. That’s about 5 or 6 hours into the story, so you won’t be able to check the entries until then. Just fight everything you come across both on the overworld and in dungeons, with a special mention going to Talos in Dragon Prison in the early game. 
 
-**_WORK IN PROGRESS:_** I’m compiling a checklist for the bestiary, but I haven’t completed the game yet, so please be patient with me.
+I've compiled a comprehensive [monster checklist](https://github.com/RetroAchievements/guides/wiki/Arc-Rise-Fantasia-Monster-Checklist) for those wanting to keep track. Some enemies are missable, while others have more vague requirements for appearing. There are inherent spoilers involved for the entries if you would like to avoid being spoiled though.
 
 ![](https://media.retroachievements.org/Badge/681026.png) [Every Story, Every Heart (25)](https://retroachievements.org/achievement/600314) 
 
