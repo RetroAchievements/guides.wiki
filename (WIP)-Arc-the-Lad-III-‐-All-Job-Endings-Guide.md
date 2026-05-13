@@ -637,6 +637,23 @@ Fail to fully complete Job 79 - Dreaded Village of Hemo-jis! (Either fail or inc
 
 Unlike most achievements of this sort, either fail or incomplete status will work because the endings are similar.  The fail ending is easier and slightly better.  To fail, just fail in the shooting minigame by doing nothing.  To get the incomplete, succeed in turning back the villagers in the shooting minigame but lose the battle with the Hemo-jis.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/689772.png">
+
+```
+The Best Waitress [3]
+Complete Job 80 - Sexy Casino Party Help Needed!
+```
+
+Accept this job in Testa and then head to Pandira's inn.  The inn is the building to the left of the Casino.  To successfully complete this job, Marsia has to get all the orders correct.  The easiest way would be to write them down or screencap them, but keep in mind that the customers are often indecisive and often will change orders.  In good news, you can't give someone a drink if they did not order anything and there is no time limit to get the orders out.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690327.png">
+
+```
+A Not So Sexy Ending [3]
+Fail to complete Job 80 - Sexy Casino Party Help Needed!
+```
+Make three mistakes and Narsia gets fired.  This can happen in any round.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686401.png">
 
 ```
@@ -647,3 +664,27 @@ Complete Job 76 - Interview Magic Master Gogen
 This job is part of the story and can't be missed.  Make sure before completing it to do all jobs in Paltos first.  Accept this job at the Paysus Guild.  Head to the Spell Institute for a funny scene involving an old acquaintance.  You'll then be advised that Gogen can be found at Elbow Cape.  With this, a new location opens up in Jiharta on the eastern side.  Traverse through the dungeon and its puzzles to find Gogen.  After a scene where with his information Alec comes up with an idea, the interview is complete.  Compared to the dungeons in jobs 69 and 72, this one is quite easy.
 
 To complete the job, head back to the Paltos Guild to report the results to the Guildmaster.  After this you will be forced to accept job 81 which will cause jobs 71, 73, and 78 to be missed.  If any of these are still incomplete, do not head into the back room until they are.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690328.png">
+
+```
+A Good Memory [5]
+Complete Job 82 - The Truth About the Academy
+```
+
+Accept this job at the Paysus Guild and then head over to the library.  This job is easy to complete since it's just a simple test of memory regarding the plot of the game.  All jobs it asks about are story related  Answer the questions correctly and the job will be completed.  It is fine to ask the party for hints.
+
+The answers are as follows:
+1. Sharon
+2. Shu
+3. Marsia
+4. Velhart
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690329.png">
+
+```
+A Terrible Record [3]
+Fail to complete Job 82 - The Truth About the Academy
+```
+
+Answer the questions asked with anything but the above answers for some very entertaining results.
