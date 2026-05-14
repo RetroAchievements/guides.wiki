@@ -688,3 +688,14 @@ Fail to complete Job 82 - The Truth About the Academy
 ```
 
 Answer the questions asked with anything but the above answers for some very entertaining results.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690399.png">
+
+```
+The Long Lost Document Found [5]
+Complete Job 83 - Where Is the Missing Document?
+```
+
+Accept this job at the Gislem Guild and then head to Society Village to get details from Elnan.  From there head to the Item Society in Testa, then the Item Society in Paysus, then the Item Society in Paltos.  From there go back to Testa and go to the Weapon Society then to the Weapon Society in Paysus.  Head back to Society Village to speak with Elnan again and then to the Weapon Society in Paltos.  Then back to Elnan to complete the job.
+
+This job appears to be impossible to fail.  There's no way to get bad info or to screw up besides aborting the job or not doing it.  Even if your order is wrong, just keep talking to researchers in the societies and the document will eventually be found.
