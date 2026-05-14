@@ -1,5 +1,7 @@
 This is a comprehensive checklist for all 256 monsters encountered (or at least counted for) in _Arc Rise Fantasia_, which will be handy for completing the achievement **Gotta Fight ‘Em All**. I cannot distinctly recall every single monster that’s missable since I didn’t keep track of every single enemy encounter during my playthrough, and I had compiled this after completing the entire game, so it’d be difficult for me to mark much as missable unless I get some assistance there. A few rare monsters have some special conditions while I will remark on though. The in-game bestiary sorts these entries by monster type, so I’ll do the same here. I’ll also throw in the location any monster appears in, since there are duplicate entries that could cause some confusion.
 
+I also made a [YouTube video](https://www.youtube.com/watch?v=S55PsWBZ-i8) showing what the complete in-game bestiary should look like.
+
 There are some locations that will be cut off from you as you progress in the plot, so keep your eyes peeled for these and fight everything possible:
 
 * Dragon Prison (can only visit it twice during the story, and has different monsters each time)
