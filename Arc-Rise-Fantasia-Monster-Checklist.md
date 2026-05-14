@@ -17,6 +17,8 @@ Allwise Infinite Maze is a gate that some postgame overworld monsters are locked
 
 **_Be aware that some of these entries are spoilery in nature, particularly with bosses in the Human and Other categories. If you wish not to be spoiled, please stop reading here._**
 
+***
+
 **Human**
 
 * Imperial Soldier - Arena
