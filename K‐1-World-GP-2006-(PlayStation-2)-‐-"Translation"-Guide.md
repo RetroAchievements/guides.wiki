@@ -9,7 +9,7 @@
 ```
 Set consists of 100 achievements worth 1,124 points
 
-Set released on D MM YYYY
+Set released on 15th May 2026
 ```
 
 # 📖 Introduction
