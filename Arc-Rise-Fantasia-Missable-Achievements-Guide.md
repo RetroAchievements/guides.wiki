@@ -44,7 +44,7 @@ Another one that will be completed at the end of the game, but you can view a la
 
 Once Ryfia joins the party and you’re free to explore, exit the first screen and fight the mandatory battle, then double back to the first screen and fight the Mandragora to get it out of the way. A Feldragon Scale will be found on the ground where the Mandragora was. This isn’t well documented in existing guides, so watch out for this one. I made a [screenshot](https://imgur.com/Rn4i0P1) to show where it is. Proceed south until you see a sparkling object on the right to pick up the Map: Retea Forest item. Continue south and dip west, hopping across the stream to find a chest in the southwest corner containing a Revive Bottle.
 
-One thing you want to do in the meantime is keep your allies at level 5 or lower for a boss challenge coming up shortly. Skip any non-mandatory enemies and head straight to Dragon Prison in the city of Jada as soon as you can.
+One thing you want to do in the meantime is keep your allies at level 4 or lower for a boss challenge coming up shortly. Skip any non-mandatory enemies and head straight to Dragon Prison in the city of Jada as soon as you can. An upcoming character, namely Alf, will join the party one level higher than L'Arc and Ryfia, and level 5 is the maximum level allowed for the challenge, so you want them to be level 4 when you reach Dragon Prison.
 
 ![](https://media.retroachievements.org/Badge/638336.png) [Topazion Connoisseur (5)](https://retroachievements.org/achievement/561356) 
 
