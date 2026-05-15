@@ -1,4 +1,6 @@
-< insert K-1 World GP 2006 banner >
+<p align="center">
+<img width="600" height="338" alt="k-1-logo-689490F628-seeklogo com_" src="https://github.com/user-attachments/assets/9a1c7cb2-163b-4af5-ae3c-3d62895c7b80" />
+</p>
 
 <br>
 
