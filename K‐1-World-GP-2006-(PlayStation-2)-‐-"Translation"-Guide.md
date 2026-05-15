@@ -12,7 +12,7 @@ Set released on D MM YYYY
 
 # 📖 Introduction
 
-This guide is intended to help players navigate important menus, dialogue choices, settings, and other in-game text while working through the achievement set. Please note that "translations" are purely interpretive rather than strictly word-for-word, with the focus placed on conveying meaning and context as clearly as possible.
+This guide is intended to help players navigate important menus, settings, and other in-game text while working through the achievement set. Please note that "translations" are purely interpretive rather than strictly word-for-word, with the focus placed on conveying meaning and context as clearly as possible.
 
 ***
 # 🌐 Translations
@@ -162,14 +162,14 @@ This guide is intended to help players navigate important menus, dialogue choice
 
 | Number | Japanese | English |\| | Letter | Japanese | English |
 |:---:|---|---|:---:|:---:|---|---|
-| 1 | 日程進行 | Advance Calendar |\| | a | | Current Month
-| 2 | スケジュール | Schedule Management |\| | b | | Current Week
+| 1 | 日程進行 | Advance Calendar |\| | a | #月 | Current Month
+| 2 | スケジュール | Schedule Management |\| | b | 第#週 | Current Week
 | 3 | トレーニングメニュー | Training Management |\| | | |
 | 4 | トレーナー | Talk to Trainer |\| | | | 
 | 5 | 技&入場曲 | Customisation |\| | | | 
 | 6 | 対戦デー登録 | Save Fighter |\| | | |
 | 7 | 引退 | Retirement |\| | | |
-| 8 | セーブ&終了 | Save and Quit |\| | c | | Stats and Attributes |
+| 8 | セーブ&終了 | Save and Quit |\| | c | ステータス | Stats and Attributes |
 
 > **[1]** Complete any activities you have booked for the current week and in turn advance the calendar by one week. You may only advance the calendar if the current week's slot is filled with an activity (including Rest).
 
@@ -197,7 +197,7 @@ This guide is intended to help players navigate important menus, dialogue choice
 | 1 | 名前 | Name |\| | a | 身長   体重 | Height   Weight
 | 2 | ニックネーム | Nickname |\| | b | Kー1ポイント | K-1 Points
 | 3 | 対戦成績 | Record |\| | c | 年数 | Date
-| 4 | ボティコンティション | Body Condition |\| | d | 流派レベル | Discipline Experience
+| 4 | ボディコンディション | Body Condition |\| | d | 流派レベル | Discipline Experience
 | 5 |トレーニングポイント | Training Points |\| | e | 疲労度 | Fatigue |
 
 > **[2]** Not something you can manually set as it is effectively your rank and will change naturally based upon your record.
@@ -222,25 +222,53 @@ This guide is intended to help players navigate important menus, dialogue choice
 
 | Number | Japanese | English |\| | Letter | Japanese | English |
 |:---:|---|---|:---:|:---:|---|---|
-| 1 | パックポーン | Discipline |\| | a | スタイル | Stance
+| 1 | バックボーン | Discipline |\| | a | スタイル | Stance
 | 2 | 所属 | Gym/Team Name |\| | b | 国籍 | Nationality
 | 3 | パンチパワー | Punch Power |\| | c | スピード | Speed
 | 4 | パンチスピード | Punch Speed |\| | d | スタミナ | Stamina
-| 5 |キックパワー | Kick Power |\| | e | 頭部HP | Head Health
+| 5 | キックパワー | Kick Power |\| | e | 頭部HP | Head Health
 | 6 | キックスピード | Kick Speed |\| | f | 腕部HP | Arm Health
-| 7 | テクニック | Technique |\| | g | 腹部HP | Body Health
+| 7 | テクニック | Technique |\| | g | 腹部HP | Torso Health
 | 8 | コンビネーション | Combinations |\| | h | 脚部HP | Leg Health
-| 9 |ステップワーク | Footwork |\| | i | 回復力 | Recovery |
+| 9 | ステップワーク | Footwork |\| | i | 回復力 | Recovery |
+
+<br>
 
 #### Schedule Management
+<img width="597" height="448" alt="Schedule" src="https://github.com/user-attachments/assets/2c045ede-bea2-43c2-9849-fae94f409574" />
+
+| Number | Japanese | English |\| | Letter | Japanese | English |
+|:---:|---|---|:---:|:---:|---|---|
+| | | |\| | a | トレーニング | Training
+| | | |\| | b | 技習得 | Sparring
+| | | |\| | c | 休み | Rest
+| | | |\| | d | 試合 | Fight
+| 1 | 第#週 | Week |\| | | | 
+| 2 | #月 | Month |\| | | | 
+| 3 | Kー1チャレンジマッチ | K-1 Challenge Match |\| | e | Kー1ワールドGP | K-1 World GP |
+
+> **[3]** A competitive, but low profile bout that can be scheduled freely by yourself.
+
+> **[a]** Increase your fighting attributes such as Punch Power and Stamina etc. Occasionally will result in a "mini-game" where you freely attack a pad which your trainer is holding.
+
+> **[b]** Spar an opponent of your choice and earn experience points in a discipline to ultimately unlock more special moves.
+
+> **[c]** Reduce fatigue and damage to your body parts as seen on the Stats and Attributes overlay.
+
+> **[e]** These bouts can only be arranged by your Agent and winning these will progress you through the World GP.
+
+<br>
 
 #### Training Management
+<img width="597" height="448" alt="Training" src="https://github.com/user-attachments/assets/3ca72798-d5bf-42d5-bd35-da0913c65fad" />
 
-#### Customisation
-
-#### Agent Conversations
-
-#### Coach Conversations
+| Number | Japanese | English |\| | Letter | Japanese | English |
+|:---:|---|---|:---:|:---:|---|---|
+| 1 | 筋力トレーニング | Strength Training |\| | a | | Exercise and Cost
+| 2 | スタミナトレーニング | Stamina Training |\| | b | | Attribute Focus
+| 3 | パンチトレーニング | Punch Training |\| | |  |
+| 4 | キックトレーニング | Kick Training |\| | | |
+| 5 | 対策トレーニング | Defensive Training |\| | | | |
 
 </details>
 
