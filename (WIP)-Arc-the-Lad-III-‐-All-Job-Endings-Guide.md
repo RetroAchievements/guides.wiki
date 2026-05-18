@@ -699,3 +699,32 @@ Complete Job 83 - Where Is the Missing Document?
 Accept this job at the Gislem Guild and then head to Society Village to get details from Elnan.  From there head to the Item Society in Testa, then the Item Society in Paysus, then the Item Society in Paltos.  From there go back to Testa and go to the Weapon Society then to the Weapon Society in Paysus.  Head back to Society Village to speak with Elnan again and then to the Weapon Society in Paltos.  Then back to Elnan to complete the job.
 
 This job appears to be impossible to fail.  There's no way to get bad info or to screw up besides aborting the job or not doing it.  Even if your order is wrong, just keep talking to researchers in the societies and the document will eventually be found.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690853.png">
+
+```
+None Shall Pass [5]
+Complete Job 84 - Protect Vernia's Treasure.
+```
+
+Accept this job at Renn's guild and then head to Vernica.  After a lengthy cutscene, Velhart will go to Astorny Bridge to fend off 10 Ninjas.  You'll have to slash at them with the right timing and allow 3 or fewer past to succeed at this job.  If none pass, you'll also net Better than a Sneaky Ninja.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690855.png">
+
+```
+Overpowered Sword and Knife [3]
+Fail to complete Job 84 - Protect Vernia's Treasure.
+```
+
+This is likely one of the easiest fails to get.  Just do nothing and let all the ninjas pass.  Watch a cutscene and that is it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/692032.png">
+
+```
+The Meddling Hunter [5]
+Complete Job 85 - Spooky Stuffed Animal Warehouse.
+```
+
+Accept this job at Testa's guild.  Head over to the Bazaar Control Office.  This job will have two minigames in total, one with two rounds of it.  First will be a minigame to arrange the stuffed animals to help jog the shop owner's memory.  The animals and order is random, so it will need to be puzzled out.  Just start off by picking animals at random.  Then depending on how the owner responds, move their order and replace as needed and keep adjusting based off her responses.  You get six tries each round.
+
+After that, there will be a battle, win it to proceed to the next part which is a minigame to catch the man who did this.  The trick here is to lure him over to the left and then the bottom.  You want him to pass by Chongara's stand from the bottom left corner.  Once this is done, the job is successfully completed.
