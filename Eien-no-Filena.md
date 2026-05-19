@@ -6,12 +6,10 @@
 
 ### Difficulty Info
 
-**Set Difficulty:** <br>
-**Approximate time to Master:** <br>
-**Minimum Number of Playthroughs Needed:** <br>
+**Set Difficulty:** Easy<br>
+**Approximate time to Master:** 15 - 20 Hours<br>
+**Minimum Number of Playthroughs Needed:** 1<br>
 **Number of Missable Achievements:** 14
-
-### Special Note
 
 # 2) Introduction
 
@@ -19,8 +17,17 @@
 
 [Eien no Filena](https://retroachievements.org/game/2836) 
 
+Eien no Filena is a JRPG that is actually loosely based off a light novel series by the same name (Or also referred to Eternal Filena). The story focus' on the story of Filena, a lost princess from a ocean kingdom. And her journey to resurrect her lost kingdom. 
+
+This game is relatively easy going & well balanced for a JRPG game generally speaking. It has a relatively good balance between grind & story progression. For this guide I feel it would be best to quickly review the missable achievements before playing, mostly because a lot of the missables are in the first few hours of the game. I wrote this guide with the intent for the player to comfortable master this set & still enjoy the story without concerns of spoilers of any kind. Because of this please note some areas or sections I left somewhat vague not in the intent to make it harder but to keep the spirit of the game still there as well. This guide is mostly for all the missable achievements for Eien no Filena with a few exceptions at the bottom, where I felt that some chests were tough to find or locate the secret path to. So for anyone playing blind I did leave that section down below to help out when or if needed. 
+
 # 3) Gameplay
  
+This is a Turn-Based RPG for the Super Famicom. This means you'll want to talk to everyone in town to gather as much information as you can. ESPECIALLY this game - since some parts won't progress unless you talk to a NPC twice. 
+
+The battle system is designed where you can have 3 weapons equipped to each character. This means you can have a sword, spear, & healthpack all in your arsenal during battle. This is nice because some enemies are weak against certain attack types.
+
+Pay attention to secret areas as well. This game has a lot of secret paths where you can walk through walls, generally there is a clue of some kind like a shadow missing so be on the lookout for those.  
 
 # 4) Missable Achievements
 
@@ -158,3 +165,64 @@ Point of no return - Sneaking on the ship.
 There are 6 chests in total. When you first cross over to Toma go to the empty house (Ghost House) in the upper left hand corner & head up to the rooms to each find a chest in each room. After those 2 - continue with the story. When you go back to the ghost house to search for the Kushika (Or after talking to Def about the underground passage) you'll end up leaving Toma through a passage way. It's here where you will the remaining 4 chests. 
 
 Point of no return - Head to the Ghost House to leave Toma
+
+***
+
+### [Imperial Capital Bor Collect-a-Thon](https://retroachievements.org/achievement/507764)
+
+![Badge](https://media.retroachievements.org/Badge/575323.png) 
+*Open all chests at Capital Bor*
+
+Okay this one is a bit tricky since I'm trying to avoid any spoilers in this guide. There are 17 chests in total for this achievement. However only 5 of them are truly missable, during your first visit to Bor 7 chests will be available. Later in the game you will head back to the city of Bor and reach to different areas on your 2nd visit. It's this visit where the missable 5 chests are located. When you arrive in the area that looks like the screenshot below (i.e. 3F Basement) you want to head to this secret path that's behind the statue to grab all 5 chests.
+
+
+<img width="720" height="480" alt="Bor Secret Chests" src="https://github.com/user-attachments/assets/b7b2c0d4-aebb-42d0-a6a9-a007acf43d60" />
+
+
+After you grab these 5 chests through the hidden path. The remaining 4 will be available after the following scenes you might just have to explore a bit.
+
+Point of no return - 2nd Visit to Bor & After the event that takes place. 
+
+***
+
+### [Collect-a-BOOM](https://retroachievements.org/achievement/507791)
+
+![Badge](https://media.retroachievements.org/Badge/575350.png) 
+*Collect all chests on game*
+
+If you have been following this guide & picking up all the chests in the areas where you can no longer return too the rest of the chests are obtainable by either revisiting places you have already been. Good news is this set is generous enough to let you know where they are with achievements tied to them, so hopefully it shouldn't be too bad if you happen to miss one or two along the way. Just in case I did add a few of them that can be a bit tricky to find
+
+Point of no return - Missing any of the areas Missable chests
+
+
+
+***
+
+Nomad Camp:
+
+When you first enter in the caves at Mount Oligot there are two chests across the water. You can move along the side here to get those two chests. 
+
+<img width="98" height="92" alt="image" src="https://github.com/user-attachments/assets/da6772c4-eaef-4422-b3b3-f0b2ad056075" />
+
+
+Belushi:
+
+As you cross over the waterfall in Belushi there is a secret chest behind the waterfall here. 
+
+<img width="83" height="69" alt="image" src="https://github.com/user-attachments/assets/8806b0c1-8b22-465c-9eea-b5ac91182cb4" />
+
+Dragonia Tower:
+
+On the first floor of the tower you will see a chest that looks to be in a spot you can't get too. If you go north of the path where you go down some steps to find two chests, there is a secret path to walk through to get to that unreachable chest.  
+
+<img width="240" height="258" alt="Eien no Filena (Japan) (En) (v0 98) (satsu)-260518-202033" src="https://github.com/user-attachments/assets/d8d6daeb-47a8-4824-b362-c4b52e86f22d" />
+
+
+# 5) Credits
+
+This guide is a living document. If anyone has any feedback or suggestions please feel free to reach out to me. Thank you
+
+* Achievement Guide by [8bitmazter](https://retroachievements.org/user/8bitmazter)
+* Achievements made by [EulerMoises1981](https://retroachievements.org/user/EulerMoises1981)
+* Achievements Game badge Artwork by [berti](https://retroachievements.org/user/berti)
+* Data collected from [GameFAQ](https://gamefaqs.gamespot.com/snes/571240-eien-no-filena/faqs) Thank you David Morris for all the Maps!
