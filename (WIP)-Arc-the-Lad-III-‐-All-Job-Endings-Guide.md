@@ -728,3 +728,14 @@ Complete Job 85 - Spooky Stuffed Animal Warehouse.
 Accept this job at Testa's guild.  Head over to the Bazaar Control Office.  This job will have two minigames in total, one with two rounds of it.  First will be a minigame to arrange the stuffed animals to help jog the shop owner's memory.  The animals and order is random, so it will need to be puzzled out.  Just start off by picking animals at random.  Then depending on how the owner responds, move their order and replace as needed and keep adjusting based off her responses.  You get six tries each round.
 
 After that, there will be a battle, win it to proceed to the next part which is a minigame to catch the man who did this.  The trick here is to lure him over to the left and then the bottom.  You want him to pass by Chongara's stand from the bottom left corner.  Once this is done, the job is successfully completed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/692379.png">
+
+```
+Laying Ghosts to Rest [10]
+Complete Job 81 - Get the Eternal Steel!
+```
+
+This job is part of the story and the story forces its acceptance after getting information from the Guildmaster.  First you are advised to go to Cariote Cave to look for the Eternal Steel.  Navigate the cave like you did to find the hovercraft until you run into the merchant family.  At this point Alec finds out that Cariote Cave does not have it.  Feel free to use the services of the family, once done head right to leave the cave.  You'll be transported outside.  When given options for what to try next, select something else.  Then head to the Hero Museum.  After a cutscene, head to Digarta Wilds, after another scene visit Gruga.  Go see all the people Gruga wants you to see until Velhart learns a lesson.  Head back to Digarta Wilds and win the battle to complete the job.
+
+Note: No jobs become missable upon completion or when reporting this job.  Do not accept job 86 though unless you have completed jobs 75, 79, 80 and 84, which should all be done if following the order here or on site.  86 is not a forced acceptance, so it can be ignored until all else is complete.
