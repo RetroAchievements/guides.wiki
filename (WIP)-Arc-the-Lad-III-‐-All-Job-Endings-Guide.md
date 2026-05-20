@@ -740,7 +740,7 @@ This job is part of the story and the story forces its acceptance after getting 
 
 Note: No jobs become missable upon completion or when reporting this job.  Do not accept job 86 though unless you have completed jobs 75, 79, 80 and 84, which should all be done if following the order here or on site.  86 is not a forced acceptance, so it can be ignored until all else is complete.
 
-<img align="left" width="72" height="72" src="https://retroachievements.org/manage/achievements/610579/edit">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/692972.png">
 
 ```
 One Odd Agreement [5]
