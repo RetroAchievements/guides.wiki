@@ -739,3 +739,12 @@ Complete Job 81 - Get the Eternal Steel!
 This job is part of the story and the story forces its acceptance after getting information from the Guildmaster.  First you are advised to go to Cariote Cave to look for the Eternal Steel.  Navigate the cave like you did to find the hovercraft until you run into the merchant family.  At this point Alec finds out that Cariote Cave does not have it.  Feel free to use the services of the family, once done head right to leave the cave.  You'll be transported outside.  When given options for what to try next, select something else.  Then head to the Hero Museum.  After a cutscene, head to Digarta Wilds, after another scene visit Gruga.  Go see all the people Gruga wants you to see until Velhart learns a lesson.  Head back to Digarta Wilds and win the battle to complete the job.
 
 Note: No jobs become missable upon completion or when reporting this job.  Do not accept job 86 though unless you have completed jobs 75, 79, 80 and 84, which should all be done if following the order here or on site.  86 is not a forced acceptance, so it can be ignored until all else is complete.
+
+<img align="left" width="72" height="72" src="https://retroachievements.org/manage/achievements/610579/edit">
+
+```
+One Odd Agreement [5]
+Complete Job 87 - Help the Indebted Family!
+```
+
+Accept this job at the Testa Guild and head to Pandira's inn.  First there will be a scene involving Tosh, then head upstairs and go into the first room to find Pokkar and Amy.  While discussing the job with them, Tosh decides to help Alec and joins.  From there the job will direct on where to go.  When asked about the agreement, any answer will suffice.  From there you'll be directed to the Hell Plain for a battle.  Tosh will be a required member of the fighting team here.  Win the battle and the job is complete.
