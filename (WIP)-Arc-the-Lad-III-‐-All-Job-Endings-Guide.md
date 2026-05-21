@@ -78,7 +78,7 @@ The Most Important Thing [3]
 Fail to complete Job 5 - Examiner's Assistant.
 ```
 
-Fail to defeat the prospect hunters and get this ending instead.
+Fail to defeat the prospective hunters and get this ending instead.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
