@@ -62,7 +62,7 @@ Fail to complete Job 4 - Nasty Creatures in the House.
 
 Once the minigame starts, bring up the menu and choose to give up.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575542.png>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575542.png">
 
 ```
 Protecting the Hopes and Dreams [5]
