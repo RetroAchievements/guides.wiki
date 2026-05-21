@@ -670,7 +670,7 @@ Accept this job in Testa and then head to Pandira's inn.  The inn is the buildin
 A Not So Sexy Ending [3]
 Fail to complete Job 80 - Sexy Casino Party Help Needed!
 ```
-Make three mistakes and Narsia gets fired.  This can happen in any round.
+Make three mistakes and Marsia gets fired.  This can happen in any round.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/686401.png">
 
@@ -681,7 +681,7 @@ Complete Job 76 - Interview Magic Master Gogen
 
 This job is part of the story and can't be missed.  Make sure before completing it to do all jobs in Paltos first.  Accept this job at the Paysus Guild.  Head to the Spell Institute for a funny scene involving an old acquaintance.  You'll then be advised that Gogen can be found at Elbow Cape.  With this, a new location opens up in Jiharta on the eastern side.  Traverse through the dungeon and its puzzles to find Gogen.  After a scene where with his information Alec comes up with an idea, the interview is complete.  Compared to the dungeons in jobs 69 and 72, this one is quite easy.
 
-To complete the job, head back to the Paltos Guild to report the results to the Guildmaster.  After this you will be forced to accept job 81 which will cause jobs 71, 73, and 78 to be missed.  If any of these are still incomplete, do not head into the back room until they are.
+To complete the job, head back to the Paltos Guild to report the results to the Guildmaster.  After this you will be forced to accept job 81 which will cause jobs 71, 73, and 78 to be missed.  If any of these are still incomplete, do not head into the back room until they are to be safe.  Technicality you can complete this job and still do the others, but once you leave Paltos and come back, entering the guild will force you into accepting 81.  So it is best to not complete this before 71, 73, and 78 are completed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/690328.png">
 
