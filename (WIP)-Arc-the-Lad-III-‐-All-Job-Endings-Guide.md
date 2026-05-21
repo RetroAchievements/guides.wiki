@@ -365,7 +365,7 @@ To complete this job successfully there are two things that need to be done:
 1. Figure out the correct location
 2. Win the battle
 
-The codes are generally acronyms of the words in the memo.  If you mess up, there are three chances in total.  First one is at Tolarika Ruins, second is in Parute Desert, last is in Dartanelle Beach.  The scenes all play out the same, so it doesn't matter if you get it wrong at first.
+The codes are generally acronyms of the words in the memo.  If you mess up, there are three chances in total.  First one is at Tolarka Ruins, second is in Parute Desert, last is in Dartanelle Beach.  The scenes all play out the same, so it doesn't matter if you get it wrong at first.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658477.png">
 
@@ -379,14 +379,14 @@ This can happen in one of two ways:
 1. Get the location right, but lose the battle.
 2. Get the location wrong three times.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/658467.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693127.png">
 
 ```
 A Generous Donation [5]
 Complete Job 58 - Stop Illegal Monster Card Buying.
 ```
 
-Find the rich guy at the inn first.  You'll automatically be sent to Tolarika Ruins.  Win both battles and this job is a success.
+Find the rich guy at the inn first.  You'll automatically be sent to Tolarka Ruins.  Win both battles and this job is a success.
 
 No failure achievement since the incomplete is just a shorter version and the fail abruptly ends the job.
 
