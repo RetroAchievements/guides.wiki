@@ -62,6 +62,24 @@ Fail to complete Job 4 - Nasty Creatures in the House.
 
 Once the minigame starts, bring up the menu and choose to give up.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575542.png>
+
+```
+Protecting the Hopes and Dreams [5]
+Complete Job 5 - Examiner's Assistant
+```
+
+Accept the job and then the party will move to a familiar place where their own trial was.  Except unlike their trial, these prospective hunters are not worthy.  Defeat them and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693125.png">
+
+```
+The Most Important Thing [3]
+Fail to complete Job 5 - Examiner's Assistant.
+```
+
+Fail to defeat the prospect hunters and get this ending instead.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
