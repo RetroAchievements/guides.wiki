@@ -766,3 +766,21 @@ Complete Job 87 - Help the Indebted Family!
 ```
 
 Accept this job at the Testa Guild and head to Pandira's inn.  First there will be a scene involving Tosh, then head upstairs and go into the first room to find Pokkar and Amy.  While discussing the job with them, Tosh decides to help Alec and joins.  From there the job will direct on where to go.  When asked about the agreement, any answer will suffice.  From there you'll be directed to the Hell Plain for a battle.  Tosh will be a required member of the fighting team here.  Win the battle and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693157.png">
+
+```
+One Big Imposition [5]
+Complete Job 88 - Stop the Impostor Swordsman
+```
+
+Accept this job at the Paltos Guild.  Go to the area and into the first room in the left hallway.  From there go ahead and leave and watch a scene. There is now a choice to head to Tolarka Ruins or Parute Desert.  Which one is visited first doesn't matter.  At the ruins there will be a scene and at the desert there will be a battle.  The battle must be won to succeed and both scenes must be watch to completion to complete the job.  Velhart is a required member for the battle.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693158.png">
+
+```
+In Their Dreams [1]
+Complete Job 89 - Investigate the Mysterious Box
+```
+
+Accept this job at the Paltos Guild, head over to the Item Society, which is to the left of the Inn which is next to the guild.  From there watch a very long and amusing cutscene and the job is a success.  Towards the end there is a choice for Alec to make and the choice does not affect the outcome, just how Alec's part of the scene plays out.  This job is impossible to fail other than by aborting it or progressing story before completing it.
