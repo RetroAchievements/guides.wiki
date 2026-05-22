@@ -548,6 +548,72 @@ Pretty simple one. Launch the Wind Waker demo, and select the island save file. 
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264802.png">
+
+<big><pre>
+[Prove the Will of Fire](https://retroachievements.org/achievement/579165)
+_Complete Heroes Mode on Normal_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/549102.png">
+
+<big><pre>
+[Is That...Your True Face?](https://retroachievements.org/achievement/579166)
+_[OoT] Talk to Princess Zelda while wearing the Bunny, Spooky, Keaton, or Skull mask_
+</pre></big>
+
+Estimated Time: 30-60 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/409748.png">
+
+<big><pre>
+[Compendium - Tree](https://retroachievements.org/achievement/579167)
+_Register each Tree type demon in the compendium (password demons do not count)_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/599894.png">
+
+<big><pre>
+[Reaching Greatness on the Shoulders of Weirdos](https://retroachievements.org/achievement/579168)
+_With the help of your friends, sneak your way through the heavily guarded corridors of the castle and into the ballroom to clear Page 13_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/678830.png">
+
+<big><pre>
+[At Death's Door](https://retroachievements.org/achievement/579169)
+_Defeat Death and clear Stage 15_
+</pre></big>
+
+Estimated Time: 1-3 hours | Difficulty: 7/10
+
+---
+
+<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/579170">
+
+<big><pre>
+[Home Comforts](https://retroachievements.org/achievement/579170)
+_Clear the "Neighbor's House" area on Normal mode and unlock the "Sizzlin' Desert" area_
+</pre></big>
+
+Estimated Time: 45-60 minutes | Difficulty: 3/10
+
+---
+
 ## Bonus
 
 ---
