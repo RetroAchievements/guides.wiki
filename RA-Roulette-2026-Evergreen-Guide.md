@@ -603,7 +603,7 @@ Estimated Time: 1-3 hours | Difficulty: 7/10
 
 ---
 
-<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/579170">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671488.png">
 
 <big><pre>
 [Home Comforts](https://retroachievements.org/achievement/579170)
