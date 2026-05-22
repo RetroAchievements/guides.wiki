@@ -38,7 +38,7 @@ Set released on 29 September 2025
 
 ### 🧠 General Advice (Before Starting a New Game)
 
-Even on the easiest difficulty, there will be challenging questions that will stump even the most dedicated pro football fans. That's why the most consistent way to make sure you have as much control over the game, is to use the Q&A spreadsheet that was extracted from the game's files. Huge shoutout to Mindhral for even thinking to do so, decoding and extracting the data into a spreadsheet that's linked above. Before, me and other unwanted event participants had compiled a spreadsheet manually of 1200 of the 1500 questions are. The extracted internal questions and answers are in the extracted tab and the previous manual data is in the other tabs and have confirmed they line up.
+Even on the easiest difficulty, there will be challenging questions that will stump even the most dedicated pro football fans. That's why the most consistent way to make sure you have as much control over the game, is to use the Q&A spreadsheet that was extracted from the game's files. Huge shoutout to Mindhral for even thinking to do so, decoding and extracting the data into a spreadsheet that's linked above. Before, me and other unwanted event participants had compiled a spreadsheet manually of 1200 of the 1500 questions that the game advertised. The extracted internal questions and answers are in the extracted tab and the previous manual data is in the other tabs and have confirmed they line up.
 
 > [!IMPORTANT]
 > Due to the game being from 1994 and of a poor quality, *a good portion of the questions have inaccurate or straight up incorrect answers to it's questions* along with variations to the same question.
