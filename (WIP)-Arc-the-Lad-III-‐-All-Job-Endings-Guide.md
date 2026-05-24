@@ -91,6 +91,24 @@ This is a story based job and cannot be failed.  It is also the point of no retu
 
 Accept the job, talk to the innkeeper to obtain the trunk.  Then head to the docks to see what is going on with the ship.  Alec and Lutz will need to find the crew.  Once all are found, board the ship when ready.  Once in Forestamore, head to the inn to find the owner of the trunk, Poco.  Then deliver to the Monster Society to complete the job.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575867.png">
+
+```
+The Power of the Cards [5]
+Complete Job 7 - Fetch the Runaway Boy.
+```
+Head to the Great Scar and find the man from the Monster Society trying to help him.  Alec and Lutz lower a vine and come to help Theo.  They go into the ruins because Theo won't leave otherwise.  Once inside, solve a slide puzzle and Theo will become a Cardist.  To more easily solve the puzzle, press the button to show the numbers.  Also keep in mind that being on the edges allows swapping two of the tiles instead of four, this will be essential to solve it.  
+
+Once outside, there are monsters attacking.  Win the battle to complete the job.  Feel free to make use of Theo's new powers and get In the Cards right now by cardishing one of the monsters.  From here on cardishing any new monsters will save a lot of time later and is good to pair with hunting Wanted Monsters by having Theo cardish any of the regular monsters found while trying to defeat all the Wanted Monsters and using those cards regularly.  At minimum, do this as much as possible until you gain a fifth party member.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576131.png">
+
+```
+The Not So Manly Results [5]
+Complete Job 8 - Renn Hunters' Monster Assault.
+```
+
+This job will be started immediately upon accepting it, so it is advised to not accept any others first.  Once at Corelia PAss, win both battles and the job will be completed.  The answers to the question towards the end does not affect the completion status of the job.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
