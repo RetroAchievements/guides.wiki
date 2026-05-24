@@ -80,6 +80,17 @@ Fail to complete Job 5 - Examiner's Assistant.
 
 Fail to defeat the prospective hunters and get this ending instead.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575679.png">
+
+```
+Special Delivery! [5]
+Complete Job 6 - Chase the Monster Egg Trunk.
+```
+
+This is a story based job and cannot be failed.  It is also the point of no return for Eteru Isle for disc one.  While Wanted Monsters and treasure are not missable, Alec won't be able to return until disc one is completed, which will be during job 69.
+
+Accept the job, talk to the innkeeper to obtain the trunk.  Then head to the docks to see what is going on with the ship.  Alec and Lutz will need to find the crew.  Once all are found, board the ship when ready.  Once in Forestamore, head to the inn to find the owner of the trunk, Poco.  Then deliver to the Monster Society to complete the job.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
@@ -784,3 +795,35 @@ Complete Job 89 - Investigate the Mysterious Box
 ```
 
 Accept this job at the Paltos Guild, head over to the Item Society, which is to the left of the Inn which is next to the guild.  From there watch a very long and amusing cutscene and the job is a success.  Towards the end there is a choice for Alec to make and the choice does not affect the outcome, just how Alec's part of the scene plays out.  This job is impossible to fail other than by aborting it or progressing story before completing it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/694048.pngk">
+
+```
+The Weird Family Reunion [5]
+Complete Job  91 - Traveling Guild Worker Escort.
+```
+
+Accept this job at the Gislem Guild and head to the Secret Path.  Make sure to enter it on the North Sularto side.  There will be a scene, then proceed further into the dungeon.  Do not exit the dungeon before completing.  A set of battles will happen with various bad effects on the party.  Thankfully most are easy battles.  Win all of them to succeed at the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/694049.png">
+
+```
+Weirdly Frustrating [1]
+Fail to complete Job  91 - Traveling Guild Worker Escort.
+```
+
+There are two ways to fail this job:
+
+The short and easy method: Once you can control Alec again, try to exit the dungeon.  When prompted confirm the intent to leave and say you are serious.  This results in an amusing scene.
+
+The longer but still not too hard method: Lose one of the battles.  Easiest will be the first since HP is draining each turn.  Next easiest would be the later ones that have some powerful enemies.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/694050.png">
+
+```
+Eternal Rebirth [10]
+Complete Job 86 - Get the Eternal Tree Branch.
+```
+Accept this job at the Renn Guild.  Head to Vernica to get info from Hannah.  Then head to the Great Scar.  After this will be some back and forth to get Lieza and Poco's help.  While looking for Poco make sure to speak to the bartender at the pub in Renn or else Poco won't be able to be found.  A scene will happen and you'll gain access to the Sealed Ruins dungeon.  Progress through the dungeon.  When you get to the section with the moveable vines, make sure Alec always has a vine in hand to save some backtracking and possible extra battles.  Defeat the boss and obtain the Eternal Tree branch to complete the job.
+
+Note: Upon accepting the next story job, job 92, jobs 82 and 90 become unavailable.  Job 90 only is available after speaking with the Guildmaster upon completing job 86, so make sure to do this before accepting job 92.  
