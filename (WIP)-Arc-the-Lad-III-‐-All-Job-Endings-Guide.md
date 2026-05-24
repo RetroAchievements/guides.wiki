@@ -814,7 +814,7 @@ Complete Job 89 - Investigate the Mysterious Box
 
 Accept this job at the Paltos Guild, head over to the Item Society, which is to the left of the Inn which is next to the guild.  From there watch a very long and amusing cutscene and the job is a success.  Towards the end there is a choice for Alec to make and the choice does not affect the outcome, just how Alec's part of the scene plays out.  This job is impossible to fail other than by aborting it or progressing story before completing it.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/694048.pngk">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/694048.png">
 
 ```
 The Weird Family Reunion [5]
