@@ -24,7 +24,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|EarthBound|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-EarthBound)|[264](https://retroachievements.org/game/264)|
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
