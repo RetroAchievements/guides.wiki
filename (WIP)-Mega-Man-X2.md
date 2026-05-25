@@ -172,5 +172,123 @@ The head upgrade is located in Crystal Snail's stage. After the midboss, there w
 
 https://github.com/user-attachments/assets/222c04cb-e87e-49fc-a8a8-f2596caed5aa
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133201.png">
+
+<big><pre>
+[Detonation in 3... 2... 1... (5)](https://retroachievements.org/achievement/4669)
+_Get the body upgrade_
+</pre></big>
+
+The body upgrade is located in Morph Moth's stage. When the stage begins to go indoors, there will be a corner. You can use Spin Wheel to break the tiles and creating a pit to fall down. Down there is the body upgrade.
+
+https://github.com/user-attachments/assets/15a4fcdf-e98c-4394-a521-99224b307c4a
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133198.png">
+
+<big><pre>
+[Full Power (5)](https://retroachievements.org/achievement/4647)
+_Get the arm upgrade_
+</pre></big>
+
+The arm upgrade is located in Wheel Gator's stage. Near the beginning, there will be an opening in the top. There are several ways to get this. The intended way is to use the leg upgrade to dash into the left wall. However, you can also use Strike Chain to save having to revisit the stage. There are also a couple other methods that are covered later in this guide.
+
+
+https://github.com/user-attachments/assets/82db5c92-1014-41c5-ae1f-b6424a9cbad8
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133199.png">
+
+<big><pre>
+[What Is Physics? (5)](https://retroachievements.org/achievement/4654)
+_Get the leg upgrade_
+</pre></big>
+
+The leg upgrade is located in Overdrive Ostrich's stage. After the hoverbike section, there will be a wall of breakable blocks. Use the Spin Wheel to obtain the leg upgrade.
+
+https://github.com/user-attachments/assets/a74d791b-12a2-4e36-84d7-2b5385476410
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133202.png">
+
+<big><pre>
+[Overpowered (10)](https://retroachievements.org/achievement/4676)
+_Get all the armor upgrades [Secret Technique excluded, No Passwords Allowed]_
+</pre></big>
+
+You'll get this one after getting the 4 upgrades mentioned.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133206.png">
+
+<big><pre>
+[Heart-Warming (10)](https://retroachievements.org/achievement/4673)
+_Get all the heart containers [No Passwords Allowed]_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133205.png">
+
+<big><pre>
+[Helpful (10)](https://retroachievements.org/achievement/4648)
+_Obtain all Sub Tanks [No Passwords Allowed]_
+</pre></big>
+
+There is a heart container in every stage. The Sub Tanks are in Flame Stag, Wire Sponge, Magna Centipede and Bubble Crab's stages.
+
+[Heart and Sub Tank locations](https://youtu.be/0pJ5jeN2j88)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133203.png">
+
+<big><pre>
+[Street Fighting (25)](https://retroachievements.org/achievement/6626)
+_Get the special technique_
+</pre></big>
+
+The hidden technique (Shoryuken) is in the third X-Hunter stage. You MUST have all hearts, sub tanks, and armor parts in order for the capsule to appear. There is a hidden upper path that can be accessed by freezing a bat enemy with Crystal Hunter. Make it through unscathed and slide down the wall for the Shoryuken! At full health and with the X Buster equipped, press →↓↘ and Attack to execute this move.
+
+[Are you worthy?](https://youtu.be/AdlDHEeXb_g)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133232.png">
+
+<big><pre>
+[Completely Done! (25)](https://retroachievements.org/achievement/6627)
+_Beat the game with all heart containers, sub tanks, upgrades, Zero parts and technique_
+</pre></big>
+
+You will get this achievement by finishing the game with all items.
+
+## Level Challenges
+
+This section is achievements with specific requirements which are obtained within the levels.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133218.png">
+
+<big><pre>
+[Starting Well (5)](https://retroachievements.org/achievement/14352)
+_Complete the initial stage without taking damage_
+</pre></big>
+
+It's honestly pretty simple to get through the opening stage without taking damage. You shouldn't have too much trouble here. Just be careful.
+
+[Opening Stage](https://youtu.be/z22VqFIVxJw)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275603.png">
+
+<big><pre>
+[Mega Weatherman (5)](https://retroachievements.org/achievement/248959)
+_Manipulate all four possible weathers through the same orb pedestal in Wire Sponge Stage_
+</pre></big>
+
+You need to hit one weather orb with Speed Burner (sunny), Bubble Splash (rainy), Strike Chain (normal), and Crystal Hunter (misty). Be sure to do Crystal Hunter last as the orb will shatter after using it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275604.png">
+
+<big><pre>
+[Staying for the Night (1)](https://retroachievements.org/achievement/248960)
+_Enjoy the city view while at full night in Wheel Gator Stage_
+</pre></big>
+
+Enter Wheel Gator's stage. Wait for a while. Eventually it turns to nighttime. Enjoy your 1 point.
+
+
+
+
+
 
 
