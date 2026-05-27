@@ -721,7 +721,7 @@ Similar with the Rupees with the cheevo above, the mini-games help with getting 
 Similar to Seasons, you have 31 random rings to find alongside 17 more around the world. This game, however, has more mini-games, and thus more opportunities for rings in comparison to Seasons: 13 of the random rings are available elsewhere. The rings you do NOT want are the following:
 * Friendship Ring
 * Power Ring L-3
-* Armor Ring L-3
+* Armor Ring L-2
 * Red Ring
 * Blast Ring
 * Rang Ring L-1
