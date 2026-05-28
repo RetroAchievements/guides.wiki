@@ -844,4 +844,4 @@ Complete Job 86 - Get the Eternal Tree Branch.
 ```
 Accept this job at the Renn Guild.  Head to Vernica to get info from Hannah.  Then head to the Great Scar.  After this will be some back and forth to get Lieza and Poco's help.  While looking for Poco make sure to speak to the bartender at the pub in Renn or else Poco won't be able to be found.  A scene will happen and you'll gain access to the Sealed Ruins dungeon.  Progress through the dungeon.  When you get to the section with the moveable vines, make sure Alec always has a vine in hand to save some backtracking and possible extra battles.  Defeat the boss and obtain the Eternal Tree branch to complete the job.
 
-Note: Upon accepting the next story job, job 92, jobs 82 and 90 become unavailable.  Job 90 only is available after speaking with the Guildmaster upon completing job 86, so make sure to do this before accepting job 92.  
+Note: Upon accepting the next story job, job 92, jobs 82 and 90 become unavailable.  Job 90 only is available after completing job 86 and speaking with any guild worker.  Speaking with the Guildmaster is fine, just do not accept job 92 until job 90 is completed.
