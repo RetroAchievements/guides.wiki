@@ -564,7 +564,7 @@ If Leslie gets KO’ed, don’t bother reviving her with Rastan’s Ray of Light
 
 After getting the Offer of Truce from Shelley in Carbunculus, Leslie will join the party as a full-fledged member rather than a guest. The story objective is to head to Diamant, but go straight to Antrax Parish and sleep at the inn to obtain Leslie’s nightwear outfit. This is also the opportunity to go around revisiting some locations to see more outfit-related skits that couldn’t be watched before. Once all of these are done, the next outfits won’t be found until after the mandatory visit to Ellgode Volcano.
 
-On Arc Rise Fantasia’s Skits Wiki, the entries for Dressing Up and Ryfia’s Painting only have “Moon Inn” written as their locations, but don’t specify which inns. I found Dressing Up in Waning Moon Inn (near Ebur), and Ryfia’s Painting in New Moon Inn (isolated on island to west of Topazion). I’m not positive if any moon-themed inn will work for these or if they’re these specific ones. If anyone could let me know in a PM on RA, I’d appreciate it.
+On Arc Rise Fantasia’s Skits Wiki, the entries for Dressing Up and Ryfia’s Painting only have “Moon Inn” written as their locations, but don’t specify which inns. I found Dressing Up in Waning Moon Inn (near Ebur), and Ryfia’s Painting in New Moon Inn (isolated on island to west of Topazion). I have been told that you can use any Moon Inn, even so much as triggering one skit, then waiting a few seconds for the second one to appear.
 
 ![](https://media.retroachievements.org/Badge/676747.png) [Flagship Percival Connoisseur (5)](https://retroachievements.org/achievement/596356) 
 
