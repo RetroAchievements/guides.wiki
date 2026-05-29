@@ -810,5 +810,4 @@ Special thanks to:
 
 ![alt](https://media.discordapp.net/attachments/958180400138715276/1509880249951977594/Screenshot_2026-05-29_043707.png?ex=6a1ac90f&is=6a19778f&hm=554cb52d179a550c8f275d5d5fd16138d28988784e20013da8ca93f61f881a4d&=&format=webp&quality=lossless&width=203&height=161)
 
-Guide by emmjay86
-
+Guide by emmjay86. All footage is mine unless otherwise stated. Recorded off an original SNES with authentic cartridge.
