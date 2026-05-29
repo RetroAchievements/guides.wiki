@@ -7,14 +7,15 @@
 |   |   |
 |:--|:--|
 |Set Difficulty|5/10|
-|Minimum numbers of playthroughs needed|At least 2, but will probably take more.|
+|Approx. time to master|20 hrs|
+|No. of missables|N/A|
+|Does difficulty affect achievements?|N/A|
+|Minimum numbers of playthroughs needed|At least 2. I recommend saving the 50 point achievements for their own playthrough though.|
 |Hardest achievement of the set|eXtreme Dedication (50)|
 
 # 2) Introduction
 
-Mega Man X2 is the second game in the Mega Man X series. Released on the SNES in 1995, it made use of a special chip to generate 3D wireframe graphics. It's also widely considered one of the best Mega Man X games.
-
-It follows the story of the first Mega Man X. A mysterious group of Mavericks called the X-Hunters lure Mega Man X into battle by holding Zero's parts, who died in the first game.
+Mega Man X2 is the second game in the Mega Man X series. Released on the SNES in 1995, it made use of a special chip to generate 3D wireframe graphics. It's also widely considered one of the best Mega Man X games. It follows the story of the first Mega Man X. A mysterious group of Mavericks called the X-Hunters lure Mega Man X into battle by holding Zero's parts, who died in the first game.
 
 The set has 70 achievements worth 667 points. It also has 4 leaderboards.
 
@@ -736,4 +737,78 @@ Refer back to the Buster Only strategies listed above if you need help. There ar
 This is not a be-all-end-all order so adjust it as needed. Again, this achievement isn't too difficult if you're already used to doing these bosses buster only. If you mess up, you will either need to restart the game (the password will be saved) or game over. Good luck! [Video](https://youtu.be/Tlib7h-soSo)
 
 ## The Big Boys
+
+The 2 achievements left both require full playthroughs of the game. I'd recommend saving them until after you get every other achievement, as while I think hypothetically it is possible to get these achievements within the 2 required playthroughs (with and without Zero), it's more trouble than it's really worth. Plus, the game is fairly short as it is.
+
+Both of these achievements are worth 50 points, and they are worth that much for their own separate reasons.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/204341.png">
+
+<big><pre>
+[Maverick Power (50)](https://retroachievements.org/achievement/183953)
+_Beat the game without dying_
+</pre></big>
+
+This achievement is as simple as it sounds, beat the whole game without dying in one sitting. What makes this challenging is the large amount of instant kill spikes within most levels. If you don't know the stages very well, you will probably die to these spikes more often than not. I recommend going for all the items in this playthrough, as having more heart tanks and armor makes it so you're less likely to die to bosses. I went for Shoryuken, but you can forgo that for safety if you decide to skip the more challenging hearts (Wheel Gator, Overdrive Ostrich, Crystal Snail). With practice, this is very doable. Good luck.
+
+[Deathless run with 100% items](https://youtu.be/vYvz1BapLwI)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133233.png">
+
+<big><pre>
+[eXtreme Dedication (50)](https://retroachievements.org/achievement/6629)
+_Beat the game without any Upgrades, Sub-Tanks, Heart Containers and Zero Parts [No Passwords]_
+</pre></big>
+
+Now you're forced to do a low% run. This achievement really doesn't get awful until the fortress stages and then it's like a myriad of awful bosses all stacked on top of one another. You will most likely die tens of thousands of times because the bosses are brutal without any armor parts. The early game is not too bad, though, especially since you don't have to worry about the X Hunters. I'll give tips on how to beat the fortress bosses:
+
+### Violen
+
+Hey, remember no damaging Violen? Cool, now try doing it with him spawning blocks making the ball even more unpredictable! Thankfully, you don't have to no damage him this time. The strategy is pretty much the same as normal Violen, but you'll have to take into account how the blocks screw with the ball's trajectory. It's more likely for the ball to get caught on the blocks in this fight. Still very, very difficult and will probably be your first roadblock.
+
+### Serges Tank
+
+This boss is really, really difficult if you have no idea what exactly to do. You obviously don't have charged Sonic Slicer to take him out by staying under him, but you also don't have Giga Crush to deal with his first phase quickly. You can use Silk Shot to deal with the pods in Phase 1, as they are usually dealt with in 1 hit, but you will have to watch out for him shooting. Still, the phase will probably be dealt with quickly before it gets too hectic. Now comes Phase 2 which is where the real fun begins. Serges will shoot out orbs that split into either an X or + pattern, it alternates between the two. X>+>X>+ and so on. The position Serges shoots these orbs is actually dependent on your own position. If you are high on the screen, he will shoot low and vice versa. Since the Sonic Slicer has a slight downward trajectory, I like to stay above Serges as I find the orbs much easier to dodge from the top. Use the platforms to maintain your position and if an opening arrives, shoot Serges with the Sonic Slicer. Once you find this strategy, the boss really isn't too difficult but be mindful of the orbs as you have to constantly be aware of how they'll split and where you need to stand. It goes from impossibly difficult to doable but agonizingly long with this strategy.
+
+[Serges Tank low%](https://youtu.be/knhBZw0nLMA)
+
+### Agile and Rematches
+
+You get a bit of a breather for 2 stages. Agile is weak to Magnet Mine and his attacks are pretty easy to dodge, just stay on the platform and shoot up at him. For the rematches, you've fought these bosses before, so just do it again. You're free to utilize their weaknesses as much as you'd like.
+
+### Final Boss Gauntlet
+
+And suddenly you will slam straight into another brick wall because the final bosses are TOUGH. You have to fight 3 in a row, with only one health bar (pretty much... we'll get into that.) and with no checkpoints in between and demand complete mastery of their patterns.
+
+#### Zero
+
+You are forced to fight Zero for this achievement. He is probably the easiest of the 3 bosses as his pattern is fairly easy to grasp. Stick to the wall when he fires his opening barrage. Then he'll dash towards you and slam the ground. You want to jump earlier than you might think to dodge this attack. You then hit him with Speed Burner, rinse, repeat. Any damage you take here will hurt you for the next fight, so try to keep it to a minimum. Once you are used to it, he goes down easy.
+
+#### Sigma
+
+Now the real fun begins. Sigma is very erratic with what he decides to do so you are very likely to get hit frequently. He is weak to Sonic Slicer. Most of the time, he will open the fight dashing at you and slashing you when he gets close which knocks you around and deals a lot of damage. Go to the wall immediately. From there, he can jump up the wall and disappear before reappearing right on top of you. Constantly keep moving to avoid this attack, I like to shoot Sonic Slicers as they bound off the wall and are likely to hit him when he returns. He can also summon electric orbs, which is probably his most difficult attack as you have to weave between them properly in order to not take huge damage. When he reaches half health, he will glow yellow and fire a huge wall of electricity. This is actually more desirable than the orbs as it's pretty easy and he can get stuck doing this over and over leading to an easy victory. Be aware constantly of Sigma's options, he is really fun but also incredibly tough and can mix you up if you're not on top of things.
+
+#### Sigma Virus
+
+I would argue this boss is more difficult than Sigma, but mostly it's a war of attrition. He has 64 HP and every charged X Buster shot does 1 damage, so prepare yourself for the long haul. I think this fight genuinely took me over half an hour on my successful attempt. Sigma Virus has a pattern, he first tracks to your position, then fires a laser, then tracks to your position, spawns enemies, rinse repeat. For the laser, if you stand right next to the wall on the side he starts firing, it will miss, but I wouldn't rely on doing this and it's better to dodge it normally. What you're looking to do here is bait Sigma to spawn enemies in a way where you can take care of them easily. You're wanting to bait him to aim downward, and this can be achieved by trying to make him go to the upper middle of the room. From there, the enemies are very simply taken care of with a charged shot. The orbs he spits do a lot of damage before summoning an enemy so be careful! This boss is made easier solely because he spawns enemies, as they can drop health pickups for you. The enemy most likely to do this is the purple screwdriver one. Sigma's health is determined by his color. He starts out green, then light blue, a dark blue, purple, orange, light red, dark red. What makes it difficult is the lag that the enemies can generate, which can and probably will throw you off the rhythm of the pattern. This is, once again, emulator dependent. When Sigma turns light red, he'll start teleporting around the room, and you're basically already done at this point provided you have good health. You can switch to Strike Chain and let him teleport on top of you (I didn't do this in the video). This will damage you but you can also spam the everloving hell out of Strike Chain to chunk his lifebar. After that, stay on Strike Chain because after that he usually won't have very much health at all. Provided you can maintain a constant rhythm through this marathon of a final boss, the achievement is yours!
+
+[My video](https://youtu.be/G_Lehzl8nho)
+
+[Video by HikanowaGuild, less lag](https://www.youtube.com/watch?v=4aY2es81fVQ)
+
+# 4) Conclusion
+
+If you're reached the end of this guide, congratulations on your mastery of Mega Man X2! Playing through this set and working on this guide has really cemented this game's place as my favorite Mega Man X game. If I ever feel like it, I may do a guide for the first Mega Man X game as well, but it's been a while since I mastered that game and I'd prefer to focus on other things at the moment. Thank you for reading.
+
+Special thanks to:
+
+[Mega Man Home Page's X2 Password Generator](https://www.mmhp.net/Passwords/MMX2/)
+
+[HikanowaGuild](https://retroachievements.org/user/HikanowaGuild) for their Sigma strategy as I don't think I ever would've figured it out and completed the set without their video and explanation in the comments.
+
+[FrozenRain](https://retroachievements.org/user/FrozenRain), [Marverick23](https://retroachievements.org/user/Marverick23), [AlexHylian](https://retroachievements.org/user/AlexHylian), [StingX2](https://retroachievements.org/user/StingX2), [GalacticSpear](https://retroachievements.org/user/GalacticSpear), [Thoreau](https://retroachievements.org/user/Thoreau) for their fantastic work on the set.
+
+![alt](https://media.discordapp.net/attachments/958180400138715276/1509880249951977594/Screenshot_2026-05-29_043707.png?ex=6a1ac90f&is=6a19778f&hm=554cb52d179a550c8f275d5d5fd16138d28988784e20013da8ca93f61f881a4d&=&format=webp&quality=lossless&width=203&height=161)
+
+Guide by emmjay86
 
