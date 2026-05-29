@@ -24,7 +24,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Mega Man X2|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Mega-Man-X2)|[629](https://retroachievements.org/game/629)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
