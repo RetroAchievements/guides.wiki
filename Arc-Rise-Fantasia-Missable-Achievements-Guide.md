@@ -256,8 +256,8 @@ While I had found 14 items in my first visit here, for some reason the tracker h
 3. Circular Park – find Empty-Space Lover, then go two spaces left and examine the leftmost corner of the house – Revive Bottle
 4. Circular Park – Hidden Child – High Liquid
 5. Circular Park – from Hidden Child, examine the planter to their right – Vitality Leaf
-6. Opera Boulevard – Traveling Man – Flame Shard
-7. Opera Boulevard – examine circular space directly across from Man With Nothing - Ricolot
+6. Recreation Zone – Traveling Man – Flame Shard
+7. Recreation Zone – examine circular space directly across from Man With Nothing - Ricolot
 8. Artist’s Zone – find a barrel at the very bottom of the screen, across from the Douglas Family Estate, and examine it – Defense Potion
 9. City Port – examine crates between Drunk Sailor and Man With a Ship – Revive Full
 10. City Port – examine corner immediately to the left of Speculative Man – River Shard
