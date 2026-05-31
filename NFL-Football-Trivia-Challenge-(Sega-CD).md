@@ -54,6 +54,53 @@ Even on the easiest difficulty, there will be challenging questions that will st
 There's only 2 progression achievements and they're both win conditions. To guarantee the AFC one, click on the helmet on the main menu before starting the game, click the AFC button in the bottom right, and then select a team once it loads in. Repeat for the second team. For the the NFC one, do the same thing but no need to switch tabs as it's the default one.<br><br>Now here's how to get the beat in 10 minutes or less:<br>- Score with one of the teams on the easiest difficulty, rookie.<br>- Position the cursor over the black and white light bulb button<br>- Turn on Fast Forward<br>- Click on the black and white light bulb button anytime the clock stops
 - Boom, you'll get the win condition and the beat when the 4th quarter ends and while you're loading back to the options screen
 
+Min Playthroughs 4 Mastery Route
+
+- Whynot has also written a min playthoughs route for mastery that i'll include here:
+(Note: What difficulty you pick for each specific game doesn’t really matter, just as long as you pick a different one for each game. You can also do the games in any order, but it might get slightly confusing remembering what achievements you’re going to go for when)
+
+**Game 1**
+Cowboys - Bills (rookie)
+	Bills: Score a TD as quickly as you can (18-19 seconds remaining on the play clock) on the first Bills possession
+	Cowboys: score a TD  the same way.
+	Bills: Answer as quick as you can again, but only until you cross the 35 yard line. Then answers correctly with 2 seconds remaining on the play clock, then kick a field goal.
+	Cowboys: Score a TD
+	Bills: Score a field goal - Bills are now done scoring
+	Cowboys: Score a TD
+	Bills: Answer 3 questions correctly with 2 second on the clock, then go for it on 4th down and answer again with 2 seconds to turn the ball over.
+	Cowboys: Get within the 35 yard line (you should already be there). Answer 3 questions correctly with 2 second on the clock, then choose to kick a field goal and make it.
+	Bills: Turnover again with 4 correct answers
+	Cowboys: quick field goal with 3 low time correct answers
+	Bills: Turnover with 4 correct answers
+	Cowboys: final field goal with 3 low time correct answers
+	Remainder of the game: slow/low time correct answers to constantly turn the ball over and prevent any further scoring without any wrong answers.
+		Curious Competitors
+		Historical Accuracy
+		NFC win
+		Score Touchdown
+		Score field goal
+		Bulldozer
+		Quick on the Draw
+		One of: use a timeout and get a right answer or don’t use any timeouts (I recommend don’t use any timeouts)
+
+**Game 2**
+Oilers - Washington (Vet)
+	Call a timeout on the first question and answer correctly to get that out of the way (if you already got the timeout question, just don’t call a timeout all game to get the opposite achievement)
+	Answer quickly to score 2 touchdowns with each team. Once it’s tied at 14, run the clock down to 2 seconds before answering so neither team makes a first down. Always go for it on 4th down, just don’t convert.
+	Take the game to overtime tied at 14. In OT, answer quickly to get within the 35 yard line, then answer with only 2 seconds remaining to get to 4th down. On 4th down, kick the field goal to win. If you win with the Oilers, it will get you the AFC win, but it doesn’t really matter.
+	Scholary Sportsman
+	AFC win (if you win with the Oilers)
+	Name Changers
+	Clock Management
+	Sudden Death!
+	A win’s a win
+
+**Game 3**
+Any two AFC teams on Pro (If you won with the Oilers last game, teams do not matter)
+	Answer quickly to get the game over with. Try not to take the game into OT to make things a little quicker and leave less room to make a mistake.
+	AFC win (if you missed in game 2)
+	Just call me John Madden
+
 ### Progression Achievement List
 
 | Title | Guidance & Insights |
