@@ -410,6 +410,7 @@ _Defeat Ripper Roo._
 _Defeat Ripper Roo without jumping_
 </pre></big>
 
+*If you accidentally jumped and defeated Ripper Roo, anyway, fear not! Simply return to the first warp room, than travel to the second warp room holding L1 + L2 + R1 + R2 and you will be given the opportunity to fight Ripper Roo, again!*
 
 # Ice Warp Room
 
