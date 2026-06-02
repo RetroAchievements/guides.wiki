@@ -845,3 +845,24 @@ Complete Job 86 - Get the Eternal Tree Branch.
 Accept this job at the Renn Guild.  Head to Vernica to get info from Hannah.  Then head to the Great Scar.  After this will be some back and forth to get Lieza and Poco's help.  While looking for Poco make sure to speak to the bartender at the pub in Renn or else Poco won't be able to be found.  A scene will happen and you'll gain access to the Sealed Ruins dungeon.  Progress through the dungeon.  When you get to the section with the moveable vines, make sure Alec always has a vine in hand to save some backtracking and possible extra battles.  Defeat the boss and obtain the Eternal Tree branch to complete the job.
 
 Note: Upon accepting the next story job, job 92, jobs 82 and 90 become unavailable.  Job 90 only is available after completing job 86 and speaking with any guild worker.  Speaking with the Guildmaster is fine, just do not accept job 92 until job 90 is completed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/696323.png">
+
+```
+A Bouquet of Love [10]
+Complete Job 90 - What Kind of Present?
+```
+
+Do not accept job 92 before this has been completed or this will be missed!!!  There is also something that must be done in this job to meet the conditions for something to happen in a later job.  Accept this job in Gislem and head to the Weapon Society in Society Village.  Speak with Dario.  From there, you'll fight some battles.  The first one just has to be won.  In the second, you cannot defeat the Mandrake or you'll fail to get the flower.
+
+After that, the party decides to get some more flower.  These can be done in any order.  You will need to travel around the world to get to all the women, but once you speak with them, you'll be taken to the location to obtain it.
+
+Lieza - Select the options "trim excess leaves", "give it plenty of water" and "with some surrounding dirt" to get the flower
+Kulara - Win the battle within 3 turns.  This shouldn't be a problem if you've been doing everything so far, even the high level enemies go down in a couple of hits.
+Raia - Check the flowers you see, eventually Alec will follow Raia's directions and get the flower.  This one can't be messed up.
+Anrietta - Talk to her, get the flower.  Easy as that.  If you want to be able to get all achievements, give her the flower.
+Sania - Talk to her, pick any of the three flowers.  Whatever you pick will be the correct flower.
+
+For any characters besides Cheryl and Marsia, to give the flowers, talk to them again and opt to give the flower.  Again, make sure to give Anrietta's to her to meet the conditions of a later achievement.
+
+For Alec the Flower Boy all must be successfully obtained, but he can give flowers to any of the girls without affecting that achievement.  He must have 3 or more remaining to complete the job.  Once you have three or more, go back to Dario and give him the flowers for a scene and to complete the job.  Feel free to give a couple away to any ladies you wish if you obtain more.  Up to 4 can be given away if all are successfully obtained.
