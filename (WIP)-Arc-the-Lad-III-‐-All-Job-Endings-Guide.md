@@ -857,11 +857,11 @@ Do not accept job 92 before this has been completed or this will be missed!!!  T
 
 After that, the party decides to get some more flower.  These can be done in any order.  You will need to travel around the world to get to all the women, but once you speak with them, you'll be taken to the location to obtain it.
 
-Lieza - Select the options "trim excess leaves", "give it plenty of water" and "with some surrounding dirt" to get the flower
-Kulara - Win the battle within 3 turns.  This shouldn't be a problem if you've been doing everything so far, even the high level enemies go down in a couple of hits.
-Raia - Check the flowers you see, eventually Alec will follow Raia's directions and get the flower.  This one can't be messed up.
-Anrietta - Talk to her, get the flower.  Easy as that.  If you want to be able to get all achievements, give her the flower.
-Sania - Talk to her, pick any of the three flowers.  Whatever you pick will be the correct flower.
+* Lieza - Select the options "trim excess leaves", "give it plenty of water" and "with some surrounding dirt" to get the flower
+* Kulara - Win the battle within 3 turns.  This shouldn't be a problem if you've been doing everything so far, even the high level enemies go down in a couple of hits.
+* Raia - Check the flowers you see, eventually Alec will follow Raia's directions and get the flower.  This one can't be messed up.
+* Anrietta - Talk to her, get the flower.  Easy as that.  If you want to be able to get all achievements, give her the flower.
+* Sania - Talk to her, pick any of the three flowers.  Whatever you pick will be the correct flower.
 
 For any characters besides Cheryl and Marsia, to give the flowers, talk to them again and opt to give the flower.  Again, make sure to give Anrietta's to her to meet the conditions of a later achievement.
 
