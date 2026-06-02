@@ -855,7 +855,7 @@ Complete Job 90 - What Kind of Present?
 
 Do not accept job 92 before this has been completed or this will be missed!!!  There is also something that must be done in this job to meet the conditions for something to happen in a later job.  Accept this job in Gislem and head to the Weapon Society in Society Village.  Speak with Dario.  From there, you'll fight some battles.  The first one just has to be won.  In the second, you cannot defeat the Mandrake or you'll fail to get the flower.
 
-After that, the party decides to get some more flower.  These can be done in any order.  You will need to travel around the world to get to all the women, but once you speak with them, you'll be taken to the location to obtain it.
+After that, the party decides to get some more flowers.  These can be done in any order.  You will need to travel around the world to get to all the women, but once you speak with them, you'll be taken to the location to obtain it.
 
 * Lieza - Select the options "trim excess leaves", "give it plenty of water" and "with some surrounding dirt" to get the flower
 * Kulara - Win the battle within 3 turns.  This shouldn't be a problem if you've been doing everything so far, even the high level enemies go down in a couple of hits.
