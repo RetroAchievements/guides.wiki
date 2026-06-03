@@ -105,16 +105,16 @@ Here is a [video](https://www.youtube.com/watch?v=tremsqXr2qA) with several setu
 >You can use deku nuts and retain the equipped broken deku stick. All other items will unequip the deku stick and require you break a new one.
 
 You can find free deku sticks as Child in these 3 pots in Goron City, refill them by entering the shop and exiting.
-<img width="1246" height="917" alt="Pasted image 20260602105115" src="https://github.com/user-attachments/assets/300bcf0d-01c3-4794-a2ed-971b54124c72" />
-<img width="1216" height="909" alt="Pasted image 20260602105140" src="https://github.com/user-attachments/assets/10fbc2a3-35fb-4a9b-af92-72f748152558" />
+<img width="auto" height="auto" alt="Pasted image 20260602105115" src="https://github.com/user-attachments/assets/300bcf0d-01c3-4794-a2ed-971b54124c72" />
+<img width="auto" height="auto" alt="Pasted image 20260602105140" src="https://github.com/user-attachments/assets/10fbc2a3-35fb-4a9b-af92-72f748152558" />
 
 
 In Zora's Domain, you can find a free deku stick in the right pot and deku nut in the left pot here. Again, enter and exit the shop to reload them.
-<img width="1314" height="921" alt="Pasted image 20260602105349" src="https://github.com/user-attachments/assets/9084e437-ab49-404b-8d48-d5cfc2ee36f7" />
+<img width="auto" height="auto" alt="Pasted image 20260602105349" src="https://github.com/user-attachments/assets/9084e437-ab49-404b-8d48-d5cfc2ee36f7" />
 
 
 In Kokiri Forest you will require boomerang to kill the Deku Babas before Deku Tree, no other weapon besides your sword will harm them and give a deku stick as Child.
-<img width="1353" height="887" alt="Pasted image 20260602110016" src="https://github.com/user-attachments/assets/61a1fdfe-0644-45a5-99fa-237ab57d8556" />
+<img width="auto" height="auto" alt="Pasted image 20260602110016" src="https://github.com/user-attachments/assets/61a1fdfe-0644-45a5-99fa-237ab57d8556" />
 
 
 >[!TIP]
@@ -189,11 +189,11 @@ Go ahead and pick up the bomb upgrade and deku nut upgrade as well.
 Your goal will be to get hammer as soon as possible. Even with equip swap, there are not any free deku stick drops as adult--you will need to change back to child or buy them from shops in order to refill.
 
 Regardless, deku sticks swing faster than hammer and are a bit more easy to use, especially against stalfos. Therefore, you may want to use them even if you have hammer. In order to get broken deku stick as adult, I find it easiest to just do a jump slash from a higher ledge at a wall like this (the child setup shared above will not work):
-<img width="1305" height="926" alt="Pasted image 20260603060409" src="https://github.com/user-attachments/assets/f024de24-ab40-4463-a44a-8f765b04b409" />
+<img width="auto" height="auto" alt="Pasted image 20260603060409" src="https://github.com/user-attachments/assets/f024de24-ab40-4463-a44a-8f765b04b409" />
 
 
 Note that you cannot carry broken deku stick through doors with handles since Link will put it away while he opens the door, he *can* carry them through the automatic rising doors though:
-<img width="412" height="602" alt="Pasted image 20260603060528" src="https://github.com/user-attachments/assets/a624e6c8-fd70-4d72-bd15-f2ea940b67c5" />
+<img width="auto" height="auto" alt="Pasted image 20260603060528" src="https://github.com/user-attachments/assets/a624e6c8-fd70-4d72-bd15-f2ea940b67c5" />
 
 
 To get hammer you will either need fire arrows or Din's Fire, it is far easier to get the latter. 
@@ -378,7 +378,7 @@ Be wary of jumping to the center platform, if you accidentally jump too early an
 We'll use the same route as above for this achievement. The most dangerous part by far is the ground jump storage since you do not have a lot of time to get setup before the bomb explodes and can be difficult before you build muscle memory. It's worth practicing several times on failed attempts after you get hit.
 
 To prepare for your bomb jump, stand here to be as close to the platform as possible while still  being able to grab the bomb flower:
-<img width="599" height="440" alt="Pasted image 20260603094945" src="https://github.com/user-attachments/assets/0cc0731e-0b64-419c-a2e0-b6c431f6ddad" />
+<img width="auto" height="auto" alt="Pasted image 20260603094945" src="https://github.com/user-attachments/assets/0cc0731e-0b64-419c-a2e0-b6c431f6ddad" />
 
 
 Once you grab the bomb and jump to the other side, immediately turn 90 degrees so you can backwalk a couple steps, shield drop the bomb, slash with your sword, back walk 2 steps, and grab while still holding shield and target to store your ground jump.
@@ -388,30 +388,30 @@ The timing is tight, but once you got it, the rest of the dungeon is not bad.
 After collecting bomb bag and opening up the back of the dungeon simply jump down to the middle platform and hold forward to roll.
 
 While walking to the switch, wait here for a baby dodongo to spawn and hit a wall to despawn.
-<img width="1321" height="978" alt="Pasted image 20260603095651" src="https://github.com/user-attachments/assets/0823fc3a-383f-4dff-b493-cf1c395deb4f" />
+<img width="auto" height="auto" alt="Pasted image 20260603095651" src="https://github.com/user-attachments/assets/0823fc3a-383f-4dff-b493-cf1c395deb4f" />
 
 
 Next, be ready for the lizalfos that spawns here, immediately throw a deku nut to stun it so that you can kill is safely with 2 deku stick jump slash hits. *Only attack it while it is stunned or you will probably take damage*.
-<img width="1303" height="971" alt="Pasted image 20260603100110" src="https://github.com/user-attachments/assets/2e48de54-dfb2-45c1-aeb7-43a25816fed5" />
+<img width="auto" height="auto" alt="Pasted image 20260603100110" src="https://github.com/user-attachments/assets/2e48de54-dfb2-45c1-aeb7-43a25816fed5" />
 
 
 Also, you do not need to pull the grave to throw the bomb to deactivate the fire, but if you do pull it, do not hold down while Link is in the pulling animation. Just initiate the pull them release your control stick to avoid accidentally walking into the fire after the pull is completed.
 
 Next, stand up here to attack the armos statues. Either activate them with a bomb or deku nut then kill them all from the safety of this ledge (stand closer to the door while they explode):
-<img width="1284" height="975" alt="Pasted image 20260603100456" src="https://github.com/user-attachments/assets/7f74a446-5572-46de-ba67-c6560a47e8a9" />
+<img width="auto" height="auto" alt="Pasted image 20260603100456" src="https://github.com/user-attachments/assets/7f74a446-5572-46de-ba67-c6560a47e8a9" />
 
 
 Before jumping down, make sure this one is dead as well, it often gets stuck behind the wall bomb flowers:
-<img width="1317" height="944" alt="Pasted image 20260603100702" src="https://github.com/user-attachments/assets/4e570a10-e4cc-42ce-8d48-066a576d7d5f" />
+<img width="auto" height="auto" alt="Pasted image 20260603100702" src="https://github.com/user-attachments/assets/4e570a10-e4cc-42ce-8d48-066a576d7d5f" />
 
 
 
 Finally, before entering the boss room, wait here for the baby dodongo to spawn and despawn after hitting a wall.
-<img width="1232" height="941" alt="Pasted image 20260603100817" src="https://github.com/user-attachments/assets/3dc79cc9-4b5e-401c-b95b-b6da5f64ad06" />
+<img width="auto" height="auto" alt="Pasted image 20260603100817" src="https://github.com/user-attachments/assets/3dc79cc9-4b5e-401c-b95b-b6da5f64ad06" />
 
 
 The King Dodongo fight is without question the easiest damageless boss fight in the game. He can only hurt you with fire or rolling into you. You can also take damage from the lava. Since he dies in 2 deku stick jump slashes, he will only have 1 chance to roll into you, if you stand right here, you will be safe and not risk accidentally stepping into the lava:
-<img width="1302" height="953" alt="Pasted image 20260603101104" src="https://github.com/user-attachments/assets/524c4885-7e8e-4eb3-b7dd-1d99b76287d6" />
+<img width="auto" height="auto" alt="Pasted image 20260603101104" src="https://github.com/user-attachments/assets/524c4885-7e8e-4eb3-b7dd-1d99b76287d6" />
 
 
 Congratulations! That was the first of many damageless dungeons. We'll use a bit more consistent strategy later on when we do the full Child damageless that does not require the ground jump.
@@ -426,7 +426,7 @@ _Defeat King Dodongo in less than 27 seconds_</pre></big>
 If you did not get the King Dodongo speedrun time yet, don't worry it is a pretty tight time. Chances are you just need to throw a bit bomb earlier. Save after you open the boss door for quick resets to the boss (you will need to re step on the button every time, but the armos switch remains activated).
 
 Enter the boss arena with a deku stick jump slash to store the damage. You can throw a bomb so that it enters King Dodongo's mouth around right here or just before, and start spamming crouch stabs to hit the boss as soon as possible. It does not need to be perfect.
-<img width="1313" height="977" alt="Pasted image 20260603101403" src="https://github.com/user-attachments/assets/fe3434ce-9751-4046-a5fd-bfc6bef0a563" />
+<img width="auto" height="auto" alt="Pasted image 20260603101403" src="https://github.com/user-attachments/assets/fe3434ce-9751-4046-a5fd-bfc6bef0a563" />
 
 
 Follow the boss to the wall it hits after its wall so that it looks at you immediately. Repeat and you should consistently get a time in the low 26 seconds. It is possible to get a high 25 second time, but that is quite difficult.
