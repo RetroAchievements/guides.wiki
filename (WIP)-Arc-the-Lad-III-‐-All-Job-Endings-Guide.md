@@ -866,3 +866,16 @@ After that, the party decides to get some more flowers.  These can be done in an
 For any characters besides Cheryl and Marsia, to give the flowers, talk to them again and opt to give the flower.  Again, make sure to give Anrietta's to her to meet the conditions of a later achievement.
 
 For Alec the Flower Boy all must be successfully obtained, but he can give flowers to any of the girls without affecting that achievement.  He must have 3 or more remaining to complete the job.  Once you have three or more, go back to Dario and give him the flowers for a scene and to complete the job.  Feel free to give a couple away to any ladies you wish if you obtain more.  Up to 4 can be given away if all are successfully obtained.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/696568.png">
+
+```
+Not Enough Spice to Go Around [5]
+Complete Job 93 - Eternal Love Final Confession.
+```
+
+Accept this job in the Itio Guild, then head to the Vacant House next to the guild (same one with the box pushing minigame earlier).  Go upstairs to find Spicy.  After a few cutscenes, there will be a box pushing minigame.  This one is easier than the one in job 4.  Go to the right and push the box sticking out from the bottom to the left.  Then push the one above where it was up.  Then push the box to your right further right and then the one below where that was down and you can get to the coin.  When returning to Chuanna's house, it would be a good idea to save before going inside because the next section is tricky and having to do the first minigame again would be a pain.
+
+After that, Spicy is tasked with getting a Star Fragment.  You'll be taken to the Ruined City and of course the orphans want to get a Star Fragment for Kulara.  Sucks that the party has to help Spicy instead of Kulara.  But now it's time to do another minigame and the worst one ever.  This one is even worse than job 55's Monk Misdirection minigame because the area is smaller and Spicy is even dumber than Kurt.  Best way to pull this off seems to be to direct Spicy to the top, talk to the girl patrolling by there until Spicy moves towards the middle.  Then walk over and distract the child on the top towards the right and hope Spicy's timing doesn't suck and he doesn't get spotted by the kid on the bottom right.
+
+Saving after this is a good idea so that ninigame never has to be done again.  Then head back to Chuanna's house and guess what, she now wants a Crystal Bone.  This part isn't as bad though as long as your party didn't ignore healing after the last couple of jobs.  For this one, Spicy already found the bone but got into some trouble.  Defeat the monsters and save his worthless butt to finish up the job.  You'll head back to Itio and finally find out what was really going on with this job.
