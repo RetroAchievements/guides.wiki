@@ -906,3 +906,11 @@ Complete Job 94 - Monster Extermination in Cariote.
 ```
 
 Accept this job at the Paltos Guild.  Make sure that before doing so that you have no other jobs in progress except 92 since this job has to be started immediately and that could result in aborting others.  From there Jay will enter the guild with an injury.  Watch a few cutscenes and you'll be in Cariote Cave.  Follow the trail of dead monsters and then a battle will start.  The results of this battle don't matter, but any KOed party members will not be healed and will be at 1 HP for the next battle.  Red Death will then appear and there will be some more scenes.  Defeat Red Death to complete the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/696920.png">
+
+```
+A New Beginning [5]
+Complete Job 95 - RBG: The Last Encounter.
+```
+Accept this job at the Renn Guild and then head over to Astorny Bridge.  There you'll meet up with Aguito for the final encounter.  There will be one last battle with the Rainbow Bridge Gang and like previous encounters, they still are the same levels.  Win the battle and the job is complete.
