@@ -110,6 +110,24 @@ Complete Job 8 - Renn Hunters' Monster Assault.
 
 This job will be started immediately upon accepting it, so it is advised to not accept any others first.  Once at Corelia PAss, win both battles and the job will be completed.  The answers to the question towards the end does not affect the completion status of the job.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576770.png">
+
+```
+Inspiration Comes! [3]
+Complete Job 9 - Model for a Troubled Painter.
+```
+
+Go to the inn and speak with the innkeeper, then head to Renn Port.  From there you'll do a minigame where you have to press buttons for each character at Girth's command.  There is a small allowance for incorrect button presses, but really only in the first round for sure.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576826.png">
+
+```
+The Spicy Stalker [5]
+Complete Job 10 - Chase Away the Suspicious Man
+```
+
+Accept the job and head over to Mina's house (she lives near the port, to the left of the guild).  Talk to her, then watch some cutscenes and then you'll head to Noalis Forest.  Win the battle to complete the job.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
@@ -879,3 +897,12 @@ Accept this job in the Itio Guild, then head to the Vacant House next to the gui
 After that, Spicy is tasked with getting a Star Fragment.  You'll be taken to the Ruined City and of course the orphans want to get a Star Fragment for Kulara.  Sucks that the party has to help Spicy instead of Kulara.  But now it's time to do another minigame and the worst one ever.  This one is even worse than job 55's Monk Misdirection minigame because the area is smaller and Spicy is even dumber than Kurt.  Best way to pull this off seems to be to direct Spicy to the top, talk to the girl patrolling by there until Spicy moves towards the middle.  Then walk over and distract the child on the top towards the right and hope Spicy's timing doesn't suck and he doesn't get spotted by the kid on the bottom right.
 
 Saving after this is a good idea so that ninigame never has to be done again.  Then head back to Chuanna's house and guess what, she now wants a Crystal Bone.  This part isn't as bad though as long as your party didn't ignore healing after the last couple of jobs.  For this one, Spicy already found the bone but got into some trouble.  Defeat the monsters and save his worthless butt to finish up the job.  You'll head back to Itio and finally find out what was really going on with this job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/696852.png">
+
+```
+Long Awaited Revenge [5]
+Complete Job 94 - Monster Extermination in Cariote.
+```
+
+Accept this job at the Paltos Guild.  Make sure that before doing so that you have no other jobs in progress except 92 since this job has to be started immediately and that could result in aborting others.  From there Jay will enter the guild with an injury.  Watch a few cutscenes and you'll be in Cariote Cave.  Follow the trail of dead monsters and then a battle will start.  The results of this battle don't matter, but any KOed party members will not be healed and will be at 1 HP for the next battle.  Red Death will then appear and there will be some more scenes.  Defeat Red Death to complete the job.
