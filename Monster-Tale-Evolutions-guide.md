@@ -78,7 +78,7 @@ As you can see, Baby likes to do a lot of reading, as well as one of Teenager’
 
 Teenager is very fussy about what items he wants. He won’t want any items from a category – he’ll actually want a specific item, and only that item. This makes unlocking Spitter a pain in the ass because not many enemies drop ice cream, so you’d want to buy it from Jinx. In fact, Jinx will be a major supplier of items for Teenager to consume, so expect to farm loads of money.
 
-Elite Guard has a unique condition where Petdozer will still gain progression towards that evolution by fighting monsters. The trouble is that it takes a ridiculously long time to do so, so you’re best off leveling Petdozer with Cookies and Video Games to unlock Elite Guard.
+Elite Guard has a unique condition where Petdozer will still gain progression towards that evolution by fighting monsters. The trouble is that it takes a ridiculously long time to do so. You’re best off leveling Petdozer with Cookies and Video Games to unlock Elite Guard.
 
 **Adult**
 
