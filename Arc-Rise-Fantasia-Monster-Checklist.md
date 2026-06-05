@@ -289,7 +289,7 @@ Allwise Infinite Maze is a gate that some postgame overworld monsters are locked
 * Real Sabre – Verct Skywalk
 * Lascarde Sabre – Lascarde Skywalk
 * Verct Sabre – Verct Skywalk
-* Roane - ??? (I’m not positive on what the spawn criteria are for this. It appears to be completely random, but there’s not enough information for me to be certain. Ophelia told me that she saw it in Ellgode Volcano and Holy Land of Noire, Bryandelmond likewise said he saw one in Soliton Caves, while I encountered one in Zeilfelt Holy Tower)
+* Roane - ??? (I’m not positive on what the spawn criteria are for this. It appears to be completely random, but there’s not enough information for me to be certain. Ophelia told me that she saw it in Ellgode Volcano and Holy Land of Noire, Bryandelmond likewise said he saw one in Soliton Caves, while I encountered one in Zeilfellt Holy Tower)
 * Kelpie - ??? (Ophelia told me that she found one of these in Verct Skywalk by going to where Hime spawns, going back and forth into the room with the save point and fighting it repeatedly until a Kelpie appeared. It took me less than five tries to get one to appear, so try that if you’re having trouble. This is available right after defeating Clyde in Verct Skywalk)
 * Cu-sith – Olquina Sub-Shrine (I've been told that you can fight this before going to Verct Skywalk; open up the light bridge in B2 with Kopin, then go into the dead-end room where Hades is fought)
 * Eesa – Holy Land of Noire
