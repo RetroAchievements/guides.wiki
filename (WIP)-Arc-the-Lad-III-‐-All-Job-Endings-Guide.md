@@ -914,3 +914,14 @@ A New Beginning [5]
 Complete Job 95 - RBG: The Last Encounter.
 ```
 Accept this job at the Renn Guild and then head over to Astorny Bridge.  There you'll meet up with Aguito for the final encounter.  There will be one last battle with the Rainbow Bridge Gang and like previous encounters, they still are the same levels.  Win the battle and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697055.png">
+
+```
+The Ice Breaker [10]
+Complete Job 92 - Get the Eternal Ice!
+```
+
+Accept this job at the Paysus Guild.  Head to Amaidar Temple to get info on where to find the Eternal Ice.  Go to the Ice Gallery and get to the depths and reach a wall that cannot be broken.  This will lead to a new objective, find a way to break the wall.  Head to Rusaht and speak with Salubari to learn about Giga Plasma.  From there follow where the game advises to go and after some cutscenes and back and forth, Marsia will fight alone against the four elemental wizards.  This will be a tricky battle, especially if you have not been using Marsia.  Despite being wizards, they all have good defense so either decently powerful magic or bombs will be key to winning this.  If using magic, you want to use their opposing element.  Start by focusing on defeating the Water Wizard with Heat Shell because she can heal.  After that, use Water Crumble since the Fire Wizard will have the most HP and the other two will go down in the process.  Keep going until Marsia wins.  After that she will fight the Light and Dark Wizard without any chance to heal or save.  Physical attacks won't work on him at all, use magic or bombs.  After you win, heal up and save and then head back to the Ice Gallery.  You can now go straight to the Ice Wall.  Do so, watch a scene and then there is one last boss battle.  As if the previous battles weren't tricky enough, the Cliff Gigantor can easily wipe out weaker party members in a single attack.  Keep everyone healed and keep attacking to win and obtain the Eternal Ice.
+
+Note: Accepting the next story based job, job 98, will result in missing the following jobs if they have not yet been done: 72, 77, 80, 83, 85, 87, 94, and 96.  Should not be an issue if all optional jobs are being done before proceeding in story but if you were holding off on Kutao Temple, get that done before accepting the next job.
