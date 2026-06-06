@@ -915,6 +915,28 @@ Complete Job 95 - RBG: The Last Encounter.
 ```
 Accept this job at the Renn Guild and then head over to Astorny Bridge.  There you'll meet up with Aguito for the final encounter.  There will be one last battle with the Rainbow Bridge Gang and like previous encounters, they still are the same levels.  Win the battle and the job is complete.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697664.png">
+
+```
+High Risk, Little Reward [5]
+Complete Job 96 - Rochefort Company's New Product.
+```
+
+Accept this job at the Paltos Guild and then head over to the Rochefort Manor which is on the other side of the city.  Alec and Anrietta will discuss the job.  This time she wants Alec to fight a duel in the Danger Dome.  It will be a 2 on 1 battle, but unlike most Danger Dome matches, the enemies are low level.  If you've been doing everything and have decent equipment they will go down in a single hit each.
+
+The game will say the job is completed after your win, but there are still some scenes left.  This achievement was set to trigger once all job scenes are complete, which will be once Anrietta is safely home.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697665.png">
+
+```
+It's Just A Little Goz [3]
+Fail to complete Job 96 - Rochefort Company's New Product.
+```
+
+This may be a bit tricky because the enemies are so weak and you have to use Alec.  Before accepting the job, it would be a good idea to go fight some monsters to get Alec's HP down.  Also equip him with weak armor.  A spear may also be a good idea so he won't counter and accidentally win.
+
+This achievement is set to unlock a bit after the game registers the fail intentionally.  After that there is one more scene unique to this ending and the achievement will unlock once all scenes unique to this ending have been viewed.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697055.png">
 
 ```
