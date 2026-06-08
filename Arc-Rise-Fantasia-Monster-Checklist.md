@@ -15,6 +15,8 @@ Apparently fighting your own allies in the Arena’s Friends Forsaken battle cou
 
 Allwise Infinite Maze is a gate that some postgame overworld monsters are locked behind. You need to make some progress in the dungeon, as in defeating at least the first boss Baal, to trigger a flag that allows them to spawn. I have denoted those monsters throughout the guide so there isn’t any ambiguity.
 
+I'd like to give a shout out to [videomaximum](https://retroachievements.org/user/videomaximum) for assisting me with fine-tuning some of the enemies I wasn't clearer on before.
+
 **_Be aware that some of these entries are spoilery in nature, particularly with bosses in the Human and Other categories. If you wish not to be spoiled, please stop reading here._**
 
 ***
