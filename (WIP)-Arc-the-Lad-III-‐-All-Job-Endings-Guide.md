@@ -947,3 +947,36 @@ Complete Job 92 - Get the Eternal Ice!
 Accept this job at the Paysus Guild.  Head to Amaidar Temple to get info on where to find the Eternal Ice.  Go to the Ice Gallery and get to the depths and reach a wall that cannot be broken.  This will lead to a new objective, find a way to break the wall.  Head to Rusaht and speak with Salubari to learn about Giga Plasma.  From there follow where the game advises to go and after some cutscenes and back and forth, Marsia will fight alone against the four elemental wizards.  This will be a tricky battle, especially if you have not been using Marsia.  Despite being wizards, they all have good defense so either decently powerful magic or bombs will be key to winning this.  If using magic, you want to use their opposing element.  Start by focusing on defeating the Water Wizard with Heat Shell because she can heal.  After that, use Water Crumble since the Fire Wizard will have the most HP and the other two will go down in the process.  Keep going until Marsia wins.  After that she will fight the Light and Dark Wizard without any chance to heal or save.  Physical attacks won't work on him at all, use magic or bombs.  After you win, heal up and save and then head back to the Ice Gallery.  You can now go straight to the Ice Wall.  Do so, watch a scene and then there is one last boss battle.  As if the previous battles weren't tricky enough, the Cliff Gigantor can easily wipe out weaker party members in a single attack.  Keep everyone healed and keep attacking to win and obtain the Eternal Ice.
 
 Note: Accepting the next story based job, job 98, will result in missing the following jobs if they have not yet been done: 72, 77, 80, 83, 85, 87, 94, and 96.  Should not be an issue if all optional jobs are being done before proceeding in story but if you were holding off on Kutao Temple, get that done before accepting the next job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698036.png">
+
+```
+Beat Them Down [5]
+Complete Job 97 - Protect Raia During the Show!
+```
+
+Accept this job at the Itio Guild and head to the pub.  Shantae explains what she needs Alec to do.  This is a simple minigame to not let any of the men get to the stage, though it can be a bit tricky since they move at different speeds.  While waiting, stay in the middle until you see which is moving fastest and head that way.  If any get past, the job is failed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698462.png">
+
+```
+Lighting the Way [10]
+Complete Job 98 - Get the Eternal Flame!
+```
+
+Accept this job at the Testa Guild.  First, you want to go to the Bazaar and talk to Chongara.  Then head to Pandira to Ali's shop.  After that, back to Testa.  From there go to North Sularto to the cave at the bottom of the mountain.  Go through the cave to the Lake of Fire.  At this point Alec needs to figure out a way to get this to work, so head to Society Village next.  Go to the Item and then Weapon Societies.  At this point you'll find out you need a Calm Nut.  Head to the Danger Dome and speak to the person on the right side.  Then head to Kutao Temple and go to the room where the first hunter was found.  Defeat the Dwarf Behemoths and get a Calm Nut.  Head back to the Weapon Society and then the Item Society.  From here go back to the Volcano Cave and you can go straight to the Lake of Fire.  From here there will be a minigame to get Lutz to the top, do it with no retries to get Worthy of Trust.  After that, the Eternal Flame is obtained and job complete.
+
+Note: Upon reporting back to the Guildmaster, you will be forced to accept job 102.  Upon doing so job 74 no longer can be done.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698463.png">
+
+```
+A New Hero and a Bright Future [10]
+Complete Job 102 - Create a New Ark!
+```
+
+Upon reporting back to the Guildmaster in Paltos after completing job 98 you will be forced to accept this job.  Head to Eteru Isle and enter the Trial Cave.  Head to the Ghost Dream Crystal just like you did in job 1.  There will be a cutscene and then the job is complete.
+
+Note: Upon completing this job, any optional jobs that have not yet been completed will no longer be able to be done.  All that remains is the final dungeon, the Sky Castle.
+
+Going to the Sky Castle is a point of no return.  You will have access to a shop, all societies and even a Guild to get any bounties you may not have obtained.  Make sure you have completed everything you need to since you no longer will be able to hunt wanted monsters or any monsters not in the Sky Castle.  Some monsters are only available in the Sky Castle, so you won't finish up the Monster Society book, but you will have all items except Elc's equipment in the Weapon Society book and the Item Society book can be completed.  Since the Casino, Danger Dome, and Bazaar are good sources for synthesis materials, it is recommended to finish up synthesis before heading there.
