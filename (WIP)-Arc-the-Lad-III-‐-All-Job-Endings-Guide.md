@@ -968,6 +968,24 @@ Accept this job at the Testa Guild.  First, you want to go to the Bazaar and tal
 
 Note: Upon reporting back to the Guildmaster, you will be forced to accept job 102.  Upon doing so job 74 no longer can be done.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698524.png">
+
+```
+Winner! [5]
+Complete Job 99 - Do the Monster Card Tournament!
+```
+
+Accept this job at the Renn Guild and then head to Renn's Monster Society.  Theo will decide to do this and is given an option to study the monster book.  It really doesn't help much so there is no need to.  Theo must get every monster correct to complete this job.
+
+The answers are as follows:
+1. Crimson Roc
+2. Gunner 
+3. Litch
+4. Mage Hemo-ji
+5. Earth Dragon 
+
+Answer all of them correctly and Theo will be the sole winner and obtain a Card Trident which is a nice weapon for him.  If one is incorrect he'll still get the weapon, but the job will be incomplete.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698463.png">
 
 ```
