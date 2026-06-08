@@ -146,7 +146,7 @@ Allwise Infinite Maze is a gate that some postgame overworld monsters are locked
 * Forest Eye – Nabra Jungle
 * Oak Eye – Benetnasch Area
 * Four-leaf – Verct Skywalk
-* Hime – Verct Skywalk (not sure if you need to defeat Baal in Allwise Infinite Maze first, please verify if you can and let me know; found in the same spot where Benuu is, near the entrance to the interior part of the dungeon)
+* Hime – Verct Skywalk (can be fought as soon as you defeat Clyde in Verct Skywalk; found in the same spot where Benuu is, near the entrance to the interior part of the dungeon)
 * Funger – Jada Area
 * Nabra Funger – Nabra Jungle
 * Venom Funger – Ebur Ruins
