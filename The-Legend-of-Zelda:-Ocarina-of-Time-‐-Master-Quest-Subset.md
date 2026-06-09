@@ -105,15 +105,18 @@ Here is a [video](https://www.youtube.com/watch?v=tremsqXr2qA) with several setu
 >You can use deku nuts and retain the equipped broken deku stick. All other items will unequip the deku stick and require you break a new one.
 
 You can find free deku sticks as Child in these 3 pots in Goron City, refill them by entering the shop and exiting.
+
 <img width="auto" height="auto" alt="Pasted image 20260602105115" src="https://github.com/user-attachments/assets/300bcf0d-01c3-4794-a2ed-971b54124c72" />
 <img width="auto" height="auto" alt="Pasted image 20260602105140" src="https://github.com/user-attachments/assets/10fbc2a3-35fb-4a9b-af92-72f748152558" />
 
 
 In Zora's Domain, you can find a free deku stick in the right pot and deku nut in the left pot here. Again, enter and exit the shop to reload them.
+
 <img width="auto" height="auto" alt="Pasted image 20260602105349" src="https://github.com/user-attachments/assets/9084e437-ab49-404b-8d48-d5cfc2ee36f7" />
 
 
 In Kokiri Forest you will require boomerang to kill the Deku Babas before Deku Tree, no other weapon besides your sword will harm them and give a deku stick as Child.
+
 <img width="auto" height="auto" alt="Pasted image 20260602110016" src="https://github.com/user-attachments/assets/61a1fdfe-0644-45a5-99fa-237ab57d8556" />
 
 
@@ -189,10 +192,12 @@ Go ahead and pick up the bomb upgrade and deku nut upgrade as well.
 Your goal will be to get hammer as soon as possible. Even with equip swap, there are not any free deku stick drops as adult--you will need to change back to child or buy them from shops in order to refill.
 
 Regardless, deku sticks swing faster than hammer and are a bit more easy to use, especially against stalfos. Therefore, you may want to use them even if you have hammer. In order to get broken deku stick as adult, I find it easiest to just do a jump slash from a higher ledge at a wall like this (the child setup shared above will not work):
+
 <img width="auto" height="auto" alt="Pasted image 20260603060409" src="https://github.com/user-attachments/assets/f024de24-ab40-4463-a44a-8f765b04b409" />
 
 
 Note that you cannot carry broken deku stick through doors with handles since Link will put it away while he opens the door, he *can* carry them through the automatic rising doors though:
+
 <img width="auto" height="auto" alt="Pasted image 20260603060528" src="https://github.com/user-attachments/assets/a624e6c8-fd70-4d72-bd15-f2ea940b67c5" />
 
 
@@ -327,6 +332,8 @@ For this section, you will be completing all individual dungeon and overworld ac
 >[!WARNING]
 >Do not collect any hearts before fire temple, there is a single 3 heart achievement at that point.
 
+>[!TIP]
+>Be sure to collect as many gold skulltulas as you can along the way to make it easier to get 101 later. But **DO NOT** collect the one in the storms grotto next to the castle as Child. That is the one we will dupe.
 
 ---
 
@@ -346,6 +353,8 @@ Go collect Zelda's Lullaby, then Saria's Song, and finally the strength upgrade.
 The Dodongo's Cavern achievements initiate after breaking open the first wall, making it the only dungeon we can save inside of after entering. Enter Dodongo's Cavern and save *before* breaking open the first wall.
 
 ---
+
+### Dodongo's Cavern
 
 <h3 id=ootmq4/>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224170.png">
@@ -378,6 +387,7 @@ Be wary of jumping to the center platform, if you accidentally jump too early an
 We'll use the same route as above for this achievement. The most dangerous part by far is the ground jump storage since you do not have a lot of time to get setup before the bomb explodes and can be difficult before you build muscle memory. It's worth practicing several times on failed attempts after you get hit.
 
 To prepare for your bomb jump, stand here to be as close to the platform as possible while still  being able to grab the bomb flower:
+
 <img width="auto" height="auto" alt="Pasted image 20260603094945" src="https://github.com/user-attachments/assets/0cc0731e-0b64-419c-a2e0-b6c431f6ddad" />
 
 
@@ -388,29 +398,35 @@ The timing is tight, but once you got it, the rest of the dungeon is not bad.
 After collecting bomb bag and opening up the back of the dungeon simply jump down to the middle platform and hold forward to roll.
 
 While walking to the switch, wait here for a baby dodongo to spawn and hit a wall to despawn.
+
 <img width="auto" height="auto" alt="Pasted image 20260603095651" src="https://github.com/user-attachments/assets/0823fc3a-383f-4dff-b493-cf1c395deb4f" />
 
 
 Next, be ready for the lizalfos that spawns here, immediately throw a deku nut to stun it so that you can kill is safely with 2 deku stick jump slash hits. *Only attack it while it is stunned or you will probably take damage*.
+
 <img width="auto" height="auto" alt="Pasted image 20260603100110" src="https://github.com/user-attachments/assets/2e48de54-dfb2-45c1-aeb7-43a25816fed5" />
 
 
 Also, you do not need to pull the grave to throw the bomb to deactivate the fire, but if you do pull it, do not hold down while Link is in the pulling animation. Just initiate the pull them release your control stick to avoid accidentally walking into the fire after the pull is completed.
 
 Next, stand up here to attack the armos statues. Either activate them with a bomb or deku nut then kill them all from the safety of this ledge (stand closer to the door while they explode):
+
 <img width="auto" height="auto" alt="Pasted image 20260603100456" src="https://github.com/user-attachments/assets/7f74a446-5572-46de-ba67-c6560a47e8a9" />
 
 
 Before jumping down, make sure this one is dead as well, it often gets stuck behind the wall bomb flowers:
+
 <img width="auto" height="auto" alt="Pasted image 20260603100702" src="https://github.com/user-attachments/assets/4e570a10-e4cc-42ce-8d48-066a576d7d5f" />
 
 
 
 Finally, before entering the boss room, wait here for the baby dodongo to spawn and despawn after hitting a wall.
+
 <img width="auto" height="auto" alt="Pasted image 20260603100817" src="https://github.com/user-attachments/assets/3dc79cc9-4b5e-401c-b95b-b6da5f64ad06" />
 
 
 The King Dodongo fight is without question the easiest damageless boss fight in the game. He can only hurt you with fire or rolling into you. You can also take damage from the lava. Since he dies in 2 deku stick jump slashes, he will only have 1 chance to roll into you, if you stand right here, you will be safe and not risk accidentally stepping into the lava:
+
 <img width="auto" height="auto" alt="Pasted image 20260603101104" src="https://github.com/user-attachments/assets/524c4885-7e8e-4eb3-b7dd-1d99b76287d6" />
 
 
@@ -423,18 +439,223 @@ Congratulations! That was the first of many damageless dungeons. We'll use a bit
 
  <big><pre> [Dodongo Hero (10)](https://retroachievements.org/achievement/202078)
 _Defeat King Dodongo in less than 27 seconds_</pre></big>
+
+>[!WARNING]
+>Remember to **NOT** pick up the heart container after this fight!
+
+
 If you did not get the King Dodongo speedrun time yet, don't worry it is a pretty tight time. Chances are you just need to throw a bit bomb earlier. Save after you open the boss door for quick resets to the boss (you will need to re step on the button every time, but the armos switch remains activated).
 
 Enter the boss arena with a deku stick jump slash to store the damage. You can throw a bomb so that it enters King Dodongo's mouth around right here or just before, and start spamming crouch stabs to hit the boss as soon as possible. It does not need to be perfect.
+
 <img width="auto" height="auto" alt="Pasted image 20260603101403" src="https://github.com/user-attachments/assets/fe3434ce-9751-4046-a5fd-bfc6bef0a563" />
 
 
 Follow the boss to the wall it hits after its wall so that it looks at you immediately. Repeat and you should consistently get a time in the low 26 seconds. It is possible to get a high 25 second time, but that is quite difficult.
 
-Now that we're done with Dodongo's Cavern, collect magic and Din's Fire then save the game.
+Now that we're done with Dodongo's Cavern, collect magic and Din's Fire.
 
 ---
 
+### Great Deku Tree
+
+<h3 id=ootmq7/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224166.png">
+
+ <big><pre> [Great Deku Tree (10)](https://retroachievements.org/achievement/202073)
+_Beat the Deku Tree in less than 8 minutes and 30 seconds_</pre></big>
+
+With Din's Fire in hand go talk to the Great Deku Tree, save before entering, but after he opens his mouth. This will make resets easy.
+
+You have 2 options for this route: a ground jump to skip BF1 or any other method of skipping. The bomb jump will require a pause but is a little easier than the other methods in my opinion. Either way, a top leaderboard time will require entering as Adult so just do whatever is more comfortable for you. 
+
+This will assume no bomb jump. Put deku sticks, deku nuts, and Din's Fire on your C-Buttons.
+
+- Enter and immediately run to the web and use Din's Fire. 
+- Get close to the wall and use Din's Fire again to open the second web and kill the giant deku baba.
+- [Megaflip off the deku baba](https://www.zeldaspeedruns.com/oot/mq-dungeons/deku-tree) or just [jump](https://www.youtube.com/shorts/TEAxY97Y0c0) to the upper area.
+- Hit the scrubs 3-1-2
+- Enter and kill Gohma.
+
+
+---
+
+<h3 id=ootmq8/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224165.png">
+
+ <big><pre> [Farore's Son (10)](https://retroachievements.org/achievement/202072)
+_Beat the Deku Tree without getting hit_</pre></big>
+There's a good chance you got this while doing the speedrun, but don't worry if you didn't--there are always surprises while learning damageless routes.
+
+We'll use the same route as above.
+
+Be sure to use Din's Fire not too close to the edge of the web as there is a small area where when you drop you'll take fall damage at the end of the spell. The safest method is to just open the web and climb down. This is the first spot you can stand where you will not take fall damage.
+
+<img width="auto" height="auto" alt="Pasted image 20260603115848" src="https://github.com/user-attachments/assets/a5da946f-187e-4543-8d34-974b0b9bec15" />
+
+Use Din's Fire again close to the ledge to kill the large deku baba and open the second web, then use the jump method linked above to get to the ledge. Here is what your C-Up should look like when you're lining up your B button icon for the jump. Don't forget to hold Z target as you release your C-Up with A.
+
+<img width="auto" height="auto" alt="Pasted image 20260603120116" src="https://github.com/user-attachments/assets/e90e0eb1-3533-4189-9323-94446055be6b" />
+
+
+Immediately drop down the hole before the business scrub attacks you. Follow this path while hugging the wall to kill the scrubs, it keeps the middle scrub from aggro-ing you while you deal with the outer two.
+
+<img width="auto" height="auto" alt="Pasted image 20260603131118" src="https://github.com/user-attachments/assets/f7ed8876-96d0-420c-8afe-512eced3dd0f" />
+
+
+Finally, Gohma is fairly easy, but there are more opportunities to take damage here than King Dodongo.
+
+If you can get the 1-cycle it's not an issue, but that's easier said than done, especially with deku nuts. As long as you mash deku nuts at the beginning of the fight, and don't get too close the threat only starts once Gohma gets up. 2 crouch stabs should be easy to get here.
+
+Since we did not grab slingshot, we can't knock her off the ceiling. So keep and eye on the eggs that drop and destroy them one by one with deku nuts before they hatch. Once Gohma drops down again, stun her once more with a deku nut.
+
+You should only have 1 more hit to kill Gohma. ***CROUCH STAB TO KILL HER, !!!DO NOT!!! JUMP SLASH***. There is a chance that your jump slash is too close and you'll take damage from her. It's happened to me too many times to want to ever risk it any more.
+
+---
+
+<h3 id=ootmq9/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224167.png">
+
+ <big><pre> [Professional Hero (10)](https://retroachievements.org/achievement/202074)
+_Defeat Gohma in less than 10 seconds_</pre></big>
+There's a good chance you didn't get the quick kill with deku nuts as the timing on it is extremely tight. However, with slingshot, Gohma stays stunned longer. Just long enough that the 1-cycle is free.
+
+Collect slingshot and prepare the path to the boss, then save.
+
+Store a deku stick jump slash upon entering the room and start the fight. Immediately hit her with a slingshot and crouch stab her to death. It's as easy as that.
+
+Now off to Jabu Jabu. Grab your ocarina, slingshot if still needed, and if you don't have one yet, catch a fish and save.
+
+---
+
+### Jabu Jabu's Belly
+
+<h3 id=ootmq10/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224174.png">
+
+ <big><pre> [Jabu Belly (10)](https://retroachievements.org/achievement/202081)
+_Beat Jabu Jabu's Belly in less than 17 minutes and 25 seconds_</pre></big>
+The fastest way to get through Jabu Jabu's Belly is this:
+
+- Immediately shoot the cow on the left to open the door and run straight through the room.
+- Set Farore's Wind
+- Jump towards the far door but straight down the pit to land in the water, then get on the ledge.
+- Follow [this sequence](https://www.zeldaspeedruns.com/oot/mq-dungeons/inside-jabu-jabus-belly) to get to the boomerang room
+	- Get isg on the chest and roll through the geyser to open the door. (If you roll in and get stuck, just backflip out and try again).
+	- Line up so that you are facing almost parallel to the next geyser, but slightly facing away from is so that Link backwalks through it rather than being pushed out.
+- Store a deku stick jump slash, kill all the enemies, and get the boomerang.
+- Use wind to go back.
+- Use the [Actor Glitch](https://www.zeldaspeedruns.com/oot/mq-dungeons/inside-jabu-jabus-belly) (bottom of the page, the same one as linked above) to remove the red slimy thing.
+	- Note that you're taking about 3 steps *away* from the door.
+- Megaflip to the boss room door.
+	- Drop the bomb about when the texture changes on the way up from the elevator, it's not too precise. 
+- Shoot where the switch is on the far wall. 
+
+<img width="auto" height="auto" alt="Pasted image 20260608114629" src="https://github.com/user-attachments/assets/5f4a1f25-02f4-4b79-beb4-b2261734d254" />
+
+- Enter the boss room.
+- Get the quick stuns to kill Barinade.
+
+I used this route to get sub 5:00.
+
+If you failed the actor glitch (I have failed it most times), then you just need to go and kill the tentacle behind the rocks, then return to megaflip to the boss room.
+
+Even completing the whole dungeon only adds up to 10 minutes.
+As an alternate route from early boomerang if you are uncomfortable with megaflips:
+- You can walk straight through the boomerang room to where ruto will fall and set wind here.
+- Then climb up and enter the tentacle room halls. 
+- Go right and use Din's to remove the web and kill the tentacle, then go to the opposite side and kill the next one.
+- Grab a box and go down the center hall, bomb the rocks, and kill the last tentacle.
+- After the sound effect, wind back to Ruto and go fight the miniboss, then go to the boss room.
+
+---
+
+<h3 id=ootmq11/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224173.png">
+
+ <big><pre> [Nayru's Son (25)](https://retroachievements.org/achievement/202080)
+_Beat Jabu Jabu's Belly without getting hit_</pre></big>
+
+If you did not get this one while doing the speedrun, don't worry. This dungeon is definitely the most dangerous for Child. If we are considering the entire dungeon route, these are the dangers you'll need to look out for.
+
+In the entrance room you can shoot the left cow head to open the door. If the bubbles are in iffy spots, throw a deku nut to kill them. You can run straight through to the door without worrying about the octorok.
+
+In the elevator room, ride the elevator all the way down rather than jumping to avoid a bad manta spawn that may hit you in the water. If you happen to fail the isg off the chest, you can do it with a bomb, or just use your slingshot to kill the manta, then go and step on the button to open the door to ruto.
+
+In the boomerang room, while up on the ledge store a deku nut jump slash, then get the manta rays out of the ground, then stunned with 2 deku nuts. Crouch stab them both to kill them in 1 hit. The safest way to kill the like like is with your sling (4 shots), or a single crouch stab once it comes out of its sucking animation.
+
+The lizalfos will spawn about when you pass right here on the floor. Throw a deku nut as it's falling to stun it, crouch stab, then stun it again to finish it off.
+
+<img width="auto" height="auto" alt="Pasted image 20260608113227" src="https://github.com/user-attachments/assets/b0b5ec38-7f24-41de-b289-f0006d0aab0a" />
+
+
+Get your boomerang and go through the door through the hallway that the lizalfos was in. Set Farore's Wind, kill the biri and bubble, then shoot the left cow and get your bombchus. Finally go up and see Ruto.
+
+Be careful traversing this room as dropping down any hole except the one that leads to Ruto will result in fall damage. Kill the biris too just for good measure.
+
+Once entering the tentacle room, without moving, take out a bombchu and wait for the second red flash, then drop the bombchu. It should destroy both rocks in front of you. Use Din's to remove the web and kill the tentacle, then kill the one on the other side of the hall, finally grab a box and go down the center hall. Hug the left wall run to the switch. A Lizalfos will spawn right about here, you should be able to ignore it--he will take too long to attack  by the time you're in the door.
+
+<img width="auto" height="auto" alt="Pasted image 20260608113713" src="https://github.com/user-attachments/assets/4d0e7e09-6186-41b5-9a28-7e41d6bceb94" />
+
+
+
+The tentacles can be killed by throwing your boomerang as they are descending. If they attack, side hop to dodge, but you should back up and reset if your boomerang misses. In rare instances they can hit you immediately. After you kill the last one, wait for the jingle then teleport back with Wind.
+
+Enter the miniboss. Immediately stun it with boomerang and take a few steps back, while it's spinning--after the first spin--throw your boomerang again to stun it immediately once more. It will eventually be facing away. Hit it with a single deku stick jump slash to kill it. 
+If it starts running away from you, do not follow, just turn around and start stunning it again when it gets to you--you don't want to accidentally run into the spikes.
+
+Open the door then hug the wall to run to it. A giant biri will drop about right here. As long as you are running on the wall it will not matter.
+
+<img width="auto" height="auto" alt="Pasted image 20260608114446" src="https://github.com/user-attachments/assets/f13819a6-a3e9-4620-b9e2-f98510f71580" />
+
+
+From the door, shoot the cow and solve this room as normal, then head to the pre-boss room.
+Unlock the boss door from the raised platform. To avoid the like likes, you can attempt to jump straight over to the other raised platform with the boss door--Link can make the jump and grab the ledge. It's a tight jump and easy to miss, if you do miss, just use boomerang to stun the like like you pass and enter the boss room.
+
+Barinade is definitely the hardest part of Child to do damageless. But it is consistent, especially if you can get the quick stuns.
+
+Enter the room with boomerang, deku stick, and deku nuts on your C-Buttons.
+- Roll forward 2 times and take a couple more steps forward.
+- Target and throw your boomerang.
+- Side hop 2 times and target + throw again.
+- Side hop back to your original position and target + throw again.
+- Mash your target button to untarget. 
+- *AS SOON AS* you untarget, throw your boomerang straight, this will stun Barinade as soon as possible.
+- Throw a deku nut to kill all the biris.
+- Target and get your boomerang ready, release it just as before the biris separate from Barinade.
+- Throw a deku nit to kill all the biris again.
+- Walk diagonally to follow Barinade (this avoids the lightning) and stun it with boomerang as soon as possible.
+- Jump slash with a deku nut, then roll into it to make it get back up. This does not count as a hit since Link will not take damage.
+- Repeat until it's dead.
+
+If you miss the quick stuns:
+- Pray you don't get hit on the first one and just throw boomerang again to stun it asap 
+- Slash the body to kill the biris from afar. Throw boomerang to renew the stun every 3-4 slashes.
+- Pray you do not get cornered with the second stun.
+- Use deku nuts to kill the biris, but beware of incoming lightning.
+- If you do not kill all biris the first cycle, you can normally immediately stun it again.
+
+Well done! That one was very difficult. 
+
+---
+
+<h3 id=ootmq12/>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224175.png">
+
+ <big><pre> [Fish Hero (25)](https://retroachievements.org/achievement/202082)
+_Defeat Barinade in under 50 seconds_</pre></big>
+
+The strategy for this is the exact same as what was laid out directly above. You should consistently get around 40 seconds as long as you can stun it quickly in the final phase. 
+
+The quick stuns and 1 deku nut kills on the biris are required, as is the rolling into Barinade on the final phase.
+
+To set up quick resets, set Farore's Wind and save after you unlock the door.  Good luck!
+
+Now onto adult.
+
+
+
+---
 <h1 id=Credits>
     📜 Credits
 </h1>
