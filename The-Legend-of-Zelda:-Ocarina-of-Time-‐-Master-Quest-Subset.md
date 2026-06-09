@@ -66,7 +66,7 @@ For this section, you will be completing a B-less run through the game.
 
 ---
 
-<h3 id=ootmq1/>
+<h3 id=ootmq1 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224197.png">
 
  <big><pre> [Hyrule Swordless (100)](https://retroachievements.org/achievement/202104)
@@ -253,7 +253,7 @@ Once you've made it to the Ganon fight, you will have completed this achievement
 
 ---
 
-<h3 id=ootmq2/>
+<h3 id=ootmq2 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224199.png">
 
  <big><pre> [What Is That Sound? (1)](https://retroachievements.org/achievement/202106)
@@ -287,28 +287,28 @@ This section will cover the following achievements:
   <li><a href="#ootmq14"><sub><img src="https://media.retroachievements.org/Badge/224178.png" height="24" width="24" ></sub> Show Me Your Best Saving Saria</a></li>
   <li><a href="#ootmq15"><sub><img src="https://media.retroachievements.org/Badge/224177.png" height="24" width="24" ></sub> Guardians Awaken</a></li>
   <li><a href="#ootmq16"><sub><img src="https://media.retroachievements.org/Badge/224186.png" height="24" width="24" ></sub> Phantom Toy</a></li>
-  <li><a href="#ootmq17"><sub><img src="https://media.retroachievements.org/Badge/224187.png" height="24" width="24" ></sub> Breaking Ice</a></li>
-  <li><a href="#ootmq18"><sub><img src="https://media.retroachievements.org/Badge/224198.png" height="24" width="24" ></sub> Just in the Middle</a></li>
-  <li><a href="#ootmq19"><sub><img src="https://media.retroachievements.org/Badge/224342.png" height="24" width="24" ></sub> Gerudo's Thief</a></li>
-  <li><a href="#ootmq20"><sub><img src="https://media.retroachievements.org/Badge/224180.png" height="24" width="24" ></sub> Sixth Sense</a></li>
-  <li><a href="#ootmq21"><sub><img src="https://media.retroachievements.org/Badge/344046.png" height="24" width="24" ></sub> I'll Come Back To Haunt You!</a></li>
+  <li><a href="#ootmq17"><sub><img src="https://media.retroachievements.org/Badge/224184.png" height="24" width="24" ></sub> Spider Hunter</a></li>
+  <li><a href="#ootmq18"><sub><img src="https://media.retroachievements.org/Badge/224187.png" height="24" width="24" ></sub> Breaking Ice</a></li>
+  <li><a href="#ootmq19"><sub><img src="https://media.retroachievements.org/Badge/224198.png" height="24" width="24" ></sub> Just in the Middle</a></li>
+  <li><a href="#ootmq20"><sub><img src="https://media.retroachievements.org/Badge/224342.png" height="24" width="24" ></sub> Gerudo's Thief</a></li>
+  <li><a href="#ootmq21"><sub><img src="https://media.retroachievements.org/Badge/224180.png" height="24" width="24" ></sub> Sixth Sense</a></li>
   <li><a href="#ootmq22"><sub><img src="https://media.retroachievements.org/Badge/224179.png" height="24" width="24" ></sub> The Chosen of the Goddess</a></li>
-  <li><a href="#ootmq23"><sub><img src="https://media.retroachievements.org/Badge/224182.png" height="24" width="24" ></sub> No Fish Here</a></li>
-  <li><a href="#ootmq24"><sub><img src="https://media.retroachievements.org/Badge/224190.png" height="24" width="24" ></sub> Don't Slip Up!</a></li>
-  <li><a href="#ootmq25"><sub><img src="https://media.retroachievements.org/Badge/224210.png" height="24" width="24" ></sub> Slime Toy</a></li>
-  <li><a href="#ootmq26"><sub><img src="https://media.retroachievements.org/Badge/224181.png" height="24" width="24" ></sub> No Barbecue Here</a></li>
-  <li><a href="#ootmq27"><sub><img src="https://media.retroachievements.org/Badge/224185.png" height="24" width="24" ></sub> Extreme Volvagia</a></li>
-  <li><a href="#ootmq28"><sub><img src="https://media.retroachievements.org/Badge/224189.png" height="24" width="24" ></sub> Who Needs Hammer?</a></li>
-  <li><a href="#ootmq29"><sub><img src="https://media.retroachievements.org/Badge/224188.png" height="24" width="24" ></sub> Bro Wake Up</a></li>
-  <li><a href="#ootmq30"><sub><img src="https://media.retroachievements.org/Badge/224183.png" height="24" width="24" ></sub> No Shadows Here</a></li>
-  <li><a href="#ootmq31"><sub><img src="https://media.retroachievements.org/Badge/224191.png" height="24" width="24" ></sub> Shadow Link</a></li>
-  <li><a href="#ootmq32"><sub><img src="https://media.retroachievements.org/Badge/224192.png" height="24" width="24" ></sub> Relax</a></li>
-  <li><a href="#ootmq33"><sub><img src="https://media.retroachievements.org/Badge/224557.png" height="24" width="24" ></sub> Shadow Specialist</a></li>
-  <li><a href="#ootmq34"><sub><img src="https://media.retroachievements.org/Badge/224341.png" height="24" width="24" ></sub> Bottom Line</a></li>
-  <li><a href="#ootmq35"><sub><img src="https://media.retroachievements.org/Badge/224193.png" height="24" width="24" ></sub> The Spiritual Boy</a></li>
-  <li><a href="#ootmq36"><sub><img src="https://media.retroachievements.org/Badge/224194.png" height="24" width="24" ></sub> Pff, Let Me Show How Strong I Am</a></li>
-  <li><a href="#ootmq37"><sub><img src="https://media.retroachievements.org/Badge/224195.png" height="24" width="24" ></sub> Little Mouse</a></li>
-  <li><a href="#ootmq38"><sub><img src="https://media.retroachievements.org/Badge/224184.png" height="24" width="24" ></sub> Spider Hunter</a></li>
+  <li><a href="#ootmq23"><sub><img src="https://media.retroachievements.org/Badge/344046.png" height="24" width="24" ></sub> I'll Come Back To Haunt You!</a></li>
+  <li><a href="#ootmq24"><sub><img src="https://media.retroachievements.org/Badge/224182.png" height="24" width="24" ></sub> No Fish Here</a></li>
+  <li><a href="#ootmq25"><sub><img src="https://media.retroachievements.org/Badge/224190.png" height="24" width="24" ></sub> Don't Slip Up!</a></li>
+  <li><a href="#ootmq26"><sub><img src="https://media.retroachievements.org/Badge/224210.png" height="24" width="24" ></sub> Slime Toy</a></li>
+  <li><a href="#ootmq27"><sub><img src="https://media.retroachievements.org/Badge/224181.png" height="24" width="24" ></sub> No Barbecue Here</a></li>
+  <li><a href="#ootmq28"><sub><img src="https://media.retroachievements.org/Badge/224185.png" height="24" width="24" ></sub> Extreme Volvagia</a></li>
+  <li><a href="#ootmq29"><sub><img src="https://media.retroachievements.org/Badge/224189.png" height="24" width="24" ></sub> Who Needs Hammer?</a></li>
+  <li><a href="#ootmq30"><sub><img src="https://media.retroachievements.org/Badge/224188.png" height="24" width="24" ></sub> Bro Wake Up</a></li>
+  <li><a href="#ootmq31"><sub><img src="https://media.retroachievements.org/Badge/224183.png" height="24" width="24" ></sub> No Shadows Here</a></li>
+  <li><a href="#ootmq32"><sub><img src="https://media.retroachievements.org/Badge/224191.png" height="24" width="24" ></sub> Shadow Link</a></li>
+  <li><a href="#ootmq33"><sub><img src="https://media.retroachievements.org/Badge/224192.png" height="24" width="24" ></sub> Relax</a></li>
+  <li><a href="#ootmq34"><sub><img src="https://media.retroachievements.org/Badge/224557.png" height="24" width="24" ></sub> Shadow Specialist</a></li>
+  <li><a href="#ootmq35"><sub><img src="https://media.retroachievements.org/Badge/224341.png" height="24" width="24" ></sub> Bottom Line</a></li>
+  <li><a href="#ootmq36"><sub><img src="https://media.retroachievements.org/Badge/224193.png" height="24" width="24" ></sub> The Spiritual Boy</a></li>
+  <li><a href="#ootmq37"><sub><img src="https://media.retroachievements.org/Badge/224194.png" height="24" width="24" ></sub> Pff, Let Me Show How Strong I Am</a></li>
+  <li><a href="#ootmq38"><sub><img src="https://media.retroachievements.org/Badge/224195.png" height="24" width="24" ></sub> Little Mouse</a></li>
 <li><a href="#ootmq39"><sub><img src="https://media.retroachievements.org/Badge/224200.png" height="24" width="24" ></sub> Bank - Tree</a></li>
 <li><a href="#ootmq40"><sub><img src="https://media.retroachievements.org/Badge/224201.png" height="24" width="24" ></sub> Bank - Cavern</a></li>
 <li><a href="#ootmq41"><sub><img src="https://media.retroachievements.org/Badge/224202.png" height="24" width="24" ></sub> Bank - Belly</a></li>
@@ -337,7 +337,7 @@ For this section, you will be completing all individual dungeon and overworld ac
 
 ---
 
-<h3 id=ootmq3/>
+<h3 id=ootmq3 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224172.png">
 
  <big><pre> [I Believe I Can Fly (5)](https://retroachievements.org/achievement/202079)
@@ -356,7 +356,7 @@ The Dodongo's Cavern achievements initiate after breaking open the first wall, m
 
 ### Dodongo's Cavern
 
-<h3 id=ootmq4/>
+<h3 id=ootmq4 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224170.png">
 
  <big><pre> [Dodongo's Cavern (10)](https://retroachievements.org/achievement/202077)
@@ -375,7 +375,7 @@ We'll start with the speedrun achievement. Lucky for us, glitches are not blocke
 ---
 
 
-<h3 id=ootmq5/>
+<h3 id=ootmq5 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224169.png">
 
  <big><pre> [Din's Son (25)](https://retroachievements.org/achievement/202076)
@@ -434,7 +434,7 @@ Congratulations! That was the first of many damageless dungeons. We'll use a bit
 
 ---
 
-<h3 id=ootmq6/>
+<h3 id=ootmq6 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224171.png">
 
  <big><pre> [Dodongo Hero (10)](https://retroachievements.org/achievement/202078)
@@ -459,7 +459,7 @@ Now that we're done with Dodongo's Cavern, collect magic and Din's Fire.
 
 ### Great Deku Tree
 
-<h3 id=ootmq7/>
+<h3 id=ootmq7 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224166.png">
 
  <big><pre> [Great Deku Tree (10)](https://retroachievements.org/achievement/202073)
@@ -480,7 +480,7 @@ This will assume no bomb jump. Put deku sticks, deku nuts, and Din's Fire on you
 
 ---
 
-<h3 id=ootmq8/>
+<h3 id=ootmq8 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224165.png">
 
  <big><pre> [Farore's Son (10)](https://retroachievements.org/achievement/202072)
@@ -513,7 +513,7 @@ You should only have 1 more hit to kill Gohma. ***CROUCH STAB TO KILL HER, !!!DO
 
 ---
 
-<h3 id=ootmq9/>
+<h3 id=ootmq9 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224167.png">
 
  <big><pre> [Professional Hero (10)](https://retroachievements.org/achievement/202074)
@@ -530,7 +530,7 @@ Now off to Jabu Jabu. Grab your ocarina, slingshot if still needed, and if you d
 
 ### Jabu Jabu's Belly
 
-<h3 id=ootmq10/>
+<h3 id=ootmq10 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224174.png">
 
  <big><pre> [Jabu Belly (10)](https://retroachievements.org/achievement/202081)
@@ -570,7 +570,7 @@ As an alternate route from early boomerang if you are uncomfortable with megafli
 
 ---
 
-<h3 id=ootmq11/>
+<h3 id=ootmq11 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224173.png">
 
  <big><pre> [Nayru's Son (25)](https://retroachievements.org/achievement/202080)
@@ -639,7 +639,7 @@ Well done! That one was very difficult.
 
 ---
 
-<h3 id=ootmq12/>
+<h3 id=ootmq12 />
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224175.png">
 
  <big><pre> [Fish Hero (25)](https://retroachievements.org/achievement/202082)
@@ -653,7 +653,304 @@ To set up quick resets, set Farore's Wind and save after you unlock the door.  G
 
 Now onto adult.
 
+---
 
+### Reminders
+
+>[!WARNING]
+>DO NOT collect goron or zora tunic yet, as not collecting them is a requirement for 2 achievements.
+
+>[!TIP]
+>You should collect Biggoron Knife/Sword as this will be required for boss quick kills.
+
+---
+
+### Forest Temple
+
+<h3 id=ootmq13 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224506.png">
+
+ <big><pre> [Lazy Boy (10)](https://retroachievements.org/achievement/202398)
+_Reach Phantom Ganon before obtaining the boss key_</pre></big>
+
+Save before you start the temple so that you can retry the speedrun achievement.
+
+[ZSR writeup with video](https://www.zeldaspeedruns.com/oot/dungeon-tricks/forest-temple#boss-key-skip)
+
+There are 4 parts to this skip. Go to the opposite side of the main room and get into this corner:
+
+<img width="auto" height="auto" alt="Pasted image 20260609100657" src="https://github.com/user-attachments/assets/6e29f145-d321-4672-8bff-9313ada38de0" />
+
+
+1. Tap your hookshot to pull it out and aim at this wall, just to the right of the door, this is not precise.
+
+<img width="auto" height="auto" alt="Pasted image 20260609101014" src="https://github.com/user-attachments/assets/5c7ce2d3-c3ce-4f60-b69e-804359bb1616" />
+
+2. Z-Target and backflip, in the middle of your backflip tap the hookshot button again to cut your jump short. This should land you behind the gate.
+3. Link should still be facing the door, diagonal to the ledge. Press left to make Link drop and clip into the floor, and press A to get him to drop, then turn around so that only Link's shield is visible. 
+
+<img width="auto" height="auto" alt="Pasted image 20260609101150" src="https://github.com/user-attachments/assets/eeb19de1-1821-4005-b11f-c62fab06ecb8" />
+
+4. C-Up so that you see a sliver of the wall on the right, then slowly move your view to the left until all you see is black. Exit C-Up and hold forward until you hit the warp zone.
+
+<img width="auto" height="auto" alt="Pasted image 20260609101353" src="https://github.com/user-attachments/assets/eb486d77-2cb5-444d-b385-a104c170eabd" />
+
+
+---
+
+<h3 id=ootmq14 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224178.png">
+
+ <big><pre> [Show Me Your Best Saving Saria (25)](https://retroachievements.org/achievement/202085)
+_Beat the Forest Temple in less than 15 minutes_</pre></big>
+If you're moving really quickly, you should be able to hit the BK skip by around 1:30, leaving you with 13:30 left to kill phantom ganon using your hookshot to hit him out of the pictures.
+
+If you want to be optimal, get longshot beforehand, start the dungeon with longshot, equip-swapped boomerang, and deku nuts on your C-Buttons and biggoron knife equipped.
+
+- Immediately longshot to the top of the tree to the right and throw a deku nut to stun the skulltula. 
+- Jump over and press the switch then longshot back to the spawned chest. 
+- Get your key, enter the next room and deku nut to stun all the skulltulas. 
+- Enter the main room and perform BK skip. 
+- Start the boss, use your longshot to hit him just as he is exiting pictures. 
+- After the 3rd hit, run up, throw your boomerang to stun him, then jump slash and crouch stab twice to kill.
+
+I was able to get 3:16 with that strat. The top time seems to be a bugged entry, I'm not sure how it was done. Doing this with normal hookshot instead of longshot only adds roughly 5 seconds.
+
+---
+
+
+
+<h3 id=ootmq15 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224177.png">
+
+ <big><pre> [Guardians Awaken (10)](https://retroachievements.org/achievement/202084)
+_Beat the Forest Temple without getting hit_</pre></big>
+The route for this is the same as above. Except kill all the skulltulas just to be safe. 
+
+At Phantom Ganon, start the fight then reset it by getting playing Sun's Song with Ocarina Items. This removes the cutscene at the beginning and allows you to store a biggoron sword jump slash and get isg with a bomb before the fight starts. Which will protect you in phase 2 if you accidentally get hit by an orb while attempting to hit him with boomerang (or if you didn't want to equip swap).
+
+Standing at any corner with a triforce during the fight protects you during phase 1 if you happen to not hit Ganon as he is exiting a picture. The lightning will never hit here.
+
+<img width="auto" height="auto" alt="Pasted image 20260609103645" src="https://github.com/user-attachments/assets/57ee9ca9-24d2-4273-aff7-12e925d62832" />
+
+
+During phase 2, since you have isg you can just let the orbs bounce off you back into the boss, or you can throw equip swapped boomerang to stun him then walk into him with isg to kill him.
+
+---
+
+<h3 id=ootmq16 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224186.png">
+
+ <big><pre> [Phantom Toy (25)](https://retroachievements.org/achievement/202093)
+_Defeat Phantom Ganon in less than 55 seconds_</pre></big>
+Starting and reloading the fight by dying or playing Sun's Song with ocarina items saves around 10 seconds off the timer starting with the cutscene. This is still a pretty tight time, especially if you are not using boomerang. *Extremely* tight if you do it with the cutscene and no boomerang.
+
+The above strat works great for this achievement. Here are alternate strat notes:
+
+Bow is easier to manage than hookshot in phase 1 since it moves faster and is easier to hit him just as he is exiting a picture.
+
+In phase 2, having boomerang equip swapped means you will not need to wait for an orb to stun him. Otherwise, with biggoron sword equipped, spin attack as an orb is thrown while standing directly below phantom ganon to stun him. Jump slash as he is falling to get the first hit in, then release Z-Target and crouch stab 2 more times to kill him. 
+
+ISG works for this, but it is a bit finnicky to actually hurt the boss by walking into it. That's more useful for not taking accidental damage in phase 2.
+
+---
+
+<h3 id=ootmq17 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224184.png">
+
+ <big><pre> [Spider Hunter (10)](https://retroachievements.org/achievement/202091)
+_Obtain 101 Skulltulas Token_</pre></big>
+Now that you have access to Song of Storms and Child once again, you can head over to this grotto next to Hyrule Castle.
+
+<img width="auto" height="auto" alt="Pasted image 20260609113817" src="https://github.com/user-attachments/assets/591da75a-62f0-4044-9c36-30f7047c863b" />
+
+
+Bomb the wall to the left of where you drop in from, then kill the golden skulltula. Throw your boomerang at it, just before your boomerang grabs the skull, backflip into the exit light. An incomplete text box should pop up on your screen. Open the grotto again and repeat. You should save periodically to make sure you don't accidentally collect it and ruin your grinding spot, but double check to make sure it's there first.
+
+You can also do this from the grotto in Hyrule Field right outside of Kakariko Village or outside of Gerudo Valley, but neither are as quick and easy as this one.
+
+If you drop down and blow up the wall directly in front of you, this pot will always have bombs in it to keep you full.
+
+<img width="auto" height="auto" alt="Pasted image 20260609114250" src="https://github.com/user-attachments/assets/fda29db6-302b-4390-9cf7-010ea0b19302" />
+
+
+Collect all 101 skulltulas now, or do it in increments whenever you feel like it. Keep in mind, you technically only need to collect it twice to get this achievement.
+
+Either way, I recommend at least getting 30 for the giant's wallet right now.
+
+---
+
+### Ice Cavern
+
+<h3 id=ootmq18 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224187.png">
+
+ <big><pre> [Breaking Ice (10)](https://retroachievements.org/achievement/202094)
+_Beat the Ice Cavern without getting hit_</pre></big>
+Double check to make sure you grabbed the Bow, get your giant's wallet, and if you did not get the full 100 skulltulas yet, grind rupees either by selling fish to the beggar. You can duplicate the fish with RBA and an empty bottle on C-Right or going down the open Kakariko Village grotto behind the potion store and catching them over and over. You're goal will be to purchase 2 blue fires from the potion store for 300 rupees each.
+
+If you chose to do the RBA method, be sure to only keep an empty bottle on C-Right when you're catching the fish on your B button--that will duplicate them into the 3rd bottle slot in your inventory. As a bonus, you can catch one on B with a red potion on your C-Right to get a bottle in your 4th bottle slot as well!
+
+Now that the chores are out of the way, save and head over to Ice Cavern.
+
+Once you enter, immediately run over to the alcove behind the icicle in the ground.
+
+<img width="auto" height="auto" alt="Pasted image 20260609134549" src="https://github.com/user-attachments/assets/cbbab63a-8471-423d-a699-897219ca01f6" />
+
+
+Break the ice, wait for the rock to pass you, then sprint down the hall to the open room. Pull out your bow and kill the tektites, then activate the switch. Wait for the freezard to finish and attack, then sprint past him to the open hallway and stop here.
+ 
+<img width="auto" height="auto" alt="Pasted image 20260609134754" src="https://github.com/user-attachments/assets/1552b2a8-eeaf-4bbc-bf2b-3829cf4c1396" />
+
+
+Immediately, as soon as the rock passes you, about where it is in the screenshot above, sprint once more down the hall. It will look like a rock is about to drop on your head, but it will unload once you load the next room. Run to the center of this room and use Din's Fire to kill the wolfos and freezards. 
+
+Now pull out one of the blue fires you bought and melt the red ice. Enter to about right here, and wait for the rock to pass. 
+
+<img width="auto" height="auto" alt="Pasted image 20260609135125" src="https://github.com/user-attachments/assets/5d74ded1-00c0-45f0-b710-5aa6de158b01" />
+
+
+Make sure you have Din's Fire or Farore's Wind on a C-Button the sprint down the hall. Right before you're about to be hit by the rock, use your spell. The rock will bounce off you then roll through you. Continue your race to the open room.
+
+You can also wait right here, but it's a really tight spot to get into and really easy to mess up.
+
+<img width="auto" height="auto" alt="Pasted image 20260609135627" src="https://github.com/user-attachments/assets/8e07d08e-a16c-4658-be99-01a88e982fda" />
+
+
+Once you make it to the end of the hall, beware of this falling icicle.
+
+<img width="auto" height="auto" alt="Pasted image 20260609135725" src="https://github.com/user-attachments/assets/408a2fd1-c3a6-4ccf-bc6b-f60fcf468099" />
+
+
+Pull out your bow and snipe the 2 ice keese, then drop down and strafe around the wolfos until it falls into a pit. There are 2 wolfos, one of which only spawns when your near the far alcove of the room, so try to stay between the entrance and the red ice. If things seem dire, use Din's Fire if you still have magic.
+
+Finally, store a biggoron sword jump slash, melt the ice, and sprint through the hall to the door. As long as you keep moving, the ice keese and falling icicles will not hit you. Keep a finger on your Din's Fire button to mash it if you somehow miss opening the door, Din's Fire will actually kill the ice keese rather than turn them into fire keese.
+
+Enter the boss room and throw a deku nut as the stalfos jumps out of the ground. That may make it untargetable, but you can walk behind it, crouch stab it and *immediately* throw another deku nut to stun it again and kill it with one more jump slash.
+
+Well done *SPRINTING*! This is one of the harder damageless dungeons in the game.
+
+---
+
+
+<h3 id=ootmq19 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224198.png">
+
+ <big><pre> [Just in the Middle (2)](https://retroachievements.org/achievement/202105)
+_Escape with Epona using only the main door_</pre></big>
+
+This one isn't even a glitch, just win the race for Epona, then aim at the center of the gate that Ingo is behind and run at it with a carrot run. It's a bit of a precise jump, I got it on my second attempt coming in at an angle.
+
+---
+
+### Spirit Temple Part 1
+
+With these chores completed, make a copy of your save--we're going to do Spirit Temple early.
+
+>[!IMPORTANT]
+>Make a copy of your save now, you'll need to partially complete Fire Temple for hammer and Water Temple for longshot--you'll want to undo this after we complete the early Spirit Temple achievement.
+
+---
+
+<h3 id=ootmq20 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224342.png">
+
+ <big><pre> [Gerudo's Thief (10)](https://retroachievements.org/achievement/202236)
+_From Gerudo's Fortress enter the Haunted Wasteland as Adult Link before obtaining the Gerudo Card_</pre></big>
+
+In a copy of your main save, get into fire temple and collect hammer then go to Gerudo Valley on Epona.
+
+Now go up to the upper portion of Gerudo Fortress using this path and [do this trick](https://www.youtube.com/watch?v=rTesaW7kcSI).
+
+<img width="auto" height="auto" alt="Pasted image 20260609141840" src="https://github.com/user-attachments/assets/aac73aca-75d7-4c43-a3ba-2a5f54a75ab8" />
+
+
+If you want to read how to do it:
+1. Line up with this window, get flush with the wall, and Z-Target
+
+<img width="auto" height="auto" alt="Pasted image 20260609141937" src="https://github.com/user-attachments/assets/7dfaa7d1-43da-4f42-b887-2a49bbe6e6af" />
+
+2. Do a backflip and while still targeting, press A to roll releasing target mid-roll.
+3. Tap down to turn Link towards the camera so that he's facing like this, and backwalk off the edge. 
+
+<img width="auto" height="auto" alt="Pasted image 20260609142111" src="https://github.com/user-attachments/assets/6c17c6b9-9b77-490e-ab63-e408f7bae919" />
+
+4. Hug the right wall and continue to backwalk up to the archery area.
+5. Line up with this seam and climb onto the wall.
+
+<img width="auto" height="auto" alt="Pasted image 20260609142214" src="https://github.com/user-attachments/assets/7bf6ea1a-830b-4deb-87d8-dd2cd8790200" />
+
+6. Get about right here, and side hop down into the main area holding right the whole way down again. It should all be unloaded.
+
+<img width="auto" height="auto" alt="Pasted image 20260609142330" src="https://github.com/user-attachments/assets/011e06cd-8fd9-46aa-b200-1546f7b003c7" />
+
+7. Follow your minimap out to the desert. Make sure to not accidentally enter the fortress.
+
+Great! Now to get through the desert.
+
+---
+
+<h3 id=ootmq21 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224180.png">
+
+ <big><pre> [Sixth Sense (25)](https://retroachievements.org/achievement/202087)
+_Pass through the Haunted Wasteland before obtaining the Lens of Truth, the Hover Boots, or the Longshot_</pre></big>
+
+Here's the [ZSR video](https://www.zeldaspeedruns.com/oot/majorsb/spirit-temple-early#crossing-the-haunted-wasteland) of what you'll need to do.
+
+Go to the far left portion of the moat and line up your C-Up to about right here, so that the left part of the B-Button icon is just right of the edge.
+
+<img width="auto" height="auto" alt="Pasted image 20260609142838" src="https://github.com/user-attachments/assets/849ff00c-6b45-45ff-8ad4-bd06dd07cc7f" />
+
+
+Now walk forward until Link is unlodged from the sand, then back walk until you clear the moat and side hop away from the OOB that you're about to walk into.
+
+Follow the flags until you reach the grave then follow this path:
+1. From the grave go straight until you hit this seam in the ground. Walk just past it then turn left.
+
+<img width="auto" height="auto" alt="Pasted image 20260609143242" src="https://github.com/user-attachments/assets/56e53d71-a00d-44b0-b4d2-c5e8a5f8707d" />
+
+2. Staying to the right of the seam, follow it until you reach a small hill.
+
+<img width="auto" height="auto" alt="Pasted image 20260609143344" src="https://github.com/user-attachments/assets/0e521f16-fe82-442a-a55d-91b5f75728a8" />
+
+3. At the hill, stay within this polygon and walk over it.
+
+<img width="auto" height="auto" alt="Pasted image 20260609143442" src="https://github.com/user-attachments/assets/13551926-4e98-4dd6-b2c1-afb421a10167" />
+
+4. Once your over the hill, look at the texture on the ground. Walk straight towards the 3rd bright stripe, then turn left again. This is where Leevers will begin to spawn.
+
+<img width="auto" height="auto" alt="Pasted image 20260609143915" src="https://github.com/user-attachments/assets/cd1a6cfc-e17d-41e8-a804-87e101035e78" />
+
+5. Run straight for the box and get on top of it. 
+
+<img width="auto" height="auto" alt="Pasted image 20260609143702" src="https://github.com/user-attachments/assets/30d4f194-3dc7-43f3-b5c1-36933c3401f0" />
+
+6. Once you're on top of the box, turn to find the flags and run straight toward them.
+
+<img width="auto" height="auto" alt="Pasted image 20260609144010" src="https://github.com/user-attachments/assets/8f6819d9-d7e3-425b-bd8f-83f5050e8211" />
+
+
+Well done! Now enter the dungeon and exit to get Requiem.
+
+---
+
+<h3 id=ootmq22 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224179.png">
+
+ <big><pre> [The Chosen of the Goddess (25)](https://retroachievements.org/achievement/202086)
+_After beating the Forest Temple, beat the Spirit Temple as your second temple_</pre></big>
+Now that you have Requiem, leave to collect hammer from fire temple and longshot from water temple. Since this is a copy of your main save, you can get fire tunic for this.  If you RBA for black/green gauntlets you can even skip the Child portion of the temple!
+
+Since we need to redo the dungeon later anyway, I won't go too much into detail about doing it damageless yet. Just complete it as normal for this achievement. We can however, do the boss achievement now.
+
+---
+
+<h3 id=ootmq23 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/344046.png">
+
+ <big><pre> [I'll Come Back To Haunt You! (10)](https://retroachievements.org/achievement/310893)
+_Defeat Twinrova twice_</pre></big>
 
 ---
 <h1 id=Credits>
