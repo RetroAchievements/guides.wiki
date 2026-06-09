@@ -148,7 +148,7 @@ _Anger a guard inside of the castle_
 
 [Missable] Right before talking to princess Zelda, if you shoot the window to the left with a slingshot a small dialogue will appear.  
 
-<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? You can not come back to this area after leaving. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
+<img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? You can not come back to this area after collecting all 3 spiritual stones. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158120.png">
 
@@ -205,7 +205,7 @@ _Grab a Cucco, go up the ramp to the windmill and fly it where you angle it on t
 _Feel the wrath of the cuccos in Kakariko Village_
 </pre></big>
 
-Simply hit the cuccos with your sword until you witness the full wraith of the cuccos. 
+Simply hit the cuccos with your sword until you witness the full wrath of the cuccos. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158194.png">
 
@@ -295,7 +295,7 @@ In the Lost Woods, there is a section with two Deku Scrubs and a tree surrounded
 _Defeat King Dodongo before he breathes fire without using Bombs from your bag_
 </pre></big>
 
-[Missable] As soon as you start the fight, turn around and grab a bomb flower run towards the boss to time your throw right. Jump slash with the stick until boss is dead, don't worry about getting hit. If the boss is about to fire, us the slingshot to cancel the effect. 
+[Missable] As soon as you start the fight, turn around and grab a bomb flower run towards the boss to time your throw right. Jump slash with the stick then repeat the process once more to kill the boss, don't worry about getting hit. If the boss is about to fire, us the slingshot to cancel the effect. 
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
@@ -352,7 +352,7 @@ In the Goron City you will see a massive goron rolling around, you have to use y
 _Obtain the Bomb Bag upgrade at the Bombchu Bowling Alley_
 </pre></big>
 
-While in Hyrule Castle there is a mini game that is unlocked after obtaining the bombs where you can get bomchus, bomb bag upgrade and a heart piece. Save before you play this minigame, if you don't like your pick after the clerk shows you the item leave the store and come back for a different item pull. If you ran out of money, reset from your last save to get that RNG flowing. 
+While in Hyrule Castle there is a mini game that is unlocked after obtaining the bombs where you can get bombchus, bomb bag upgrade and a heart piece. Save before you play this minigame, if you don't like your pick after the clerk shows you the item leave the store and come back for a different item pull. If you ran out of money, reset from your last save to get that RNG flowing. 
 
 As for the Minigame, all you want to do is stand in the middle and time out the throws. If the target cycles to the left or right try to position your throws at at an angle to get it perfect. It can be a little tricky to get the timing down but at the end of the day your biggest worry will be the massive cucco at the end.   
 
@@ -395,7 +395,7 @@ Inside Hyrule Courtyard, past the gate where you bribe the guard blow up the roc
 _Purchase a Deku Nuts upgrade in the Lost Woods_
 </pre></big>
 
-In the Lost Woods, before the entrance leading to Sacred Forest Meadow blow up the rock to lead down a hidden grotto. Talk to the Deku Scub on t he left to get your Deku Nuts Upgrade.
+In the Lost Woods, before the entrance leading to Sacred Forest Meadow blow up the rock to lead down a hidden grotto. Talk to the Deku Scrub on the left to get your Deku Nuts Upgrade.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158167.png">
 
@@ -437,9 +437,9 @@ _Strong suggestion to turn your Z target lock in the main menu to "Hold", this w
 
 Stock up on Deku nuts and sticks, you can use Farore's Wind to start in the room before the boss fight to save you time if you are struggling. 
 
-1. As soon as the Boss starts, Target the three tentacles up top with your boomerang and walk in a circle. As soon as you kill a target with your boomerang, let go of Z target and focus on the next target. Once you kill all three tentacles let go of the target and only focus on your boomerang to hit the boss in the center. If timed right the boss will be stunned, throw deku nuts to kill all the jellyfish. 
-2. As soon as you kill the last jellyfish whip out your boomerang and do the process again. Throw the deku nuts to kill all the jellyfish, Congrats the hard part is over.
-3.  The boss will burrow down into the ground keep hold on that target and walk around in a circle. Once the boss gets up try to hit it with a boomerang while still going in a circle. After hitting the boss, jump slash with deku sticks. Rinse and repeat to win the fight. 
+1. As soon as the Boss starts, roll forward twice and take a couple steps forward. Target the three tentacles up top with your boomerang hit one, side hop twice, hit the next one, then side hop back to your original position and hit the third. Let go of the Z target and immediately throw your boomerang to hit the boss in the center. If timed right the boss will be stunned, throw deku nuts to kill all the jellyfish. If you were too late, throw again and slash the boss's body to kill the jellyfish, throwing the boomerang every 3-4 hits to renew the stun.
+2. As soon as you kill the last jellyfish whip out your boomerang and wait until just before the jellyfish are all out of the ground to throw it. If done correctly, the jellyfish will be vulnerable to kill, too early and the boss will go underground, giving you another chance. Too late and you'll need to run around the room hoping you don't get cornered. Throw the deku nuts to kill all the jellyfish, Congrats the hard part is over.
+3.  Walk diagonally to keep close enough to the boss to hit it with boomerang. After hitting the boss, jump slash with deku sticks. The boss will burrow down into the ground keep hold on that target and walk around in a circle, or roll into it to make it get back up (this does not count as damage). Once the boss gets up try to hit it with a boomerang while still going in a circle. Rinse and repeat to win the fight. 
 
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
@@ -489,7 +489,7 @@ _Obtain the Deku Nuts upgrade from the Deku Scrub Brothers in the Lost Woods_
 _Witness Zelda's great escape and obtain a royal heirloom_
 </pre></big>
 
-[Story Progression] After obtaining the three spiritual stones stones, a cutscene will trigger at the TCastle Town gate.
+[Story Progression] After obtaining the three spiritual stones stones, a cutscene will trigger at the Castle Town gate.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158171.png">
@@ -511,7 +511,7 @@ _Receive some news from a dying guard in his final moments_
 _Collect 20 Gold Skulltulas and obtain your reward_
 </pre></big>
 
-[Info in 30 Gold Skulltulas] All though this item may seem useless, it will show you where hidden grotto's are on the bottom left you will see the symbol. 
+[Info in 30 Gold Skulltulas] Although this item may seem useless, it will show you where hidden grotto's are on the bottom left you will see the symbol. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158196.png">
 
@@ -579,7 +579,7 @@ Inside Goron City, blow up the rolling goron to obtain your Goron Tunic free.
 _Obtain the Iron Boots_
 </pre></big>
 
-Usually you want to go to Zora's Domain after the Forest/Fire Temple, if we set our self up we can make the Biggoron sword quest easy. Head to where Jaba Jaba once was, from there you can head to the Ice Carven. Make sure to grab two extra blue flame for inside the zora's domain before grabbing the Iron Boots. 
+Usually you want to go to Zora's Domain after the Forest/Fire Temple, if we set our self up we can make the Biggoron sword quest easy. Head to where Jabu Jabu once was, from there you can head to the Ice Carven. Make sure to grab two extra blue flame for inside the zora's domain before grabbing the Iron Boots. 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158134.png">
 
@@ -646,7 +646,7 @@ Requirements
 
 <img width="42" height="42" alt="OoT3D_Eyeball_Frog_Icon" src="https://github.com/user-attachments/assets/f7cca495-934a-4538-aa85-9c5a12c79405" />
 
-8. From King Zora, you want to travel to the shortcut at Zora's River that leads to Lost Woods. From there you can exit to Hyrule Castle grabbing epona, heading straight to Hyrule Lake. The laboratory is the first building you see, the scientist will then hand you the Eye Drops. Once you received the eye drops you have four minutes to climb back up to Freach the big goron on Death Mountain. 
+8. From King Zora, you want to travel to the shortcut at Zora's River that leads to Lost Woods. From there you can exit to Hyrule Castle grabbing epona, heading straight to Hyrule Lake. The laboratory is the first building you see, the scientist will then hand you the Eye Drops. Once you received the eye drops you have four minutes to climb back up to reach the big goron on Death Mountain. 
 
 <img width="42" height="42" alt="OoT3D_World&#39;s_Finest_Eye_Drops_Icon" src="https://github.com/user-attachments/assets/b6daa997-c870-43ed-af69-4ff5b96de4bd" />
 
@@ -663,8 +663,8 @@ _Lower Phantom Ganon to 1 HP by using only the Bow and Bottles_
 
 [Missable] This challenge may seem difficult, but have no fear it really isn't bad once you realize you can get hurt, you will need the practice with the bottle for the actual fight later! 
 
-1. Look on the floor you will see lines leading the corners, stand in the middle of the those corners by doing so you won't get hit by his attack if you miss the shot. Turn up the volume, you want will see two ganon's inside the painting coming towards you. Once you hear the footsteps coming closer to you, you know that is the real painting what ever is the loudest. You can also tell which is the fake Ganon by the color, the darker Ganon is the real one. Wait until the portal appears then shoot your arrow, rinse and repeat three times. 
-2. Make sure you have an empty bottle equipped and it's easier to hit the ball than you realize. May take a little practice to understand the timing, the bottle has a shorter swing and reach than the master sword. Keep on hitting the boss with the empty bottle until  the boss reaches 1 hp to get your achievement.
+1. Look on the floor you will see lines leading the corners, stand in the middle of the those corners by doing so you won't get hit by his attack if you miss the shot. Turn up the volume, you want will see two ganon's inside the painting coming towards you. Once you hear the footsteps coming closer to you, you know that is the real painting what ever is the loudest. You can also tell which is the fake Ganon by the color, the darker Ganon with the whiter whites is the real one. Wait until the portal appears then shoot your arrow, rinse and repeat three times. 
+2. Make sure you have an empty bottle equipped and it's easier to hit the ball than you realize. May take a little practice to understand the timing, the bottle has a shorter swing and reach than the master sword, but lingers longer than you would expect. Keep on hitting the boss with the empty bottle until  the boss reaches 1 hp to get your achievement.
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
@@ -703,10 +703,10 @@ _Defeat Volvagia without wearing the Goron Tunic_
 
 [Missable] At this point you should have enough hearts with three bottles with fairies you should be fine. If you are worried you could start the fourth bottle quest, but you should only need two or less. 
 
-1. At the start of the fight the boss will come out of a random hole out of the nine placed on the ground, wait for it to spin then run up and Jump slash with a Biggoron Sword or hammer. 
-2. As soon as the second phase starts pull out the bow, lock on and hit the boss for the round to end quickly. If you miss your chance, circle around while still locked on to shoot with your bow. 
-3. The same phase as the start, it wait until the boss chooses the spot the go forward with a jump slash.
-4. The third phase you have to wait for the rocks to stop falling, watch the shadows on the ground and run the opposite direction. 
+1. At the start of the fight the boss will come out of a random hole out of the nine placed on the ground, wait for it to spin then run up and Jump slash with hammer to stun it, then biggoron sword to do damage. 
+2. Jump off the side of the arena as soon as she goes back underground. Link will grab onto the ledge instead of jumping, and when Volvagia can't find you, she'll immediately go back underground.
+3. The same phase as the start, it wait until the boss chooses the spot the go forward with a hammer into biggoron jump slash.
+4. The third phase you have to wait for the rocks to stop falling, watch the shadows on the ground and run the opposite direction. Hanging off the edge does not skip this attack.
 5. Should be the final stage, same as step 1 and 3. 
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> 
@@ -763,7 +763,7 @@ _Obtain the Water Medallion from Princess Ruto_
 _Obtain the Fire Arrow_
 </pre></big>
 
-After obtaining the Water Medallion you will be teleported to Lake Hyila, stand on the stone and shoot an arrow at the sun. Doing so will unlock the Fire arrow for you to obtain.  
+After obtaining the Water Medallion you will be teleported to Lake Hyila, stand on the stone and shoot an arrow at the sun as it's rising. Doing so will unlock the Fire arrow for you to obtain. If you miss it, just play Sun Song twice to retry.
 
 # Act 6 - Shadow & Spirt Temples 
 
@@ -790,11 +790,11 @@ _Obtain the Lens of Truth_
 _Defeat Bongo Bongo without using the Lens of Truth or getting trapped by his hands_
 </pre></big>
 
-[Missable] Set up Farore's Wind to save massive time on the walk back if you fail. The Target to stun Bongo Bongo is inbetween the hands after shooting both. You should get the go get the Ice arrows to make this fight easier but I don't think to go that far. 
+[Missable] Set up Farore's Wind to save massive time on the walk back if you fail. The Target to stun Bongo Bongo is in between the hands after shooting both.  
 
-1. Wear the Hover Boots as soon as the boss starts Z target on the hand from left or right side. Once one hand is down, be aware of the second hand, line up your shot and get ready for the boss. 
-2. The boss will slam itself on the ground charge forward, if you aim in-between the hands or if you want to play it safe spin attack on your sword. 
-3. Jump slash over until the boss rises up to repeat the same actions again until the boss is dead. 
+1. Wear the Hover Boots as soon as the boss starts Z target on the hand from left or right side. Once one hand is down, unequip hover boots to be able to dodge the second hand if it turns into a fist. If it's not a fist you can interrupt its attack by shooting it. Now line up your shot and get ready for the boss. 
+2. The boss will slam itself on the ground charge forward, I normally shoot just as the hands are about to reach me/when they are right next to me. 
+3. Jump slash with biggoron sword then crouch stab it to death to one-cycle the boss. If you missed the one cycle, just repeat the same actions again until the boss is dead. 
 
 <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" /> - Why [M]? All bosses are Missable after defeated. <img width="32" height="32" alt="OoT_Spooky_Mask_Icon" src="https://github.com/user-attachments/assets/e47b9a60-d67a-498a-b4a2-7d1dc1c3db0a" />
     
@@ -912,7 +912,7 @@ Each room holds a key in the Gerudo's Training Ground, use the items you obtaine
 _Catch all 10 Big Poes and obtain your reward_
 </pre></big>
 
-Big Poes spawn day/night. Use this map as a guide to mark off the big poes, you need to turn in all ten to get the fourth bottle. 
+Big Poes spawn day/night and are easier to find if you are on epona. Use this map as a guide to mark off the big poes, you need to turn in all ten to get the fourth bottle. You can stand in the same spawn spot and wait for them to respawn over and over if you miss the kill.
 
 ![Poe-Map](https://github.com/user-attachments/assets/b138778b-c68a-46f1-8397-6a4646442b94)
 
@@ -946,7 +946,7 @@ _Obtain all 4 Bottles_
 
 - [ ] Finding all seven Cuccos for Anju in Kakariko Village
 - [ ] Playing the Super Cucco Game at Lon Lon Ranch 
-- [ ] Finding Ruto's Letter in Lake Hylia as Young Long
+- [ ] Finding Ruto's Letter in Lake Hylia as Young Link
 - [ ] Finding all ten big poes in Hyrule Field. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158176.png">
@@ -1011,7 +1011,7 @@ The rare Hyrule Loach is tricky, but you can do a major trick to make this very 
 4. Keep on trying to catch the Hyrule Loach near the lily pads, if you you fail first try rest save. 
    
 Notes: 
-- You have to pay to find out if the loach is near the lily pads so save before to not waste ruppees
+- You have to pay to find out if the loach is near the lily pads so save before to not waste rupees
 - If the fish bits then gets off the hook, you won't be able to try again for 15 mins. Reset to save time.
 
 # Act 8 -Final Fight
@@ -1039,7 +1039,7 @@ _Meet Princess Zelda one last time before the final showdown_
 _Enhance your defensive power, reducing any damage received by half_
 </pre></big>
 
-Get the gauntlet upgrade in Ganon Castle, go back outside move rock with gauntlet to find hidden Fairy Fountain. 
+Get the gauntlet upgrade in Ganon's Castle Shadow Trial, then go back outside move rock with gauntlet to find hidden Fairy Fountain. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158204.png">
 
@@ -1072,7 +1072,7 @@ _Complete the game with every Map, Compass, and Boss Key from all dungeons_
 _Defeat Ganondorf without falling or climbing down the Platform and without using Fairies_
 </pre></big>
 
-Equip the hover boots as soon as possible and walk over to the corner. You can get it hit, just make sure you always have the boots equipped so you don't fall down the ledge. It's really not too hard just make sure you hit him with a light arrow before you walk over to the other side when attacking ganon.
+Equip the hover boots as soon as possible and walk over to the corner. You can get hit, just make sure you always have the boots equipped so you don't fall down the ledge. It's really not too hard just make sure you hit him with a light arrow before you walk over to the other side when attacking ganon.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158146.png">
@@ -1082,7 +1082,7 @@ Equip the hover boots as soon as possible and walk over to the corner. You can g
 _Defeat Ganon with 1 heart or less remaining without using Fairies or Bombs_
 </pre></big>
 
-At this point you should have more than enough hearts, maybe even maxed out twenty hearts. You should have the amour defense boost and be well equipped to where you don't even need fairies. It's okay to get hurt on the fight. This is the easiest fight known to zelda, all you do is roll right before ganon is about to swing in between his legs. Attack his tail , rinse and repeat. IF you wanted to only use deku nuts as flex you could. The biggest take away is rolling right before ganon swings.
+At this point you should have more than enough hearts, maybe even maxed out twenty hearts. You should have the amour defense boost and be well equipped to where you don't even need fairies. It's okay to get hurt on the fight. This is the easiest fight known to zelda, all you do is roll right before ganon is about to swing in between his legs. Attack his tail , rinse and repeat. If you wanted to only use deku nuts as flex you could. The biggest take away is rolling right before ganon swings.
 
 <big><pre>
 [Home Sweet Home (25)](https://retroachievements.org/achievement/48275)
@@ -1143,7 +1143,7 @@ Hyrule Castle
 
 Goron City 
 
-15. Inside Dodongo's Cavern on the northweast corner of the room 
+15. Inside Dodongo's Cavern on the northeast corner of the room 
 16. Goron City back in the boulder room
 17. Goron City inside with the big goron
 18. On the Death Mountain Trail as you are climbing up the top
@@ -1161,7 +1161,7 @@ Lake Hylia
 
 25. Next to the ledge of the river that comes from Gerudo Valley
 26. Far southwest corner of Lake Hylia against the wall
-27. Far southest corner of Lake Hylia against the wall
+27. Far southeast corner of Lake Hylia against the wall
 
 Gerudo Valley 
 
@@ -1172,7 +1172,7 @@ The Rest
 
 30. Use Nocturne of Shadow, next to graveyard
 31. In Desert Colossus, south of the spirit temple entrance 
-32. [Any generic grotto found anywhere. In Hyrule field, left of castle entrance 
+32. Any generic grotto found anywhere. In Hyrule field, left of castle entrance 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/158197.png">
@@ -1326,8 +1326,8 @@ Geurdo Valley
 32. Cucco flight down 
 33. Behind the water fall
 34. Gerudo Horseback archery minigame [adult]
-35. Roottop chest on Gerudo Foretress [adult]
-36. Colosses Bean Sprout [adult] 
+35. Rooftop chest on Gerudo Fortress [adult]
+36. Colossus Bean Sprout [adult] 
 
 
 
