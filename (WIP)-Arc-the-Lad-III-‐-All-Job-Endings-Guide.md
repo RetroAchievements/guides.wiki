@@ -1006,6 +1006,26 @@ Fail to complete Job 100 - Find the Missing Daughter!
 
 This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698695.png">
+
+```
+The Altimate Monster [5]
+Complete Job 101 - Unleash the Ultimate Monster
+```
+
+In good news, this job cannot be failed outside of ignoring it or aborting it.  Accept the job at the Gislem Guild and head to the Volcano Cave.  You'll find Rupert the Explorer, remember him?  Anyway, he wants the party to gather a bunch of monster cards, namely ones for powerful dragons.  If you have some of these, then you save yourself a lot of time.  If not, here's where to find the monsters:
+
+Water Dragon: Ice Gallery (Jiharta)
+Fire Dragon: Volcano Cave (North Sularto)
+Earth Dragon: Trial Cave (Eteru Isle)
+Copper Dragon: Sealed Ruins (Forestamore)
+Gold Dragon: Midoro Swamp (Ragnark)
+Silver Dragon: White Bone Forest (Ragnark)
+
+Equip Theo with the Card Trident you got from the monster card tournament to help with this.  Make sure in the Trial Cave that you do not head to the room with the Ghost Dream Crystal or you'll finish up the final job.  Theo's card inventory won't be able to hold all, but you can drop off any you get to Rupert as you obtain him and he will also be glad to give info on where to look for them.  If you're having trouble, Lutz's Fatal Dagger is also very helpful since it can reduce the enemy's HP to 1 which gives the best chance to Cardish them.
+
+After Rupert gets all the cards, watch a cutscene and the job is complete.  After this you will be able to encounter Altimas in various areas, including the Sky Castle.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698463.png">
 
 ```
