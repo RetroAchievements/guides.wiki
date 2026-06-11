@@ -128,6 +128,15 @@ Complete Job 10 - Chase Away the Suspicious Man
 
 Accept the job and head over to Mina's house (she lives near the port, to the left of the guild).  Talk to her, then watch some cutscenes and then you'll head to Noalis Forest.  Win the battle to complete the job.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577406.png">
+
+```
+A Calm and Happy New Home [5]
+Complete Job 11 - New Parent for the Baby Monster.
+```
+
+This is a story job so it can't be failed.  Get the baby monster from the Monster Society and then head to Vernica.  Speak with the Elder and get told about Lieza.  Try to head to the ranch and get stopped by Paundit.  The villagers in Vernica try to help and Hannah suggests going to Noalis Forest to see if there is a Calm Nut left from the ones she planted.  Head to the forest and defeat some Crimson Rocs and get the nut, then head to Astorny Bridge to calm Paundit.  Go meet with Lieza and she'll take the baby monster.  This achievement will unlock shortly after she agrees to take the monster.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
