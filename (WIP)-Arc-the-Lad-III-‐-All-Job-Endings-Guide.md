@@ -87,7 +87,7 @@ Special Delivery! [5]
 Complete Job 6 - Chase the Monster Egg Trunk.
 ```
 
-This is a story based job and cannot be failed.  It is also the point of no return for Eteru Isle for disc one.  While Wanted Monsters and treasure are not missable, Alec won't be able to return until disc one is completed, which will be during job 69.
+This is a story based job and cannot be failed.  It is also the point of no return for Eteru Isle for disc one.  While Wanted Monsters and treasure are not missable, Alec won't be able to return until disc one is completed, which will be during job 69.  Upon accepting this job, any incomplete jobs will be aborted or assigned to another hunter so make sure 1-5 are done before accepting this.
 
 Accept the job, talk to the innkeeper to obtain the trunk.  Then head to the docks to see what is going on with the ship.  Alec and Lutz will need to find the crew.  Once all are found, board the ship when ready.  Once in Forestamore, head to the inn to find the owner of the trunk, Poco.  Then deliver to the Monster Society to complete the job.
 
@@ -136,6 +136,8 @@ Complete Job 11 - New Parent for the Baby Monster.
 ```
 
 This is a story job so it can't be failed.  Get the baby monster from the Monster Society and then head to Vernica.  Speak with the Elder and get told about Lieza.  Try to head to the ranch and get stopped by Paundit.  The villagers in Vernica try to help and Hannah suggests going to Noalis Forest to see if there is a Calm Nut left from the ones she planted.  Head to the forest and defeat some Crimson Rocs and get the nut, then head to Astorny Bridge to calm Paundit.  Go meet with Lieza and she'll take the baby monster.  This achievement will unlock shortly after she agrees to take the monster.
+
+After doing one optional job, job 15 will become available.  Do not accept it until all other jobs are completed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578142.png">
 
