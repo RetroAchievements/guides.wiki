@@ -19,7 +19,7 @@
 
 ## Introduction
 
-Sonic the Hedgehog is a 1991 genesis game developed BY [Sonic Team](https://en.wikipedia.org/wiki/Sonic_Team) and published by [Sega](https://en.wikipedia.org/wiki/Sega).
+Sonic the Hedgehog is a 1991 genesis game developed by [Sonic Team](https://en.wikipedia.org/wiki/Sonic_Team) and published by [Sega](https://en.wikipedia.org/wiki/Sega).
 
 The story is(according to the manual): Somewhere in the ocean lies a mysterious island not found on any map, known by its inhabitants as South Island. The reason for it being absent is a simple, yet mysterious one: it does not have a fixed position, instead traveling through the seas on its own course. While the reason for this behavior is unknown, it is rumored that it may have something to do with the legendary gemstones known as the Chaos Emeralds. Though legend says they exist on the island, no one knows exactly where they are or how to get a hold of them. All they do know is of the incredible power they are said to contain, and how they can give energy to all living beings.
 
@@ -37,11 +37,11 @@ It doesn't take long for Sonic to realize that something is amiss, and is shocke
 
 There are 6 types of controls
 
-*Left/Right = Run
-*Up = Look up
-*Down = Crouch
-*A/B/C = Jump
-*Left/Right + Down = Spin Attack
+1. Left/Right = Run
+2. Up = Look up
+3. Down = Crouch
+4. A/B/C = Jump
+5. Left/Right + Down = Spin Attack
 *START = Pause
 
 ---
@@ -93,5 +93,3 @@ Hold 200 rings.
 Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
 <br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/325548.png">
