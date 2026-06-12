@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <span>Developed by <a href="https://retroachievements.org/user/Renatoxd1908">WCopeland</a></span>  •
+  <span>Developed by <a href="https://retroachievements.org/user/Renatoxd1908">Renatoxd1908</a></span>  •
   <span><a href="https://github.com/wescopeland/RAScripts/blob/main/sets/Sonic%20the%20Hedgehog.rascript">RAScript</a></span>
 </p>
 
