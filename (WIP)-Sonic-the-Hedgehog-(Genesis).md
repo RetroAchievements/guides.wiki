@@ -42,7 +42,7 @@ There are 6 types of controls
 3. Down = Crouch
 4. A/B/C = Jump
 5. Left/Right + Down = Spin Attack
-*START = Pause
+6. *START = Pause
 
 ---
 
