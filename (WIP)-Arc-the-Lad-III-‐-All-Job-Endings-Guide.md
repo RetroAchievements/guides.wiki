@@ -174,6 +174,24 @@ Fail to complete job 13 - New Work for the Artist
 
 Instead of convincing Leimi to model, you want Lutz to fail miserably.  Having Lutz try to flirt with her or getting off topic or just not making sense will work.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578611.png">
+
+```
+The Hotheaded Rivalry Begins [5]
+Complete Job 14 - Corelia Pass Monster Mashing.
+```
+
+Accept the job and head over to Corelia Pass.  There are monsters there, defeat them and then watch the cutscenes to complete the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/699363.png">
+
+```
+Felled by an Opossum [2]
+Fail to complete Job 14 - Corelia Pass Monster Mashing.
+```
+
+Same as above, but lose the battle instead.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
