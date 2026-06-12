@@ -1,99 +1,97 @@
-# Achievement Guide • [Sonic the Hedgehog](https://retroachievements.org/game/1)
+<h1 align="center"><a href="https://retroachievements.org/game/1">Sonic the Hedgehog (Genesis) </a></h1>
 
 <p align="center">
-  <img width="320" height="240" src="https://media.retroachievements.org/Images/054993.png" alt="Sonic the Hedgehog - Title Screen">
+  <span>5/10 Difficulty</span>  •
+  <span>2 Playthroughs</span>  •
+  <span>1-4 Hours</span>
 </p>
 
-## 📜Set Information
+<p align="center">
+  <span>Developed by <a href="https://retroachievements.org/user/Renatoxd1908">WCopeland</a></span>  •
+  <span><a href="https://github.com/wescopeland/RAScripts/blob/main/sets/Sonic%20the%20Hedgehog.rascript">RAScript</a></span>
+</p>
 
-```
-🏆 Achievement Count: 35
-🔢 Points: 300
-📅 Set Release Date: March 2, 2013
-🎮 Game Release Date: Juny 11, 1991
-```
+<p align="center">
+  <img src="https://media.retroachievements.org/Images/112941.png" width="400">
+</p>
 
-## 🏆Achievements
+---
 
-### Progression <sub><sup>(7 achievements, 68 points)</sup></sub>
+## Introduction
 
-<div style="background-color: #f0f0f0; padding: 10px;">
+Sonic the Hedgehog is a 1991 genesis game developed BY [Sonic Team](https://en.wikipedia.org/wiki/Sonic_Team) and published by [Sega](https://en.wikipedia.org/wiki/Sega).
+
+The story is(according to the manual): Somewhere in the ocean lies a mysterious island not found on any map, known by its inhabitants as South Island. The reason for it being absent is a simple, yet mysterious one: it does not have a fixed position, instead traveling through the seas on its own course. While the reason for this behavior is unknown, it is rumored that it may have something to do with the legendary gemstones known as the Chaos Emeralds. Though legend says they exist on the island, no one knows exactly where they are or how to get a hold of them. All they do know is of the incredible power they are said to contain, and how they can give energy to all living beings.
+
+Learning of the existence of the Chaos Emeralds, the mad genius Dr. Eggman sets himself on a quest to locate the emeralds for his own use, wanting to harness their power for his many mechanical creations. With the plan in motion, Eggman creates his base in a corner of the island, which he dubs the Scrap Brain Zone. However, he is aware that his evil plans will more than likely be thwarted by Sonic the Hedgehog.
+
+Though not a native of the island, Sonic the Hedgehog would often find himself on its mystical shores, and more than once had he run into the evil doctor, foiling an untold number of schemes. Just as Eggman predicted, in no time at all does the blue hedgehog learn of the doctor's intentions, running at sonic speed to confront him.
+
+It doesn't take long for Sonic to realize that something is amiss, and is shocked to learn that Eggman has gone a step further with his evil intentions. Kidnapping the many animals living on the island, he has methodically been placing them in robot shells and using them to scour the island in search of the emeralds. Realizing that Eggman has turned Sonic's friends into his own personal mechanical army, Sonic wastes no time. Running across the island, he must not only stop Eggman's latest scheme and gather the Chaos Emeralds, but free his friends in the process.
+
+---
+
+## Gameplay Mechanics You Must Understand
+
+### Controls
+
+There are 6 types of controls
+
+*Left/Right = Run
+*Up = Look up
+*Down = Crouch
+*A/B/C = Jump
+*Left/Right + Down = Spin Attack
+*START = Pause
+
+---
+
+## Walkthrough
+
+## 1st Playtrough
+
+### Achievements
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
 
-<big><pre>
-[That Was Easy (3)](https://retroachievements.org/achievement/9)
-_Complete the first act of Green Hill Zone._
-</pre></big>
-</div>
+```
+That Was Easy [3 Points]
+Complete the first act of Green Hill Zone.
+```
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/622549.png">
+This is very simple: clear your first level. 
 
-<big><pre>
-[Take Out the Trash (5)](https://retroachievements.org/achievement/16)
-_Complete all three Acts of Green Hill Zone._
-</pre></big>
+<br><br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250334.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250352.png">
 
-<big><pre>
-[The Floor is Lava (10)](https://retroachievements.org/achievement/18)
-_Complete all three Acts of Marble Zone._
-</pre></big>
+```
+Newbie Collector [2 Points]
+Hold 20 rings.
+```
+Only Collect 20 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250345.png">
+<br>
 
-<big><pre>
-[Love Those Springs (10)](https://retroachievements.org/achievement/15)
-_Complete all three Acts of Spring Yard Zone._
-</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250341.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/461375.png">
+```
+Ring Collector [5 Points]
+Hold 100 rings.
+```
+Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
-<big><pre>
-[Don't Get Lost (10)](https://retroachievements.org/achievement/17)
-_Complete all three Acts of Labyrinth Zone._
-</pre></big>
+<br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250340.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250342.png">
 
-<big><pre>
-[Shooting Star (10)](https://retroachievements.org/achievement/19)
-_Complete all three Acts of Star Light Zone._
-</pre></big>
+```
+Pro Collector [10 Points]
+Hold 200 rings.
+```
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250331.png">
+Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
-<big><pre>
-[Watch Your Back (10)](https://retroachievements.org/achievement/20)
-_Complete all three Acts of Scrap Brain Zone._
-</pre></big>
+<br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250335.png">
-
-<big><pre>
-[[The Final Encounter (10)](https://retroachievements.org/achievement/21)
-_Complete all three Acts of Scrap Brain Zone._
-</pre></big>
-
-### Deathless <sub><sup>(1 achievement, 25 points)</sup></sub>
-
-These next achievements reward you for completing sets of levels without dying.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493755.png">
-
-<big><pre>
-[South Island Champion (25)](https://retroachievements.org/achievement/437742)
-_Beat Tower 1 (Levels 01-10) without dying_
-</pre></big>
-
-### Time Trials <sub><sup>(1 achievement, 25 points)</sup></sub>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/461378.png">
-
-<big><pre>
-[Lava Speed (25)](https://retroachievements.org/achievement/60)
-_Complete Marble Act 1 in less than 90 seconds._
-</pre></big>
-
-> [!TIP]
-> _Here is a speedrun: https://www.speedrun.com/s1/runs/zq96vj8y_
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/325548.png">
