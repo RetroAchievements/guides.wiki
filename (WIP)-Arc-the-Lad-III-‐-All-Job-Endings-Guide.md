@@ -161,7 +161,7 @@ After accepting this job, head over to the pub and find Girth.  It seems he want
 * No! It's true!
 * Please model!
 
-These aren't the only responses that will work.  Overall keep Lutz on topic and doesn't get creepy and he'll likely succeed.  Succeed on the first try and you'll also earn Smooth Talking Lutz.
+These aren't the only responses that will work.  Overall keep Lutz on topic and don't get creepy and he'll likely succeed.  Succeed on the first try and you'll also earn Smooth Talking Lutz.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/699217.png">
 
