@@ -1,6 +1,6 @@
 Some general tips:
 * Save often!  All Inns have a save journal that you can use before starting a job.  If saving during a job, consider using a separate slot to be safe.  
-* All jobs are numbered, the easiest way to not miss an optional job on disc one is to do them in numerical order.  The only exception to this will be job 40 which must be started and completed during job 39 and the ordering will account for this.  On disc two, accepting story based jobs will cause some optional jobs to no longer be available.  The safest route to avoid missing any is to make sure all guilds are clear of optional jobs before accepting a new story based job.  There are only two tricky points with this.  Completing job 76 and reporting the results will lead to being forced to accept 81 so make sure all jobs in Paltos are completed before job 76 is finished.  After this you will not be forced to accept a story based job and will want to be sure all guilds are clear before another is accepted.  Job 90 is the only other tricky one but as long as job 92 is not accepted before you complete it, all is well.
+* All jobs are numbered, the easiest way to not miss an optional job on disc one is to do them in numerical order.  The only exception to this will be job 40 which must be started and completed during job 39 and the ordering will account for this.  On disc two, accepting story based jobs will cause some optional jobs to no longer be available.  The safest route to avoid missing any is to make sure all guilds are clear of optional jobs before accepting a new story based job.  There are only two tricky points with this.  Completing job 76 and reporting the results will lead to being forced to accept 81 so make sure all jobs in Paltos are completed before job 76 is finished.  After this you will not be forced to accept a story based job until completing 98 and will want to be sure all guilds are clear before another is accepted.  Job 90 is the only other tricky one but as long as job 92 is not accepted before you complete it, all is well.
 * Once you accept a job, the job must be brought to the appropriate complete, fail, or incomplete status to earn the applicable achievements.  Reloading saves is fine and recommended since jobs cannot be replayed.
 * If you get a prompt when taking a job that it must be given your full attention or started immediately, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.  It is also possible to say no, finish jobs and then go back to that one.
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  While things like wanted monsters are not missable, they won't be able to be done until disc 2 if you wait and the levels gained from hunting them will help far more earlier in the game.
@@ -136,6 +136,41 @@ Complete Job 11 - New Parent for the Baby Monster.
 ```
 
 This is a story job so it can't be failed.  Get the baby monster from the Monster Society and then head to Vernica.  Speak with the Elder and get told about Lieza.  Try to head to the ranch and get stopped by Paundit.  The villagers in Vernica try to help and Hannah suggests going to Noalis Forest to see if there is a Calm Nut left from the ones she planted.  Head to the forest and defeat some Crimson Rocs and get the nut, then head to Astorny Bridge to calm Paundit.  Go meet with Lieza and she'll take the baby monster.  This achievement will unlock shortly after she agrees to take the monster.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578142.png">
+
+```
+No Rainbows for the Gang [5]
+Complete Job 12 - Drive the Gang from the Bridge.
+```
+
+Head over to Astorny Bridge after accepting this job to start the first of a line of jobs involving the Rainbow Bridge Gang.  All that is needed is to defeat them and they will leave.  Depending on your levels this might be tricky since they are close in level, possibly higher than the party depending on how much has been done so far.  Keep everyone healed up via items or Alec's Cure ability and you should succeed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578144.png">
+
+```
+A Model for Success [2]
+Complete Job 13 - New Work for the Artist
+```
+
+After accepting this job, head over to the pub and find Girth.  It seems he wants to convince a girl to model for him and of all people to volunteer to help, it's Lutz.  Choose the following options for success:
+
+* Excuse me
+* Model for a picture,
+* You're perfect for a model
+* No! It's true!
+* Please model!
+
+These aren't the only responses that will work.  Overall keep Lutz on topic and doesn't get creepy and he'll likely succeed.  Succeed on the first try and you'll also earn Smooth Talking Lutz.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/699217.png">
+
+```
+Not So Smooth Talking [1]
+Fail to complete job 13 - New Work for the Artist
+```
+
+Instead of convincing Leimi to model, you want Lutz to fail miserably.  Having Lutz try to flirt with her or getting off topic or just not making sense will work.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
