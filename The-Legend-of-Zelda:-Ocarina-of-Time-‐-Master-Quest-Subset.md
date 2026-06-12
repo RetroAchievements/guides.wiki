@@ -951,6 +951,307 @@ Since we need to redo the dungeon later anyway, I won't go too much into detail 
 
  <big><pre> [I'll Come Back To Haunt You! (10)](https://retroachievements.org/achievement/310893)
 _Defeat Twinrova twice_</pre></big>
+[ZFG Video](https://www.youtube.com/watch?v=do-G1WCZYxw) [Long video of the full glitch](https://www.youtube.com/watch?v=BWFZE2Yw6H0)
+(Thank you [Plusle](https://retroachievements.org/user/Plusle) for finding these)
+
+This one is deceptively difficult. Essentially you want to kill Twinrova then hit her again with the magic coming out of your shield.
+
+In order to set this up, hit her with 5 Master Sword jump slashes. Then on the last one, crouch stab so that Twinrova gets hit while magic is still coming out of your shield, and she gets hit again. You will know that you've done it if you see her on fire/ice as she is rising. 
+
+Wait 7.5 to 8 minutes for the new Twinrova to appear. 
+
+Now for the hard part. The magic will always be shot from the same spot, but Twinrova's hitbox will continue to move around the room as normal. Start by getting 2 charges of either magic that comes from the single spawn.
+
+You'll see that in the long video, the player is using hookshot to see if the Twinrova's hitbox is in the same spot as the magic. If the hookshot shoots right through the air, dodge and get back in place to check again. Once the hookshot hits the hitbox, block whatever magic comes out and kill Twinrova as normal. If the magic is the opposite of whatever you collected, try again. It is a 1/2 chance you'll get the kill which mercifully is only 1 hit.
+
+Awesome! Time to reload your previous save from before going to the desert.
+
+---
+
+### Water Temple
+
+With your save reloaded head down to Lake Hylia and open the Water Temple. Make sure you have full health, then save and enter.
+
+
+<h3 id=ootmq24 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224182.png">
+
+ <big><pre> [No Fish Here (10)](https://retroachievements.org/achievement/202089)
+_Beat the Water Temple before obtaining the Zora Tunic_</pre></big>
+You got in here with no zora tunic! Make sure you have full hearts so that you get the full 24 seconds underwater, which gives a lot of leeway. There's only one part that you need to worry about running out of breath on that will be covered in the damageless achievement, which you will do at the same time. 
+
+---
+
+
+<h3 id=ootmq25 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224190.png">
+
+ <big><pre> [Don't Slip Up! (25)](https://retroachievements.org/achievement/202097)
+_Beat the Water Temple without getting hit_</pre></big>
+
+Due to an extremely easy BK skip, this is probably the easiest damageless achievement in the game. 
+
+>[!TIP]
+>If you Z-Target, jump in the water, and make Link move, then equip iron boots, so long as you continue targeting and moving, Link will continue to swim with iron boots on.
+
+Start by using Farore's Wind to set the teleport to the entrance. 
+
+Get right next to the hall where Ruto is, then equip iron boots to drop down. While in the hallway, when your timer is at around 18-19 seconds left, unequip your iron boots to reset your timer. After the cutscene, once you surface you're safe from drowning--note that this takes 12 seconds to surface. You will not need to be underwater for this long again!
+
+Now that your timer is reset, get against the wall, Z-Target and start moving forward. While continuing to do this, pause and equip iron boots, unpause and continue to target and move forward to swim into the longshot room. Once you land, shoot the thing on the wall to spawn the chest. Now hookshot the chest and mash A to open it underwater. [ZSR video](https://www.zeldaspeedruns.com/oot/mq-dungeons/water-temple)
+
+Resurface and go back to your wind point and head into the pre-boss room. shoot the switch and longshot onto the target tower, climb it, then do [BK skip](https://www.zeldaspeedruns.com/oot/mq-dungeons/water-temple) (same link as above, bottom of the page).
+
+To do BK skip, just pull out your sword, side hop towards the boss door, jump slash, and walk forward.
+
+Morpha is very easy, just get into a corner, longshot the boss and smack it. Repeat until it's dead. As long as you stay in the corner there is no way it can hit you. If you need to, shoot the empty tentacle to despawn it and allow the actual boss to get into the closer position.
+
+---
+
+
+<h3 id=ootmq26 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224210.png">
+
+ <big><pre> [Slime Toy (25)](https://retroachievements.org/achievement/202117)
+_Defeat Morpha in less than 35 seconds_</pre></big>
+
+It is technically possible to take damage doing this which is why it's not in the route above.
+
+This works better if you have already watched the intro cutscene, just like in Forest Temple, so start the fight and save and quit, die, or play Sun's Song to reset.
+
+- Immediately get into the corner, and grab Morpha when it raises. 
+- Keep targeting it, and continuously mash the longshot button while walking around Morpha, then walk towards the corner while dragging the boss with you. 
+- Once it's in the corner, stop mashing hookshot and start swinging your sword, press forward occasionally to make sure you keep hitting it. 
+- If done right, Morpha will be stuck in the corner and get killed with plenty of time left.
+
+You can do this with either Master Sword or Biggoron Sword. It is obviously easier with Biggoron Sword, I was comfortably able to get 30 seconds with Master Sword in fight with no cutscene.
+
+
+---
+
+### Fire Temple
+
+Now that you've finished Water Temple, get fire arrows, and RBA with fire arrows on C-Right. This will give you the Fire Temple boss key! Great! 
+
+<h3 id=ootmq27 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224181.png">
+
+ <big><pre> [No Barbecue Here (25)](https://retroachievements.org/achievement/202088)
+_Beat the Fire Temple before obtaining the Goron Tunic_</pre></big>
+With Fire Arrows and the RBA'd Fire Temple boss key in hand, go ahead and scale Death Mountain. You're going to need to do a [megaflip](https://www.zeldaspeedruns.com/oot/tech/megaflip) from the upper portion to the lower area. This is not precise at all--just stand roughly where the ledge is that drops down to the heart piece, then do a megaflip down. If you feel like you're running out of time, reset your time with the grotto that'll be right in front of you, heal from the sheika statue in it as well. 
+
+According to [CycloneFN](https://retroachievements.org/user/CycloneFN) you can also jump down from here so long as you have scarecrow song:
+
+<img width="auto" height="auto" alt="Pasted image 20260611111322" src="https://github.com/user-attachments/assets/7e16684e-4c0d-4365-9af7-f33fbe80f853" />
+
+
+Once you make it down, get Bolero, reset your time if needed, then make your way into the Fire Temple save, and make a new copy of this save.
+
+>[!IMPORTANT]
+>Make a copy of this save!!! it's likely to die at least a couple times while attempting Extreme Volvagia up next, and you don't want to accidentally save over this file when you still need to do damageless.
+
+
+Luckily this is not single segment. You are allowed to die, leave, save and quit, whatever it takes to get through. Unfortunately, we will need to take damage, so we cannot do the damageless achievement yet. Get the small key in the Darunia's room, then go through the miniboss gauntlet to get your hammer.
+
+Now go back to the main room and run into the fire at the base of the stairs. You'll see that as long as you stand still, Link will be on fire, this is slowly ticking Link's health down where you can't see. Once you get down to 1/4 of 1 heart remaining, stand still and let Link burn until just before Link dies. It's kind of a tight timing that you may need to practice, I watch Link's hand after he stands up--Link will sway left then right, move just before the far end of the right sway. If you die, just run forward and try again.
+
+If you succeeded, when you enter the pre-boss room, no timer will show up! Well done!
+
+Now go to the platform where the key was and drop to the lower level, and while hugging the wall, simply [jump to the boss door](https://youtu.be/OtNH5K7Jgus?si=LUyJ1ZIi9pwcau1T). You can also do a megaflip from the edge of the opposite platform. If you mess up either, you'll die immediately in the lava.
+
+Now just kill Volvagia without taking a hit :)
+
+---
+
+<h3 id=ootmq28 /> <h3 id=ootmq29 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224185.png">
+
+ <big><pre> [Extreme Volvagia (25)](https://retroachievements.org/achievement/202092)
+_Defeat Volvagia with 3 hearts only without using the Goron Tunic and without healing once [Unequip the Goron Tunic before the fight]_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224189.png">
+
+ <big><pre> [Who Needs Hammer? (5)](https://retroachievements.org/achievement/202096)
+_Beat Volvagia without pressing any of your C-Buttons_</pre></big>
+
+We'll attempt to do these both at the same time! Enter the room and store a hammer jump slash, then start the boss fight. *ALL* attacks will need to be crouch stabs in order to win--hammer damage is **required** to stun the boss to make her vulnerable. If you mess up the hammer achievement, just attempt it again during the damageless run.
+
+It is easy to hit with a crouch stab if you are standing about 2 steps away, directly in front of the boss, then aim up. Crouch stab the vulnerable boss and repeat--it will take 4 stun-hits to win.
+
+You will need to do this damageless, which can be rough if you are not used to the fight. Here are a few tips:
+- Do not stand right next to a hole Volvagia is about to raise out of--she will do an attack as she comes up.
+- Do not approach Volvagia if you need to run across the arena, she may do a claw swipe when you are close.
+- After you hit the boss, she will do 1 of 2 attacks in the air, for both of them jump off the side of the arena--this will make Link hang off the side. 
+	- This outright skips the one where she follows  you and blows fire.
+	- On the falling rock one, hang at around the middle of the wall, and move left or right if the rocks are getting close as shrapnel can hit you.
+- Wait until the rocks stop falling until you come up from the wall.
+- *DO NOT* step in any of the lava holes, you will immediately die.
+
+Well done! Now let's reload the main save and try the damageless run.
+
+---
+
+
+<h3 id=ootmq30 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224188.png">
+
+ <big><pre> [Bro Wake Up (25)](https://retroachievements.org/achievement/202095)
+_Beat the Fire Temple without getting hit_</pre></big>
+
+Grab Fire Tunic before you begin, save, and enter the Fire Temple.
+
+First thing's first. This fire is super annoying, as long as you know it's there, it won't be an issue, but it's such a kaizo move. Climb the side walls to get around it.
+
+<img width="auto" height="auto" alt="Pasted image 20260611114401" src="https://github.com/user-attachments/assets/e2576877-2dcc-458e-aa08-24574a97bf17" />
+
+ Use Farore's wind in Darunia's room and collect the key, then enter the hammer tunnel while mashing the button for deku nuts. This will avoid the kaizo keese that's waiting for you right next to the door. Kill it and roll into the main portion of the arena.
+ 
+<img width="auto" height="auto" alt="Pasted image 20260611114612" src="https://github.com/user-attachments/assets/36605b7d-e214-42bb-9722-d9c7ebc0ad34" />
+
+
+As long as you move quick enough, the stalfos shouldn't hit you while you pass. Here's a few tips regarding stalfos:
+
+- Store a biggoron jump slash at the beginning of the fight/before the fight begins.
+- Stalfos will both attack you, unless you are targeting one of them, then only the one you are targeting will attack.
+	- The only exception to this is if the other one gets pushed against a wall--it will jump slash you from there.
+- *Always* have your shield up while fighting them. This means tapping hookshot to put your biggoron sword away, or just changing to master sword with a jump slash stored.
+- Keep a couple steps of distance--if you are too close, they can hit you over your shield. This is the case for jump slashes from them as well.
+- Only attempt to hit them when they are stunned.
+- Once you do stun on, untarget it and crouch stab it from behind. This makes it jump away from you, during which you can stun it with another deku nut.
+	- You want to crouch stab, because this allows Link to stand up quick enough to take advantage of the back jump and throw a deku nut.
+	- If the other one is too close and might hit you, just do a normal jump slash and stun it again later.
+- They will take 3 master sword jump slashes, 2 biggoron sword jump slashes, or 1 of each to kill. 
+- I find it easiest to always equip master sword, then crouch stab biggoron jump slash damage onto them. I think master sword offers a lot more flexibility while letting you keep your shield up.
+
+Once the stalfos are dead, store another biggoron jump slash if you need, then enter the next room and hold shield at the entrance (not biggoron sword "block") and wait until all the flying tiles have blown up, then use anything except hookshot to wake the iron knuckle.
+
+Killing the iron knuckle is as easy as being patient. Walk forward enough to bait an attack, backflip to dodge, then counter with a crouch stab or jump slash. Keep in mind after the armor falls off, you just need 1 more biggoron jump slash to kill it. 
+
+The flame dancer is a break compared to the previous 2 rooms. Just hookshot it down, then jump slash it with your master sword. If it runs away, wait for it to come around the other side to try again. I do not recommend following it--I have accidentally ran too close to the pillar in the middle and made Link climb it and take damage. After the final hit, backflip and put up your shield to avoid the explosion. You can also attack it at a range with arrows or hookshot.
+
+Once you kill it and collect hammer, wind back to the pre-boss room and use the jump trick you used in the previous run to get to the boss door. Since you have goron tunic now, you won't need to worry about taking damage in the lava--you'll have more than enough time to jump back to the platform.
+
+Use the same strat as above to kill Volvagia. If you missed the hammer achievement, try it again here! Otherwise, she will only take 3 hits to kill with biggoron sword.
+
+Great work! The game is almost complete, and you are officially free to pick up hearts if you want.
+
+---
+### Shadow Temple
+
+
+<h3 id=ootmq31 /> <h3 id=ootmq32 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224183.png">
+
+ <big><pre> [No Shadows Here (25)](https://retroachievements.org/achievement/202090)
+_Beat the Shadow Temple before obtaining the Lens of Truth_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224191.png">
+
+ <big><pre> [Shadow Link (25)](https://retroachievements.org/achievement/202098)
+_Beat the Shadow Temple without getting hit_</pre></big>
+
+Grab double magic, Nocturn, and save. Then head to the Shadow Temple.
+
+This one is fairly simple, you only really need lens of truth for seeing through walls if you do not know they're there, the first puzzle, and the walk to the boss door if you do not know the path.
+
+>[!NOTE]
+>We will try to do the damageless Shadow Temple at the same time as this achievement. However, this is not needed. We will need to gamble on the torch puzzle at the beginning for each attempt. If this gets frustrating, just complete the dungeon, get lens, then try damageless again. 
+
+At the beginning of the dungeon, you will need to guess which one of these torches is lit. It is *always* one of the back 3. Once you get this, you have a run going! If you mess up, simply load your save and try again.
+
+<img width="auto" height="auto" alt="Pasted image 20260611142805" src="https://github.com/user-attachments/assets/4f0e123c-2fd3-40bf-b101-85f4931c8310" />
+
+Once you get the gate open, set Farore's wind , then bomb this portion of the wall and continue through the gate you previously opened. 
+
+<img width="auto" height="auto" alt="Pasted image 20260611143204" src="https://github.com/user-attachments/assets/a802a931-7bc6-4677-b801-ae55eca8f075" />
+
+Run through the left wall next to the beamos and go to the far right corner of the room. Now back walk to start climbing down this spot on the floor.
+
+<img width="auto" height="auto" alt="Pasted image 20260611143750" src="https://github.com/user-attachments/assets/fd20869c-b9b4-40f2-b5d1-fc7c01ff6650" />
+
+
+Target and kill this skulltula and open the chest that's hiding right here.
+
+<img width="auto" height="auto" alt="Pasted image 20260611143648" src="https://github.com/user-attachments/assets/95d8c5a8-abd4-4255-b840-e651bd2a06f8" />
+
+Now return to your wind point, and go back to the wall you bombed at the beginning.
+
+Go around the center of the room, to the opposite wall, and play Song of Time between these 2 pots.
+
+<img width="auto" height="auto" alt="Pasted image 20260611144134" src="https://github.com/user-attachments/assets/751885fd-c82d-4da8-a6c9-410a07945e8b" />
+
+While standing right through the invisible wall, shoot this eye in the center of the left wall--it should be open after you hit it.
+
+<img width="auto" height="auto" alt="Pasted image 20260611144254" src="https://github.com/user-attachments/assets/1b40e105-9dd4-44fa-b95f-d71177d4343d" />
+
+Now run to the other side of the room and run through the invisible wall in the corner. As long as you keep moving, the fire will not hit you.
+
+<img width="auto" height="auto" alt="Pasted image 20260611144329" src="https://github.com/user-attachments/assets/a8682cf4-3914-437d-b61b-c5bcb2d5af92" />
+
+Kill Dead Hand and collect Hover Boots. Spawn Dead Hand by backflipping into one of the hands, and hit it with 2 biggoron jump slashes to kill. Be sure to keep a distance from it when it is going underground. Also, do not wait too long for it to walk across the room to you--meet it half way. It may just go underground when it reaches you.
+
+Return to your Wind point and drop back down to where you picked up the key. Now use [block skip](https://www.youtube.com/shorts/7EItxT5GxDg) to get down to the boat.
+Hold target for all of these steps:
+1. Get into the corner opposite of the climbable wall.
+2. Sidehop to the left 3 times.
+3. Press B to swing your sword, then hold R to bring up your shield mid swing.
+4. Repeat B -> R
+5. Press B one more time without bringing up your shield.
+6. Mash A to jump slash 2 times to get through the wall.
+
+Get onto the fairy and ride it to the port. Standing right here at the back will keep the stalfos from hitting you. This spot is pretty small and does need to be right at the back and in the center. Turn around and look at the stalfos to get them to strafe and walk off the ledge.
+
+<img width="auto" height="auto" alt="Pasted image 20260611150341" src="https://github.com/user-attachments/assets/090212cf-6266-4ba0-b7c9-73462ae9559f" />
+
+
+Knock down the bridge, and go into the pre-boss room and set Farore's Wind. Then play song of time, hit the eye, hookshot to the target, and press the button. Drop back down and roll to not take fall damage, then climb back onto the bridge from the side and cross into the invisible maze.
+
+Walk straight until you hit the wall right in front of the door, then turn left. Use arrows to kill the like like and bubble from afar. Walk straight until you hit the visible wall, then turn right and enter the room.
+
+<img width="auto" height="auto" alt="Pasted image 20260611150849" src="https://github.com/user-attachments/assets/218d5cee-40a6-4615-85e0-cdfb1527f031" />
+
+Collect the standing key from behind the jars, then come back out. Rekill the like like and bubble, then go to where the like like was, turn left to the close visible wall, then turn right to go to the locked door.
+
+Put Din's Fire, Farore's Wind, and deku nuts on your C-Buttons. Enter and take 2 steps towards the right, and immediately use Din's Fire. As soon as the animation is over, mash deku nuts and roll over to the chest. Open it and mash Wind to return to the pre-boss room.
+
+For this room, equip hover boots, and run forward until you land on a platform, then turn left about 20 degrees and run until you hit another platform. Depending on your angle, Link may begin to drop--he will catch the ledge. From here run to the boss door platform and enter.
+
+<img width="auto" height="auto" alt="Pasted image 20260612073218" src="https://github.com/user-attachments/assets/36ae54e8-d1b1-44e0-88cf-13fa3c789aac" />
+
+
+Store a biggoron sword jump slash as you are falling and make sure to equip bow. Keep hover boots on for the first arrow shot. 
+
+Once the fight starts, target one of the hands and shoot it, then unequip hover boots, and target the other hand. If the other hand turns into a fist, side hop 2-3 times to dodge. Otherwise, just shoot it mid attack to stun it. Now face between the hands and get another arrow ready. Just before/just as the hands are passing you, shoot to stun the boss, crouch stab 3 times to kill it.
+
+Great job! Now let's reload the save, go through the temple again, and set Farore's Wind at the pre-boss room, get ice arrows, and return.
+
+---
+
+<h3 id=ootmq33 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224192.png">
+
+ <big><pre> [Relax (3)](https://retroachievements.org/achievement/202099)
+_Freeze the Bongo Bongo's hands_</pre></big>
+Just shoot the Bongo Bongo hands with ice arrows. :)
+
+---
+
+<h3 id=ootmq34 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224557.png">
+
+ <big><pre> [Shadow Specialist (25)](https://retroachievements.org/achievement/202465)
+_Defeat Bongo Bongo in less than 18 seconds_</pre></big>
+
+This is probably the tightest speed kill in the set. But there is a strat: 
+
+Thanks to [CycloneFN](https://retroachievements.org/user/CycloneFN) for the strat and [BlueyLewis](https://retroachievements.org/user/BlueyLewis) for [recording it](https://youtu.be/YY79slFR20k)
+
+Store a biggoron jump slash as you are falling, and unequip hover boots. 
+- Start the fight by walking right (this makes it change direction) and immediately targeting and shooting the right hand with an ice arrow.
+- Then turn, and manually shoot an ice arrow at where the eye will be.
+- Finally, walk up and crouch stab it 5 times to kill it.
+
+This is easier said than done. Those arrow shots really do need to be immediate. Without ice arrows it's immensely tight, I was only able to do it once in about 20 tries with a time of 17.96. Good luck!
 
 ---
 <h1 id=Credits>
