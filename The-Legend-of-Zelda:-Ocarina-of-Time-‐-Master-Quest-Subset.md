@@ -43,6 +43,7 @@ As for achievement routing, we will start with the B-less run since it is the mo
 >- Collect all 12 songs
 >- Collect all 6 medallions
 >- Complete all 6 trials at Ganon's Castle
+>- **DO NOT** even collect Nayru's Love
 
 
 <h3 id="Run1" />
@@ -1155,7 +1156,7 @@ Grab double magic, Nocturn, and save. Then head to the Shadow Temple.
 This one is fairly simple, you only really need lens of truth for seeing through walls if you do not know they're there, the first puzzle, and the walk to the boss door if you do not know the path.
 
 >[!NOTE]
->We will try to do the damageless Shadow Temple at the same time as this achievement. However, this is not needed. We will need to gamble on the torch puzzle at the beginning for each attempt. If this gets frustrating, just complete the dungeon, get lens, then try damageless again. 
+>We will try to do the damageless Shadow Temple at the same time as the lensless achievement. However, this is not needed. We will need to gamble on the torch puzzle at the beginning for each attempt. If this gets frustrating, just complete the dungeon, get lens while earning the [Bottom Line](#ootmq35) achievement, then try damageless again. 
 
 At the beginning of the dungeon, you will need to guess which one of these torches is lit. It is *always* one of the back 3. Once you get this, you have a run going! If you mess up, simply load your save and try again.
 
@@ -1214,12 +1215,12 @@ Collect the standing key from behind the jars, then come back out. Rekill the li
 
 Put Din's Fire, Farore's Wind, and deku nuts on your C-Buttons. Enter and take 2 steps towards the right, and immediately use Din's Fire. As soon as the animation is over, mash deku nuts and roll over to the chest. Open it and mash Wind to return to the pre-boss room.
 
-For this room, equip hover boots, and run forward until you land on a platform, then turn left about 20 degrees and run until you hit another platform. Depending on your angle, Link may begin to drop--he will catch the ledge. From here run to the boss door platform and enter.
+For this room, equip hover boots, and run forward until you land on a platform, then turn left about 20 degrees (see below) and run until you hit another platform. Depending on your angle, Link may begin to drop--he will catch the ledge. From here run to the boss door platform and enter.
 
 <img width="auto" height="auto" alt="Pasted image 20260612073218" src="https://github.com/user-attachments/assets/36ae54e8-d1b1-44e0-88cf-13fa3c789aac" />
 
+Turn about this much from the first platform you land on. Run straight from here, then after landing on the far platform close to the boss door, turn and run to the boss door platform.
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/80dc40e7-5ab2-4e80-9510-8df266334688" />
-
 
 Store a biggoron sword jump slash as you are falling and make sure to equip bow. Keep hover boots on for the first arrow shot. 
 
@@ -1254,6 +1255,683 @@ Store a biggoron jump slash as you are falling, and unequip hover boots.
 - Finally, walk up and crouch stab it 5 times to kill it.
 
 This is easier said than done. Those arrow shots really do need to be immediate. Without ice arrows it's immensely tight, I was only able to do it once in about 20 tries with a time of 17.96. Good luck!
+
+---
+
+### Bottom of the Well
+
+<h3 id=ootmq35 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224341.png">
+
+ <big><pre> [Bottom Line (10)](https://retroachievements.org/achievement/202235)
+_Beat the Bottom of the Well without getting hit_</pre></big>
+
+With Shadow Temple completed, (or at least the lensless run completed), we can now go do Bottom of the Well damageless. 
+
+In the context of this achievement, "beat" refers to collecting the Lens of Truth, which is not too hard to do in this version of well! But there are a couple surprises we'll need to be aware of.
+
+Open the dungeon, save, then enter. Run past the redead at the beginning, since it's crouching, there's no way it will get to you in time.
+
+There are no bubbles or invisible skulltulas in Master Quest Well, so just run around to the opposite side and play Zelda's Lullaby to open the gates.
+
+Turn around and enter the gate, then go left to the cage and hit the switch on the wall to open a door. Go through the door you just opened, and follow the wall to get the key. Return to the main room and set Farore's Wind.
+
+<img width="auto" height="auto" alt="Pasted image 20260612080034" src="https://github.com/user-attachments/assets/a9a40e93-4391-4fe8-aea0-d08ee85a35d1" />
+
+
+Turn left, and go immediately out into the hall. Turn left again and go straight to the wall and turn right to crawl through the hole. Open the door with the switch on the wall, and get deku nuts ready. Open the door and mash through Navi's text, take a step forward, and throw a deku nut right away to stun the floor master. You should hear if it was actually stunned or not, if not turn your camera and decide if you want to try again or just run past. Sprint through the room to the locked door and go through before a wall master falls.
+
+Bomb the debris in the corner and step on the switch then return to your Wind point. Now drop down the hole in the center of the room that you opened. 
+
+>[!WARNING]
+>From this point on there are constant wall masters, keep moving to dodge them! If done correctly, you should only see 2.
+
+Step on the switch to spawn the Lens chest, then wait for this rock to pass. You will need to dodge one wall master while doing this.
+
+<img width="auto" height="auto" alt="Pasted image 20260612080712" src="https://github.com/user-attachments/assets/b22be080-c38d-4e70-aaaa-9ce3c40d23c8" />
+
+
+Now enter the hall where the rock blew up right in front of and get where you can see all the redeads and play Sun's Song to stun them. If you do not have that, use Din's Fire twice to kill them all. Open the chest to get your achievement!
+
+---
+
+### Spirit Temple Part 2
+
+<h3 id=ootmq36 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224193.png">
+
+ <big><pre> [The Spiritual Boy (50)](https://retroachievements.org/achievement/202100)
+_Beat the entire Spirit Temple without getting hit. You can take damage at the Desert Colossus. (See comment)_</pre></big>
+
+Now back to Spirit Temple! Save inside gerudo fortress, and go through the desert however you feel like, then arrive and collect Requiem. 
+
+For this route, we're going to skip all of Child's section. If you RBA'd black/green gauntlets this will be even safer since you can just hookshot up into the ceiling of the main room, but this route will assume you did not.
+
+Your first trick will be to get through the geyser on the right side of the room. Stand about right here in front of it, pull out hammer, and crouch stab the wall.
+
+<img width="auto" height="auto" alt="Pasted image 20260612081721" src="https://github.com/user-attachments/assets/ceb7ecc0-a65d-44ce-b3ce-d3c812f93873" />
+
+
+Pause on the first frame Link moves and equip hover boots. Unpause and Link should blast through the geyser. If Link does not go all the way through, run forward to get out and try again. You need to do this, otherwise Link will void out in the ceiling and take damage.
+
+Go through the middle door in the back, set Farore's Wind and return. There are wall masters in that room, so be quick!
+
+Now, back in the main room, collect all the silver rupees, shoot the switches on the walls, and collect all the chests in the room for 2 keys and some bombchus.
+
+Go back to your wind point and run to the other side of the room. Let a wall master fall, then get into the corner in front of the climbable wall and aim your longshot right to the top of the wall.
+
+<img width="auto" height="auto" alt="Pasted image 20260612082530" src="https://github.com/user-attachments/assets/45241a28-7814-4387-912a-f8b708175d1d" />
+
+
+Link will clip through the gate, and you'll be able to run to the door. Avoid the stalfos that spawn when you get up there.
+
+>[!NOTE]
+>If you fail the clip, the stalfos will spawn and make it very dangerous to go up there. Simply leave the room and re-enter to despawn them and try again.
+
+Now you'll be on the adult side of the dungeon, great! Climb half way up the first set of stairs and wait for the floor master to throw itself over the edge down to the center.
+
+If you came from the center floor thanks to black gauntlets and do not have scarecrow song, simply go up the Child side, watch out for this flying pot, and longshot onto the floor master on the adult side (or torch if it jumped off somehow).
+
+<img width="auto" height="auto" alt="Pasted image 20260612083003" src="https://github.com/user-attachments/assets/6601fb43-00c0-452a-99f7-cdd376230c74" />
+
+
+Go up and through the locked door and the Adult side, and watch out for this fire.
+
+<img width="auto" height="auto" alt="Pasted image 20260612083048" src="https://github.com/user-attachments/assets/829c2054-cf17-4001-bd8c-f4a11d5c458f" />
+
+
+Stun all the beamos with a deku nut, then kill them 1 by 1. Finally, carefully clear the puzzle in this room, set Farore's Wind, and go through the far door.
+
+immediately stun both dinolfos with deku nuts, then stand between them and charge a brown spin attack with biggoron sword. If placed correctly, this should hit them both 2 times and kill them in 1 attack. If not, stun them again and kill them each with master sword jump attacks. 
+
+>[!WARNING]
+>DO NOT ever directly attack dinolfos if they are not stunned. There's an extremely high chance they will dodge and counter attack. Releasing your spin attack after their stun wears off is fine.
+
+Attack the chest, **DO NOT** open the chest, and go through the door. Walk up to the middle level and let the invisible floor master jump above you and fall to the lower level, then kill it with a jump slash and quick spin to kill the spawns. Pull out lens to see them if needed.
+
+Continue in to the Iron Knuckle. See [Bro Wake Up](#ootmq30) for tips on fighting these if needed.
+
+Get your Mirror Shield and return to the dinolfos room. The floor master will not have respawned, but the dinolfos did. Kill them the same way as before. Open the door on the other side of the room and immediately pull out ocarina to play Sun's Song, or use Din's Fire twice immediately to take care of this gibdo waiting for you.
+
+<img width="auto" height="auto" alt="Pasted image 20260612084215" src="https://github.com/user-attachments/assets/061b8654-5b53-4a26-b9bf-626196549d20" />
+
+
+Collect the boss key, then return to your Wind point in the beamos room. Now turn right and open the locked door. Immediately run to the corner in the opposite side of the room, pull out bow and aim up. There will be 4 fire keese, all of which will eventually see and attack you. Kill them in order of distance, only changing target if one of the higher ones starts diving at you first.
+
+Now collect all the silver rupees. You will not take fall damage in this room, unless you grab the wall and do not roll. Dropping without grabbing the wall will not cause fall damage, and you can always roll to stay safe.
+
+Run by the slug and through the door, then play Zelda's Lullaby to open the next door. Use your hammer on the crate in the corner to open into the mirror hall. There are no flying pots here like there are in the base game.
+
+Stand in the doorway and kill the bubble with arrows, then the torch slug. Now walk into the first room and kill the bubble in the next room with arrows again, and get your deku nuts and biggoron sword ready for the dinolfos in the last room. You'll see it from about the middle of the last hall right here.
+
+<img width="auto" height="auto" alt="Pasted image 20260612085140" src="https://github.com/user-attachments/assets/701db922-ab86-453a-a1ec-20b5456c368d" />
+
+
+Now that all the enemies are dead, go back and activate the sun to turn off the fire around the last mirror, push the mirror into place, then the one under the sun into place and head down to the elevator.
+
+Lower yourself, then break the face, and wait for the wall master to fall. You should have enough time to just hookshot to the gate, but better safe than sorry.
+
+>[!NOTE]
+>If you somehow lowered the elevator without riding it down, jump down and *roll* to not take fall damage. Hookshotting down will make you take fall damage.
+
+The Iron Knuckle pre-boss is just a normal Iron Knuckle with more health.
+
+Twinrova is just a normal fight. Just sit in a corner and shield without targeting whenever one begins charging a magic shot. If you can't see the one charging magic, or she's too close, just keep running to avoid the magic and subsequent giant AoE damage spot. Phase 2, just block all the magic and you will never take damage.
+
+Congratulations on doing all the main dungeons! Now off to Ganon's Castle!
+
+---
+
+### Ganon's Castle
+
+<h3 id=ootmq37 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224194.png">
+
+ <big><pre> [Pff, Let Me Show How Strong I Am (100)](https://retroachievements.org/achievement/202101)
+_Beat all six trials in Ganon's Castle without getting hit_</pre></big>
+Collect light arrows, buy a magic potion, refill deku nuts, arrows and bombs, and activate the rainbow bridge then save.
+
+Enter the castle and kill the 2 bubbles with arrows, then the 2 armors statues with bombchus or bombs. Kill them quickly after the activate or they may find their way off the pillars they are on. Now activate the Iron Knuckle with an arrow and kill it.
+
+The trials are a little rough, particularly forest and fire, so we'll get those out of the way as soon as possible.
+
+If you ever need to reload on supplies, there are several business scrubs behind an invisible wall under the bridge. Enter the room and activate them all with hammer if needed.
+
+#### Forest Trial
+Enter the trial and kill the stalfos. Collect your key, then go into the next room.
+
+This will be the path we take.
+
+<img width="auto" height="auto" alt="Pasted image 20260612091442" src="https://github.com/user-attachments/assets/6fbf144f-7ef2-4ecd-af1a-f23b59f3be5e" />
+
+
+Wait until the beamos on platform 1 is turning away *AND* the wind is blowing, then step out into the wind with hover boots on to get pushed over there. Stun the beamos with a deku nut (DO NOT kill it, the head is very likely to hit you), and while it is stunned throw a bomb at the beamos on platform 2. Jump over to where it was after its head explodes and before the first beamos gets unstunned. Throw a bomb at the beamos on platform 3 and wait for it to explode before jumping over, and finally repeat once more on platform 4. Stand on platform 4 with iron boots and play Song of Time several times to get the armos statue to drop onto the switch and open the door.
+
+>[!TIP]
+>If you skipped iron boots, just get onto platform 4 while the fan is not blowing. After each time playing Song of Time, Link will fall and grab onto the ledge. DO NOT climb back up until the wind stops or Link may be blown into the void.
+
+Great! Now onto the Spirit Trial.
+
+#### Spirit Trial
+
+Enter and immediately kill both fire keese with arrows, then the torch slug. Now pull out hammer, aim between the chairs about right here, and jump slash to activate the switch. No Iron Knuckle needed!
+
+<img width="auto" height="auto" alt="Pasted image 20260612093912" src="https://github.com/user-attachments/assets/e786a78e-c3d9-4283-bd2f-e7669e34f5af" />
+
+
+Enter the room and kill the bubble with arrows, then open the door with a bombchu. Enter, and do not move. Now kill this bubble with arrows. Kill the gibdo and both both redeads by stunning them all with Sun's Song then stepping into the center and using Din's Fire twice. Now shoot the web on the ceiling with fire arrows, and activate this sun, and the one on the opposite wall from it, and open those 2 chests. Then activate the sun behind the spirit medallion symbol above the door to open it.
+
+<img width="auto" height="auto" alt="Pasted image 20260612094323" src="https://github.com/user-attachments/assets/fe6e934b-32e8-438c-86c2-acf92be08621" />
+
+<img width="auto" height="auto" alt="Pasted image 20260612094407" src="https://github.com/user-attachments/assets/4be04692-c5fb-400f-ad5e-dd4e8d74958b" />
+
+
+Great! Now with golden gauntlets, head over to the Fire Trial.
+
+#### Fire Trial
+
+Start by jumping onto this moving block, then putting on hover boots and going over to this block.
+
+<img width="auto" height="auto" alt="Pasted image 20260612092645" src="https://github.com/user-attachments/assets/42d18b12-b02d-4032-8181-540af43f24d4" />
+
+
+Stand in just next to the middle, target, and backflip as soon as it reaches its peak height to get the silver rupee. Only attempt to grab the rupee once per jump. After grabbing it, wait until the platform you're standing on is low, and this platform is moving towards you to attempt to run to it. There's a chance Link will grab onto the ledge and climb up, and if it moves the other way, Link will take damage from the fire.
+
+<img width="auto" height="auto" alt="Pasted image 20260612092611" src="https://github.com/user-attachments/assets/42640709-c6de-4e36-9214-b63275604c8a" />
+
+
+Kill the beamos by throwing bombs from the moving block, then climb up, throw the rock, and collect the silver rupee. Now **unequip hover boots** and jump back down to the moving block. While moving back and forth, hookshot onto the target tower, then jump onto the other moving block behind it. While still on the block, use hammer to flip the slugs and hop onto the platform they're on. Kill them and throw the rock and hookshot back onto the upper portion of the target on the target tower and climb up.
+
+It's very important to not wear hover boots here. Now roll jump from there straight onto the middle block, then at the peak of the elevation, roll jump again straight to the final silver rupee. 
+
+<img width="auto" height="auto" alt="Pasted image 20260612093521" src="https://github.com/user-attachments/assets/abb1cfd6-3ed4-47b1-8040-717359fe9edf" />
+
+
+Half way done and finished with the hard ones! Onto the Water Trial.
+
+#### Water Trial
+
+Run to the opposite side of the geyser and immediately use Din's Fire to kill all 3 freezards in one shot.
+
+<img width="auto" height="auto" alt="Pasted image 20260612094659" src="https://github.com/user-attachments/assets/72af1cd3-13e4-410c-9a4a-201331955375" />
+
+
+Now throw a bomb at the dead hand (it might take 2) to deactivate the geyser and grab 3 blue fires. Do not approach the dead hand to avoid falling icicles.
+
+<img width="auto" height="auto" alt="Pasted image 20260612094843" src="https://github.com/user-attachments/assets/5c2629a9-a4b8-4705-ac3d-1f9a7b74450a" />
+
+
+Now melt the ice around the door and go through. Pull out your bow and kill both flying keese, then both keese on the rocks (including an invisible one).
+
+<img width="auto" height="auto" alt="Pasted image 20260612095036" src="https://github.com/user-attachments/assets/da5a93de-fb64-4f68-936f-c8ec1a53c906" />
+
+
+Collect all the silver rupees on the ground (including the one in the block pit) before doing the block puzzle and grabbing the last one. Note that you can melt the ice next to the door by dropping blue fire in the wall right here.
+
+<img width="auto" height="auto" alt="Pasted image 20260612095231" src="https://github.com/user-attachments/assets/2862fe60-e8c4-4344-987e-372b779b1cf3" />
+
+
+2 left! Let's go to the Shadow Trial next.
+
+#### Shadow Trial
+
+Start by shooting the bubble, then the bomb flower. Hookshot onto the that just spawned, put on hover boots, and pull out lens to see the moving platform. 
+
+Get on it, and collect the silver rupee, and hover over to the bomb flower for the other silver rupee. 
+
+Now hover over to the platform with the beamos. If it targets you, block the laser with your mirror shield. Kill it, then light the torch and head over to the other platform. 
+
+Stun both beamos with deku nuts as you jump over then kill them both. **DO NOT** drop a bomb between them, there's a good chance it will blow prematurely and damage you--just stand off to the side and throw a bomb at one of them and it will probably kill both.
+
+Shoot the eye on the wall of the other platform behind you and collect your key. DO NOT stand where the chest will fall or Link will void out.
+
+Pull out your lens to reveal the path going to the last beamos, follow it until there's a straight path and drop 2 bombchus to kill the last beamos and collect the silver rupee. 
+
+Longshot back to the small key chest, and follow the invisible path to the final silver rupee. Roll at it with hover boots on as the guillotine is raising. As long as you are rolling towards the door, Link will collect the silver rupee with no issue. If you are rolling from the other side somehow, Link will fall and void.
+
+Now off to the Light Trial. Almost done!
+
+#### Light Trial
+
+Enter and immediately stun the Dinolfos with deku nuts and kill it with a brown charge biggoron spin attack. Then kill both the torch slugs if they are still alive.
+
+Go through the door, then go through the locked door, then without moving from the first spot, C-Up and aim right here.
+
+<img width="auto" height="auto" alt="Pasted image 20260612100723" src="https://github.com/user-attachments/assets/543a1e24-c24e-4d4b-9b8c-b8c028c66c5d" />
+
+
+Drop a bombchu to kill the beamos, them hookshot up to where it was. If the bombchu misses, leave and re-enter--you don't know if the bombchu will make its way around to you somehow. DO NOT just run around and follow the rock, there are fire walls that block the way.
+
+Now face the locked door and wait until the rock passes to jump down and open it.
+
+<img width="auto" height="auto" alt="Pasted image 20260612100933" src="https://github.com/user-attachments/assets/3e1e6944-7e2e-4871-acdf-3c84db3f886c" />
+
+
+Activate the switch in the right side torch with a spin attack then go through the wall.
+
+Awesome job! Time to finish out the game with a victory lap against Ganon.
+
+---
+
+<h3 id=ootmq38 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224195.png">
+
+ <big><pre> [Little Mouse (25)](https://retroachievements.org/achievement/202102)
+_After finishing the barrier, beat the rest of the game without getting hit_</pre></big>
+Resupply deku nuts and biggoron knife if needed, save, then enter the main tower.
+
+Sprint straight through the keese room and enter the first door.
+
+Just like we've done before, stun both dinolfos with a deku nut and kill them both with a brown charge biggoron spin attack. If either survive, stun them again and finish them off with a quick spin or jump slash.
+
+Store a biggoron jump slash and go onto the next room. Kill the stalfos just like you did during  [Bro Wake Up](#ootmq30) making sure to not step into the fire, and collect the boss key. For this stalfos room, I find it useful to stun only the left stalfos as it is spawning, running behind it, crouch stabbing, then immediately stunning it again and killing it. This makes it just a 1v1 with the other stalfos.
+
+With a biggoron jump slash still stored, go into the next room. Wake one of the iron knuckles up with an arrow, then kill it and wake the other to kill it as well.
+
+Now onto Ganondorf.
+
+#### Ganondorf
+
+Start the fight by immediately running to the edge of the arena and storing a biggoron jump slash.
+
+Now get an empty bottle into Link's hand and wait for Ganondorf to start charging an orb, immediately jump to the center platform right underneath him, and swing a bottle half a second after the orb is thrown. As long as you hit it back, it will hit Ganondorf 9 times out of 10. To avoid the possibility of a counter attack, run to the right after you hit it, and if it is reflected, jump back to the outer ring and repeat.
+
+Once Ganondorf it stunned, hit him with 5 crouch stabs to kill him. If you do not get the 1 cycle, sit in the corner and block the orbs with your mirror shield until Ganondorf starts charging the giant attack. Shoot him with a light arrow while he is charging, then get your last hit or two in to kill him.
+
+#### Tower Escape
+
+Contrary to popular belief, this portion is not RNG! 
+
+Outdoor rocks are on a timer, as long as you are running straight to the door the entire time you are outside, you will not get hit. Even if you wait for Zelda at the door.
+
+Indoor rocks are all proximity activated at specific spots, all marked here. Just run close enough to Zelda to get her to run, then avoid these spots.
+
+first indoor room:
+
+<img width="auto" height="auto" alt="Pasted image 20260612103633" src="https://github.com/user-attachments/assets/66513b74-97cb-44c9-bcda-ef9a722f2f1c" />
+
+
+There are no falling rocks in the second indoor room, just follow Zelda around the rubble on the ground.
+
+There are no falling rocks in the third indoor room either. It is the most difficult stalfos fight in the game since the arena is so small. Just do your best to focus on 1 at a time.
+
+fourth indoor room:
+
+<img width="auto" height="auto" alt="Pasted image 20260612104151" src="https://github.com/user-attachments/assets/934e2b84-08df-4be4-ac67-b8b63efe8fe9" />
+
+<img width="auto" height="auto" alt="Pasted image 20260612104226" src="https://github.com/user-attachments/assets/c8408ff4-f803-4138-9ca3-508942d292cb" />
+
+<img width="auto" height="auto" alt="Pasted image 20260612104307" src="https://github.com/user-attachments/assets/193af70f-e778-48dd-83ef-2eefeb887da8" />
+
+final room:
+
+<img width="auto" height="auto" alt="Pasted image 20260612104513" src="https://github.com/user-attachments/assets/1c8bfcc8-6062-4931-b229-ab5126041a5f" />
+
+#### Ganon
+
+Ganon is a very easy last boss. Just roll between his legs and spin attack or deku nut his tail. Take it slow and this should be a piece of cake.
+
+Congratulations! You've beaten the game! Now that you have a complete save, let's finish the "Bank" achievements.
+
+---
+### Bank
+
+To set up your save, max out your arrows, get full magic, buy 4 green potions, then empty your wallet and save. You'll be reloading this save between each achievement as it's a lot easier to do this than empty your wallet between each one. Thanks to [CycloneFN](https://retroachievements.org/user/CycloneFN) for most of these methods.
+
+
+---
+
+<h3 id=ootmq39 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224200.png">
+
+ <big><pre> [Bank - Tree (10)](https://retroachievements.org/achievement/202107)
+_Find 500 Rupees in the Deku Tree in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+
+Enter Great Deku Tree as adult. I did so with [this method](https://www.youtube.com/watch?v=SBg6Wg4dmVY). Now kill the 2 keese in the main room with light arrows, leave the room and re-enter, from the slingshot room and set Farore's Wind. Kill them again, then warp back, reset wind, and repeat until you've killed 10 keese total.
+
+---
+
+<h3 id=ootmq40 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224201.png">
+
+ <big><pre> [Bank - Cavern (10)](https://retroachievements.org/achievement/202108)
+_Find 500 Rupees in Dodongo's Cavern in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+Enter the back area of the dungeon, then make your way to the lizalfos spawn. Slash it once with biggoron sword, then shoot it with a light arrow. Leave and re-enter. You can set Wind at the door next to the armos statues. Do this 10 times.
+
+---
+
+<h3 id=ootmq41 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224202.png">
+
+ <big><pre> [Bank - Belly (10)](https://retroachievements.org/achievement/202109)
+_Find 500 Rupees in Jabu Jabu's Belly in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+This is the only one you will be Child for. Go to the pre-boss room, the set Farore's Wind, and kill both like likes with a stored deku stick jump slash (stun them with boomerang). Warp back to reload them, and repeat until you eventually get all your rupees.
+
+---
+
+<h3 id=ootmq42 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224203.png">
+
+ <big><pre> [Bank - Forest (10)](https://retroachievements.org/achievement/202110)
+_Find 500 Rupees in the Forest Temple in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+Kill both bubbles in the room just before the twisted hallway with light arrows. Enter the hall and exit to reload them. Kill 10 total.
+
+---
+
+<h3 id=ootmq43 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224204.png">
+
+ <big><pre> [Bank - Fire (10)](https://retroachievements.org/achievement/202111)
+_Find 500 Rupees in the Fire Temple in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+
+In the large maze room where there are boulders in non-Master Quest, run around the room and spawn the lizalfos. Slash them once with biggoron sword then kill them with light arrows. There are 4 that spawn in the room, leave and re-enter to respawn them. Kill 10 total.
+
+---
+
+<h3 id=ootmq44 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224205.png">
+
+ <big><pre> [Bank - Water (10)](https://retroachievements.org/achievement/202112)
+_Find 500 Rupees in the Water Temple in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+Set the water the the middle, set Farore's Wind after exiting the inner central room, go to the opposite side of the pillar and enter the hallway that you need to press the button to go into (with the skulltula you need Din's Fire for), there are 2 Lizalfos. Slash once with biggoron sword then kill with a light arrow, recall with wind to respawn them. Kill 10 total.
+
+---
+
+<h3 id=ootmq45 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224206.png">
+
+ <big><pre> [Bank - Shadow (10)](https://retroachievements.org/achievement/202113)
+_Find 500 Rupees in the Shadow Temple in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+In the room with all the invisible walls, kill the bubble with light arrows on the way to the boss key room. Then kill the 4 keese with light arrows in the boss key room. Repeat once to kill 10 enemies total.
+
+---
+
+<h3 id=ootmq46 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224207.png">
+
+ <big><pre> [Bank - Desert (10)](https://retroachievements.org/achievement/202114)
+_Find 500 Rupees in the Desert Colosus in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+Stand in front of the Spirit Temple right here and wait for the guays that infinitely respawn. Shoot them with light arrows. Kill 10 total.
+
+<img width="auto" height="auto" alt="Pasted image 20260612111938" src="https://github.com/user-attachments/assets/92204d52-4e33-4a51-a828-83e3fec7fcd1" />
+
+
+---
+
+<h3 id=ootmq47 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224208.png">
+
+ <big><pre> [Bank - Woods (10)](https://retroachievements.org/achievement/202115)
+_Find 500 Rupees in the Lost Woods in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+
+Enter Lost Woods as adult from Kokiri Forest, go left and kill the Skull Kid. Play Sun's Song and repeat 2 more times.
+
+---
+
+<h3 id=ootmq48 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224209.png">
+
+ <big><pre> [Bank - City (10)](https://retroachievements.org/achievement/202116)
+_Find 500 Rupees in the Goron's City in one session [Starts when you get the Giant's Wallet and 00 Rupees]_</pre></big>
+
+Enter from Death Mountain. Collect the rupees in all the chests in the boulder maze room, then play Sun's Song and repeatedly collect the red rupee in this pot until you have the achievement.
+
+<img width="auto" height="auto" alt="Pasted image 20260612105510" src="https://github.com/user-attachments/assets/7f0c9bc2-0701-4f22-8653-df36ec7d4bba" />
+
+
+---
+
+A quick reminded to collect the rest of your golden skulltulas if you have not yet!
+
+Well done in completing the majority of the achievements in the game, including the dry bank ones. You have one difficult one left, and one that should be a victory lap with all the knowledge and skill you've accumulated up until now. Let's go!
+
+<h3 id=Run3 />
+
+---
+
+## Deathless
+
+
+This section will cover the following achievements:
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the table of contents</summary>
+<ol>
+<li><a href="#ootmq49"><sub><img src="https://media.retroachievements.org/Badge/224176.png" height="24" width="24" ></sub> Child of Hyrule</a></li>
+<li><a href="#ootmq50"><sub><img src="https://media.retroachievements.org/Badge/224196.png" height="24" width="24" ></sub> 3 Star Survivalist</a></li>
+  </ol>
+
+</details>
+
+
+We'll be combining these two achievements here since they go hand in hand. If you complete Child damageless, there's a good chance you can do the rest of the game deathless! Just remember to not collect any hearts and keep these in mind.
+
+>[!IMPORTANT]
+>There are 2 full game achievements and 1 full game leaderboard. While many skips are legal, each require that you:
+>- Collect all 12 songs
+>- Collect all 6 medallions
+>- Complete all 6 trials at Ganon's Castle
+>- **DO NOT** even collect Nayru's Love
+
+---
+
+<h3 id=ootmq49 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224176.png">
+
+ <big><pre> [Child of Hyrule (100)](https://retroachievements.org/achievement/202083)
+_After starting the game, beat all 3 dungeons with Child Link and reach the Master Sword without getting hit_</pre></big>
+
+### Child
+
+For the first section we'll do the entire Child section damageless. This completes when you pull the Master Sword. There are 2 routes you can choose between. The first is the one we followed above for individual dungeons:
+
+Forest Escape > Zelda's Lullaby > Saria's Song > Dodongo's Cavern > Magic > Deku Tree > Jabu Jabu > Master Sword
+
+This has the positive that it allows to get magic for Great Deku Tree and Jabu Jabu which is nice, but it contains a lot of potentially dangerous chores. It is possible to do this:
+
+Deku Tree > Jabu Jabu > Dodongo's Cavern > Master Sword
+
+This is the route we'll take here. It cuts out Saria's Song entirely as well as the trip up to magic. We'll also add in only Zelda's Lullaby after Deku Tree so that you don't get locked out of Saria's Song once you become adult, and because it's safe.
+
+>[!NOTE]
+> The run starts when you first step into Kokiri Forest meaning you can save after the opening cutscene. There is also a pot in Link's house that is visible if you save and quit. You can break this pot for a green rupee every time you save and quit. You'll likely be doing several resets. If you aren't up for another full run, you can grind rupees for a bit and make subsequent attempts a tiny bit quicker.
+
+<img width="auto" height="auto" alt="Pasted image 20260612131927" src="https://github.com/user-attachments/assets/b364f2f3-9416-483b-9a42-6fba9f56e4d1" />
+
+
+The only danger in the first part of the game is this boulder before reaching the Kokiri Sword,
+
+<img width="auto" height="auto" alt="Pasted image 20260612132041" src="https://github.com/user-attachments/assets/0ec2c098-982a-4511-a8a2-7c7060efb4a2" />
+
+And these Deku Babas directly before the Great Deku Tree that spawn right about here.
+
+<img width="auto" height="auto" alt="Pasted image 20260612132246" src="https://github.com/user-attachments/assets/3d09bbd5-63ce-4ae1-9db9-b35eb503ad0e" />
+
+Realistically, the only way you lose a run to these is if you have fast forward on and are on autopilot. Which has happened to me plenty of times.
+
+Before actually entering Great Deku Tree, try to get at least 10 Deku Nuts and just get the 3 deku sticks from these babas.
+
+---
+
+#### Great Deku Tree
+
+Unfortunately Slingshot is required to complete Child, so we need to scale the Great Deku Tree this time.
+
+Go up the ladder to your left at the entrance, then throw a deku nut here to remove the kaizo keese that's waiting for you at the other side of this platform.
+
+<img width="auto" height="auto" alt="Pasted image 20260612132530" src="https://github.com/user-attachments/assets/a8b79dba-2b5c-4d46-8f99-d070fe7c7b72" />
+
+
+Run towards the climbable wall and start climbing it as soon as you can. This avoids the baby gohmas. 
+
+Deku nut stun and kill the keese waiting on the torch, then light the torch and enter. 
+
+In the slingshot room, stand right here on the second raised platform to throw a deku nut and kill both eggs in the alcove where the chest will be, then turn around 180 degrees to kill all 3 eggs on the other ledge. Finally, if you need to, reraise and jump to the third platform and throw a final deku nut to kill the final egg on the wall. 
+
+If you're out of deku nuts, put up your shield and kill the deku baba when it's in a cooldown from its attack animation. As long as it doesn't go stiff, kill it for more deku nuts.
+
+Grab slingshot, then exit the room while mashing your deku nut button to stun the keese that respawned on the torch.
+
+<img width="auto" height="auto" alt="Pasted image 20260612133217" src="https://github.com/user-attachments/assets/dc41bb65-b180-4dc2-82e8-d488f7a1106f" />
+
+Kill the deku baba next to the jump with your sling and jump down to open the web.
+
+In this room kill the giant deku baba with slingshot, jump up just like you did in the [Farore's Son](#ootmq8) achievement. Stun the business scrub so that it won't bother you, and solve the rest of the floor like you would had you gone all the way around BF1. Kill all the babas with sling. 
+
+Finish the dungeon off like you did in the [Farore's Son](#ootmq8) achievement.
+
+---
+#### Chores
+
+Now head out, get your ocarina, and get Zelda's Lullaby. 
+
+You should be able to backwalk straight to Castle Town, but if it becomes night before you make it, stand on the dirt path until morning to prevent skullchildren from spawning.
+
+<img width="auto" height="auto" alt="Pasted image 20260612134149" src="https://github.com/user-attachments/assets/bd270d5e-4c23-4b63-8193-341e9032d903" />
+
+Return to Lost Woods by going through Kokariko Village and scaling Death Mountain up to Goron City. 
+
+On the first path, as long as you stay on the opposite wall of the tektites, none will hit you. Be wary of the one hiding on top of the ledge at the end of the first slope (and the one that I killed to take this screenshot that would have been behind me).
+
+<img width="auto" height="auto" alt="Pasted image 20260612134720" src="https://github.com/user-attachments/assets/4d591fa3-1e4a-400c-9f8f-ba89f346c131" />
+
+Continue up and wait on this ledge until this rolling goron passes you.
+
+<img width="auto" height="auto" alt="Pasted image 20260612134822" src="https://github.com/user-attachments/assets/308d41a8-6c54-4df9-bed4-4ca37f4c2537" />
+
+
+Once inside Goron City, double check to make sure the rolling goron isn't anywhere near you, then jump down 1 level at a time to avoid fall damage.
+
+<img width="auto" height="auto" alt="Pasted image 20260612135008" src="https://github.com/user-attachments/assets/a299bb4d-042a-4eeb-855d-ae89268eef71" />
+
+
+Get a burning deku stick from Darunia's room and bring it to light the bomb flowers in the Lost Woods tunnel. Keeping it alive by using it on torches.
+
+Enter Lost Woods, them perform any version of  [forest escape]( https://www.zeldaspeedruns.com/oot/majorsb/forest-escape) to get to Zora's River, then enter Zora's Domain.
+
+Refill your deku nuts and sticks if you need. Then, get your silver scale, then bottle, then enter Jabu Jabu's Belly.
+
+Make sure not to dive too far to the left, Like can take fall damage if he lands on this:
+
+<img width="auto" height="auto" alt="Pasted image 20260612135740" src="https://github.com/user-attachments/assets/f0786238-d590-46fd-8057-133ae5591707" />
+
+---
+
+#### Jabu Jabu's Belly
+
+This part is the exact same as [Nayru's Son](#ootmq11) with a couple small differences:
+
+1. Do your best to only use 2 bombchus here, you will need at least 5 for Dodongo's Cavern--the more room for error, the better.
+2. You don't have Din's Fire so you need to solve this room. **Store a deku stick jump slash**, then shoot a cow on the wall to spawn a like like. Stun it with boomerang, then crouch stab kill it. Repeat on the other cow.
+
+<img width="auto" height="auto" alt="Pasted image 20260612140135" src="https://github.com/user-attachments/assets/73fe7b54-04e7-4789-a637-437b4ad8ed71" />
+
+3. You don't have Farore's Wind, so you'll need to walk back to Ruto. Remember to hug the wall to dodge the lizalfos on the way out, and make sure you fall down the correct hole!
+
+<img width="auto" height="auto" alt="Pasted image 20260612140409" src="https://github.com/user-attachments/assets/ded58020-0112-4b06-bab8-8feeaab50dcb" />
+
+
+The rest of the dungeon is the exact same. 
+
+---
+At this point in full game runs, I would get RBA here with empty bottle on C-Right to get a bottle in the 3rd bottle position, then buy a red potion in Zora Shop to get a bottle in the 4th bottle position so that I wouldn't need to get any more bottles later in the run. Note that if you put a poe in C-Right you can refill your bombchus. *DO NOT* get RBA with anything else on C-Right or you'll write it over with a bottle and lose that item.
+
+<img width="auto" height="auto" alt="Pasted image 20260612141235" src="https://github.com/user-attachments/assets/4e42d211-2b7c-40d0-a395-86a683e9466e" />
+
+
+Now that you've killed Barinade and collected the Sapphire, go back through Lost Woods to Goron City and jump from the bomb flower down to Dodongo's Cavern. Just towards the giant rock and roll to not take fall damage.
+
+<img width="auto" height="auto" alt="Pasted image 20260612141357" src="https://github.com/user-attachments/assets/80858ea0-a1fe-4df3-a7d5-608f4e5d5e63" />
+
+Take a few steps back and drop a bombchu to open the dungeon.
+
+---
+
+#### Dodongo's Cavern
+
+Use a bombchu to open the dungeon's first wall. I like to stand a few steps away and wait for the 6th flash to drop it. Always target shield drop and keep your shield up to avoid any damage.
+
+Walk forward onto the bridge to get the navi text, then drop town and hug this wall to walk over to the ladder on the other side of the ledge.
+
+<img width="auto" height="auto" alt="Pasted image 20260612141612" src="https://github.com/user-attachments/assets/c95643c0-3dc6-4121-b2dd-9e3ca0837f3c" />
+
+
+Don't waste a bombchu on the rock, instead go to the bombable wall and drop another bombchu to open it. Go in and snipe the flying keese, then stand right here and drop a bombchu to destroy the rock.
+
+<img width="auto" height="auto" alt="Pasted image 20260612141749" src="https://github.com/user-attachments/assets/2329cf0c-899d-44e6-8dc9-f0723e43e40b" />
+
+
+Also avoid the skulltula while you make your way to the door.
+
+<img width="auto" height="auto" alt="Pasted image 20260612141834" src="https://github.com/user-attachments/assets/3b51bf7f-4f63-4feb-a4c3-55cc70854df3" />
+
+
+Enter the door, and use deku nuts to stun the baby dodongos. 
+
+Start the miniboss and store a deku stick jump slash. You should be able to crouch right in front of where the lizalfos will jump to and crouch stab them as they land on the platform. If you miss, just back up and deku nut stun them before attacking. They'll take 2 hits each to kill.
+
+<img width="auto" height="auto" alt="Pasted image 20260612142040" src="https://github.com/user-attachments/assets/0bbe3fa8-0961-4aa5-b526-4fcccaf7d191" />
+
+
+After you kill the second one, *WAIT* until the door opens to start moving. I have made Link fall into the lava by losing momentum during the door opening cutscene.
+
+Enter the last room before the bombs and drop a bombchu at about right here after 4-5 flashes. This one is extremely lenient since you just need to blow up any of those bombs:
+
+<img width="auto" height="auto" alt="Pasted image 20260612142159" src="https://github.com/user-attachments/assets/f27aedff-61a5-4ed7-a241-6765f5f53aa2" />
+
+
+Collect your bomb bag and complete the rest of the dungeon the same way as [Din's Son](#ootmq5).
+
+---
+
+#### Final section
+
+At this point, don't even risk it. Deku nut the tektites the rest of the way down Death Mountain until you get to Kokariko Village, then go to the castle and collect the Ocarina of Time. Head into the Temple of Time and open the door to the Master Sword. The achievement will pop when Navi sees the sword.
+
+Well done! This was definitely the hardest achievement in the game. After many attempts at full game damageless for the leaderboard, this is the route I ultimately stuck to that I found most consistent by far. 
+
+The only thing I would add to the run keeping a full game run in mind is that I would collect magic, Din's Fire, and Farore's Wind before becoming adult since it's just nice to have Din's Fire. I would also Navi Dive into [Bottom of the Well](#ootmq35) for Lens of Truth.
+
+---
+
+<h3 id=ootmq50 />
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224196.png">
+
+ <big><pre> [3 Star Survivalist (100)](https://retroachievements.org/achievement/202103)
+_Beat the game in one session with 3 Hearts without dying [Fairy in Bottle banned, Nayru's Love too]_</pre></big>
+
+Well you just finished Child without even getting hit, now time for a victory lap as Adult! Iron Knuckles, Ganondorf, and Ganon can all kill you in 1 hit. Luckily double defense is not prohibited in this section. In order to get that at the beginning of adult, perform RBA and catch a fish on B with adult pocket cuckoo on C-Right. This will give you black gauntlets that work like golden gauntlets. You'll be able to get double defense right away! It also grants you adult's wallet for biggoron knife.
+
+This combined with your knowledge of all the damageless routes through the dungeons should make this a walk in the park for you! Good luck in finishing the game! Once you finish the dungeons do a final checklist to make sure you have:
+
+- All 6 medallions
+- All 12 songs
+- Ganon's Castle Trials completed.
+
+The indicator will appear when you've collected the boss key for Ganon's Castle. Good luck! You're almost there!
+
+Here are a few more tips from what I learned doing the damageless run for the leaderboards.
+
+If you continue in the trading sequence, catching a fish on B with Cojiro in C-Right will give you biggest bomb bag, and catching bugs with poachers knife on C-Right will give you Nocturn, Serenade, and Prelude! (it will also delete Saria's Song and Sun's Song, which is part of why we didn't grab those earlier). That means you can get early hover boots, making Fire Temple even easier, and you don't need to do Ice Cavern to get all the songs!
+
+I would then run the dungeons in this order:
+[Forest Temple](#ootmq15)
+[Water Temple](#ootmq25)
+[Shadow Temple](#ootmq32)
+[Fire Temple](#ootmq30)
+[Spirit Temple](#ootmq36)
+
+Which I felt like gave me the best chance for success. The only differences in the guides above are that I would go all the way to get bow in Forest Temple using the first two tricks on [this page](https://www.zeldaspeedruns.com/oot/mq-dungeons/forest-temple).
+
+I would need to [clip into Lakeside Laboratory](https://www.zeldaspeedruns.com/oot/region/lake-hylia#clip-into-lakeside-laboratory) to get into Water Temple, then use a [bomb push spell dive](https://www.zeldaspeedruns.com/oot/tech/cutscene-diving#spell-dive) in Water Temple to get to the longshot. (Note that the page does not mention it, but shows it in the video: backflip dropping the bomb is required for that trick to work). I would then [jump to the longshot room](https://www.zeldaspeedruns.com/oot/dungeon-tricks/water-temple#early-key-in-the-f1-water-switch-room) from the top. If I missed this trick I would Wind back to the entrance, drop down to the middle floor, set the water to the middle level, spell dive again, and collect longshot that way.
+
+I would use hover boots in Fire Temple instead of a megaflip or the wall jump.
+
+I would hookshot into the ceiling, using the intended route in Spirit Temple because I had black gauntlets.
+
+After all that I would collect all the songs I skipped, do trials, then kill ganon.
+
+Congratulations!!! You've completed one of the most difficult Zelda subsets. I hope you had as much fun learning and running this set as I did. Display your badge proudly, you earned it!
+
 
 ---
 <h1 id=Credits>
