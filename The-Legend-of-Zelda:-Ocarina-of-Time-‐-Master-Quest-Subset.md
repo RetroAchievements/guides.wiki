@@ -1218,6 +1218,8 @@ For this room, equip hover boots, and run forward until you land on a platform, 
 
 <img width="auto" height="auto" alt="Pasted image 20260612073218" src="https://github.com/user-attachments/assets/36ae54e8-d1b1-44e0-88cf-13fa3c789aac" />
 
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/80dc40e7-5ab2-4e80-9510-8df266334688" />
+
 
 Store a biggoron sword jump slash as you are falling and make sure to equip bow. Keep hover boots on for the first arrow shot. 
 
