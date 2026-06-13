@@ -1767,6 +1767,8 @@ Deku nut stun and kill the keese waiting on the torch, then light the torch and 
 
 In the slingshot room, stand right here on the second raised platform to throw a deku nut and kill both eggs in the alcove where the chest will be, then turn around 180 degrees to kill all 3 eggs on the other ledge. Finally, if you need to, reraise and jump to the third platform and throw a final deku nut to kill the final egg on the wall. 
 
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/22eb832e-cffa-438e-949c-3d472d372730" />
+
 If you're out of deku nuts, put up your shield and kill the deku baba when it's in a cooldown from its attack animation. As long as it doesn't go stiff, kill it for more deku nuts.
 
 Grab slingshot, then exit the room while mashing your deku nut button to stun the keese that respawned on the torch.
