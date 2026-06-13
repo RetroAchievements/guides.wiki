@@ -33,7 +33,7 @@ A source of information you can use in the game is Jinx’s shop. Browse through
 * **Sweets:** candy, cookie, ice cream
 * **Fruit and Veg.:** cherry, corn, squash
 * **Meat:** turkey, pepperoni pizza, hamburger
-* **Grains:** rice (I never saw this as a monster drop, so I assume it’s exclusive to Jinx’s shop)
+* **Grains:** rice
 * **Reading:** book, grand grimoire, scroll, document
 * **Exercise:** dumbbell, jump rope, boxing gloves, soccer ball, bicycle, frisbee
 * **Toys:** toy car, toy tank, video games, magic hat, catapult
@@ -45,6 +45,8 @@ A source of information you can use in the game is Jinx’s shop. Browse through
 Of these items, only the treasure chest and gift box are not available from Jinx. They have a very low chance to be dropped by defeated monsters, with the chest spawning two random items, and the gift box giving direct benefits for Ellie. Furthermore, I have seen claims that the magic hat, catapult, camera, and toy tank increase the meter for Surprises, but I haven’t verified this. I did try feeding Chomp corn for an evolution that wanted Grains, and apparently it made progress on the meter. I’m certain it works because I never fed him rice in my playthrough.
 
 As you can see, the information for what items make progress is poorly documented. If anyone verifies any particular items for a given category, or if there’s a better resource out there that I can refer to, please send me a PM on RA so I can update this section.
+
+**_ADDENDUM:_** I think I figured out the discrepancy here. It's not just the child form's preferences that contribute to its evolution meter - it's also the parent form's. For instance, if you want to evolve Adult Chomp from Seeker to Warlock, the parent form's preferences of art and toys as well as the child form's preference for surprises will all contribute to unlocking Warlock. This is why you may have made progress with a child form if the parent form consumed any items that it likes but the child didn't ask for.
 
 # CHOMP’S EVOLUTIONS
 
