@@ -80,7 +80,7 @@ As you can see, Baby likes to do a lot of reading, as well as one of Teenager’
 
 Teenager is very fussy about what items he wants. He won’t want any items from a category – he’ll actually want a specific item, and only that item. This makes unlocking Spitter a pain in the ass because not many enemies drop ice cream, so you’d want to buy it from Jinx. In fact, Jinx will be a major supplier of items for Teenager to consume, so expect to farm loads of money.
 
-Elite Guard has a unique condition where Petdozer will still gain progression towards that evolution by fighting monsters. The trouble is that it takes a ridiculously long time to do so. The best bet is to mix up the items you give him, as well as let him take damage from the lasers in Ethan's section of the dungeon. If Chomp reaches level 30 prior to unlocking Elite Guard, using damage to increase the evolution meter will not work, so be careful.
+Elite Guard has a unique condition where Petdozer will still gain progression towards that evolution by fighting monsters. The trouble is that it takes a ridiculously long time to do so. The best bet is to mix up the items you give him, as well as let him take damage from the lasers in Ethan's section of the dungeon. If Petdozer reaches level 30 prior to unlocking Elite Guard, using damage to increase the evolution meter will not work, so be careful.
 
 **Adult**
 
