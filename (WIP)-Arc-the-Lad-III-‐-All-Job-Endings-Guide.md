@@ -1059,7 +1059,7 @@ Complete Job 100 - Find the Missing Daughter!
 
 Accept this job at the Paltos Guild and head to the Rochefort Manor.  Sebastian will explain what is going on.  From there talk to people in Paltos to find out Anrietta went to Paysus.  Head there to get a lead that she went to Amaidar Temple.  Watch a cutscene and then head to the Spell Institute.  After that you hit a wall and decide to go back to Rochefort Manor.  At that point in Anrietta's room is someone who definitely doesn't belong there.  Alec offers to return her home.  After that, he'll head to the Ruined City.  There will be an easy battle and then some choices to make.
 
-If you failed or missed any of Anrietta's jobs or did not give her the flower in job 90, the choices don't matter.  No matter what you say at the next choice she'll return home.  If you have succeeded at all her jobs and gave her the flower then there are two ways to succeed at this join.  At the first question say that it will worry Sebastian.  The other way is to pick "Are you serious?" and then refuse to let her join Alec.
+If you failed or missed any of Anrietta's jobs or did not give her the flower in job 90, the choices don't matter.  No matter what you say at the next choice she'll return home.  If you have succeeded at all her jobs and gave her the flower then there are two ways to succeed at this.  At the first question say that it will worry Sebastian.  The other way is to pick "Are you serious?" and then refuse to let her join Alec.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698584.png">
 
