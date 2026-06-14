@@ -22,7 +22,7 @@ Let’s use another form in Chomp’s adult phase as a further example. He start
 
 Carelessly feeding Chomp too much stuff that gives him lots of EXP without unlocking the two forms is a bad idea. All of his forms have a maximum level of 30, after which no progress can be made on the evolution meters anymore. I had not understood this aspect of the gameplay, which caused me to miss out on an evolution late into the game because I had leveled one of Chomp’s parent forms to level 30 before unlocking the child form. Take care not to make the same mistake that I did.
 
-As long as you understand this premise, then the rest should be smooth sailing. Balance out the leveling for Chomp’s various forms, dedicating more levels to forms who have had all of their child forms unlocked so you don’t accidentally screw yourself over. As long as everything is done correctly, you will unlock every form, and thus make additional progress towards improving all of the skills that is available to each one.
+As long as you understand this premise, then the rest should be smooth sailing. Balance out the leveling for Chomp’s various forms, dedicating more levels to forms who have had all of their child forms unlocked so you don’t accidentally screw yourself over. As long as everything is done correctly, you will unlock every form, and thus make additional progress towards improving all of the skills that are available to each one.
 
 # FOOD & ITEM CATEGORIES
 
