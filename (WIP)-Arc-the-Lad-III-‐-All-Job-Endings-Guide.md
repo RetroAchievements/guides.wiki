@@ -201,7 +201,7 @@ Complete Job 15 - Recover the Strange UFO.
 
 Progression, cannot be failed.  After accepting the job, head to the shop and you'll talk to Baguda.  After listening to him explain about the UFO, head over to Karkado Mountains.  After a scene, win a battle and then bring the object back to Baguda to complete the job.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579114.png>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579114.png">
 
 ```
 With a Bit Less Poison Next Time Please [5]
