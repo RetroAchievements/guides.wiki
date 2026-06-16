@@ -192,6 +192,42 @@ Fail to complete Job 14 - Corelia Pass Monster Mashing.
 
 Same as above, but lose the battle instead.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579020.png">
+
+```
+One Weird Collector [5]
+Complete Job 15 - Recover the Strange UFO.
+```
+
+Progression, cannot be failed.  After accepting the job, head to the shop and you'll talk to Baguda.  After listening to him explain about the UFO, head over to Karkado Mountains.  After a scene, win a battle and then bring the object back to Baguda to complete the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579114.png>
+
+```
+With a Bit Less Poison Next Time Please [5]
+Complete Job 16 - A Nut in the Basement.
+```
+
+Accept the job and head to the pub.  After some scenes, Alec will be advised to go to Monaire's shop.  Talk to her and bring her back to the pub.  She'll then advise to give the nut a Vigor Seed.  If you don't have one, head to the shop where Baguda was in the last job and buy one.  Give it to the nut and then he's fine, but it turns out you got some drunk monsters to deal with now.  Defeat them to complete the job.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579207.png">
+
+```
+One Beast of a Job [2]
+Complete Job 17 - A Playmate for Paundit
+```
+
+Make sure to save before starting this because it's very easy to fail this one in error.  Accept the job, head to Lieza's Ranch and agree to take Paundit to Karkado Mountains.  Paundit will find some buddies to play with.  Problem is, they all look alike and you have to figure out which one to take back to Lieza.  Another issue, they go off screen while playing so you can't watch and keep track of them.  It's unknown if this is random or not, but the easiest to reason out was the first.  The dog that doesn't say anything was Paundit, which was the third one.  After that, it's random guessing though oddly it seems Lutz is better at guessing than Theo.  If you still fail to figure it out, eventually there will be just one dog moving in a tired or drunk manner.  That one should be Paundit, but again it's unknown if this is random which is why saving is recommended.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579486.png">
+
+```
+A Bridge to Inspiration [5]
+Complete Job 18 - Bodyguard for the Troubled Painter.
+```
+
+Accept the job, head to the inn and find out Girth left without his escort. Head to Astorny Bridge to find him.  Once arriving, monsters will attack.  Win the battle and the job is completed.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
