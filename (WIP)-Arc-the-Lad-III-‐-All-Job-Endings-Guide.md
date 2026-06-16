@@ -237,10 +237,10 @@ Complete Job 19 - See the Little Roc.
 
 Accept the job and then head to the Monster Society.  Len is the girl hanging out in there to trade with.  She wants to see a Little Roc, thing is she doesn't know what kind of Roc it is.  First the party heads to Corelia Pass to see the Rocs, but those aren't it.  Still they are attacking so the battle has to be won.  Then the party heads to Noalis Forest for the Crimsom Rocs.  Of course they also attack.  Win that battle to complete the job.
 
-<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/700733.png">
 
 ```
-Dang Smelly Birds [3
+Dang Smelly Birds [3]
 Finish Job 19 - See the Little Roc with moderate success.
 ```
 
