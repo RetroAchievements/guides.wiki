@@ -228,6 +228,24 @@ Complete Job 18 - Bodyguard for the Troubled Painter.
 
 Accept the job, head to the inn and find out Girth left without his escort. Head to Astorny Bridge to find him.  Once arriving, monsters will attack.  Win the battle and the job is completed.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579487.png">
+
+```
+Seeing the Not so Little Roc [5]
+Complete Job 19 - See the Little Roc.
+```
+
+Accept the job and then head to the Monster Society.  Len is the girl hanging out in there to trade with.  She wants to see a Little Roc, thing is she doesn't know what kind of Roc it is.  First the party heads to Corelia Pass to see the Rocs, but those aren't it.  Still they are attacking so the battle has to be won.  Then the party heads to Noalis Forest for the Crimsom Rocs.  Of course they also attack.  Win that battle to complete the job.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+Dang Smelly Birds [3
+Finish Job 19 - See the Little Roc with moderate success.
+```
+
+Same as above, but lose the battle against the Crimson Rocs after winning against the Rocs.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
