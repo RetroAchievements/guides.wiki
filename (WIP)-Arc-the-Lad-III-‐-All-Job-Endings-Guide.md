@@ -246,6 +246,52 @@ Finish Job 19 - See the Little Roc with moderate success.
 
 Same as above, but lose the battle against the Crimson Rocs after winning against the Rocs.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579773.png">
+
+```
+A Rare One Way Trip [5]
+Complete Job 20 - Appraisal of a Mysterious Object.
+```
+
+Make sure you've completed all other jobs and everything you want to do in Forestamore for now.  This job will void all incomplete jobs and the team won't be returning to Forestamore until disc 2.  Accept the job, then head over to the item shop and go talk to Baguda.  The party then finds out there is no ship to Gislem and they have to figure out a way to get there.  Next go to the Monster Society.
+
+The chief has an means, but wants three cards in exchange that aren't from monsters found in Forestamore.  These will be added to your monster book.
+
+1. Wild Hemo-ji - Len, the girl obsessed with Crimson Rocs has one and wants a Crimson Roc card.  Head to Noalis Forest and cardish one then trade with her.
+
+2. Slime - A man walking around the Monster Society has a tip that a sailor has one.  Head to the port and that is correct.  You'll need to help with the cargo loading though.  Complete a minigame and you'll win the Slime card.  You have as many tries as needed for progression, but for A Perfect Accounting you need to get it right on the first try so make sure to save before your first attempt.
+
+3. Dandelion - Visit Hannah in Vernica and she'll advise that Dandelions can be found at the Great Scar.  Head there and there will be a battle that includes one.  Have Theo Cardish it and you'll have the card.
+
+After this head back to the society to get the card.  Now you need to figure out a way to use it because this one doesn't work like normal cards.  Lieza will be able to help here, so take the card to her.  The game will warn one last time that this is a point of no return, say you're ready to go and you'll see a FMV and then be in North Sulatro.  Head a bit south to find Society Village and the Item Society is right by the entrance.  Deliver the object and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/580078.png">
+
+```
+A Rather Small Population [5]
+Complete Job 21 - Gislem Census.
+```
+
+After completing the previous job this is the only one available so accept it.  It's also progression so you can't fail it.  It's pretty easy too, you just have to talk to everyone in Gislem.  Make sure to enter every building, including the Academy branch and the Danger Dome.  In the Inn, make sure to check the rooms too. This will let you meet Gislem's various residents.  There are 31 in total and the achievement has a counter to let you know how close you are.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/580921.png">
+
+```
+Iron With a Heart of Love [5]
+Complete Job 22 - Help the Troubled Customer.
+```
+
+Accept the job and head over to the Inn.  Talk to the innkeper and then head to the first room.  After your chat with the woman, head to the Danger Dome.  Look for the person by the door on top with a spear and talk to him.  You'll have to bet an item, if it is not worth much he'll object and you have to try again.  An iron weapon should suffice.  Theo will fight solo against him and must win.  After that head back to the inn.  The party gives the woman the spear, but they get the impression something is still wrong.  They head back to the Danger Dome again and now find someone talking about a spear they stole.  Theo again will fight to win it back.  Win and get an Iron Spear.  Give it to the woman and she'll be satisfied.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/580924.png">
+
+```
+Of Mice and Assassins [5]
+Complete Job 23 - Power Plant Chief's Crisis.
+```
+
+Accept the job and head to Society Village.  The Power Plant is towards the north.  Enter and Melt will be right inside.  Watch a few cutscenes and then a battle will ensue.  Win the battle and the job is completed.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
