@@ -301,6 +301,24 @@ Complete Job 24 - Wilderness Monster Mashing
 
 Accept this job, head to the Sabi Wilds.  There the party will meet up with Alba and his team.  Alba proposes a contest to beat the monsters faster than him.  If you want to get The Best Hunter, don't take the handicap he offers.  To complete the job, Alec's team must win faster than Alba's team did.  If you don't take the handicap, that is 3 turns or less.  This will be tricky because the monsters are spread out and most have high defense.  It would be advised to make sure to have the best gear, some useful cards and be leveled up.  The scorpions are level 17, so you want to be there or higher.  The Danger Dome is a great source of gear and you can get better than what will be able to be purchased until later in the game with some persistence.  Alec having a sword is also a good idea since he frequently counters attacks when equipped with one.  That is worth the small loss to his attack power and generally he should only use spears when you don't want him to counter.
 
+<img align="left" width="72" height="72" src="https://retroachievements.org/manage/achievements/514387/edit">
+
+```
+A Dangerously Draining Experiment [5]
+Complete Job 25 - Traveling Merchant's Tonic Test.
+```
+
+Accept the job and head to Galecki Falls in the north.  The party will meet up with a merchant who wants them to test a tonic.  They all test it and then monsters appear.  The party will need to beat the monsters, except now the tonic is making them weaker instead of stronger.  So the battle has to be won while HP and MP are draining each turn.  Alec's Cure won't be of as much use here since he'll eventually run out of MP if the battle goes too long.  The key here is to use consumables as needed, use AoE attacks where possible while you have MP and make good use of Theo's Summon ability.  Win and the job will the completed.  After that to get Free is the Best Price, refuse to pay and the items are obtained for free.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/701941.png">
+
+```
+A Tiring Experiment [2]
+Finish Job 25 - Traveling Merchant's Tonic Test with moderate success.
+```
+
+Same as above but lose the battle which may happen naturally if you can win quickly.  After that, the party gets the same offer of items, except this time instead of being weapons it's a lot of healing consumables.  Refuse to pay and they are obtained for free still.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
