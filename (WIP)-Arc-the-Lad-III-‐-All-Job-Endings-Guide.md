@@ -346,7 +346,7 @@ Complete Job 28 -Clean up Galecki Falls.
 
 Here you can put the guide (text, GIFs, and videos) for the achievement.
 
-<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/586214.png">
 
 ```
 A Fruity Defeat [3]
