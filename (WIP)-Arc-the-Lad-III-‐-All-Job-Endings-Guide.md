@@ -42,7 +42,16 @@ Special Delivery! [5]
 Complete Job 3 - Supplies for Hunter Jay.
 ```
 
-This is a rare optional job that has no way of failing it.  Jay will patiently wait as long as needed for the items to be brought to him.  How nice of him!
+Accept the job and then head to either Lukae Riverbank or Kiska Marsh.  At the first location there will be a battle, win it.  After that go to the other location to find Jay and deliver the items.  If by chance you don't have the items, he'll remind you of what they are and you can return to get them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/702290.png">
+
+```
+A Timely Rescue [2]
+Finish Job 3 - Supplies for Hunter Jay with moderate success.
+```
+
+Same as above, but lose the battle in the first location you head to.  At that location deliver the supplies.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575256.png">
 
