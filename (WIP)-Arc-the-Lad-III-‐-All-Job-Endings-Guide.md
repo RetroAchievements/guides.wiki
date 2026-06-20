@@ -319,6 +319,60 @@ Finish Job 25 - Traveling Merchant's Tonic Test with moderate success.
 
 Same as above but lose the battle which may happen naturally if you can win quickly.  After that, the party gets the same offer of items, except this time instead of being weapons it's a lot of healing consumables.  Refuse to pay and they are obtained for free still.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/582461.png">
+
+```
+Southern Inhospitality for the Bandits [5]
+Complete Job 26 - Escort to the Ruined City
+```
+
+Accept the job and head to the orphanage.  Only the kids will be present and they ask for an escort to the Ruined City.  Alec agrees after being worn down a bit.  While there some bandits attack.  Win the battle.  Alec brings them back and as he's leaving the bandits return.  Win against them again and the job is complete.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/582462.png">
+
+```
+Tough as the Alloy [5]
+Complete Job 27 - Get a Valuable Synthesis Item
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/586213.png">
+
+```
+Rain Falls on the Bandits [5]
+Complete Job 28 -Clean up Galecki Falls.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+A Fruity Defeat [3]
+Fail to complete Job 28 -Clean up Galecki Falls.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/588660.png">
+
+```
+No Longer Secret [5]
+Complete Job 29 -Search for the Secret Fruit
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/588659.png">
+
+```
+Special Delivery [Points]
+Fail to complete Job 29 -Search for the Secret Fruit
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
