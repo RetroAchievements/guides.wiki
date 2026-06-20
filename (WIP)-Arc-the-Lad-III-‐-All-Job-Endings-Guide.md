@@ -436,7 +436,68 @@ Fail to complete Job 33 - Another Power Plant Crisis.
 
 Here you can put the guide (text, GIFs, and videos) for the achievement.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/596526.png">
 
+```
+The Better Trader [5]
+Complete Job 34 - Bazaar Item Contest.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/596527.png">
+
+```
+The Inefficient Trade [3]
+Fail to complete Job 34 - Bazaar Item Contest.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601146.png">
+
+```
+Quickest to the Center [5]
+Complete Job 35 - Crash Site Monster Bash.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601147.png">
+
+```
+Back to Square One [2]
+Fail to complete Job 35 - Crash Site Monster Bash.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601148.png">
+
+```
+Slow and Steady Didn't Win the Race [5]
+Finish Job 35 - Crash Site Monster Bash with moderate success.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602905.png">
+
+```
+Charming and Unbreakable [5]
+Complete Job 36 - Discover the Charm's Power.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602904.png">
+
+```
+Far Too Unbreakable [2]
+Finish Job 36 - Discover the Charm's Power with moderate success.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
@@ -527,6 +588,69 @@ Finish Job 41 - Friends for Danny with moderate success.
 ```
 
 Lose the battle to protect the kids from the bandits.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617071.png">
+
+```
+A Punishment to Suit the Crime [5]
+Complete Job 42 - A Request from Tosh.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617072.png">
+
+```
+Arrived Too Late [3]
+Finish Job 42 - A Request from Tosh with moderate success.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617736.png">
+
+```
+Fragments of Friendship [5]
+Complete Job 43 - Gislem Gift Courier.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617758.png">
+
+```
+What is the Opposite? [3]
+Fail to complete Job 43 - Gislem Gift Courier.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617759.png">
+
+```
+A Bright Rainbow [5]
+Complete Job 44 - Chase the Gang Away.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617760.png">
+
+```
+Little Raindrops Make Great Fruit [3]
+Fail to complete Job 44 - Chase the Gang Away
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617761.png">
+
+```
+An Important Delivery [5]
+Complete Job 45 - Take Information to the Library.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/634829.png">
 
