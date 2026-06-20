@@ -36,7 +36,7 @@ When you're free to roam around Podunk, head to the Cemetery and enter the grave
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241299.png"> | Lucky Guess| Find Pippi without checking any other coffin | 5 | Missable |
 
-The correct coffin is the top-left one.
+The correct coffin is the bottom-left one.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
