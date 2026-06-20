@@ -373,6 +373,71 @@ Fail to complete Job 29 -Search for the Secret Fruit
 
 Here you can put the guide (text, GIFs, and videos) for the achievement.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589375.png">
+
+```
+Saved in the Falls [5]
+Complete Job 30 - Monster Invasion!
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589376.png">
+
+```
+Saved in the City [2]
+Fail to complete Job 30 - Monster Invasion!
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590137.png">
+
+```
+A Very Lucky Win [3]
+Complete Job 31 - Synthesis Tournament Partner.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590138.png">
+
+```
+Never Giving Up! [2]
+Fail to complete Job 31 - Synthesis Tournament Partner
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590393.png">
+
+```
+A New Town and a Familiar Old Face [10]
+Complete Job 32 - Bazaar Synthesis Item Sale.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590621.png">
+
+```
+Foiled the Plan [5]
+Complete Job 33 - Another Power Plant Crisis.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590622.png">
+
+```
+Lyor Saves the Day [4]
+Fail to complete Job 33 - Another Power Plant Crisis.
+```
+
+Here you can put the guide (text, GIFs, and videos) for the achievement.
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
 ```
