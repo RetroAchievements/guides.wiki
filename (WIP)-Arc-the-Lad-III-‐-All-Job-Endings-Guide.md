@@ -511,7 +511,7 @@ Charming and Unbreakable [5]
 Complete Job 36 - Discover the Charm's Power.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Remember Dorvan?  Well this job involves some of his family and just like him they want Alec's party to test some crazy thing they discovered.  This time it's a charm that ends up taking away your ability to use normal attacks.  Win the battle under these conditions to complete the job.  Having some cards will definitely help a lot here as will Lutz's Fatal Dagger.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602904.png">
 
@@ -520,7 +520,7 @@ Far Too Unbreakable [2]
 Finish Job 36 - Discover the Charm's Power with moderate success.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but lose the battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
 
@@ -601,7 +601,7 @@ New Bonds [5]
 Complete Job 41 - Friends for Danny. 
 ```
 
-Win the battle to protect the kids from the bandits.
+Accept the job and head to the Orphanage.  Talk to Danny after Kulara explains the situation.  Alec's responses to Danny don't matter much here.  Then speak with his foster parents at the inn.  After that head to the Ruined City and Alec's team will have to protect the kids fromn some bandits.  Win the battle and the job is complete.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/616654.png">
 
@@ -610,7 +610,7 @@ A Slap in the Face [3]
 Finish Job 41 - Friends for Danny with moderate success. 
 ```
 
-Lose the battle to protect the kids from the bandits.
+Same as above, but lose the battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617071.png">
 
@@ -619,7 +619,7 @@ A Punishment to Suit the Crime [5]
 Complete Job 42 - A Request from Tosh.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and then speak with Tosh.  Talk to the people in the Weapon, Item and Monster Societies along with the Innkepper and Bartender at the pub.  Once you have done this, Alec will say he should report to Tosh, do so and Tosh will join him.  Next you have to actually catch the guy in the act which means you need to get a step ahead of him, but if you take too long Tosh will get impatient.  The guard goes in the order of Item Society, Pub, Monster Society, Weapon Society, and then the Inn.  So if you find out he left for the Monster Society your next stop is the Weapon Society.  Once you confront him it will be suggested to lure him to the Hell Plain.  Check the fenced in area in the SW of town to find him.  Then you'll go to the Hell Plain and the guard will arrive with some goons.  A battle will ensue and Tosh is a required member of the party, win it and then there will be a choice to make.  Choice doesn't matter in regards to completion but it will determine how Tosh deals with the man.  Pick whatever you want, but Hold a Grudge is more amusing and satisfying.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617072.png">
 
@@ -628,7 +628,7 @@ Arrived Too Late [3]
 Finish Job 42 - A Request from Tosh with moderate success.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but lost the battle after luring the guard to the Hell Plain.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617736.png">
 
