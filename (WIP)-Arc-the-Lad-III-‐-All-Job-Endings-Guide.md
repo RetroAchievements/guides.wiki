@@ -1433,7 +1433,7 @@ Answer all of them correctly and Theo will be the sole winner and obtain a Card 
 
 ```
 The Last Dance [3]
-Complete Job 100 - Find the Missing Daughter!
+Complete Job 100 - Find the Missing Daughter! with the best possible variant by not losing the battle with the bandits.
 ```
 
 Accept this job at the Paltos Guild and head to the Rochefort Manor.  Sebastian will explain what is going on.  From there talk to people in Paltos to find out Anrietta went to Paysus.  Head there to get a lead that she went to Amaidar Temple.  Watch a cutscene and then head to the Spell Institute.  After that you hit a wall and decide to go back to Rochefort Manor.  At that point in Anrietta's room is someone who definitely doesn't belong there.  Alec offers to return her home.  After that, he'll head to the Ruined City.  There will be an easy battle and then some choices to make.
@@ -1446,10 +1446,10 @@ Note: This job can still be completed despite losing against the bandits oddly e
 
 ```
 Adding to the Team [3]
-Complete Job 100 - Find the Missing Daughter! with the best possible variant by not losing the battle with the bandits.
+Fail to complete Job 100 - Find the Missing Daughter!
 ```
 
-This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  With this, Anrietta is now a permanent addition to the party.
+This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  If these conditions are not met, it is impossible to fail this job.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  With this, Anrietta is now a permanent addition to the party.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698695.png">
 
