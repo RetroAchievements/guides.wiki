@@ -456,7 +456,17 @@ The Better Trader [5]
 Complete Job 34 - Bazaar Item Contest.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and then head to the Bazaar.  Lutz will volunteer to do this (not like you can deny him).  Lutz will have to compete against Alba to win the contest.  The key is to get the best item possible but to do so normally would take more trades than allowed.  The key to this is that after completing one trade, Alba will trade a knife for a special item.  Do this trade.
+
+So the order will be as follows:
+
+1. Trade the herb for a Memory Plant or Power Jelly
+2. Trade that item for either a Bronze Dagger or Butcher Knife.
+3. Trade for Alba's special item which is an Apple Extract.
+4. Trade the apple for a Big Bomb.
+5. Trade the Big Bomb for a Silver Blade.
+
+Then talk to the contest administrator to complete the contest.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/596527.png">
 
@@ -465,7 +475,7 @@ The Inefficient Trade [3]
 Fail to complete Job 34 - Bazaar Item Contest.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but talk to the contest administrator without getting the Silver Blade.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601146.png">
 
@@ -474,7 +484,7 @@ Quickest to the Center [5]
 Complete Job 35 - Crash Site Monster Bash.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to the Secret Path.  You'll run into Alba's team here.  As usual with jobs involving Alba, there is a contest to win.  Alec's party has to get to the center faster than Alba's team, which means 7 turns or less.  There will be 3 battles, so on average you want to complete them in 2 turns.  AoE attacks and monster cards will help a lot here as will good equipment.  Once you reach the center there will be one more battle, win it and the job is completed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601147.png">
 
@@ -483,7 +493,7 @@ Back to Square One [2]
 Fail to complete Job 35 - Crash Site Monster Bash.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but lose any battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601148.png">
 
@@ -492,7 +502,7 @@ Slow and Steady Didn't Win the Race [5]
 Finish Job 35 - Crash Site Monster Bash with moderate success.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above but take 8 turns or more to reach the center.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602905.png">
 
