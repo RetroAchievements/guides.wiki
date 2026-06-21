@@ -344,25 +344,25 @@ Tough as the Alloy [5]
 Complete Job 27 - Get a Valuable Synthesis Item
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head over to the Item Society.  They will tell you they are looking for Tough Alloy and now you have to locate it.  Head to Gislem's pub and pay the bartender 100g twice to get info that Cheryl has it.  Head to the Danger Dome.  The party will find Cheryl there being harassed.  Win a battle and the Tough Alloy will be yours.  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/586213.png">
 
 ```
 Rain Falls on the Bandits [5]
-Complete Job 28 -Clean up Galecki Falls.
+Complete Job 28 - Clean up Galecki Falls.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to Galecki Falls.  The party will meet up with the Rainbow Bridge Gang again.  There will be a battle, win it to complete the job.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/586214.png">
 
 ```
 A Fruity Defeat [3]
-Fail to complete Job 28 -Clean up Galecki Falls.
+Fail to complete Job 28 - Clean up Galecki Falls.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but lose the battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/588660.png">
 
@@ -371,7 +371,7 @@ No Longer Secret [5]
 Complete Job 29 -Search for the Secret Fruit
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job, head to the inn.  You find out about the fruit and some of how to get it.  A monster has to be left alive and followed, problem is you only get vague info about what monster.  Head to Sabi Wilds and fight a battle.  Leave the dragon alone and defeat everything else and follow it and get the fruit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/588659.png">
 
@@ -380,7 +380,7 @@ Special Delivery [Points]
 Fail to complete Job 29 -Search for the Secret Fruit
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but keep anything but the dragon alive.  After that you get an option to try again or give up, choose to give up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589375.png">
 
@@ -389,7 +389,7 @@ Saved in the Falls [5]
 Complete Job 30 - Monster Invasion!
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to the pub.  Find the other hunter and speak with him.  Then the party will head to the Ruined City.  Win the battle and the job will be complete.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589376.png">
 
@@ -398,7 +398,7 @@ Saved in the City [2]
 Fail to complete Job 30 - Monster Invasion!
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but lose the battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590137.png">
 
