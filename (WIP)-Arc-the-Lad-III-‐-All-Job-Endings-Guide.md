@@ -407,7 +407,11 @@ A Very Lucky Win [3]
 Complete Job 31 - Synthesis Tournament Partner.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to Society Village.  Talk to the girl near the gate.  Her name is Portia and she needs a partner for a tournament.  Alec will agree to help.  Alec will need to pick the item that can make a useful item with the item Portia picks.  Here's what to pick:
+
+Round 1: Shimmer Stone
+Round 2: Fur Cape
+Round 3: Mint
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590138.png">
 
@@ -416,7 +420,7 @@ Never Giving Up! [2]
 Fail to complete Job 31 - Synthesis Tournament Partner
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+SAme as above, but to get this ending Alec and Portia have to be eliminated in the first or second round.  If they make it to the final one, it will be an incomplete.  It actually would be faster to pick the right item for the first round and then don't pick the Fur Cape in the second.  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590393.png">
 
@@ -425,7 +429,7 @@ A New Town and a Familiar Old Face [10]
 Complete Job 32 - Bazaar Synthesis Item Sale.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+This job is story and cannot be failed.  Unlike previous areas, this is not a point of no return for North Sularto though the party will be traveling to a new area.  Make sure all optional jobs are completed, but anything else can be left for later.  After accepting the job head to the Item Society and then the Weapon Society.  From there head to the Ruined City to find Cheryl.  Help her out and she joins the party for good now.  Next stop will be the Secret Path.  Travel through the straightforward dungeon grabbing treasure and fighting monsters along the way until the party comes out in South Sularto.  Head to Testa.  Then head to the Item Soeciety and find out you need to help them get the item.  They recommend meeting with Tosh for help.  After a meeting with a character who will be familiar if you've played the previous two games, head over to Pandira.  To the right of the Casino in the center will be Ali's shop.  Give Ali's full name and you'll get the needed item.  Head to the Item Society and then the Weapon Society and then to the Bazaar Control Office and then after one more meeting with Tosh the job will be complete.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590621.png">
 
@@ -434,7 +438,7 @@ Foiled the Plan [5]
 Complete Job 33 - Another Power Plant Crisis.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+This is where doing jobs in order is useful because once the party heads to Testa's Guild it's clear that another job is available in Gislem because it goes to 34.  So head back to Gislem to accept this job.  To do this go to the Secret Path and there should now be an option for North Sularto.  Select this.  This allows you to go back and forth between the areas until it's time to leave for the next area after South Sularto.  Anyway, head to Gislem's Guild to accept this job and then back to the Power Plant in Society Village to finish off this quest line.  After getting the explanation Alec is left to roam.  Start by going upstairs and talk to the Chief.  After that two battles will happen, win both to complete the job.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/590622.png">
 
@@ -443,7 +447,7 @@ Lyor Saves the Day [4]
 Fail to complete Job 33 - Another Power Plant Crisis.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above but lose both battles.  After losing the first, send the same character for the second who will only have 1 HP so that will be easier.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/596526.png">
 
