@@ -1433,7 +1433,8 @@ Answer all of them correctly and Theo will be the sole winner and obtain a Card 
 
 ```
 The Last Dance [3]
-Complete Job 100 - Find the Missing Daughter! with the best possible variant by not losing the battle with the bandits.
+Complete Job 100 - Find the Missing Daughter! with the best possible variant by not losing the battle 
+with the bandits.
 ```
 
 Accept this job at the Paltos Guild and head to the Rochefort Manor.  Sebastian will explain what is going on.  From there talk to people in Paltos to find out Anrietta went to Paysus.  Head there to get a lead that she went to Amaidar Temple.  Watch a cutscene and then head to the Spell Institute.  After that you hit a wall and decide to go back to Rochefort Manor.  At that point in Anrietta's room is someone who definitely doesn't belong there.  Alec offers to return her home.  After that, he'll head to the Ruined City.  There will be an easy battle and then some choices to make.
