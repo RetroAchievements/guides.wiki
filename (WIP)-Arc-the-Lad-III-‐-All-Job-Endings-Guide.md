@@ -1446,7 +1446,7 @@ Note: This job can still be completed despite losing against the bandits oddly e
 
 ```
 Adding to the Team [3]
-Fail to complete Job 100 - Find the Missing Daughter!
+Complete Job 100 - Find the Missing Daughter! with the best possible variant by not losing the battle with the bandits.
 ```
 
 This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  With this, Anrietta is now a permanent addition to the party.
