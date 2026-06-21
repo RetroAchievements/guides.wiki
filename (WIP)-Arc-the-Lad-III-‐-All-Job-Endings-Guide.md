@@ -1440,6 +1440,8 @@ Accept this job at the Paltos Guild and head to the Rochefort Manor.  Sebastian 
 
 If you failed or missed any of Anrietta's jobs or did not give her the flower in job 90, the choices don't matter.  No matter what you say at the next choice she'll return home.  If you have succeeded at all her jobs and gave her the flower then there are two ways to succeed at this.  At the first question say that it will worry Sebastian.  The other way is to pick "Are you serious?" and then refuse to let her join Alec.
 
+Note: This job can still be completed despite losing against the bandits oddly enough, but it is a shorter version of the ending.  Due to this, the achievement is set to require winning the battle and will not unlock if the battle was lost despite it technically being complete.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698584.png">
 
 ```
@@ -1447,7 +1449,7 @@ Adding to the Team [3]
 Fail to complete Job 100 - Find the Missing Daughter!
 ```
 
-This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  
+This ending is only possible if you have completed all of Anrietta's jobs successfully and gave her the flower in job 90.  Follow the steps above to find Anrietta.  Then at the final choices pick "Are you serious?" and then allow her to join Alec.  Alec will then take her to her home so she can tell Sebastian her decision to travel with Alec.  With this, Anrietta is now a permanent addition to the party.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/698695.png">
 
