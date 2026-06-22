@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |1Xtreme|[Full](1Xtreme-(PlayStation))|[12575](https://retroachievements.org/game/12575)
 |Arc The Lad|[[m]](Arc-The-Lad-(Playstation))|[14369](https://retroachievements.org/game/14369)
+|Arc The Lad III|[All Job Endings](https://github.com/RetroAchievements/guides/wiki/Arc-the-Lad-III-%E2%80%90-All-Job-Endings-Guide)|[14374](https://retroachievements.org/game/14374)
 |Alien Resurrection|[Full](Alien-Resurrection-(PlayStation))|[746](https://retroachievements.org/game/746)
 |Battle Arena Toshinden|[Analysis](https://github.com/RetroAchievements/guides/wiki/Battle-Arena-Toshinden-Guide)|[11414](https://retroachievements.org/game/11414)
 |Chase the Express|[Partial](https://github.com/RetroAchievements/guides/wiki/Chase-the-Express-(PlayStation))|[7439](https://retroachievements.org/game/7439)
