@@ -637,7 +637,7 @@ Fragments of Friendship [5]
 Complete Job 43 - Gislem Gift Courier.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to the Secret Path's south end (the part accessed from South Sularto).  The client will be there.  He asks the party to find two items that are opposites but he doesn't know what they are besides that they are rare.  Enter the dungeon.  First room will have a battle and no items to be found.  In the next room there will be an Amazing Herb.  Next room will be empty, after that there will be an Iron Sword and a Power Jelly.  After that will be another battle and no items.  Then head to the next room to find a Mint by the door and a Light Fragment by the save and heal points.  After that will be another battle and no items in that room.  Then you'll reach the center which has a Fur Cape, Revolver, and Steel Spear.  The next room will have another battle and no items.  The room after that has a Dark Fragment.  Do not grab this yet if you are looking to get all the items because is one more.  Instead go to the next room and grab the Chain Vest.  That should bring you to 9/10 items, so now head back and grab the Dark Fragment.  After that the party will leave and head to the Gislem Item Shop with the loot.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617758.png">
 
@@ -646,7 +646,7 @@ What is the Opposite? [3]
 Fail to complete Job 43 - Gislem Gift Courier.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but instead of going back for the Dark Fragment, head to the other side and then say you are finished.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617759.png">
 
@@ -655,7 +655,7 @@ A Bright Rainbow [5]
 Complete Job 44 - Chase the Gang Away.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Accept the job and head to the South Wharf.  Fight the gang again and win to complete the job.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617760.png">
 
@@ -664,7 +664,7 @@ Little Raindrops Make Great Fruit [3]
 Fail to complete Job 44 - Chase the Gang Away
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+Same as above, but instead lose the battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617761.png">
 
@@ -673,7 +673,9 @@ An Important Delivery [5]
 Complete Job 45 - Take Information to the Library.
 ```
 
-Here you can put the guide (text, GIFs, and videos) for the achievement.
+This job is the point of no return for North and South Sularto, so make sure to complete anything you wish to before heading to the South Wharf.  It won't be until disc 2 that you can access the Danger Dome and Casino again.
+
+Accept the job and then go to Society Village in North Sularto to obtain data from each of the Societies there.  Then go back to South Sularto and head to the South Wharf.  Win the battle and then get on the ship.  After that head to the library in Paysus which will be in the SW corner.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/634829.png">
 
