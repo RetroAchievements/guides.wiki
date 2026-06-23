@@ -1,4 +1,4 @@
-Set developed by OpheliaEnigma, set written by benit149
+Set developed by OpheliaEnigma, guide written by benit149
 
 Hello, and welcome to my missable achievement guide for _Disgaea: Hour of Darkness_ (which I’ll refer to as _Disgaea 1_), the introductory Playstation 2 entry of the _Disgaea_ franchise. If you’re not familiar with this game, it’s a strategy RPG where you take command of a demon named Laharl and his army of colorful characters, restoring his rightful position as the Overlord of the Netherworld while also dealing with the looming threat of an invasion. The stories are more wacky and humorous rather than serious, focusing on the characters and their odd quirks clashing with each other, while also lampshading numerous tropes and references.
 
