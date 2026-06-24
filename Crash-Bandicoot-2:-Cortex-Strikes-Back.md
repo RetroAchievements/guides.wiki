@@ -413,12 +413,8 @@ _Defeat Ripper Roo without jumping_
 *If you accidentally jumped and defeated Ripper Roo, anyway, fear not! Simply return to the first warp room, than travel to the second warp room holding L1 + L2 + R1 + R2 and you will be given the opportunity to fight Ripper Roo, again!*
 
 # Ice Warp Room
-
-As soon as you hit the second warp room, save your game. We are going to go for the last missable achievement; and it is only missable because it can be a bit unreliable.
-
-<details>Outside the level "Bear It", you will see a polar bear. Jump on him ten times, and he should start giving you some free lives. He will give a maximum of ten - and you need all ten for the achievement. If he stops giving lives, you are out of luck - he will not give any more. He seems to give less lives if you have a lot of lives already, so we recommend doing it while low on lives.
-
-*If you have locked yourself out of this achievement, your only option is to start a new game and complete the first warp room. This will be far simpler, since you do not need to collect anything except crystals. It is worth noting that this achievement is not currently listed as missable - it is most likely that the author intended it to always go off. A ticket has been logged to either flag this as missable, or correct the achievement logic and description text.*</details>
+## Before We Start
+<details>Before we begin, we have the last missable achievement. Sitting outside the level “Bear It”, you will see Polar the Polar Bear. We need to jump on him ten times, which should result in him awarding us with ten lives. There is just one catch; Polar will only award lives one time, and he can give less lives if you already have quite a lot. The achievement will only unlock on the tenth life, so maybe save before trying, and try again when you have less lives if he does not give you the full ten.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92227.png">
 
@@ -426,258 +422,920 @@ As soon as you hit the second warp room, save your game. We are going to go for 
 [Most Miserable Life (5)](https://retroachievements.org/achievement/86099)
 _Obtain 10 extra lives from the Warp Room._
 </pre></big>
+## Snow Biz
+Boxes: 124 **|** Second Gem: None **|** Gem Requirements: Red **|** Time Trial: 1:38
 
-![Image](https://media.retroachievements.org/Badge/94077.png) **[Snowflakes](https://retroachievements.org/achievement/86100)** _~Break every box in Snow Biz without dying._
+### Collecting the Gems
 
-<details>Snow Biz is a rather nasty one for this early in the game. With the red gem in hand, you can gain access to the secret area, which is where a large portion of the boxes are hiding, as well as the nitro detonator. The porcupines are dangerous, but if you are quick enough to hit them just before they start their animation, you can kill them even with their spines up. If you're rather new though, I recommend just jumping them or waiting for the spines to go down before spinning them away. The red gem route has, along with some banger music, lots of nasty stuff. You will have to activate a TNT box and get out of the way in order for it to activate a grey box that will make the grey boxes appear for you to continue the level. Take note that in the very next section with the TNTs and the penguin, you should wait until the TNT detonates with you still on screen: it has been known to happen that if you activate the TNT and keep going, the game deloads them. So I suggest waiting for them to blow up. There are some jumps here you can only make with slide jumps, so make sure to do those wherever you see large gaps, especially the last one near the end before you reach the porcupine. The icicles will fall down when you get close to them, so I recommend standing near them til they fall, then continuing safely past them. Eventually you'll reach the end, don't forget to hit the nitro detonator! Then jump on the platform and it will take you to finish the rest of the level. If you can hold on to a mask through the secret route, you can spin the TNT in the bonus level to get out of it faster, but this is not necessary and it can be risky with the ice physics, so it's your call.</details>
+<details>This level is pretty straight forward; just be sure to take your time on the ice, so you do not slide into a pit. Also be sure to take your time against the porcupines, as they are invulnerable when their spikes are up. They are best attacked from behind,
 
-![Image](https://media.retroachievements.org/Badge/94101.png) **[Angel in the Snow](https://retroachievements.org/achievement/86101)** _~Get to the end of Snow Biz in less than 1:38._
+The biggest challenge will be the red gem path. As long as you make your way slowly through and do not rush the obstacles, it shouldn’t offer a great challenge. Just be sure to utilise your slide jumps, as these are needed to clear the distances required in the later half.
 
-<details>Sliding over ice bits will help tremendously. Other than that, lots of running and be careful not to fall into the bonus level!</details>
+In the bonus round, make sure you back track to get the couple of boxes just before the ! box. Further along, you can hop backwards along the ice to clear the TNT blast. Once you exit the bonus, the rest of the level is fairly straight forward.
 
-![Image](https://media.retroachievements.org/Badge/94078.png) **[Surfin' USA](https://retroachievements.org/achievement/86102)** _~Break every box in Air Crash without dying._
+</details>
 
-<details>**You cannot get the Air Crash gem on your first visit, as there is a secret entrance to this level hidden elsewhere. If you're playing the game in order, leave this one until after you have found the secret warp spot in Bear Down.**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94077.png">
 
----
+<big><pre>
+[Snowflakes (10)](https://retroachievements.org/achievement/86100)
+_Break every box in Snow Biz without dying._
+</pre></big>
 
-Starting from the secret entrance, move your jetboard carefully around the mines and nitros, breaking the few boxes that are scattered around. This section is pretty nasty, so be prepared. Once you're off the jetboard, smash that nitro detonator and you will spawn back in Air Crash, where you can continue on as normal. Most of the rest of the level is pretty standard. Once you reach the final checkpoint, you will see there is random panels in the water again. If you jump on these and follow them upwards, you'll come to 4 boxes you must break. If you get on the jetboard before doing this, you can miss the boxes; but if you have a mask, you can bump into one of the mines and angle yourself so you land on the panel with the boxes on it, thus being able to still break them without having to die and reset. If you're unfamiliar though, the safer option is just to jump across and come back to the jetboard.</details>
+### Beating the Time Trial
 
-![Image](https://media.retroachievements.org/Badge/94102.png) **[Country Air](https://retroachievements.org/achievement/86103)** _~Get to the end of Air Crash in less than 1:42._
+<details>This time trial requires a completion time of 1:38.
 
-<details>Boost, boost, boost your jetboard will be your way to winning this one. If you can hold onto a mask, after the final checkpoint I suggest just boosting through the mines so you don't have to wait for them. Beware the mines at the end of the last two fences as well!</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94079.png) **[Going on a Bear Hunt](https://retroachievements.org/achievement/86104)** _~Break every box in Bear It without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94101.png">
 
-<details>I have personal beef with this level, it is not my friend. There are two sections in this level that are going to be a pain. The first comes at the spot with the icy ground and the four boxes. Try to limit your movement so that you only slightly have to go left in order to hit all 4, as otherwise you may miss them. I wish I could be clearer than that but even I sometimes still miss stuff in this level, it is just the way it controls. The second comes at the very end, where three boxes are placed in the most obnoxious possible way conceivable. You can brute force these but since your aim is not to die in order to get the achievement, trying to learn the way to get them might help. Ideally, you want to jump so that you land in front of the left hand box, then quickly head right and left as soon as you hit the first box. The timing on this is very tight, and if you miss it a few times, don't worry: literally everyone has missed this at least double digit times. Eventually you will get it, but it may take some practice. This is definitely going to be one of the harder achievements for this game, so be ready to hate Bear It as much as I do!</details>
+<big><pre>
+[Angel in the Snow (10)](https://retroachievements.org/achievement/86101)
+_Get to the end of Snow Biz in less than 1:38._
+</pre></big>
+## Air Crash
+Boxes: 102 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 1:42
 
-![Image](https://media.retroachievements.org/Badge/94103.png) **[Running Bear](https://retroachievements.org/achievement/86105)** _~Get to the end of Bear It in less than 1:26._
+### Collecting the Gems
 
-<details>Comparatively to the above, this is actually pretty simple. Not needing to hit the boxes makes this level infinitely better. Boosting and boost jumping will help you nail this one, just watch out for the gaps and the posts. With practice and learning the level layout, this time will be yours.</details>
+<details>You will need to come back to this level through a secret entrance found in Bear Down from the third warp room, so do not worry too much about the boxes. You still need to make sure you do not die, as the second gem is accessed through a death route. These platforms only appear if you do not die. You will find the death route platform to this level shortly after the crystal.
 
-![Image](https://media.retroachievements.org/Badge/94080.png) **[Rolling Rock](https://retroachievements.org/achievement/86106)** _~Break every box in Crash Crush without dying._
+Once inside the death route, keep moving along the platforms as they float down until you reach the end. The next set of platforms will rise and fall on opposite ends of a hippo; you do not have much time on the hippo, so you want to time your jump off the first platform just as it sinks.
 
-<details>Similar to Crash Dash, you have to learn the layout to stand a chance of getting these boulder level achievements. There is no strategy to help you, it's all about muscle memory. Take note that you have to take the right turning when you reach the end of the path, as there's a couple of boxes hidden up there. Slide under the electric fences and take the platform back to continue on. When you reach the final stretch, get as much distance as you can from the boulder, as there's a box near the end that you need to body slam, so you want as much distance as possible from the boulder so you have time to pull it off and not get crushed. Once you learn the level, you'll fly through this one though, as there's quite a long stretch of distance before the box. The speed arrows on the ground especially will help you there.</details>
+Ahead is a river filled with nitros; take your time, and boost up the left of the whirlpool to avoid the rest. Directly after, slow down and position yourself in the middle, and boost up into the dock as the moving mines float to the sides.
 
-![Image](https://media.retroachievements.org/Badge/94104.png) **[Ready Set Roll](https://retroachievements.org/achievement/86107)** _~Get to the end of Crash Crush in less than 2:14._
+</details>
 
-<details>Similar to the last one, you just have to know the level by heart, then it's a breeze. Practice practice practice.</details>
+### Snow Go - Secret Entrance
 
-![Image](https://media.retroachievements.org/Badge/92193.png) **[Emerald Labrinth](https://retroachievements.org/achievement/86108)** _~Obtain the emerald in The Eel Deal._
+<details>For the point of completion, it is worth noting that if you hop along the boxes at the start of the first river instead of jumping on the jet-ski board, you will be able to reach a platform that will take you to the secret warp room and unlock a secret entrance to Snow Go. This entrance is supposed to be how you unlock the red gem; however, since we unlock it a different way, there is no need to unlock this entrance.</details>
 
-<details>After you pass the first checkpoint in Eel Deal, you will come to a two way split. If you take the split on the right, you'll see a room absolutely packed with green nitro boxes. If you jump past them all, you will discover that the back of the room is not solid, and you can actually walk straight through it. Get to the end of this very electricity filled section, and you will discover the green gem!</details>
+### Beating the Time Trial
 
-![Image](https://media.retroachievements.org/Badge/94081.png) **[Electric Feel](https://retroachievements.org/achievement/86109)** _~Break every box in The Eel Deal without dying._
+<details>This time trial requires a completion time of 1:42.
 
-<details>When the water turns yellow, it will shock you and kill you if you have no mask, so make sure to wait for it to be clear before walking through it. Make sure when you get to the split you head to the right and break the one life box hidden amongst the first stack of nitro in the nitro room. If you hit the nitro detonator, the game decides not to blow up this box with it. When you pass the bonus round and the spinning fan, head left, there you will find a bunch of iron boxes you need to body slam. Go back and head right, continuing on as normal. Make sure to still hit the nitro detonator before you cross the monkey bars. At the end, you may have to wait for the enemies at the end to lower themselves so you can jump over them. These are indestructible and will kill you instantly no matter what you do if you touch them, so yeah.. don't touch em. Unless you have an Aku Aku mask, then feel free. Lots of stuff in this level wants to kill you, so be persistent and you will eventually make it.</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94105.png) **[Electric Shock](https://retroachievements.org/achievement/86110)** _~Get to the end of The Eel Deal in less than 1:47._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94102.png">
 
-<details>No real tricks for this one, you just have to run a lot. Some NSS to get past the electricity going on and off in the water would help you massively with this level in particular, but that is, as stated, advanced tech so it's not required. An easy bit of save is if you can hold on to a mask, you don't have to wait for the enemies at the end of the level, as you can just let Aku Aku take the hit and run through to the end of the level.</details>
+<big><pre>
+[Country Air (10)](https://retroachievements.org/achievement/86103)
+_Get to the end of Air Crash in less than 1:42._
+</pre></big>
+## Bear It
+Boxes: 48 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:26
 
-![Image](https://media.retroachievements.org/Badge/92196.png) **[Transparent](https://retroachievements.org/achievement/86111)** _~Obtain every clear gem in the ice warp room._
+### Collecting the Gems
 
-<details>Reminder that you cannot get this until you do Air Crash's secret route, so don't fret if you have reached Boss 2 and this hasn't pinged yet.</details>
+<details>Bear It is one of several levels that has you constantly riding forward on Polar the Polar Bear. You can not back-track; so if you miss a box, exit to the warp room and try again. For this reason, it is often best to stay in the middle, and veer left and right to hit boxes as needed.
 
-![Image](https://media.retroachievements.org/Badge/92224.png) **[Blood Brothers](https://retroachievements.org/achievement/86112)** _~Defeat the Komodo Brothers._
+Ice adds complication; since Polar slides more uncontrollably. When you see ice approaching, try to position yourself in the centre of the general group of boxes, where applicable. That way, you have to move less to hit them.
 
-<details>This boss is crap. You will spawn with an Aku Aku mask every time, though, which is a saving grace. You cannot hit the guy in the middle directly, you have to hit the other one. What you have to do is wait for him to finish spinning around: once he's flashing white, spin or slide him and he will slide into his brother, giving him one hit. Then he will throw his swords around in an anticlockwise direction, for about 3/4 of the direction he starts doing it in. When he stops, the process repeats. The spinning follows you where you stand, so a good technique is to stand still initially until he heads your direction, then sidestep him. Or, you can just run away. Beware that if you run too close to the guy in the middle, he will swing at you and you'll take damage. Eventually you'll get it down and this annoying boss can be put to rest. Warp 3 awaits!</details>
+The only real challenge comes when you hit a mine field of nitros. Keep to the left, and jump over to the right to avoid them.
 
-![Image](https://media.retroachievements.org/Badge/92194.png) **[Golden Sneer](https://retroachievements.org/achievement/86113)** _~Obtain the Topaz in Plant Food._
+</details>
 
-<details>Warp 3 onwards is where shit gets real. Plant Food is the last jetboard stage, and it makes sure you know it. When you begin the level, an invisible timer begins. When you reach the first checkpoint, it will pop up on screen. You then have that amount of time to reach the end of the level, where the yellow gem will be waiting for you in the exit. Run out of time, and it disappears and you must restart the level. First and foremost, you want to get the Aku Aku mask after you jump on the jetboard. Don't think about the other boxes, just boost as much as you can, but beware of the whirlpools and the mines. Once you come off the board, just run past the bonus panel, spin the plant, and get back on the other board. Begin boosting immediately and grab the other Aku mask, hopefully you have two by this point. This will be your biggest help. Try to avoid getting bit by any of these plants, but if you do, you should still have one left so you can still do it. If you get bit, don't stop, just keep going and boosting, because you can utilize your invincibility frames to get past the rest of the dangers in that area. Depending on how much time you have, you can either take the path at the right to try to quickly kill the plants ahead and rush back to the board, or you can jump straight on the board and take the hit from the first plant. When the first plant hits you, you have invincibility for long enough that you can boost past the other two plants blocking your way. From there, hug the right of the area as much as you can and the plant in the middle will not be able to touch you. Jump the nitros, and obtain your Topaz. This will probably take some practice, as it is no easy feat, but it is doable with relative ease.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94079.png">
 
-![Image](https://media.retroachievements.org/Badge/94082.png) **[Bridge over Troubled Water](https://retroachievements.org/achievement/86114)** _~Break every box in Plant Food without dying._
+<big><pre>
+[Going on a Bear Hunt (5)](https://retroachievements.org/achievement/86104)
+_Break every box in Bear It without dying._
+</pre></big>
 
-<details>Plant Food in general is pretty nasty, but with the Topaz obtained the worst is over. There is a decent amount of checkpoints, so you can comfortably smash all the boxes. None of them are hidden anywhere, and the box count is not massive for plant food, barely hitting the 50s even with some being nitros. Be wary in the bonus round that the TNTs need to explode while you have them on screen as well, or else they sometimes deload. You should be leaving the bonus round with 12 boxes. Go ahead and head up the right path before you jump on the last jetboard, because there's two boxes there you need to break. Smack that nitro detonator at the end and you should be good.</details>
+### Beating the Time Trial
 
-![Image](https://media.retroachievements.org/Badge/94106.png) **[Green River](https://retroachievements.org/achievement/86115)** _~Get to the end of Plant Food in less than 1:50._
+<details>This time trial requires a completion time of 1:26.
 
-<details>If you've gotten the Topaz, this should come pretty easily. Just get masks, boost boost boost, and you can make this.</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94083.png) **[The Sewers of the Strand](https://retroachievements.org/achievement/86116)** _~Break every box in Sewer or Later without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94103.png">
 
-<details>Sewer or Later is a bit convoluted. The guys who blow fire at you are hard to avoid, so if you didn't enter this level with an Aku Aku mask, you will have to just wait until he finishes before attacking him. Be quick about this though, as he doesn't wait for very long before starting his fire back up. The nitro is pretty dangerous so i advise jumping on the boxes next to it rather than spinning. Soon you will come to an area with a checkpoint and a hole in the floor. With your yellow gem in hand, it opens up a secret route: there are no boxes in this secret route, but it _does _ have a clear gem. Hit the checkpoint before you go down there, and as soon as you get the gem, just jump into the electric water. It'll put you right back where you were, except now you have an extra gem. Continue on. Following the bonus, you will reach the fans. You can jump through these while they have two on, but it's hard to get consistent, so it's safer to just spin the little dudes into the fan until it's gone. Repeat this and then when you enter the next room, hit the other little guy and he will fly into a ton of TNT. Break the iron boxes after the explosion settles, then head right. Spin both the grey box and the nitro detonator, then backtrack and head left. If you have masks, which you should hopefully have by this point in the level, you can just take the fire guy's hit and spin him while you're invincible, or you can wait if you wish. At the end of this pathway is three boxes, break them and head back the way you came. Turn right and there will be a fire guy again, same process. Wait, spin him, continue on, avoid the electricity. The last room has the same setup, so repeat, and then you can head to the exit and grab your gem.</details>
+<big><pre>
+[Running Bear (10)](https://retroachievements.org/achievement/86105)
+_Get to the end of Bear It in less than 1:26._
+</pre></big>
+## Crash Crush
+Boxes: 57 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 2:14
 
-![Image](https://media.retroachievements.org/Badge/94061.png) **[Creeping Through the Sewers](https://retroachievements.org/achievement/86117)** _~Get to the end of Sewer or Later in less than 1:06._
+### Collecting the Gems
 
-<details>You should go into this level with two masks. You can get through it by damage abusing, but for the sake of being a simpler guide, you can just as easily do it with invincibility. Wait for the first fire guy to stop and then run past him, then hit the box. Following that, you grab the third mask and go invincibile, run past everything, past the first fan and then wait a moment until your invincibility runs out. Hit the mask box by the second fan and you should have invincibility for the rest of the level. Even if it runs out, you can keep running and take fire abuse which won't kill you, meaning you don't have to stop at all. With that, you can breeze this.</details>
+<details>Crash Crush is the second level that has you running towards the screen away from boulders.
 
-![Image](https://media.retroachievements.org/Badge/94084.png) **[Paddington Bear](https://retroachievements.org/achievement/86118)** _~Break every box in Bear Down without dying._
+Once the first boulder drops into the pit, you will have the option of going back up a secondary path. This path contains a few boxes; but adds a tricky jump that requires you to slide under an electric barrier and immediately jump across a pit. As long as you time it right, it shouldn’t be a problem. The platform on the other side will take you back to the fork.
 
-<details>Bear Down is pretty chill compared to the other levels involving the bears. Unfortunately as is the case with lots of these levels, memorization is key. But you don't move particularly fast in this level, so with a little bit of time, you will be able to clear this pretty simply. Beware of the guys lifting the boxes, the dolphins. If you're not familiar with the level layout, boosting can be risky, so try to learn that before you start boosting everywhere. When you reach the end of the stage, hit the nitro detonator, go grab your gem, but then come back. You might have noticed as you were falling off the bear a bunch of random platforms in the water. These will sink when you jump on them, but if you jump on them until you reach the white patch of land, you will be warped to the secret sixth warp room, where you will spawn in front of the entrance to Air Crash, allowing you to finish said level.</details>
+The third boulder will take you through some nitro boxes. Just stay in the middle; the boulder will detonate them as it goes by, so in case you were invoking your inner speedrunner, do not go too far ahead as they will despawn.
 
-![Image](https://media.retroachievements.org/Badge/94107.png) **[Bear the Burden](https://retroachievements.org/achievement/86119)** _~Get to the end of Bear Down in less than 1:31._
+For the fourth boulder, you do want to try and get ahead as much as possible - use the boosts to help with this. Just towards the end, there are a few boxes on either side, including a metal box that needs a body slam. These can be especially tricky if the boulder is close on your tail.
 
-Appropriately named achievement for sure, this one is pretty hard. My time only beats it by 7 seconds. Boost jumps are your friend for this. Just boost jump, boost jump, boost jump, and you will eventually make it. But it is pretty brutal, I wouldn't be surprised if this time eventually gets changed.</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94085.png) **[My City of Ruins](https://retroachievements.org/achievement/86120)** _~Break every box in Road to Ruin without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94080.png">
 
-<details>This one is sure to piss off lots of folks. Road to Ruin is notorious among speedrunners and casual players alike, and for good reason. In order to get this gem, you will also need to find it's secret entrance, which means that you cannot complete this level until you reach Diggin' It in Warp 4, so come back once you've found it.
+<big><pre>
+[Rolling Rock (10)](https://retroachievements.org/achievement/86106)
+_Break every box in Crash Crush without dying._
+</pre></big>
 
---
+### Beating the Time Trial
 
-You start in front of 32 boxes, with one of the boxes being a TNT. Don't go spinning the whole pile, or you will hit the TNT and die. Hop on the boxes until you hear the sound of the TNT starting, then slide jump forwards over the nitros and onto the platform. The TNT will break every box remaining in the pile. Wait for the first statue to stop breathing fire, and try and time your jump so that you land right before he's about to start, because the statue next to him will also be breathing fire when the other one isn't. Sounds complicated, but you'll understand what I mean when you're playing it (I hope.) Continue forwards, sliding away the lizard. Beware when you spin the rat, because very occasionally he will go flying into the TNTs and blow them up, so if you jump straight after spinning the rat and he does that, it'll kill you. Continue on, you can ignore the death platform because the death route has no boxes in it. Wait for the fire to stop and then move on, kill the lizard etc. Hit the grey box to spawn the boxes, then break them. Continue forward, break the pile of boxes, go down and back up the sideways path. The bonus is relatively safe, just be wary of the box by the platforms that break when you stand on them. I like to bounce on it rather than spin it, but it's personal preference. After the bonus, you have two statues to avoid; a high spinjump will get you past them, but you can be safer just waiting for them to stop breathing the fire. After that, there'll be a monkey hopping about, but as long as you spin as he lands, you're fine. Jump on the TNT and keep moving forward, holding X will get you enough added jump height that you'll completely go over the top of the lizard's head. Hit the nitro detonator, the TNTs will blow up on their own, then just make sure to spin the monkey and make your way out. Road to Ruin is pretty brutal, so don't be hard on yourself if this one takes you a while.</details>
+<details>This time trial requires a completion time of 2:14.
 
-![Image](https://media.retroachievements.org/Badge/94108.png) **[Race Among the Ruins](https://retroachievements.org/achievement/86121)** _~Get to the end of Road to Ruin in less than 1:10._
+</details>
 
-<details>Slide-spin jumps will get you over the statues' fire, but as stated that is somewhat advanced tech. Normal slide jumps can barely make it, but it's not as consistent. This one is pretty lax. Tiny tip, when you reach the part where you slide down and then back up, just after the pile of boxes, if you slide and hold right you can just slide from platform to platform without falling or having to jump, saves a couple of seconds. And bouncing on the rat and holding X will cut you a jump off from getting back up as well. In general though just efficient movement will get you this. The achievement does have a video posted in the comments.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94104.png">
 
-![Image](https://media.retroachievements.org/Badge/94086.png) **[Dangerous and Moving](https://retroachievements.org/achievement/86122)** _~Break every box in Un-Bearable without dying._
+<big><pre>
+[Ready Set Roll (10)](https://retroachievements.org/achievement/86107)
+_Get to the end of Crash Crush in less than 2:14._
+</pre></big>
+## The Eel Deal
+Boxes: 79 **|** Second Gem: Green **|** Gem Requirements: None  **|** Time Trial: 1:47
 
-<details>Much like the boulder levels, this is one that you will simply have to memorize. It's especially brutal because it has by far the most ways to kill you. This level hides most of it's boxes in a secret area. When the bear chases you down the really long wooden board path, you will see him fall into the abyss below. If you hit the checkpoint and then jump in after it, you will be in a secret side-scrolling area. Hunter enemies continuously fire bullets in your direction, so you have to be constantly jumping every time you see them approaching. This will take you a while to get right, and it is for sure pretty difficult. When you reach the checkpoint in this level, there is an area with a waterfall and a bunch of grey steel boxes. Nestled on top of the screen is two life boxes; MAKE SURE YOU GET THESE. You do not want to reach the end of the level to see you're missing two boxes, trust me i've been there. If you stand on the little platform below it and crouch jump, you can reach it. Alternatively, you can bounce off the Aku Aku crate, holding X, and get high enough to spin them. Once you reach the end you continue on through the level as normal. When you reach the end, grab your gem and then turn around and head back out. You can slide jump over the gap in the level to walk back through the level a bit where Polar is just sitting there chillin. If you walk up to him, you'll be teleported out of the level into the secret warp room again, in front of the level Totally Bear.</details>
+### Collecting the Gems
 
-![Image](https://media.retroachievements.org/Badge/94043.png) **[Nas Ne Dogonyat](https://retroachievements.org/achievement/86123)** _~Get to the end of Un-Bearable in less than 2:49._
+<details>The Eel Deal introduces us to the sewer levels. Be especially careful in the water, here, as the waters are periodically electrified by electric eels. I would also recommend holding on to your masks, for protection in the secret area.
 
-<details>Once you know the level layout, this is actually a very generous time trial. If you can get them down, NSS will save your life here. If not, you can still definitely make it.</details>
+When you get to the first split, take the right path. You will come to a room filled with nitros. Make sure to grab the single box in the middle; but cautiously make your way forward, and you will be able to jump straight through the wall at the end and into a secret area.
 
-![Image](https://media.retroachievements.org/Badge/92211.png) **[Straight out the Sewer](https://retroachievements.org/achievement/86124)** _~Obtain every clear gem in the Sewer warp room._
+Make your way to the end of this area for the green gem; make sure to take out every enemy, as you will need to come back the same way. Make your way back slowly, but move fast over the floating platforms, as they will sink if you stand on them for too long.
 
-<details>Again, you will not be able to get all the gems until you've reached Road To Ruin's secret entrance in Diggin' It, so you will get this one when you return back there.</details>
+Continuing forward, take the left path at the next fork, and make sure you grab all of the boxes and the crystal at the end before returning back to the fork.
 
-![Image](https://media.retroachievements.org/Badge/92222.png) **[Tiger in a Spotlight](https://retroachievements.org/achievement/86125)** _~Defeat Tiny Tiger._
+</details>
 
-<details>Tiny is random. You hop from platform to platform and he chases you. After a few moments, some of the platforms will flash twice and then fall. The goal is to get him to land on one of the ones that flashes. He is slow, so if you time it right you can still get him to jump on them even if they've already fallen. A good way to do this is to slide jump to the left or right when there's a hole in the middle, and he will jump straight into it. There is no way to predict the patterns to my knowledge, though, so you just have to wait for it. If one disappears that he's nowhere near or that he just missed, don't risk it, just wait for another one. Music is sick at least. Warp 4!</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92193.png">
 
-![Image](https://media.retroachievements.org/Badge/94088.png) **[Just Hanging Out](https://retroachievements.org/achievement/86126)** _~Break every box in Hangin' Out without dying._
+<big><pre>
+[Emerald Labyrinth (5)](https://retroachievements.org/achievement/86108)
+_Obtain the Emerald in The Eel Deal._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94081.png">
 
-<details>When you start the level, wait for the fire guy immediately outside to stop, then kill him. The robots will come down this hallway every few seconds, so be ready for them to either jump them or spin them away. Watch out for the barrels and make your way to the end, make sure to hit the boxes before jumping down the hole or you have no chance of getting that box gem. Head down the monkey bars and dodge the enemies, and once you reach the end of this area, again, make sure not to miss any of the boxes before you head down the hole. Hit the checkpoint, grab the crystal, dodge the rats and go into the bonus. This bonus is pretty harsh, and will likely take a lot of practice. Following that, dodge more barrels, jump on the rat to kill it and hit the nitro detonator, but step back a bit when you do as the explosion is quite large. After that, it's just simply waiting for the water not to be electric, and riding the platform to the exit. Levels from this point on get pretty challenging, so they're going to take practice.</details>
+<big><pre>
+[Electric Feel (5)](https://retroachievements.org/achievement/86109)
+_Break every box in The Eel Deal without dying._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94109.png) **[Hang You From the Heavens](https://retroachievements.org/achievement/86127)** _~Get to the end of Hangin' Out in less than 1:50._
+### Beating the Time Trial
 
-<details>You want to enter Hangin' Out with two masks to make this an absolute piece of cake. Make sure you make it to the end of the first set of monkey bars without taking any damage. Once you are on the other side of them, hit that third mask box and you are invincible. When you jump on the monkey bars while invincible, you suddenly move super quick for some reason. You should be able to get to the end of the monkey bars before you lose invincibility, at which point you can continue as normal, damage abusing if you so choose to. But with the timesave from the above, this should be pretty safe to get.</details>
+<details>This time trial requires a completion time of 1:47.
 
-![Image](https://media.retroachievements.org/Badge/94087.png) **[Dig It Up](https://retroachievements.org/achievement/86128)** _~Break every box in Diggin' It without dying._
+</details>
 
-<details>Another harsh level. To start, head forwards and dodge the plants spitting bullets at you. The statues move randomly, so you will have to wait to see if they're going left or right, then run past them. When you reach the section with the Aku box next to nitros, do not spin the box, as it's very easy to hit the nitros too. Bounce on it instead. Up ahead you'll see two electric fences: you want to wait until it's about to finish it's cycle, then hit the speed arrow so you can get behind it before it comes back on. This way you will spend the least amount of time possible waiting. You can walk around the second electric fence by just going to the right. Following that you will reach the bonus round. Complete the bonus round as normal, but wait a moment after you resurface in order for the boxes to all be counted. Hitting the checkpoint before this is done can mess up your box count for the level. Head forwards and go to the left, onto the death platform. You must jump your way around these nitros, the left side area is the safest. Go ahead and break the two wumpa crates, then backtrack back onto the platform. This is difficult but the alternative is harder in my opinion. Go back and take the right route, continue as normal. Once you reach the end of the path, go back left and you can jump onto the left side of the stage, allowing you to jump across the gap. From here on out you should take it carefully, but this is a backwards death route so some practice will almost certainly be needed before you can do it. You want to go back, grab the gem, and get to the checkpoint. Once you've hit that checkpoint, you can go back through the death route and you will have all the boxes from it, meaning you merely need finish the rest of the stage at that point. Make your way to the end and grab your box gem. At this point you can either leave the stage or you can get yourself killed and discover the secret portal. By the final checkpoint, when you see the plant on the platform to your left, if you jump over and body slamit, you will be taken to Road to Ruin's alternate entrance, allowing you to get your warp 3 all-gems achievement. If the aforementioned strategy is too difficult for you to manage, you can of course attempt to do the death bonus route first and then backtrack the easier path. Unfortunately, regardless of which way you go, some backtracking is required. Good luck!</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94105.png">
 
-![Image](https://media.retroachievements.org/Badge/94060.png) **[Dig! Dig! Dig!](https://retroachievements.org/achievement/86129)** _~Get to the end of Diggin' It in less than 2:55._
+<big><pre>
+[Electric Shock (10)](https://retroachievements.org/achievement/86110)
+_Get to the end of The Eel Deal in less than 1:47._
+</pre></big>
+## Komodo Bros.
+<details>The Komodo Brothers are the second boss fight, and will automatically trigger when you first move to the second warp room.
 
-<details>The electric fence bit will be crucial for acing this, a lot of the rest of it is just dodging bullets. Be quick, try to squeeze in an NSS here and there and you will have this in no time.</details>
+The Komodo Brothers are pretty straight forward; Moe will sit in the centre of the arena, and will periodically spin Joe around the room. Avoid Joe until he stops spinning, and slide attack him to send him back at Moe.
 
-![Image](https://media.retroachievements.org/Badge/94089.png) **[Cold As Ice](https://retroachievements.org/achievement/86130)** _~Break every box in Cold Hard Crash without dying._
+In between each attack, Joe will throw swords around the room. Just keep ahead of him, and avoiding them will be a piece of cake. He will also throw targeted swords while Moe spins around the room during the last phase, but as long as you keep moving, these are easily avoided.
 
-<details>Everyone knows it's coming, Cold Hard Crash. Yes, pretty horrible level. Personally I highly recommend learning how to do the box dupe to get this, but for those who don't want to learn that, I will explain the way the game wants you to do it. You need to get yourself to the death route, that's the biggest thing with this level. That, and the bonus. **DON'T MISS THE BOX IN THE BONUS, IT'S HIDDEN ABOVE A WUMPA CRATE BARELY ON SCREEN!!!** Once you reach the death route, your goal is to get to the end, hit the clear exclamation mark box, and get all the way back to the start of the death route, at which point you can finish the rest of this already relatively hard level. There's no way to get out of it, the level is just pretty hard. _That said_, the box dupe method cuts your time in this level in half. All you must do is play the level normally until you reach the death route, **BUT DON'T HIT ANY CHECKPOINT BOXES AND DON'T GO INTO THE BONUS YET**. When you've hit the two boxes on top of the checkpoint box, you go back and go into the bonus. Once the bonus platform lifts you up and you can move again, simply slide off the stage. The game will respawn you at the beginning, with the boxes still counting up, and all the other boxes restored. This means you essentially cut half of the level out. Go back and do it all again until you reach the death route. You should have 113 boxes when you get here, at which point you can go through the death route again, dropping down the other side. Keep your eyes on your box counter and ensure you have 155 boxes when you reach near the end of the stage. Having extra is okay, there are five at the very end, so I recommend checking your counter after you hit the nitro detonator. As long as you're at 150, you have enough extra boxes to smash in front of you, but if you have let's say 153, you only have to hit two boxes and ignore the rest. This will make Cold Hard Crash a lot less annoying. 
+The additional achievement for this fight requires completion without jumping or spinning. You should not need to do either.
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94058.png) **[The Snow Howling](https://retroachievements.org/achievement/86131)** _~Get to the end of Cold Hard Crash in less than 3:06.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92224.png">
 
-<details>I find if you can make it to the death route with masks you can reach the Aku Aku mask and get invincibility, allowing you to just slide through the entire death route really quickly. That should give you more than enough time to make this. You actually don't need invincibility, as your invincibility frames from taking damage last long enough to get you through the whole route if you take damage from the start of the final set of nitros, but it's more casual friendly to just get invincibility.</details>
+<big><pre>
+[Blood Brothers (5)](https://retroachievements.org/achievement/86112)
+_Defeat the Komodo Brothers._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94090.png) **[Dancin' In the Ruins](https://retroachievements.org/achievement/86132)** _~Break every box in Ruination without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/613205.png">
 
-<details>Another absolutely brutal level for sure, Ruination is a personal favourite of mine but only because of it's vindictiveness. Starting at the beginning, wait for the fire statue to stop and jump forwards. When you spin the boxes, do it from a distance, as they hid a nitro behind them. I like to walk sideways while I do it, but it's up to you. Following that, a lot of this level is about timing with the fire and crumbling platforms, so be prepared to fail, because this level IS difficult. Continue on, upon reaching the TNTs I like to jump on them both and just carry on, ignoring the monkey entirely as if you spin him he's likely to go straight into it and blow you both up. This upcoming clear box will spawn a bunch of nitros, however you do not need to spawn them for them to actually count, so you can ignore this completely and just walk past it. After hitting the checkpoint, a lot of it is more of the same: monkey, fire, crumbling platforms. Be wary when you enter the bonus, this level does not leave much room for movement, so you should ensure Crash's shadow is on the boxes you're stood on or else you are very likely to fall off if you move too fast or too much. After the bonus you're getting near the home stretch, be patient and you'll come to your second to last checkpoint. I usually completely ignore the lizard, as he is sandwiched between two TNT boxes and, again, will just blow you up with him if you slide him. Instead I jump on one TNT, jump over him, and then jump on the other TNT. But you can just as easily hit the first TNT, wait for it to blow up (and hopefully take him with it) and then just jump on the other one. The spinning platforms are quite fussy, just make sure to gently tap your d-pad when Crash is doing his "i'm slipping" animation in the direction toward the centre of the platform or else you will inevitably slip off. Once you reach the end of this and smash the boxes, you'll see four rats and a nitro detonator in the middle. If you're confident you can just jump on the detonator, but if you spin the rat you're likely to get it to hit the detonator if you don't want to risk it. Take the mask and make your way down to the last five jumps of this ruthless level. The monkey will throw logs at you periodically, but if you've made it this far you have a mask anyway so you are okay. You can spin these logs away if you know the timing, but they do come quite quickly and don't leave much room for preparation. Either way, get past him and you are out of here.</details>
+<big><pre>
+[A Cutthroat Challenge (5)](https://retroachievements.org/achievement/539268)
+_Defeat the Komodo Brothers without jumping or spinning_
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94110.png) **[In the Time of my Ruin](https://retroachievements.org/achievement/86133)** _~Get to the end of Ruination in less than 2:00._
+*As before, if you missed the secondary achievement, return to the second warp room and move back up to the third warp room holding L1 + L2 + R1 + R2 to repeat the fight against the Komodo Bros.*
+# Sewer Warp Room
+## Plant Food
+Boxes: 55 **|** Second Gem: None **|** Gem Requirements: Yellow  **|** Time Trial: 1:50
 
-<details>The tiki heads with the fire will be your biggest enemy here. Patience and learning the level is really all the advice I can give you for this.</details>
+### Collecting the Gems
 
-![Image](https://media.retroachievements.org/Badge/92195.png) **[Purple Heart](https://retroachievements.org/achievement/86134)** _~Obtain the Amethyst in Bee-Having._
+<details>This is another river level. Once again, the second gem from this level requires a time that is lower than the achievement. You may want to go for it second; just ignore the timer when it first comes up.
 
-<details>When you come to a stack of six nitro crates, you may notice that they don't ominously bounce up and down. This is another entrance to a secret level, and if you jump on to the top of the crates, you'll be warped into a secret route. The funny thing is, however, you can get the Amethyst gem within about 20 seconds at most, as it's so close to the start of the route. There is no need to actually finish the route, as soon as you get the gem if you just fall through the floor you will be warped back to whatever checkpoint box you hit. Personally, I suggest hitting the checkpoint before the flower spitting bullets and then going back to the nitro crates, but this does require learning the level and involves a risky backwards journey past a beehive which will definitely kill you if you aren't quick enough. Even then, being warped back to a previous checkpoint box will still be faster and easier than finishing the secret route in this level. The purple gem is now yours!</details>
+For most part, this level is pretty straight forward. Just make sure to save the masks, as there are some tricky spots where you have to jet close to man-eating plants, and they can really come in handy.
 
-![Image](https://media.retroachievements.org/Badge/94064.png) **[Bee in Your Bonnet](https://retroachievements.org/achievement/86135)** _~Break every box in Bee-Having without dying.
+When you hit the last jet-ski board, there will be a path along the right. Be sure to go down it to collect some additional boxes and take out some man-eating plants.
 
-<details>Not a whole lot to this one, just stick to ducking underground if you're not confident you can outrun the bees. It's nitro central in this level. There is an extra life crate tucked behind some nitros early on in the level, make sure you don't miss that. Don't risk spinning anywhere near it, you have to carefully jump on it, land, then jump back over. Nitros be sensitive. The bonus level can sometimes be a bit weird with the end portion where the nitros are in a line underneath a bunch of boxes, as the bounce can sometimes screw up and push boxes above your head leading to you walking into death. But if it happens, just retry, as bonuses don't cost anything to fail. When you reach the end, make sure to hit the nitro detonation box, and you should have 92 boxes smashed, getting you this level's gem.</details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94062.png) **[Bumble Bee (Sting Me)](https://retroachievements.org/achievement/86136)** _~Get to the end of Bee-Having in less than 2:24._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94082.png">
 
-<details>The key to getting this easily is to outrun the bees, but this is no easy feat. If you can get yourself through the first couple of sections where the bees chase you, you'll have this one in the bag. I don't recommend trying to outrun the ones at the end, as it is a very tight squeeze. However, if you reach the end portion of the level with a mask, and want to take damage and just run past to the end of the level, this would certainly save you a lot of time.</details>
+<big><pre>
+[Bridge over Troubled Water (10)](https://retroachievements.org/achievement/86114)
+_Break every box in Plant Food without dying._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/92210.png) **[Rocky Top](https://retroachievements.org/achievement/86137)** _~Obtain every clear gem in the Mountain Warp Room._
+### Beating the Time Trial
 
-<details>Warp 4 is pretty brutal, but it actually involves no backtracking at the very least. You shouldn't have to come back to this warp room.</details>
+<details>This time trial requires a completion time of 1:50.
 
-![Image](https://media.retroachievements.org/Badge/92219.png) **[Master Exploder](https://retroachievements.org/achievement/86138)** _~Defeat N. Gin._
+Just make sure to collect the masks, and keep boosting on the jet-ski board. During the first jet-ski board, this will allow you to boost straight down the right side without any issues.
 
-<details>Mash the circle or square button to throw fruit. N Gin will open his arms several times as he floats back and forth, fire wumpa fruit into his arms enough times and you'll break one off. After about ten seconds or so he will head to the side of the screen: this is the cue that he is about to start blasting his lazer at you, so be ready to evade. I don't recommend jumping, as he aims the lazer up and down, so I suggest just waiting til he goes upwards and then running under it in the opposite direction to him. Once you hit both of his arms enough times that they fall off, he'll wave his stubs at you and start floating back and forth a bit faster, opening his shoulder pads. You must hit each of these with five fruit for them to blow up. It is possible to take them both out at once if you learn the timing, and I do suggest doing this, as if he is left with one shoulder pad he will do a different attack involving a missile coming from off screen that you have to jump over. Either way, both are viable, and eventually you will knock both of his shoulders off so that he disappears. Be ready, because his last move is quite cheeky: he'll quite quickly rise back up and fire bright green energy at you. I suggest standing on either the left or the right panel, as you will want space to run. If you learn the timing, you can get a couple of hits in before running off, but don't take too long, as he fires rather quickly. Five more wumpa will send him.. presumably into space to die? I'm not too sure, but either way he survives til the next game, so maybe he's an alien or something. One final warp room remains!</details>
+When you reach the last jet-ski board, you want to aim to have one mask, as it can be tricky getting past the two man-eating plants without one and you do not want to have to waste time going ahead to take them out. Just make sure to keep boosting to the right to avoid the last man-eating plant before the exit.
 
-![Image](https://media.retroachievements.org/Badge/94118.png) **[Super Sharp Shooter](https://retroachievements.org/achievement/86139)** _~Defeat N. Gin using no more than 75 wumpa fruit._
+</details>
 
-<details>This is quite easily doable if you don't spam too much and make every hit count. Learning his patterns will be key for this, like much of this game. Don't panic, and remember that it doesn't actually take much fruit to kill him. If you miss, just wait his cycle out.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94106.png">
 
-![Image](https://media.retroachievements.org/Badge/94091.png) **The Piston Cup](https://retroachievements.org/achievement/86140)** _~Break every box in Piston It Away without dying._
+<big><pre>
+[Green River (10)](https://retroachievements.org/achievement/86115)
+_Get to the end of Plant Food in less than 1:50._
+</pre></big>
 
-<details>Piston It Away is one of the most obtuse levels in the game. The devs chose to put the nitro detonation box at the end of a death route. The only way to get the box gem in this level involves backtracking and a death route, which means you will NEED to learn the level in order to avoid damage or death. The level features pistons, robots that you can only kill by sliding, and weird little tentacle robot dudes. These guys you can actually kill with a spin if they are facing upwards, but I still slide kill them out of habit personally. The key here is to reach the point, after killing two scientist guys, where a piston takes you upwards. You will see a row of two nitros with a life nestled in the middle. Completely ignore this, what you want is the box here, because this is the last box in the rest of the normal level. Once you have this box, you have to head back the way you came, all the way back to the death platform. Make your way through the death route. It has a checkpoint box after you get through the first tube section. There's not much to say other than it IS pretty difficult, so again, practice makes perfect with this. Luckily, the way the level is designed means you will get everything in Piston It Away in one go, as the clear gem is hidden inside the death route and impossible to miss.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92194.png">
 
-![Image](https://media.retroachievements.org/Badge/94111.png) **[Mechanical Dance](https://retroachievements.org/achievement/86141)** _~Get to the end of Piston It Away in less than 2:30._
+<big><pre>
+[Golden Sneer (10)](https://retroachievements.org/achievement/86113)
+_Obtain the Topaz in Plant Food._
+</pre></big>
+## Sewer or Later
+Boxes: 57 **|** Second Gem: Clear **|** Gem Requirements: Yellow **|** Time Trial: 1:06
 
-<details>Depending on your experience and how much you died while learning Piston It Away, you can either choose to rush through the death route, or continue the normal path. The normal path involves having to wait for the scientists and pistons, making it a bit slower, but either is achievable. Memorize the level, and don't be frightened to rush past the pistons before they clamp down; they have a cycle that you'll start to intuit after playing the level for a while, and you'll get a feel for when they're going to do it. Most of the time, anyway. Sometimes they are just BS.</details>
+### Collecting the Gems
 
-![Image](https://media.retroachievements.org/Badge/94093.png) **[Rocket Man](https://retroachievements.org/achievement/86142)** _~Break every box in Rock It without dying._
+<details>This is the second sewer level. It introduces the welding henchman, who will burn you to a crisp if you approach while their flame is open. Just make sure to get up and spin them away quickly when they turn back to their welding, as they can swap back pretty quickly.
 
-<details>This level isn't too taxing, but be wary of the hazards, particularly the electrical wires that emit sparks; these have a pretty wide range. Take it slowly; there are not tons of boxes, but there are quite a few hazards. Approach each opening door warily, as some of them have hazards placed right in front of you when you pass through them. I recommend waiting for the fire to form a cross before heading through one of the corners, but it is your call. The explosive wumpa fruits, I personally like to let them get close together and go around them, but you can also pass through the centre while they're apart: just make sure to do so before they start getting closer, as in my experience they can hit you pretty easily. The scientists can actually be spun immediately upon seeing them, but to be on the safe side I would suggest letting them do their electricity first before you hit them. Make sure to wait out their second animation of electricity, too, as I have found occasionally they'll do it for a fraction longer than usual and if you rush it it can kill you. You'll find the crystal past one last set of electrical wires, opening up to some wumpa and a scientist. Wait for the scientist to be in his idle animation and for the wumpa to be open and push through, spin him once, wait him out, and spin him again, and you will be in the clear. Whack the nitro detonator and the gem should be yours.</details>
+The second clear gem is found along the yellow gem path, early in this level. The yellow gem path is fairly tricky, but the clear gem is also found fairly early along the path, dont grab the checkpoint before the gem path, and kill yourself just after collecting the yellow gem. You will load back in at the start of the level, and it will not count as a death for the achievement.
 
-![Image](https://media.retroachievements.org/Badge/94112.png) **[Short Bursts](https://retroachievements.org/achievement/86143)** _~Get to the end of Rock It in less than 1:41._
+When you hit the fast fans, play it safe. Wait for the scrubbers, and spin them into the fans three times to completely neutralise them.
+
+When you hit the fork, take the right path just far enough to hit the two ! boxes. Backtrack and head down the left path to collect the additional boxes, before returning and continuing right until the end of the level.
+
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94083.png">
+
+<big><pre>
+[The Sewers of the Strand (10)](https://retroachievements.org/achievement/86116)
+_Break every box in Sewer or Later without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:06.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94061.png">
+
+<big><pre>
+[Creeping Through the Sewers (10)](https://retroachievements.org/achievement/86117)
+_Get to the end of Sewer or Later in less than 1:06._
+</pre></big>
+## Bear Down
+Boxes: 42 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:31
+
+### Collecting the Gems
+
+<details>Bear Down is our next level riding Polar. For most part, you just want to follow the same strategies as the first Polar level. This level introduces henchman that will lift and lower rows of steel crates to block you; but their positions when you reach them stay the same, so over time you can pick up the pattern.
+
+The icey spots only ever have two boxes, so try to enter in line with the first, and slide into the second.
+
+When you get thrown across to the warp room, you will notice a platform in the water surrounded by smaller icey platforms. After collecting the box gem, return back here and platform across to the large platform for a secret warp room exit.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94084.png">
+
+<big><pre>
+[Paddington Bear (10)](https://retroachievements.org/achievement/86118)
+_Break every box in Bear Down without dying._
+</pre></big>
+
+### Air Crash - Secret Entrance
+<details>The secret exit from Bear Down takes you to a secret entrance to Air Crash. This entrance is required to get to all 102 boxes. Just slowly make your way through the initial jet-ski boat area, collecting all of the boxes, and make sure to boost into the dock to avoid the whirlpool. When you reach the end, you will warp back to the regular level.
+
+The rest of the level should be pretty easy. It should go without saying, but avoid the death route. Shortly after, you will see a jet-ski board section with some platforms. Slide jump across the platforms to hit some extra boxes before you return to the jet-ski board, or you will miss them.
+
+This should also be your last gem for the ice warp room.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94078.png">
+
+<big><pre>
+[Surfin' USA (10)](https://retroachievements.org/achievement/86102)
+_Break every box in Air Crash without dying._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92196.png">
+
+<big><pre>
+[Transparent (10)](https://retroachievements.org/achievement/86111)
+_Obtain every clear gem in the Ice Warp Room._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:31.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94107.png">
+
+<big><pre>
+[Bear the Burden (10)](https://retroachievements.org/achievement/86119)
+_Get to the end of Bear Down in less than 1:31._
+</pre></big>
+## Road to Ruin
+Boxes: 89 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 1:10
+
+### Collecting the Gems
+
+<details>The box gem can not be earned during the first playthrough. You will need to return through a secret entrance from Diggin’ It.
+
+The second gem comes from a death route; when you reach it, however, you want to ignore it as shortly ahead is the power crystal. Grab the crystal before you return to the death route.
+
+The death route adds some log jumping sections, as you navigate a series of platforms with logs thrown along by gorillas. Just keep track of the timing, and jump across as a log goes by.
+
+When you come to the platforms that sort of rotate around on columns, be very careful. You will slowly slip off them, so while standing on them, slowly and constantly edge yourself towards the centre.
+
+The death route will exit towards the end of the level; at this point, the remaining part is not that difficult.
+
+</details>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:10.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94108.png">
+
+<big><pre>
+[Race Among the Ruins (10)](https://retroachievements.org/achievement/86121)
+_Get to the end of Road to Ruin in less than 1:10._
+</pre></big>
+## Un-Bearable
+Boxes: 58 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 2:49
+
+### Collecting the Gems
+
+<details>This level is another “boulder dash” level with a twist; instead of being chased by boulders, you will be chased by giant polar bears. All the same general tactics still apply.
+
+When the first polar bear falls down the pit, you will notice it leaves behind three planks. This is a hint that you can drop down into this pit for a secret area. This area contains a lot of boxes, so make sure you do not miss it.
+
+In the secret area, you will find a ! box that enables a bounce box. Above will be a mask box, and to the right a platform with some Wumpa fruit leading out. On this platform, there are a couple of Crash boxes hidden just out of view in the sky.
+
+For the last section, you get to ride Polar; but there are only a few boxes. Most of the way is littered with electric fences on either side, but you can charge through the sides, so sticking to the middle is a good strategy.
+
+Once you collect the gem, return back and slide jump over the pit that Polar throws you over. Further along, you will find Polar; reach him for a secret level.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94086.png">
+
+<big><pre>
+[Dangerous and Moving (25)](https://retroachievements.org/achievement/86122)
+_Break every box in Un-Bearable without dying._
+</pre></big>
+
+### Totally Bear - Secret Level
+
+Boxes: 40 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:19
+
+Before entering this level, save your game. The only progress we need to actually save is the gem, so reloading from here will save you a lot of time trying to get back to the secret warp room.
+
+#### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:19.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94115.png">
+
+<big><pre>
+[Dark Horse (10)](https://retroachievements.org/achievement/86154)
+_Get to the end of Totally Bear in less than 1:19._
+</pre></big>
+
+#### Collecting the Gems
+
+<details>You should be familiar enough with this level, by now, from the time trial.
+
+When collecting the boxes over the long lakes, be sure to charge.
+
+When you come to the totem shortly before the ice with the pool directly to the left, you want to jump across and to the left, and come into the ice from this direction to hit all of the boxes.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94097.png">
+
+<big><pre>
+[Rise and Shine, Ursine! (25)](https://retroachievements.org/achievement/86153)
+_Break every box in Totally Bear without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:49.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94043.png">
+
+<big><pre>
+[Nas Ne Dogonyat (10)](https://retroachievements.org/achievement/86123)
+_Get to the end of Un-Bearable in less than 2:49._
+</pre></big>
+## Tiny Tiger
+Tiny Tiger is the third boss fight, and will automatically trigger when you first move to the fourth warp room. The fight itself is fairly simple; thus there are no secondary achievements.
+
+Tiny will jump between platforms towards you. Periodically, the platforms will start to flash, before dropping. You want to position yourself so that Tiny is on a platform that drop.
+
+The first two times this will be pretty easy, as the platforms near you will trigger. Just make sure to quickly move across to a safe platform, as a second batch of platforms flash and drop.
+
+The last phase will only see one platform drop at a time. Just keep moving around in a tight formation until one drops closest to you; but be ready for almost all platforms to start flashing as soon as you catch Tiny, and quickly move to the safe platform. Slide jumps are your friend.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92222.png">
+
+<big><pre>
+[Tiger in a Spotlight (5)](https://retroachievements.org/achievement/86125)
+_Defeat Tiny Tiger._
+</pre></big>
+# Mountain Warp Room
+## Hangin’ Out
+Boxes: 93 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:50
+
+### Collecting the Gems
+
+<details>Much of this level is pretty straight forward, as long as you take your time and do not rush. In particular, be sure to wait for the patrolling drones to pass when climbing along the grates.
+
+When you drop down into the third section, you can head back towards the camera and drop down into another entrance; but this leads towards a secret to the second secret level. You will want to continue towards the end and collect the gem before doubling back; it is much easier to do this on a second run.
+
+At the end of the bonus level, there are a stack of bounce boxes; these are a lot easier to break if you high bounce off the first one and individually break the top row, rather than trying to go through the centre.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94088.png">
+
+<big><pre>
+[Just Hanging Out (10)](https://retroachievements.org/achievement/86126)
+_Break every box in  Hangin' Out without dying._
+</pre></big>
+### Totally Fly - Secret Level
+Boxes: **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:48
+
+#### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:48.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94116.png">
+
+<big><pre>
+[Coming Out of the Dark (10)](https://retroachievements.org/achievement/86156)
+_Get to the end of Totally Fly in less than 1:48._
+</pre></big>
+
+#### Blind Playthrough
 
 <details>
 
-![Image](https://media.retroachievements.org/Badge/94092.png) **[Your Precious Moon](https://retroachievements.org/achievement/86144)** _~Break every box in Night Fight without dying._
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92184.png">
+
+<big><pre>
+[Hello Darkness My Old Friend (25)](https://retroachievements.org/achievement/86157)
+_Get to the end of Totally Fly without using any of the fireflies._
+</pre></big>
+
+#### Collecting the Gems
 
 <details>
 
-![Image](https://media.retroachievements.org/Badge/94057.png) **[Enter the Darkness](https://retroachievements.org/achievement/86145)** _~Get to the end of Night Fight in less than 2:07._
+</details>
 
-<details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94098.png">
 
-![Image](https://media.retroachievements.org/Badge/92183.png) **[Darkness of the Unknown](https://retroachievements.org/achievement/86146)** _~Get to the end of Night Fight without using any of the fireflies._
+<big><pre>
+[Firefly (25)](https://retroachievements.org/achievement/86155)
+_Break every box in Totally Fly without dying._
+</pre></big>
 
-<details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92213.png">
 
-![Image](https://media.retroachievements.org/Badge/94094.png) **[Jet Pack Kicks](https://retroachievements.org/achievement/86147)** _~Break every box in Pack Attack without dying._
+<big><pre>
+[Little Secret (10)](https://retroachievements.org/achievement/86158)
+_Obtain every clear gem in the Secret Warp Room._
+</pre></big>
 
-<details>
+### Beating the Time Trial
 
-![Image](https://media.retroachievements.org/Badge/94113.png) **[Robot Bird](https://retroachievements.org/achievement/86148)** _~Get to the end of Pack Attack in less than 1:56._
+<details>This time trial requires a completion time of 1:50.
 
-<details>
+</details>
 
-![Image](https://media.retroachievements.org/Badge/94096.png) **[Space Rock](https://retroachievements.org/achievement/86149)** _~Break every box in Spaced Out without dying._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94109.png">
 
-<details>
+<big><pre>
+[Hang You From the Heavens (10)](https://retroachievements.org/achievement/86127)
+_Get to the end of Hangin' Out in less than 1:50._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94114.png) **[A Dream into Outer Space](https://retroachievements.org/achievement/86150)** _~Get to the end of Spaced Out in less than 1:47._
+## Diggin’ It
+Boxes: 95 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 2:55
 
-<details>
+### Collecting the Gems
 
-![Image](https://media.retroachievements.org/Badge/92209.png) **[Kosmos](https://retroachievements.org/achievement/86151)** _~Obtain every clear gem in the Space Warp Room._
+<details>This level introduces a few new concepts; to start with, you have man-eating plants that shoot exploding seeds. You want to avoid the seeds as much as possible, as they have large hit boxes.
 
-<details>
+When you reach the big masks that move forward and back, take your time and run around them as they move backwards, as they are completely invulnerable.
 
-![Image](https://media.retroachievements.org/Badge/94117.png) **[Perfect Enemy](https://retroachievements.org/achievement/86152)** _~Defeat the final boss._
+In the bonus level, there is a hidden box higher up above the metal arrow crate. High bounce up to reach it.
 
-<details>
+When you come to the fork in the road, the left side contains a death route with the second gem. It also contains some boxes, so you won’t be able to use the death exploit.
 
-![Image](https://media.retroachievements.org/Badge/94097.png) **[Rise and Shine, Ursine](https://retroachievements.org/achievement/86153)** _~Break every box in Totally Bear without dying._
+This level is the first of two to include bee hives; once you pass them, bees will chase you. Only one comes out of each, in this level, so you can easily spin them away.
+When you get to the end of the death route, you will need to backtrack up the right path for the boxes. There are boxes pretty much all the way. Go slow, as there will be bees you will need to spin.
 
-<details>
+Once you collect the gem, you want to back track again for a hidden exit. Shortly before the exit, there is a seed-spitting man-eating plant on a grassy platform in the middle of a pit. Jump on top and body slam it to head through the secret exit.</details>
 
-![Image](https://media.retroachievements.org/Badge/94115.png) **[Dark Horse](https://retroachievements.org/achievement/86154)** _~Get to the end of Totally Bear in less than 1:19._
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94087.png">
 
-<details>
+<big><pre>
+[Dig It Up (10)](https://retroachievements.org/achievement/86128)
+_Break every box in Diggin' It without dying._
+</pre></big>
 
-![Image](https://media.retroachievements.org/Badge/94098.png) **[Firefly](https://retroachievements.org/achievement/86155)** _~Break every box in Totally Fly without dying._
+### Road to Ruin - Secret Entrance
 
-<details>
+<details>The secret exit from Diggin’ It takes you to a secret entrance to Road to Ruin. This entrance is required to get to all 89 boxes. 
 
-![Image](https://media.retroachievements.org/Badge/94116.png) **[Coming Out of the Dark](https://retroachievements.org/achievement/86156)** _~Get to the end of Totally Fly in less than 1:48._
+To start with, you will see a big mass of boxes ahead. Pick through them slowly, as there is a TNT box in the middle. The rest of the level is fairly straight forward.
 
-<details>
+This should also be your last gem for the sewer warp room.</details>
 
-![Image](https://media.retroachievements.org/Badge/92184.png) **[Hello Darkness My Old Friend](https://retroachievements.org/achievement/86157)** _~Get to the end of Totally Fly without using any of the fireflies._
 
-<details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94085.png">
 
-![Image](https://media.retroachievements.org/Badge/92213.png) **[Little Secret](https://retroachievements.org/achievement/86158)** _~Obtain every clear gem in the Secret warp room._
+<big><pre>
+[My City of Ruins (10)](https://retroachievements.org/achievement/86120)
+_Break every box in Road to Ruin without dying._
+</pre></big>
 
-<details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92211.png">
 
-![Image](https://media.retroachievements.org/Badge/92217.png) **[The Craziest Diamond](https://retroachievements.org/achievement/86159)** _~View the Secret Ending._ 
+<big><pre>
+[Straight out the Sewer (10)](https://retroachievements.org/achievement/86124)
+_Obtain every clear gem in the Sewer Warp Room._
+</pre></big>
 
-<details> yeah yeah 
 
-## End
-I hope this guide has been helpful!
-* > Achievements by: Flawestruck
-* > Achievement badges by: Flawestruck & SayuMyers
-* > Guide by: Flawestruck
-* > Hole-in-one tips courtesy of: Craymeco
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:55.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94060.png">
+
+<big><pre>
+[Dig! Dig! Dig! (10)](https://retroachievements.org/achievement/86129)
+_Get to the end of Diggin' It in less than 2:55._
+</pre></big>
+## Cold Hard Crash
+Boxes: 155 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 3:06
+
+### Collecting the Gems
+
+<details>This level is probably one of the most complicated. It contains a death route, but requires backtracking for the box gem.
+
+For your first run, aim to get through to the end of the death route without breaking a checkpoint. The end is particularly tricky; but you can collect 3 Aku Aku masks along the way and have invulnerability at the end. The last mask is hidden - it is inside a regular box above an arrow box.
+
+Collect the clear gem, and jump down the next bottomless pit to restart the level. Remember, we keep the gem.
+
+For the next run, take it slow, and break every box. Inside the bonus round there is a ? box hidden higher up above the two bounce boxes. Make sure to have 31 boxes before leaving; the TNT boxes do not always break the other boxes when they explode off screen.
+
+The second run through the death route in particular needs the Aku Aku invulnerability for ease; Near the end, you will find a ! box. Once you hit it, you have to return all the way back to the start, breaking every box as you go. This will be ten times easier if you have just wiped out most of the obstacles at the end.
+
+As you continue through the normal level, you may come to a set of four boxes, any of which may be outlined. Each trigger is ! box that is hidden in the areas blocked by ice shortly before.
+
+When you come to the alcoves, the second has two Nitro boxes with a box behind them. Jump in as far to the left as you can and push all the way to the back, than jump on the box and push all the way to the right before exiting back to the foreground.
+
+If you have made it this far, you are mostly out of the woods. The rest of the level is pretty straight forward, all the way to the exit.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94089.png">
+
+<big><pre>
+[Cold As Ice (25)](https://retroachievements.org/achievement/86130)
+_Break every box in Cold Hard Crash without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 3:06.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94058.png">
+
+<big><pre>
+[The Snow Howling (10)](https://retroachievements.org/achievement/86131)
+_Get to the end of Cold Hard Crash in less than 3:06._
+</pre></big>
+## Ruination
+Boxes: 84 **|** Second Gem: Clear **|** Gem Requirements: Green **|** Time Trial: 2:00
+
+### Collecting the Gems
+
+<details>This level contains another clear gem that we are going to collect with a death exploit. This time it is along the green gem path. Skip the checkpoints, and jump on the green gem when you get to it.
+
+The gem path is particularly nasty; and is going to test your timing. Lots of log-throwing monkeys, with paths littered with falling platforms. Don’t be too afraid to hang around on the platforms a moment to wait for the right time to jump - they don’t crumble straight away.
+
+Once you get the clear gem, jump to your death to restart the level with the clear gem in your inventory. Time to get the boxes.
+
+The first set of four boxes you come to will have a Nitro right behind them; so take caution.
+
+When you come to the ! box surrounded by box outlines, ignore it. These are all Nitro boxes, and they do not need to be active to detonate. If you do hit it by accident, just jump across to the right and hug the wall towards the end.
+
+In the bonus, there will be a stack of metal boxes with TNT boxes at the base. Jump on the TNT to start the counter, and wait on top of the stack; you won’t be able to get back up. Jump as they blow to avoid the blast, and body slam to break the boxes.
+
+Further along the bonus, there will be a long bridge of boxes that you need to jump across. In the middle, there are a set of bounce boxes. You might find it easier to high bounce towards them, and spin to break the top two. This will give you more time to react when the bottom ones break.
+
+The Nitro Detonator will be in the middle of some platforms with possums on them. If you want to avoid the tricky jump, try to spin one of the possums into it, instead.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94090.png">
+
+<big><pre>
+[Dancin' In the Ruins (10)](https://retroachievements.org/achievement/86132)
+_Break every box in Ruination without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:00.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94110.png">
+
+<big><pre>
+[In the Time of My Ruin (10)](https://retroachievements.org/achievement/86133)
+_Get to the end of Ruination in less than 2:00._
+</pre></big>
+## Bee-Having
+Boxes: 92 **|** Second Gem: Purple **|** Gem Requirements: None  **|** Time Trial: 2:24
+
+### Collecting the Gems
+
+<details>This is your second bee level. The bees in here are a bit different; they will come at you in swarms. Do not try to spin them away - there are too many. You will mostly have to hide in the dirt.
+
+For the third level in a row, we are also performing a death exploit; so make your first run through avoiding the checkboxes. When you reach the staircase if Nitro, climb to the top for a secret area. The purple gem is right at the start, so grab it, and throw yourself off the next ledge.
+
+The rest of the level can be a bit tricky; but just take your time and you'll have it. There are no tricky boxes, and the bonus is straight forward.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92195.png">
+
+<big><pre>
+[Purple Heart (5)](https://retroachievements.org/achievement/86134)
+_Obtain the Amethyst in Bee-Having._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94064.png">
+
+<big><pre>
+[Bee in Your Bonnet (10)](https://retroachievements.org/achievement/86135)
+_Break every box in Bee-Having without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:24.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94062.png">
+
+<big><pre>
+[Bumble Bee (Sting Me) (10)](https://retroachievements.org/achievement/86136)
+_Get to the end of Bee-Having in less than 2:24._
+</pre></big>
+## N. Gin
+The next boss fight is against N. Gin. He’ll be piloting a giant mech, but you’ll be able to shoot Wumpa Fruit using the attack button. The fight itself is simple, but the achievement requires you to defeat him using fewer than 75 shots, so accuracy matters.
+The battle has three phases, each tied to a different weapon. Whenever a part of the mech flashes red, shoot it. Once it starts sparking, it’ll break, so stop shooting and conserve ammo.
+Phase 1: Laser Hands
+N. Gin opens his laser hands a few times before firing, so take pot shots where you can.
+When he starts firing a laser, jump or dodge under it, and take some shots at the other hand.
+Phase 2: Shoulder Rocket Pods
+N.Gin will move left and right, opening and closing his pods. Once again, pot shots where you can.
+Each volley leaves the alternate side of the platform open, so just keep moving left and right to avoid them.
+After one pod is destroyed, he fires a single rocket at a time, which you can jump over with ease..
+Phase 3: Front Laser Cannon
+N. Gin pops up on whichever platform you’re standing on and charges a massive laser.
+You have time for exactly two shots before he fires. Shoot twice, then immediately jump to a different platform.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92219.png">
+
+<big><pre>
+[Master Exploder (5)](https://retroachievements.org/achievement/86138)
+_Defeat N. Gin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94118.png">
+
+<big><pre>
+[Super Sharp Shooter (25)](https://retroachievements.org/achievement/86139)
+_Defeat N. Gin using no more than 75 wumpa fruit._
+</pre></big>
+# Space Warp Room
+## Piston It Away
+Boxes: 69 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 2:30
+
+### Collecting the Gems
+
+<details>Ignore the death route the first time you reach it. There are more boxes towards the exit, but the death-route contains the Nitro detonator and prevents back-tracking.
+
+Make sure to leave the drone right after the death route, so you can use it to bounce back up. Alternatively, use a slide-spin-jump to get back up on your return.
+
+The bonus round also requires backtracking. When you pass the column of Nitro boxes, don’t break the bounce box immediately after them. You will need it to get back after hitting the ! box.
+
+Once you reach the alcove with the Nitros and the extra life, head back to the death route.  
+Be careful with the shrink rays - they’re much harder when approached in reverse.
+The death route itself is rough, so bringing as many Aku Aku masks as possible really helps.</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94091.png">
+
+<big><pre>
+[The Piston Cup (25)](https://retroachievements.org/achievement/86140)
+_Break every box in Piston It Away without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:30.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94111.png">
+
+<big><pre>
+[Mechanical Dance (10)](https://retroachievements.org/achievement/86141)
+_Get to the end of Piston It Away in less than 2:30._
+</pre></big>
+## Rock It
+Boxes: 42 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:41
+
+### Collecting the Gems
+
+<details>This is the first of two jetpack levels. The controls can be a little tricky to get used to, so practice for a bit as soon as you collect the jetpack, until you get the hang of it.
+
+On the plus side, all boxes are out in the open. As long as you take it slow and careful, this level is pretty easy.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94093.png">
+
+<big><pre>
+[Rocket Man (5)](https://retroachievements.org/achievement/86142)
+_Break every box in Rock It without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:41.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94112.png">
+
+<big><pre>
+[Short Bursts (10)](https://retroachievements.org/achievement/86143)
+_Get to the end of Rock It in less than 1:41._
+</pre></big>
+## Night Fight
+Boxes: 63 **|** Second Gem: Clear **|** Gem Requirements: None  **|** Time Trial: 2:07
+
+### Collecting the Gems
+
+<details>This is another darkness level, so stick close to the fireflies. Without them, the level is much harder, though there is an achievement for doing it without their help.
+On your first run, skip the checkpoint boxes. Take the death route to grab the clear gem, then jump down the pit to restart and go for the box gem more easily.
+When you reach the fork, go back up the left path and break the two boxes there. That’s everything on the death route, so you can continue through the level normally.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94092.png">
+
+<big><pre>
+[Your Precious Moon (10)](https://retroachievements.org/achievement/86144)
+_Break every box in Night Fight without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 2:07.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94057.png">
+
+<big><pre>
+[Enter the Darkness (10)](https://retroachievements.org/achievement/86145)
+_Get to the end of Night Fight in less than 2:07._
+</pre></big>
+
+### Darkness Run
+
+<details> </details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92183.png">
+
+<big><pre>
+[Darkness of the Unknown (10)](https://retroachievements.org/achievement/86146)
+_Get to the end of Night Fight without using any of the fireflies._
+</pre></big>
+## Pack Attack
+Boxes: 46 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:56
+
+### Collecting the Gems
+
+<details>This is our second jetpack level. The obstacles are more challenging; but the same rules apply as the first. Take it slow and careful, and this shouldn’t be much of a challenge.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94094.png">
+
+<big><pre>
+[Jet Pack Kicks (10)](https://retroachievements.org/achievement/86147)
+_Break every box in Pack Attack without dying._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:56.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94113.png">
+
+<big><pre>
+[Robot Bird (10)](https://retroachievements.org/achievement/86148)
+_Get to the end of Pack Attack in less than 1:56._
+</pre></big>
+
+## Spaced Out
+Boxes: 60 **|** Second Gem: Clear **|** Gem Requirements: All  **|** Time Trial: 1:47
+
+### Collecting the Gems
+
+<details>This level has another clear gem on a coloured gem path. You need all the coloured gems to access it, but if you’ve been following the guide, you should already have them.
+Each section of the path has different obstacles. The first and third sections have stompers, so take your time and learn the timing. The third and fourth sections have shrink rays, so move quickly to avoid getting hit.
+Grab the gem, then restart the level however you like. It doesn’t matter much since this path appears early.
+The rest of the level is straightforward. Just stay slow and patient.
+The bonus round has a few tricky boxes. You have unlimited attempts, so take your time. Stand on top of the metal box column when the TNT explodes, and at the end, jump and spin the top row of bounce boxes to make it easier to move along the bottom row.
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94096.png">
+
+<big><pre>
+[Space Rock (10)](https://retroachievements.org/achievement/86149)
+_Break every box in Spaced Out without dying._
+</pre></big>
+
+This should also be your last gem for the space warp room.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92209.png">
+
+<big><pre>
+[Kosmos (10)](https://retroachievements.org/achievement/86151)
+_Obtain every clear gem in the Space Warp Room._
+</pre></big>
+
+### Beating the Time Trial
+
+<details>This time trial requires a completion time of 1:47.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94114.png">
+
+<big><pre>
+[A Dream into Outer Space (10)](https://retroachievements.org/achievement/86150)
+_Get to the end of Spaced Out in less than 1:47._
+</pre></big>
+## Dr. Neo Cortex
+
+<details>This final boss fight is a race against Cortex to his space station. The goal is simple: catch up to him and spin him three times.
+You’ll need to dodge asteroids and mines along the way, since hitting them slows you down. Sometimes you can afford a few bumps, but other times you’ll need a nearly perfect run.
+A helpful strategy is to always take the inside corners. Shorter paths help you close the distance faster. Reach and spin Cortex three times to win the game.</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94117.png">
+
+<big><pre>
+[Perfect Enemy (10)](https://retroachievements.org/achievement/86152)
+_Defeat the final boss._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92217.png">
+
+If you followed this guide, you should also have all of the gems. After defeating Cortex, you will be treated to the secret ending. If not, just come back once you have them all.
+
+<big><pre>
+[The Craziest Diamond (50)](https://retroachievements.org/achievement/86159)
+_View the secret ending._
+</pre></big>
