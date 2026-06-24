@@ -1123,19 +1123,20 @@ _Break every box in Bee-Having without dying._
 [Bumble Bee (Sting Me) (10)](https://retroachievements.org/achievement/86136)
 _Get to the end of Bee-Having in less than 2:24._
 </pre></big>
+
 ## N. Gin
-The next boss fight is against N. Gin. He’ll be piloting a giant mech, but you’ll be able to shoot Wumpa Fruit using the attack button. The fight itself is simple, but the achievement requires you to defeat him using fewer than 75 shots, so accuracy matters.
+
+<details>The next boss fight is against N. Gin. He’ll be piloting a giant mech, but you’ll be able to shoot Wumpa Fruit using the attack button. The fight itself is simple, but the achievement requires you to defeat him using fewer than 75 shots, so accuracy matters.
 The battle has three phases, each tied to a different weapon. Whenever a part of the mech flashes red, shoot it. Once it starts sparking, it’ll break, so stop shooting and conserve ammo.
-Phase 1: Laser Hands
-N. Gin opens his laser hands a few times before firing, so take pot shots where you can.
+
+For phase one, N. Gin opens his laser hands a few times before firing, so take pot shots where you can.
 When he starts firing a laser, jump or dodge under it, and take some shots at the other hand.
-Phase 2: Shoulder Rocket Pods
-N.Gin will move left and right, opening and closing his pods. Once again, pot shots where you can.
+
+For phase two, N. Gin will move left and right, opening and closing his rocket pods. Once again, pot shots where you can.
 Each volley leaves the alternate side of the platform open, so just keep moving left and right to avoid them.
 After one pod is destroyed, he fires a single rocket at a time, which you can jump over with ease..
-Phase 3: Front Laser Cannon
-N. Gin pops up on whichever platform you’re standing on and charges a massive laser.
-You have time for exactly two shots before he fires. Shoot twice, then immediately jump to a different platform.
+
+For the last phase, N. Gin pops up on whichever platform you’re standing on and charges a massive laser. You have time for exactly two shots before he fires. Shoot twice, then immediately jump to a different platform.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92219.png">
 
@@ -1331,9 +1332,9 @@ A helpful strategy is to always take the inside corners. Shorter paths help you 
 _Defeat the final boss._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92217.png">
-
 If you followed this guide, you should also have all of the gems. After defeating Cortex, you will be treated to the secret ending. If not, just come back once you have them all.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92217.png">
 
 <big><pre>
 [The Craziest Diamond (50)](https://retroachievements.org/achievement/86159)
