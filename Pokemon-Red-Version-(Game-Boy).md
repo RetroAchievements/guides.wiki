@@ -5,14 +5,14 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                                                                                                                                                                                                                                                                                                                                                          |
-|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Set Difficulty                         | <details> <summary> 2/10 to beat, 4/10 to master, click for details</summary> Beating the game is not very difficult, as many 90s kids will attest. Mastering the game is not that much harder. The tough achievements like [Have Fun](https://retroachievements.org/achievement/108177) tend to be grindy rather than mechanically difficult.</details> |
-| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)                                                                                                                                                                                                                                                                                                  |
-| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                        |
-| Number of missable achievements        | 21                                                                                                                                                                                                                                                                                                                                                       |
-| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                                                                                           |
-| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)                                                                                                                                                                                                                                                                                    |
+|                                        |                                                                                                                                                                                                                                                                                        |
+|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 2/10 to beat, 4/10 to master, click for details</summary> Beating the game is not very difficult, as many 90s kids will attest. Mastering the game is not that much harder. The tough achievements tend to be grindy rather than mechanically difficult.</details> |
+| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)                                                                                                                                                                                                                                |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                      |
+| Number of missable achievements        | 21                                                                                                                                                                                                                                                                                     |
+| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                         |
+| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)                                                                                                                                                                                                                  |
 
 
 ---
@@ -200,7 +200,7 @@ There are two available subsets for this game. With the advent of Multiset, you 
 ## Useful Resources
 
 * I have created a [Pokémon Red Checklist](https://docs.google.com/spreadsheets/d/1j0z9OwrEZqXpaB53qYnowW5nkVIHQ8lvDrt0osnsqLI/edit?usp=sharing) for use with this set. The checklist has every item and trainer in the game, as well as a Pokedex section. If you like going through games methodically so you don't miss anything, this is the checklist for you.
-  * The Pokedex section links to each Pokémon on the Serebii Generation 1 Pokedex, allowing you to see Red-specific location information and levelup movesets. It also lists the most efficient way to catch each Pokémon if you're at the end of the game. Finally, it tells you if you will end up catching a Pokémon in a specific way like in-game trades or for Have Fun in the Safari Zone.
+  * The Pokedex section links to each Pokémon on the Serebii Generation 1 Pokedex, allowing you to see Red-specific location information and levelup movesets. It also lists the most efficient way to catch each Pokémon if you're at the end of the game. Finally, it tells you if you will end up catching a Pokémon in a specific way like in-game trades or in the Safari Zone.
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough and accessible source of Pokémon information out there. You can use it for Pokémon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which definitely won't be accurate for Generation 1. Usually there will be a button to view different generations, if applicable.
 * [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokémon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined and Gen 1-specific experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
@@ -261,6 +261,8 @@ Static encounter Pokémon are missable if you KO them or run from them, as they 
 * [The Sleeper Awakens](https://retroachievements.org/achievement/4419) - Use the Poké Flute to awaken and catch a Snorlax.
 * [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420) - Catch the three legendary birds.
 * [The Strongest Pokémon Ever!](https://retroachievements.org/achievement/4421) - Catch the fabled Mewtwo.
+<br>
+
 
 
 * [A Fair Fight](https://retroachievements.org/achievement/108176) - Catch Mewtwo without using the Master Ball.
@@ -280,7 +282,7 @@ Static encounter Pokémon are missable if you KO them or run from them, as they 
   
 * [Parting Gift](https://retroachievements.org/achievement/108023) - Obtain 5 Poké Balls from Prof. Oak.
   * This achievement is at the beginning of the game, and is missable if you have more than one Pokémon registered in your Pokedex (including evolving your starter).
-* [Sleeping Giant](https://retroachievements.org/achievement/108138) - e told about a legendary Pokémon that sleeps a lot.
+* [Sleeping Giant](https://retroachievements.org/achievement/108138) - Be told about a legendary Pokémon that sleeps a lot.
   * This achievement is found aboard the S.S. Anne, which will leave after you obtain HM01 Cut.
 * [My Heart Will Go On](https://retroachievements.org/achievement/108029) - Collect every optional item and defeat every optional trainer on the S.S. Anne.
   * This achievement is found aboard the S.S. Anne, which will leave after you obtain HM01 Cut.
@@ -347,7 +349,7 @@ The only truly missable achievements in this section are for capturing Mewtwo wi
 
 [**Step 3: Catch 'em All/Miscellaneous**](#step-3-catch-em-allmiscellaneous--total-points-354)
 
-This section will have multiple subsections. The first, [Adventure Achievements](#adventure-achievements), will detail achievements for collecting items, defeating Trainers, leveling Pokémon, and other miscellaneous things you may do while exploring the Kanto region. [Catch 'em All Achievements](#catch-em-all-achievements) will naturally have to do with completing your Pokedex. [Game Corner Achievements](#game-corner-achievements) cover winning and buying prizes at the Celadon Game Corner. [Safari Zone Achievements](#safari-zone-achievements) cover the two achievements for catching Pokémon in the Safari Zone. Finally, [Battle Achievements](#battle-achievements) cover the achievements earned from fulfilling certain conditions in battle.
+This section will have multiple subsections. The first, [Adventure Achievements](#adventure-achievements), will detail achievements for collecting items, defeating Trainers, leveling Pokémon, and other miscellaneous things you may do while exploring the Kanto region. [Catch 'em All Achievements](#catch-em-all-achievements) will naturally have to do with completing your Pokedex. [Game Corner Achievements](#game-corner-achievements) cover winning and buying prizes at the Celadon Game Corner. [Safari Zone Achievements](#safari-zone-achievements) cover the five achievements for catching Pokémon in the Safari Zone. Finally, [Battle Achievements](#battle-achievements) cover the achievements earned from fulfilling certain conditions in battle.
 
 
 
@@ -2150,13 +2152,6 @@ _Win a bar at the Celadon City Game Corner._
 _Win a jackpot at the Celadon City Game Corner._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120662.png">
-
-<big><pre>
-[Gambling Addict (10)](https://retroachievements.org/achievement/108181)
-_Without resetting and without leaving the building, win 3,000 coins from slots at the Celadon City Game Corner._
-</pre></big>
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120660.png">
 
 <big><pre>
@@ -2164,7 +2159,7 @@ _Without resetting and without leaving the building, win 3,000 coins from slots 
 _Have 9,999 coins at once._
 </pre></big>
 
-You'll likely get a Bar and a Jackpot on your way to earning 3000 coins. If not, just keep playing. Once you get 3000, you can either continue to play, or if you have the funds, you can switch to buying coins outright. Once you hit 9999, save and get ready to start buying TMs.
+You'll likely get a Bar and a Jackpot on your way to earning 9999 coins. If not, just keep playing. Once you get a bar and jackpot, you can either continue to play, or if you have the funds, you can switch to buying coins outright. Once you hit 9999, save and get ready to start buying TMs.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120914.png">
 
@@ -2173,7 +2168,7 @@ You'll likely get a Bar and a Jackpot on your way to earning 3000 coins. If not,
 _In a single session, buy 1 of every TM possible from the Department Store and Game Corner._
 </pre></big>
 
-You'll need 16,500 coins to buy all the Game Corner TMs, and 20,000 **additional** Pokedollars to buy all the Department Store TMs. If you're buying the coins outright, you'll need 330,000 Pokedollars.
+You'll need 16,500 coins to buy all the Game Corner TMs, and 20,000 **additional** Pokedollars to buy all the Department Store TMs. If you're buying the coins outright, you'll need 330,000 Pokedollars in total.
 
 If you're following from above, you should have enough coins to buy TM15 Hyper Beam and TM23 Dragon Rage, leaving you with 1100 coins. Gamble or buy your way back up to 7700, and buy TM50 Substitute. Then, buy all the TMs at the Celadon Department Store. **Once the achievement pops,** go ahead and reset your game to the earlier save, when you had 9999 coins, and get ready to buy the Pokémon. Alternatively, if you'd like to keep the TMs, you can simply gamble or buy your way back up to 9999 coins.
 
@@ -2214,16 +2209,39 @@ As several users note, the best way to do this is to catch Magikarp. Each ball t
 
 As users Flopsy and JonesTheMoblin suggest, you can also try catching other species in the grass. Strictly speaking, these species have a lower catch rate than Magikarp, although Nidoran M and F, Paras, Venonat, and Doduo are pretty close (27-28%). You can also throw rocks at other species to make them easier to catch, although the catch rate still maxes out at around 29-30%. Feel free to do it if you want a change of pace, but it's not a more efficient strategy, really.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120644.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/703459.png">
 
 <big><pre>
-[Have Fun (25)](https://retroachievements.org/achievement/108177)
-_In a single session, catch Chansey, Tauros, Kanghaskan, and Scyther in the Safari Zone._
+[Lucky Egg (10)](https://retroachievements.org/achievement/618978)
+_Catch Chansey in the Safari Zone._
 </pre></big>
 
-This is perhaps the most infamous achievement of the set, and may take anywhere from 30 minutes to 4 hours (or even more if you don't use speedup). Make sure you have a decent block of time to attempt this, or are able leave the emulator running.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/703460.png">
 
-First of all, let's clarify what it means by one emulator session. You can do a soft reset by pressing A+B+START+SELECT, but don't press the reset button on the emulator. You can use as many Safari Hunts as you want, or you can soft-reset after each one if you'd like.
+<big><pre>
+[Caring Mother (5)](https://retroachievements.org/achievement/618979)
+_Catch Kangaskhan in the Safari Zone._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/703461.png">
+
+<big><pre>
+[Bull Rush (5)](https://retroachievements.org/achievement/618980)
+_Catch Tauros in the Safari Zone._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/703462.png">
+
+<big><pre>
+[Bug Ninja (5)](https://retroachievements.org/achievement/618981)
+_Catch Scyther in the Safari Zone._
+</pre></big>
+
+This used to be the most infamous achievement of the set, as you previously had to catch all four Pokémon within a single emulator session. However, the achievement has been revised to allow you to catch all four Pokémon individually, meaning you don't have to worry about keeping the emulator on. Note that you must catch these Pokémon within the Safari Zone; using other methods such as glitches or catching the Pokémon in other locations will not work!
+
 
 Four Pokémon doesn't seem that bad, but these are four of the rarest and hardest to catch Pokémon in the Safari Zone. Thankfully, there are a few things we can do to even the odds a little bit.
 
@@ -2234,29 +2252,31 @@ Four Pokémon doesn't seem that bad, but these are four of the rarest and hardes
 
 With these four tips in mind, here's tips for each individual Pokémon:
 
-**TAUROS**
 
-* Found in Area 3 (west) at level 26
-* 6.62% chance of catching per ball, 12.09% chance of catching before it runs away
 
 **CHANSEY**
 
 * Found in Area 2 (north) at level 26
 * 4.07% chance of catching per ball, 13.78% chance to catch before it runs away
 
-**SCYTHER**
-
-* Found in Central Area (entrance) at level 23
-* 6.45% chance of catching per ball, 13.62% chance of catching before it runs away
-
 **KANGASKHAN**
 
 * Found in Area 1 (east, aka Central Area East) at level 25
 * 6.62% chance of catching per ball, 14.62% chance of catching before it runs away
 
-If you use speedup liberally and the soft reset trick mentioned above, it should make this grind a lot more manageable. If you need to pause, you can minimize the emulator, but **don't close it or close the game** or else you'll have to start all over again.
+**TAUROS**
 
-Have fun!
+* Found in Area 3 (west) at level 26
+* 6.62% chance of catching per ball, 12.09% chance of catching before it runs away
+
+**SCYTHER**
+
+* Found in Central Area (entrance) at level 23
+* 6.45% chance of catching per ball, 13.62% chance of catching before it runs away
+
+
+
+If you use speedup liberally and the soft reset trick mentioned above, it should make this grind a lot more manageable. You don't need to catch all four Pokémon at the same time, so feel free to take a break and come back later if you prefer!
 
 (Thanks to many users in the comments for sharing strategies, including but not limited to lordpsycho, mquay2, Lestatfrost, TindalosKeeper, Cavi3D, MarvellousDazza, Greatscoot, Eliaaa, and Loran)
 
