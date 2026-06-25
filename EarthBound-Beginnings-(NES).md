@@ -48,7 +48,7 @@ With Pippi by your side, take her to the mayor.
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241300.png"> | Beaming Through at Gamma Speed | Receive the Franklin Badge from Pippi | 5 | Normal |
 
-You'll find her by a house near yours. First say "yes", then "no". The Franklin Badge reflects PSI Beam Gamma, which has a chance to instakill the target.
+You'll find her by a house near yours. First say "no", then "yes". The Franklin Badge reflects PSI Beam Gamma, which has a chance to instakill the target.
 
 Before going to the Zoo, visit the Department Store and obtain the Canary Chick (if you say no he'll give it for free), then go north-west of Podunk to enter Canary Village. 
 
