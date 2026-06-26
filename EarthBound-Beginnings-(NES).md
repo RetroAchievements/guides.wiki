@@ -254,7 +254,7 @@ North-west of Ellay you'll find the Look-Out Tower. Looking through the binocula
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241328.png"> | This Is a Family-Friendly Game! | Obtain the Swear Words | 5 | Normal |
 
-Give the Strawberry Tofu to the doctor and Able for these items. Don't accidentally give one to Baker though.
+Give the Strawberry Tofu to the doctor and Baker for these items. Don't accidentally give one to Able though.
 
 ### Cleanup
 
