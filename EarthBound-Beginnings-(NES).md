@@ -28,7 +28,7 @@ All maps shamelessly taken from [starmen.net](https://starmen.net) (thanks guys 
 
 After naming your characters, take care of all the enemies in your house and defeat the Doll to earn your first melody.
 
-Pick up the basement key from the doghouse and obtain the Great Grandfather's Diary.
+Pick up the basement key from the dog and obtain the Great Grandfather's Diary.
 
 When you're free to roam around Podunk, head to the Cemetery and enter the grave that leads underground.
 
@@ -50,7 +50,7 @@ With Pippi by your side, take her to the mayor.
 
 You'll find her by a house near yours. First say "no", then "yes". The Franklin Badge reflects PSI Beam Gamma, which has a chance to instakill the target.
 
-Before going to the Zoo, visit the Department Store and obtain the Canary Chick (if you say no he'll give it for free), then go north-west of Podunk to enter Canary Village. 
+Before going to the Zoo, visit the Department Store and obtain the Canary Chick (if you say no to buying it at a price he'll give it for free), then go north-west of Podunk to enter Canary Village. 
 
 One of the gravestones here is miscolored, go behind it through a secret passage and give the Canary Chick to Laura to obtain your second melody.
 
@@ -72,7 +72,7 @@ From the Zoo's exit, head east to the bridge blocked by the cops who will now le
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241303.png"> | What a Strange World | Enter Magicant | 5 | Progression |
 
-Use the Great Grandfather's Diary on the stone marked with XX.
+Use Telepathy with the Great Grandfather's Diary in your inventory on the stone marked with XX.
 
 This area is pretty chill! You get free heals, good (but expensive) equipment and other goodies.
 
@@ -138,7 +138,7 @@ With a Bottle Rocket in hand, head over to Twinkle Elementary. The janitor will 
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241308.png"> | Snowman Snowfriend | Befriend Ana | 5 | Normal |
 
-The hardest achievement of the set! When you're at a high enough level with both party members, go through the train tunnel on the east. The tracks are very long and the enemies are insanely strong, so you'll need to run away every time. 4th Dimentional Slip is a guaranteed escape but at a huge PP cost, bringing PSI stones is advisable. In the building far away from Snowman you'll be joined by Ana. Use the Onyx Hook and get the hell out of there!
+The hardest achievement of the set! Grind for levels in Duncan's Factory (to the north, also scroll down) and go through the train tunnel on the east. The tracks are very long and the enemies are insanely strong, so you'll need to run away every time. 4th Dimentional Slip is a guaranteed escape but at a huge PP cost, bringing PSI stones is advisable. Also stop by the Reindeer station to grab Ana's Hat and keep going until you reach Snowman. In the building far away from the town you'll be joined by Ana. Use the Onyx Hook and get the hell out of there!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
@@ -164,7 +164,7 @@ Rosemary's Manor is a big maze, but the way through is simple: up, up, down, dow
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241320.png"> | The Secret of Long Life | Give the Dentures to the old man in Mislay Triangle | 10 | Normal |
 
-Head all the way west, past Reindeer and reach the second corner in the train tracks. Go a bit up and left to reach Mislay Triangle. The old man will tell you to find his dentures, they're found outside his house.
+Head all the way west past Reindeer and reach the second corner in the train tracks. Go a bit up and left to reach Mislay Triangle. The old man will tell you to find his dentures. They're found outside his house.
 
 ### Yucca Desert
 
@@ -176,7 +176,7 @@ Go all the way back to the Merrysville train station. You can get past the broke
 
 Interacting with one suspicious cactus with Telepathy grants your fifth melody.
 
-Reach the war veteran and ride the cheapest plane ride for at least 10 ticket stubs and hand them in to ride the tank.
+Reach the war veteran and ride the cheapest plane ride over and over to gain at least 10 ticket stubs and hand them in to ride the tank.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
@@ -192,7 +192,7 @@ Look at the map again and step on a specific tile to trigger this secret.
 
 ### Youngtown
 
-Follow the train tracks on the outside and reach Youngtown.
+Follow the train tracks on the outskirts and reach Youngtown.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
@@ -232,7 +232,7 @@ Note 2: you can't have Teddy with you at all for a certain achievement later on,
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241323.png"> | Party Hard! | Get caught by the police in the Live House | 5 | Normal |
 
-Save before doing this. Talk to the people and you'll be asked to have a drink. Saying yes will bust you! Reset so you don't have to pay the fine.
+Save before doing this. Talk to the people and you'll be asked to have a drink. Saying yes will get you busted! Reset so you don't have to pay the fine.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
@@ -254,7 +254,7 @@ North-west of Ellay you'll find the Look-Out Tower. Looking through the binocula
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/241328.png"> | This Is a Family-Friendly Game! | Obtain the Swear Words | 5 | Normal |
 
-Give the Strawberry Tofu to the doctor and Able for these items.
+Give the Strawberry Tofu to the doctor and Able for these items. Don't accidentally give one to Baker though.
 
 ### Cleanup
 
