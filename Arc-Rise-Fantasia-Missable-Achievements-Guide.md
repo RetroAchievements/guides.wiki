@@ -426,7 +426,7 @@ This is a one-time dungeon, so be sure not to miss anything.
 
 No revival, huh? Hope you unlocked Rastan’s Ray of Light to act as a replacement revive. Remove L’Arc’s Rogress as well before going into this. Watch out with this dungeon because there’s no save point before the boss, meaning you must have your setup done well in advance. Kanher is a hard-hitting damage sponge, but it has no heals or defensive buffs to worry about. I stuck to strong individual Excel Acts like L’Arc’s Gae Bolg and Ryfia’s Aqua Spiral, rather than trying to get Trinity Attacks in due to preserving Rastan’s SP for Ray of Light, which costs 65 SP. I needed to use it once on Serge, which was perfectly fine for this achievement. Otherwise, it’s about surviving the hits, healing up, and doing damage when you can. Try an Attack + Defend combo if you have AP to spare, and get everyone’s HP to max as much as possible to survive the deadlier attacks.
 
-The next boss battle is a forced loss, so don’t worry about it. Once the Lightship is fixed, say hello to your JRPG airship. You now have the freedom to backtrack to previous areas to do side content. Absolutely visit every town that you haven’t been able to finish collecting items for, because getting the Lightship is a pivotal point for spawning new treasures from NPCs. You need to do this before triggering future important story events so these items aren’t lost forever. Do that first before continuing with the storyline.
+The next boss battle is a forced loss, so don’t worry about it. Once the Lightship is fixed, say hello to your JRPG airship. You now have the freedom to backtrack to previous areas to do side content. Absolutely visit every town that you haven’t been able to finish collecting items for, because getting the Lightship is a pivotal point for spawning new treasures from NPCs. You need to do this before triggering future important story events so these items aren’t lost forever. Do that first before continuing with the storyline. **Be sure to either return to these new towns, or find the new cities and all of moon-themed inns: Topazion, Jada, Diamant, Kopin Village, Antrax Parish, Carbunculus City, Benetnasch, Batrachites, Ebur, Opalus, Ferris.**
 
 ![](https://media.retroachievements.org/Badge/674097.png) [Cramped Inn (1)](https://retroachievements.org/achievement/594487) 
 
@@ -577,7 +577,9 @@ This is a one-time dungeon, albeit a short one, so you need to pick everything u
 3. Bowside Pass – head left twice to a chest – The Chaser (gun for Leslie)
 4. Bridge - watch major cutscene, then take elevator back to the Bridge and examine the weapon – Iskandar (sword for L’Arc)
 
-Clearing this area’s storyline is also another pivotal plot point, which means it’ll be time to backtrack to previous towns and loot any treasures that open up here. Do so before continuing on with the guide – the timeframe here is _extremely_ tight. Be careful while exploring in Benetnasch because the story advances when you examine the door inside the Cathedral. After combing through all of the cities, I had the following locations not completed yet, if you want a small checklist:
+Clearing this area’s storyline is also another pivotal plot point, which means it’ll be time to backtrack to previous towns and loot any treasures that open up here. Do so before continuing on with the guide – the timeframe here is _extremely_ tight. **Be sure to revisit these areas: Topazion, Jada, Diamant, Kopin Village, Antrax Parish, Carbunculus City, Benetnasch, Batrachites, Ebur, Opalus, Ferris.**
+
+Be careful while exploring in Benetnasch because the story advances when you examine the door inside the Cathedral. After combing through all of the cities, I had the following locations not completed yet, if you want a small checklist:
 
 * Topazion
 * Jada
@@ -590,7 +592,9 @@ Clearing this area’s storyline is also another pivotal plot point, which means
 * Old Moon Inn
 * Ferris
 
-Now do all of the story events in Zeilfellt Holy Tower, and we’re on _another_ hunt for items marked as “After major Zeilfellt Holy Tower events”. The game devs really didn’t space this out very well, did they? Following this second round of item hunting, the remaining locations I had were:
+Now do all of the story events in Zeilfellt Holy Tower, and we’re on _another_ hunt for items marked as “After major Zeilfellt Holy Tower events”. The game devs really didn’t space this out very well, did they? **Be sure to revisit these areas: Topazion, Jada, Diamant, Kopin Village, Antrax Parish, Carbunculus City, Batrachites, Ebur, Opalus, Ferris, Old Moon Inn.**
+
+Following this second round of item hunting, the remaining locations I had were:
 
 * Topazion
 * Ebur
