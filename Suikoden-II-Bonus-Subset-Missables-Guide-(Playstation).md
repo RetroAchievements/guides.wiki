@@ -51,7 +51,8 @@ Literally half of the set has an extraordinarily large number of complex missabl
 ***
 
 ![](https://media.retroachievements.org/Badge/435997.png) [Dear Riou (50)](https://retroachievements.org/achievement/386043)
-Read all letters from the suggestion box 
+
+**Read all letters from the suggestion box**
 
 This involves reading 140 letters from the Suggestion Box located on the second floor of the castle, in the same room as the save crystal. I have already made a detailed checklist for this achievement, so please peruse it for further details. As mentioned earlier, this is the one and only achievement where importing Suikoden I data is required, specifically for Kasumi’s letter. As for when the letters show up, you need to wait 10 minutes between each check. Both the senders and number of letters that show up are determined by RNG plus some character-specific rules outlined in the checklist.
 
@@ -60,9 +61,10 @@ This involves reading 140 letters from the Suggestion Box located on the second 
 ***
 
 ![](https://media.retroachievements.org/Badge/358157.png) [All Secrets Revealed (50)](https://retroachievements.org/achievement/321450)
-Have Richmond complete at least 405 investigations 
 
-**“The game is afoot…” – Sherlock Holmes**
+**Have Richmond complete at least 405 investigations**
+
+**“The game is afoot…” – Sherlock Holmes, _Sherlock Holmes: Consulting Detective_**
 
 Hoo boy, where do I begin with this one? I had quite the time figuring out how to route this to be efficient with **Dear Riou**, and it turned out to be a lot harder than I expected.
 
@@ -98,12 +100,14 @@ If you do this correctly, you will have 406 investigations. I had messed up when
 ***
 
 ![](https://media.retroachievements.org/Badge/351592.png) [Reminiscence (10)](https://retroachievements.org/achievement/299906)
-Fight 108 waves of Highland soldiers in the beginning and unlock the color intro 
+
+**Fight 108 waves of Highland soldiers in the beginning and unlock the color intro**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/351593.png) [Rare Drop I (5)](https://retroachievements.org/achievement/299909)
-Rare Drop - Unicorn Brigade Camp - Obtain a Cape from a Highland soldier (spear) 
+
+**Rare Drop - Unicorn Brigade Camp - Obtain a Cape from a Highland soldier (spear)**
 
 Defeat 108 waves of Highland Soldiers as Hero and Jowy right at the beginning of the game. You need to get into a rhythm of choosing the first option three times, and the second option once (“Look at that current! We’ll never make it!”) to trigger each fight, every single time. If you don't get the Cape by the time you have your 108 battles, just keep grinding away until you get one, then proceed with the story.
 
@@ -118,14 +122,16 @@ I will mention that while doing the majority of these achievements together is v
 ***
 
 ![](https://media.retroachievements.org/Badge/469517.png) [Not Over Till It's Over (5)](https://retroachievements.org/achievement/321451)
-Start and win a battle with Riou at 0 health 
+
+**Start and win a battle with Riou at 0 health**
 
 This involves using the Eilie Knife Glitch. After Hero and Jowy escape from the Mercenary Fortress and are on their way to Ryube, get Hero’s HP down exactly to 1. Make a save in Ryube’s inn to be safe, then initiate the scene where Eilie throws her knives at fruit placed on Hero’s head. Choose to move either left or right at the first opportunity, which causes Eilie to damage Hero. Basically, Hero’s HP is always halved if he is hit during this segment, but half of 1 is 0.5, rounded down to 0, making his HP 0 during just one battle. Make sure he doesn’t take any damage while in this state, which is why I recommended the inn save.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/351603.png) [Getting Rowdy in Kyaro (10)](https://retroachievements.org/achievement/299930)
-Defeat Rowd in Kyaro 
+
+**Defeat Rowd in Kyaro**
 
 Defeat Rowd in Kyaro using only Hero and Nanami (and Mukumuku if you recruit him). To trigger the fight, you have to choose “No!!!!” when Rowd confronts Hero and Nanami at their home. If you choose “Captain… why…”, the fight will be bypassed altogether. The Rowd battle is intended to be a forced loss, but with the Matilda Glitch plus some careful routing, you will be able to win this fight.
 
@@ -134,12 +140,14 @@ Upon entering Kyaro and parting company with Jowy and the circus travelers, make
 ***
 
 ![](https://media.retroachievements.org/Badge/469592.png) [No Brats Allowed (3)](https://retroachievements.org/achievement/78222)
-Witness Nanami fail to seduce a guard
+
+**Witness Nanami fail to seduce a guard**
 
 AND 
 
 ![](https://media.retroachievements.org/Badge/469595.png) [Now You See Me (4)](https://retroachievements.org/achievement/78221)
-Get past the guards at North Sparrow Pass after returning to the Mercenary Fort from Kyaro and before meeting Pilika 
+
+**Get past the guards at North Sparrow Pass after returning to the Mercenary Fort from Kyaro and before meeting Pilika**
 
 Pretty simple, but missable. After escaping Kyaro and returning to the Mercenary Fortress, you’re free to wander around recruiting optional characters and passing time until you can meet Pilika in Toto. During this time, go back to North Sparrow Pass with Nanami in the party to trigger a near-similar cutscene to Rina’s, of Nanami attempting to “seduce” (read: beat up) one of the guards with no success, for **No Brats Allowed**.
 
@@ -150,7 +158,8 @@ An important thing to note is that you actually have the option of leaving Nanam
 ***
 
 ![](https://media.retroachievements.org/Badge/469515.png) [On Our Own (5)](https://retroachievements.org/achievement/78235)
-Trigger the Pilika event in Toto Village without any optional recruits 
+
+**Trigger the Pilika event in Toto Village without any optional recruits**
 
 After returning to the Mercenary Fortress from Kyaro, you have “free time” to pass until triggering this event. There is an internal counter that increments up whenever you do certain actions; 
 
@@ -166,14 +175,16 @@ Many guides state that you need to get the internal counter to 17. However, this
 ***
 
 ![](https://media.retroachievements.org/Badge/353887.png) [Companions That Should Not Be (5)](https://retroachievements.org/achievement/299908)
-Recruit Futch and Humphrey before setting foot in Muse 
+
+**Recruit Futch and Humphrey before setting foot in Muse**
 
 Officially recruit Humphrey and Futch without ever stepping foot in Muse City. You obviously can’t do **There’s One Over Here, Too** due to them being optional recruits. They join permanently after defeating Harpy on Rakutei Mountain, meeting Bright, and choosing “Will you fight with us?” when given the option. I strongly recommend doing this after Hero and Jowy get the Bright Shield and Black Sword Runes during the story, since Harpy is a hard-hitting boss, and not being able to go to Muse means you can’t buy Water or Fury Runes, which aren’t available in Rockaxe.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/351604.png) [Felling the Blue Lightning (25)](https://retroachievements.org/achievement/299929)
-Defeat Flik by getting his health to zero in a single hit during the duel at Mercenary Fort 
+
+**Defeat Flik by getting his health to zero in a single hit during the duel at Mercenary Fort**
 
 Remember how I suggested getting Hero to level 80 in the explanation for **Getting Rowdy in Kyaro**? It’s going to be for this achievement. Just like in Suikoden I Bonus Subset’s **Le Boost** achievement, there is a bug in calculating the formula for a character’s level ups when fighting high-level enemies at a low level. To accomplish this here, get a character to level 20, preferably in the Muse region, then use the Matilda Glitch and fight a group of six enemies, ensuring that the character you want to level up is the only one who survives in the end. You can use six Phantoms on the overworld, six Assassins, six Spikers, or three Spikers + three Pixies on Rakutei Mountain. If successful, your character will jump all the way from level 20 to level 80.
 
@@ -199,27 +210,32 @@ A bunch of missable rare drops during the Mercenary Fortress ambush, Sindar Ruin
 ***
 
 ![](https://media.retroachievements.org/Badge/469612.png) [Clive's Quest - All Recruits I (10)](https://retroachievements.org/achievement/386049)
-Have 16 Stars of Destiny recruited upon running into Elza in Muse for the first time [3h Limit] 
+
+**Have 16 Stars of Destiny recruited upon running into Elza in Muse for the first time [3h Limit]**
 
 Clive has a sidequest involving hunting down a woman named Elza. These story triggers must be reached by certain times, or you will permanently miss out. The added challenge here is knowing which optional characters you can recruit during each of these Clive segments. There is potential to screw yourself here if you miss Mukumuku in Kyaro, neglect to recruit Zamza in Toto Village, forget to pick up Tuta in Muse before heading out for the Highland Camp infiltration mission, miss out on doing Anita’s requests in Muse, and don’t pick up Humphrey and Futch through the Matilda Glitch.
 
 ![](https://media.retroachievements.org/Badge/469613.png) [Clive's Quest - All Recruits II (10)](https://retroachievements.org/achievement/386050)
-Have 38 Stars of Destiny recruited upon getting Elza's letter in Lakewest [11h Limit] 
+
+**Have 38 Stars of Destiny recruited upon getting Elza's letter in Lakewest [11h Limit]**
 
 You need 38 SoDs before Clive retrieves the letter from Elza in Lakewest. Clive himself will be a recruit during this timeframe, and you have 16 for the previous achievement, meaning you need to find 21 SoDs before going to Lakewest with Clive. If you miss Anita in Muse, you don’t need to worry since you get a whopping 11 mandatory characters during the story. There are 3 in Radat, 3 in Kuskus, 4 in South Window (Clive included), 2 in Lakewest, and 1 in Two River, so more than enough characters are available.
 
 ![](https://media.retroachievements.org/Badge/469614.png) [Clive's Quest - All Recruits III (10)](https://retroachievements.org/achievement/386051)
-Have 55 Stars of Destiny recruited upon taking Clive to Forest Village [13h Limit] 
+
+**Have 55 Stars of Destiny recruited upon taking Clive to Forest Village [13h Limit]**
 
 You need 55 SoDs before bringing Clive to meet the Elza impostor in Forest Village. Do this before the Greenhill infiltration mission, since that is a fairly long segment and you may be tight on time. Otherwise, this part is pretty simple.
 
 ![](https://media.retroachievements.org/Badge/469615.png) [Clive's Quest - All Recruits IV (10)](https://retroachievements.org/achievement/386052)
-Have 62 Stars of Destiny recruited upon taking Clive to Rockaxe [14h Limit] 
+
+**Have 62 Stars of Destiny recruited upon taking Clive to Rockaxe [14h Limit]**
 
 You need 62 SoDs before bringing Clive to Rockaxe during the first visit to Matilda. The rules for this segment are quite particular, since you need to visit Rockaxe’s inn while going after Miklotov when he runs off to Muse. If you fail to do this, the story will be on rails when returning to Rockaxe with him, giving you no opportunity to go to the inn.
 
 ![](https://media.retroachievements.org/Badge/469616.png) [Clive's Quest - All Recruits V (25)](https://retroachievements.org/achievement/386053)
-Have 75 Stars of Destiny recruited upon finding Elza in Radat [15h Limit] 
+
+**Have 75 Stars of Destiny recruited upon finding Elza in Radat [15h Limit]**
 
 You need 75 SoDs before bringing Clive to confront Elza in Radat. This is the hardest segment to worry about since you need to complete the three Luca battles to both liberate Radat from Highland’s occupation and to open up a bunch of new characters for recruitment. Humorously, when you go into the tavern, Hoi’s character sprite will be standing there while Clive and Elza have their showdown. Their cutscene obviously overrides Hoi’s cutscene, so he’s excluded from the recruitment pool.
 
@@ -231,14 +247,16 @@ You must have all 108 SoDs recruited before bringing Clive to Sajah Village for 
 ***
 
 ![](https://media.retroachievements.org/Badge/353920.png) [A Worthless Winger (5)](https://retroachievements.org/achievement/319331)
-Chaco joins at level 1 
+
+**Chaco joins at level 1**
 
 This occurs at the conclusion of the story events in Two River. Chaco will be at the entrance to Two River’s human district, asking to join the Allied Army. You are given three choices: “Sure, okay”, “Absolutely not!!”, and “You’re not going to stay in this town?”. There is a bug that can be triggered during this choice that has Chaco join at level 1, rather than his default level 29. Simply keep choosing “Absolutely not!!” until Fitcher says, “Lord (Name), please let him come with us. I think his intentions are good, and besides that, he's got my wallet.” Now you can say, “Sure, okay,” and Chaco will be level 1.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/495480.png) [Squirrel Squadron Supreme (10)](https://retroachievements.org/achievement/320809)
-The flying squirrel squad have each slaughtered over 108 enemies using physical attacks 
+
+**The flying squirrel squad have each slaughtered over 108 enemies using physical attacks**
 
 Easy peasy. Once you have access to the Greenhill area after the events in Two River, you're able to recruit the four optional squirrels. You will need to recruit Mukumuku first, so if you don't get him in Kyaro, walk around on the road between Greenhill and the Greenhill-Muse border to encounter him. For the others, you have to get them in this order:
 
@@ -273,12 +291,14 @@ The chance of getting them to show up in your party is random, so long as you ha
 ***
 
 ![](https://media.retroachievements.org/Badge/469516.png) [Not Much of a Raid... (10)](https://retroachievements.org/achievement/78236)
-During the third night raid battle, do the "Luca Battle Bug" and have a solo Riou defeat him without taking damage 
+
+**During the third night raid battle, do the "Luca Battle Bug" and have a solo Riou defeat him without taking damage**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/357212.png) [Rare Drop LVI (10)](https://retroachievements.org/achievement/320792)
-Rare Drop - HQ Area - Obtain a Thunder Runner x1 from WhiteWolves (sword) 
+
+**Rare Drop - HQ Area - Obtain a Thunder Runner x1 from WhiteWolves (sword)**
 
 When Shu receives a letter that Luca Blight plans on launching a night raid against Headquarters, he will ask Hero to form three battle parties. There is a bug with selecting Hero’s party, where if the Hero is in the back row of an existing party before forming his group, and Hero is the only character in this special Luca battle party, Hero will actually remain in the back row. Since Luca is a short-range attacker, while Hero is a mid-range attacker, Luca will never be able to attack Hero normally, while you’re free to lay the smackdown at your leisure. You still have to worry about Luca’s counterattacks, so keep an eye on Hero’s HP. Have a Silver Hat equipped so you can automatically heal a little bit each turn. Don’t bother with setting up parties for Flik and Viktor since winning those battles are optional – only Hero’s battle matters for story progression.
 
@@ -287,7 +307,8 @@ For **Rare Drop LVI**, this is only available from the two battles with soldiers
 ***
 
 ![](https://media.retroachievements.org/Badge/358156.png) [A Bit Out of the Way... (10)](https://retroachievements.org/achievement/321449)
-Recruit L.C. Chan in Rockaxe 
+
+**Recruit L.C. Chan in Rockaxe**
 
 To set this up, you have to have the castle at level 2, and the Hero at level 30. Go recruit Wakaba in Forest Village. Then when Teresa accompanies Hero to Muse #3 to speak with Jowy at Jowston Hill, bring Wakaba in the party, do the Matilda Glitch and go to Rockaxe’s inn to find L. C. Chan. 
 
@@ -296,7 +317,8 @@ You are unable to do this during Muse #2, when you follow Miklotov from Rockaxe.
 ***
 
 ![](https://media.retroachievements.org/Badge/469611.png) [Trapped in the Mining Town (5)](https://retroachievements.org/achievement/415583)
-[Softlock Warning] Find yourself stuck in Mayor Gustav's house 
+
+**[Softlock Warning] Find yourself stuck in Mayor Gustav's house**
 
 This is a glitch that causes you to be stuck in Gustav’s house, with no way to progress the plot. I’ll quote SuikoSource’s directions for activating this glitch, since the timing is very particular:
 
@@ -309,19 +331,22 @@ Once you’ve done everything, the achievement will unlock when you walk out of 
 ***
 
 ![](https://media.retroachievements.org/Badge/471249.png) [Rare Drop LXII (10)](https://retroachievements.org/achievement/320799)
-Rare Drop - Tinto Area or Tinto Pass - Obtain a Silver Necklace from a Zombie 
+
+**Rare Drop - Tinto Area or Tinto Pass - Obtain a Silver Necklace from a Zombie**
 
 This is a special Zombie only available when doing the bad ending sequence in Tinto. You only have four opportunities to fight this particular Zombie – two fights in Crom, and two when Nanami is carrying Hero on her back through the mountain pass. You might think that you could fight the endless waves of Zombies at the entrance of Tigermouth, but those are from the regular pool of Tinto Mines monsters, meaning their item drops are different. During my own testing, I got the Silver Necklace two separate times on the mountain pass, so I don’t actually know if it can drop in the Crom battles. I recommend bringing Stallion as one of the optional party members so you have faster overworld movement during attempts. This only has a 1.96% chance of dropping, so you’ll need a lot of luck and patience with going through the cutscenes repeatedly.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/357333.png) [Kraken Lite (10)](https://retroachievements.org/achievement/320816)
-Recruit Chuchara!
+
+**Recruit Chuchara!**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/469594.png) [Bouncing Octopi (10)](https://retroachievements.org/achievement/65330)
-View the hidden bath scene with Abizboah, Rulodia, and 6 Octopus Urns 
+
+**View the hidden bath scene with Abizboah, Rulodia, and 6 Octopus Urns**
 
 First, recruit Chuchara. To do this, you must first recruit Abizboah in the Tinto Mines after completing the Neclord story events, using one of Badeaux’s Listening Crystals. Next, build the castle up to maximum level, then go back to the very same spot and use the second Listening Crystal to recruit Rulodia. I put Abizboah in my party just to be sure, but I don’t think you need to. Now go to the castle’s docks and you’ll spot a small octopus loitering around. Chase it down, then Abizboah and Rulodia will convince the little guy to join. This is their son Chuchara, and his recruitment gives you **Kraken Lite**.
 
@@ -330,59 +355,68 @@ For **Bouncing Octopi**, you need to put Abizboah and Rulodia in your battle par
 ***
 
 ![](https://media.retroachievements.org/Badge/353902.png) [Our Might to Smite (25)](https://retroachievements.org/achievement/319315)
-Sharpen all weapons to Lv. 16 (Not counting Jowy, Nanami or McDohl) 
+
+**Sharpen all weapons to Lv. 16 (Not counting Jowy, Nanami or McDohl)**
 
 This is potentially missable if you recruit Abizboah and Rulodia, because you can’t recruit Ayda and Feather. Ayda’s weapon can be boosted, so not having her blocks you from doing this achievement.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/357306.png) [Rare Drop LXXII (10)](https://retroachievements.org/achievement/320811)
-Rare Drop - Greenhill Forest #2 - Obtain a Full Helmet from a Highland Commander 
+
+**Rare Drop - Greenhill Forest #2 - Obtain a Full Helmet from a Highland Commander**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/357307.png) [Rare Drop LXXIII (5)](https://retroachievements.org/achievement/320812)
-Rare Drop - Greenhill #2, Greenhill Forest #2 - Obtain Iron Boots from a Highland soldier (spear) 
+
+**Rare Drop - Greenhill #2, Greenhill Forest #2 - Obtain Iron Boots from a Highland soldier (spear)**
 
 The Full Helmet from a Highland Commander is only available in Greenhill Forest #2, during Greenhill’s liberation. Make a save before going through the forest battles. The Iron Boots from a Highland Soldier (spear) in either Greenhill Forest #2 or Greenhill #2 are a little easier to get. If you don’t obtain them in the forest, you can make a save with the soldier before entering Greenhill proper, and you have two free opportunities before reaching Bone Dragon.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/469610.png) [Riou, Supercharged (25)](https://retroachievements.org/achievement/319316)
-Max out Riou's base stats while he is under level 60 
 
-Just like with Suikoden I, there is an exploit involving stat boosting stones and the ability to choose “Don’t give up!” when the party is KO’ed in battle. You would want to save this until you get at least one of every type of stat stone, of which there are seven types – Defense, Luck, Magic, Mag-Def, Power, Skill and Speed. You will likely find these stones in treasure chests during the story, but Rockaxe Castle during Matilda's liberation is the first chance to get the final type of stone, which is Speed.
+**Max out Riou's base stats while he is under level 60**
+
+Just like with _Suikoden I_, there is an exploit involving stat boosting stones and the ability to choose “Don’t give up!” when the party is KO’ed in battle. You would want to save this until you get at least one of every type of stat stone, of which there are seven types – Defense, Luck, Magic, Mag-Def, Power, Skill and Speed. You will likely find these stones in treasure chests during the story, but Rockaxe Castle during Matilda's liberation is the first chance to get the final type of stone, which is Speed.
 
 Once you have your stones, have Hero alone in the party and below level 60. Get him damaged to low health. Embedding a Fire Lizard Rune on his weapon will help with this process a lot. Make a save at an inn or save crystal. I recommend Kobold Village’s inn since it’s very close to the entrance. Use the stones on Hero, get into a battle and die. Choose “Don’t give up!”, respawn in the inn, use the stones again, rinse and repeat until you reach maximum stats.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/357492.png) [Rare Drop XC (10)](https://retroachievements.org/achievement/439543)
-Rare Drop - Tenzan Pass - Obtain a Cyclone Rune from a Chimera 
+
+**Rare Drop - Tenzan Pass - Obtain a Cyclone Rune from a Chimera**
 
 This achievement is not missable, but it deserves special mention. For those not in the know, the Chimera enemies do not spawn in the vanilla game due to a programming glitch, so it's normally impossible to get a Cyclone Rune from them. If you're thinking of hunting the Chimeras in L'Renouille, it won't work because their item drops are different. Fortunately, Televandalist included a bugfix for the subset's patch so that Tenzan Pass' Chimeras will spawn. From there, it's just a simple matter of using a Hunter Rune to get one.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/495473.png) [Rare Drop XCI (10)](https://retroachievements.org/achievement/439544)
-Rare Drop - L'Renouille Castle - Obtain a Mother Earth Crystal from Lucia 
+
+**Rare Drop - L'Renouille Castle - Obtain a Mother Earth Crystal from Lucia**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/357495.png) [Rare Drop XCIV (10)](https://retroachievements.org/achievement/320953)
-BOSS Rare Drop - L'Renouille Castle - Obtain a Thunder Rune from Culgan 
+
+**BOSS Rare Drop - L'Renouille Castle - Obtain a Thunder Rune from Culgan**
 
 AND
 
 ![](https://media.retroachievements.org/Badge/357496.png) [Rare Drop XCV (10)](https://retroachievements.org/achievement/320954)
-BOSS Rare Drop - L'Renouille Castle - Obtain a Rage Rune from Seed
+
+**BOSS Rare Drop - L'Renouille Castle - Obtain a Rage Rune from Seed**
 
 Considering that the trio's drops are only 0.78% likely, having a Hunter Rune would help immensely. For each attempt against Culgan and Seed, you can only get one drop or the other, so resetting is mandatory.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/469593.png) [There's One Over Here, Too (50)](https://retroachievements.org/achievement/415589)
-Defeat the Beast Rune without having any optional recruits 
+
+**Defeat the Beast Rune without having any optional recruits**
 
 The storyline is pretty straightforward, but there are some characters you need to watch out for. If you choose Amada as your fisherman, your final total should be 37 characters. If you choose Tai Ho, it will be 38 since Yam Koo also accompanies him.
 
