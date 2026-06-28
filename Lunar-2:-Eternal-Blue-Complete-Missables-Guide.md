@@ -58,28 +58,35 @@ Aside from what has been mentioned above, I’ll list the Crest combinations rel
 
 ***
 
+# MISSABLE ACHIEVEMENTS
+
 ![](https://media.retroachievements.org/Badge/232294.png) [The Faithless Adventurer (10)](https://retroachievements.org/achievement/209528) 
-Complete the East Desert Pass without using the Althena's statue or going to the north exit after winning your first battle.
+
+**Complete the East Desert Pass without using the Althena's statue or going to the north exit after winning your first battle.**
 
 After your very first battle in the game, Ruby suggests to pray to the Althena Statue. Ignore her and continue on. There is potential to get a game over, but only if you don’t heal up between battles when your HP gets low, especially against the Sand Cyclops and Sand Sharks. A couple of level ups should help trivialize this area, plus you can get Herbs as an enemy drop.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232295.png) [My Grandson, My Pride, My Joy (2)](https://retroachievements.org/achievement/209529) 
-Show initiative to Gwen by equipping your weapon before he tells you to.
+
+**Show initiative to Gwen by equipping your weapon before he tells you to.**
 
 When Hiro and Gwyn witness the strange light at the Blue Spire, Gwyn will tell Hiro to retrieve his weapon from the chest in the basement. Once you do, equip it immediately. Go upstairs and talk to Gwyn after this.
 
 ***
 
-![](https://media.retroachievements.org/Badge/232302.png) [The Answer to Everything Is In the Books (10)](https://retroachievements.org/achievement/209536) Learn all of Gwyn's magics.
+![](https://media.retroachievements.org/Badge/232302.png) [The Answer to Everything Is In the Books (10)](https://retroachievements.org/achievement/209536) 
+
+**Learn all of Gwyn's magics.**
 
 Get Gwyn up to level 12 to learn his final spell, Shattered Sword. You should be able to get this through natural gameplay, but be quick about it since Gwyn permanently leaves after clearing Blue Spire.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232299.png) [The Furry Tormentor (10)](https://retroachievements.org/achievement/209533) 
-Let Ruby use her unknown power to defeat the Guardian in Blue Spire.
+
+**Let Ruby use her unknown power to defeat the Guardian in Blue Spire.**
 
 This one is a lot trickier than what I had initially believed. First of all, to get this to trigger, Hiro and Gwyn both need to die during the Guardian boss fight, but Lucia needs to be alive. When this happens, there is a chance for Ruby to swoop in and claw the Guardian for around 40 damage, while shouting, “He almost killed Hiro and Grandpa! That big bully!” It was implemented into the English version to counteract a glitch in the Japanese version.
 
@@ -92,21 +99,24 @@ For those of you curious to know if Ruby’s regular weak attack killing the bos
 ***
 
 ![](https://media.retroachievements.org/Badge/232298.png) [Go Back to Sleep, Guardian (10)](https://retroachievements.org/achievement/209532) 
-Defeat Guardian in Blue Spire without KOs.
+
+**Defeat Guardian in Blue Spire without KOs.**
 
 This has to be performed separately from **The Furry Tormentor** since Hiro and Gwyn need to be KO’ed for that achievement. This certainly isn’t as hard to get since all you have to do is use Hiro’s Poe Sword, while Gwyn acts as support with healing and debuffs. You can get Shattered Sword at level 12 to reduce Guardian’s attack as well, if you’re willing to put in a little time to grind. It’s not really necessary though, so long as you understand the rhythm to this boss fight. I also recommend having Hiro use any items instead of Gwyn since the old man tends to be slower than the Guardian, meaning his healing spells may lag behind the buffed damage. The only exception is when the Guardian does its buffing move, indicated by its sprite flashing white.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232300.png) [Hold Tight, Grandpa! She Needs Us! (5)](https://retroachievements.org/achievement/209534) 
-Survive the Guardians outside the Blue Spire without Hiro or Gwyn dying until Leo arrives.
+
+**Survive the Guardians outside the Blue Spire without Hiro or Gwyn dying until Leo arrives.**
 
 Hiro and Gwyn need to survive the four Guardians ambushing the party at Blue Spire’s entrance for two turns. This is going to depend on Lucia’s position on the field, which she should be at the very bottom. If she’s in just the right spot, the Guardians will try to advance on her, but won’t be able to attack due to them being blocked. If Lucia is killed in the first turn, reset. Even with defending, you can’t survive against so much damage.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232308.png) [Althena Doesn’t Seem to Mind… (10)](https://retroachievements.org/achievement/209542) 
-Defeat all Dragonship Destiny guards without using Althena's statue after defeating the first guard, KOs or leaving the ship.
+
+**Defeat all Dragonship Destiny guards without using Althena's statue after defeating the first guard, KOs or leaving the ship.**
 
 In Dalton, Hiro and Ronfar will need to infiltrate the Dragonship Destiny to rescue Lucia. Upon entering the dungeon portion of the ship, the first enemy will be at the mid-point down the left hallway. Upon initiating that battle, you cannot turn back to use the Althena Statue, cannot get any party members KO’ed, and cannot leave the ship until all of the guards you can encounter are gone. Note that if the Private takes a stance like he’s blocking with his shield, do not use regular attacks. Use Hiro’s skills, and let Ronfar heal or block. Ruby’s attack bypasses this. In total, there are three enemies on the first floor, and five on the second floor (one is directly north of the second floor’s entrance that is missable).
 
@@ -115,35 +125,40 @@ While these guys give really good experience points, I tried backtracking to the
 ***
 
 ![](https://media.retroachievements.org/Badge/232312.png) [Midnight Flower (10)](https://retroachievements.org/achievement/209546) 
-Defeat Plantella in Caravan Underground without using consumables or KOs.
+
+**Defeat Plantella in Caravan Underground without using consumables or KOs.**
 
 At Jean’s caravan, some of her friends will be kidnapped by a plant monster, namely the boss Plantella. Hiro should use Poe Sword unless his HP is low, in which case you defend. Ronfar can use Anger Dice on the first turn, but afterwards it’s healing and cleansing poison as the situation calls it. You could level him up to level 18 in Illusion Forest for him to learn Purity Litany, which heals all of a character’s HP. Jean’s regular attack is almost worthless, so stick to Bee Dance for as long as you can. Lucia’s behavior is still too unreliable, so don’t expect her to do much other than buffing her own defense or using Napalm Shot occasionally. When Plantella enters its third phase, pay attention to the damage and defend accordingly, because it hits the hardest here. I found that it targeted Hiro the most with its single target attacks, so consider defending and healing him the most.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232315.png) [Magnificat~ (10)](https://retroachievements.org/achievement/209549) 
-Defeat all enemies inside the Ghost Manor before defeating the Magic Tester LX1 without using basic attacks or KOs.
+
+**Defeat all enemies inside the Ghost Manor before defeating the Magic Tester LX1 without using basic attacks or KOs.**
 
 In the town of Takkar, a strange hooded woman will tell you to go through the Ghost Manor if you want to proceed. At the eastern gate, you’ll first come upon Takkar Mountain Pass, which isn’t part of the achievement, so you can use regular attacks as you wish. There is no Althena Statue in this dungeon however, so manage your resources carefully. When you enter the manor and encounter your first enemy, that is when the achievement requirements activate. You are allowed to defend in battle, if you want to skip a character’s turn to preserve MP. Use Hiro’s Boomerang, Ronfar’s Anger Dice, and Jean’s Sleep Step for the most efficient use of your MP without needing to rely on Star Lights too much. The final monster will be just past the Herb chest. Once you’re finished this challenge, you either have the option of resetting to get your items back, or backtracking to Takkar to use the statue, buy items, and do a little more grinding.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232316.png) [Monkey Fanfare (10)](https://retroachievements.org/achievement/209550) 
-Defeat Magic Tester LX1 in Ghost Manor without using consumables or KOs.
+
+**Defeat Magic Tester LX1 in Ghost Manor without using consumables or KOs.**
 
 Hiro should use Boomerang, Ronfar should stick to healing, while Jean uses regular attacks. I didn’t find this fight particularly hard, but it got a little scary near the end when Ronfar was put to sleep with low HP. Luckily Jean’s attack killed it before anything bad could happen.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232322.png) [Did You See, Ronfar? I Told You I Was A Dragon! (5)](https://retroachievements.org/achievement/209556) 
-Melt all the ice walls in Zulan Mountain before finding the Missing Link.
+
+**Melt all the ice walls in Zulan Mountain before finding the Missing Link.**
 
 Advance the plot until you reach the town of Zulan and are able to access the entrance to Zulan Mountain. You will encounter caverns blocked by ice, which Ruby will melt. Consider making multiple trips here because the monsters are deadly, especially the Razor Wolf’s AoE attack that deals about 40 damage to everyone. You’re also short a party member, so that makes this dungeon even more difficult to manage in one go. Equipping Lemina with a Fire Rod works wonders if her MP runs out. The iced-up walls are easy to spot along the way, of which there are eight in total, so just have Ruby melt them all before proceeding to the boss. Survive as best as you can, since you will receive a free heal just before fighting the boss.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232321.png) [No Link With the Future (10)](https://retroachievements.org/achievement/209555) 
-Defeat Missing Link at Zulan Mountain in 8 turns or less and without KOs.
+
+**Defeat Missing Link at Zulan Mountain in 8 turns or less and without KOs.**
 
 If you couldn’t guess by now, speed is crucial here. If Missing Link beats its arms against its chest on the first turn, have Ronfar use Calm Litany even if everyone is at full HP. He tends to take his turn after the boss, so you’d be healing the zone damage he causes right away. Jean does the worst damage to the boss in this fight, so have her defend if her HP gets low. The most frustrating part is that the boss will encase itself in a tornado that makes it invincible for a few turns. It always acts first on that particular turn too, so you can’t sneak in any damage with Jean.
 
@@ -152,7 +167,8 @@ The good news is that Lucia will finally start contributing to battles as an all
 ***
 
 ![](https://media.retroachievements.org/Badge/232324.png) [Family Business (1)](https://retroachievements.org/achievement/209558) 
-Meet the descendant of the legendary merchant from Silver Star Story.
+
+**Meet the descendant of the legendary merchant from Silver Star Story.**
 
 Ramus’ shop can be ignored while visiting Lunn’s dojo in Meribia, so take the time to pay a visit before going there. You’ll get two of Lemina’s bromides at this time too, detailed below.
 
@@ -164,7 +180,7 @@ AND
 
 ![](https://media.retroachievements.org/Badge/232457.png) [Love You All (50)](https://retroachievements.org/achievement/209692)
 
-Acquire all of the bromides.
+**Acquire all of the bromides.**
 
 This is where the bromides start to become missable. I say this, but _Lunar 2_'s bromides are nowhere near as unforgiving as _Lunar 1_'s hilariously time-sensitive bromides. There are only two missable ones here, but for simplicity’s sake, I’ll detail where all of them are here instead of peppering them throughout this guide. The main story bromides are in chronological order so you don’t miss the two bromides in question, while the epilogue bromides can be gotten in any order you want.
 
@@ -219,21 +235,24 @@ The following bromides are found during the epilogue, after defeating the final 
 ***
 
 ![](https://media.retroachievements.org/Badge/232327.png) [A Willingness to Die (10)](https://retroachievements.org/achievement/209561) 
-Defeat the Assassins in Meribia Sewers without using Magics/Skills or KOs.
+
+**Defeat the Assassins in Meribia Sewers without using Magics/Skills or KOs.**
 
 After the children are kidnapped at Taben’s Peak, you need to return to Meribia and go to Ramus’ shop to access the sewers. You can lower the bridges, then go back to the Althena Statue and restock before taking these guys on. Equip Lemina with the Water Staff since ice is their elemental weakness. Get Jean to level 26 to ensure she will be faster than the Assassins, as she will be your healer. Buy plenty of Healing Nuts, then have her use them on your allies as the situation calls it. I started with 10 and ended with 3, so that’s a good benchmark. Defend with a character if you plan on healing them later. Take the enemies down one at a time, although it can be difficult to tell them apart when they have the same sprites and are moving around all over the place.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232332.png) [Fervent Faith (10)](https://retroachievements.org/achievement/209566) 
-Clear the town of Azado of enemies before gaining access to the sanctuary without using Althena's Statue after defeating the first enemy and no KOs.
+
+**Clear the town of Azado of enemies before gaining access to the sanctuary without using Althena's Statue after defeating the first enemy and no KOs.**
 
 A bit of a mouthful for the achievement’s description, but the principle is the same as previous achievements like **Althena Doesn’t Seem to Mind** or **Magnificat~**. In the town of Azado, progress the story until it is bombarded by flames. The party will only consist of Hiro, Ronfar and Leo, and Leo will be doing a lot of the heavy lifting here. If you have three Inferno Ghouls bunched up together, defend with Hiro and Ronfar while Leo uses Buzz Blade before cleaning up the survivors. If you have three enemies spread out, or four enemies, do the same but use Leo’s Grizzle Blade instead. Don’t hesitate to use a Star Light or two for him. Maybe get Hiro and Ronfar up to level 28 before attempting this, since I had some trouble at level 27. Otherwise, all of the enemies are on the prescribed path and should be easy to spot. Once you’re done, I recommend backtracking to the statue at port so you don’t have to pay 100 silver for the one inside the sanctuary.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232333.png) [In Burning Hands of Goddess (10)](https://retroachievements.org/achievement/209567) 
-Defeat Flame Fang in Azado without using consumables or KOs.
+
+**Defeat Flame Fang in Azado without using consumables or KOs.**
 
 As a side note, the Goddess Image dungeon is particularly vicious at this point in the game due to only having Hiro, Ronfar and Leo, and your guest member is doing a lot of the legwork here. His AoE skills are also expensive, meaning you’ll have to use some Star Lights to help you survive. The enemies don’t even give good experience, but they’re in the way in such tight corridors. I opted to dispose of them, but you can flee from battles too. I even got a game over when Hiro and Ronfar were KO’ed, and then a Dieclops paralyzed Leo (he can’t equip the Vigor Ring to prevent this), so watch out! Leo’s earth elemental spells work great against the Dieclops.
 
@@ -242,14 +261,16 @@ For Flame Fang itself, you want Leo to use Flash Blade for the entire battle and
 ***
 
 ![](https://media.retroachievements.org/Badge/232342.png) [The Swordsman’s Heart (10)](https://retroachievements.org/achievement/209577) 
-Win the duel against White Knight Leo in Dragonship Destiny with only a sword equipped and without KOs.
+
+**Win the duel against White Knight Leo in Dragonship Destiny with only a sword equipped and without KOs.**
 
 Advance the plot for a while until Leo challenges Hiro to a duel aboard the Dragonship Destiny. Have a bunch of Healing Nuts on hand, and unequip everything except for Hiro’s sword. At this point in the game, he should have the Platinum Blade and be around level 30. Leo uses either physical attacks, indicated by him spinning his sword, or magic when indicated by him flapping his mouth. Defend/heal during the physical attacks, and use Poe Sword during the magical attacks since they don’t hit as hard. If he takes neither stance, he is about to heal himself with a Passion Fruit. Luckily, this is the one fight where losing does not give you a game over, so you can try again as many times as needed.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232345.png) [Looks Like a Failed Experiment (10)](https://retroachievements.org/achievement/209580) 
-Defeat the White Fiend in White Dragon Cave without using Erase Magic or KOs.
+
+**Defeat the White Fiend in White Dragon Cave without using Erase Magic or KOs.**
 
 The White Dragon Cave is host to Shiro Mongrels (light blue with pink fringe and have two tails) and Chiro Mongrels (light grey with green fringe and have one tail), who have some very useful crests that can be stolen from them using Lemina’s Thieves’ Staff. Shiro Crests increase the user’s range, while Chiro Crests increase their speed and allow for a character to act first if two are equipped. You obviously want Chiro Crests, so I recommend spending some time getting them, even if it’s just for Ronfar and/or Lemina.
 
@@ -271,7 +292,8 @@ Knowing what White Fiend’s behavior is will be useful for planning your moves 
 ***
 
 ![](https://media.retroachievements.org/Badge/232351.png) [Laughing in the Face of Death (10)](https://retroachievements.org/achievement/209586) 
-Win the Zen Zone tournament without recovering HP/MP outside battles or leaving town after the first fight. [No KOs, Gauss's Necklace, Healing Ring or Healing Crest]
+
+**Win the Zen Zone tournament without recovering HP/MP outside battles or leaving town after the first fight. [No KOs, Gauss's Necklace, Healing Ring or Healing Crest]**
 
 Another particularly involved achievement description, but the idea is to survive the tournament under your own power without assistance from healing rings or the Althena Statue. Only Hiro, Ronfar and Jean will be available for these fights, and Saint Litany is not forbidden, so consider that as an alternative. Jean’s behavior in battle will also change – she no longer uses fans as a throwing weapon, instead equipping claws for close-range combat as well as gaining access to two new abilities; Blue Dragon Palm, and Dopple Dance. Since I had grinded her to level 39, she also has the Blue Dragon Kick ability. This might not be the case for you.
 
@@ -280,7 +302,8 @@ There are three battles in the tournament. The first shouldn’t pose much of a 
 ***
 
 ![](https://media.retroachievements.org/Badge/232352.png) [Blue Dragon’s Fist Master (10)](https://retroachievements.org/achievement/209587) 
-Win the duel against Master Lunn in Zen Zone without using Skills. [No KOs, Gauss's Necklace, Healing Ring or Healing Crest]
+
+**Win the duel against Master Lunn in Zen Zone without using Skills. [No KOs, Gauss's Necklace, Healing Ring or Healing Crest]**
 
 Jean has to fight this battle alone, so hopefully you’ve stocked up on Healing Nuts. You can use the Althena Statue after the three battles before talking to Lunn. You can’t use any of Jean’s abilities here, so you’re stuck with regular attacks and healing as needed. Pray that you get some critical hits to outpace his healing. This is the pattern of Lunn’s behavior.
 
@@ -292,7 +315,8 @@ Jean has to fight this battle alone, so hopefully you’ve stocked up on Healing
 ***
 
 ![](https://media.retroachievements.org/Badge/232355.png) [Threat From the Depths (10)](https://retroachievements.org/achievement/209590) 
-Defeat the Blue Fiend in Blue Dragon Cave without using Erase Magic or KOs.
+
+**Defeat the Blue Fiend in Blue Dragon Cave without using Erase Magic or KOs.**
 
 Same principle as the battle with White Fiend. If someone gets muted, heal it as quickly as you can, especially if it hits Ronfar or Lemina. A good idea to mitigate at least the zoned attack is to equip Hiro and Jean with rings that reduce water damage, then move them in close to Blue Fiend with regular attacks. This should prevent Ronfar and Lemina from being targeted and thus muted. However, its rain-themed attack can hit really hard with the elemental field property active, which caused a reset for me because it hit Ronfar for around 230 damage that killed him. Even with the additional grinding I did, I noticed that it left Lemina with 20 HP after she was at full health (at level 41). Yikes! Ronfar does learn Divine Litany at level 42, which is an upgraded Saint Litany. Consider getting him there so you can guarantee that everyone has healing between turns. I had him at level 41 and scraped by, so it’s up to you.
 
@@ -308,7 +332,8 @@ An interesting note about the dungeon is the Doom Rigger enemy. If you did the C
 ***
 
 ![](https://media.retroachievements.org/Badge/232359.png) [Utopia is a Dangerous Idea! (10)](https://retroachievements.org/achievement/209594) 
-Defeat Borgan in Neo-Magic Guild without using consumables, dragon magics or KOs.
+
+**Defeat Borgan in Neo-Magic Guild without using consumables, dragon magics or KOs.**
 
 Even though Zaback’s Althena Statue costs 100 silver to use, do so anyway to get the **First Fruits ~ How Much Is Your Faith Worth?** achievement. Neo-Vane’s item shop sells Anti-Magic Rings that increase magic defense, so combined with Lemina’s Magic Shield and it wouldn’t be a bad idea to buy as many as you can for the upcoming challenges. They’re 9000 silver a pop though, so it’s up to you. It also sells Magic Eye Crests for 4000 silver, so get two for Lemina if you can. Using magic with two crests equipped will get you **The Power to Destroy the World** achievement too. You lose Ronfar and Jean in Neo-Vane, but you’ll retrieve them after just one screen in the dungeon, so don’t worry about it.
 
@@ -324,7 +349,8 @@ He wasn’t too hard for me with everyone at level 42, although characters can b
 ***
 
 ![](https://media.retroachievements.org/Badge/232361.png) [Darkness of the Distressed (10)](https://retroachievements.org/achievement/209596) 
-Defeat Black Fiend in Black Dragon Cave in 8 turns or less and without KOs.
+
+**Defeat Black Fiend in Black Dragon Cave in 8 turns or less and without KOs.**
 
 Yeesh, this was brutal for me. This is hands down the most annoying of the elemental fiend battles because you have to defeat it in 8 turns or less while surviving its hard-hitting attacks. I’d say this is the hardest main storyline boss not named Zophar. First off, these are Black Fiend’s behaviors.
 
@@ -342,21 +368,24 @@ This fiend is hard, so don’t be surprised if it takes you a few attempts like 
 ***
 
 ![](https://media.retroachievements.org/Badge/232364.png) [The Hardest Part of Letting Go… (2)](https://retroachievements.org/achievement/209599) 
-Read the letter Mauri left for Ronfar in Raculi before Leo leaves town.
+
+**Read the letter Mauri left for Ronfar in Raculi before Leo leaves town.**
 
 This has a very narrow timeframe, so make a save after defeating Black Fiend just in case. When you enter Raculi, you’ll spot Leo next to the Althena Statue on the hill. Don’t talk to him yet! Instead, go to the windmill in the northeast and speak to one of the NPCs there. He’ll hand Ronfar the letter from Mauri.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232365.png) [Purifying Bad Blood (10)](https://retroachievements.org/achievement/209600) 
-Acquire Althena's Aura in Serak Palace without using Althena's statue after defeating the first enemy or KOs.
+
+**Acquire Althena's Aura in Serak Palace without using Althena's statue after defeating the first enemy or KOs.**
 
 Same idea as previous achievements – go through Serak Palace and get Althena’s Aura without using a statue or leaving the dungeon. At least you don’t need to clear out all of the enemies this time. This is still a fairly difficult area if you’re intending on using just regular attacks to push through, so heal up after every battle. No achievement icon will show up to indicate your progress, so immediately reset if you fail any of the requirements. Once you’re done, I suggest backtracking to Raculi and using the Althena Statue there instead of paying 666 silver inside Serak.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232370.png) [Creep-O-Rama (10)](https://retroachievements.org/achievement/209605) 
-Defeat all of Mauri's Id heads in your first matchup against her in Mauri's Subconscious. (After seeing only 1 of her memories)
+
+**Defeat all of Mauri's Id heads in your first matchup against her in Mauri's Subconscious. (After seeing only 1 of her memories)**
 
 Once you’re done with Serak Palace, you will find Leo confronting Mauri. Before starting the fight, equip Lemina with the Ice Staff. You’ll see why later. Lucia tells Ronfar to save Mauri through her subconsciousness, so he will be removed from the party and replaced with Leo. You briefly gain control of Ronfar and witness a memory of his and Mauri’s childhood, before talking with one of the five Mauris at the end. This is the only memory you want to witness, which means you need to take out all five of the heads of Mauri’s Id before it can transition to the next scene with Ronfar. You’re only given two turns to do this, which means hitting her fast and hard with AoE attacks.
 
@@ -367,14 +396,16 @@ Give two Warrior Crests to Jean to enhance her strength, while Lemina has the tw
 ***
 
 ![](https://media.retroachievements.org/Badge/232371.png) [Facing the Consequences (10)](https://retroachievements.org/achievement/209606) 
-Win the battle at the end of Mauri's Subconscious against Mauri's Id (Big Head) without using Magics/Skills or KOs.
+
+**Win the battle at the end of Mauri's Subconscious against Mauri's Id (Big Head) without using Magics/Skills or KOs.**
 
 Once the five heads are down, you now face the single big head. Since Magic/Skills are off the table and Ronfar is not available for healing, you have to rely on a good stash of Healing Nuts plus Lucia’s Healing Litany. Lemina’s Ice Staff comes into play here, since it’ll replace her spells. It actually doesn’t take long to take this thing down considering the huge damage you did to the other heads, but play it smart regardless - you don’t want to screw up after coming this far!
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232374.png) [Through the Fire and Flames (10)](https://retroachievements.org/achievement/209609) 
-Defeat Red Fiend in Red Dragon Cave without using Dispel, Erase or Dragon magics.
+
+**Defeat Red Fiend in Red Dragon Cave without using Dispel, Erase or Dragon magics.**
 
 Yawn... When is this going to end?
 
@@ -394,7 +425,8 @@ You might be feeling great about doing so much damage to Red Fiend after the pal
 ***
 
 ![](https://media.retroachievements.org/Badge/232379.png) [Be Careful Who You Trust (10)](https://retroachievements.org/achievement/209614) 
-Defeat Fake Althena in Goddess Tower without using consumables, Triple Sword, Catastrophe or Dragon Magics.
+
+**Defeat Fake Althena in Goddess Tower without using consumables, Triple Sword, Catastrophe or Dragon Magics.**
 
 This is another battle where KOs are allowed. Triple Sword is Hiro’s final ability he learns at level 50, while Catastrophe is Lemina’s final spell learned at level 51. Both of these cannot be used, along with items and Dragon Magic.
 
@@ -411,14 +443,16 @@ Fake Althena’s AoE attack where she throws her staff is rather painful, so per
 ***
 
 ![](https://media.retroachievements.org/Badge/232380.png) [The Power of Goddess is Alive (5)](https://retroachievements.org/achievement/209615) 
-Acquire the Goddess Crest.
+
+**Acquire the Goddess Crest.**
 
 After defeating Fake Althena, you gain access to the Goddess Tower. The Goddess Crest is found here, and it is both a missable area and a missable crest. The tower is designed similarly to Blue Spire from all the way at the beginning of the game, so just explore every nook and cranny until you find it. If you’re getting the treasure achievements, this shouldn’t be a problem.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232382.png) [We Won’t Give Up Hope Until It’s All Over! (10)](https://retroachievements.org/achievement/209617) 
-Win the first battle against Ghaleon in Magic Guild Roof without KOs.
+
+**Win the first battle against Ghaleon in Magic Guild Roof without KOs.**
 
 The battle against Ghaleon is split into two parts. This one involves the first half. After the events at the Goddess Tower, Lucia leaves the party permanently and is replaced by Leo. Finally, a fifth ally whose actions you can control! Unfortunately, you’re stuck with 0 MP that cannot be recovered during Ghaleon’s first phase. You may have also noticed that Hiro’s damage is starting to struggle due to him not receiving an upgraded sword for some time. Don’t worry, that will be rectified shortly.
 
@@ -427,7 +461,8 @@ Ghaleon will only do single target attacks on Hiro, making this fight very predi
 ***
 
 ![](https://media.retroachievements.org/Badge/232383.png) [The Power of Humanity (10)](https://retroachievements.org/achievement/209618) 
-Win the second battle against Ghaleon in Magic Guild Roof without using consumables, Triple Sword, Catastrophe, Soul Blade, Dragon Magics or KOs.
+
+**Win the second battle against Ghaleon in Magic Guild Roof without using consumables, Triple Sword, Catastrophe, Soul Blade, Dragon Magics or KOs.**
 
 This is for the second half of the battle against Ghaleon. These are his behaviors.
 
@@ -444,7 +479,8 @@ Once you win, your sword problems will be over now that Hiro receives Ghaleon’
 ***
 
 ![](https://media.retroachievements.org/Badge/232386.png) [Evil Needs to be Extinguished (25)](https://retroachievements.org/achievement/209621) 
-Defeat all 51 enemy groups in Zophar's Keep before reaching the top and without KOs.
+
+**Defeat all 51 enemy groups in Zophar's Keep before reaching the top and without KOs.**
 
 Wow… defeating 51 groups of enemies without KOs, and a tough final boss at the end? Sounds like it’s time for some serious grinding! Be patient and heal everyone up to top as needed. Be sure to buy lots of items in Vane before venturing to Zophar’s Keep, because there’s no going back once you’re there. 
 
@@ -455,7 +491,8 @@ The other dangerous enemy is the Fiend Gate, which does around 200+ damage with 
 ***
 
 ![](https://media.retroachievements.org/Badge/232387.png) [Zophar, Your Game’s Up! (25)](https://retroachievements.org/achievement/209622) 
-Defeat Zophar's first form in Zophar's Keep without using consumables, Triple Sword, Catastrophe, Soul Blade, Dragon Magics or KOs.
+
+**Defeat Zophar's first form in Zophar's Keep without using consumables, Triple Sword, Catastrophe, Soul Blade, Dragon Magics or KOs.**
 
 Zophar is split up into three distinct phases, with this one using the regular boss battle theme. Before entering this fight, restore everyone’s MP with Star Lights and have Ronfar heal HP as high as you can. Also equip Hiro with the Fiend Ring, Spirit Talisman, Goddess Crest and Chiro Crest, both for these battles and for the epilogue. Zophar is known to be a really unfair final boss gauntlet, so I had everyone equipped with two Chiro Crests each (except Hiro) to ensure my characters always went before Zophar. With this setup, Zophar’s first form essentially becomes trivialized.
 
@@ -464,14 +501,16 @@ I also spaced my characters out so that Leo is in the NW corner, Hiro is in the 
 ***
 
 ![](https://media.retroachievements.org/Badge/232388.png) [You must Believe… Believe and Carry On! (25)](https://retroachievements.org/achievement/209623) 
-In the battle against Zophar's second form in Zophar's Keep, survive without using Magics/Skills until Lucia manages to break free. (No KOs)
+
+**In the battle against Zophar's second form in Zophar's Keep, survive without using Magics/Skills until Lucia manages to break free. (No KOs)**
 
 This time you can’t use spells or skills, which means defending and consumables are the way to go here. You need to last for six turns until Lucia breaks free of her imprisonment. This form involves lots and lots of talking between the characters, and the song used is the same as the one heard at the title screen. First of all, everyone is bunched up together, which is extremely dangerous because of Zophar’s zoned attacks in the third phase. Move everyone around so they’re spaced apart from each other as much as possible. I relied on [this screenshot](https://imgur.com/a/gz8Nt2z) for my characters’ positions, but it ultimately doesn’t matter who you put where because Zophar’s targeting is very sporadic and random anyway. The important thing is the spacing. After that, just defend, defend, defend! Oh, and throw any Healing Nuts on anyone who doesn’t have a Healing Ring equipped. My characters were level 56, and I didn’t feel endangered whatsoever.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/232389.png) [This World Belongs to Humanity! (50)](https://retroachievements.org/achievement/209624) 
-Defeat Zophar's 3rd form (without Lucia) in Zophar's Keep with all his hands alive and without using Triple Sword, Catastrophe, Soul Blade or Dragon Magics.
+
+**Defeat Zophar's 3rd form (without Lucia) in Zophar's Keep with all his hands alive and without using Triple Sword, Catastrophe, Soul Blade or Dragon Magics.**
 
 The description for this achievement has caused some confusion. The “without Lucia” part simply means that Lucia removes herself from her imprisonment inside Zophar’s chest and changes back to her adventuring clothes. KOs and consumables are allowed here, but the mentioned abilities can’t be used, plus Zophar’s four hands have to be ignored, meaning you’re taking a lot more punishment compared to destroying them. You do want to focus on the head anyway, regardless of the restriction. Zophar and his hands have a ton of battle behaviors to keep track of, so I think it’s pointless to list them. This fight is really, _really_ unfair, and that’s without the restrictions! I tried this at level 56, but I found that Zophar just kept targeting everyone except for Hiro, whom I intended to use as my damage sponge. I leveled up to 60 and changed my strategy. 
 
@@ -484,7 +523,8 @@ Yes, this fight is hard. It took me multiple attempts before I used this setup t
 ***
 
 ![](https://media.retroachievements.org/Badge/232454.png) [Together Forever (50)](https://retroachievements.org/achievement/209689) 
-Complete the Epilogue without recruiting anyone.
+
+**Complete the Epilogue without recruiting anyone.**
 
 During the epilogue, Hiro is able to recruit the other four party members to help him on his new quest. Here, you want to ignore the recruitment and reach the epilogue’s ending using only Hiro. Make a separate save from the file you’ll use to recruit everyone – the other party members are required for some other epilogue-related achievements. For reference’s sake, these are where the others are located:
 
@@ -500,7 +540,8 @@ There are three dungeons you need to slog through – Dragon Ruins, Water Ruins,
 ***
 
 ![](https://media.retroachievements.org/Badge/232393.png) [I Miss When She Was Here With Me… (25)](https://retroachievements.org/achievement/209628) 
-Unlock all possible locations for Lucia's Pendant.
+
+**Unlock all possible locations for Lucia's Pendant.**
 
 While this achievement is not missable, I figured it would be good to list all of the locations possible with Lucia’s Pendant, along with caveats for a couple of spots.
 
@@ -531,7 +572,8 @@ While this achievement is not missable, I figured it would be good to list all o
 ***
 
 ![](https://media.retroachievements.org/Badge/232400.png) [Live a Life You Will Remember (25)](https://retroachievements.org/achievement/209635) 
-Unlock all the scenes for the Rememberizer.
+
+**Unlock all the scenes for the Rememberizer.**
 
 Another non-missable achievement, but there are 36 scenes for the Rememberizer which I will likewise list here. A majority of the scenes are tied to the same location trigger, particularly with Blue Spire and Pentagulia, but I’ll still list every scene individually.
 
@@ -608,6 +650,8 @@ Another non-missable achievement, but there are 36 scenes for the Rememberizer w
 **A New Beginning:** Same as Lucia’s Arrival scene.
 
 ***
+
+# CONCLUSION
 
 That covers all of the missables and checklists for this wonderful game and set. Thank you to Alena for making the achievements, and thank you for reading this guide. If you find it helpful for your own playthrough, then I’m glad to have written it. Happy cheevo hunting!
 
