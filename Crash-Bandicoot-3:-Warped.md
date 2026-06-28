@@ -30,7 +30,7 @@ You start the game in the warp room. It has five warp chambers, but only one is 
 
 Complete all five levels in a chamber to unlock the boss fight. Beat the boss to open the next warp chamber. Defeat the final boss to finish the game.
 
-## The Collectibles
+## The Collectables
 
 There are multiple collectibles that you will be aiming to unlock in each level:
 
@@ -38,28 +38,30 @@ There are multiple collectibles that you will be aiming to unlock in each level:
  * ****Gems****: Each level has a clear gem for breaking all of the boxes. Some levels may include an additional hidden clear gem, and there are also five coloured gems across the entire game. Coloured gems unlock paths in other levels.
  * ****Relics****: Once you complete a level, you can come back and try to complete the time trial. The best times reward relics; sapphire and gold relics are immediately available, but there are also hidden platinum relics that require the best times.
 
+<img width="963" height="142" alt="collectables" src="https://github.com/user-attachments/assets/f4de850f-a1c3-4ac6-84cc-dda64ba4065a" />
+
 ## Boxes
 
 For those unfamiliar with these games, the boxes are what makes this game fun. Each level contains a number of boxes, and breaking them all gets you a gem. This game adds two more box types.
 
 |BOX|IMAGE|MECHANIC|
 |:--|:--|:--|
-| ****Regular Boxes**** | <img width="65" height="57" alt="box_regular" src="https://github.com/user-attachments/assets/2ed1c7b4-3ba6-4206-b61b-e6812cc34fd1" /> | Usually contain a single Wumpa fruit. Collect 100 Wumpa fruit to earn a life.
-| ****Bounce Boxes**** | <img width="65" height="58" alt="box_bounce" src="https://github.com/user-attachments/assets/91d5bb5f-46e1-42ab-bc17-735123d65a41" /> | Bounced on these up to five times for ten Wumpa fruit.
-| ****Slot Boxes**** | <img width="65" height="59" alt="box_slot" src="https://github.com/user-attachments/assets/2da47092-352c-4d1a-860d-0b54a7185461" /> | Changes between a selection of other boxes. Break them before they turn indestructible.
-| ****Arrow Boxes**** | <img width="65" height="57" alt="box_arrow" src="https://github.com/user-attachments/assets/aea20e5a-29c6-46ef-8e20-d32820571d36" /> | Bounce on these to reach higher.
-| ****? Boxes**** | <img width="65" height="56" alt="box_questionmark" src="https://github.com/user-attachments/assets/e3a9ca1a-c8c8-4d1a-8a19-1b32cd637046" /> | Can contain Wumpa fruit or lives.
-| ****! Boxes**** | <img width="65" height="57" alt="box_exclaimationmark" src="https://github.com/user-attachments/assets/0a5c1c92-737f-4301-b9b3-ac526f49820b" /> | Trigger something in the level; often revealing other boxes.
-| ****Outline Boxes**** | <img width="65" height="57" alt="box_outline" src="https://github.com/user-attachments/assets/a3886fa0-3619-42b3-9988-07aaad6a68f1" />| These become boxes when you trigger the accompanying ! box.
-| ****Witch Doctor Boxes**** | <img width="65" height="57" alt="box_witchdoctormask" src="https://github.com/user-attachments/assets/1243ed9a-d9d6-4d61-b6db-1c9d1216e1f6" /> | Contains an Aku Aku mask, which protect against most hits. Collect three for temporary invulnerability.
-| ****Crash Boxes**** | <img width="65" height="57" alt="box_crash" src="https://github.com/user-attachments/assets/653a83b6-4db1-490d-a2f4-4dd63d5d5387" /> | Contains an extra life.
-| ****C Boxes**** | <img width="65" height="57" alt="box_checkpoint" src="https://github.com/user-attachments/assets/67ba7e5a-7767-417c-9c0c-e4e8b0f58864" /> | These act as checkpoints. Mostly useless when you need to complete each level without dying.
-| ****TNT Boxes**** | <img width="65" height="57" alt="box_tnt" src="https://github.com/user-attachments/assets/273a5b5f-f0e9-406f-96c8-a0778c32566e" /> | When bounced on, these count down to an explosion. Explosions are bad for your health.
-| ****Nitro Boxes**** | <img width="65" height="56" alt="box_nitro" src="https://github.com/user-attachments/assets/6a6ab230-7a14-4565-b763-33fe72fe55b1" /> | These explode on contact. Avoid them at all costs.
-| ****Nitro Detonators**** | <img width="65" height="56" alt="box_nitrodetonator" src="https://github.com/user-attachments/assets/5424e4a8-d501-4dd3-8bb8-9708098ebbb3" /> | These detonate the Nitro boxes in the level, which in turn counts towards the total box count.
-| ****Locked Boxes**** | <img width="65" height="57" alt="box_locked" src="https://github.com/user-attachments/assets/381047a3-a737-4e2f-a709-9ae5bc20d811" /> | These can only be broken with a body slam.
-| ****Steel Boxes**** | <img width="65" height="57" alt="box_steel" src="https://github.com/user-attachments/assets/717b23b8-05b0-4afe-9873-928c364fe2b3" /> | These can not be broken, and mostly act as platforms and permanent arrow boxes.
-| ****Time Trial Boxes**** | <img width="65" height="57" alt="box_timetrial" src="https://github.com/user-attachments/assets/0a146691-f250-497a-9183-ed5a477ddd45" /> | These only appear in time trials; break them to temporarily pause the timer.
+| ****Regular Boxes**** | <img width="65" height="57" alt="box_regular" src="https://github.com/user-attachments/assets/0ed0aa8f-323f-4d97-9ee3-4f3ec556cbf1" /> | Usually contain a single Wumpa fruit. Collect 100 Wumpa fruit to earn a life.
+| ****Bounce Boxes**** | <img width="65" height="58" alt="box_bounce" src="https://github.com/user-attachments/assets/b4e052fe-4cf4-4083-b566-8324a3cb574a" /> | Bounced on these up to five times for ten Wumpa fruit.
+| ****Slot Boxes**** | <img width="65" height="59" alt="box_slot" src="https://github.com/user-attachments/assets/ff70d4fb-d8f8-4a75-8fb6-92a45f7e1346" /> | Changes between a selection of other boxes. Break them before they turn indestructible.
+| ****Arrow Boxes**** | <img width="65" height="57" alt="box_arrow" src="https://github.com/user-attachments/assets/b3ed8765-2981-4236-8aff-80f0ab5ccc03" /> | Bounce on these to reach higher.
+| ****? Boxes**** | <img width="65" height="56" alt="box_questionmark" src="https://github.com/user-attachments/assets/4cf3ae93-77ea-40c4-9742-7d9a490c587c" /> | Can contain Wumpa fruit or lives.
+| ****! Boxes**** | <img width="65" height="57" alt="box_exclaimationmark" src="https://github.com/user-attachments/assets/ec55ed31-31bf-4874-8502-32ed920e1c3b" /> | Trigger something in the level; often revealing other boxes.
+| ****Outline Boxes**** | <img width="65" height="57" alt="box_outline" src="https://github.com/user-attachments/assets/e19249a4-8415-4b23-98c0-ef67d37dcdd4" />| These become boxes when you trigger the accompanying ! box.
+| ****Witch Doctor Boxes**** | <img width="65" height="57" alt="box_witchdoctormask" src="https://github.com/user-attachments/assets/22a6eb84-9b69-418e-9695-f49caeecb194" /> | Contains an Aku Aku mask, which protect against most hits. Collect three for temporary invulnerability.
+| ****Crash Boxes**** | <img width="65" height="57" alt="box_crash" src="https://github.com/user-attachments/assets/614a5f1a-e058-43e6-8511-d10264dd91e9" /> | Contains an extra life.
+| ****C Boxes**** | <img width="65" height="57" alt="box_checkpoint" src="https://github.com/user-attachments/assets/f37af113-a82d-4d88-a9f0-1ace3b0409d9" /> | These act as checkpoints. Mostly useless when you need to complete each level without dying.
+| ****TNT Boxes**** | <img width="65" height="57" alt="box_tnt" src="https://github.com/user-attachments/assets/168b274c-0a53-49df-9c30-db36f260d9de" /> | When bounced on, these count down to an explosion. Explosions are bad for your health.
+| ****Nitro Boxes**** | <img width="65" height="56" alt="box_nitro" src="https://github.com/user-attachments/assets/bdaf7b96-8a91-48f5-9666-39c8574ff15f" /> | These explode on contact. Avoid them at all costs.
+| ****Nitro Detonators**** | <img width="65" height="56" alt="box_nitrodetonator" src="https://github.com/user-attachments/assets/d9042e41-c40d-46d1-bb6a-43863cf54f4e" /> | These detonate the Nitro boxes in the level, which in turn counts towards the total box count.
+| ****Locked Boxes**** | <img width="65" height="57" alt="box_locked" src="https://github.com/user-attachments/assets/5a73048f-7c86-418e-b2d8-d014599572bc" /> | These can only be broken with a body slam.
+| ****Steel Boxes**** | <img width="65" height="57" alt="box_steel" src="https://github.com/user-attachments/assets/084763a2-a594-47e8-82fd-ac77ad65a4d9" /> | These can not be broken, and mostly act as platforms and permanent arrow boxes.
+| ****Time Trial Boxes**** | <img width="65" height="57" alt="box_timetrial" src="https://github.com/user-attachments/assets/525e378a-1a58-4c76-a562-2eea9150f24f" /> | These only appear in time trials; break them to temporarily pause the timer.
 
 # How to Use This Guide
 
