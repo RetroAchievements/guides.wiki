@@ -1,18 +1,18 @@
-Achievement set developed by televandalist (he/him). Guide written by benit149 (she/her).
+Achievement set developed by televandalist. Guide written by benit149.
 
-This guide serves as a detailed walkthrough of the Suikoden II Bonus Subset's missable achievements, which has high-difficulty achievements that would not be allowed in the regular Suikoden II set. I’ve made comments in many of the achievements’ comment pages if you wish to look up tips for a specific achievement, but this serves to compile all of them into one tidy package while also including some personal observations. _**This guide contains major story spoilers, so please do not read if you have not played Suikoden II before and wish to enjoy the story for the first time.**_
+This guide serves as a detailed walkthrough of the Suikoden II Bonus Subset's missable achievements, which has high-difficulty achievements that would not be allowed in the regular _Suikoden II_ set. I’ve made comments in many of the achievements’ comment pages if you wish to look up tips for a specific achievement, but this serves to compile all of them into one tidy package while also including some personal observations. _**This guide contains major story spoilers, so please do not read if you have not played Suikoden II before and wish to enjoy the story for the first time.**_
 
 Before ever starting this set, you’re going to need three things: 
 
-1.	Save data from Suikoden I to import, required for one achievement, and is an option for another. This means you have to play through all of Suikoden I and reach the final save point inside Gregminster Castle.
-2.	Optional, but you’ll want to have played Suikoden II as normal to understand the story route and how to recruit SoDs, since I won’t be covering those here. For more details, you can search through GameFAQs and/or SuikoSource.
+1.	Save data from _Suikoden I_ to import, required for one achievement, and is an option for another. This means you have to play through all of _Suikoden I_ and reach the final save point inside Gregminster Castle.
+2.	Optional, but you’ll want to have played _Suikoden II_ as normal to understand the story route and how to recruit SoDs, since I won’t be covering those here. For more details, you can search through GameFAQs and/or SuikoSource.
 3.	Lots, and lots, and lots, and LOTS of patience. This is an exceptionally grind-heavy set, so if you don’t think you can handle it, don’t attempt this set.
 
 If you feel you’re ready, then let’s dive in.
 
 # **1) Achievement Set Synopsis**
 
-**Set Difficulty:** 8/10; not as challenging as Suikoden I’s Bonus subset, but the absurd number of complex story triggers and recruitment rules can be staggering if you’re not prepared
+**Set Difficulty:** 8/10; not as challenging as _Suikoden I_’s Bonus subset, but the absurd number of complex story triggers and recruitment rules can be staggering if you’re not prepared
 
 **Approximate time to master:** About 200 hours, depending on efficiency and use of emulator speed-up
 
@@ -22,16 +22,16 @@ If you feel you’re ready, then let’s dive in.
 
 **Does difficulty affect achievements:** No difficulty settings available
 
-**Hardest achievement of the set:** For grinding, **All Secrets Revealed** and **Dear Riou**, plus certain limited time item drops. For actual difficulty, that’s harder to say since I found this set easier than Suikoden I’s Bonus Subset. I’d choose **Amidst the Squish** since the Whack-A-Mole minigame is really difficult without using the emulator’s pause function or a slowdown feature.
+**Hardest achievement of the set:** For grinding, **All Secrets Revealed** and **Dear Riou**, plus certain limited time item drops. For actual difficulty, that’s harder to say since I found this set easier than _Suikoden I_’s Bonus Subset. I’d choose **Amidst the Squish** since the Whack-A-Mole minigame is really difficult without using the emulator’s pause function or a slowdown feature.
 
 # **2) Introduction**
 
-Suikoden II, known as Gensou Suikoden II in Japan, is a Japanese role-playing game developed by Konami for the Sony Playstation, released in late 1998 in Japan, 1999 in North America, and in 2000 in Europe. The plot sees Riou, adopted son of the disgraced hero Genkaku, building an army on behalf of the Jowston City-States to resist the tyranny of Prince Luca Blight and his invading Highland Army. The primary sell of the Suikoden series is the recruitment of 108 Stars of Destiny (abbreviated as SoDs), based off of the Chinese novel Water Margin.
+_Suikoden II_, known as _Gensou Suikoden II_ in Japan, is a Japanese role-playing game developed by Konami for the Sony Playstation, released in late 1998 in Japan, 1999 in North America, and in 2000 in Europe. The plot sees Riou, adopted son of the disgraced hero Genkaku, building an army on behalf of the Jowston City-States to resist the tyranny of Prince Luca Blight and his invading Highland Army. The primary sell of the _Suikoden_ series is the recruitment of 108 Stars of Destiny (abbreviated as SoDs), based off of the Chinese novel Water Margin.
 
-While the plot and gameplay of Suikoden II are highly regarded, it’s also notorious for its various bugs and exploits. This set takes advantage of many such bugs to provide a new experience you wouldn’t have if playing the game normally. This guide will outline the steps needed to perform all of the bugs. This guide only covers how to perform the glitches, not why they happen. If you want to understand the flawed programming behind these bugs, that can found on [SuikoSource’s In-Depth Analyses page for Suikoden II](https://suikosource.com/games/bugs.php?game=gs2).
+While the plot and gameplay of _Suikoden II_ are highly regarded, it’s also notorious for its various bugs and exploits. This set takes advantage of many such bugs to provide a new experience you wouldn’t have if playing the game normally. This guide will outline the steps needed to perform all of the bugs. This guide only covers how to perform the glitches, not why they happen. If you want to understand the flawed programming behind these bugs, that can found on [SuikoSource’s In-Depth Analyses page for Suikoden II](https://suikosource.com/games/bugs.php?game=gs2).
 
 # **3) Routing**
-As stated in the minimum number of playthroughs needed, you are going to need three separate saves (four as an option, but if you know what you’re doing, you could get away with three). Furthermore, your Suggestion Box + Richmond Investigations file _**MUST**_ have Suikoden I data imported, while your No Blacksmith file _**CAN’T**_ have that data. For these two files, I recommend going through the story normally until you defeat Mist Shade on North Sparrow Pass, then make your “starting” saves at the crystal there. However, if you’re doing the **Reminiscence** and/or **Rare Drop I** achievements, only two playthroughs will be viable since you lose a lot of time for the Clive sidequest. Each save, as well as why other routes are impossible, will play out as follows:
+As stated in the minimum number of playthroughs needed, you are going to need three separate saves (four as an option, but if you know what you’re doing, you could get away with three). Furthermore, your Suggestion Box + Richmond Investigations file _**MUST**_ have _Suikoden I_ data imported, while your No Blacksmith file _**CAN’T**_ have that data. For these two files, I recommend going through the story normally until you defeat Mist Shade on North Sparrow Pass, then make your “starting” saves at the crystal there. However, if you’re doing the **Reminiscence** and/or **Rare Drop I** achievements, only two playthroughs will be viable since you lose a lot of time for the Clive sidequest. Each save, as well as why other routes are impossible, will play out as follows:
 
 1. Recruit all Stars of Destiny for Clive’s sidequest. This makes doing the Suggestion Box + Richmond Investigations impossible, since you cannot recruit Rulodia and Chuchara for Abizboah’s letter. It’s also wise to avoid doing the Reminiscence and/or Rare Drop I achievements if attempting this, since Clive’s sidequest is essentially a “speedrun” that Konami implemented.
 
