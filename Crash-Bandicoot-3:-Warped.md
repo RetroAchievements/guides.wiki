@@ -24,6 +24,37 @@ Uka Uka recruits N. Tropy, master of time. With his time‑twister machine, N. T
 
 ## Controls
 
+### Standard Controls
+
+The following controls apply when directly controlling Crash. Note that moving Coco works the same - she just doesn't have any of the other abilities.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:--|:--|
+|Menu|START|Brings up the game menu, pausing the game.
+|Movement|D-Pad or Left Analog|Moves Crash or Coco around; also allows you to navigate menus.
+|Show Status Menu|TRIANGLE|Shows your current status, including the box counter for that level, and your current lives.
+|Jump|X|Makes you jump. Also used to select options in the menu.
+|Body Slam| O (AFTER JUMPING)|Used as an attack, and to break boxes. This is the only way to break locked boxes.
+|Spin|SQUARE|Used as an attack, and to break boxes.
+|Crouch|O / R1|Allows you to crouch down; has no use by itself.
+|Crawl|Crouch + Movement|Allows you to crawl under things.
+|High Jump|Crouch + Jump|Allows you to reach greater height.
+|Slide|D-Pay or Left Analog + Crouch|Used as an attack, and to break boxes.
+|Super Slide High Jump|Slide + Movement + Jump |Allows you to reach greater distance when jumping across things.
+|Super Slide Spin High Jump|Super Slide High Jump + Spin|Spinning as you pull off a super slide high jump gives you a bit of extra height. This does not appear to have been intended, and is not required for the regular game - but will be required for at least one achievement.
+
+### Swimming & Jet Sub Controls
+
+### Motorcycle Controls
+
+### Bi-Plane Controls
+
+### Pure Tiger Controls
+
+### T-Rex Controls
+
+### Special Ability Controls
+
 ## Completing Each Level
 
 You start the game in the warp room. It has five warp chambers, but only one is open at the beginning. Inside each chamber are five buttons. When you step on a button, the level appears along with icons showing which collectibles you still need. Jump into the portal to enter the level.
@@ -62,6 +93,10 @@ For those unfamiliar with these games, the boxes are what makes this game fun. E
 | ****Locked Boxes**** | <img width="65" height="57" alt="box_locked" src="https://github.com/user-attachments/assets/5a73048f-7c86-418e-b2d8-d014599572bc" /> | These can only be broken with a body slam.
 | ****Steel Boxes**** | <img width="65" height="57" alt="box_steel" src="https://github.com/user-attachments/assets/084763a2-a594-47e8-82fd-ac77ad65a4d9" /> | These can not be broken, and mostly act as platforms and permanent arrow boxes.
 | ****Time Trial Boxes**** | <img width="65" height="57" alt="box_timetrial" src="https://github.com/user-attachments/assets/525e378a-1a58-4c76-a562-2eea9150f24f" /> | These only appear in time trials; break them to temporarily pause the timer.
+
+## Saving and Loading
+
+Crash Bandicoot 3: Warped does not support auto-saving; so make sure you save your game before you turn it off. In the warp room, there is a giant screen with the words 'SAVE/LOAD' written on it. Stand in front of this screen for a moment, and the load/save menu will automatically come up. You have four save slots to pick between, but there is no reason for needing more than one.
 
 # How to Use This Guide
 
