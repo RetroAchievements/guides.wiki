@@ -163,6 +163,9 @@ For those unfamiliar with these games, the boxes are what makes this game fun. E
 
 Crash Bandicoot 3: Warped does not support auto-saving; so make sure you save your game before you turn it off. In the warp room, there is a giant screen with the words 'SAVE/LOAD' written on it. Stand in front of this screen for a moment, and the load/save menu will automatically come up. You have four save slots to pick between, but there is no reason for needing more than one.
 
+<img width="1097" height="260" alt="howto_save" src="https://github.com/user-attachments/assets/b68c1469-3ff4-43d9-aab7-499f7d251500" />
+
+
 # How to Use This Guide
 
 # Achievement Roadmap
