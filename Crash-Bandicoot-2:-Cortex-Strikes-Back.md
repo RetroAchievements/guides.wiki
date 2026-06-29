@@ -446,7 +446,9 @@ _Break every box in Snow Biz without dying._
 
 <details>This time trial requires a completion time of 1:38.
 
-</details>
+* Slide on the ice for extra speed. You can spin and immediately slide again to keep the rhythm.
+* Try to jump over the hedgehogs when you can. Do not wait for them to turn their backs.
+* This level is fairly easy, and very forgiving.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94101.png">
 
@@ -475,7 +477,9 @@ Ahead is a river filled with nitros; take your time, and boost up the left of th
 
 <details>This time trial requires a completion time of 1:42.
 
-</details>
+* Take advantage of the slide-spin-jump to keep your momentum across the moving platforms.
+* Keep moving forward; but don’t rush the first jetboard part. You do not need to dash.
+* If you are able to keep any of your masks, dashing through the mines in the second jetboard part are a good use for them.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94102.png">
 
@@ -507,7 +511,9 @@ _Break every box in Bear It without dying._
 
 <details>This time trial requires a completion time of 1:26.
 
-</details>
+* This level is a fair bit less forgiving than the previous two.
+* You want to keep the momentum of dashing and jumping to keep the speed you need.
+* When you jump, you can jump to the opposite side of the screen, so use this to avoid obstacles.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94103.png">
 
@@ -541,7 +547,9 @@ _Break every box in Crash Crush without dying._
 
 <details>This time trial requires a completion time of 2:14.
 
-</details>
+* Keep avoiding the obstacles, and slide-jump where possible.
+* Remember, if you can jump and land on a box as the boulder crashes into the checkpoint area, you won’t be thrown forward.
+* Try to hit as many sprint boards as you can.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94104.png">
 
@@ -582,7 +590,9 @@ _Break every box in The Eel Deal without dying._
 
 <details>This time trial requires a completion time of 1:47.
 
-</details>
+ * Use the slide-sprint-jump to jump over the first and second electrified pool.
+ * The third pool, just before the fork, is too big; wait for the eel to stop electrifying the pool before proceeding.
+ * For the two forks, the correct path is the left path, and then the right path.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94105.png">
 
