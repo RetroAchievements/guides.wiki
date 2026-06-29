@@ -632,7 +632,7 @@ After clearing this challenge and finishing up in Soliton Caves, three missable 
 
 ![](https://media.retroachievements.org/Badge/678124.png) **An Important Guest:** after defeating Emeraldas and clearing Soliton Caves, but before going to Diamant to get the pass
 
-![](https://media.retroachievements.org/Badge/678125.png) **Greenhill Glamour:** after getting the pass in Diamant, immediately leave the city and come back to Carbunculus 
+![](https://media.retroachievements.org/Badge/678125.png) **Greenhill Glamour:** after getting the pass in Diamant, immediately leave the city and come back to Carbunculus. **_DO NOT TRIGGER THE EVENTS AT DIAMANT CASTLE YET!!_**
 
 ![](https://media.retroachievements.org/Badge/678224.png) **Branching Out:** after major story events in Diamant Castle, but before entering Lascarde Skywalk
 
