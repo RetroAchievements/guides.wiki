@@ -32,11 +32,11 @@ The following controls apply when directly controlling Crash. Note that moving C
 |:--|:--|:--|
 |Menu|START|Brings up the game menu, pausing the game.
 |Movement|D-Pad or Left Analog|Moves Crash or Coco around; also allows you to navigate menus.
-|Show Status Menu|TRIANGLE|Shows your current status, including the box counter for that level, and your current lives.
-|Jump|X|Makes you jump. Also used to select options in the menu.
-|Body Slam| O (AFTER JUMPING)|Used as an attack, and to break boxes. This is the only way to break locked boxes.
-|Spin|SQUARE|Used as an attack, and to break boxes.
-|Crouch|O / R1|Allows you to crouch down; has no use by itself.
+|Show Status Menu|<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" />|Shows your current status, including the box counter for that level, and your current lives.
+|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump. Also used to select options in the menu.
+|Body Slam| JUMP + <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> |Used as an attack, and to break boxes. This is the only way to break locked boxes.
+|Spin|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Used as an attack, and to break boxes.
+|Crouch|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Allows you to crouch down; has no use by itself.
 |Crawl|Crouch + Movement|Allows you to crawl under things.
 |High Jump|Crouch + Jump|Allows you to reach greater height.
 |Slide|D-Pay or Left Analog + Crouch|Used as an attack, and to break boxes.
