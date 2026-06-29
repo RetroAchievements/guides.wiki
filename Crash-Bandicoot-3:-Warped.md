@@ -29,7 +29,7 @@ Uka Uka recruits N. Tropy, master of time. With his time‑twister machine, N. T
 The following controls apply when directly controlling Crash. Note that moving Coco works the same - she just doesn't have any of the other abilities.
 
 |MOVE|BUTTON|DESCRIPTION|
-|:--|:--|:--|
+|:--|:-:|:--|
 |Menu|START|Brings up the game menu, pausing the game.
 |Movement|D-Pad or Left Analog|Moves Crash or Coco around; also allows you to navigate menus.
 |Show Status Menu|<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" />|Shows your current status, including the box counter for that level, and your current lives.
@@ -45,15 +45,80 @@ The following controls apply when directly controlling Crash. Note that moving C
 
 ### Swimming & Jet Sub Controls
 
+These controls apply during the underwater levels. Two things to keep in mind:
+
+ 1. You can move Crash around with the directional movement, but for momentum, you are going to want to use the Fast Kick Swim for speed.
+ 2. Using the Torpedo in rapid succession can be very useful, with the sub. This is also the only way to destroy the coral protecting some of the boxes.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Fast Kick Swim|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes Crash swim forward faster.
+|Swim & Spin Forward|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Swim forward while spinning. Used to attack or break boxes.
+|Torpedo (Jet Sub)|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Fires a torpedo forward. Can be used in rapid succession.
+|Turbo Boost (Jet Sub)|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Boosts forward.
+
 ### Motorcycle Controls
+
+These controls apply during the racing levels. Two things to keep in mind:
+
+ 1. You can get a speed boost at the start of the race by holding the accelerate button just before you start racing.
+ 2. When you hit a boost, your character will pop a wheelie and keep that boosted speed until you crash or stop accelerating. Steering becomes harder, but if you learn to control it, you can ride the wheelie for a long time and keep a strong boost going.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Accelerate|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> |Makes you go faster.
+|Brake|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Makes you go slower.
 
 ### Bi-Plane Controls
 
-### Pure Tiger Controls
+The following controls apply when controlling the Bi-Plane. Two things to keep in mind:
+
+ 1. You have a health bar, here. You can replenish it by directly breaking a health box.
+ 2. Enemies will have a harder time hitting you when you barrel roll; but they have an even harder time hitting you if you are not flying towards them. Performing a 360 is the easiest way to avoid enemies.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Barrel Roll|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you harder to hit.
+|Machine Gun|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Shoots your machine gun. Used to break boxes, take down enemy planes and take down your targets.
+|Air Breaks|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Lets you slow down to give you more time to shoot down your targets.
+
+### Pura Tiger Controls
+
+These controls apply when riding Pura Tiger. One thing to keep in mind: when you are charging, you will jump higher and farther. You will also break through the wooden barrels - but only if you are not airborne.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump.
+|Charge|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Makes you run faster.
 
 ### T-Rex Controls
 
+These controls apply when riding T-Rex. You can find T-Rex inside eggs in the dinosaur levels.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump. T-Rex jumps a lot higher than Crash.
+|Dismount|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Makes you get off of T-Rex.
+
+### Jet-Ski Controls
+
+These controls apply in the jet-ski levels. One thing to keep in mind: holding back while turning will allow you to make tight turns.
+
+|MOVE|BUTTON|DESCRIPTION|
+|:--|:-:|:--|
+|Accelerate|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you move forward.
+|Flip|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> + MOVEMENT|Performs air flips when you go off ramps.
+
 ### Special Ability Controls
+
+These controls are for abilities that only unlock after defeating one of the bosses.
+|MOVE|BUTTON|DESCRIPTION|BOSS|TOKEN
+|:--|:--|:--|:--|:--|
+|Super Body Slam|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> + <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" />|Perform a body slam at the height of your jump for a slam that has an area of effect ripple. Breaks boxes around you - even locked boxes!|Tiny Tiger|<img width="42" height="42" alt="power_superbodyslam" src="https://github.com/user-attachments/assets/0290cd4a-f1a5-4a13-9d05-fa42f8ba5722" />
+|Super Double Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> +<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Self-explanatory. Be warned; this game can be very buggy in picking up the second jump. Even on original media, it is not rare for the second jump to outright fail.|Dingodile|<img width="42" height="42" alt="power_doublejump" src="https://github.com/user-attachments/assets/9cf511c9-18ec-4067-8611-e2a0e67128c2" />
+|Death Tornado Spin|REPEATEDLY TAP <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Spin around, wildly. Doing this in the air makes you glide.|Dr N. Tropy|<img width="42" height="42" alt="power_deathtornado" src="https://github.com/user-attachments/assets/7cfe7ef8-fa28-420d-a5b9-4e52c6fd681d" />
+|Wumpa Bazook|HOLD L2, <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> TO FIRE|Shoots Wumpa fruit. Can be used to defeat enemies, collect items out of reach and break boxes.|Dr N. Gin|<img width="42" height="42" alt="power_wumpabazooka" src="https://github.com/user-attachments/assets/dac13e99-f87e-4c6a-86d3-cad925ff7a43" />
+|Crash Dash|HOLD R2|Makes Crash run faster. Nearly a requirement for the platinum trophies.|Dr Neo Cortex|<img width="42" height="42" alt="power_crashdash" src="https://github.com/user-attachments/assets/5d988aa1-4bf8-406f-89d0-591f913c5c74" />
 
 ## Completing Each Level
 
