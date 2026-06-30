@@ -944,7 +944,10 @@ _Obtain every clear gem in the Secret Warp Room._
 
 <details>This time trial requires a completion time of 1:50.
 
-</details>
+* You don’t need to skip the welder; beat them and keep moving. 
+* If you hit both monkey bars at the right time and move cleanly, you can reach the end without stopping. 
+* Ignore the secret exit, it doesn’t count. 
+* Getting a third mask before the second monkey bars gives a big speed boost.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94109.png">
 
@@ -1006,7 +1009,10 @@ _Obtain every clear gem in the Sewer Warp Room._
 
 <details>This time trial requires a completion time of 2:55.
 
-</details>
+* At the platform hit by explosive seeds, you can jump into the side of the level to avoid it. 
+* A good slide‑spin‑jump can clear the timed electric gates, though it’s risky. 
+* Go right at the split. 
+* Try to avoid digging by slide‑spinning or spin‑jumping.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94060.png">
 
@@ -1046,7 +1052,9 @@ _Break every box in Cold Hard Crash without dying._
 
 <details>This time trial requires a completion time of 3:06.
 
-</details>
+* Slide‑jump off ice whenever possible for speed. 
+* Sliding into a hedgehog as it raises spikes still defeats it. 
+* Never wait for hedgehogs; avoid them or use a mask to run through.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94058.png">
 
@@ -1086,7 +1094,9 @@ _Break every box in Ruination without dying._
 
 <details>This time trial requires a completion time of 2:00.
 
-</details>
+* Avoid the first boxes hiding a Nitro. 
+* Keep moving and take corners when you can. 
+* When crossing logs, keep moving and time your jumps to avoid them.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94110.png">
 
@@ -1123,7 +1133,9 @@ _Break every box in Bee-Having without dying._
 
 <details>This time trial requires a completion time of 2:24.
 
-</details>
+* Avoid digging when possible; use slide‑spin to keep momentum and dodge bees. 
+* You may need to dig at the Nitro wall, though a mask helps here. 
+* The final hive might not spawn bees, but you may need a mask saved for it.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94062.png">
 
@@ -1171,9 +1183,7 @@ Make sure to leave the drone right after the death route, so you can use it to b
 
 The bonus round also requires backtracking. When you pass the column of Nitro boxes, don’t break the bounce box immediately after them. You will need it to get back after hitting the ! box.
 
-Once you reach the alcove with the Nitros and the extra life, head back to the death route.  
-Be careful with the shrink rays - they’re much harder when approached in reverse.
-The death route itself is rough, so bringing as many Aku Aku masks as possible really helps.</details>
+Once you reach the alcove with the Nitros and the extra life, head back to the death route. Be careful with the shrink rays - they’re much harder when approached in reverse. The death route itself is rough, so bringing as many Aku Aku masks as possible really helps.</details>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94091.png">
 
 <big><pre>
@@ -1185,7 +1195,10 @@ _Break every box in Piston It Away without dying._
 
 <details>This time trial requires a completion time of 2:30.
 
-</details>
+* The level is all about timing your bounces and slides on enemies. 
+* You can wait briefly for drones to change stance. 
+* For the first stompers, move through as soon as the first ones open. 
+* Shielded henchmen can be knocked into pits by spamming slide when they push.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94111.png">
 
@@ -1213,7 +1226,10 @@ _Break every box in Rock It without dying._
 
 <details>This time trial requires a completion time of 1:41.
 
-</details>
+* Keep moving forward. 
+* With momentum, the first bombs and lasers can be avoided through the centre. 
+* Take your time with electrified henchmen; you can only hit them once per cycle. 
+* You can move down the sides of bombs and around laser corners if needed.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94112.png">
 
@@ -1241,7 +1257,8 @@ _Break every box in Night Fight without dying._
 
 <details>This time trial requires a completion time of 2:07.
 
-</details>
+* Just keep moving forward. 
+* The right path is easier than the death route. </details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94057.png">
 
@@ -1252,7 +1269,7 @@ _Get to the end of Night Fight in less than 2:07._
 
 ### Darkness Run
 
-<details> </details>
+<details>Once again, we need to beat the level without fireflies. Once again, trial and error helps, and watching playthroughs can guide you. Use the sides for safety and positioning. Some enemies are hard to see, but visible if you pay attention. Parts of the level aren’t too dark, so it may be easier than the secret level.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92183.png">
 
@@ -1260,6 +1277,7 @@ _Get to the end of Night Fight in less than 2:07._
 [Darkness of the Unknown (10)](https://retroachievements.org/achievement/86146)
 _Get to the end of Night Fight without using any of the fireflies._
 </pre></big>
+
 ## Pack Attack
 Boxes: 46 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:56
 
@@ -1276,9 +1294,7 @@ _Break every box in Pack Attack without dying._
 
 ### Beating the Time Trial
 
-<details>This time trial requires a completion time of 1:56.
-
-</details>
+<details>This time trial requires a completion time of 1:56. Another jetpack level; use the same strategies as before. Keep moving and shift to the middle or sides to avoid obstacles.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94113.png">
 
@@ -1319,7 +1335,9 @@ _Obtain every clear gem in the Space Warp Room._
 
 <details>This time trial requires a completion time of 1:47.
 
-</details>
+* The last level is easier if you take the coloured gem path, which still leads to a valid warp exit.
+* The stompers before the blue gem are single, so you can jump toward the camera to get around them.
+* Keep momentum on gem paths for an easier finish.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94114.png">
 
@@ -1327,6 +1345,7 @@ _Obtain every clear gem in the Space Warp Room._
 [A Dream into Outer Space (10)](https://retroachievements.org/achievement/86150)
 _Get to the end of Spaced Out in less than 1:47._
 </pre></big>
+
 ## Dr. Neo Cortex
 
 <details>This final boss fight is a race against Cortex to his space station. The goal is simple: catch up to him and spin him three times.
