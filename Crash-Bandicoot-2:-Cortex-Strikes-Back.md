@@ -650,11 +650,10 @@ _Break every box in Plant Food without dying._
 
 <details>This time trial requires a completion time of 1:50.
 
-Just make sure to collect the masks, and keep boosting on the jet-ski board. During the first jet-ski board, this will allow you to boost straight down the right side without any issues.
-
-When you reach the last jet-ski board, you want to aim to have one mask, as it can be tricky getting past the two man-eating plants without one and you do not want to have to waste time going ahead to take them out. Just make sure to keep boosting to the right to avoid the last man-eating plant before the exit.
-
-</details>
+* Grab every Aku Aku mask to deal with the man‑eating plants.
+* For the first jet board section, stick to the right and boost.
+* For the second jet board section, give the plants lots of space; you may need to use a mask near the end.
+* For the third jet board section, go straight, use your second mask for the plants at the end, and hug a side to dodge the last one.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94106.png">
 
@@ -680,10 +679,7 @@ The second clear gem is found along the yellow gem path, early in this level. Th
 
 When you hit the fast fans, play it safe. Wait for the scrubbers, and spin them into the fans three times to completely neutralise them.
 
-When you hit the fork, take the right path just far enough to hit the two ! boxes. Backtrack and head down the left path to collect the additional boxes, before returning and continuing right until the end of the level.
-
-
-</details>
+When you hit the fork, take the right path just far enough to hit the two ! boxes. Backtrack and head down the left path to collect the additional boxes, before returning and continuing right until the end of the level.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94083.png">
 
@@ -696,7 +692,10 @@ _Break every box in Sewer or Later without dying._
 
 <details>This time trial requires a completion time of 1:06.
 
-</details>
+* The welder at the start is annoying—use a spare mask if you have one.
+* Have a mask before the first fast fan, and keep the one you get right before it. Use both to run straight through the fans.
+* Use the next mask to blast through the TNT wall.
+* Turn right at the split.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94061.png">
 
@@ -713,9 +712,7 @@ Boxes: 42 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial:
 
 The icey spots only ever have two boxes, so try to enter in line with the first, and slide into the second.
 
-When you get thrown across to the warp room, you will notice a platform in the water surrounded by smaller icey platforms. After collecting the box gem, return back here and platform across to the large platform for a secret warp room exit.
-
-</details>
+When you get thrown across to the warp room, you will notice a platform in the water surrounded by smaller icey platforms. After collecting the box gem, return back here and platform across to the large platform for a secret warp room exit.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94084.png">
 
@@ -729,9 +726,7 @@ _Break every box in Bear Down without dying._
 
 The rest of the level should be pretty easy. It should go without saying, but avoid the death route. Shortly after, you will see a jet-ski board section with some platforms. Slide jump across the platforms to hit some extra boxes before you return to the jet-ski board, or you will miss them.
 
-This should also be your last gem for the ice warp room.
-
-</details>
+This should also be your last gem for the ice warp room.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94078.png">
 
@@ -749,9 +744,13 @@ _Obtain every clear gem in the Ice Warp Room._
 
 ### Beating the Time Trial
 
+
 <details>This time trial requires a completion time of 1:31.
 
-</details>
+* Same idea as the last bear level, just harder.
+* Charge and jump often for speed and distance.
+* Jump left and right to dodge obstacles quickly.
+* Expect some trial‑and‑error platforming.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94107.png">
 
@@ -772,15 +771,15 @@ The death route adds some log jumping sections, as you navigate a series of plat
 
 When you come to the platforms that sort of rotate around on columns, be very careful. You will slowly slip off them, so while standing on them, slowly and constantly edge yourself towards the centre.
 
-The death route will exit towards the end of the level; at this point, the remaining part is not that difficult.
-
-</details>
+The death route will exit towards the end of the level; at this point, the remaining part is not that difficult.</details>
 
 ### Beating the Time Trial
 
 <details>This time trial requires a completion time of 1:10.
 
-</details>
+* Stay on the path and keep moving.
+* Watch for fire‑breathing totems; you may need to pause. Masks help you push through early.
+* Save a few seconds by jumping diagonally between platforms instead of running to the corners.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94108.png">
 
@@ -788,6 +787,7 @@ The death route will exit towards the end of the level; at this point, the remai
 [Race Among the Ruins (10)](https://retroachievements.org/achievement/86121)
 _Get to the end of Road to Ruin in less than 1:10._
 </pre></big>
+
 ## Un-Bearable
 Boxes: 58 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 2:49
 
@@ -801,9 +801,7 @@ In the secret area, you will find a ! box that enables a bounce box. Above will 
 
 For the last section, you get to ride Polar; but there are only a few boxes. Most of the way is littered with electric fences on either side, but you can charge through the sides, so sticking to the middle is a good strategy.
 
-Once you collect the gem, return back and slide jump over the pit that Polar throws you over. Further along, you will find Polar; reach him for a secret level.
-
-</details>
+Once you collect the gem, return back and slide jump over the pit that Polar throws you over. Further along, you will find Polar; reach him for a secret level.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94086.png">
 
@@ -816,7 +814,7 @@ _Break every box in Un-Bearable without dying._
 
 Boxes: 40 **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:19
 
-Before entering this level, save your game. The only progress we need to actually save is the gem, so reloading from here will save you a lot of time trying to get back to the secret warp room.
+Before entering this level, save your game. The only progress we need to actually save is the gem, so reloading from here will save you a lot of time trying to get back to the secret warp room. We will complete the time trial, reload, and collect the gem.
 
 #### Beating the Time Trial
 
@@ -837,9 +835,7 @@ _Get to the end of Totally Bear in less than 1:19._
 
 When collecting the boxes over the long lakes, be sure to charge.
 
-When you come to the totem shortly before the ice with the pool directly to the left, you want to jump across and to the left, and come into the ice from this direction to hit all of the boxes.
-
-</details>
+When you come to the totem shortly before the ice with the pool directly to the left, you want to jump across and to the left, and come into the ice from this direction to hit all of the boxes.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94097.png">
 
@@ -852,7 +848,9 @@ _Break every box in Totally Bear without dying._
 
 <details>This time trial requires a completion time of 2:49.
 
-</details>
+* Another chase—same strategy as before.
+* Keep moving, avoid mines, and hit sprint pads.
+* In the Polar section, charging isn’t needed unless you are really falling behind. Just jump left and right to avoid the electric gates.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94043.png">
 
