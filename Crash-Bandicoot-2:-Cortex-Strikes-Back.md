@@ -20,10 +20,6 @@ Hey, guys, Gnemlock here! I have been performing some edits to add more content 
 
 **Guide Authors:** [Kezisthename](https://github.com/Kezisthename) and [Gnemlock](https://retroachievements.org/user/Gnemlock)
 
-# How to Use this Guide
-
-*This will be updated once the additional components have been added.*
-
 # Achievement Roadmap
 
 To earn a majority of the achievements, you will need to visit each of the 25 levels (and 2 secret levels) and unlock the crystals for completion. You will also need to unlock all of the gems for 100% completion (mostly by breaking all of the boxes, but in some cases by completing additional tasks). For a majority of the completion achievements, you will need to break every box and complete the level without loading a checkpoint (i.e. dying in a bonus area or without breaking a checkpoint box doesn't count). Veterans may be quick to point out that this was always a requirement to unlock the gems in the first game; however, even so, this game is far easier to complete.
@@ -818,9 +814,7 @@ Before entering this level, save your game. The only progress we need to actuall
 
 #### Beating the Time Trial
 
-<details>This time trial requires a completion time of 1:19.
-
-</details>
+<details>This time trial requires a completion time of 1:19. Use everything from previous bear levels. Charge and jump across big pits. You need to master charged jumps to hop around obstacles.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94115.png">
 
@@ -894,11 +888,11 @@ _Break every box in  Hangin' Out without dying._
 ### Totally Fly - Secret Level
 Boxes: **|** Second Gem: None **|** Gem Requirements: None  **|** Time Trial: 1:48
 
+Before entering, save your game. Only the gem needs to be saved, so reloading saves time. Do the time trial, reload, do the dark run, reload, then collect the gem. Fireflies light your way but don’t last long. I remember raising the brightness to cheat as a kid; but I couldn't replicate this, so maybe I am mistaken.
+
 #### Beating the Time Trial
 
-<details>This time trial requires a completion time of 1:48.
-
-</details>
+<details>This time trial requires a completion time of 1:48. There are no tricks; just keep your momentum and move to the exit.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94116.png">
 
@@ -909,9 +903,7 @@ _Get to the end of Totally Fly in less than 1:48._
 
 #### Blind Playthrough
 
-<details>
-
-</details>
+<details>You must finish without fireflies, meaning full darkness. Checkpoints help. Trial and error is key, and watching a normal playthrough can help. The sides of the level are visible, so use mushrooms as markers. Shadows can reveal enemies. You can jump into the sides for safety. After a firefly, you’ll reach a wall of boxes, then a possum, then Nitros. Hop forward slowly until you hit the possum, then jump cleanly over the Nitros. UFOs are visible thanks to their lights, so they’re easy to avoid and use as markers. After the bonus, two frill‑neck lizards appear; slide forward until you hit them.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/92184.png">
 
@@ -922,9 +914,7 @@ _Get to the end of Totally Fly without using any of the fireflies._
 
 #### Collecting the Gems
 
-<details>
-
-</details>
+<details>In the bonus round, high‑bounce and slam the tall stack of boxes to give yourself time to follow the fireflies. After the bonus, you’ll see locked boxes; try to break as many as possible in the dark, then return for the firefly.</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/94098.png">
 
@@ -1128,6 +1118,10 @@ _Obtain the Amethyst in Bee-Having._
 [Bee in Your Bonnet (10)](https://retroachievements.org/achievement/86135)
 _Break every box in Bee-Having without dying._
 </pre></big>
+
+This should also be your last gem in the Mountain Warp Room.
+
+
 
 ### Beating the Time Trial
 
