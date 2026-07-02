@@ -21,6 +21,11 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |\~Hack~ Pokémon Sword and Shield Ultimate Plus|[WIP](~Hack~-Pokemon-Sword-and-Shield-Ultimate-Plus)|[18985](https://retroachievements.org/game/18985)
 |\~Hack~ Pokémon Unbound|[WIP]((WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
 
+### NES/Famicom
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Radia Senki: Reimei Hem|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Radia-Senki:-Reimei-Hen)|[7161](https://retroachievements.org/game/7161)
+
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
@@ -43,6 +48,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Alien: Resurrection|[Collectibles (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Alien:-Resurrection-Collectibles)|[746](https://retroachievements.org/game/746)
+|Arc The Lad II|[Missables Guide (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Arc-The-Lad-II)|[14373](https://retroachievements.org/game/14373)
 |Final Fantasy VII|[Full Guide (WIP)](https://github.com/RetroAchievements/guides/wiki/Final-Fantasy-VII-(WIP))|[11242](https://retroachievements.org/game/11242)
 |Final Fantasy VII|[David and Goliath (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-VII-%E2%80%90-David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
 |Frogger|[WIP]((WIP)-Frogger-(PlayStation))|[11412](https://retroachievements.org/game/11412)
