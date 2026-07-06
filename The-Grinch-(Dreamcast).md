@@ -1166,7 +1166,7 @@ This section will cover the bonus minigames that can be accessed on the upper fl
 
 ### Spin n' Win
 
-The first minigame acts as a test of your pole-swinging skills, in which you must get to the end in 30 seconds or less. This is a very tight time limit, and you cannot dilly-dally or make any mistakes or else you won't make it in time. Refer to the tip I bring up [here](https://github.com/RetroAchievements/guides/wiki/%28WIP%29-The-Grinch-%28Dreamcast%29/#poles) for more effective attempts. With enough practice, the order and timing you do for each pole should become muscle memory.
+The first minigame acts as a test of your pole-swinging skills, in which you must get to the end in 30 seconds or less. This is a very tight time limit, and you cannot dilly-dally or make any mistakes or else you won't make it in time. Refer to the tip I bring up [here](https://github.com/RetroAchievements/guides/wiki/The-Grinch-(Dreamcast)#poles) for more effective attempts. With enough practice, the order and timing you do for each pole should become muscle memory.
 
 
 ### Pankamania
