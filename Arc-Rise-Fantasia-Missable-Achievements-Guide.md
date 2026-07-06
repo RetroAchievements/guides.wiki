@@ -69,11 +69,11 @@ You won’t be getting this right away, but there are 8 items to find in Topazio
 2. After leaving Topazion – Mercantile Zone - in barrel on far left – Cure All
 3. After leaving Topazion – Mercantile Zone - Thinking Man – Water Shard
 4. After leaving Topazion – Military Zone, boxes in far southwestern corner – Wind Shard
-5. During monster invasion – Rookie Army Medic – Full Liquid
-6. After clearing Dragon Prison – Imperial Outpost HQ - Grumbling Watchman – MP Quick 1
-7. Obtain the Lightship – Mercantile Zone – Quiet Boy – Cure All
-8. Obtain the Lightship – Military Zone – Tremulous Man – MP Charge 2
-9. After clearing Flagship Percival – Mercantile Zone – hug the leftmost wall and head up to the end where three boys are playing near some crates, and examine near the small flower garden – Insight Leaf
+5. After leaving Topazion – Mercantile Zone – hug the leftmost wall and head up to the end where three boys are playing near some crates, and examine near the small flower garden – Insight Leaf
+6. During monster invasion – Rookie Army Medic – Full Liquid
+7. After clearing Dragon Prison – Imperial Outpost HQ - Grumbling Watchman – MP Quick 1
+8. Obtain the Lightship – Mercantile Zone – Quiet Boy – Cure All
+9. Obtain the Lightship – Military Zone – Tremulous Man – MP Charge 2
 10. After clearing Flagship Percival – Military Zone – enter third house from the right and speak to Undoubting Girl – Cure All
 11. After clearing Flagship Percival – Imperial Outpost Hallway - Polite Watchman - Ricoalot
 12. After major Zeilfellt Holy Tower events – Military Zone – enter second house from the right and speak to Troubled Young Man – Rock Shard
