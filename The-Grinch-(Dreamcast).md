@@ -1241,8 +1241,8 @@ When you've finished with the cutscene, you'll be taken back to Mount Crumpit, r
 
 * You CANNOT let go of the A button. If you let go of it or even so much as tap the X button for even a few milliseconds, that could be enough to jeopardize your run.
 * You also can't hit any of the obstacles even ONCE, as if you do, they will stop you dead in your tracks and require you to drive around them which is a massive waste of time. This is especially annoying with hazards like the falling trees which can easily mess you up, and the cars that come barreling towards you with little to no time to react.
-*The ramps can also be difficult as you initially don't know how to do a wheelie, but the input for that is L and R simultaneously.
-*Lastly, you also need to treat this minigame like you're racing against a time trial ghost in a Mario Kart game, where you have to optimize your path and cut as many corners as possible in order to get the best time.
+* The ramps can also be difficult as you initially don't know how to do a wheelie, but the input for that is L and R simultaneously.
+* Lastly, you also need to treat this minigame like you're racing against a time trial ghost in a Mario Kart game, where you have to optimize your path and cut as many corners as possible in order to get the best time.
 
 So yeah, this challenge is pretty friggin difficult. But the bottom line is that in order to win, you need to memorize where all the hazards are on each lap, know which corners to cut, and to never stop accelerating.
 
