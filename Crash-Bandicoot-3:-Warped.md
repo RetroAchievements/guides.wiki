@@ -37,7 +37,7 @@ The following controls apply when directly controlling Crash. Note that moving C
 |Body Slam| **X** + **●** | Used as an attack, and to break boxes. This is the only way to break locked boxes.
 |Spin| **■** | Used as an attack, and to break boxes. Has a short cooldown, which you can interrupt with slides.
 |Crouch| **■** / **R1** | Allows you to crouch down; has no use by itself.
-|Crawl|Crouch + **↑ ↓ ← →** |Allows you to crawl under things.
+|Crawl| **■** / **R1** + **↑ ↓ ← →** |Allows you to crawl under things.
 |High Jump| **●** + *X* |Allows you to reach greater height.
 |Slide| **↑ ↓ ← →** + **■** / **R1** |Used as an attack, and to break boxes.
 |Super Slide High Jump|**↑ ↓ ← →** + **■** / **R1** + **X** |Allows you to reach greater distance when jumping across things.
@@ -53,7 +53,7 @@ These controls apply during the underwater levels. Two things to keep in mind:
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
 |Fast Kick Swim| **X** | Makes Crash swim forward faster.
-|Swim & Spin Forward| **●** /> / **■** / **R1** | Swim forward while spinning. Used to attack or break boxes.
+|Swim & Spin Forward| **●** / **■** / **R1** | Swim forward while spinning. Used to attack or break boxes.
 |Torpedo (Jet Sub)| **■** | Fires a torpedo forward. Can be used in rapid succession.
 |Turbo Boost (Jet Sub)| **●** / R1| Boosts forward.
 
@@ -185,10 +185,7 @@ Due to the way things unlock, and for simplicity, we will be completing each lev
 
 # Getting Started
 
-Before you start the game, enter this code from the front menu. This will unlock the hidden Spyro demo, and your first achievement.
-
-↑ ↑ ↓ ↓ ← → ← → ■
-
+Before we start the game, press this sequence from the start menu: **↑ ↑ ↓ ↓ ← → ← → ■** . This will unlock the hidden Spyro demo, and your first achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324977.png">
 
@@ -196,3 +193,5 @@ Before you start the game, enter this code from the front menu. This will unlock
 [PS1 Heroes (0)](https://retroachievements.org/achievement/292985)
 _Unlock the Spyro Demo_
 </pre></big>
+
+
