@@ -30,18 +30,18 @@ The following controls apply when directly controlling Crash. Note that moving C
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Menu|START|Brings up the game menu, pausing the game.
-|Movement|D-Pad or Left Analog|Moves Crash or Coco around; also allows you to navigate menus.
-|Show Status Menu|<img width="17" height="17" alt="TRIANGLE" src="https://github.com/user-attachments/assets/cffd4b2f-951a-49f6-b1d5-c0cd5c7005a2" />|Shows your current status, including the box counter for that level, and your current lives.
-|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump. Also used to select options in the menu.
-|Body Slam| JUMP + <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> |Used as an attack, and to break boxes. This is the only way to break locked boxes.
-|Spin|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Used as an attack, and to break boxes.
-|Crouch|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Allows you to crouch down; has no use by itself.
-|Crawl|Crouch + Movement|Allows you to crawl under things.
-|High Jump|Crouch + Jump|Allows you to reach greater height.
-|Slide|D-Pay or Left Analog + Crouch|Used as an attack, and to break boxes.
-|Super Slide High Jump|Slide + Movement + Jump |Allows you to reach greater distance when jumping across things.
-|Super Slide Spin High Jump|Super Slide High Jump + Spin|Spinning as you pull off a super slide high jump gives you a bit of extra height. This does not appear to have been intended, and is not required for the regular game - but will be required for at least one achievement.
+|Menu| **START** |Brings up the game menu, pausing the game.
+|Movement| **↑ ↓ ← →** |Moves Crash or Coco around; also allows you to navigate menus.
+|Show Status Menu| **▲** | Shows your current status, including the box counter for that level, and your current lives.
+|Jump| **X** | Makes you jump. Also used to select options in the menu.
+|Body Slam| **X** + **●** | Used as an attack, and to break boxes. This is the only way to break locked boxes.
+|Spin| **■** | Used as an attack, and to break boxes. Has a short cooldown, which you can interrupt with slides.
+|Crouch| **■** / **R1** | Allows you to crouch down; has no use by itself.
+|Crawl|Crouch + **↑ ↓ ← →** |Allows you to crawl under things.
+|High Jump| **●** + *X* |Allows you to reach greater height.
+|Slide| **↑ ↓ ← →** + **■** / **R1** |Used as an attack, and to break boxes.
+|Super Slide High Jump|**↑ ↓ ← →** + **■** / **R1** + **X** |Allows you to reach greater distance when jumping across things.
+|Super Slide Spin High Jump|**↑ ↓ ← →** + **■** / **R1** + **X** + **■** |Spinning as you pull off a super slide high jump gives you a bit of extra height. This does not appear to have been intended, and is not required for the regular game - but will be required for at least one achievement.
 
 ### Swimming & Jet Sub Controls
 
@@ -52,10 +52,10 @@ These controls apply during the underwater levels. Two things to keep in mind:
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Fast Kick Swim|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes Crash swim forward faster.
-|Swim & Spin Forward|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Swim forward while spinning. Used to attack or break boxes.
-|Torpedo (Jet Sub)|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Fires a torpedo forward. Can be used in rapid succession.
-|Turbo Boost (Jet Sub)|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Boosts forward.
+|Fast Kick Swim| **X** | Makes Crash swim forward faster.
+|Swim & Spin Forward| **●** /> / **■** / **R1** | Swim forward while spinning. Used to attack or break boxes.
+|Torpedo (Jet Sub)| **■** | Fires a torpedo forward. Can be used in rapid succession.
+|Turbo Boost (Jet Sub)| **●** / R1| Boosts forward.
 
 ### Motorcycle Controls
 
@@ -66,8 +66,8 @@ These controls apply during the racing levels. Two things to keep in mind:
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Accelerate|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> |Makes you go faster.
-|Brake|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Makes you go slower.
+|Accelerate| **X** |Makes you go faster.
+|Brake| **●** / **R1** |Makes you go slower.
 
 ### Bi-Plane Controls
 
@@ -78,9 +78,9 @@ The following controls apply when controlling the Bi-Plane. Two things to keep i
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Barrel Roll|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you harder to hit.
-|Machine Gun|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / R1|Shoots your machine gun. Used to break boxes, take down enemy planes and take down your targets.
-|Air Breaks|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Lets you slow down to give you more time to shoot down your targets.
+|Barrel Roll| **X** |Makes you harder to hit.
+|Machine Gun| **●** / **R1** |Shoots your machine gun. Used to break boxes, take down enemy planes and take down your targets.
+|Air Breaks| **■** |Lets you slow down to give you more time to shoot down your targets.
 
 ### Pura Tiger Controls
 
@@ -88,8 +88,8 @@ These controls apply when riding Pura Tiger. One thing to keep in mind: when you
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump.
-|Charge|<img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> / <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Makes you run faster.
+|Jump| **X** |Makes you jump.
+|Charge| **●** / **■** / **R1** |Makes you run faster.
 
 ### T-Rex Controls
 
@@ -97,8 +97,8 @@ These controls apply when riding T-Rex. You can find T-Rex inside eggs in the di
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you jump. T-Rex jumps a lot higher than Crash.
-|Dismount|<img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" /> / R1|Makes you get off of T-Rex.
+|Jump| **X** |Makes you jump. T-Rex jumps a lot higher than Crash.
+|Dismount| **■** / **R1** |Makes you get off of T-Rex.
 
 ### Jet-Ski Controls
 
@@ -106,19 +106,20 @@ These controls apply in the jet-ski levels. One thing to keep in mind: holding b
 
 |MOVE|BUTTON|DESCRIPTION|
 |:--|:-:|:--|
-|Accelerate|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Makes you move forward.
-|Flip|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> + MOVEMENT|Performs air flips when you go off ramps.
+|Accelerate| **X** | Makes you move forward.
+|Flip| **X** + **↑ ↓ ← →** | Performs air flips when you go off ramps.
 
 ### Special Ability Controls
 
-These controls are for abilities that only unlock after defeating one of the bosses.
+These controls are for abilities that only unlock after defeating one of the bosses. It is worth noting that the double jump can be very temperamental. It will not always go off when it should. Trust me, this isn't your emulator. The original hardware had the same problem.
+
 |MOVE|BUTTON|DESCRIPTION|BOSS|TOKEN
 |:--|:--|:--|:--|:--|
-|Super Body Slam|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> + <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" />|Perform a body slam at the height of your jump for a slam that has an area of effect ripple. Breaks boxes around you - even locked boxes!|Tiny Tiger|<img width="42" height="42" alt="power_superbodyslam" src="https://github.com/user-attachments/assets/0290cd4a-f1a5-4a13-9d05-fa42f8ba5722" />
-|Super Double Jump|<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" /> +<img width="17" height="17" alt="X" src="https://github.com/user-attachments/assets/25e8ea29-6820-4de1-a4e4-1ce0ff269e9b" />|Self-explanatory. Be warned; this game can be very buggy in picking up the second jump. Even on original media, it is not rare for the second jump to outright fail.|Dingodile|<img width="42" height="42" alt="power_doublejump" src="https://github.com/user-attachments/assets/9cf511c9-18ec-4067-8611-e2a0e67128c2" />
-|Death Tornado Spin|REPEATEDLY TAP <img width="17" height="17" alt="SQUARE" src="https://github.com/user-attachments/assets/b7bfecbe-c3ac-478b-800f-a8fdbfbcb446" />|Spin around, wildly. Doing this in the air makes you glide.|Dr N. Tropy|<img width="42" height="42" alt="power_deathtornado" src="https://github.com/user-attachments/assets/7cfe7ef8-fa28-420d-a5b9-4e52c6fd681d" />
-|Wumpa Bazook|HOLD L2, <img width="17" height="17" alt="CIRCLE" src="https://github.com/user-attachments/assets/3a6040df-502b-4971-9f12-d174d032e96e" /> TO FIRE|Shoots Wumpa fruit. Can be used to defeat enemies, collect items out of reach and break boxes.|Dr N. Gin|<img width="42" height="42" alt="power_wumpabazooka" src="https://github.com/user-attachments/assets/dac13e99-f87e-4c6a-86d3-cad925ff7a43" />
-|Crash Dash|HOLD R2|Makes Crash run faster. Nearly a requirement for the platinum trophies.|Dr Neo Cortex|<img width="42" height="42" alt="power_crashdash" src="https://github.com/user-attachments/assets/5d988aa1-4bf8-406f-89d0-591f913c5c74" />
+|Super Body Slam| **X** + **●** |Perform a body slam at the height of your jump for a slam that has an area of effect ripple. Breaks boxes around you - even locked boxes!|Tiny Tiger|<img width="42" height="42" alt="power_superbodyslam" src="https://github.com/user-attachments/assets/0290cd4a-f1a5-4a13-9d05-fa42f8ba5722" />
+|Super Double Jump| **X** **X** |Self-explanatory. Be warned; this game can be very buggy in picking up the second jump. Even on original media, it is not rare for the second jump to outright fail.|Dingodile|<img width="42" height="42" alt="power_doublejump" src="https://github.com/user-attachments/assets/9cf511c9-18ec-4067-8611-e2a0e67128c2" />
+|Death Tornado Spin| ■ ■ ■ |Spin around, wildly. Doing this in the air makes you glide.|Dr N. Tropy|<img width="42" height="42" alt="power_deathtornado" src="https://github.com/user-attachments/assets/7cfe7ef8-fa28-420d-a5b9-4e52c6fd681d" />
+|Wumpa Bazook| **HOLD L2** + **↑ ↓ ← →** + **●** |Shoots Wumpa fruit. Can be used to defeat enemies, collect items out of reach and break boxes.|Dr N. Gin|<img width="42" height="42" alt="power_wumpabazooka" src="https://github.com/user-attachments/assets/dac13e99-f87e-4c6a-86d3-cad925ff7a43" />
+|Crash Dash| **HOLD R2**|Makes Crash run faster. Nearly a requirement for the platinum trophies.|Dr Neo Cortex|<img width="42" height="42" alt="power_crashdash" src="https://github.com/user-attachments/assets/5d988aa1-4bf8-406f-89d0-591f913c5c74" />
 
 ## Completing Each Level
 
@@ -181,3 +182,17 @@ Due to the way things unlock, and for simplicity, we will be completing each lev
  1. For the first run, we will be collecting the box gems and associated achievements. In a few levels, we will need to come back later, so instead we will aim for the minimum box achievements.
  1. For the second run, and with the running shoes from Cortex, we will be collecting the platinum relics
  1. For the last run, we are going to collect all remaining gems and achievements, including completing the bonus levels.
+
+# Getting Started
+
+Before you start the game, enter this code from the front menu. This will unlock the hidden Spyro demo, and your first achievement.
+
+↑ ↑ ↓ ↓ ← → ← → ■
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324977.png">
+
+<big><pre>
+[PS1 Heroes (0)](https://retroachievements.org/achievement/292985)
+_Unlock the Spyro Demo_
+</pre></big>
