@@ -4,7 +4,7 @@ Welcome to the walkthrough for Crash Bandicoot 3: Warped! This was the last titl
 
 # Overview
 
-This guide was written while playing the NTSC version of Crash Bandicoot 3: Warped on the DuckStation v0.1-11443.
+This guide was written while playing the NTSC version of Crash Bandicoot 3: Warped on the DuckStation v0.1-11443 and v0.1-11580.
 
  * ****Playthroughs****: All achievements can be completed in a single run, though you will need to complete each level at least two to three times.
  * ****Difficulty****: 5/10: the general gameplay is easier than the previous title, but the added complications make it harder.
@@ -13,6 +13,7 @@ This guide was written while playing the NTSC version of Crash Bandicoot 3: Warp
  * ****Time to Master****: The median time to beat this game is 25 hours, or 15 hours in softcore mode.
  * ****Achievement Authors****: [Brylefi](https://retroachievements.org/user/Brylefi) and salvadorc17.
  * ****Guide Author****: [Gnemlock](https://retroachievements.org/user/Gnemlock)
+ * ****[Game Manual](https://www.videogamemanual.com/ps1/Crash%20Bandicoot%20-%20Warped%20(USA).pdf)****
 
 # The Story So Far
 
@@ -185,7 +186,7 @@ Due to the way things unlock, and for simplicity, we will be completing each lev
 
 # Getting Started
 
-Before we start the game, press this sequence from the start menu: **↑ ↑ ↓ ↓ ← → ← → ■** . This will unlock the hidden Spyro demo, and your first achievement.
+Before we start the game, we want to use the sequence found in the game manual to unlock [the hidden Spyro demo](https://retroachievements.org/game/11279): **↑ ↑ ↓ ↓ ← → ← → ■**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324977.png">
 
@@ -194,4 +195,53 @@ Before we start the game, press this sequence from the start menu: **↑ ↑ ↓
 _Unlock the Spyro Demo_
 </pre></big>
 
+When you are ready, start a new game. 
 
+## Run #1: Crystals and Gems
+
+For the first run, we'll clear each warp room in order, grabbing all five crystals and most gems. If the box gem isn’t possible, we’ll go for the minimum‑boxes achievement instead. Most levels can be done in any order, but some still need to be played sequentially to unlock coloured gem routes.
+
+### Medieval Warp Room
+
+#### Toad Village
+
+<img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&emsp;&emsp;
+<img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 42&emsp;&emsp;
+<img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:03:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:57:50&ensp;
+<img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:44:03
+
+#### Under Pressure
+
+<img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&emsp;&emsp;
+<img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 92&emsp;&emsp;
+<img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:46:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 01:17:90&ensp;
+<img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 01:10:50
+
+#### Orient Express
+
+<img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&emsp;&emsp;
+<img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 51&emsp;&emsp;
+<img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 00:41:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:27:80&ensp;
+<img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:18:10
+
+#### Bone Yard
+
+<img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&emsp;&emsp;
+<img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 66&emsp;&emsp;
+<img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:45:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 01:40:20&ensp;
+<img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 01:21:00
+
+#### Makin' Waves
+
+<img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
+<img width="30" height="30" alt="gem_clear" src="https://github.com/user-attachments/assets/6205976d-6225-4203-83ac-68dbd72cb213" />&emsp;&emsp;
+<img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 37&emsp;&emsp;
+<img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:08:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:58:23&ensp;
+<img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:53:23
+
+#### BOSS: Tiny Tiger
