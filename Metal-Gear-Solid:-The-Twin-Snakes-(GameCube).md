@@ -313,7 +313,7 @@ The ultimate challenge is the Boss Survival mode, unlocked after beating the gam
 
 On this run, we'll be focused on playing through the game, earning the story achievements, and earning any optional achievements that don't have a difficulty requirement. Use this playthrough to enjoy the story (especially if you've never played before), and familiarize yourself with the games' mechanics. All missable achievements can be done on other playthroughs (with [one exception](https://retroachievements.org/achievement/429689)), so don't sweat it too much if you don't get all of them.
 
-In each new area, I'll give a Dog Tag counter. This will represent the *maximum* Dog Tags you could have at the end of the area. On this difficulty, regular guards' Dog Tags aren't missable (see the [General Tips / Strategy](#3-general-tips--strategy) section for those Tags that are missable), so feel free  to come back later to get them if you'd like. You can check the number of Dog Tags that you have in the Item Menu (and the achievement popup when you collect one), and you can check which Dog Tags you have specifically from the main menu of the game.
+In each new area, I'll give a Dog Tag counter. This will represent the *maximum* Dog Tags you could have at the end of the area. On this difficulty, no regular guards' Dog Tags are missable (see the [General Tips / Strategy](#3-general-tips--strategy) section for those Tags that are missable), so feel free to come back later to get them if you'd like. You can check the number of Dog Tags that you have in the Item Menu (and the achievement popup when you collect one), and you can check which Dog Tags you have specifically from the main menu of the game.
 
 ---
 
@@ -359,7 +359,7 @@ Now that Snake has made the long swim into Shadow Moses, grab the M9 tranquilize
 | Dog Tags  | 3/27 |
 | Missables | 3    |
 
-Here we have our first mutually exclusive achievements. Grab the SOCOM in the truck for [All I Can See is Red](https://retroachievements.org/achievement/429671), or leave it for [Rookie Rookie! My Super Rookie Rookie!](https://retroachievements.org/achievement/429674) Infiltrate both ducts without being spotted for [I Spy With My Little Eye](https://retroachievements.org/achievement/429670), or infiltrate both ducts after being spotted for [Sorry to Intrude](https://retroachievements.org/achievement/429668) and [I'm Not Being Stealthy At All!](https://retroachievements.org/achievement/429669) It's up to you, but I might recommend leaving the SOCOM on this run, as the Thermal Goggles will be useful in upcoming runs (especially the Normal one).
+Here we have our first mutually exclusive achievements. Grab the SOCOM in the truck for [All I Can See is Red](https://retroachievements.org/achievement/429671), or leave it for [Rookie Rookie! My Super Rookie Rookie!](https://retroachievements.org/achievement/429674) Infiltrate both ducts without being spotted for [I Spy With My Little Eye](https://retroachievements.org/achievement/429670), or infiltrate both ducts after being spotted for [Sorry to Intrude](https://retroachievements.org/achievement/429668) and [I'm Not Being Stealthy At All!](https://retroachievements.org/achievement/429669) It's up to you, but I might recommend skipping the SOCOM on this run, as the Thermal Goggles will be useful in upcoming runs (especially the Normal one).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485023.png">
 
@@ -2530,7 +2530,7 @@ _Complete the game on Normal or higher difficulty_
 
 ### Run Intro
 
-On this run, we'll go through the game with five saves or less, and less than 400 shots. This may seem daunting, but it's honestly not so bad if you know how to deal with the bosses. If you haven't already, you might want to try [Boss Survival mode](#step-7-boss-survival--total-points-85) to get a sense for the most efficient way to clear each boss. You don't need to go all the way through right now (it's pretty hard), but if you're able to take the bosses down reliably in Hard Boss Survival (perhaps in Softcore, so you can use save states), they'll be a cinch in the regular game. 
+On this run, we'll go through the game with five saves or less, and less than 400 shots. This may seem daunting, but it's honestly not so bad if you know how to deal with the bosses. If you haven't already, you might want to try [Boss Survival mode](#step-7-boss-survival--total-points-85) to get a sense for the most efficient way to clear each boss. You don't need to go all the way through right now (it's pretty hard), but if you're able to take the bosses down reliably in Hard Boss Survival (perhaps in Casual, so you can use save states), they'll be a cinch in the regular game. 
 
 As a reminder, the way I've structured these runs is a suggestion for how to get all of the achievements in the minimum number of runs, and is designed to make your life easier, not harder. If you're having trouble with the save requirement on Hard, there's nothing wrong with doing another playthrough on Normal to get it instead. It's 100% up to you.
 
@@ -3422,7 +3422,7 @@ _Complete Boss Survival in 30 minutes on Hard difficulty_
 
 Get ready for a hard one. In Boss Survival mode, you'll face all the major bosses (specifically Ocelot, M1 Tank, Ninja, Mantis, Wolf 1, Hind D, Wolf 2, Raven, Metal Gear REX, and Liquid). What's more, on Hard mode, the bosses will be on Extreme difficulty. WHAT'S MORE, you'll have to do them all in a row with limited resources. Ammo will be somewhat scarce, and you'll have to do them all on 1 health bar with no healing besides a measly Ration you get halfway through (and Mario). ***WHAT'S MORE,*** for some *ungodly* reason the developers decided to **BOOST** the damage done by many boss attacks, so even one single mistake can shred up to half your health bar. This is probably the toughest challenge in the game (at least as far as the combat mechanics go), but with enough practice and the right strategy, you'll be able to get through it.
 
-The first thing I would recommend is trying to go for this on Softcore mode before you try it on Hardcore. Not only does this mean you'll be able to continue (from a save state) instead of losing your progress, you'll also be able to make save states on each boss so you can practice them individually instead of spending hours resetting and listening to how the power of a gun isn't in its "muzzle velocity" or "caliber" (I still don't know what he means by this). Trust me, you're going to want to practice the Liquid fight a few times before you get to it at the end of a 25-minute run when your nerves are high.
+The first thing I would recommend is trying to go for this on Casual mode before you try it on Hardcore. Not only does this mean you'll be able to continue (from a save state) instead of losing your progress, you'll also be able to make save states on each boss so you can practice them individually instead of spending hours resetting and listening to how the power of a gun isn't in its "muzzle velocity" or "caliber" (I still don't know what he means by this). Trust me, you're going to want to practice the Liquid fight a few times before you get to it at the end of a 25-minute run when your nerves are high.
 
 The second thing I would recommend is not worrying too much about the time limit. As Bumegg94 and Hdot12 note in the comments, the time limit isn't too strict as long as you do the bosses reasonably fast. The fights that can drag on the most if you let them are probably the Sniper Wolf fights and the Raven fight, but there are some strategies that let you finish these fights a lot quicker (especially Raven's). 
 
@@ -3606,6 +3606,12 @@ Here are my individual boss strategies:
 * Thanks to WilHiteWarrior for his work on this set showcasing the unique aspects of this game.
 * Many thanks to the Metal Gear Speedrunners community (MGSR), whose strategies I have shamelessly stolen.
 * Thanks to the many RetroAchievements commenters who shared their tips. I've tried to cite their contributions as best as I can.
+
+
+This guide was written with the assistance of the [Achievement Block Generator](https://raguides-template-generator.vercel.app/), created by Wes Copeland.
+
+No generative AI was used in the creation of this guide.
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
