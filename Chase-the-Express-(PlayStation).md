@@ -259,33 +259,33 @@ For those who like to see details, you probably noticed the landscape changing d
 
   <tr> <td>1</td> <td>St. Petersburg, Novgorod, Smolensk - Russia</td> </tr>
   
-  <tr> <td>2</td> <td>Minsk, Baranavichy, Brest - Belarus</br>Warsaw, Lublin, Wroclaw, Poznan - Poland</td> </tr>
+  <tr> <td>2</td> <td>Minsk, Baranavichy, Brest - Belarus<br/>Warsaw, Lublin, Wroclaw, Poznan - Poland</td> </tr>
   
   <tr> <td>3</td> <td>Slutsk - Belarus</td> </tr>
   
-  <tr> <td>4</td> <td>Prague - Czech Republic</br>Nuremburg - Germany</td> </tr>
+  <tr> <td>4</td> <td>Prague - Czech Republic<br/>Nuremburg - Germany</td> </tr>
 
   <tr> <td>5</td> <td>Munich - Germany</td> </tr>
 
-  <tr> <td>6</td> <td>Innsbruck - Austria</br>Stuttgart - Germany</td> </tr>
+  <tr> <td>6</td> <td>Innsbruck - Austria<br/>Stuttgart - Germany</td> </tr>
 
-  <tr> <td>7</td> <td>Vaduz - Liechtenstein</br>Vienna - Austria</br>Budapest - Hungary</br>Zurich - Switzerland</td> </tr>
+  <tr> <td>7</td> <td>Vaduz - Liechtenstein<br/>Vienna - Austria<br/>Budapest - Hungary<br/>Zurich - Switzerland</td> </tr>
 
   <tr> <td>8</td> <td>Berlin, Leipzig, Hannover, Dresden - Germany</td> </tr>
 
   <tr> <td>9</td> <td>Frankfurt - Germany</td> </tr>
 
-  <tr> <td>10</td> <td>Geneva - Switzerland</br>Lyon - France</td> </tr>
+  <tr> <td>10</td> <td>Geneva - Switzerland<br/>Lyon - France</td> </tr>
 
   <tr> <td>11</td> <td>Amsterdam - Netherlands</td> </tr>
 
-  <tr> <td>12</td> <td>Paris, Avignon - France</br>Milan - Italy</td> </tr>
+  <tr> <td>12</td> <td>Paris, Avignon - France<br/>Milan - Italy</td> </tr>
   
 </table>
 
 #
 
-These files are either unused or they're replacements in lower Scenarios and missed them:
+These files are either unused or they're replacements in lower Scenarios and I missed them:
 
 <table>
   <tr>
