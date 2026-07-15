@@ -1,4 +1,4 @@
-# **Retro Achievements Guide** <br> 🔶 ***~Hack~ PokeEscape*** <sub><sup> (GBA) </sup></sub>
+# **Retro Achievements Guide** <br> 🔶 ***\~Hack\~ PokeEscape*** <sub><sup> (GBA) </sup></sub>
 
 <p align="center">
   <img width="600" height="280" src="https://s3.retroachievements.org/game/screenshots-pending/641/641166030/5aa4d976644334948917c264d1394b5f7684ce99/5aa4d976644334948917c264d1394b5f7684ce99.png">
