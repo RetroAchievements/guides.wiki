@@ -36,7 +36,7 @@ PokeEscape, not to be confused with Pokescape, is a puzzle game set within Poké
 ```
 Set consists of 8 achievements worth 54 points
 
-Set released on DD MMMM YYYY
+Set released on 16 May 2025
 ```
 
 <h3 id=WalkthroughsResources>
