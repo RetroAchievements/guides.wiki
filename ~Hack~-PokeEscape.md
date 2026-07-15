@@ -9,7 +9,7 @@
 |   |   |
 |:--|:--|
 |Set Difficulty|3/10|
-|Approximate time to master|1 hours|
+|Approximate time to master|1 hour|
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|2|
 |Does difficulty affect achievements?|N/A|
