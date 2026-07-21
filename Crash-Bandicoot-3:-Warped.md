@@ -306,7 +306,7 @@ _Since this level does not let you use the Crash Dash, feel free to immediately 
 
 </details>
 
-Bone Yard is the first prehistoric level and includes dinosaur chase sections. There’s a second clear gem here, but you’ll need the red gem from Deep Trouble to reach it.
+Bone Yard is the first prehistoric level and includes dinosaur chase sections. There’s a second clear gem here, but you’ll need the red gem from [Deep Trouble to reach it](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#deep-trouble).
 
 Momma Triceretops chases you in the first two sections. Follow the Wumpa fruit for the safest routes and let her break the boxes for you.
 
@@ -325,9 +325,17 @@ In the final chase, make sure to grab the Checkpoint box (she can’t break it) 
 **Obstacles**:
 <details>
 
-
+* **Bombs **– They float in the water, either still or moving along a path. Avoid them or you’ll explode.
+* **Ramps **– Red ramps with yellow arrows. They launch you with a boosted jump, often needed to reach boxes. The boxes are always in the direction the arrow points.
+* **Cannonballs **– Fired periodically from pirate ships. Watch their timing and be ready to turn sharply if one is about to hit you. They make a distinct sound when launched.
+* **Seagulls **– Sometimes sit on boxes. Wait for them to fly off before breaking the box.
+* **Rowboat Henchmen** – They paddle around in small boats and are easy to avoid.
 
 </details>
+
+Makin’ Waves is the first [jet-ski level](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#jet-ski-controls). Follow the yellow arrow at the top of the screen and take your time so you don’t miss boxes.
+
+There aren’t any tricks here—just move carefully. The bombs in the tricky spots don’t move, and as long as you check each ramp for boxes, collecting everything is straightforward.
 
 _Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#makin-waves--005323)._
 
