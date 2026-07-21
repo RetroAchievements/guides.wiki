@@ -232,6 +232,30 @@ Toad Village is the first fairytale level. Take your time and you won’t have t
 <img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:46:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 01:17:90&ensp;
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 01:10:50
 
+**Obstacles**:
+<details>
+
+* **Sharks **– Weak to all attacks. They swim along set paths and will bite you if you get too close. Easy to avoid or spin through.
+* **Underwater Mines** – Anchored in place but float toward you. Touching them makes them explode.
+* **Eels **– Weak to all attacks. They pop out of nests as you go deeper and will grab you if you get too close. Avoid them or spin through their reach.
+* **Puffer Fish** – Safe to attack only when small.
+* **Jets **– These push you downward through tubes. They activate periodically, so move during the calm moments to avoid being thrust into hazards.
+* **Seaweed **– Red seaweed hides and protects boxes. Only submarine torpedoes can destroy them.
+
+</details>
+
+Under Pressure is the first [scuba level](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#swimming--jet-sub-controls). For most of the part, you are swimming; but there will be some submarine areas. Spamming the torpedos and limiting your dash makes these sections easier.
+
+Grab the boxes between the first two mines. After the first disc, follow the Wumpa fruit to safely avoid the eel and break the slot box at the bottom.
+
+In the next tube, a jet will push you down. You can swim back up, but make sure to grab the boxes on all four ledges as you descend. 
+
+In the first submarine section, torpedo every seaweed—each one hides a box. After the next tube, an eel appears on the right. Stay right for the boxes and spin through its path.
+
+In the second submarine section, again destroy all seaweed. Move slowly—enemies appear suddenly—and grab the final hidden box behind seaweed at the end.
+
+_Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#under-pressure--011050)._
+
 #### Orient Express
 
 <img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
@@ -239,6 +263,28 @@ Toad Village is the first fairytale level. Take your time and you won’t have t
 <img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 51&emsp;&emsp;
 <img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 00:41:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:27:80&ensp;
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:18:10
+
+**Obstacles**:
+<details>
+
+* **Brick Lifters** – They block the path while lifting bricks. Avoid them.
+* **Spear Twirlers** – They spin a spear and block the way. Avoid them.
+* **Chinese Dragons** – They fly up and down, blocking your route. Jump over or run under them.
+* **Trap Door Holders** – They hold trap doors that simply bounce you upward to higher paths.
+* **Wooden Barrels** – These roll downhill toward you. Dash through them to break them, but don’t jump into them—jumping cancels your dash and leaves you vulnerable.
+* **Barrel Carts** – They block the path. Avoid them.
+
+</details>
+
+Orient Express is the first [Pura level](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#pura-tiger-controls). If you miss any boxes, you can’t go back, so restart and try again. The easiest strategy is to stay centered when you see groups of boxes so you have more time to move left or right. Avoid dashing so you don’t overshoot anything.
+
+Skip the first trap door—the boxes are on the ground. Bounce on the second trap door—the boxes are on the roof.
+
+Right before the crystal, open your inventory to check you’ve collected all four boxes, since one sometimes doesn’t break.
+
+Skip the third trap door—again, the boxes are on the ground.
+
+_Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#orient-express--001810)._
 
 #### Bone Yard
 
@@ -249,6 +295,25 @@ Toad Village is the first fairytale level. Take your time and you won’t have t
 <img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:45:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 01:40:20&ensp;
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 01:21:00
 
+**Obstacles**:
+<details>
+
+* **Momma Triceretops** – A giant triceratops chases you in certain sections. Stay ahead or you’ll get squished. Don’t worry about boxes—she breaks everything except Checkpoints.
+* **Magma Pits** – Standing on these burns you. Jump or dodge past them.
+* **Pterodactyls **– They perch on logs and grab you if you jump into their path. Avoid or spin through them.
+* **Wave Lab Assistants** – They hide under tar with only their heads showing, then leap out when you get close. Jump over or spin through them.
+* **Tall Grass** – Slows you down. Spin to clear it.
+
+</details>
+
+Bone Yard is the first prehistoric level and includes dinosaur chase sections. There’s a second clear gem here, but you’ll need the red gem from Deep Trouble to reach it.
+
+Momma Triceretops chases you in the first two sections. Follow the Wumpa fruit for the safest routes and let her break the boxes for you.
+
+In the bonus round, use the arrow box to reach the top of the unbreakable boxes—there are two hidden boxes up there.
+
+In the final chase, make sure to grab the Checkpoint box (she can’t break it) and the bounce boxes with the Nitro detonator at the end (she’ll crush you before you can rely on her to break them). Do not fall off the end early, as this ends the level.
+
 #### Makin' Waves
 
 <img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
@@ -257,13 +322,26 @@ Toad Village is the first fairytale level. Take your time and you won’t have t
 <img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:08:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:58:23&ensp;
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:53:23
 
+**Obstacles**:
+<details>
+
+
+
+</details>
+
+_Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#makin-waves--005323)._
+
 #### BOSS: Tiny Tiger
+
+#### Deep Trouble
 
 ## Run 2: Relics
 
-For the second run, we'll clear each warp room in order, grabbing all five platinum relics. Some of these relics are not for the faint hearted - this will probably be the hardest of your runs. If you are a masochist, or just incredibly skilled, you might enjoy this run. If so, [the developer times subset may be worth checking out](https://retroachievements.org/game/10433?set=8206).
+For the second run, we'll clear each warp room in order, grabbing all five platinum relics. Some of these relics are not for the faint hearted - this will probably be the hardest of your runs. If you are a masochist, or just incredibly skilled, you might enjoy this run. If so, [the developer times subset may be worth checking out](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#time-trial-times).
 
 ### Medieval Warp Room
+
+#### Toad Village : 0:39:93
 
 #### Under Pressure : 01:10:50
 
@@ -276,6 +354,8 @@ For the second run, we'll clear each warp room in order, grabbing all five plati
 # Appendices
 
 ## Time Trial Times
+
+Developer Times can be beaten for [a subset of achievements](https://retroachievements.org/game/10433?set=8206). Attempt at risk of your own sanity.
 
 |Level Number|Level Name|Sapphire Time|Gold Time|Platinum Time|Developer Time|Developer Name
 |--:|:--|:-:|:-:|:-:|:-:|:--
