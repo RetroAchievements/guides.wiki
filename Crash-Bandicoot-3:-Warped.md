@@ -224,6 +224,13 @@ Feel free to complete any level in any order.
 
 Toad Village is the first fairytale level. Take your time and you won’t have trouble. Grab the slot boxes as soon as you see them, especially the two at the end.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324716.png">
+
+<big><pre>
+[Battletoads (5)](https://retroachievements.org/achievement/292650)
+_Break every box in Toad Village without losing a life or failing a bonus_
+</pre></big>
+
 #### Under Pressure
 
 <img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
@@ -253,6 +260,13 @@ In the next tube, a jet will push you down. You can swim back up, but make sure 
 In the first submarine section, torpedo every seaweed—each one hides a box. After the next tube, an eel appears on the right. Stay right for the boxes and spin through its path.
 
 In the second submarine section, again destroy all seaweed. Move slowly—enemies appear suddenly—and grab the final hidden box behind seaweed at the end.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324717.png">
+
+<big><pre>
+[Pushing Down on Me (5)](https://retroachievements.org/achievement/292651)
+_Break every box in Under Pressure without losing a life or failing a bonus_
+</pre></big>
 
 _Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#under-pressure--011050)._
 
@@ -284,6 +298,13 @@ Right before the crystal, open your inventory to check you’ve collected all fo
 
 Skip the third trap door—again, the boxes are on the ground.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324718.png">
+
+<big><pre>
+[Deathless Express (5)](https://retroachievements.org/achievement/292652)
+_Break every box in Orient Express without losing a life or failing a bonus_
+</pre></big>
+
 _Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#orient-express--001810)._
 
 #### Bone Yard
@@ -314,6 +335,13 @@ In the bonus round, use the arrow box to reach the top of the unbreakable boxes�
 
 In the final chase, make sure to grab the Checkpoint box (she can’t break it) and the bounce boxes with the Nitro detonator at the end (she’ll crush you before you can rely on her to break them). Do not fall off the end early, as this ends the level.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324719.png">
+
+<big><pre>
+[Strong Bones (5)](https://retroachievements.org/achievement/292653)
+_Break every box in Bone Yard without losing a life or failing a bonus_
+</pre></big>
+
 #### Makin' Waves
 
 <img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
@@ -337,9 +365,32 @@ Makin’ Waves is the first [jet-ski level](https://github.com/RetroAchievements
 
 There aren’t any tricks here—just move carefully. The bombs in the tricky spots don’t move, and as long as you check each ramp for boxes, collecting everything is straightforward.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324720.png">
+
+<big><pre>
+[Makin' Health (5)](https://retroachievements.org/achievement/292654)
+_Break every box in Makin' Waves without losing a life or failing a bonus_
+</pre></big>
+
 _Since this level does not let you use the Crash Dash, feel free to immediately attempt [the platinum relic](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-3:-Warped#makin-waves--005323)._
 
+This should be your last box gem; when you are ready, step on the new button and enter the first boss fight.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324184.png">
+
+<big><pre>
+[Medieval Camelot (5)](https://retroachievements.org/achievement/88297)
+_Obtain every box gem in the First Area_
+</pre></big>
+
 #### BOSS: Tiny Tiger
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324170.png">
+
+<big><pre>
+[Gladiator Tiger (5)](https://retroachievements.org/achievement/88298)
+_Defeat Tiny Tiger and get the Super Charged Body Slam_
+</pre></big>
 
 #### Deep Trouble
 
@@ -351,13 +402,65 @@ For the second run, we'll clear each warp room in order, grabbing all five plati
 
 #### Toad Village : 0:39:93
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324219.png">
+
+<big><pre>
+[Toad Jumping (10)](https://retroachievements.org/achievement/88300)
+_Obtain the platinum relic in Toad Village_
+</pre></big>
+
 #### Under Pressure : 01:10:50
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324220.png">
+
+<big><pre>
+[You Were Under Pressure (10)](https://retroachievements.org/achievement/88302)
+_Obtain the platinum relic in Under Pressure_
+</pre></big>
 
 #### Orient Express : 00:18:10
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324221.png">
+
+<big><pre>
+[Literally Express (10)](https://retroachievements.org/achievement/88304)
+_Obtain the platinum relic in Orient Express_
+</pre></big>
+
 #### Bone Yard : 01:21:00
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324222.png">
+
+<big><pre>
+[Bone Rush (10)](https://retroachievements.org/achievement/88306)
+_Obtain the platinum relic in Bone Yard_
+</pre></big>
+
 #### Makin' Waves : 00:53:23
+
+
+Either as you attempt to or when you unlock the last relic, you should also complete this areas collection of sapphire and gold relics.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324940.png">
+
+<big><pre>
+[Azure Fragments (5)](https://retroachievements.org/achievement/292948)
+_Obtain all the Sapphire (or better) relics in the First Area_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324946.png">
+
+<big><pre>
+[Yellow Vestiges (10)](https://retroachievements.org/achievement/292954)
+_Obtain all the Gold (or better) relics in the First Area_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/324223.png">
+
+<big><pre>
+[Makin' Times (10)](https://retroachievements.org/achievement/88308)
+_Obtain the platinum relic in Makin' Waves_
+</pre></big>
 
 # Appendices
 
