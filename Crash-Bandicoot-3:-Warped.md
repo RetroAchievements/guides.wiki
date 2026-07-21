@@ -203,6 +203,8 @@ For the first run, we'll clear each warp room in order, grabbing all five crysta
 
 ### Medieval Warp Room
 
+Feel free to complete any level in any order.
+
 #### Toad Village
 
 <img width="15" height="45" alt="crystal" src="https://github.com/user-attachments/assets/6727a107-7c98-413a-964b-8d4fb02c9e75" />&ensp;
@@ -210,6 +212,17 @@ For the first run, we'll clear each warp room in order, grabbing all five crysta
 <img width="30" height="30" alt="box_box" src="https://github.com/user-attachments/assets/94ebbe08-2297-42c7-8145-4439b22ed859" /> 42&emsp;&emsp;
 <img width="15" height="30" alt="relic_sapphire" src="https://github.com/user-attachments/assets/a2922ed8-e2d7-4882-bee3-ff4dcd9cf8db" /> 01:03:00&ensp;   <img width="15" height="30" alt="relic_gold" src="https://github.com/user-attachments/assets/b0add552-1aab-491c-acf3-b285582cfad4" /> 00:57:50&ensp;
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:44:03
+
+**Obstacles**:
+<details>
+
+ * **Billy Goats** – They’re vulnerable to all attacks. They pace back and forth and will kick you if you get too close.
+ * **Frogs** – They’re vulnerable to all attacks. They hop along the path and try to jump on you, but they’re easier to avoid.
+ * **Knights** – They’re vulnerable to all attacks, but when they swing their swords they will slice you in half. Wait for them to drop the sword, then run past or attack them.
+
+</details>
+
+Toad Village is the first fairytale level. Take your time and you won’t have trouble. Grab the slot boxes as soon as you see them, especially the two at the end.
 
 #### Under Pressure
 
@@ -245,3 +258,54 @@ For the first run, we'll clear each warp room in order, grabbing all five crysta
 <img width="15" height="30" alt="relic_platinum" src="https://github.com/user-attachments/assets/45e822c1-a629-4b90-b93d-cfd45c64b5ef" /> 00:53:23
 
 #### BOSS: Tiny Tiger
+
+## Run 2: Relics
+
+For the second run, we'll clear each warp room in order, grabbing all five platinum relics. Some of these relics are not for the faint hearted - this will probably be the hardest of your runs. If you are a masochist, or just incredibly skilled, you might enjoy this run. If so, [the developer times subset may be worth checking out](https://retroachievements.org/game/10433?set=8206).
+
+### Medieval Warp Room
+
+#### Under Pressure : 01:10:50
+
+#### Orient Express : 00:18:10
+
+#### Bone Yard : 01:21:00
+
+#### Makin' Waves : 00:53:23
+
+# Appendices
+
+## Time Trial Times
+
+|Level Number|Level Name|Sapphire Time|Gold Time|Platinum Time|Developer Time|Developer Name
+|--:|:--|:-:|:-:|:-:|:-:|:--
+|1-1|Toad Village|1:03:00|0:57:50|0:44:03|0:39:93|Andrew Woodworth
+|1-2|Under Pressure|1:46:00|1:17:90|1:10:50|0:57:83|Shawn Dobbins
+|1-3|Orient Express|0:41:00|0:27:80|0:18:10|0:16:96|Justin Monast
+|1-4|Bone Yard|1:45:00|1:40:20|1:21:00|1:15:36|Donovan Soto
+|1-5|Makin' Waves|1:08:00|0:58:23|0:53:23|0:50:66|Andrew Woodworth
+|2-1|Gee Wiz|1:35:00|1:22:73|1:05:90|0:58:66|Andrew Woodworth
+|2-2|Hang'em High|1:24:00|0:52:63|0:43:80|0:34:36|Donovan Soto
+|2-3|Hog Ride|0:45:00|0:41:43|0:35:06|0:33:96|Evan Wells
+|2-4|Tomb Time|1:42:00|1:10:00|0:53:90|0:50:63|Corey Strock
+|2-5|Midnight Run|0:51:00|0:38:23|0:18:20|0:13:20|Evan Wells
+|3-1|Dino Might!|1:34:00|1:25:76|1:03:00|0:55:00|Donovan Soto
+|3-2|Deep Trouble|1:47:00|1:25:13|1:18:33|1:00:46|Shawn Dobbins
+|3-3|High Time|2:12:00|1:04:10|0:56:93|0:45:10|Corey Strock
+|3-4|Road Crash|1:25:00|1:20:70|1:17:10|1:15:53|Shawn Dobbins
+|3-5|Double Header|1:27:00|1:21:13|0:59:40|0:56:00|Andrew Woodworth
+|4-1|Sphynxinator|1:42:00|1:22:63|0:56:70|0:50:63|Evan Wells
+|4-2|Bye Bye Blimps|1:09:00|0:58:40|0:51:50|0:38:63|Jason Rubins
+|4-3|Tell No Tales|1:42:00|1:25:63|1:05:23|1:01:70|Shawn Dobbins
+|4-4|Future Frenzy|2:01:00|1:34:00|1:19:63|1:07:47|Shawn Dobbins
+|4-5|Tomb Wader|2:44:00|1:45:03|1:24:00|1:11:16|Corey Strock
+|5-1|Gone Tomorrow|2:05:00|1:25:60|1:02:10|0:55:46|Andrew Woodworth
+|5-2|Orange Asphalt|1:36:00|1:31:30|1:21:80|1:16:70|Shawn Dobbins
+|5-3|Flaming Passion|1:43:00|1:13:10|0:59:40|0:51:10|Andrew Woodworth
+|5-4|Mad Bombers|2:08:00|1:55:23|1:38:13|1:24:10|Sam Thompson
+|5-5|Bug Lite|1:49:00|1:34.86|1:14.90|1:08:00|Evan Wells
+|S-1|Ski Crazed|1:16:00|0:50:50|0:33:30|0:28:63|Dan Arey
+|S-3|Area 51?|1:53:00|1:49:80|1:44:50|1:38:96|Shawn Dobbins
+|S-5|Rings of Power|1:20:00|1:01:43|0:51:73|0:47:93|Evan Wells
+|S-6|Hot Coco|1:00:00|0:30:10|0:19:93|0:14:60|Andrew Woodworth
+|S-7|Eggipus Rex|0:55:00|0:50:03|0:44:83|0:41:10|Andrew Woodworth
