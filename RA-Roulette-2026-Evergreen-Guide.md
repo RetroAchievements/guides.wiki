@@ -827,7 +827,7 @@ Extremely free, just use dodge the rocks and you will be good.
 
 ---
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574193.pngg">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574193.png">
 
 <big><pre>
 
