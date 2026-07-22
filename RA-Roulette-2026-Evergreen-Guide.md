@@ -633,7 +633,7 @@ https://media.retroachievements.org/Badge/521698.png">
 _Complete every Side Quest in Dragon Shores._
 </pre></big>
 
-Estimated Time: 1-2 hours | Difficulty: 4/10
+Estimated Time: 1-2 hours | Difficulty: 4/10 | **Missable**
 
 ---
 
@@ -698,7 +698,7 @@ Estimated Time: X hours | Difficulty: X/10
 
 <big><pre>
 [So Much to Learn](https://retroachievements.org/achievement/579178)
-_ Earn the Stone Badge in Rustboro City_
+_Earn the Stone Badge in Rustboro City_
 </pre></big>
 
 Estimated Time: 10-30 minutes | Difficulty: 2/10
@@ -717,6 +717,78 @@ _Complete "Streets of Theed" with any Character_
 Estimated Time: 2-3 hours | Difficulty: 5/10
 
 Late game progression cheevo. Game is not too difficult, but the levels can be long with many enemies. Earning high enough scores will give the player character upgrades at the end of the levels, but otherwise they game can be mostly rushed through.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/114092.png">
+
+<big><pre>
+[Butt Slide](https://retroachievements.org/achievement/579180)
+_Perform a butt slide for at least 10 seconds._
+</pre></big>
+
+Estimated Time: 1-5 minutes | Difficulty: 1/10
+
+This video from[WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes the achievement extremely easy and quick: https://youtu.be/64w13ILB0GA.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/44339.png">
+
+<big><pre>
+[The Plaza Hotel](https://retroachievements.org/achievement/579181)
+_Escape from the Plaza Hotel_
+</pre></big>
+
+Estimated Time: 15-45 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116431.png">
+
+<big><pre>
+[Misty and the Cascade Badge](https://retroachievements.org/achievement/579182)
+_Defeat Misty and earn Cascade Badge in Cerulean City Gym_
+</pre></big>
+
+Estimated Time: 15-45 minutes | Difficulty: 3/10
+
+Early game progression. Hack is extremely in line with base Firered and Leafgreen, so familiarity with those games or Gen 1 Pokémon in general makes this rather free.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/198298.png">
+
+<big><pre>
+[Spicy Junior](https://retroachievements.org/achievement/579183)
+_Beat the Caribbean Tournament with a score of at least -5_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 4/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500006.png">
+
+<big><pre>
+[Only by Putting Aside Vain Desires Is True Peace Possible](https://retroachievements.org/achievement/579184)
+_Defeat Sir Bolis at Rhime during chapter 1_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/402687.png">
+
+<big><pre>
+[Kitchen](https://retroachievements.org/achievement/579185)
+_Complete "Streets of Theed" with any Character_
+</pre></big>
+
+Estimated Time: 1-5 minutes | Difficulty: 1/10
+
+Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy.
 
 ---
 
