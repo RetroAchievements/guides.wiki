@@ -783,12 +783,80 @@ Estimated Time: X hours | Difficulty: X/10
 
 <big><pre>
 [Kitchen](https://retroachievements.org/achievement/579185)
-_Complete "Streets of Theed" with any Character_
+_Find letters H, I, J and K!_
 </pre></big>
 
 Estimated Time: 1-5 minutes | Difficulty: 1/10
 
 Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Also, you will have to look up the copy protection paper the game comes with to get past the first screen.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623148.png">
+
+<big><pre>
+[Gold Cup](https://retroachievements.org/achievement/579186)
+_Finish all races in the Gold Cup with a B grade or higher_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501580.png">
+
+<big><pre>
+[Death From Above](https://retroachievements.org/achievement/579187)
+_Complete the mission Slaying With Fire._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/682905.png">
+
+<big><pre>
+[Small Fry](https://retroachievements.org/achievement/579188)
+_Score 25 points in Normal mode_
+</pre></big>
+
+Estimated Time: 1-2 minutes | Difficulty: 1/10
+
+Extremely free, just use dodge the rocks and you will be good.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574193.pngg">
+
+<big><pre>
+
+[An Artistic Adventure](https://retroachievements.org/achievement/579189)
+_Clear Art Museum_
+</pre></big>
+Estimated Time: 15-45 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452817.png">
+
+<big><pre>
+[L Is Real 2401](https://retroachievements.org/achievement/579190)
+_Win the Peach's Invitational for the first time and unlock the Bowser Championship_
+</pre></big>
+
+Estimated Time: 3-4 hours | Difficulty: 4/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456029.png">
+
+<big><pre>
+[Surge of Power](https://retroachievements.org/achievement/579191)
+_Obtain the Elec Cross_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
 
 ---
 
