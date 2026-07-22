@@ -474,7 +474,7 @@ You can use whichever combo you prefer, as long as it ends with another knockdow
 >
 >This is Justice projectile, you do a reverse dp, meaning b,d,db.
 >
->I don't use it very often, but it can help to cover your rush or give you enough some breathing room to reset when things get dangerous.
+>I don't use it very often, but it can help to cover your rush or give you enough breathing room to reset when things get dangerous.
 
 #### Overdrives
 
@@ -605,9 +605,6 @@ far S > hcf+H
 Justice has a lot more routes than the ones listed here, but I intentionally focused on practical combos that don't rely on advanced mechanics like **Roman Cancel** or **Instant Air Dashes**.
 
 These are more than enough to comfortably clear both **M.O.M. Mode** and **Survival Mode** with Justice.
-
-
-Now...down to the business.
 
 ## M.o.M Mode
 
