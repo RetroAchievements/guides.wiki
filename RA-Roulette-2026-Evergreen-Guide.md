@@ -614,6 +614,40 @@ Estimated Time: 45-60 minutes | Difficulty: 3/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/53089.png">
+
+<big><pre>
+[It's Only a Matter of TIME, Tarzan!](https://retroachievements.org/achievement/579171)
+_Defeat Clayton and finish the game on any difficulty._
+</pre></big>
+
+Estimated Time: 1-3 hours | Difficulty: 5/10
+
+---
+
+<img align="left" width="72" height="72" src="
+https://media.retroachievements.org/Badge/521698.png">
+
+<big><pre>
+[Tourist Trap](https://retroachievements.org/achievement/579172)
+_Complete every Side Quest in Dragon Shores._
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 4/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623588.png">
+
+<big><pre>
+[It's No Use](https://retroachievements.org/achievement/579173)
+_Clear Target Smash level 3 with every character._
+</pre></big>
+
+Estimated Time: 6-12 hours | Difficulty: 6/10
+
+---
+
 ## Bonus
 
 ---
@@ -623,6 +657,13 @@ Estimated Time: 45-60 minutes | Difficulty: 3/10
 <big><pre>
 [Probably Useless](https://retroachievements.org/achievement/579279) from [La-Mulana (Wii)](https://retroachievements.org/game/144)
 _Collect the Key Sword_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671884.png">
+
+<big><pre>
+[All I See Is Blue](https://retroachievements.org/achievement/579280) from [[Mario Kart Wii (Wii)](https://retroachievements.org/game/11071)](https://retroachievements.org/game/144)
+_Succesfully dodge a Blue Shell_
 </pre></big>
 
 ---
