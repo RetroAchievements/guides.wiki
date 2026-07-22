@@ -200,13 +200,13 @@ You'll be defeating the Four Heavenly Kings to remove the barrier they're creati
 
 Once YHVH floods Tokyo, you'll need a means of transport along the water. While in the south portion of the Cathedral (the Messian Encampment), you'll meet a Messian who is about to sacrifice a monster because it is an evil demon. You'll soon meet an Octopus who asks to be set free. A Messian will come in and ask what you're doing. Answer that you intend to free the Octopus and the Messian will let you go. Talk to the Octopus again and instead of eating you, he will give you the Octopus Whistle, which allows transport over water.
 
-**_Fan Translation Gitch Alert #2:_** The game will always think you're answering "No" to the Messian's question, which means you're unable to save the Octopus. You'll have to save, quit out of the patched ROM, and switch to the Japanese ROM to do this part. If you try to just boot up the Japanese ROM though, you won't be able to load your save file from the patched ROM by default. You want to make a copy of the patched ROM, and rename it with the exact same name as the Japanese ROM. For instance, I have this file in my save folder:
+**_Fan Translation Glitch Alert #2:_** The game will always think you're answering "No" to the Messian's question, which means you're unable to save the Octopus. You'll have to save, quit out of the patched ROM, and switch to the Japanese ROM to do this part. If you try to just boot up the Japanese ROM though, you won't be able to load your save file from the patched ROM by default. You want to make a copy of the patched ROM, and rename it with the exact same name as the Japanese ROM. For instance, I have this file in my save folder:
 
-* Shin Megami Tensei (Japan) (En) (1.0) (Aeon Genesis) (Bug Fix) (Orden) (1.0).srm
+* SMT in English.{file extension}
 
-The Japanese ROM will not recognize it unless I rename it to the **_exact_** ROM file, which is **Shin Megami Tensei (Japan).sfc**. Thus, the renamed save file should be:
+The Japanese ROM will not recognize it unless I rename it to the **_exact_** ROM file, which is **SMT.{file extension}**. Thus, the renamed save file should be:
 
-* Shin Megami Tensei (Japan).srm
+* SMT.{file extension}
 
 Do that with the copy of the save file you made and stick it in your saves folder. Now the Japanese ROM will recognize the renamed save file, with all of your progress intact. Now do the sequence to get the whistle and save again. If you want to swap back to the patched ROM and continue from there, quit out of the Japanese ROM and rename the Japanese SRM file to **_exactly_** match the patched ROM's name. You may need to do some rearranging with your save files if you're making copies and backups.
 
