@@ -788,7 +788,7 @@ _Complete "Streets of Theed" with any Character_
 
 Estimated Time: 1-5 minutes | Difficulty: 1/10
 
-Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy.
+Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Also, you will have to look up the copy protection paper the game comes with to get past the first screen.
 
 ---
 
