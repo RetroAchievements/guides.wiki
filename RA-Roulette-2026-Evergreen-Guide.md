@@ -648,6 +648,78 @@ Estimated Time: 6-12 hours | Difficulty: 6/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/287582.png">
+
+<big><pre>
+[Let It Rip!](https://retroachievements.org/achievement/579174)
+_Complete World Fighters Mode as Tyson_
+</pre></big>
+
+Estimated Time: 15-30 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/269888.png">
+
+<big><pre>
+[Sinister Secrets](https://retroachievements.org/achievement/579175)
+_Complete Sinister Secrets_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 4/10
+
+Progression achievement for a pretty simple game. No special strategy here, just follow a longplay if you get stuck, but otherwise, not too bad.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/135636.png">
+
+<big><pre>
+[Not Quite a Firewall](https://retroachievements.org/achievement/579176)
+_Defeat Protectos in Area L on Normal difficulty or higher_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/388056.png">
+
+<big><pre>
+[Liquor Expert](https://retroachievements.org/achievement/579177)
+_Sell 220 liquors to obtain a 5-star Knowledge Rating!_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646173.png">
+
+<big><pre>
+[So Much to Learn](https://retroachievements.org/achievement/579178)
+_ Earn the Stone Badge in Rustboro City_
+</pre></big>
+
+Estimated Time: 10-30 minutes | Difficulty: 2/10
+
+The stone badge is obtained by beating the first gym leader in the game, so possessing at least a vague understanding of Pokémon Emerald's story progression should be sufficient in getting this cheevo easily, even before the hack's gimmick starts to matter. If ignoring the missibles, this cheevo can be further trivalized by using the infinite rare candies in the players bag to crush the already easy gym.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601444.png">
+
+<big><pre>
+[I Thought the Battle Was Going to Take Place Far from Here](https://retroachievements.org/achievement/579179)
+_Complete "Streets of Theed" with any Character_
+</pre></big>
+
+Estimated Time: 2-3 hours | Difficulty: 5/10
+
+Late game progression cheevo. Game is not too difficult, but the levels can be long with many enemies. Earning high enough scores will give the player character upgrades at the end of the levels, but otherwise they game can be mostly rushed through.
+
+---
+
 ## Bonus
 
 ---
@@ -658,6 +730,8 @@ Estimated Time: 6-12 hours | Difficulty: 6/10
 [Probably Useless](https://retroachievements.org/achievement/579279) from [La-Mulana (Wii)](https://retroachievements.org/game/144)
 _Collect the Key Sword_
 </pre></big>
+
+---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671884.png">
 
