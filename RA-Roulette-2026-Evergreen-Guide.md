@@ -876,7 +876,7 @@ _Collect the Key Sword_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671884.png">
 
 <big><pre>
-[All I See Is Blue](https://retroachievements.org/achievement/579280) from [[Mario Kart Wii (Wii)](https://retroachievements.org/game/11071)](https://retroachievements.org/game/144)
+[All I See Is Blue](https://retroachievements.org/achievement/579280) from [Mario Kart Wii (Wii)](https://retroachievements.org/game/11071)(https://retroachievements.org/game/144)
 _Succesfully dodge a Blue Shell_
 </pre></big>
 
