@@ -63,6 +63,11 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Harry Potter and the Chamber of Secrets|[Heavy WIP]((WIP)-Harry-Potter-and-the-Chamber-of-Secrets)|[20721](https://retroachievements.org/game/20721)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 
+### PlayStation Portable
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea:-Afternoon-of-Darkness-(WIP))|[5803](https://retroachievements.org/game/3979)
+
 ## Sega
 
 ### Saturn
