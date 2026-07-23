@@ -6,10 +6,10 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |:--|:--|
 |Set Difficulty|6/10|
 |Approximate time to master|60-100 hours|
-|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
-|Number of missable achievements|If the number is less than 5, specify the achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Minimum numbers of playthroughs needed|8 playthroughs- because of multiple endings|
+|Number of missable achievements|1 missable - Battleship Gargantua|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|Battleship Gargantua|
 
 # 2) Introduction
 
