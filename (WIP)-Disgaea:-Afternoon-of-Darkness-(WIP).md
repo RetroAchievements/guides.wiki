@@ -1,4 +1,8 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+<img width="850" height="274" alt="disgaea PC steam grid db" src="https://github.com/user-attachments/assets/e89bc56c-82c0-4e63-b95d-4726ada3a52b" />
+
+https://retroachievements.org/game/3979
+
+guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 
 # 1) Synopsis
 
@@ -13,7 +17,8 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+
+Disgaea: Afternoon of Darkness (PSP) is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set, made by [lordpsycho](https://retroachievements.org/user/lordpsycho)
 
 # 3) Walkthrough
 
