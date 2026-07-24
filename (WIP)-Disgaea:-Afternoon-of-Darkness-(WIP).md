@@ -18,7 +18,7 @@ guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 # 2) Introduction
 
 
-Disgaea: Afternoon of Darkness (PSP) is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set, made by [lordpsycho](https://retroachievements.org/user/lordpsycho)
+Disgaea: Afternoon of Darkness (PSP) is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set ( made by [lordpsycho](https://retroachievements.org/user/lordpsycho)), there is 1 missable achievement, which is basically an anti-grind achievement, which I will further into detail down below. This game has a few different versions/ports such as: 1. Disgaea: Hour of Darkness (PS2, 2003), 2. (Current) Disgaea: Afternoon of Darkness (PSP, 2006 / DS, 2008), 3. Disgaea PC (Windows, 2016) and 4. Disgaea 1 Complete (Switch, PS4, 2018 / iOS, Android, 2020).
 
 # 3) Walkthrough
 
@@ -48,22 +48,11 @@ Dummy step. Remove if unnecessary.
 
 Dummy step. Remove if unnecessary.
 
-# 4) Dummy Section (conclusion/tips and tricks)
+# 4) Tips
 
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+• Buying Item (Foresight and Tainted Staff) Residents Glitch:
 
-***
 
-## Step 1: Dummy Step | **Total points: 999**
+# 5) References
 
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
-
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
-
-## Step 2: Dummy Step 2 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
-
-## Step 3: Dummy Step 3 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
+Here, I will note down as much info as I can gather about the game like item prices, enemy base levels, etc.
