@@ -66,7 +66,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### PlayStation Portable
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea:-Afternoon-of-Darkness-(WIP))|[3979](https://retroachievements.org/game/3979)
+|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea:-Afternoon-of-Darkness-(PSP))|[3979](https://retroachievements.org/game/3979)
 
 ## Sega
 
