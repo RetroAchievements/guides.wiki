@@ -6,6 +6,8 @@
 
 [Disgaea DS](https://retroachievements.org/game/9501) (Nintendo DS)
 
+
+
 guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 
 # 1) Synopsis
@@ -62,10 +64,23 @@ Dummy step. Remove if unnecessary.
 
 Here, I will note down as much info as I can gather about the game like item prices, enemy base levels, etc.
 
-| Item Graph | Wpn-Sword |  |  |  |  |  |  |  | |  |  |  | 
+| Item Graph | Wpn-Fist|  |  |  |  |  |  |  | |  |  |  | 
 | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | ----- | ----- | ----------- | 
 | Rank | Name | HP | SP | ATK | DEF | INT | SPD | HIT | RES | MV | JMP | Price |
-| 1 | Common Sword | -- | -- | 4 | -- | -- | -- | -- | -- | -- | -- | ???? |
+| 1 | ???? | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | ???? |
+| 1 | ???? | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | ???? |
+
+| Item Graph | Wpn-Sword |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | ----- | ----- | ----------- |  ----------- |  ----------- | ----------- |
+| Rank | Name | HP | SP | ATK | DEF | INT | SPD | HIT | RES | MV | JMP | Find | Price 1 | Price 2 | Price 3 |
+| 1 | Common Sword | | | 4 | | | | | | | | Store | ???? | ???? | ???? |
+| ???? | ???? | | | | | | | | | | | ???? | ???? | ???? | ???? |
+| 23 | Jupiter's Sword | | | 300 | | | | | | | | Store | ???? | 297k | 310.5k |
+| ???? | ???? | | | | | | | | | | | ???? | ???? | ???? | ???? |
+| 29 | Wyrmslayer | | | 470 | | | | | | | | Store | 115.5k | ???? | ???? |
+| ???? | ???? | | | | | | | | | | | ???? | ???? | ???? | ???? |
+| 32 | Crusade |  | 80 | 580 |  |  |  |  | 80 |  |  | Store | 210k | 220k | ???? |
+| ???? | ???? | | | | | | | | | | | ???? | ???? | ???? | ???? |
 
 | Item Graph | Wpn-Spear |  |  |  |  |  |  |  | |  |  |  | 
 | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | ----- | ----- | ----------- | 
