@@ -1,6 +1,10 @@
-<img width="850" height="274" alt="disgaea PC steam grid db" src="https://github.com/user-attachments/assets/e89bc56c-82c0-4e63-b95d-4726ada3a52b" />
+[<img width="850" height="274" alt="disgaea PC steam grid db" src="https://github.com/user-attachments/assets/e89bc56c-82c0-4e63-b95d-4726ada3a52b" />](https://www.steamgriddb.com/hero/116962)
 
-https://retroachievements.org/game/3979
+[Disgaea: Afternoon of Darkness](https://retroachievements.org/game/3979) (PlayStation Portable)
+
+[<img width="850" height="274" alt="disgaea DS steam grid DB" src="https://github.com/user-attachments/assets/05f30484-e009-4989-9ece-91d5a92fc525" />](https://www.steamgriddb.com/hero/57420)
+
+[Disgaea DS](https://retroachievements.org/game/9501) (Nintendo DS)
 
 guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 
@@ -10,7 +14,7 @@ guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 |:--|:--|
 |Set Difficulty|6/10|
 |Game Difficulty|4/10|
-|Approximate time to master|60-90 hours|
+|Approximate time to master|60-100 hours|
 |Minimum numbers of playthroughs needed|8 playthroughs (multiple endings)|
 |Number of missable achievements|1 missable - Battleship Gargantua|
 |Does difficulty affect achievements?|Not applicable|
@@ -19,7 +23,7 @@ guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 # 2) Introduction
 
 
-Disgaea: Afternoon of Darkness (PSP) is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set ( made by [lordpsycho](https://retroachievements.org/user/lordpsycho)), there is 1 missable achievement, which is basically an anti-grind achievement, which I will further into detail down below. This game has a few different versions/ports such as: 1. Disgaea: Hour of Darkness (PS2, 2003), 2. (Current) Disgaea: Afternoon of Darkness (PSP, 2006 / DS, 2008), 3. Disgaea PC (Windows, 2016) and 4. Disgaea 1 Complete (Switch, PS4, 2018 / iOS, Android, 2020).
+Disgaea 1 is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set ( made by [lordpsycho](https://retroachievements.org/user/lordpsycho)), there is 1 missable achievement, which is basically an anti-grind achievement, which I will further into detail down below. This game has a few different versions/ports such as: 1. Disgaea: Hour of Darkness (PS2, 2003), 2. (Cureent) Disgaea: Afternoon of Darkness (PSP, 2006 / DS, 2008), 3. Disgaea PC (Windows, 2016) and 4. Disgaea 1 Complete (Switch, PS4, 2018 / iOS, Android, 2020).
 
 # 3) Walkthrough
 
@@ -149,6 +153,8 @@ Here, I will note down as much info as I can gather about the game like item pri
 
 # 6) Helpful Resources/Credits
 
+Resources:
+
 [Item Guide (PS2) by bend](https://gamefaqs.gamespot.com/psp/935234-disgaea-afternoon-of-darkness/faqs/25989)
 
 [Classes, Endings and Game Secrets! by Crasher TN - gB](https://steamcommunity.com/sharedfiles/filedetails/?id=637158681)
@@ -164,6 +170,10 @@ Here, I will note down as much info as I can gather about the game like item pri
 Many thanks to: 
 
 
-[lordpsycho](https://retroachievements.org/user/lordpsycho) (set dev)
+[lordpsycho](https://retroachievements.org/user/lordpsycho) for the sets
 
-[Yurana](https://retroachievements.org/user/Yurana) 
+[Yurana](https://retroachievements.org/user/Yurana) for info
+
+[NamDasEht](https://www.steamgriddb.com/profile/76561197995061416) at [SteamGridDB](https://www.steamgriddb.com/) for the PSP version's banner
+
+[lnii](https://www.steamgriddb.com/profile/76561198027528768) at [SteamGridDB](https://www.steamgriddb.com/) for the DS version's banner
