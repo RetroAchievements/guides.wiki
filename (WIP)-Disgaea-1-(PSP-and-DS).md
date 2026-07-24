@@ -1,10 +1,10 @@
-[<img width="850" height="274" alt="disgaea PC steam grid db" src="https://github.com/user-attachments/assets/e89bc56c-82c0-4e63-b95d-4726ada3a52b" />](https://www.steamgriddb.com/hero/116962)
-
 [Disgaea: Afternoon of Darkness](https://retroachievements.org/game/3979) (PlayStation Portable)
 
-[<img width="850" height="274" alt="disgaea DS steam grid DB" src="https://github.com/user-attachments/assets/05f30484-e009-4989-9ece-91d5a92fc525" />](https://www.steamgriddb.com/hero/57420)
+[<img width="850" height="274" alt="disgaea PC steam grid db" src="https://github.com/user-attachments/assets/e89bc56c-82c0-4e63-b95d-4726ada3a52b" />](https://www.steamgriddb.com/hero/116962)
 
 [Disgaea DS](https://retroachievements.org/game/9501) (Nintendo DS)
+
+[<img width="850" height="274" alt="disgaea DS steam grid DB" src="https://github.com/user-attachments/assets/05f30484-e009-4989-9ece-91d5a92fc525" />](https://www.steamgriddb.com/hero/57420)
 
 
 
@@ -25,7 +25,7 @@ guide written by: [Goodbite](https://retroachievements.org/user/Goodbite)
 # 2) Introduction
 
 
-Disgaea 1 is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set ( made by [lordpsycho](https://retroachievements.org/user/lordpsycho)), there is 1 missable achievement, which is basically an anti-grind achievement, which I will further into detail down below. This game has a few different versions/ports such as: 1. Disgaea: Hour of Darkness (PS2, 2003), 2. (Cureent) Disgaea: Afternoon of Darkness (PSP, 2006 / DS, 2008), 3. Disgaea PC (Windows, 2016) and 4. Disgaea 1 Complete (Switch, PS4, 2018 / iOS, Android, 2020).
+Disgaea 1 is a tactical/strategy RPG that focuses on grinding and high damage/stat numbers. You can grind as much as you want in this game, but in this set, there is 1 missable achievement, which is basically an anti-grind achievement, which I will further into detail down below. This game has a few different versions/ports such as: 1. Disgaea: Hour of Darkness (PS2, 2003), 2. (Cureent) Disgaea: Afternoon of Darkness (PSP, 2006 / DS, 2008), 3. Disgaea PC (Windows, 2016) and 4. Disgaea 1 Complete (Switch, PS4, 2018 / iOS, Android, 2020).
 
 # 3) Walkthrough
 
