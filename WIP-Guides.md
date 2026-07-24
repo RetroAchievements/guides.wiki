@@ -33,6 +33,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
+|Disgaea DS|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea-1-(PSP-and-DS))|[9501](https://retroachievements.org/game/9501)
 |Final Fantasy IV|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)|
 
 ## Atari
@@ -66,7 +67,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### PlayStation Portable
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea:-Afternoon-of-Darkness-(PSP))|[3979](https://retroachievements.org/game/3979)
+|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea-1-(PSP-and-DS))|[3979](https://retroachievements.org/game/3979)
 
 ## Sega
 
