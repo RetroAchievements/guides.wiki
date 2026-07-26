@@ -67,7 +67,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### PlayStation Portable
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Disgaea: Afternoon of Darkness|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea-1-(PSP-and-DS))|[3979](https://retroachievements.org/game/3979)
+|Disgaea: Afternoon of Darkness|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea-1-(PSP-and-DS))|[3979](https://retroachievements.org/game/3979)
 
 ## Sega
 
@@ -94,3 +94,9 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Battlezone|[Heavy WIP]((WIP)-Battlezone-(Arcade))|[15018](https://retroachievements.org/game/15018)
+
+
+### Standalone
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Terraria [Completionist]|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Terraria-%5BSubset%5D-Completionist-(Standalone))|[32909](https://retroachievements.org/game/32909?set=32906)
