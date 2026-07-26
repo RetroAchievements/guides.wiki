@@ -1455,7 +1455,17 @@ After beating the game once, you will start with the Camera item, which you can 
 
 Before you take any pictures, though, there's a quirk on Dolphin that causes all photos to come out as a pink screen for some reason. To solve this, go to Graphics Settings>Hacks>External Frame Buffer (XFB) and uncheck "Store XFB Copies to Texture Only." This will also fix the CODEC screen being blue instead of black like it's supposed to be. The ghosts still show up even on the pink screen photos, so I don't know that it's fully necessary to do this to get the achievement, but it's probably a good idea anyways to better keep track of which photos you have.
 
-Each photo is stored directly on the memory card (taking up 3 blocks each), meaning that you don't have to get all of them on 1 run if you don't want to. I'm mostly putting these all in 1 run to structure the guide a little better, but feel free to spread them out over multiple playthroughs if you'd like. I'll be describing the general location of each photo, but you can also consult this [FAQ](https://gamefaqs.gamespot.com/gamecube/589712-metal-gear-solid-the-twin-snakes/faqs/29261) if you'd like a little more detail on where exactly to stand. I'll also provide a photo (without ghosts) of each site to help you line it up. [Here's a full gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-raw-zRIaaCR) of the photos if you'd like, and [here's a gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-7TbsodY) of the photos with the ghosts! Finally, [here is a video](https://www.youtube.com/watch?v=b6E_DFvBjaY) detailing the location of all ghost photos if you're having a lot of trouble with any of them specifically.
+Each photo is stored directly on the memory card (taking up 3 blocks each), meaning that you don't have to get all of them on 1 run if you don't want to. I'm mostly putting these all in 1 run to structure the guide a little better, but feel free to spread them out over multiple playthroughs if you'd like. I'll be describing the general location of each photo, but you can also consult this [FAQ](https://gamefaqs.gamespot.com/gamecube/589712-metal-gear-solid-the-twin-snakes/faqs/29261) if you'd like a little more detail on where exactly to stand. I'll also provide a photo (without ghosts) of each site to help you line it up. [Here's a full gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-raw-zRIaaCR) of the photos if you'd like ([non-Imgur link for UK players](https://freeimage.host/album/H3psxs/?sort=name_asc&page=1)), and [here's a gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-7TbsodY) of the photos with the ghosts ([non-Imgur link for UK players](https://freeimage.host/album/H3pQsf/?sort=name_asc&page=1))! Finally, [here is a video](https://www.youtube.com/watch?v=b6E_DFvBjaY) detailing the location of all ghost photos if you're having a lot of trouble with any of them specifically.
+
+There are two or three **missable** Ghost Photos (depending on your definition of missable):
+
+* The photo of the forklift in the Dock. After leaving the Dock, you cannot return. Thankfully, this is at the very beginning of the game, so if you miss it you can quickly start a new game to get it.
+* The photo on the roof of Communication Tower A. After the rappelling sequence, you will be unable to return to this area.
+* The photo during the Metal Gear REX fight. Obviously, you will not be able to return after defeating REX.
+
+As far as I'm aware, every other Ghost Photo is obtainable at any time between the beginning of the game and when you input the last PAL key in the Underground Base. Ghost photos containing corpses that disappear (Decoy Octopus and Sniper Wolf, specifically) can still be obtained without the corpse in the photo, although they may be harder to line up.
+
+---
 
 
 | Dock     |      |
@@ -1670,7 +1680,7 @@ _Successfully resist at least 3 torture scenes and escape the cell without ever 
 
 *This achievement is missable if you save or if you submit to the torture.*
 
-If you've made it here without saving, make sure you resist the torture for three sessions before escaping however you wish (Also, make sure you don't save in between sessions).
+If you've made it here without saving, make sure you resist the torture for three sessions before escaping however you wish. Also, make sure you don't save in between sessions.
 
 After retrieving your gear, we can grab a few photos. The first is of the DARPA Chief's body. If you're following the FAQ I linked above, you're going to want to stand farther away from his body than the guide makes it seem. Stand closer to the middle of the room.
 
@@ -1806,7 +1816,7 @@ Remember to grab the Dog Tags from the guys who show up in the Warehouse, even i
 | Dog Tags     | 28/28 |
 | Photos       | 40/40 |
 
-The final photo of the run is taken during the Metal Gear REX fight. Without moving from your starting position, just quickly take a photo between REX's legs. You may want to save and reset to check that it came out right.
+The final photo of the run is taken during the Metal Gear REX fight. Without moving from your starting position, just quickly take a photo between REX's legs. You may want to save and reset to check that it came out right. Strictly speaking, this photo is **missable**, as you will obviously not be able to return to the REX fight after defeating it.
 
 ![](https://i.imgur.com/CL1WUk1.png)
 
@@ -2430,7 +2440,7 @@ Two Dog Tags, and two cameras. The cameras are located above the exit door, to t
 |Dog Tags|25/29|
 |Cameras|56/57|
 
-There's one camera in the northwest corner of the room, apparently guarding the drainage ditch. Strange. You can shoot it from the platform down the stairs. The other two in this room are located in the control room. The last camera is the one that spots you during the escape sequence, so if you have 56, you're good to go!
+There's one camera in the northwest corner of the room, apparently guarding the drainage ditch. Strange. You can shoot it from the platform down the stairs. The other two in this room are located in the control room. The final camera is the one that spots you during the escape sequence, so if you have 56, you're good to go!
 
 ---
 |Warehouse||
@@ -2559,7 +2569,7 @@ If you're spotted, you can salvage it by leaving the area (if possible) or by ki
 
 Note that because you can't use continues, if you get a Game Over, **make sure** to select EXIT and reload your last save.
 
-Collecting Dog Tag might be a little risky and tedious, if you have to reload your save. What I ended up doing was skipping most of them the first time through (**remember to grab the missable ones**), and after beating the game, reloading my save to go back and get them all. Make sure you get to the codename results screen so all the achievements unlock, and select NO when it asks you if you want to save. Also remember not to overwrite your save if you're saving after the REX/Liquid fight. Using the Boxes and trucks (in the Heliport/Nuke Building 1F/Snowfield) will make this process a lot easier. If you skipped Box 1, like I did, you'll be able to find it in Warehouse North on the upper platform. How nice! Don't worry if you kill any guards early in the run - they will respawn for you to collect their Dog Tag. I can also personally confirm that the guy who's guarding the PSG-1 will still be there at the end of the game (but **only if** you didn't collect the PSG-1!), so feel free to just get the PSG1-T from Nuke Building B1 for the Wolf fight to minimize the risk. 
+Collecting Dog Tags might be a little risky and tedious if you have to reload your save. What I ended up doing was skipping most of them the first time through (**remember to grab the missable ones**), and after beating the game, reloading my save from before entering the PAL key to go back and get them all. If you do this, make sure you get to the codename results screen so all the achievements unlock, and select NO when it asks you if you want to save. Also remember not to overwrite your pre-PAL save if you're saving after the REX/Liquid fight. Using the Boxes and trucks (in the Heliport/Nuke Building 1F/Snowfield) will make this process a lot easier. If you skipped Box 1, like I did, you'll be able to find it in Warehouse North on the upper platform. How nice! Don't worry if you kill any guards early in the run - they will respawn for you to collect their Dog Tag. I can also personally confirm that the guy who's guarding the PSG-1 will still be there at the end of the game (but **only if** you didn't collect the PSG-1!), so feel free to just get the PSG1-T from Nuke Building B1 for the Wolf fight to minimize the risk. 
 
 
 ### Shots
@@ -2862,7 +2872,7 @@ If you haven't already, you might want to try Boss Survival. It's very tough (pr
 
 We'll also get through the game without using a Ration, which goes pretty hand-in-hand with not taking too much damage. Twin Snakes is pretty generous with healing you after bosses, so we hopefully won't have too much trouble with this.
 
-Why do all this on Extreme difficulty, then? Well, my thinking was that it was the least worst option if you're trying to do only six runs. For one, you'll have to get through Extreme using one Ration or fewer for Big Boss rank anyways, so it's probably good practice for that run to try and limit your damage as much as you can. Second, the Extreme achievements (detailed below) are significantly easier if you are able to use continues, meaning that the low saves run is better suited for Hard. Finally, having Game Over if Discovered on (which I recommend) will eliminate the damage you take during stealth segments, as the game will end instantly instead of giving the guard a chance to shoot at you first. As I've said before, though, this guide is designed to make your life easier, not harder. So if you're really having trouble getting through Extreme with low damage, it might be worth just doing another Normal run instead. It's truly up to you.
+Why do all this on Extreme difficulty, then? Well, my thinking was that it was the least worst option if you're trying to do only six runs. For one, you'll have to get through Extreme using one Ration or fewer for Big Boss rank anyways, so it's probably good practice for that run to try and limit your damage as much as you can. Second, the Extreme achievements (detailed below) are significantly easier if you are able to use continues, meaning that the low saves run is better suited for Hard. Finally, having Game Over if Discovered on (which I recommend for the Extreme achievements) will eliminate the damage you take during stealth segments, as the game will end instantly instead of giving the guard a chance to shoot at you first. As I've said before, though, this guide is designed to make your life easier, not harder. So if you're really having trouble getting through Extreme with low damage, it might be worth just doing another Normal run instead. It's truly up to you.
 
 Obviously, I would recommend saving very frequently so you can retry certain parts if you take damage. Take things slow, and be deliberate. Take out gun cameras when you can, and don't damage yourself by hang-dropping from high places. We don't have too much damage to spare, so if you end up taking any extra damage, I would recommend just resetting. **ALSO NOTE** that if you continue from a Game Over, you will keep any damage you've taken! To avoid this, either reset the emulator, or press Exit on the Game Over screen.
 
@@ -2876,7 +2886,7 @@ This allows you to continue from the same room after being spotted, making these
 
 Note that these achievements have to be done in one sitting - you can't continue from a save in the middle of it. What I would recommend is to create a save in a different slot at the beginning the achievement to use as a fallback in case something happens (you accidentally shoot a weapon, or you close the emulator). Also, keeping this save allows you to reset after you're done with the achievement to go back and collect Dog Tags, which will be much easier with weapons and radar.
 
-Speaking of radar, you can actually turn it on and off at will in the Settings option on the main menu. This can be useful for collecting Dog Tags, and can be especially useful for the Hind D fight. There's no way to do this in-game, so you'll have to save and reset to change the setting. If you start the game up from scratch, you'll have to load your save file, then cancel out when it asks you to view the Mission Log. I can personally confirm that if you save at the beginning of an Extreme achievement with the radar on, reset the game, turn the radar off, and load the save, it will count for the achievement. Just make sure you save at the right spot (or a little early), and make sure you see the achievement icon in the corner.
+Speaking of radar, you can actually turn it on and off at will in the Settings option on the main menu. This can be useful for collecting Dog Tags, and can be especially useful for the Hind D fight. There's no way to do this in-game, so you'll have to save and reset to change the setting. If you start the game up from scratch, you'll have to load your save file, then cancel out when it asks you to view the Mission Log. I can personally confirm that if you save at the beginning of an Extreme achievement with the radar on, reset the game, turn the radar off, and load the save, it will count for the achievement. Just make sure you save at the right spot (or a little early), and **make sure you see the achievement icon in the corner when you load your save.**
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484981.png">
