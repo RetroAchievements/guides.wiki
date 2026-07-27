@@ -830,7 +830,6 @@ Extremely free, just use dodge the rocks and you will be good.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574193.png">
 
 <big><pre>
-
 [An Artistic Adventure](https://retroachievements.org/achievement/579189)
 _Clear Art Museum_
 </pre></big>
