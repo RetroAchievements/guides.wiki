@@ -790,7 +790,7 @@ Estimated Time: 1-5 minutes | Difficulty: 1/10
 
 Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Also, you will have to look up the copy protection paper the game comes with to get past the first screen.
 
-!(https://ia801001.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet_jp2.zip&file=The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet_jp2/The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet_0000.jp2&id=a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet&scale=2&rotate=0)
+![alt](https://archive.org/services/img/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/full/pct:200/0/default.jpg)
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623148.png">
