@@ -788,7 +788,7 @@ _Find letters H, I, J and K!_
 
 Estimated Time: 1-5 minutes | Difficulty: 1/10
 
-Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Also, you will have to look up the copy protection paper the game comes with to get past the first screen.
+Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Look at the copy protection sheet below to get past the beginning screen.
 
 ![alt](https://archive.org/services/img/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/full/pct:200/0/default.jpg)
 ---
