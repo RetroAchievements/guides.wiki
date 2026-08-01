@@ -111,6 +111,8 @@ I'll list here the starting and ending points of the NPCs' availability, and ord
   </tr>
 
   <tr><td>Lorelai (Merchant)</td><td>Start of Ch.2</td><td></td><td></td></tr>
+
+  <tr><td>Leknaat</td><td>Start of Ch.2</td><td></td><td>Apparently only available in indoor dungeons, so she won't be available until Ch.4.<br><br><b>Note:</b> She isn't needed for the mastery. Check trivia for more information on her.</td></tr>
   
   <tr><td>Nanami</td><td>After meeting Nanami in Ch.2</td><td>Epilogue</td><td></td></tr>
   
@@ -174,7 +176,7 @@ There are some miscellaneous achievements such as those 3 for training, which yo
 Here's a helpful JP link for the cards among other things: https://web.archive.org/web/20190329100011/http://www.geocities.co.jp/Bookend/2172/card/free.html
 
 # 4) Conclusion
-There's leaderboard for fun for grabbing your NG time when you beat Chapter 10 very shortly before the ending decision, any time beyond NG+ isn't gonna count since the time carries over. If you do stumble on Leknaat, do try and make a save state or send me the details of where/when you found her. I doubt it'll end up as an achievement since I couldn't trigger her "naturally" and that may be a bug but who knows.
+There's leaderboard for fun for grabbing your NG time when you beat Chapter 10 very shortly before the ending decision, any time beyond NG+ isn't gonna count since the time carries over. Another one for the 100% Card Completion and another for if you ever stumble on Leknaat, if you suspect to know how to spawn her consistently, feel free to share the information for other players who want to hunt her, to join the leaderboard or otherwise.
 
 One more thing since this took me some time to fully figure out, the recipes. And since it isn't explained anywhere so might as well explaining it before ending this guide. You get Recipes as drops like anything else, some are common, some are unique from story events. Their only **real** use is to trade them with Sierra. Their other.. use is to go to a Cafeteria. You got 3 options there:
 * **Recipe List:** Your list of registered or created decks. "Select" button gives you a variety of options, "Build Deck" allows you to copy its "template" into one of your 4 decks.
@@ -186,7 +188,9 @@ As you've guessed after seeing it in-game and reading this, the "Recipes" are co
 And that's all, I hope this was helpful.
 
 ## Trivia
-There are 2 NPCs that didn't make it in. At least in the English patched version, according to the JP link above one of them was found but they didn't give details besides the quote below since she didn't give anything. The other though, is definitely unused in both.
+There are 2 NPCs that didn't make it in.
+
+Leknaat, she's either bugged (due to the English Patch or in both) or has awful chances at spawning for no real reward, as she just teleports you to a random floor in an indoors dungeon which does nothing, players will have to dive multiple times in dungeons to hunt better cards or for completion and that's not helping since you could quickly leave from the menu and re-enter. Same thing according to the JP link above one of them was found but they didn't give details besides the quote below. The other one though, is definitely unused in both versions.
 ```
 ダンジョンにランダムに出現するキャラをまとめてみました。
 カードをくれない補助キャラ（アップル、シュウ、クラウス、レックナート）は、除外してあります。
@@ -197,7 +201,7 @@ There are 2 NPCs that didn't make it in. At least in the English patched version
 
 ![Image](https://i.imgur.com/TIvop5X.png) ![Image](https://i.imgur.com/MFGcKYB.png) ![Image](https://i.imgur.com/0fabQ8F.png) ![Image](https://i.imgur.com/2HadPaQ.png) ![Image](https://i.imgur.com/ZTRyLEH.png)
 
-After finishing that dialogue, the screen will flicker/flash and the dungeon will get randomized again throwing you at another room. See? Nothing interesting, but I thought I'd share it. The other is...
+After finishing that dialogue, the screen will flicker/flash and the dungeon will get randomized again throwing you at a random <s>room</s> floor. See? Nothing interesting, but I thought I'd share it. The other is...
 
 **Jowy**
 
