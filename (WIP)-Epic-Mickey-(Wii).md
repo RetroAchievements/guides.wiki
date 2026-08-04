@@ -40,9 +40,9 @@ Gus will be waiting for you at the big door at the top. Make your way to him and
 Make your way to the pressure plate on the big catapult and you will find yourself faced with a choice.\
 
   
-***SAVE CALVIN (Paint Path)***<pre>
+***SAVE CALVIN (Paint Path)***
 
-To save Gremlin Calvin, all you have to do is spin the gear and hop onto the catapult. Spin the cage to free **Gremlin Calvin (1/31)**, who will be incredibly grateful to you. **You are now permanently locked out of [The Thinner Path (50)](https://retroachievements.org/achievement/596198)**. However, you get **a gold pin** for your troubles! What a nice guy!</pre>
+To save Gremlin Calvin, all you have to do is spin the gear and hop onto the catapult. Spin the cage to free **Gremlin Calvin (1/31)**, who will be incredibly grateful to you. **You are now permanently locked out of [The Thinner Path (50)](https://retroachievements.org/achievement/596198)**. However, you get **a gold pin** for your troubles! What a nice guy!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676275.png">
 
