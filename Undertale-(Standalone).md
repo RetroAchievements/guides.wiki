@@ -8,7 +8,7 @@
 
 ### **If you haven't played Undertale before, DO A BLIND PLAYTHROUGH FIRST! It's best to experience this game going in blind as this game has a really deep story. It is considered one of the best games of all time, so don't spoil it for yourself!**
 
-<br>\<details><summary><b style="font-size: 20px">Click here to open the guide (final warning for spoilers)</b></summary>
+<br><details><summary><b style="font-size: 20px">Click here to open the guide (final warning for spoilers)</b></summary>
 
 This guide provides comprehensive details on how to unlock each achievement within the base set, offering clear steps and strategies to ensure your success. It will also function as a roadmap for collectibles.
 
