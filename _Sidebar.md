@@ -55,7 +55,7 @@
 - [Magnavox Odyssey 2](Magnavox-Odyssey-2) (Nothing yet!)
 - [Mega Duck](Mega-Duck) (Nothing yet!)
 - [MSX(2)](MSX)
-- [Standalone](Standalone) (Nothing yet!)
+- [Standalone](Standalone)
 - [Uzebox](Uzebox) (Nothing yet!)
 - [Vectrex](Vectrex) (Nothing yet!)
 - [WASM-4](WASM-4) (Nothing yet!)
