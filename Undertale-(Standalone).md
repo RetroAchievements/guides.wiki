@@ -8,8 +8,6 @@
 
 ### **If you haven't played Undertale before, DO A BLIND PLAYTHROUGH FIRST! It's best to experience this game going in blind as this game has a really deep story. It is considered one of the best games of all time, so don't spoil it for yourself!**
 
-<br><details><summary><b style="font-size: 20px">Click here to open the guide (final warning for spoilers)</b></summary>
-
 This guide provides comprehensive details on how to unlock each achievement within the base set, offering clear steps and strategies to ensure your success. It will also function as a roadmap for collectibles.
 
 <h3 id=ToC> 📑 Table of Contents</h3>
@@ -543,9 +541,3 @@ A big thanks to [TehDude](https://retroachievements.org/user/TehDude) for making
 Special thanks to [CySlaytor](https://retroachievements.org/user/CySlaytor) for making the RAGuide Designer application used to build this guide and [ASolidSnack](https://retroachievements.org/user/ASolidSnack) for making the guide design the application uses and what this guide is based on.
 
 *Good night.*
-
-<audio controls>
-  <source src="https://dn721605.ca.archive.org/0/items/undertaleost_202004/Undertale%20-%20Lossless%20Soundtrack%20%28toby%20fox%29/toby%20fox%20-%20UNDERTALE%20Soundtrack%20-%20101%20Good%20Night.mp3" type="audio/mp3">
-  Your browser does not support the audio element.
-</audio>
-</spoiler>
