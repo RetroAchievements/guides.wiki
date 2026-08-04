@@ -100,4 +100,3 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Terraria [Completionist]|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Terraria-%5BSubset%5D-Completionist-(Standalone))|[32909](https://retroachievements.org/game/32909?set=32906)
-|Undertale|[WIP](https://github.com/RetroAchievements/guides/wiki/Undertale-(Standalone))|[41157](https://retroachievements.org/game/41157)
