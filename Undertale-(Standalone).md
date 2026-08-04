@@ -192,7 +192,7 @@ Each main heading will contain a brief list/explanations of the consumables foun
 * Sea Tea: Sold by Gerson in a small cave outside of Blook Acres
 * Temmie Flakes: Sold by the Temmie Shopkeeper in the Tem Shop in Temmie Village
 
-###  Achievement List
+### Waterfall Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -259,7 +259,7 @@ Each main heading will contain a brief list/explanations of the consumables foun
 
 If you're not on the Genocide Route, be sure to also empty the water cooler near the start of the area to make something happen after you save the world.
 
-###  Achievement List
+### Hotland Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -306,7 +306,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 **Consumables** (*for "Gourmand"*)<br>*NONE*
 
-###  Achievement List
+### CORE Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -342,7 +342,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 **Consumables** (*for "Gourmand"*)<br>*NONE* 
 
-###  Achievement List
+### New Home Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -373,7 +373,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 * Popato Chisps: Near the True Laboratory SAVE point, you'll find it beside the elevator entrance to the power room
 * Bad Memory: In the Memory Head battle, select 'ITEM' via the ACT option and they'll give you the item
 
-###  Achievement List
+### True Lab Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -402,7 +402,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 **Consumables** (*for "Gourmand"*)
 * Last Dream: In the final True Pacifist Route boss (Asriel Dreemurr) battle after selecting 'Dream' via the ACT option
 
-###  Achievement List
+### New Home 2 Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -430,7 +430,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 *Meanwhile in an alternate universe where CORE enemies are the norm in Ruins and you not having the ability to run away on the first turn...<br>Are you up for the challenge?*
 
-###  Achievement List
+### Hard Mode Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -452,7 +452,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 *If you think this is gonna be a casual route that is just grinding monster encounters... you're **DEAD** wrong.*
 
-###  Achievement List
+### Genocide Route Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -485,7 +485,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 *Achievements that relate to collectibles.*
 
-###  Achievement List
+### Collectibles Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -506,7 +506,7 @@ If you're not on the Genocide Route, be sure to also empty the water cooler near
 
 Achievements that are miscellaneous and don't relate to anything.
 
-###  Achievement List
+### Misc Achievement List
 
 | Title | Guidance & Insights |
 |:---:|---|
@@ -528,11 +528,11 @@ Achievements that are miscellaneous and don't relate to anything.
 |:---:|---|
 | <h4>[CopperMoon](https://retroachievements.org/user/CopperMoon)</h4> <img src="https://media.retroachievements.org/UserPic/CopperMoon.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *RA-Guide Design* </b> |
 | <h4>[lizstar](https://retroachievements.org/user/lizstar)</h4> <img src="https://media.retroachievements.org/UserPic/lizstar.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Code Reviewer* </b> |
+| <h4>[Blushfulcorn](https://retroachievements.org/user/Blushfulcorn)</h4> <img src="https://media.retroachievements.org/UserPic/Blushfulcorn.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Achievement Writer* </b> |
+| <h4>[ShibuyaGato](https://retroachievements.org/user/ShibuyaGato)</h4> <img src="https://media.retroachievements.org/UserPic/ShibuyaGato.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Achievement Writer* </b> |
 | <h4>[Hawkow](https://retroachievements.org/user/Hawkow)</h4> <img src="https://media.retroachievements.org/UserPic/Hawkow.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Badge Design* </b> |
 | <h4>[RoughRider](https://retroachievements.org/user/RoughRider)</h4> <img src="https://media.retroachievements.org/UserPic/RoughRider.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Playtester* </b> |
 | <h4>[AmirGaris](https://retroachievements.org/user/AmirGaris)</h4> <img src="https://media.retroachievements.org/UserPic/Amir96lx.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Playtester* </b> |
-| <h4>[Blushfulcorn](https://retroachievements.org/user/Blushfulcorn)</h4> <img src="https://media.retroachievements.org/UserPic/Blushfulcorn.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Writer* </b> |
-| <h4>[ShibuyaGato](https://retroachievements.org/user/ShibuyaGato)</h4> <img src="https://media.retroachievements.org/UserPic/ShibuyaGato.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Writer* </b> |
 | <h4>[MrMatthewxK](https://retroachievements.org/user/MrMatthewxK)</h4> <img src="https://media.retroachievements.org/UserPic/MrMatthewxK.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *RA-Guide Author* </b> |
 
 A big thanks to [TehDude](https://retroachievements.org/user/TehDude) for making a list of the maximum amount of kills you can get in the Genocide Route, [Flakekirby27](https://retroachievements.org/user/Flakekirby27)/[OperativeLyn](https://retroachievements.org/user/OperativeLyn)/[Kaiserlucas](https://retroachievements.org/user/Kaiserlucas)/[EveningBlossoms](https://retroachievements.org/user/EveningBlossoms)/[vivianlovestetris](https://retroachievements.org/user/vivianlovestetris)/[EternalQueenMelori](https://retroachievements.org/user/EternalQueenMelori) for clariying some achievement requirements, and [Pusheen](https://retroachievements.org/user/Pusheen)/[AlexDaDawg](https://retroachievements.org/user/AlexDaDawg)/[joosh](https://retroachievements.org/user/joosh)/[Helton342](https://retroachievements.org/user/Helton342)/[legitknight30](https://retroachievements.org/user/legitknight30)/[anomalocallie](https://retroachievements.org/user/anomalocallie)/[Capthecat6](https://retroachievements.org/user/Capthecat6)/[whitekirby9](https://retroachievements.org/user/whitekirby9)/[ALINID](https://retroachievements.org/user/ALINID) for motivation.
