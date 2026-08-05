@@ -26,7 +26,7 @@ It is also **Highly** Recommended to choose a path at the start and stick to it.
 
 If you're looking for one achievement in particular, there is a full list of all achievements with their requirements without going into too much detail at the end.
 
-## PROLOGUE - Dark Beauty Castle 1
+## Prologue - Dark Beauty Castle 1
 
 (banner image goes here)
 
@@ -46,7 +46,7 @@ There's no real worry for anything regarding the Mechanical Arm. The "fight" is 
 
 Once you got it, though, don't be hasty to get to Gus right away, as in a hidden room is also **Extra Content - Mad Doctor's Lab II. (1/50)** (Don't worry where Mad Doctor's Lab I is. We'll find it later)
 
-## <ins>Castle Entrance
+### <ins>Castle Entrance
 _You cannot return to this area_
 
 Gus will be waiting for you at the big door at the top. Make your way to him and learn how to use the brush. As you make your way into the courtyard, many things will catch your interest. Let's start with the big catapult in the middle of the room.
@@ -165,7 +165,7 @@ Before going to the exit, make your way back to the entrance, but this time head
 
 Now, simply hop on the flying umbrella thing onto the clouds and on the levers. Make sure to jump on the other cloud though, and thin the sun wearing a mask to access **Extra Content - World of Gremlins II (6/50)**.
 
-Now all you have to do is enter the projector screen and make sure to get **Film Reel - Steamboat Willie Part I**.
+Now all you have to do is enter the projector screen and make sure to get **Film Reel - Steamboat Willie Part I (2/36)**.
 <br>
 <br>
 
@@ -253,7 +253,7 @@ Now here's where your actions matter. If you showed Small Pete's Ship Log to Gre
 
 If you ignored the ship log OR gave it to Gremlin Shaky, then Small Pete will send out blotlings to get you before running away and leaving you with nothing.
 
-Once you're done getting everything you need, make your way to the projector and grab **Film Reel - Steamboat Willie Part III**
+Once you're done getting everything you need, make your way to the projector and grab **Film Reel - Steamboat Willie Part III (5/36)**
 
 <br>
 <br>
@@ -281,3 +281,141 @@ If you thin his arms, the next time he attacks, he'll smash them to bits. Do it 
 _Defeat or befriend the Clock Tower without taking damage_
 </pre></big>
 
+## Part 2 - Mean Street & OsTown
+
+### <ins>Mean Street 1
+_You can return to this area later._<br>
+
+This is your first real hub world. You can return to this location whenever you have down time. There's shops (Ice Cream and Emporium), city hall, Horace's Detective Agency, the Mean Street Cinema, The Penny Arcade and the Walt Statue.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676323.png">
+
+<big><pre>
+[Welcome to Mean Street (5)](https://retroachievements.org/achievement/596208)
+_Reach Mean Street_
+</pre></big>
+
+**The Penny Arcade**
+
+This is where Gremlin Markus resides, and where you'll use Power Sparks to activate different projectors to different hubs. Power Sparks, unlike Pins, are much more plentiful than what the achievement [The Answer to All Things (10)](https://retroachievements.org/achievement/596192) require. This guide will still count them through side quests for ease of remembering.
+<br>
+
+**City Hall**
+
+This is where Big Bad Pete resides, and where you'll do the **Bunny Roundup** quests. Pete is vital for the achievements regarding the Paint and Thinner routes, and also giving a lot of Special Pins. Needless to say, you'll be seeing him a lot. When you visit him, you'll see a cutscene introducing him. Depending on how you handled Small Pete, he'll either tell you off or reward you with the **Special Pin - Small Pete Pin (2/48. It's 2 because you either get the Gremlin Pin or this one.)
+
+After going to the Penny Arcade, Pete will explain that he lost the gear to Gilda. Talking to Gilda will have her tell you to beat her time in a race to get the gear.
+
+**This is the ONLY time you can attempt this race. You will not get the option to retry once you beat it, making [Barely Squeaking By (3)](https://retroachievements.org/achievement/596144) missable. Also to note: the timer keeps ticking down for a few seconds after you cross the finish line, making you lose the achievement even if you technically did finish it in time.**
+
+It is recommended to purposefully fail the race a few times to get a good feel for the path you must take, and after a bit you should be able to win within the achievement criteria and also netting you the gear. Make sure to talk to Gilda again to get **Gilda's Lost Axe** quest.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676259.png">
+
+<big><pre>
+[Barely Squeaking By (3)](https://retroachievements.org/achievement/596144)
+_In Mean Street, finish Gilda's challenge before the timer goes below 0:17_
+</pre></big>
+<br>
+
+**Horace's Detective Agency**
+
+This is where Horace resides, and where you'll do the **Detective Mickey** quests. Horace is only vital for the Paint route, as the Thinner route ignores him entirely. He will trade you his gear if you get his book back, so go see Casey in the Emporium, then go visit Paulie in the Ice Cream Shop to get his book back, and get the gear.
+
+Once you got both gears, head to Marcus, who will remark that you're missing the ever-coveted Power Sparks to power the projector to OsTown. He'll inform you of the Emporium and the Museum that have some. The Museum will need a new exhibit, and Casey needs his key. His key is in a toon manhole cover in an alley nearby, giving you your **first Power Spark (1/42)**.
+
+As for the museum...
+<br>
+
+
+**The Usher**
+
+The Usher is by and large the most _dangerous_ NPC for your completionist run, and it's not an exaggeration. The Usher is located in front of the Cinema, and offers you rewards for the **Film Reels** you find throughout your journey. However, his rewards are _only once per **save file**_. So you can be permanently locked out from some achievements even if you're on New Game+, so be mindful when you're cashing out your Film Reels.
+
+Here are the rewards for your reels
+
+| Reels | Reward |
+| ------------- | ------------- |
+| 2 | 30 E-Tickets |
+| 4 | Bronze Pin |
+| 6 | Cartoon - Oh What a Knight! |
+| 8 | Power Spark |
+| 10 | Wallet Upgrade |
+| 12 | Silver Pin |
+| 14 | Mad Doctor |
+| 16 | TV Sketch Upgrade |
+| 18 | Gold Pin |
+| 22 | Watch Sketch Upgrade |
+| 26 | Anvil Sketch Upgrade |
+| 28 | Health Upgrade |
+| 30 | Extra Content - Mickey Grabbed |
+| 32 | Max Waller + 1k E-Tickets |
+| 36 | +50 to all sketches + Special Pin - Cartoon Buff Pin |
+
+Give your current reels to get 30 E-Tickets, **a Bronze Pin (7/20)** and Captain Hook's Cutlass for free, to then give it to Laralee, the Museum curator, for another **Power Spark (2/42)**.
+
+Return to Gremlin Markus and he'll fix the projector screen to OsTown. Before leaving, however, there are a few goodies to grab. **A Bronze Pin (8/20)** on top of the Detective Agency, **a Gold Pin (3/20)** on the roof of the Museum, **a Silver Pin (3/17)** behind the train station, **Extra Content - Mean Street (9/50)** on top of the Train Station, **Extra Content - Mickey Faces I (10/50), Special Pin - Mean Street Pin (4/48), Special Pin - Welcome to Wasteland Pin (5/48), Special Pin - Gremlin Village Pin (6/48)** for sale for 200 E-Tickets each at the Emporium. Everything remains available even if you can't afford it right now, so don't worry.
+
+New things will be available to buy after certain story beats, the guide will list them off on each mandatory revisit of Mean Street.
+
+Hop in the projector to OsTown and collect **Film Reel - Thru the Mirror (6/36).**
+<br>
+
+### <ins>OsTown 1
+_You can return to this area later._
+<br>
+
+Welcome to OsTown.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676324.png">
+
+<big><pre>
+[Welcome to OsTown (5)](https://retroachievements.org/achievement/596209)
+_Reach OsTown_
+</pre></big>
+
+**<ins>Available Side Quests**
+
+Thin the Gag Factory - Rufus McBark (Reward: **Power Spark (3/42)**)<br>
+Ice Cream Cake - Clarabelle (Reward: **Special Pin - Ice Cream Cake Pin (7/48) OR Special Pin - Pie Pin (7/48)**)
+<br>
+<br>
+
+Entering OsTown, you'll meet Clarabelle Cow (weirdly confusing she's there considering she's pretty popular). She'll ask you to go to Mean Street to get some Ice Cream for Horace's Birhday. Depending on how you're feeling, you can choose to get the Ice Cream or not. You'll get a special pin regardless. However, your current situation is regarding Moody and the safe.
+<br>
+
+**A Safe Place (Paint path)**
+
+To safely access the contents of the Safe, paint the thinned out house and Moody will give you the Code to the safe, and Moody's body will be safe and sound. Simply hop atop the Gag Factory to jump on the safe and free Gremlin Prescott!
+<br>
+
+**Metal Pipe SFX (Thinner Path)**
+
+To skip having to do the menial labour of painting a pentagonal prism, just thin the toon supporting the safe and have it plummet on Moody. He's fine- it's called a "Safe" after all, trust me. However, you will miss out on the cutscene where you free Prescott...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676290.png">
+
+<big><pre>
+[One Crazy Mouse (1)](https://retroachievements.org/achievement/596175)
+_Make the safe drop on Moody_
+</pre></big>
+<br>
+
+You saved Prescott, that's Great! You're one step closer to fixing the bridge. However, there's still the matter of his wrench. That dastardly phone in your home took it from him and locked him in that safe. 
+
+**Rebuild the Phone Lines (Paint Path)**
+
+To get the wrench with no bad blood, all you have to do is talk to your phone for them to ask you to paint in the phone boxes around OsTown. Do so, and you'll not only get the Wrench back, but also the quest **Mickeyjunk Mountain Phone Network**.
+<br>
+
+**Some Dissassembly Required (Thinner Path)**
+
+If you simply can't be asked to look for those phone boxes, you could just allow Prescott to enter your home and get his wrench back. Doing so, however, will leave you with a lone gear in place of where the phone was. If you give the gear to Laralee, you'll get **a Power Spark (4/42)**.
+<br>
+
+Now that you have the wrench, Prescott will fix the bridge. Before you go, there's some extra goodies for you to find: **Extra Content - Ortensia's House** in a thinnable wall behind the houses, **a Power Spark (5/42)** in the chimney and **another Power Spark (6/42)** on top of Mickey's House, in the toon.
+
+Hop inside the projector and collect **Film Reel - Mickey's Steam Roller (7/36)**
+
+
+# If anyone sees this and wants to add anything feel free.
