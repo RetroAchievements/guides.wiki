@@ -352,9 +352,9 @@ Here are the rewards for your reels
 | 32 | Max Waller + 1k E-Tickets |
 | 36 | +50 to all sketches + Special Pin - Cartoon Buff Pin |
 
-Give your current reels to get 30 E-Tickets, **a Bronze Pin (7/20)** and Captain Hook's Cutlass for free, to then give it to Laralee, the Museum curator, for another **Power Spark (2/42)**.
+Give your current reels to get 30 E-Tickets, **a Bronze Pin (7/20)** and Captain Hook's Cutlass for free, to then give it to Laralee, the Museum curator, for another **Power Spark (2/42)**, and **Special Pin - Swashbuckler Pin (4/48)**
 
-Return to Gremlin Markus and he'll fix the projector screen to OsTown. Before leaving, however, there are a few goodies to grab. **A Bronze Pin (8/20)** on top of the Detective Agency, **a Gold Pin (3/20)** on the roof of the Museum, **a Silver Pin (3/17)** behind the train station, **Extra Content - Mean Street (9/50)** on top of the Train Station, **Extra Content - Mickey Faces I (10/50), Special Pin - Mean Street Pin (4/48), Special Pin - Welcome to Wasteland Pin (5/48), Special Pin - Gremlin Village Pin (6/48)** for sale for 200 E-Tickets each at the Emporium. Everything remains available even if you can't afford it right now, so don't worry.
+Return to Gremlin Markus and he'll fix the projector screen to OsTown. Before leaving, however, there are a few goodies to grab. **A Bronze Pin (8/20)** on top of the Detective Agency, **a Gold Pin (3/20)** on the roof of the Museum, **a Silver Pin (3/17)** behind the train station, **Extra Content - Mean Street (9/50)** on top of the Train Station, **Extra Content - Mickey Faces I (10/50), Special Pin - Welcome to Wasteland Pin (5/48), Special Pin - Gremlin Village Pin (6/48)** for sale for 200 E-Tickets each at the Emporium. Everything remains available even if you can't afford it right now, so don't worry.
 
 New things will be available to buy after certain story beats, the guide will list them off on each mandatory revisit of Mean Street.
 
@@ -405,7 +405,7 @@ You saved Prescott, that's Great! You're one step closer to fixing the bridge. H
 
 **Rebuild the Phone Lines (Paint Path)**
 
-To get the wrench with no bad blood, all you have to do is talk to your phone for them to ask you to paint in the phone boxes around OsTown. Do so, and you'll not only get the Wrench back, but also the quest **Mickeyjunk Mountain Phone Network**.
+To get the wrench with no bad blood, all you have to do is talk to your phone for them to ask you to paint in the phone boxes around OsTown. Do so, and you'll not only get the Wrench back, but also the quest **Mickeyjunk Mountain Phone Network** and **a Bronze Pin (9/10)**
 <br>
 
 **Some Dissassembly Required (Thinner Path)**
@@ -457,6 +457,7 @@ Book it towards the exit and collect **Film Reel - Alpine Climbers Part II (9/36
 _You cannot return to this area_<br>
 
 Jack Trade will stop you from reaching Oswald's throne room. The door is out of power and there are enemies swarming the place! You can either power it yourself by doing a tricky platforming challenge or dispose of the blotlings and Jack will power the door himself. 
+<br>
 <br>
 
 ***Blotling Brawling (Paint path)***
@@ -540,5 +541,135 @@ _Reach Oswald's Throne Room in Mickeyjunk Mountain_
 <br>
 <br>
 ## Part 4 - Tomorrow City
+<br>
 
-# If anyone sees this and wants to add anything feel free.
+### <ins>OsTown 2
+_You can return to this area later._<br>
+
+On this revisit, OsTown hasn't changed much, but there's still a few things to wrap up before heading back to Mean Street.
+
+Gilda will be waiting for you at the entrance. If you got her axe back, she'll thank you and give you **a Power Spark (7/42)**. She'll also offer you to race. Same rules apply to the first one, except this one's a bit trickier. However, you can hold this off until you get the **Watch Sketch** from Beluga Billy to make your time getting the achievement MUCH easier. Still, it should be possible and she'll reward you with another **Power Spark (8/42)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676265.png">
+
+<big><pre>
+[Cutting It Close (3)](https://retroachievements.org/achievement/596150)
+_In OsTown, finish Gilda's race before the timer goes below 0:10_
+</pre></big>
+
+If you decided to help the Phone, return to it to receive **a Power Spark (4/42)**.
+
+Now go see Clarabelle. If you gave her Ice Cream before ascending Mickeyjunk, she'll have a delectable **Ice Cream Cake** for you to deliver to Horace. If you forgot, you'll have a boring but still tasty-looking pie to deliver.
+
+Now that you're all finished up here, it's time to head back to Mean Street.
+<br>
+<br>
+
+### <ins>Mean Street 2
+_You can return to this area later._<br>
+
+**New Items for Sale**
+
+**Power Spark (5/42)** - Emporium (50 E-Tickets)<br>
+**Power Spark (6/42)** - Emporium (100 E-Tickets)<br>
+**Power Spark (7/42)** - Emporium (150 E-Tickets)<br>
+**Power Spark (8/42)** - Emporium (200 E-Tickets)<br>
+**Extra Content - Mickey Faces II (15/50)** - Emporium (200 E-Tickets)<br>
+**Extra Content - Thinner Falls (16/50)** - Emporium (200 E-Tickets)<br>
+<br>
+<br>
+
+**Avaialble Side Quests**<br>
+_Note: these side quests will expire once you enter the next action stage._
+
+Detective Mickey I - Horace (Reward: **Power Spark (9/42)**)<br>
+Bunny Roundup I - Big Bad Pete (Reward: **Power Spark (10/42)** and E-Tickets)<br>
+<br>
+
+There are 3 points of interest. Pete, Horace and Markus. Let's start with Markus first to see what is needed to progress. To activate the next projector screen, you only need 5 power sparks, of which you should have quite a solid collection right now.
+
+Head towards Horace's Detective agency now. 
+
+If you deliver the **Pie**, Horace will be disappointed but ultimately grateful, handing you **Special Pin - Pie Pin (7/48)**.
+
+If you deliver the **Ice Cream Cake**, Horace will be delighted and give you **Special Pin - Ice Cream Cake Pin (7/48)** and **Special Pin - Mean Street Romance (8/48)**. 
+
+No matter which route you pick, you will also get **a Power Spark (11/42)** for your troubles, and access to Detective Mickey I.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676286.png">
+
+<big><pre>
+[Mean Street Romance (5)](https://retroachievements.org/achievement/596171)
+_Deliver the Cake to Horace_
+</pre></big><br>
+<br>
+
+Horace will also start talking about a dog that went missing near Great Big Tomorrow. This is VITAL if you're attempting [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194). If you are going for [The Thinner Path (50)](https://retroachievements.org/achievement/596198), **ignore this.**
+
+Now head to City Hall. Do the Bunny Roundup Quest should you want to get the **Power Spark**, however Pete will talk about **Petetronic** causing mayhem in Tomorrow City. Keep this for later, as it is VITAL for progress on either route achievement, as you must get the pins associated with them for the achievements to count.<br>
+<br>
+
+**The Usher**
+
+Feel free to give your reels to the Usher, and he'll give you **a Wallet Upgrade**, **a Power Spark (12/42)**, **a Silver Pin (6/17)** and the **Cartoon - Oh What a Knight! (1/2)**
+<br>
+
+If you're satisfied where you are, feel free to hop into the newly opened up projector screen and collect **Film Reel - Plutopia Part I (13/36)**
+<br>
+<br>
+
+### <ins>Notilus
+_You cannot return to this area_<br>
+
+Welcome to the World of Tomorrow! The main goal of this stage is to raise the Notilus. Luckily, Animatronic Goofy was here not too long ago setting up a contraption to do just that.
+
+***Handymouse (Thinner path)***
+
+Sometimes a job is better done yourself, and so the best course of action is to thin and paint the gears on the side of the columns to reach the top of both to paint in the gears. Quick and easy.
+<br>
+
+***Ruins Explorer (Paint path)***
+
+This machinery looks dangerous, maybe we should find an expert. Hop across a few small islands to find yourself face to face with a pillar with a toon base. Paint in a block on the wall nearby, then thin it so you have a ramp to the top of the temple. Paint in the gear, and follow the newly opened platforms to find another gear. Keep at it until you paint in the final gear, where you'll be able to access the temple containing **Gremlin Starr (12/31)** who will happily raise the Notilus for you!
+<br>
+
+Before leaving, there are some golden E-Tickets throughout the stage should you want to grab them (worth 100 E-Tickets a pop) and hidden in an alcove accessible by using the gears on the Notilus Raising Mechanism, to the left of the entrance of the stage, lies **Animatronic Goofy's Right Leg (1/4)**.
+
+Now, hop into the projector and grab **Film Reel - Mickey's Mechanical Man Part I (14/36)**
+<br>
+
+### <ins>Tomorrow City Lagoon
+_You cannot return to this area_<br>
+
+Welcome to the Lagoon of Tomorrow! Here you'll encounter your second beetlworx type: **the Spinner**. However, the way forward is blocked by a running thinnerfall. To get through, you'll have to decrease the pressure valves.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676318.png">
+
+<big><pre>
+[To Infinity and Beyond (5)](https://retroachievements.org/achievement/596203)
+_Reach Tomorrow City Lagoon_
+</pre></big>
+<br>
+<br>
+
+**Definitely not an Italian Plumber (Thinner path)**
+
+It should be simple enough, just thin the toon around the pipes on the main area and spin the valves you see to de-pressurize the thinner. Sure, some pipes might burst but hey, at least you can get through!
+<br>
+
+**I'm a jumper, not a plumber! (Paint path)**
+
+Once again, you're not qualified to work with pipes. So it's time to find someone who is. Make your way to the top of the level using platforms that you can thin and paint in, and make your way to the top right. There will be 2 platforms. Do **NOT** thin the supports on the first one, or you will have to do the plumbing yourself. Hop through to find and free **Gremlin Wilco (13/31)** who will clear the way with no fuss needed.
+
+Once the thinner has been cleared, beneath the exit will be **Gremlin Roger (14/31)**. **Reminder:** if you're doing [The Thinner Path (50)](https://retroachievements.org/achievement/596198), you can't free Gremlins!
+
+Roger will open up the **UFO Challenge**. Completing this will reward you with **a Bronze Pin (10/20)**.
+
+Now head inside **Great Big Tomorrow.** This is a point-of-no-return, so make sure you got everything you did before going inside. Your first **Slobber** is waiting for you inside.
+
+Defeating the Slobber with **Paint** will reward you with **Animatronic Goofy's Torso (2/4)**.
+Defeating the Slobber with **Thinner** will reward you with **a Gold Pin (/20)**.
+
+
+
+
