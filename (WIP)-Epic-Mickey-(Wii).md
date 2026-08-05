@@ -365,7 +365,7 @@ Hop in the projector to OsTown and collect **Film Reel - Thru the Mirror (6/36).
 _You can return to this area later._
 <br>
 
-Welcome to OsTown.
+Welcome to OsTown! This is the second hub area you will be able to freely travel to whenever. This place has a few worthwhile NPCs to talk to, namely Clarabelle and Animatronic Goofy, as well as a few houses (one of which you can't enter yet.)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676324.png">
 
@@ -376,7 +376,7 @@ _Reach OsTown_
 
 **<ins>Available Side Quests**
 
-Thin the Gag Factory - Rufus McBark (Reward: **Power Spark (3/42)**)<br>
+Thin the Gag Factory - Abner (Reward: **Power Spark (3/42)**)<br>
 Ice Cream Cake - Clarabelle (Reward: **Special Pin - Ice Cream Cake Pin (7/48) OR Special Pin - Pie Pin (7/48)**)
 <br>
 <br>
@@ -413,9 +413,132 @@ To get the wrench with no bad blood, all you have to do is talk to your phone fo
 If you simply can't be asked to look for those phone boxes, you could just allow Prescott to enter your home and get his wrench back. Doing so, however, will leave you with a lone gear in place of where the phone was. If you give the gear to Laralee, you'll get **a Power Spark (4/42)**.
 <br>
 
-Now that you have the wrench, Prescott will fix the bridge. Before you go, there's some extra goodies for you to find: **Extra Content - Ortensia's House** in a thinnable wall behind the houses, **a Power Spark (5/42)** in the chimney and **another Power Spark (6/42)** on top of Mickey's House, in the toon.
+Now that you have the wrench, Prescott will fix the bridge. Before you go, there's some extra goodies for you to find: **Extra Content - Ortensia's House** in a thinnable wall behind the houses, **a Power Spark (5/42)** in the chimney and **another Power Spark (6/42)** on top of Mickey's House, in the toon. 
+
+Finally, be sure to talk to Animatronic Goofy to get his cutscene. Even if you aren't gonna get his parts, it's good to get the cutscene for [Absolute Cinema (50)](https://retroachievements.org/achievement/596142).
 
 Hop inside the projector and collect **Film Reel - Mickey's Steam Roller (7/36)**
+<br>
+<br>
 
+## Part 3 - Mickeyjunk Mountain
+
+### <ins>The Heaps
+_You cannot return to this area_<br>
+
+Welcome to Mickeyjunk Mountain, a mountain made of discarded Mickey Mouse Memorabilia. There are certain points of interests here, but it's a relatively short action stage.
+
+Decker needs help powering his crane to open the way forward, and there are 2 ways of doing this. First is to hire a handyman. In the leftmost area, you can find **Gremlin Kip (10/31)**, who will gladly fix the crane for the price of his freedom. 
+
+If you're on [The Thinner Path (50)](https://retroachievements.org/achievement/596198), you're gonna have to content yourself with powering the crane up manually. Simply find and paint in the 3 TVs in the stage (1 near the crane, one to the right and one to the left) to open the way forward.
+
+The way is open, you can now progress to the next stage at your leisure. However, there are still things to do! If you go to the right, you can find a big Mickey Mouse Telephone. If you have the **Mickeyjunk Phone Network** quest active, dial the number the phone gave you (7-2-6) to complete the quest. You'll get the reward when you come back.
+
+There's also a few goodies for you. On the top left near the exit, there is a gumball machine spewing thinner. Close it up to get **Extra Content - Bunny Children (11/50)**. Go back to the phone and dial 3-4-9 to close a thinner fall and access **a Silver Pin (4/17).**
+
+Now hop through the projector and grab **Film Reel - Alpine Climbers Part I (8/36)**.
+
+### <ins>The Piles
+_You cannot return to this area_<br>
+
+Once you arrive, you'll come face to face with your first Beetleworx creation, **the Hopper**. Dispose of them easily and make your way up the path until you're in a room with another new enemy: **Spladooshes**. In this room, there will be another Paint and Thinner pump. **There is no value in going the paint path.** You CAN go the paint path, but you'll miss out on a pin.
+
+If you fill the pump with thinner, make your way to the pistons going up and down, and ride one to the bottom to jump on a snowy ledge with a chest, inside is **a Silver Pin (5/17)**.
+
+Keep moving forward until you drop down on a ledge with **Gremlin Ronald (11/31)**, who will activate a hidden code on the nearby phone to access a higher area and safe passage through the Thinner pool. If you fell or went the paint path, Ronald is still accessible by dialing 0-3-3 on the phone to lower the platform (or you can try parkouring on nearby objects.)
+
+If you don't want to save Ronald but still want safe passage, simply dial 5-1-2 on the phone. It will have the same effect while keeping your Thinner path intact.
+
+Go on the path the cranes made for you to find a hidden alcove with **a Gold Pin (4/20)**. Hop down to where the enemies are, however go towards the thinner pool to land on some floating debris with **Extra Content - Mickeyjunk Mountain (12/50)**.
+
+Book it towards the exit and collect **Film Reel - Alpine Climbers Part II (9/36)**.
+
+### <ins>Mount Osmore - Slopes
+_You cannot return to this area_<br>
+
+Jack Trade will stop you from reaching Oswald's throne room. The door is out of power and there are enemies swarming the place! You can either power it yourself by doing a tricky platforming challenge or dispose of the blotlings and Jack will power the door himself. 
+<br>
+
+***Blotling Brawling (Paint path)***
+
+There are 10 enemies. 8 Spatters and 2 Spladooshes. It doesn't matter if you paint or thin them, just do it while using 3 guardians and without taking damage. **Be Cautious if you use thinner, as Spladooshes will explode in a very large radius.** If you get hit, simply quit out and get back in. Jack will be grateful and open the way forward.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676282.png">
+
+<big><pre>
+[Knock Knock (5)](https://retroachievements.org/achievement/596167)
+_Clear the way for Jack in Mt. Osmore Slopes by using at least 3 Guardians on the Blotlings and befriend or thin out the remaining without taking damage_
+</pre></big>
+<br>
+
+***I can do it myself (Thinner path)***
+
+Make your way to the right side of the door while ignoring the enemies to find yourself face to face with a Sweeper. Take care of him and make your way to an enclosed area. There are 2 TVs you have to power to get the door to work. Be careful with your jumps, be patient and you should be golden.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676291.png">
+
+<big><pre>
+[Open Sesame (5)](https://retroachievements.org/achievement/596176)
+_Repair the door in Mt. Osmore Slopes without taking damage nor befriend or thin out all of the 10 Blotlings_
+</pre></big>
+
+Once the door is open, there's still much to do! Remember, Gilda told you she lost her axe up here. And if she didn't, well, the axe is still up here. Make your way to the lower part of the arena, to the left near a Spladoosh and you'll find a toon hand holding an anvil. Thin it out to gain access to a new area. Make your way through the little platforming area until you reach the hut. Paint in the thinned out anvil and enter to retrieve **Gilda's Lost Axe**.
+
+Now, head to the door but don't go in. Go to the left to see a Mickey Mouse Birthday Poster. Walk through the poster (there's no collision) and find yourself in a Basketball Court (referencing the actual Basketball court inside the Matterhorn.) Inside this court is **a Gold Pin (5/20)** and the best concept art in the game: **Extra Content - Epic Mickey (13/50)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676268.png">
+
+<big><pre>
+[Epic Mickey (5)](https://retroachievements.org/achievement/596153)
+_Collect the hidden concept art_
+</pre></big>
+
+now head through the door and watch the cutscene of Oswald's legacy.
+
+
+### <ins>Mount Osmore - Caverns
+_You can return to this area later._<br>
+
+Make your way up to find yourself in Oswald's throne room. Here, you'll be put to the test in 3 Oswald cartoons. It's nothing you haven't done before, so hop inside the first projector and collect **Film Reel - Trolley Troubles (10/36)**
+
+Next, make your way to the next one and make sure to be careful while you're doing this. Best advice, stick to the high road with the planes. Be SURE to grab **Film Reel - Great Guns (11/36)** for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676272.png">
+
+<big><pre>
+[Great Guns (3)](https://retroachievements.org/achievement/596157)
+_Reach the Film Reel without taking damage in the Projector Screen "Great Guns"_
+</pre></big>
+
+Finally, make your way to "Oh What a Knight!". A lot of things can hurt you here, so be careful. If you get hit, just quit out so it resets from the start. Grab **Film Reel - Oh What a Knight! (12/36)** and get outta there!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676289.png">
+
+<big><pre>
+[Oh, What a Knight (3)](https://retroachievements.org/achievement/596174)
+_Reach the Film Reel without taking damage in the Projector Screen "Oh, What a Knight"_
+</pre></big>
+
+The way to Oswald is finally open! However, there's a few things left to do. Do NOT enter the room Oswald is in because you will be kicked back to Mean Street. 
+
+If you thin the rug in the main room, you will find a place where you can use Gilda's Axe to wedge open a new area. However, this will **permanently** destroy Gilda's axe. So it's a choice between going inside there and getting the rewards or completing the quest.
+
+**HOWEVER**, there is a glitch in the game that allows you to do both, and it's extremely simple to do. All you have to do is finish the quest and hand it to Gilda (who rewards you a Power Spark), and once you return to this area near the end of the game, the game will still think you have the axe, allowing you to open it even when you finished the quest. So if you want to maximize your achievements and collectibles in a single run, do that. 
+
+This guide will count the rewards of the hidden area on the second visit, so they will be counted if you choose to forego the power spark and get them right now.
+
+Going back to the room proper, behind Oswald's Throne lies **Extra Content - Oswald's Throne (14/50)**.
+
+Walk through the door to meet Oswald.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676292.png">
+
+<big><pre>
+[Oswald the LUCKY Rabbit (5)](https://retroachievements.org/achievement/596177)
+_Reach Oswald's Throne Room in Mickeyjunk Mountain_
+</pre></big>
+<br>
+<br>
+## Part 4 - Tomorrow City
 
 # If anyone sees this and wants to add anything feel free.
