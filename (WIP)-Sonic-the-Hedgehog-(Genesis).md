@@ -81,7 +81,7 @@ Only Collect 200 rings, [a map](https://info.sonicretro.org/images/3/39/Sonic1_M
 
 <br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/563397.png">
 
 ```
 What Goes Up [2 Points]
@@ -100,6 +100,3 @@ Complete the first act of Green Hill Zone.
 This is very simple: clear the first level. 
 
 <br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/563397.png">
-
