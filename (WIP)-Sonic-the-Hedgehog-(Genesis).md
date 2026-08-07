@@ -84,9 +84,20 @@ Only Collect 200 rings, [a map](https://info.sonicretro.org/images/3/39/Sonic1_M
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
 
 ```
+What Goes Up [2 Points]
+Collect all 5 hidden Emblems in Green Hill Zone Act 1 before the victory fanfare.
+```
+<img width="362" height="250" alt="image" src="https://github.com/user-attachments/assets/8bb3969d-c2e4-4aa6-a39d-1fe4e275295d" />
+
+<br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
+
+```
 That Was Easy [3 Points]
 Complete the first act of Green Hill Zone.
 ```
-This is very simple: clear your first level. 
+This is very simple: clear the first level. 
 
 <br>
+
