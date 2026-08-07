@@ -91,16 +91,6 @@ Collect all 5 hidden Emblems in Green Hill Zone Act 1 before the victory fanfare
 
 <br><br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/563397.png">
-
-```
-That Was Easy [3 Points]
-Complete the first act of Green Hill Zone.
-```
-This is very simple: clear the first level. 
-
-<br>
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
 
 ```
@@ -110,3 +100,6 @@ Complete the first act of Green Hill Zone.
 This is very simple: clear the first level. 
 
 <br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/563397.png">
+
