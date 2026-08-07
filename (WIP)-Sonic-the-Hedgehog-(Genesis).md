@@ -21,7 +21,7 @@
 
 Sonic the Hedgehog is a 1991 genesis game developed by [Sonic Team](https://en.wikipedia.org/wiki/Sonic_Team) and published by [Sega](https://en.wikipedia.org/wiki/Sega).
 
-The story is(according to the manual): Somewhere in the ocean lies a mysterious island not found on any map, known by its inhabitants as South Island. The reason for it being absent is a simple, yet mysterious one: it does not have a fixed position, instead traveling through the seas on its own course. While the reason for this behavior is unknown, it is rumored that it may have something to do with the legendary gemstones known as the Chaos Emeralds. Though legend says they exist on the island, no one knows exactly where they are or how to get a hold of them. All they do know is of the incredible power they are said to contain, and how they can give energy to all living beings.
+The story is (according to the manual): Somewhere in the ocean lies a mysterious island not found on any map, known by its inhabitants as South Island. The reason for it being absent is a simple, yet mysterious one: it does not have a fixed position, instead traveling through the seas on its own course. While the reason for this behavior is unknown, it is rumored that it may have something to do with the legendary gemstones known as the Chaos Emeralds. Though legend says they exist on the island, no one knows exactly where they are or how to get a hold of them. All they do know is of the incredible power they are said to contain, and how they can give energy to all living beings.
 
 Learning of the existence of the Chaos Emeralds, the mad genius Dr. Eggman sets himself on a quest to locate the emeralds for his own use, wanting to harness their power for his many mechanical creations. With the plan in motion, Eggman creates his base in a corner of the island, which he dubs the Scrap Brain Zone. However, he is aware that his evil plans will more than likely be thwarted by Sonic the Hedgehog.
 
@@ -42,7 +42,7 @@ There are 6 types of controls
 3. Down = Crouch
 4. A/B/C = Jump
 5. Left/Right + Down = Spin Attack
-6. *START = Pause
+6. START = Pause
 
 ---
 
@@ -51,25 +51,13 @@ There are 6 types of controls
 ## 1st Playtrough
 
 ### Achievements
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
-
-```
-That Was Easy [3 Points]
-Complete the first act of Green Hill Zone.
-```
-
-This is very simple: clear your first level. 
-
-<br><br>
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250352.png">
 
 ```
 Newbie Collector [2 Points]
 Hold 20 rings.
 ```
-Only Collect 20 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
+Only Collect 20 rings, [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
 <br>
 
@@ -79,7 +67,7 @@ Only Collect 20 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_
 Ring Collector [5 Points]
 Hold 100 rings.
 ```
-Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
+Only Collect 100 rings, [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
 <br>
 
@@ -89,7 +77,16 @@ Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD
 Pro Collector [10 Points]
 Hold 200 rings.
 ```
+Only Collect 200 rings, [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
 
-Only Collect 100 rings [a map](https://info.sonicretro.org/images/3/39/Sonic1_MD_Map_Ghz1.png)
+<br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250336.png">
+
+```
+That Was Easy [3 Points]
+Complete the first act of Green Hill Zone.
+```
+This is very simple: clear your first level. 
 
 <br>
