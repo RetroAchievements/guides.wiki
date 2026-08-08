@@ -1,3 +1,4 @@
+
 WIP Guide for Epic Mickey (Wii)
 
 # Disney's Epic Mickey - Nintendo Wii
@@ -16,11 +17,23 @@ WIP Guide for Epic Mickey (Wii)
 
 Epic Mickey is a platformer-puzzle game that defines itself by a "morality" system. The actions you take in this game will affect certain events later throughout your playthrough. As such, it goes without saying that **you can NOT 100% this game with only 1 playthrough.** Due to the strict linearity of this game, there are also a lot of missable achievements that the player can accidentally skip over without realizing it. This game is absolutely LITTERED with points of no return, so it's up to the player to be absolutely sure that they themselves are ready before they leave an area. Of course, there are exceptions to this, of which this guide will make evident.
 
+***Why 4 Playthroughs?***
+
+You might be looking at the stats above and asking yourself "4 playthroughs for every achievement? That's probably an exaggeration due to the missable achievements". Unfortunately, no. There are 2 culprits as to this.
+
+[The Thinner Path (50)](https://retroachievements.org/achievement/596198) and [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) are the first, requiring to do both routes on fresh new save files. To 100% the game, you must also do the routes on the same file to get every pin, thinner upgrade, etc... So that's 3 playthroughs right out the gate. 
+
+The biggest one, however, is [Silver Mouse (50)](https://retroachievements.org/achievement/596186). Without taking into consideration the 2 achievements mentioned above, to 100% the game on one single save file, you have to play the game **3** times, and that's thanks to one simple factor: **Damian Salt**.
+
+Damian Salt is an NPC in Ventureland who ends up splitting the game in 3, locking out 4 pins behind your choices. A special pin if you get him and Henrietta together, but have the Pirates leave Ventureland by fixing Hook's machine, 2 Silver Pins if you get him and Henrietta together and have the Pirates stay in Ventureland by ignoring the machine, and 1 Silver Pin if you DON'T get him and Henrietta together and have the Pirates stay in Ventureland.
+
 ## 1st Playthrough Guide
+
+The purpose of this 1st Playthrough Guide is to help new players get the most out of their first run. If you skip anything, rest assured that you can get it again in New Game +
 
 This guide will give a step-by-step guide for both the Paint and Thinner route, going through every area as the story progresses. It will highlight **key items** in bold, and say if you can return to an area later in the same playthrough or not. 
 
-It is also **Highly** Recommended to choose a path at the start and stick to it.
+It is also **Highly** Recommended to choose a path at the start and stick to it. Don't mix and match paint and thinner. You CAN but it's not recommended for a simple reason: [The Thinner Path (50)](https://retroachievements.org/achievement/596198)** and [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194). They require to be done on fresh new files, NOT New Game + files. **This is the reason this game requires 4 playthroughs**
 
 **Please Note**: Not every achievement will be mentioned in the first playthrough guide. **This is Normal.** It is impossible to get every achievement (or some will be too broad to really pinpoint an exact spot). All the achievements that are NOT completed on the 1st Playthrough will be talked about in the New Game+ section and Miscellaneous Section.
 
@@ -302,7 +315,7 @@ This is where Gremlin Markus resides, and where you'll use Power Sparks to activ
 
 **City Hall**
 
-This is where Big Bad Pete resides, and where you'll do the **Bunny Roundup** quests. Pete is vital for the achievements regarding the Paint and Thinner routes, and also giving a lot of Special Pins. Needless to say, you'll be seeing him a lot. When you visit him, you'll see a cutscene introducing him. Depending on how you handled Small Pete, he'll either tell you off or reward you with the **Special Pin - Small Pete Pin (2/48. It's 2 because you either get the Gremlin Pin or this one.)
+This is where Big Bad Pete resides, and where you'll do the **Bunny Roundup** quests. Pete is vital for the achievements regarding the Paint and Thinner routes, and also giving a lot of Special Pins. Needless to say, you'll be seeing him a lot. When you visit him, you'll see a cutscene introducing him. Depending on how you handled Small Pete, he'll either tell you off or reward you with the **Special Pin - Small Pete Pin (2/48. It's 2 because you either get the Gremlin Pin or this one.)**
 
 After going to the Penny Arcade, Pete will explain that he lost the gear to Gilda. Talking to Gilda will have her tell you to beat her time in a race to get the gear.
 
@@ -413,7 +426,7 @@ To get the wrench with no bad blood, all you have to do is talk to your phone fo
 If you simply can't be asked to look for those phone boxes, you could just allow Prescott to enter your home and get his wrench back. Doing so, however, will leave you with a lone gear in place of where the phone was. If you give the gear to Laralee, you'll get **a Power Spark (4/42)**.
 <br>
 
-Now that you have the wrench, Prescott will fix the bridge. Before you go, there's some extra goodies for you to find: **Extra Content - Ortensia's House** in a thinnable wall behind the houses, **a Power Spark (5/42)** in the chimney and **another Power Spark (6/42)** on top of Mickey's House, in the toon. 
+Now that you have the wrench, Prescott will fix the bridge. Before you go, there's some extra goodies for you to find: **Extra Content - Ortensia's House(11/50)** in a thinnable wall behind the houses, **a Power Spark (5/42)** in the chimney and **another Power Spark (6/42)** on top of Mickey's House, in the toon. 
 
 Finally, be sure to talk to Animatronic Goofy to get his cutscene. Even if you aren't gonna get his parts, it's good to get the cutscene for [Absolute Cinema (50)](https://retroachievements.org/achievement/596142).
 
@@ -434,7 +447,7 @@ If you're on [The Thinner Path (50)](https://retroachievements.org/achievement/5
 
 The way is open, you can now progress to the next stage at your leisure. However, there are still things to do! If you go to the right, you can find a big Mickey Mouse Telephone. If you have the **Mickeyjunk Phone Network** quest active, dial the number the phone gave you (7-2-6) to complete the quest. You'll get the reward when you come back.
 
-There's also a few goodies for you. On the top left near the exit, there is a gumball machine spewing thinner. Close it up to get **Extra Content - Bunny Children (11/50)**. Go back to the phone and dial 3-4-9 to close a thinner fall and access **a Silver Pin (4/17).**
+There's also a few goodies for you. On the top left near the exit, there is a gumball machine spewing thinner. Close it up to get **Extra Content - Bunny Children (12/50)**. Go back to the phone and dial 3-4-9 to close a thinner fall and access **a Silver Pin (4/17).**
 
 Now hop through the projector and grab **Film Reel - Alpine Climbers Part I (8/36)**.
 
@@ -449,7 +462,7 @@ Keep moving forward until you drop down on a ledge with **Gremlin Ronald (11/31)
 
 If you don't want to save Ronald but still want safe passage, simply dial 5-1-2 on the phone. It will have the same effect while keeping your Thinner path intact.
 
-Go on the path the cranes made for you to find a hidden alcove with **a Gold Pin (4/20)**. Hop down to where the enemies are, however go towards the thinner pool to land on some floating debris with **Extra Content - Mickeyjunk Mountain (12/50)**.
+Go on the path the cranes made for you to find a hidden alcove with **a Gold Pin (4/20)**. Hop down to where the enemies are, however go towards the thinner pool to land on some floating debris with **Extra Content - Mickeyjunk Mountain (13/50)**.
 
 Book it towards the exit and collect **Film Reel - Alpine Climbers Part II (9/36)**.
 
@@ -485,7 +498,7 @@ _Repair the door in Mt. Osmore Slopes without taking damage nor befriend or thin
 
 Once the door is open, there's still much to do! Remember, Gilda told you she lost her axe up here. And if she didn't, well, the axe is still up here. Make your way to the lower part of the arena, to the left near a Spladoosh and you'll find a toon hand holding an anvil. Thin it out to gain access to a new area. Make your way through the little platforming area until you reach the hut. Paint in the thinned out anvil and enter to retrieve **Gilda's Lost Axe**.
 
-Now, head to the door but don't go in. Go to the left to see a Mickey Mouse Birthday Poster. Walk through the poster (there's no collision) and find yourself in a Basketball Court (referencing the actual Basketball court inside the Matterhorn.) Inside this court is **a Gold Pin (5/20)** and the best concept art in the game: **Extra Content - Epic Mickey (13/50)**.
+Now, head to the door but don't go in. Go to the left to see a Mickey Mouse Birthday Poster. Walk through the poster (there's no collision) and find yourself in a Basketball Court (referencing the actual Basketball court inside the Matterhorn.) Inside this court is **a Gold Pin (5/20)** and the best concept art in the game: **Extra Content - Epic Mickey (14/50)**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676268.png">
 
@@ -528,7 +541,7 @@ If you thin the rug in the main room, you will find a place where you can use Gi
 
 This guide will count the rewards of the hidden area on the second visit, so they will be counted if you choose to forego the power spark and get them right now.
 
-Going back to the room proper, behind Oswald's Throne lies **Extra Content - Oswald's Throne (14/50)**.
+Going back to the room proper, behind Oswald's Throne lies **Extra Content - Oswald's Throne (15/50)**.
 
 Walk through the door to meet Oswald.
 
@@ -574,12 +587,12 @@ _You can return to this area later._<br>
 **Power Spark (6/42)** - Emporium (100 E-Tickets)<br>
 **Power Spark (7/42)** - Emporium (150 E-Tickets)<br>
 **Power Spark (8/42)** - Emporium (200 E-Tickets)<br>
-**Extra Content - Mickey Faces II (15/50)** - Emporium (200 E-Tickets)<br>
-**Extra Content - Thinner Falls (16/50)** - Emporium (200 E-Tickets)<br>
+**Extra Content - Mickey Faces II (16/50)** - Emporium (200 E-Tickets)<br>
+**Extra Content - Thinner Falls (17/50)** - Emporium (200 E-Tickets)<br>
 <br>
 <br>
 
-**Avaialble Side Quests**<br>
+**Available Side Quests**<br>
 _Note: these side quests will expire once you enter the next action stage._
 
 Detective Mickey I - Horace (Reward: **Power Spark (9/42)**)<br>
@@ -621,7 +634,10 @@ If you're satisfied where you are, feel free to hop into the newly opened up pro
 ### <ins>Notilus
 _You cannot return to this area_<br>
 
-Welcome to the World of Tomorrow! The main goal of this stage is to raise the Notilus. Luckily, Animatronic Goofy was here not too long ago setting up a contraption to do just that.
+Welcome to the World of Tomorrow! 
+
+The main goal of this stage is to raise the Notilus. Luckily, Animatronic Goofy was here not too long ago setting up a contraption to do just that.
+<br>
 
 ***Handymouse (Thinner path)***
 
@@ -641,7 +657,9 @@ Now, hop into the projector and grab **Film Reel - Mickey's Mechanical Man Part 
 ### <ins>Tomorrow City Lagoon
 _You cannot return to this area_<br>
 
-Welcome to the Lagoon of Tomorrow! Here you'll encounter your second beetlworx type: **the Spinner**. However, the way forward is blocked by a running thinnerfall. To get through, you'll have to decrease the pressure valves.
+Welcome to the Lagoon of Tomorrow! 
+
+Here you'll encounter your second beetlworx type: **the Spinner**. However, the way forward is blocked by a running thinnerfall. To get through, you'll have to decrease the pressure valves.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676318.png">
 
@@ -650,16 +668,16 @@ Welcome to the Lagoon of Tomorrow! Here you'll encounter your second beetlworx t
 _Reach Tomorrow City Lagoon_
 </pre></big>
 <br>
-<br>
 
 **Definitely not an Italian Plumber (Thinner path)**
 
 It should be simple enough, just thin the toon around the pipes on the main area and spin the valves you see to de-pressurize the thinner. Sure, some pipes might burst but hey, at least you can get through!
 <br>
 
-**I'm a jumper, not a plumber! (Paint path)**
+**I'm a painter, not a plumber! (Paint path)**
 
 Once again, you're not qualified to work with pipes. So it's time to find someone who is. Make your way to the top of the level using platforms that you can thin and paint in, and make your way to the top right. There will be 2 platforms. Do **NOT** thin the supports on the first one, or you will have to do the plumbing yourself. Hop through to find and free **Gremlin Wilco (13/31)** who will clear the way with no fuss needed.
+<br>
 
 Once the thinner has been cleared, beneath the exit will be **Gremlin Roger (14/31)**. **Reminder:** if you're doing [The Thinner Path (50)](https://retroachievements.org/achievement/596198), you can't free Gremlins!
 
@@ -668,7 +686,141 @@ Roger will open up the **UFO Challenge**. Completing this will reward you with *
 Now head inside **Great Big Tomorrow.** This is a point-of-no-return, so make sure you got everything you did before going inside. Your first **Slobber** is waiting for you inside.
 
 Defeating the Slobber with **Paint** will reward you with **Animatronic Goofy's Torso (2/4)**.
-Defeating the Slobber with **Thinner** will reward you with **a Gold Pin (/20)**.
+Defeating the Slobber with **Thinner** will reward you with **a Gold Pin (6/20)**.
+
+**Note:** Any Animatronic Parts you choose to forego will show up later in the **Emporium** for 1000 E-Tickets a piece. 
+Either way, Mr. Rover will power up Great Big Tomorrow and hand you the **TV Sketch (1/3).**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676312.png">
+
+<big><pre>
+[The Slobber (5)](https://retroachievements.org/achievement/596197)
+_Defeat or befriend the first Slobber in "Great Big Tomorrow"_
+</pre></big>
+
+Power up the TV Sketch and make your way to the projector screen, and be sure to grab **Film Reel - Plutopia Part II**.
+<br>
+<br>
+
+### <ins>Tomorrow Square
+_You can return to this area later_<br>
+
+Welcome to the Square of Tomorrow!
+
+Tomorrow Square holds a few optional things to get, but it's a pretty straightforward level. All you need to do is power up the People Mover to open the way to Space Voyage. Make your way to the ramp to find **Gremlin Apollo (15/31)** who will tell you how to power the People Mover. 
+
+**Note:** In the chests near the TV Pads will always lie TV Sketches, so make sure to break them even if you're not planning on doing it.
+ 
+ Before continuing on, head down the ramp and head towards the big structure where the Beetleworx are, and thin the ground. You should find a secret area to fix the Sky Trams. Fix the gears, and you'll be able to access a higher up ledge holding **Animatronic Goofy's Left Leg (3/4)**. While you're up there, go around the toon wall and thin the floor to find a hidden breakable wall holding **Extra Content - Tomorrow City (18/50)**.
+
+Now, time to get that People Mover to work. 
+<br>
+**One little spark (Thinner path)**
+
+Assuming you didn't free **Gremlin Apollo** because you're doing [The Thinner Path (50)](https://retroachievements.org/achievement/596198), looks like you got your work cut out for you! 3 pads await you to power it up, with each pad making the route ahead way more dangerous. For each pad you power up, a new hazard will show up. First, waves of electricity will frequently pass through the People Mover track. If you power up another, People Mover cars will start barreling down the track. But finally, the third one opens the way to **Space Voyage**. But maybe you did *too* much of a good job...
+<br>
+
+**Dude, we're getting the crew back together! (Paint path)**
+
+Once again, we better find ourselves some experts to handle dangerous machinery. Head back to where you boarded the Sky Trams to get Goofy's part (and the extra content), and stay on the upper path. Keep going until you find a toon wall, and behind it is a gear and **Gremlin Sparks (16/31)**. Spin the gear to activate the Rocket Ride, and Sparks will tell you to free his buddy Nova because People Movers is dangerous business. Hop down onto the track and board the Rocket Ride to reach the platform holding **Gremlin Nova (17/31)**. Nova, being an expert on Transit Authority systems will easily fix the People Mover, and hey! No electricity, no cars, just safe passageway to **Space Voyage**!
+
+Once the entrance to **Space Voyage** has been opened, head on through and head to the left to grab **a Gold Pin (7/20)** and make your way to the projector to grab **Film Reel - Mickey's Mechanical Man Part II (15/36)**.
+<BR>
+
+
+### <ins>Space Voyage
+_You can return to this area later_<br>
+
+Welcome to the Voyage of Tomorrow!
+
+Your main goal here is to head to the elevator and paint in the power box. However, there's quite a lot of things to do surrounding this, especially if you're going for [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194). For the thinner path, all you really need to worry about are the 2 pins and the Extra Content in this level.
+<br>
+
+**Lower area**
+
+The Lower Area is a big circle, so finding everything down here should be as simple as it can be. On the lower area, behind a breakable wall you can find **Gremlin Epsilon (18/31)** who will offer to turn off the trams or the electricity. Turn off the trams, as you can turn off the electricity simply by thinning the track. In another breakable wall, you can find **Extra Content - Petetronic (19/50)**. You can also fix the pipes to stabilize the pistons for a staircase, but really that's optional. 
+
+There's also a pod here that you can thin and activate. Going in will take you to a different part of the stage, and take you to a top ledge. On that ledge is a TV Pad where you can activate a crane! Remember, any chests you see near pads contain TV sketches. 
+
+**Note:** these pods do NOT return to their original position (unlike in Rebrushed). As such, coming to the top of the ledge is a one-time trip, so be sure to activate the crane.
+
+However, now that you activated the pod, head back down to where you found the pod to see that a hidden room opened, and in there are **Dog Tags (1/3)**. Be EXTRA sure to grab these going for [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), it's vital for your success.
+
+There's also an enclosed room with a tram inside of it containing  **Gremlin Delta**. To get to him, we have to go to the top area.
+<br>
+<br>
+
+**Top Area**
+
+The top area is where things get a bit interesting. You'll come face to face with the toughest Beetleworx yet: **the Tanker**. This monstrosity can fling paint and thinner and takes 3 hits to take down. On the extremities lie 2 beetlework spawners that'll constantly spew out **Hoppers**. Behind one beetleworx spawner lies **a Silver Pin (7/17)**, and near another one is **a Bronze Pin (11/20)**
+
+Now, go to where **Gremlin Delta** was on the bottom area, and you can find an entrance accessible by the back. Hop in to free **Gremlin Delta (19/31)** who will offer you TV Sketches OR to disable a Beetleworx replicator. **If you do not have any TV Sketches, take the Sketches.**
+
+Walk around a bit on the top area and you'll find another pod. Take it and it'll bring you to another high up area, this time with a chest containing **Animatronic Goofy's Right Arm (4/4)**.
+
+Before we leave, there's one last thing to take care of. Head to the Crane and board it to reach a very high up place, and in that place lies **Gremlin Omega (20/31)**. Omega will offer you the same thing as Delta, so choose whichever suits you best.
+
+Jump down and head to the elevator next to the rocket and paint in the fuse box. You can fight the tanker if you want, but really you can just book it.
+<br>
+
+### <ins>Space Voyage Roof
+_You cannot return to this area._<br>
+
+![petetronic](https://static.wikia.nocookie.net/epicmickey/images/a/a9/PetetronicTransparent.png/revision/latest?cb=20220505171354)
+| BOSS | Petetronic |
+| ------------- | ------------- |
+| Paint Path  | Fill his tanks with paint  |
+| Thinner Path  | Fill his tanks with thinner  |
+
+Welcome to the Boss Fight of Tomorrow!
+
+Petetronic is a very standard boss fight, nothing really differing except method of attack when it comes to either route. However, you can stun him with TV. Which doesn't really *do* much. But it's cool! So use your TV sketches on him and let him watch some cartoons for a bit.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676306.png">
+
+<big><pre>
+[TV Petetronic (1)](https://retroachievements.org/achievement/596191)
+_Let Petetronic watch TV for 12 seconds_
+</pre></big>
+<br>
+
+Now the fight itself is rather easy. Just watch where he throws thinner and only spin to reflect his identity disc. However, in his later phases, sometimes his shield takes one too many hits to really get the achievement. So don't be afraid to restart or to try stalling out the disc by running. Regardless, you should be able to beat him relatively easily without taking a hit.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676303.png">
+
+<big><pre>
+[Space Mickey (10)](https://retroachievements.org/achievement/596188)
+_On a New Game, redeem or defeat Petetronic without taking damage nor spinning more than 20 times_
+</pre></big>
+
+Once he's done with, hop through and enjoy your paint/thinner upgrade, as well as **Extra Content - Space Voyage (20/50)**!
+<br>
+<br>
+
+## Part 5 - Pirates of Wasteland
+<br>
+### Mean Street 3
+_You can return to this area later_
+
+**New Items for Sale**
+
+**Animatronic Goofy's Left Leg (if missed)** - Emporium (1000 E-Tickets)<br>
+**Animatronic Goofy's Right Leg (if missed)** - Emporium (1000 E-Tickets)<br>
+**Animatronic Goofy's Torso (if missed)** - Emporium (1000 E-Tickets)<br>
+**Animatronic Goofy's Arm (if missed)** - Emporium (1000 E-Tickets)<br>
+**Extra Content - Mickey Faces III (21/50)** - Emporium (200 E-Tickets)<br>
+**Special Pin - Tomorrow City (9/48)** - Emporium (200 E-Tickets)<br>
+**Health Upgrade (1/5)** - Ice Cream Parlor (250 E-Tickets)<br>
+<br>
+<br>
+
+**Available Side Quests**<br>
+_Note: these side quests will expire once you enter the next action stage._
+
+Detective Mickey II - Horace (Reward: **Power Spark (13/42)**)<br>
+Bunny Roundup II - Big Bad Pete (Reward: **Power Spark (14/42)** and E-Tickets)<br>
+<br>
+
 
 
 
