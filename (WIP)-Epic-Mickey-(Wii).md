@@ -55,7 +55,8 @@ Mickey finds himself strapped on an operating table after awakening from his daz
 | Paint Path  | N/A  |
 | Thinner Path  | N/A  | (temporary)
 
-There's no real worry for anything regarding the Mechanical Arm. The "fight" is extremely straightforward (the arm's attacks don't even deal damage!). Simply follow Gus' instructions and win the fight. Afterwards, a secret area will open with a chest! In that chest is **the first bronze pin! (1/20)**
+There's no real worry for anything regarding the Mechanical Arm. The "fight" is extremely straightforward (the arm's attacks don't even deal damage!). Simply follow Gus' instructions and win the fight. Afterwards, a secret area will open with a chest! In that chest is **the first bronze pin (1/20)**!
+
 
 Once you got it, though, don't be hasty to get to Gus right away, as in a hidden room is also **Extra Content - Mad Doctor's Lab II. (1/50)** (Don't worry where Mad Doctor's Lab I is. We'll find it later)
 
@@ -141,7 +142,7 @@ _Break the ride and then talk to Gremlin Tim to hear his disappointment_
 <br>
 <br>
 
-Now, before leaving, thin the wall behind the boats (or fall down in the gear segment from above) to find **Extra Content - Spatter Springs Up (4/50)**. Hop on a boat and head to the next area.
+Before leaving, thin the wall behind the boats (or fall down in the gear segment from above) to find **Extra Content - Spatter Springs Up (4/50)**. Hop on a boat and head to the next area.
 <br>
 <br>
 
@@ -176,7 +177,7 @@ Fixing the boats and Fire Bridge is counted towards [Mickey Mechanical Mouse (3)
 
 Before going to the exit, make your way back to the entrance, but this time head left. You will find a lot of blotlings surrounding a weird wooden pillar with a gear. Spin the wooden pillar to find **Gremlin Sam (8/31)** trapped. Freeing him will fix the Magic Carpets and allow another way to reach the exit. 
 
-Now, simply hop on the flying umbrella thing onto the clouds and on the levers. Make sure to jump on the other cloud though, and thin the sun wearing a mask to access **Extra Content - World of Gremlins II (6/50)**.
+Simply hop on the flying umbrella thing onto the clouds and on the levers. Make sure to jump on the other cloud though, and thin the sun wearing a mask to access **Extra Content - World of Gremlins II (6/50)**.
 
 Now all you have to do is enter the projector screen and make sure to get **Film Reel - Steamboat Willie Part I (2/36)**.
 <br>
@@ -208,15 +209,16 @@ _Repair every ride in Gremlin Village_
 
 There's also a few goodies left here for you for you to grab. If you saved Gus' house, enter it to get **a Bronze Pin (5/20)**. Head back to the center, and thin a toon wall near the entrance. Enter it and avoid the smashers to get **Extra Content - World of Gremlins I (7/50)**. <br>
 
-Now, the most important part of this is **Small Pete's Crashed Boat**. Whichever path you take will influence [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) and [The Thinner Path (50)](https://retroachievements.org/achievement/596198).
+The most important part of this is **Small Pete's Crashed Boat**. Whichever path you take will influence [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) and [The Thinner Path (50)](https://retroachievements.org/achievement/596198).
 
 ***Presenting the Evidence (Paint path)***
 
 To stay on the Paint path, make your way to Small Pete's ship and find **Small Pete's Ship Log**. Keep it to yourself OR show it to Gremlin Bennett (The Gremlin Nearest the ship, near the entrance). Bennett will show it to the other gremlins and prove Small Pete's innocence. Huzzah! Justice prevails!
+<br>
 
 **Feigning Ignorance (Thinner path)**
 
-To keep on the Thinner path, either ignore the ship entirely and never retrieve the log OR get the log, but show it to Gremlin Shaky (near the clock tower, to the tower's left.) Shaky will want it for some light reading, and doesn't want to show it to anyone. Giving it to him will give you the **Special Pin - Gremlin Pin (2/48).**
+To keep on the Thinner path, either ignore the ship entirely and never retrieve the log OR get the log, but show it to Gremlin Shaky (near the clock tower, to the tower's left.) Shaky will want it for some light reading, and doesn't want to show it to anyone. Giving it to him will give you the **Special Pin - Gremlin Pin (2/48).** The Gremlin Pin is important for [The Thinner Path (50)](https://retroachievements.org/achievement/596198), so ignoring it is **NOT** viable if going for the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676281.png">
 
@@ -224,6 +226,7 @@ To keep on the Thinner path, either ignore the ship entirely and never retrieve 
 [Keeping It a Secret (3)](https://retroachievements.org/achievement/596166)
 _Give Pete's Ship Log to Gremlin Shaky_
 </pre></big>
+<br>
 
 Now, Gremlin Sunstar will ask for your help repairing the village Clocktower. He will open a projector. Enter it (the projector leads to the top of the tower) and collect **Film Reel - Clock Cleaners Part I (3/36)**. Now, fill in the pump with either paint or thinner to open the exit.
 
@@ -250,15 +253,13 @@ If you picked the regular exit (Steamboat Willie Part II), you will miss out on 
 _Make both the towers fall down at the Euroboat Ride_
 </pre></big>
 <br>
-<br>
+
 
 
 ***Top Path***
 
 If you picked the Windmill Exit (Clock Cleaners Part II), you will miss out on the achievement but also find a chest holding **a Silver Pin (2/17)**. Simply paint and thin the gears and make your way to the Colosseum.
 <br>
-<br>
-
 
 ***Small Pete***
 
@@ -445,11 +446,11 @@ Decker needs help powering his crane to open the way forward, and there are 2 wa
 
 If you're on [The Thinner Path (50)](https://retroachievements.org/achievement/596198), you're gonna have to content yourself with powering the crane up manually. Simply find and paint in the 3 TVs in the stage (1 near the crane, one to the right and one to the left) to open the way forward.
 
-The way is open, you can now progress to the next stage at your leisure. However, there are still things to do! If you go to the right, you can find a big Mickey Mouse Telephone. If you have the **Mickeyjunk Phone Network** quest active, dial the number the phone gave you (7-2-6) to complete the quest. You'll get the reward when you come back.
+The way is open, you can progress to the next stage at your leisure. However, there are still things to do! If you go to the right, you can find a big Mickey Mouse Telephone. If you have the **Mickeyjunk Phone Network** quest active, dial the number the phone gave you (7-2-6) to complete the quest. You'll get the reward when you come back.
 
 There's also a few goodies for you. On the top left near the exit, there is a gumball machine spewing thinner. Close it up to get **Extra Content - Bunny Children (12/50)**. Go back to the phone and dial 3-4-9 to close a thinner fall and access **a Silver Pin (4/17).**
 
-Now hop through the projector and grab **Film Reel - Alpine Climbers Part I (8/36)**.
+Hop through the projector and grab **Film Reel - Alpine Climbers Part I (8/36)**.
 
 ### <ins>The Piles
 _You cannot return to this area_<br>
@@ -498,7 +499,7 @@ _Repair the door in Mt. Osmore Slopes without taking damage nor befriend or thin
 
 Once the door is open, there's still much to do! Remember, Gilda told you she lost her axe up here. And if she didn't, well, the axe is still up here. Make your way to the lower part of the arena, to the left near a Spladoosh and you'll find a toon hand holding an anvil. Thin it out to gain access to a new area. Make your way through the little platforming area until you reach the hut. Paint in the thinned out anvil and enter to retrieve **Gilda's Lost Axe**.
 
-Now, head to the door but don't go in. Go to the left to see a Mickey Mouse Birthday Poster. Walk through the poster (there's no collision) and find yourself in a Basketball Court (referencing the actual Basketball court inside the Matterhorn.) Inside this court is **a Gold Pin (5/20)** and the best concept art in the game: **Extra Content - Epic Mickey (14/50)**.
+Head to the door but don't go in. Go to the left to see a Mickey Mouse Birthday Poster. Walk through the poster (there's no collision) and find yourself in a Basketball Court (referencing the actual Basketball court inside the Matterhorn.) Inside this court is **a Gold Pin (5/20)** and the best concept art in the game: **Extra Content - Epic Mickey (14/50)**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676268.png">
 
@@ -537,7 +538,7 @@ The way to Oswald is finally open! However, there's a few things left to do. Do 
 
 If you thin the rug in the main room, you will find a place where you can use Gilda's Axe to wedge open a new area. However, this will **permanently** destroy Gilda's axe. So it's a choice between going inside there and getting the rewards or completing the quest.
 
-**HOWEVER**, there is a glitch in the game that allows you to do both, and it's extremely simple to do. All you have to do is finish the quest and hand it to Gilda (who rewards you a Power Spark), and once you return to this area near the end of the game, the game will still think you have the axe, allowing you to open it even when you finished the quest. So if you want to maximize your achievements and collectibles in a single run, do that. 
+**HOWEVER**, there is a glitch in the game that allows you to do both, and it's extremely simple to do. All you have to do is finish the quest and hand it to Gilda (who rewards you a **Power Spark**), and once you return to this area near the end of the game, the game will still think you have the axe, allowing you to open it even when you finished the quest. So if you want to maximize your achievements and collectibles in a single run, do that. 
 
 This guide will count the rewards of the hidden area on the second visit, so they will be counted if you choose to forego the power spark and get them right now.
 
@@ -572,7 +573,7 @@ _In OsTown, finish Gilda's race before the timer goes below 0:10_
 
 If you decided to help the Phone, return to it to receive **a Power Spark (4/42)**.
 
-Now go see Clarabelle. If you gave her Ice Cream before ascending Mickeyjunk, she'll have a delectable **Ice Cream Cake** for you to deliver to Horace. If you forgot, you'll have a boring but still tasty-looking pie to deliver.
+Go see Clarabelle. If you gave her Ice Cream before ascending Mickeyjunk, she'll have a delectable **Ice Cream Cake** for you to deliver to Horace. If you forgot, you'll have a boring but still tasty-looking **Pie** to deliver.
 
 Now that you're all finished up here, it's time to head back to Mean Street.
 <br>
@@ -583,10 +584,10 @@ _You can return to this area later._<br>
 
 **New Items for Sale**
 
-**Power Spark (5/42)** - Emporium (50 E-Tickets)<br>
-**Power Spark (6/42)** - Emporium (100 E-Tickets)<br>
-**Power Spark (7/42)** - Emporium (150 E-Tickets)<br>
-**Power Spark (8/42)** - Emporium (200 E-Tickets)<br>
+**Power Spark (9/42)** - Emporium (50 E-Tickets)<br>
+**Power Spark (10/42)** - Emporium (100 E-Tickets)<br>
+**Power Spark (11/42)** - Emporium (150 E-Tickets)<br>
+**Power Spark (12/42)** - Emporium (200 E-Tickets)<br>
 **Extra Content - Mickey Faces II (16/50)** - Emporium (200 E-Tickets)<br>
 **Extra Content - Thinner Falls (17/50)** - Emporium (200 E-Tickets)<br>
 <br>
@@ -595,8 +596,8 @@ _You can return to this area later._<br>
 **Avaialble Side Quests**<br>
 _Note: these side quests will expire once you enter the next action stage._
 
-Detective Mickey I - Horace (Reward: **Power Spark (9/42)**)<br>
-Bunny Roundup I - Big Bad Pete (Reward: **Power Spark (10/42)** and E-Tickets)<br>
+Detective Mickey I - Horace (Reward: **Power Spark (13/42)**)<br>
+Bunny Roundup I - Big Bad Pete (Reward: **Power Spark (14/42)** and E-Tickets)<br>
 <br>
 
 There are 3 points of interest. Pete, Horace and Markus. Let's start with Markus first to see what is needed to progress. To activate the next projector screen, you only need 5 power sparks, of which you should have quite a solid collection right now.
@@ -607,7 +608,7 @@ If you deliver the **Pie**, Horace will be disappointed but ultimately grateful,
 
 If you deliver the **Ice Cream Cake**, Horace will be delighted and give you **Special Pin - Ice Cream Cake Pin (7/48)** and **Special Pin - Mean Street Romance (8/48)**. 
 
-No matter which route you pick, you will also get **a Power Spark (11/42)** for your troubles, and access to Detective Mickey I.
+No matter which route you pick, you will also get **a Power Spark (15/42)** for your troubles, and access to Detective Mickey I.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676286.png">
 
@@ -624,7 +625,7 @@ Now head to City Hall. Do the Bunny Roundup Quest should you want to get the **P
 
 **The Usher**
 
-Feel free to give your reels to the Usher, and he'll give you **a Wallet Upgrade**, **a Power Spark (12/42)**, **a Silver Pin (6/17)** and the **Cartoon - Oh What a Knight! (1/2)**
+Feel free to give your reels to the Usher, and he'll give you **a Wallet Upgrade**, **a Power Spark (16/42)**, **a Silver Pin (6/17)** and the **Cartoon - Oh What a Knight! (1/2)**
 <br>
 
 If you're satisfied where you are, feel free to hop into the newly opened up projector screen and collect **Film Reel - Plutopia Part I (13/36)**
@@ -752,7 +753,7 @@ There's also an enclosed room with a tram inside of it containing  **Gremlin Del
 
 The top area is where things get a bit interesting. You'll come face to face with the toughest Beetleworx yet: **the Tanker**. This monstrosity can fling paint and thinner and takes 3 hits to take down. On the extremities lie 2 beetlework spawners that'll constantly spew out **Hoppers**. Behind one beetleworx spawner lies **a Silver Pin (7/17)**, and near another one is **a Bronze Pin (11/20)**
 
-Now, go to where **Gremlin Delta** was on the bottom area, and you can find an entrance accessible by the back. Hop in to free **Gremlin Delta (19/31)** who will offer you TV Sketches OR to disable a Beetleworx replicator. **If you do not have any TV Sketches, take the Sketches.**
+Go to where **Gremlin Delta** was on the bottom area, and you can find an entrance accessible by the back. Hop in to free **Gremlin Delta (19/31)** who will offer you TV Sketches OR to disable a Beetleworx replicator. **If you do not have any TV Sketches, take the Sketches.**
 
 Walk around a bit on the top area and you'll find another pod. Take it and it'll bring you to another high up area, this time with a chest containing **Animatronic Goofy's Right Arm (4/4)**.
 
@@ -782,7 +783,7 @@ _Let Petetronic watch TV for 12 seconds_
 </pre></big>
 <br>
 
-Now the fight itself is rather easy. Just watch where he throws thinner and only spin to reflect his identity disc. However, in his later phases, sometimes his shield takes one too many hits to really get the achievement. So don't be afraid to restart or to try stalling out the disc by running. Regardless, you should be able to beat him relatively easily without taking a hit.
+The fight itself is rather easy. Just watch where he throws thinner and only spin to reflect his identity disc. However, in his later phases, sometimes his shield takes one too many hits to really get the achievement. So don't be afraid to restart or to try stalling out the disc by running. Regardless, you should be able to beat him relatively easily without taking a hit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676303.png">
 
@@ -794,8 +795,8 @@ _On a New Game, redeem or defeat Petetronic without taking damage nor spinning m
 Once he's done with, hop through and enjoy your paint/thinner upgrade!
 
 ## Part 5 - Pirates of Wasteland
-<br>
-### Mean Street 3 & OsTown 3
+
+### <ins>Mean Street 3 & OsTown 3
 _You can return to this area later_
 
 **New Items for Sale**
@@ -814,16 +815,16 @@ _You can return to this area later_
 **Available Side Quests**<br>
 _Note: these side quests will expire once you enter the next action stage._
 
-Detective Mickey II - Horace (Reward: **Power Spark (13/42)** and **Special Pin - Symphony Sunflower (11/48)**)<br>
-Bunny Roundup II - Big Bad Pete (Reward: **Power Spark (14/42)** and E-Tickets)<br>
+Detective Mickey II - Horace (Reward: **Power Spark (17/42)** and **Special Pin - Symphony Sunflower (11/48)**)<br>
+Bunny Roundup II - Big Bad Pete (Reward: **Power Spark (18/42)** and E-Tickets)<br>
 <br>
 
 Welcome back to Mean Street, and Markus has been kidnapped! Oswald will watch how you deal with them to pass judgement on you. 
 
 If you use **Thinner** to dispose of the Spatters, Oswald will chastize you for brutally killing the enemy and you'll be left with nothing.
-If you use **Paint** to befriend the Spatters, Oswald will be rather pleased with your work and even give you **a Power Spark (15/42)**. Needless to say, it's always better to use paint in this situation.
+If you use **Paint** to befriend the Spatters, Oswald will be rather pleased with your work and even give you **a Power Spark (19/42)**. Needless to say, it's always better to use paint in this situation.
 
-Now head to the center of town and free **Gremlin Markus (21/31)**. Markus is **mandatory** to free and as such is the only Gremlin [The Thinner Path (50)](https://retroachievements.org/achievement/596198) is allowed to free. Enjoy it while you can!
+Head to the center of town and free **Gremlin Markus (21/31)**. Markus is **mandatory** to free and as such is the only Gremlin [The Thinner Path (50)](https://retroachievements.org/achievement/596198) is allowed to free. Enjoy it while you can!
 
 Markus will return to the Penny Arcade and will require a whopping **10 Power Sparks** to power up the Ventureland Projector Screen. Luckily, you should have enough right then and there to power it just like that. However, don't be too hasty to leave Mean Street (and by proxy OsTown) so soon.
 
@@ -831,9 +832,9 @@ Markus will return to the Penny Arcade and will require a whopping **10 Power Sp
 
 Head to Pete to have him reward you for dealing with Petetronic. If you derezzed the guy, he'll begrudgingly pay you a few E-Tickets but he's not too happy about it. You'll also get **Special Pin -  Defeated Petetronic Pin (12/48)** for your troubles.
 
-If you helped get his head on straight and used paint, Pete will be quite happy and give you some E-Tickets, **a Power Spark (16/42)** and **Special Pin - Redeemed Petetronic Pin (12/48)**.
+If you helped get his head on straight and used paint, Pete will be quite happy and give you some E-Tickets, **a Power Spark (20/42)** and **Special Pin - Redeemed Petetronic Pin (12/48)**.
 
-Now Pete will give you **Bunny Roundup II** but also talk about his other cousin out in ventureland, **Pete Pan** losing his courage. Remember that for later!
+Pete will give you **Bunny Roundup II** but also talk about his other cousin out in ventureland, **Pete Pan** losing his courage. Remember that for later!
 <br>
 
 **Detective Agency**
@@ -842,7 +843,7 @@ Feel free to ignore if you're on  [The Thinner Path (50)](https://retroachieveme
 
 Head to Horace's Detective Agency.  He'll give you **Detective Mickey II**, and your case will be in OsTown this time! Do it if you want to keep collecting the **Power Sparks and Special Pin - Symphony Sunflower**. 
 
-If you collected the **Dog Tags**, which you should have done if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), Horace will be happy to finally have a lead, and give you **a Power Spark (17/42)** and  **Special Pin - Mystery Solved (13/48)**.
+If you collected the **Dog Tags**, which you should have done if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), Horace will be happy to finally have a lead, and give you **a Power Spark (21/42)** and  **Special Pin - Mystery Solved (13/48)**.
 
 Horace will have a NEW case he's working on. Moody's cousin, **Rigger Greene**, has gone missing, and it's up to the Detective Agency to find him. And by the Detective Agency, it of course mean's you.
 <BR>
@@ -880,7 +881,7 @@ Animatronic Goofy will get straight back to work, and even unlocking **Ortensia'
 Anyhow, if you're done with your chores in Mean Street and OsTown, feel free to hop inside the projector and grab **Film Reel - Jungle Rhythm Part I (17/36).**
 <br>
 
-### Ventureland 1
+### <ins>Ventureland 1
 _You can return to this area later_
 
 
@@ -913,11 +914,11 @@ _Collect 3,000 E-tickets_
 </pre></big>
 <br>
 
-While collecting E-Tickets, you'll most likely encounter a stray **Power Spark (18/42)** behind the entrance projector, and another stray **Power Spark (19/42)** behind the tree house.
+While collecting E-Tickets, you'll most likely encounter a stray **Power Spark (22/42)** behind the entrance projector, and another stray **Power Spark (23/42)** behind the tree house.
 
 Finally, let us continue with the story. Head to Mr. Smee as he's crying to have access to everything else. Get the compass from Scurvy Pat (by either paying him or getting his Treasure in the Tree House.) and the ship wheel from Tiki Sam by getting his masks.
 
-Now all that's left is you and **Damien Salt**. Damien wants to get with **Henrietta** (the cow in the center) and he needs your help to do so. You have 2 options now. **Ice Cream** or **Flowers**.
+Now all that's left is you and **Damien Salt**. Damien wants to get with **Henrietta** (the cow in the center) and he needs your help to do so. You have 2 options. **Ice Cream** or **Flowers**.
 
 To get Ice Cream, simply go to the Ice Cream Parlor on Mean Street and buy one from Paulie. **HOWEVER**, even if you're planning on giving Ice Cream to Damien for him to give to Henrietta, it's still recommended that you prepare the Flower Bouquet because you can collect **3 Special Pins** by preparing it.
 
@@ -933,7 +934,7 @@ If you give him the **Flower Bouquet**, you will receive the cutscene of Damien 
 
 Head back to Smee and he'll open the way forward for you. As you exit, be sure to talk to **Animatronic Daisy** to see her cutscene, then hop inside the projector and nab **Film Reel - Castaway Part I (18/36)**.
 <br>
-### Tortooga
+### <ins>Tortooga
 _You can return to this area later_
 
 Avast! Tortooga has seen better days, but there's plenty to do and grab. 
@@ -960,7 +961,7 @@ Ruffian Branderson (the rightmost prisoner) will actually open the way to where 
 Once you get Billy's stuff, give it back to him and he'll open the way to the Jungle. Hop in and grab **Film Reel - Jungle Rhythm Part II (19/36)**.
 <br>
 
-### Jungle
+### <ins>Jungle
 _You cannot return to this area_
 
 Welcome to the Jungle! There are no fun and games!
@@ -993,7 +994,7 @@ Once you've done all that, return to Starkey and he'll open the way back. But he
 The moment you head inside Hangman's Tree, you will not be able to go out. So if you have everything, head inside and grab **Film Reel - The Whalers (20/36)**.
 <br>
 
-### Tortooga (revisit)
+### <ins>Tortooga (revisit)
 _You cannot return to this area_
 
 Welcome back to Tortooga! Depending on how you handled the Jungle, there should be 2 states in which Tortooga should be in:
@@ -1005,3 +1006,178 @@ If you **didn't defeat the Hostiles in the Jungle**, Tortooga will be overrun wi
 Also, head back to the hut where you first met Beluga Billy, inside will be **Animatronic Daisy's Right Leg (2/4)**.
 
 Head inside the projector to **Pirate Voyage** and grab **Film Reel - Castaway Part II (21/36)**.
+<br>
+
+### <ins>Pirate Voyage
+_You cannot return to this area_
+
+This is the shortest area in the world, so don't worry if you don't spend too much time here. Make your way to the entrance of the burning town. In a hidden alcove right next to the entrance lies **a Bronze Pin (14/20)**.
+
+Venture throughout the area to find all 3 Paint and Thinner pumps to open the gate. It is recommended to use Paint since it offers a safer passage.
+
+In the next area lies **Rigger Greene** trapped in a cage. The only way to get him out is by freeing **Gremlin Erik (24/31)** in a thinnable cage right next to him. Do so, and **Rigger Greene** will happily share the treasure before boat hopping his way back to Moody. And in his former prison lies **a Silver Pin (8/17)**.
+
+Now make your way through the level and get yourself **Film Reel - Shanghaied (22/36)**.
+<br>
+
+
+### <ins>Skull Island
+_You cannot return to this area_
+
+This is where **Hook's Machine** lies, and your last stop before facing **Captain Hook** on the Jolly Roger.
+
+Before anything though, on the island you entered the stage on, on top is a chest with **a Silver Pin (9/17)**.
+
+Make your way to Skull Island proper, and let's take care of the machine that's found all throughout the island.
+<br>
+
+**Ignoring the Problem (Pirates stay in Ventureland)**.
+
+If you want the Pirates to stay in Ventureland, just don't touch the pumps at all. Alternatively, you can fill the pumps with both Paint and Thinner to jam the machine, causing the same effect. But it's better to just leave it alone.
+<br>
+**It just works (Pirates leave Ventureland)**.
+
+If you want the Pirates to leave Ventureland, fill the pumps with Paint OR Thinner. It's advised to use Paint since Thinner will give you nothing more than the Pirates leaving Ventureland. If Paint is used, you will not only get a cutscene of the machine reversing it's effect on the toon Pirates, but also **Gunner Andrew** will appear next to the machine to thank you, alongside a chest containing **Special Pin - Pirate Friend Pin (20/48)**.
+
+While you were exploring Skull Island for the pumps, you most likely found a way to reach the top of the island. You'll find **Pete Pan** himself, cursing **Captain Hook** for kidnapping his **Sprite**. Near him you'll also find **Animatronic Daisy's Left Leg (3/4)**.  Also nearby, beneath Pete Pan's perch behind some wood is **Extra Content - Sea Battle (23/50)**.
+
+Finally, there's the matter of the anchors holding down Mr. Smee's boat. Simply head to each island and thin the anchor. However, near one of the islands is a small toon island you can thin, it should be obvious from seeing it stand out. Inside that island is a chest containing **a Gold Pin (10/20)**.
+
+If you feel satisfied with everything, head towards Mr. Smee's boat and it's time for a good ol' fashioned maritime brawl with the **Captain**.
+<br>
+
+
+### <ins>The Jolly Roger
+_You cannot return to this area_
+
+![enter image description here](https://static.wikia.nocookie.net/epicmickey/images/4/42/Hook_Speaking.png/revision/latest/scale-to-width-down/1000?cb=20220308225803)
+| BOSS | Animatronic Captain Hook |
+| ------------- | ------------- |
+| Paint Path  | Free the Sprite! |
+| Thinner Path  | Make him walk the plank **OR** Bash him to bits  |
+
+Animatronic Captain Hook is by far the most dynamic boss in the game in regards to beating him.
+
+**You can fly! You can fly! You can fly! (Paint path)**
+
+To beat the Captain and get a paint upgrade, ignore the tracks and whatever's going on on the lower deck, and make your way to the stairs that he thinned out at the start of the fight. Jump from mast to mast, dodging his attacks and climbing the sails until you reach the highest mast, where the **Sprite** is being held captive. 
+
+Breaking her free will cause her to get **Pete Pan** to finally give his old nemesis his purpose back, and the two will gleefully fight one another, turning the Captain into his old self again.
+<br>
+
+**Tick Tock (Thinner path 1)**
+
+The first method to defeat the Captain yourself is to rotate the gears on the ship to extend the plank. Thin his barrel (and clothes) to send him spinning, while also paying attention to see the glowing path. If he's not going the direction you want, simply spin the wheels near certain paths to change the way he's going. Hook himself will spin the gears if you send him down certain paths, so that's your win condition.
+
+Once you've spinned the path into place and extended the plank, all you have to do is send Captain himself down the plank, right into the stomach of the **Animatronic Crocodile**. 
+<br>
+
+**Maritime Duel (Thinner path 2)**
+
+The second method to defeat the Captain yourself is to smash him to bits. It's similar to the first path, however, instead of sending him towards gears and towards the plank, you'll send him towards the walls and the mast of the ship to bash him until he can no longer stand. Smash his robotic skull in 3 times and he'll fall apart. This is also the only method to unlock [Barrels...of Fun! (10)](https://retroachievements.org/achievement/596145). Hide behind the mast and you should be able to avoid most of his attacks.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676260.png">
+
+<big><pre>
+[Barrels...of Fun! (10)](https://retroachievements.org/achievement/596145)
+_Defeat Hook without being damaged, and without making him "walk the plank" or freeing the sprite and then collect the Rocket Part II_
+</pre></big>
+<br>
+
+If you beat **Animatronic Captain Hook** in either of the thinner paths, you will be awarded **Special Pin - Captain Hook Pin (21/48)**. However, **you can still free the Sprite** and get the other pin. That being said, you will **not** get the Paint upgrade for doing so, and also **this guide does not know how this will affect [The Thinner Path (50)](https://retroachievements.org/achievement/596198), so free the Sprite at your own risk.**
+
+Either way, grab the 2nd Rocket Part, but don't leave just yet! There's still some goodies for us to collect.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676280.png">
+
+<big><pre>
+[Jolly Roger (5)](https://retroachievements.org/achievement/596165)
+_Collect the Rocket Part II after battling against Hook_
+</pre></big>
+<br>
+
+Next to the 2nd Rocket Part is a breakable wall you can destroy with a spin. Inside of it is a chest containing **a Bronze Pin (15/20)**.
+
+Head back up to the sails and make your way to the opposite end of the ship, and drop down into the front of the ship. Not the deck, but the complete right side of the ship. You'll find **Extra Content - Animatronic Crocodile (24/50)**.
+
+Head through the projector when you're ready to leave. 
+<br>
+
+## Part 6 - Lonesome Manor
+
+### <ins>Ventureland 2
+_You can return to this area later_
+
+**New Items for Sale**
+
+**Animatronic Daisy's Left Leg (if missed)** - Tiki Hut (1000 E-Tickets)<br>
+**Animatronic Daisy's Right Leg (if missed)** - Tiki Hut (1000 E-Tickets)<br>
+**Animatronic Daisy's Left Arm (if missed)** - Tiki Hut (1000 E-Tickets)<br>
+**Animatronic Daisy's Right Arm (if missed)** - Tiki Hut (1000 E-Tickets)<br>
+**Watch Sketch Upgrade (2/3)** - Tiki Hut (500 E-Tickets)<br>
+**Extra Content - Thinner Pump (21/50)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
+**Special Pin - Pirates of the Wasteland (22/48)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
+**Health Upgrade (3/5)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
+<br>
+
+Considering the available side quests in this area vary based on the state of Ventureland, and are actually rather important, they will be mentioned in their respective state
+<br>
+
+**Hook's Machine is ignored/jammed**
+
+Welcome back to Ventureland. As you can see, the pirates chose to stay, mainly because it's way too dangerous to go back. Now, there are just a few quests remaining.
+
+If **Damien Salt** and **Henrietta** did **not** get together, a pirate by the name of **Bosun Blake** will grow fond of the place and decide to move into the Treehouse. Clear the way for him and he'll give you **a Silver Pin (10/17)** for your troubles.
+
+If **Damien Salt** became **Henrietta's** lover, they will instead want to move into the Treehouse together. Clear it out, to get **a Silver Pin (10/17)**. But they'll also want a housewarming gift in the form of a Tiki Mask. Get the mask to get **another Silver Pin (11/17)**
+<br>
+
+**Hook's Machine is restored/destroyed**
+
+Welcome back to Ventureland. As you can see, the pirates went back home! Before leaving, however, Smee will thank you for making their home safe again and award you **Animatronic Daisy's Left Arm (4/4)** before leaving.
+
+The pirates, however, left a *mess* in their leave, and all the plants are thinned out! A male cow by the name of **Botanist DarVin** will be particularly upset by this, and it's up to you to clean up their mess. Paint in 33 of the 40 plants and return to Darvin in under 2 minutes and 30 seconds to nab yourself both an achievement, some E-Tickets AND **a Power Spark (24/42)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676341.png">
+
+<big><pre>
+[Speedy Painter (5)](https://retroachievements.org/achievement/596189)
+_In Ventureland, starting at 40 thinned out plants, complete Botanist Darvin's quest by painting at least 33 plants in under 2 minutes and 20 seconds_
+</pre></big>
+<br>Darvin will also ask you to paint the plants in Bog Easy. Do it and return to him to get another achievement and **another Power Spark (25/42)**
+
+
+There's quite a bit more to do in this state with all the new NPCs around, as well as the **Hut Shop** being open for that nifty **Health Upgrade**, the **Extra content** and **the Special Pin**.
+
+If you got **Henrietta** together with **Damien** after restoring Hook's Machine, she will become melancholic at the departure of her beloved, and will ask Mickey to get her some **Ice Cream**. Doing so will reward you with **Special Pin - Ice Cream Pin (23/48)**.
+
+If you **DIDN'T** get **Henrietta** and **Damien** together, you get nothing. It was explicitly stated this would happen and now you have an additional playthrough to do for mastery. Either you REALLY wanted to see her new dialogue or you forgot, in which case, I'm sorry.
+
+There is also **Jim the Puzzled** who will offer you a set of 3 Riddles. The first riddle requires you to shoot paint in the Tiki mask ontop of the Tiki Hut, netting you some E-Tickets as a reward. The second requires you to thin the clock at the Mean Street Train Station and pick up a candle from a door that opened underneath. The third requires you to go to Louis' Shack in Bog Easy (the next area you unlock) and talk to his radio. Returning to Jim after the third puzzle will net you some more E-Tickets and **a Gold Pin (11/20)**.
+
+Finally, there is **William** who will offer you **a Power Spark (26/42)** if you freed **Gremlin Buzz** from captivity in the Jungle.
+
+<br>
+
+Regardless of the state Ventureland finds itself, you can now repair **Animatronic Daisy** (the part Smee would've given you is for sale in the Tiki Hut). Repair her and she'll be really grateful, and offer you **Special Pin - Animatronic Daisy Pin (24/48)** as well as **a Power Spark (27/42)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676314.png">
+
+<big><pre>
+[This Just In; It Turns Out the Mad Doctor Was Mad All Along (10)](https://retroachievements.org/achievement/596199)
+_Return all of the Animatronic parts to Daisy_
+</pre></big>
+<br>
+
+She will also ask you to retrieve her album from storage in Mean Street. Talk to Pete and he'll open the way for you. Doing so will get you 100 E-Tickets and an achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676266.png">
+
+<big><pre>
+[Daisy's Scrapbook (5)](https://retroachievements.org/achievement/596151)
+_Return the scrapbook to Daisy at Ventureland_
+</pre></big>
+<br>
+
+
+
