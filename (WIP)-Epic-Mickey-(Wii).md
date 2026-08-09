@@ -23,9 +23,9 @@ You might be looking at the stats above and asking yourself "4 playthroughs for 
 
 [The Thinner Path (50)](https://retroachievements.org/achievement/596198) and [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) are the first, requiring to do both routes on fresh new save files. To 100% the game, you must also do the routes on the same file to get every pin, thinner upgrade, etc... So that's 3 playthroughs right out the gate. 
 
-The biggest one, however, is [Silver Mouse (50)](https://retroachievements.org/achievement/596186). Without taking into consideration the 2 achievements mentioned above, to 100% the game on one single save file, you have to play the game **3** times, and that's thanks to one simple factor: **Damian Salt**.
+The biggest one, however, is [Silver Mouse (50)](https://retroachievements.org/achievement/596186). Without taking into consideration the 2 achievements mentioned above, to 100% the game on one single save file, you have to play the game **3** times, and that's thanks to one simple factor: **Damien Salt**.
 
-Damian Salt is an NPC in Ventureland who ends up splitting the game in 3, locking out 4 pins behind your choices. A special pin if you get him and Henrietta together, but have the Pirates leave Ventureland by fixing Hook's machine, 2 Silver Pins if you get him and Henrietta together and have the Pirates stay in Ventureland by ignoring the machine, and 1 Silver Pin if you DON'T get him and Henrietta together and have the Pirates stay in Ventureland.
+Damien Salt is an NPC in Ventureland who ends up splitting the game in 3, locking out 4 pins behind your choices. A special pin if you get him and Henrietta together, but have the Pirates leave Ventureland by fixing Hook's machine, 2 Silver Pins if you get him and Henrietta together and have the Pirates stay in Ventureland by ignoring the machine, and 1 Silver Pin if you DON'T get him and Henrietta together and have the Pirates stay in Ventureland.
 
 ## 1st Playthrough Guide
 
@@ -592,7 +592,7 @@ _You can return to this area later._<br>
 <br>
 <br>
 
-**Available Side Quests**<br>
+**Avaialble Side Quests**<br>
 _Note: these side quests will expire once you enter the next action stage._
 
 Detective Mickey I - Horace (Reward: **Power Spark (9/42)**)<br>
@@ -689,7 +689,7 @@ Defeating the Slobber with **Paint** will reward you with **Animatronic Goofy's 
 Defeating the Slobber with **Thinner** will reward you with **a Gold Pin (6/20)**.
 
 **Note:** Any Animatronic Parts you choose to forego will show up later in the **Emporium** for 1000 E-Tickets a piece. 
-Either way, Mr. Rover will power up Great Big Tomorrow and hand you the **TV Sketch (1/3).**
+Either way, Mr. Rover will power up Great Big Tomorrow and hand you the **TV Sketch (1/3)**, which will also award you with **Special Pin - TV Pin (9/48)**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676312.png">
 
@@ -698,7 +698,7 @@ Either way, Mr. Rover will power up Great Big Tomorrow and hand you the **TV Ske
 _Defeat or befriend the first Slobber in "Great Big Tomorrow"_
 </pre></big>
 
-Power up the TV Sketch and make your way to the projector screen, and be sure to grab **Film Reel - Plutopia Part II**.
+Power up the TV Sketch and make your way to the projector screen, and be sure to grab **Film Reel - Plutopia Part II (15/36)**.
 <br>
 <br>
 
@@ -724,7 +724,7 @@ Assuming you didn't free **Gremlin Apollo** because you're doing [The Thinner Pa
 
 Once again, we better find ourselves some experts to handle dangerous machinery. Head back to where you boarded the Sky Trams to get Goofy's part (and the extra content), and stay on the upper path. Keep going until you find a toon wall, and behind it is a gear and **Gremlin Sparks (16/31)**. Spin the gear to activate the Rocket Ride, and Sparks will tell you to free his buddy Nova because People Movers is dangerous business. Hop down onto the track and board the Rocket Ride to reach the platform holding **Gremlin Nova (17/31)**. Nova, being an expert on Transit Authority systems will easily fix the People Mover, and hey! No electricity, no cars, just safe passageway to **Space Voyage**!
 
-Once the entrance to **Space Voyage** has been opened, head on through and head to the left to grab **a Gold Pin (7/20)** and make your way to the projector to grab **Film Reel - Mickey's Mechanical Man Part II (15/36)**.
+Once the entrance to **Space Voyage** has been opened, head on through and head to the left to grab **a Gold Pin (7/20)** and make your way to the projector to grab **Film Reel - Mickey's Mechanical Man Part II (16/36)**.
 <BR>
 
 
@@ -734,7 +734,6 @@ _You can return to this area later_<br>
 Welcome to the Voyage of Tomorrow!
 
 Your main goal here is to head to the elevator and paint in the power box. However, there's quite a lot of things to do surrounding this, especially if you're going for [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194). For the thinner path, all you really need to worry about are the 2 pins and the Extra Content in this level.
-<br>
 
 **Lower area**
 
@@ -747,7 +746,6 @@ There's also a pod here that you can thin and activate. Going in will take you t
 However, now that you activated the pod, head back down to where you found the pod to see that a hidden room opened, and in there are **Dog Tags (1/3)**. Be EXTRA sure to grab these going for [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), it's vital for your success.
 
 There's also an enclosed room with a tram inside of it containing  **Gremlin Delta**. To get to him, we have to go to the top area.
-<br>
 <br>
 
 **Top Area**
@@ -793,13 +791,11 @@ Now the fight itself is rather easy. Just watch where he throws thinner and only
 _On a New Game, redeem or defeat Petetronic without taking damage nor spinning more than 20 times_
 </pre></big>
 
-Once he's done with, hop through and enjoy your paint/thinner upgrade, as well as **Extra Content - Space Voyage (20/50)**!
-<br>
-<br>
+Once he's done with, hop through and enjoy your paint/thinner upgrade!
 
 ## Part 5 - Pirates of Wasteland
 <br>
-### Mean Street 3
+### Mean Street 3 & OsTown 3
 _You can return to this area later_
 
 **New Items for Sale**
@@ -809,7 +805,8 @@ _You can return to this area later_
 **Animatronic Goofy's Torso (if missed)** - Emporium (1000 E-Tickets)<br>
 **Animatronic Goofy's Arm (if missed)** - Emporium (1000 E-Tickets)<br>
 **Extra Content - Mickey Faces III (21/50)** - Emporium (200 E-Tickets)<br>
-**Special Pin - Tomorrow City (9/48)** - Emporium (200 E-Tickets)<br>
+**Special Pin - Tomorrow City (10/48)** - Emporium (200 E-Tickets)<br>
+**TV Sketch Upgrade (2/3)** - Emporium (100 E-Tickets)<br>
 **Health Upgrade (1/5)** - Ice Cream Parlor (250 E-Tickets)<br>
 <br>
 <br>
@@ -817,11 +814,194 @@ _You can return to this area later_
 **Available Side Quests**<br>
 _Note: these side quests will expire once you enter the next action stage._
 
-Detective Mickey II - Horace (Reward: **Power Spark (13/42)**)<br>
+Detective Mickey II - Horace (Reward: **Power Spark (13/42)** and **Special Pin - Symphony Sunflower (11/48)**)<br>
 Bunny Roundup II - Big Bad Pete (Reward: **Power Spark (14/42)** and E-Tickets)<br>
 <br>
 
+Welcome back to Mean Street, and Markus has been kidnapped! Oswald will watch how you deal with them to pass judgement on you. 
+
+If you use **Thinner** to dispose of the Spatters, Oswald will chastize you for brutally killing the enemy and you'll be left with nothing.
+If you use **Paint** to befriend the Spatters, Oswald will be rather pleased with your work and even give you **a Power Spark (15/42)**. Needless to say, it's always better to use paint in this situation.
+
+Now head to the center of town and free **Gremlin Markus (21/31)**. Markus is **mandatory** to free and as such is the only Gremlin [The Thinner Path (50)](https://retroachievements.org/achievement/596198) is allowed to free. Enjoy it while you can!
+
+Markus will return to the Penny Arcade and will require a whopping **10 Power Sparks** to power up the Ventureland Projector Screen. Luckily, you should have enough right then and there to power it just like that. However, don't be too hasty to leave Mean Street (and by proxy OsTown) so soon.
+
+**Town Hall**
+
+Head to Pete to have him reward you for dealing with Petetronic. If you derezzed the guy, he'll begrudgingly pay you a few E-Tickets but he's not too happy about it. You'll also get **Special Pin -  Defeated Petetronic Pin (12/48)** for your troubles.
+
+If you helped get his head on straight and used paint, Pete will be quite happy and give you some E-Tickets, **a Power Spark (16/42)** and **Special Pin - Redeemed Petetronic Pin (12/48)**.
+
+Now Pete will give you **Bunny Roundup II** but also talk about his other cousin out in ventureland, **Pete Pan** losing his courage. Remember that for later!
+<br>
+
+**Detective Agency**
+
+Feel free to ignore if you're on  [The Thinner Path (50)](https://retroachievements.org/achievement/596198) unless you want to do **Detective Mickey II**. (If you picked up the **Dog Tags** but are trying to do [The Thinner Path (50)](https://retroachievements.org/achievement/596198), avoid this area entirely.)
+
+Head to Horace's Detective Agency.  He'll give you **Detective Mickey II**, and your case will be in OsTown this time! Do it if you want to keep collecting the **Power Sparks and Special Pin - Symphony Sunflower**. 
+
+If you collected the **Dog Tags**, which you should have done if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), Horace will be happy to finally have a lead, and give you **a Power Spark (17/42)** and  **Special Pin - Mystery Solved (13/48)**.
+
+Horace will have a NEW case he's working on. Moody's cousin, **Rigger Greene**, has gone missing, and it's up to the Detective Agency to find him. And by the Detective Agency, it of course mean's you.
+<BR>
+
+**The Usher**
+
+Redeem your rewards at the Usher to get the **Cartoon - The Mad Doctor (2/2)** and **the Final TV Sketch Upgrade (3/3)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676305.png">
+
+<big><pre>
+[TV Maniac (5)](https://retroachievements.org/achievement/596190)
+_Upgrade the TV Sketch three times_
+</pre></big>
+<br>
+
+**OsTown**
+
+You'll be back here if you try to get **Damien Salt** and  **Henrietta** together. If you're planning on doing so, feel free to come back once you visited Ventureland to save you the hassle of doing multiple trips through the projectors.
+
+First, if you got all his parts, head to **Animatronic Goofy** to get him back together again. He'll be real glad to get his feet back on the ground and cleaning the place up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676256.png">
+
+<big><pre>
+[A-Hyuck! (10)](https://retroachievements.org/achievement/596141)
+_Return all of the Animatronic parts to Goofy_
+</pre></big>
+<br>
+
+Animatronic Goofy will get straight back to work, and even unlocking **Ortensia's House**. Head inside to find **Ortensia's Locket** alongside some crying Bunny Children. You'll get immediately stopped by Goofy when you exit, who will tell you that the Museum Lady has been trying to buy it off Oswald for a while. You can either sell it to Laralee for 250 E-Tickets or you can do the right thing and give it to Oswald for **a permanent Health Upgrade (2/5)**.
+
+**Detective Mickey II** also takes place here, the footprints lead behind Mickey's house. Remember to paint em all to get it for free and get your **Power Spark**
+
+Anyhow, if you're done with your chores in Mean Street and OsTown, feel free to hop inside the projector and grab **Film Reel - Jungle Rhythm Part I (17/36).**
+<br>
+
+### Ventureland 1
+_You can return to this area later_
 
 
+**Items for Sale**
 
 
+**Extra Content - Mickey Spill (22/50)** - Tiki Hut (200 E-Tickets)<br>
+<br>
+<br>
+
+This is where you need to start being **extremely** cautious with how you approach this, as it can lock you out of plenty of achievements for this run, and it all hinges on **Damien Salt** and your choice on how you interact with **Hook's Machine.**
+
+**Hook's Machine** is a machine found on Skull Island, which is the stage before the boss of this world. If you decide to repair it, the pirates will leave and other toons will take their place, offering new side quests, pins, and access to the **Hut Shop** (not to be confused with the **Tiki Hut**). The **Hut Shop** is guarded by a pirate leaning on the door who won't leave until the owner returns, and is vital for [Healthy Mouse (10)](https://retroachievements.org/achievement/596159), as it contains a health upgrade for sale that becomes **permanently locked out** if you choose to ignore the machine.
+
+**If you are planning on ignoring Hook's Machine, BE CAREFUL WHEN GIVING ANY MORE FILM REELS TO THE USHER. The 28th Reel Reward is a Health Upgrade that is only available ONCE PER SAVE FILE, making [Healthy Mouse (10)](https://retroachievements.org/achievement/596159) PERMANENTLY unavailable for that entire Save File, and you'll have to restart from a new Save File.**
+
+And then comes the case of **Damien Salt** who's quest for romance influences not one, not two but **three** different collectibles (as stated in the **General Info** tab in this guide), as well as 2 entire cutscenes depending on if you give him Ice Cream or the Flower Bouquet. 
+
+Two of these collectibles are available if you ignore the machine (**1 Silver Pin** if you don't get them together and **2 Silver Pins** if you do get them together) and **a Special Pin** is available if you fix the machine and get **Damien and Henrietta** together.
+
+**If you are planning on giving Damien Salt the Ice Cream, do not fix Hook's Machine. There is no reward to having Henrietta reject Damien Salt and having the Pirates leave Ventureland. YOU ARE JUST GIVING YOURSELF AN ADDITIONAL PLAYTHROUGH FOR MASTERY.**
+
+On a lighter note, Ventureland is excellent for farming E-Tickets. There's loads of Toon Foliage that when spun gives out white (10 E-Tickets) and green (30 E-Tickets) E-Tickets, giving you roughly 500 E-Tickets per visit. It is recommend to use this time to go for [E-Ticket Hoarder (5)](https://retroachievements.org/achievement/596152) and buy yourself the **Upgrades, Pins, Power Sparks and Extra Content** you couldn't afford beforehand.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676267.png">
+
+<big><pre>
+[E-Ticket Hoarder (5)](https://retroachievements.org/achievement/596152)
+_Collect 3,000 E-tickets_
+</pre></big>
+<br>
+
+While collecting E-Tickets, you'll most likely encounter a stray **Power Spark (18/42)** behind the entrance projector, and another stray **Power Spark (19/42)** behind the tree house.
+
+Finally, let us continue with the story. Head to Mr. Smee as he's crying to have access to everything else. Get the compass from Scurvy Pat (by either paying him or getting his Treasure in the Tree House.) and the ship wheel from Tiki Sam by getting his masks.
+
+Now all that's left is you and **Damien Salt**. Damien wants to get with **Henrietta** (the cow in the center) and he needs your help to do so. You have 2 options now. **Ice Cream** or **Flowers**.
+
+To get Ice Cream, simply go to the Ice Cream Parlor on Mean Street and buy one from Paulie. **HOWEVER**, even if you're planning on giving Ice Cream to Damien for him to give to Henrietta, it's still recommended that you prepare the Flower Bouquet because you can collect **3 Special Pins** by preparing it.
+
+To get the Flower Bouquet,  head to OsTown and head to Clarabelle\'s house. You can also do everything stated in the OsTown part of the section above if you chose to wait to do it in one trip. Clarabelle will need 3 Flowers scattered throughout OsTown to make a bouquet for Henrietta (one is in the hidden cave behind Clarabelle's house, one is under Clarabelle's garden and one is in the hidden cave next to the Gag Factory). You can also go to Mean Street to find the flowers by thinning the foliage, but it's just way longer and offers the exact same rewards.
+
+Give the flowers to Clarabelle to get the **Flower Bouquet** and **Special Pin - Mickey Mum (14/48), Special Pin - Swamp Iris Pin (15/48), Special Pin - Sparkle Daisy Pin (16/48)**.
+
+Head back to **Damien Salt**.
+
+If you give him **Ice Cream**, you will recieve the cutscene of Damien being rejected, and you will have to purchase the Figurehead for 50 E-Tickets.
+
+If you give him the **Flower Bouquet**, you will receive the cutscene of Damien and Henrietta getting together, **Special Pin - Ventureland Romance (17/48)** and the chest that Damien was guarding, which holds **a Gold Pin (8/20)**.
+
+Head back to Smee and he'll open the way forward for you. As you exit, be sure to talk to **Animatronic Daisy** to see her cutscene, then hop inside the projector and nab **Film Reel - Castaway Part I (18/36)**.
+<br>
+### Tortooga
+_You can return to this area later_
+
+Avast! Tortooga has seen better days, but there's plenty to do and grab. 
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676284.png">
+
+<big><pre>
+[Make Way, Landlubbers! Make Way! (5)](https://retroachievements.org/achievement/596169)
+_Reach Tortooga_
+</pre></big>
+<BR>
+
+First, make your way to the opposite side to grab **Beluga Billy's Bag**. It's heavier than a normal bag, and for good reason: his stuff has been swapped with rocks! So Billy tasks you with freeing the prisoner who took his stuff and getting it back, but not before uttering a fun little reference to a certain legendary classic and handing you **the Watch Sketch (1/3)**, along with **Special Pin - Watch Pin (18/48)**.
+
+As you make your way to the Jail, notice the toon wood walls next to them. Behind one is **Gremlin Marc (22/31)** who will shut down the valves preventing the blotlings from respawning. Inside the Jail there are 3 prisoners. As such, there are 3 keys to find. One key is in the chimney of the Jail, one is under the ramp near the toon wood walls, and one is on top of the Governor's Building. 
+
+Scallywag Gabe (the leftmost prisoner) will task you with lighting the lanterns in Tortooga, rewarding you with **a Bronze Pin (12/20)**.
+
+Cutpurse Tycho (the middle prisoner) will enable you to go down the well, activating a gear and rewarding you with **another Bronze Pin (13/20)**.
+
+Ruffian Branderson (the rightmost prisoner) will actually open the way to where **Beluga Billy's Belongings** are. The puzzle is rather annoying, but simply use the stop watch to raise all 4 pillars in time and spin the gear to activate the mechanism, giving you Billy's Stuff. The suits of armour contain free watch sketches, but if you run out, Billy sells you more for 10 E-Tickets a pop.
+
+Once you get Billy's stuff, give it back to him and he'll open the way to the Jungle. Hop in and grab **Film Reel - Jungle Rhythm Part II (19/36)**.
+<br>
+
+### Jungle
+_You cannot return to this area_
+
+Welcome to the Jungle! There are no fun and games!
+
+Here you'll be introduced to the last Beetleworx type: **the Basher**. They're not hard to deal with, just dodge and hit after thinning their outer shell.
+
+There are a plethora of things to do, so first make your way to **Gentleman Starkey** while taking care of as many enemies as you can. Starkey will comment how he'll open the way back for you if you could find the 3 Pirate Symbols in the Jungle. He'll also mention how he'll make it worth your while if you also took care of the enemies in the Jungle.
+
+There are 2 other things you can do: Find all the red gems and paint in all the lanterns. There are 3 Lanterns in total, and painting them all will reveal **Gremlin Buzz (23/31)** trapped in a ledge above near the third lantern. Buzz will permanently shut off and drain the thinner river, allowing safe passage in there.
+
+If you don't save Buzz, you can manually drain the river yourself, albeit for a limited amount of time. Inside the thinner river is a thinned out chest containing **a Gold Pin (9/20)**.
+
+Now, what about those red gems? There are 5 in total:
+
+- One is near the entrance projector, attainable by thinning the wall near and going up near some Spladooshes.
+- One is in a thinnable cove next to Starkey
+- One is on top of a tree, you need to jump on the palm trees near the brown door to get them.
+- One is near Hangman's Tree
+- One is on a boat in the thinner river
+
+All that's need to be done is to head to the giant stone heads and paint in/insert all the gems remaining to get access to the well above! And inside the well is **Animatronic Daisy's Right Arm (1/4)**!
+
+The three symbols are as follows:
+- One is behind Hangman's Tree
+- One is near Starkey, next to the brown door
+- One is to the right of the well, above the giant stone heads.
+
+Once you've done all that, return to Starkey and he'll open the way back. But he'll still want you to deal with the hostiles! It's recommended you do, because you get nothing if you don't take care of them all. But if you're in a hurry, you can get out. Otherwise, Starkey will commend you for your fighting prowess and tag along back to Hangman's Tree with you. 
+
+The moment you head inside Hangman's Tree, you will not be able to go out. So if you have everything, head inside and grab **Film Reel - The Whalers (20/36)**.
+<br>
+
+### Tortooga (revisit)
+_You cannot return to this area_
+
+Welcome back to Tortooga! Depending on how you handled the Jungle, there should be 2 states in which Tortooga should be in:
+
+If you **defeated all the Hostiles in the Jungle**, the former prisoners and Billy will have retaken Tortooga, making it 100% Safe with no enemies whatsoever. Gentleman Starkey will be by the exit, and offer you the **Special Pin - Pirate Hero Pin (19/48)**.
+
+If you **didn't defeat the Hostiles in the Jungle**, Tortooga will be overrun with enemies, including your first encounter with **Red Eyed Blotlings**. These guys are harder versions of the other blotlings, taking way more Paint/Thinner to deal with them. Beluga Billy will be stuck on the Governor's House but will still open the way forward.
+
+Also, head back to the hut where you first met Beluga Billy, inside will be **Animatronic Daisy's Right Leg (2/4)**.
+
+Head inside the projector to **Pirate Voyage** and grab **Film Reel - Castaway Part II (21/36)**.
