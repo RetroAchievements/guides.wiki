@@ -32,6 +32,10 @@ Many of the 'missables' are battle specific achievements. Meaning use character 
 
 This game offers what can just considered as 'side-missions' by the form of "Bounties". Since as you will find out in the game Elk is a bounty hunter by profession so of course you can hunt out some bounties. And just like you'd probably figured by now that there are missable achievements for bounties as well. These I believe would just be best to list them accordingly in order on when they can be obtained. Best choice though to not miss these is to just check the bounty offices often as you can. And some of them require you to complete part 1 before later in the story when part 2 or part 3 will become available, so just be sure to check often. 
 
+### General/Story Achievements
+
+Like many other RPGs this game has it's fair share of limited time events that are unlockable at certain points in the story. Many of these I put in the section of general or story missables. I have tried to keep them in order the way I received them in hopes to keep it easy for the player as well. 
+
 # 3) Gameplay
 
 ### Tactical Battles
