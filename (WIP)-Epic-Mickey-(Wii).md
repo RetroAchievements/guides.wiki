@@ -15,17 +15,22 @@ WIP Guide for Epic Mickey (Wii)
 
 ## General Info
 
-Epic Mickey is a platformer-puzzle game that defines itself by a "morality" system. The actions you take in this game will affect certain events later throughout your playthrough. As such, it goes without saying that **you can NOT 100% this game with only 1 playthrough.** Due to the strict linearity of this game, there are also a lot of missable achievements that the player can accidentally skip over without realizing it. This game is absolutely LITTERED with points of no return, so it's up to the player to be absolutely sure that they themselves are ready before they leave an area. Of course, there are exceptions to this, of which this guide will make evident.
+### ***Game Synopsis***
 
-***Why 4 Playthroughs?***
+Epic Mickey is a puzzle-platforming game that defines itself by a "morality" system. The actions you take in this game will affect certain events later throughout your playthrough. As such, it goes without saying that **you can NOT 100% this game with only 1 playthrough.** Due to the strict linearity of this game, there are also a lot of missable achievements that the player can accidentally skip over without realizing it. This game is absolutely LITTERED with points of no return, so it's up to the player to be absolutely sure that they themselves are ready before they leave an area. Of course, there are exceptions to this, of which this guide will make evident.
+<br>
 
-You might be looking at the stats above and asking yourself "4 playthroughs for every achievement? That's probably an exaggeration due to the missable achievements". Unfortunately, no. There are 2 culprits as to this.
+### ***Why 4 Playthroughs?***
+(redo this, too messy)
 
-[The Thinner Path (50)](https://retroachievements.org/achievement/596198) and [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) are the first, requiring to do both routes on fresh new save files. To 100% the game, you must also do the routes on the same file to get every pin, thinner upgrade, etc... So that's 3 playthroughs right out the gate. 
+### ***Why so many missable Achievements?***
 
-The biggest one, however, is [Silver Mouse (50)](https://retroachievements.org/achievement/596186). Without taking into consideration the 2 achievements mentioned above, to 100% the game on one single save file, you have to play the game **3** times, and that's thanks to one simple factor: **Damien Salt**.
+### ***Recommended Controls***
 
-Damien Salt is an NPC in Ventureland who ends up splitting the game in 3, locking out 4 pins behind your choices. A special pin if you get him and Henrietta together, but have the Pirates leave Ventureland by fixing Hook's machine, 2 Silver Pins if you get him and Henrietta together and have the Pirates stay in Ventureland by ignoring the machine, and 1 Silver Pin if you DON'T get him and Henrietta together and have the Pirates stay in Ventureland.
+### ***What is New Game+?***
+
+### ***What are the criteria for the 2 Achievements that cannot be done on New Game+?***
+
 
 ## 1st Playthrough Guide
 
@@ -587,7 +592,7 @@ _You can return to this area later._<br>
 **Power Spark (9/42)** - Emporium (50 E-Tickets)<br>
 **Power Spark (10/42)** - Emporium (100 E-Tickets)<br>
 **Power Spark (11/42)** - Emporium (150 E-Tickets)<br>
-**Power Spark (12/42)** - Emporium (200 E-Tickets)<br>
+**Power Spark (12/42)** - Emporium (200 E-Tickets, **PURCHASABLE MULTIPLE TIMES**, but will still only be counted as 1 for the purpose of this guide, but will add to your counter regardless. Do this if you don't feel like doing the quests and have E-Tickets to burn.)<br>
 **Extra Content - Mickey Faces II (16/50)** - Emporium (200 E-Tickets)<br>
 **Extra Content - Thinner Falls (17/50)** - Emporium (200 E-Tickets)<br>
 <br>
@@ -708,7 +713,7 @@ _You can return to this area later_<br>
 
 Welcome to the Square of Tomorrow!
 
-Tomorrow Square holds a few optional things to get, but it's a pretty straightforward level. All you need to do is power up the People Mover to open the way to Space Voyage. Make your way to the ramp to find **Gremlin Apollo (15/31)** who will tell you how to power the People Mover. 
+Tomorrow Square holds a few optional things to get, but it's a pretty straightforward level. All you need to do is power up the People Mover to open the way to **Space Voyage**. Make your way to the ramp to find **Gremlin Apollo (15/31)** who will tell you how to power the People Mover. 
 
 **Note:** In the chests near the TV Pads will always lie TV Sketches, so make sure to break them even if you're not planning on doing it.
  
@@ -792,7 +797,7 @@ The fight itself is rather easy. Just watch where he throws thinner and only spi
 _On a New Game, redeem or defeat Petetronic without taking damage nor spinning more than 20 times_
 </pre></big>
 
-Once he's done with, hop through and enjoy your paint/thinner upgrade!
+Once he's done with, hop through and enjoy your paint/thinner upgrade, as well as  **Extra Content - Space Voyage (20/50)**
 
 ## Part 5 - Pirates of Wasteland
 
@@ -824,7 +829,7 @@ Welcome back to Mean Street, and Markus has been kidnapped! Oswald will watch ho
 If you use **Thinner** to dispose of the Spatters, Oswald will chastize you for brutally killing the enemy and you'll be left with nothing.
 If you use **Paint** to befriend the Spatters, Oswald will be rather pleased with your work and even give you **a Power Spark (19/42)**. Needless to say, it's always better to use paint in this situation.
 
-Head to the center of town and free **Gremlin Markus (21/31)**. Markus is **mandatory** to free and as such is the only Gremlin [The Thinner Path (50)](https://retroachievements.org/achievement/596198) is allowed to free. Enjoy it while you can!
+Head to the center of town and free **Gremlin Markus (21/31)**. Markus is **mandatory** to free and as such is the only Gremlin [The Thinner Path (50)](https://retroachievements.org/achievement/596198) is allowed to free. Enjoy it while you can! Markus will also give you **a Power Spark (20/42)** for freeing him.
 
 Markus will return to the Penny Arcade and will require a whopping **10 Power Sparks** to power up the Ventureland Projector Screen. Luckily, you should have enough right then and there to power it just like that. However, don't be too hasty to leave Mean Street (and by proxy OsTown) so soon.
 
@@ -832,7 +837,7 @@ Markus will return to the Penny Arcade and will require a whopping **10 Power Sp
 
 Head to Pete to have him reward you for dealing with Petetronic. If you derezzed the guy, he'll begrudgingly pay you a few E-Tickets but he's not too happy about it. You'll also get **Special Pin -  Defeated Petetronic Pin (12/48)** for your troubles.
 
-If you helped get his head on straight and used paint, Pete will be quite happy and give you some E-Tickets, **a Power Spark (20/42)** and **Special Pin - Redeemed Petetronic Pin (12/48)**.
+If you helped get his head on straight and used paint, Pete will be quite happy and give you some E-Tickets, **a Power Spark (21/42)** and **Special Pin - Redeemed Petetronic Pin (12/48)**.
 
 Pete will give you **Bunny Roundup II** but also talk about his other cousin out in ventureland, **Pete Pan** losing his courage. Remember that for later!
 <br>
@@ -843,7 +848,7 @@ Feel free to ignore if you're on  [The Thinner Path (50)](https://retroachieveme
 
 Head to Horace's Detective Agency.  He'll give you **Detective Mickey II**, and your case will be in OsTown this time! Do it if you want to keep collecting the **Power Sparks and Special Pin - Symphony Sunflower**. 
 
-If you collected the **Dog Tags**, which you should have done if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), Horace will be happy to finally have a lead, and give you **a Power Spark (21/42)** and  **Special Pin - Mystery Solved (13/48)**.
+If you collected the **Dog Tags**, which you should have done if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), Horace will be happy to finally have a lead, and give you **a Power Spark (22/42)** and  **Special Pin - Mystery Solved (13/48)**.
 
 Horace will have a NEW case he's working on. Moody's cousin, **Rigger Greene**, has gone missing, and it's up to the Detective Agency to find him. And by the Detective Agency, it of course mean's you.
 <BR>
@@ -914,7 +919,7 @@ _Collect 3,000 E-tickets_
 </pre></big>
 <br>
 
-While collecting E-Tickets, you'll most likely encounter a stray **Power Spark (22/42)** behind the entrance projector, and another stray **Power Spark (23/42)** behind the tree house.
+While collecting E-Tickets, you'll most likely encounter a stray **Power Spark (23/42)** behind the entrance projector, and another stray **Power Spark (24/42)** behind the tree house.
 
 Finally, let us continue with the story. Head to Mr. Smee as he's crying to have access to everything else. Get the compass from Scurvy Pat (by either paying him or getting his Treasure in the Tree House.) and the ship wheel from Tiki Sam by getting his masks.
 
@@ -931,6 +936,14 @@ Head back to **Damien Salt**.
 If you give him **Ice Cream**, you will recieve the cutscene of Damien being rejected, and you will have to purchase the Figurehead for 50 E-Tickets.
 
 If you give him the **Flower Bouquet**, you will receive the cutscene of Damien and Henrietta getting together, **Special Pin - Ventureland Romance (17/48)** and the chest that Damien was guarding, which holds **a Gold Pin (8/20)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676319.png">
+
+<big><pre>
+[Ventureland Romance (5)](https://retroachievements.org/achievement/596204)
+_Make Damien Salt and Henrietta become a very happy couple_
+</pre></big>
+<br>
 
 Head back to Smee and he'll open the way forward for you. As you exit, be sure to talk to **Animatronic Daisy** to see her cutscene, then hop inside the projector and nab **Film Reel - Castaway Part I (18/36)**.
 <br>
@@ -1115,8 +1128,8 @@ _You can return to this area later_
 **Animatronic Daisy's Left Arm (if missed)** - Tiki Hut (1000 E-Tickets)<br>
 **Animatronic Daisy's Right Arm (if missed)** - Tiki Hut (1000 E-Tickets)<br>
 **Watch Sketch Upgrade (2/3)** - Tiki Hut (500 E-Tickets)<br>
-**Extra Content - Thinner Pump (21/50)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
-**Special Pin - Pirates of the Wasteland (22/48)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
+**Extra Content - Thinner Pump (25/50)** - Hut Shop (200 E-Tickets, only if the Pirates left.)<br>
+**Special Pin - Pirates of the Wasteland (22/48)** - Hut Shop (200 E-Tickets, only if the Pirates left.)<br>
 **Health Upgrade (3/5)** - Hut Shop (400 E-Tickets, only if the Pirates left.)<br>
 <br>
 
@@ -1136,7 +1149,7 @@ If **Damien Salt** became **Henrietta's** lover, they will instead want to move 
 
 Welcome back to Ventureland. As you can see, the pirates went back home! Before leaving, however, Smee will thank you for making their home safe again and award you **Animatronic Daisy's Left Arm (4/4)** before leaving.
 
-The pirates, however, left a *mess* in their leave, and all the plants are thinned out! A male cow by the name of **Botanist DarVin** will be particularly upset by this, and it's up to you to clean up their mess. Paint in 33 of the 40 plants and return to Darvin in under 2 minutes and 30 seconds to nab yourself both an achievement, some E-Tickets AND **a Power Spark (24/42)**.
+The pirates, however, left a *mess* in their leave, and all the plants are thinned out! A male cow by the name of **Botanist DarVin** will be particularly upset by this, and it's up to you to clean up their mess. Paint in 33 of the 40 plants and return to Darvin in under 2 minutes and 30 seconds to nab yourself both an achievement, some E-Tickets AND **a Power Spark (25/42)**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676341.png">
 
@@ -1144,7 +1157,15 @@ The pirates, however, left a *mess* in their leave, and all the plants are thinn
 [Speedy Painter (5)](https://retroachievements.org/achievement/596189)
 _In Ventureland, starting at 40 thinned out plants, complete Botanist Darvin's quest by painting at least 33 plants in under 2 minutes and 20 seconds_
 </pre></big>
-<br>Darvin will also ask you to paint the plants in Bog Easy. Do it and return to him to get another achievement and **another Power Spark (25/42)**
+<br>Darvin will also ask you to paint the plants in Bog Easy. Do it and return to him to get another achievement and **another Power Spark (26/42)**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676342.png">
+
+<big><pre>
+[Bog Easy Plants Restored (3)](https://retroachievements.org/achievement/596146)
+_Return to Botanist Darvin after restoring the plants in Bog Easy_
+</pre></big>
+<br>
 
 
 There's quite a bit more to do in this state with all the new NPCs around, as well as the **Hut Shop** being open for that nifty **Health Upgrade**, the **Extra content** and **the Special Pin**.
@@ -1155,11 +1176,11 @@ If you **DIDN'T** get **Henrietta** and **Damien** together, you get nothing. It
 
 There is also **Jim the Puzzled** who will offer you a set of 3 Riddles. The first riddle requires you to shoot paint in the Tiki mask ontop of the Tiki Hut, netting you some E-Tickets as a reward. The second requires you to thin the clock at the Mean Street Train Station and pick up a candle from a door that opened underneath. The third requires you to go to Louis' Shack in Bog Easy (the next area you unlock) and talk to his radio. Returning to Jim after the third puzzle will net you some more E-Tickets and **a Gold Pin (11/20)**.
 
-Finally, there is **William** who will offer you **a Power Spark (26/42)** if you freed **Gremlin Buzz** from captivity in the Jungle.
+Finally, there is **William** who will offer you **a Power Spark (27/42)** if you freed **Gremlin Buzz** from captivity in the Jungle.
 
 <br>
 
-Regardless of the state Ventureland finds itself, you can now repair **Animatronic Daisy** (the part Smee would've given you is for sale in the Tiki Hut). Repair her and she'll be really grateful, and offer you **Special Pin - Animatronic Daisy Pin (24/48)** as well as **a Power Spark (27/42)**.
+Regardless of the state Ventureland finds itself, you can now repair **Animatronic Daisy** (the part Smee would've given you is for sale in the Tiki Hut). Repair her and she'll be really grateful, and offer you **Special Pin - Animatronic Daisy Pin (24/48)** as well as **a Power Spark (28/42)**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676314.png">
 
@@ -1179,5 +1200,490 @@ _Return the scrapbook to Daisy at Ventureland_
 </pre></big>
 <br>
 
+Lastly, **Gilda** will be in the area wanting for you to complete another Time Trial, but this time you have your trusty **Watch Sketch**. Beat her to get another **Power Spark (29/42)** and an achievement for beating the alloted time below.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676299.png">
 
+<big><pre>
+[Running Through the Jungle Leaves (3)](https://retroachievements.org/achievement/596184)
+_In VentureLand, finish Gilda's race before the timer goes below 0:05_
+</pre></big>
+<br>
+
+Feel free to leave whenever you are ready.
+
+### <ins>Mean Street 4
+_You can return to this area later_
+
+**New Items for Sale**
+
+**Extra Content - Mickey Faces IV (26/50)** - Emporium (200 E-Tickets)<br>
+**Extra Content - Blot Roar (27/50)** - Emporium (200 E-Tickets)<br>
+<br>
+
+**Available Side Quests**<br>
+_Note: these side quests will expire once you enter the next action stage._
+
+Detective Mickey III - Horace (Reward: **Power Spark (30/42)**)<br>
+Bunny Roundup III - Big Bad Pete (Reward: **Power Spark (31/42)**)<br>
+<br>
+
+Arriving at Mean Street will show you a miniature cutscene of some Bunny Children running away holding 3 **Power Sparks**. Simply spray them with Paint or Thinner to get the Bunny Children to drop the **Power Sparks (34/42)**. Additionally, these bunny children count towards Bunny Roundup III! What a deal!
+
+Markus will also demand **15 Power Sparks** to open the final Projector to Bog Easy, which you should have enough for.
+<br>
+
+**Town Hall**
+
+Head towards Big Bad Pete and if you freed the **Sprite**, he'll be really happy and offer you **a Power Spark (35/42)** and **Special Pin - Hook VS Pete Pan Pin (21/48)**, of which this guide will count as the alternative to the **Special Pin - Captain Hook Pin** because of the unknown effects this may cause on [The Thinner Path (50)](https://retroachievements.org/achievement/596198).
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676294.png">
+
+<big><pre>
+[Pete Pan's Questline (5)](https://retroachievements.org/achievement/596179)
+_Free the Sprite and then return to Big Bad Pete in Mean Street to receive the "Hook vs. Pete Pan Pin"_
+</pre></big>
+<br>
+Pete will have you do one final task: find the old **Colonel Pete Film Reel** hidden in the **Lonesome Manor**. Of course, he'll also offer the **Bunny Roundup III** job for that extra  **Power Spark**
+<br>
+**Detective Agency**
+
+Returning to Horace after finding and freeing **Rigger Greene** will have Horace give you **a Power Spark (36/42)**. Greene will also be in OsTown next to Moody. 
+
+Horace will give you **Detective Mickey III** for that other  **Power Spark** but also give you the last case he's working on: The Murders of Lonesome Manor. There is a hatchet hidden away that would provide evidence to the murders that happened there, and it's up to you to find it.
+<br>
+
+**The Usher**
+
+Talk to the Usher to receive, if you collected every **Film Reel** so far, **a Gold Pin (12/20)** and **a Watch Sketch Upgrade (3/3)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676263.png">
+
+<big><pre>
+[Bullet Time Mickey (5)](https://retroachievements.org/achievement/596148)
+_Upgrade the Watch Sketch three times_
+</pre></big>
+<pr> 
+
+When all is said and done, head into the projector to grab **Film Reel - Lonesome Ghosts Part I (23/36)**.
+<br>
+
+### <ins>Bog Easy 1
+_You can return to this area later_
+
+Welcome to Bog Easy. If you're wondering why it's called that, it's because it's based on New Orleans Square, and New Orleans is often called "Big Easy". Little fun fact for you for reading this guide.
+
+You'll be welcomed by a few friendly haunts who want you to cause a bit of mischief and chaos in exchange for letting you through to the **Lonesome Manor** proper. But first, head inside the **Sunken Steamer** to find a **Courage Badge**.  You have 2 options to proceeding:
+<br>
+
+**Vaccuum-Proof Haunts (Ghost route)**
+
+This route is ONLY recommended for the achievement. The other route gives much more benefits, whilst this one only really provides you with some E-Tickets and an Achievement.
+
+Ian will show up outside the Steamer and offer to buy the **Courage Badge** for a hefty sum. Do so, and you're locked on this route. Head to Bog Easy square to find **Gilbert** readying to scare **Louis** at his shack. Thin the lanterns and watch Gilbert scare Louis stiff. Boy, was that a great scare! Gilbert will be satisfied and open the way to **Lonesome Manor**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676278.png">
+
+<big><pre>
+[I Am Afraid of Ghosts (2)](https://retroachievements.org/achievement/596163)
+_Let Gilbert spook Louise in Bog Easy_
+</pre></big>
+<br>
+
+**Bravery within cowards (Townsfolk route)**
+
+Do not sell the badge to Ian. Head to Bog Easy Square and talk to **Metairie**, who will tell you that she can open the way to you only if you help 2 of the guys regain their courage. 
+
+**Bertrand**, who stands near the way you just came, will ask you to light the lanterns in the Square. Doing so will have him be thankful to you and offer you free paint/thinner refills whenever you need.
+
+**Louis**, who is at his shack, will ask that you bring him his medal that he lost to regain his courage. Give it to him, and he'll offer you free health whenever you need.
+
+Once you help the boys become brave again, Metairie will reward you with the way forward and **a Gold Pin (13/20)** for your troubles
+<br>
+
+Before leaving though, there's a few housekeeping matters to attend to. Near the entrance to Bog Easy Square, you'll find **Ian** lounging on an island connected by some bridges. Talk to him and he'll ask for your help recovering a **Runaway Book**. The book is in the Bog Easy shop (the building with the staircases). Return to **Ian** and he'll task you to give it to **Madame Leona**.
+
+There are also a few hidden **Power Sparks**. On top of the building where Millicent is knocking on the door will be a stray **Power Spark (37/42)**. Near the projector screen to the left, behind a building will be another stray **Power Spark (38/42)**. There is also **Extra Content - Lonesome Manor Passage (28/50)** near Louis' Shack.
+
+be sure to talk to **Animatronic Donald** to activate and get the cutscene of first meeting him. 
+
+Finally, **Gabriel** will be in front of the projector and have a request for you. If you helped the townsfolk, he will ask you to repair the **Pipe Organ** inside the Lonesome Manor so the ghosts can go home. Likewise, if you helped **Gilbert** scare **Louis**, he will ask you to break the Organ so the ghosts can have an excuse to stay and scare the townsfolk.
+
+This will change the state of Bog Easy upon your return, in the same vein as **Hook's Machine** in Ventureland. However, **it is always better to have the ghosts leave Bog Easy when going for Completion**.
+
+The rewards for the sidequests should the ghosts stay in Bog Easy will be nothing more than E-Tickets, whereas the rewards from the sidequests where they do leave will give you access to **pins**, achievements and the **Bog Easy Shop**. 
+
+If for some reason you decide to ignore or destroy the **Pipe Organ**, you will get absolutely nothing of value and may even lock yourself out of a few achievements. **Do not redeem any more Film Reels at The Usher if you decide to ignore/wreck the Pipe Organ**. 
+
+Head into the projector screen and grab **Film Reel - Lonesome Ghosts Part II (24/36)**.
+<br>
+
+### <ins>Graveyard
+_You cannot return to this area_
+
+Welcome, foolish mortal, to the Haun- I mean the **Lonesome Manor**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676310.png">
+
+<big><pre>
+[The Lonesome Manor (5)](https://retroachievements.org/achievement/596195)
+_Reach Lonesome Manor_
+</pre></big>
+<br>
+The Graveyard has a few fun things to do but it's still relatively short. Thin the tree holding the Anvil to get access to a passage across the thinner pond, and there will be **a Bronze Pin (16/20)** waiting for you near 2 Spladooshes.
+
+Also read the gravestones if you want some humorous yet gruesome rhymes.
+
+Make your way to the stairs to find yourself face to face with **the Mad Doctor**. He will get angry at you for making it this far, vowing to stop you before flying away. He will leave a chest behind on the upper balcony, and inside will be **an Anvil Sketch (1/3)**, alongside **Special Pin - Anvil Pin (25/48)**.
+
+Whilst you're up there, thin out the 2 windows. Behind one is **Gremlin Neville (25/31)** guarded by a Spladoosh (if the spladoosh explodes, it won't break the cage so don't worry.) Neville will give you an extra Anvil sketch. Behind the other one is **Extra Content - Lonesome Manor II (29/50)**.
+
+Head down and drop an anvil on the button to open the door, head through and grab **Film Reel - The Mad Doctor Part I (25/36)**
+<br>
+
+ ### <ins>Foyer
+_You cannot return to this area_
+
+When entering the Foyer, there are 2 things that you must do ***immediately***. First thing you must do is to thin the wall directly in front of you, between the 2 doorways with beetleworx spawners. Inside is a chest containing  the **History of Colonel Pete** cartoons Big Bad Pete wanted.
+
+Second thing you must do is to hop on the flying tables and thin the giant portrait of Chernabog on top of the entrance to find **Gremlin Haig (26/31)** and **Extra Content -  Lonesome Manor I (30/50)**.
+
+The reason these must be done immediately is as you progress through this stage, they will become inaccessible and you'd have to get them on New Game+.
+
+Now make your way to the **Trapped Ghost**. To free him, just use an anvil on one pressure pad and stand on the other, then spin the jar to free **Screeching Sam**. If you need anvil sketches, destroy the hoppers spawning from the Beetleworx Replicators, they will always drop extra sketches. If you want to stop them from spawning, simply thin out the big red light on the Replicators to shut them down for good.
+
+Sam will then tell you that to get to the next area, you will need to calm down the poltergeists in the Foyer. 2 skulls will then spawn on both sides of the room. All you have to do is paint them in and return to Sam for him to open the way forward. Stairs will shoot up (making the **Colonel Pete Reels** inaccessible), and each skull will stop one table from flying (making **Gremlin Haig** and the **Extra Content** inaccessible).
+
+Sam will thank you and depart, leaving you with some E-Tickets.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676300.png">
+
+<big><pre>
+[Sam Screecher (5)](https://retroachievements.org/achievement/596185)
+_Help the Ghost in the Foyer_
+</pre></big>
+<br>
+
+Alternatively, **Gremlin Haig** will enable you to use a Pressure Pad to temporarily open the way forward, bypassing the need to even free **Screeching Sam**. There's no alternative reward for doing this.
+
+Before leaving, in the left area with the skull lies a chest guarded by Spladooshes that contains **a Silver Pin (12/17)**. (**Reminder**: it's okay if your Silver Pin count isn't the same as this, considering Ventureland. The number behind is only going for tallying the maximum in one run. **Please stay on your path and do not worry. If you have 10 or 11 Silver Pins, you are fine and still maximizing to suit your path**.)
+
+Head to the projector and grab **Film Reel - Haunted House Part I (26/36)**
+<br>
+### <ins>Stretching Room
+_You cannot return to this area_
+
+This is the smallest area in the Manor, as such there's not much to do except list the collectibles. The puzzle is relatively straightforward. Just match the paintings to the original, then move on to a floor above.
+
+Inside the top level of the painting with the 3 explorers lies **Extra Content - The Mad Doctor (31/50)**.
+
+Inside the top level of the painting with the old woman on the gravestone lies **a Gold Pin (14/20)**.
+
+On the second level of the painting with the man on a TNT Barrel has **Gremlin Sydney (27/31)**. Freeing Sydney will have him automatically fix all 3 paintings no questions asked.
+
+Spin the gear in the center when you're done and head to the projector and grab **Film Reel - The Mad Doctor Part II (27/36)**.
+<BR>
+### <ins>Library
+_You cannot return to this area_
+
+There is one thing scarier than ghosts, ghouls and the Blot: **reading.** But you should be fine since you've been reading this guide.
+
+Make your way through the book cases by either maneuvering your way through or by thinning the right wall and entering a hidden room where **Animatronic Donald's Right Leg (1/4)** is located, and paint in the skull to calm the Bookcases down.
+
+You'll come face to face with **Madame Leona**. She'll offer to help you get through her library if you can help restore order to her book cases. She will also ask if you could also get all of her flying books and restore her art collection, although these are optional (but worth doing regardless).
+
+The first Skull will be to your left, accessible by a Pressure Pad on the opposite side of some bookcases. Press the Pressure Pad and go paint in the skull. If you're looking for a quick Speedrun Strat, you can actually just hung the wall the skull is in and do a quick burst of paint to paint it in through the wall. The book cases will then form a staircase that leads to the rafters. We'll go after that later.
+
+The second skull is to your right, in the room with the thinner pool and right next to **Gremlin Jumbo (28/31)**. Painting the skull will stop the bookcases from going haywire and activate a secret shortcut back to **Madame Leona**.
+
+Before you do talk to **Madame Leona**, there's still some other quests worth doing. First, the flying books. There are six flying books in total (**CAUTION**: They can be thinned! Don't do that!), some in the rafters and others just a bit around the lower floors. They're not hard to find and do it yourself. However, if you freed **Gremlin Jumbo**, you can pay him 50 E-Tickets and he'll get them all himself.
+
+There's also 4 paintings for you to fix. 2 are at the entrance, 1 is in between the first set of bookcases in the center of the room, and the last one is at the entrance of where the second skull was and **Gremlin Jumbo** was captured. Straighten them and paint them in to finish the quest.
+
+Return to **Madame Leona** and she'll thank you for calming her restless bookcases. She'll also commend you for the other tasks. If you collected all the flying books (with or without Jumbo's help), she'll reward you with **a Silver Pin (13/17)**. If you fixed all her paintings, she'll reward you with **Special Pin - Art Appreciator Pin (26/48)**.
+
+She will open the way for you, but alas, the way is blocked off by a **Red Eye Slobber**. However, if you completed all 3 quests, Leona will summon an incantation and immediately thin the Slobber.
+
+Leona will also mention a **hatchet** in the rafters as thanks for your good deeds. Head up the bookstaircase and thin the spider web to get access to the rafters. There's a lot of Sweepers, so be careful.
+
+At the end of the first long stretch of the rafters, you can go left or right. If you go **left**, you'll be above the entrance and find a room with a chest and a Spladoosh. Inside the chest, you will find **Constance Hatchaway's Hatchet**! This is the evidence **Horace** needs to solve the case!
+
+If you go back and head **right** this time, you can find more sweepers, as well as **Gremlin Jarvis (29/31)**, as well as **Extra Content - Library (32/50)**. **Gremlin Jarvis** will gladly repay you, however he can't right now since Leona isn't particularly fond of him. 
+
+Head back to **Leona** one final time. If you got back the book that **Ian** tasked you with returning, she will be very pleased and ask you to give him her thanks once you return to Bog Easy.
+
+When you're ready to leave, hop inside the projector and grab **Film Reel - The Haunted House Part II (28/36).**
+<BR>
+### <ins>Ballroom
+_You cannot return to this area_
+
+You will come face to face with the massive, towering **Pipe Organ**. He's in a rut because he cannot seem to finish his song. You have 2 options.
+
+**Play me a song, you're the Piano Man! (The Right path)**
+
+Go up to the Organ and he will ask you to help him out. Play a simple game of "Simon Says" while not taking too long, and he'll be right as rain. You can then get safe passage upwards by jumping on his pipes that will no longer burst steam.
+
+The Organ will also reward you with the **Special Pin - Play a Tune Pin (27/48)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676297.png">
+
+<big><pre>
+[Play a Tune (5)](https://retroachievements.org/achievement/596182)
+_Play a tune for the Lonesome Manor Pipe Organ_
+</pre></big>
+<br>
+
+**This guide can't stop me, because I can't read! (The Wrong path)**
+
+Okay notice how the guide doesn't say thinner or paint path. There is **zero** benefit to doing this from a completionist standpoint. Like, unless you want to see every line of dialogue. SURE, You can get the other stuff on a New Game+, SURE, this won't really add another playthrough. But it is **not** worth it in the slightest to do this if you're trying to maximise your first run. You get **nothing** if you do this, and you'll most likely lock yourself out of [Always an Anvil (5)](https://retroachievements.org/achievement/596143) due to **losing access to the Bog Easy Shop**.
+
+Even **casually**, this method just isn't worth it because the way to traverse is super annoying. Like **super** annoying. 
+
+To pull off this method, thin out the Pipe Organ's keys. He will get extremely angry, and if you destroy enough keys, he will be **livid**, unable to be reasoned with and unleash 2 respawning Tankers after you. Not only that, but the way up is blocked because of the constant thinner gas  spewing from **each** pipe. Your only way to go up is to activate a pressure plate behind a toon wall to activate the toon  tables to float upward, which end up becoming super inconsistent with tankers thinning them and you, and the platforming becoming a mess.
+
+Alternatively, you can just choose to ignore the Pipe Organ entirely and try to venture up the Pipes yourself, as they will only occasionaley spew out thinner gas. Or if that's too hard, you can just use the toon tables minus the tankers to get up.
+
+But again, please **don't do this unless you're really committed to the bit**. If you're really just that curious, **do it on your 2nd Playthrough**.
+<br>
+
+Now that you've chosen your way to go up make your way to the balcony. On the left side (facing the organ), behind a toon wall and a spinner, you will find **Gremlin Ferdinand (30/31)** who will give you some extra **Anvil Sketches**.
+
+Make your way to the opposite side of the balcony, whilst also picking up **Animatronic Donald's Right Arm (2/4)** located in the center balcony.
+
+On the right side (facing the organ), behind a toon wall and a spinner, you will find a chest containing **a Bronze Pin (17/20)**.
+
+Now head up to the projector on the pipes. Before going in, platform to some higher up pipes to make your way to **Gremlin Stuffus (31/31)**. Stuffus will help you fight the Mad Doctor if you paid his honoranium of 100 E-Tickets.
+
+Head in the projector and collect **Film Reel - Haunted House Part III (29/36)**.
+<BR>
+### <ins>Mad Doctor's Attic
+_You cannot return to this area_
+
+![enter image description here](https://static.wikia.nocookie.net/epicmickey/images/1/11/EM1_Attic_Overview.png/revision/latest/scale-to-width-down/1000?cb=20250712222258)
+| BOSS | The Mad Doctor |
+| ------------- | ------------- |
+| Paint Path  | Repair the broken ride to destroy the replicators |
+| Thinner Path  | Destroy the Beetleworx to destroy the replicators  |
+
+The Mad Doctor is less of a boss fight and more a puzzle you need to solve. Before anything though, the moment you get control of Mickey, make sure to paint in the chest so you can hop on the raised track and access **Animatronic Donald's Left Leg (3/4)**, otherwise it will be inaccessible should you do the paint path.
+
+If you freed **Gremlin Jarvis** and **Gremlin Stuffus** (provided you paid the latter's honoranium), both of them will show up to take care of the first two Beetleworx Replicators. What nice fellows! (**Reminder:** this only really applies if you're doing [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194). If you're doing [The Thinner Path (50)](https://retroachievements.org/achievement/596198), you shouldn't have freed any gremlins besides Markus.) 
+<BR>
+<br>
+
+**Mutually Assured Destruction, Doctor! (Thinner path)**
+
+To get the thinner upgrade for this fight, you'll need to destroy the final replicator yourself. To destroy the replicator, all you need to do is destroy the Beetleworx  that spawns from it and wait for the doors to open for them to respawn. Thin the big red light and the replicator will go Kaput! And the best part, any **Beetleworx** spawned from that replicator will immediately self-destruct, and they drop **sketches**! Neat!
+
+There's a **Basher** replicator to the left, a **Spinner** replicator to the right and a **Tanker** replicator at the far end. If you wish to quickly kill any Beetleworx, **Anvil and TV Sketches** deal tremendous damage to them, with a well dropped **Anvil** instantly scrapping them.
+
+Be careful when fighting the **Tankers**, the one in the center of the room will not cause a respawn, but the one at the end will. Take care of it in any way you deem safest, then thin the red light as it respawns, winning you the fight!
+<br>
+<br>
+
+**What the heck are the logistics of this ride? (Paint path)**
+
+To get the paint upgrade, all you'll need to do is to lower the ride track so a ride vehicle will slam into the final Replicator. And to do that, you'll need **Sketches**.
+
+You still need to take care of the first 2 Beetleworx Replicators, but both Gremlins should have taken care of that for you. The Beetleworx will have dropped a **TV** and **Watch** sketch for you to use.
+
+First, drop the **TV** sketch on the TV Pad next to the left replicator, then run right and drop an **Anvil** on the pressure plate nearby. Activate a **Watch** sketch to give you more time to get to the other side of the Thinner pool where the last pressure plate awaits, and stand on it (it should be lit up, if not, stand on it anyway. If nothing happens, try again by either dying or resetting). 
+
+This will lower the track down, causing the ride vehicle to smash into the final replicator and defeating the **Mad Doctor** once and for all, while also making you ask "How did the ride not crash into the machine BEFORE he raised the track?"
+<br>
+
+Regardless of how you defeated him, you will be rewarded with your respective upgrade, as well as **Special Pin - Mad Doctor Pin (28/48)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676283.png">
+
+<big><pre>
+[Madness I Say (10)](https://retroachievements.org/achievement/596168)
+_On a New Game, defeat the Mad Doctor in the Attic without taking damage_
+</pre></big>
+<br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676279.png">
+
+<big><pre>
+[It's Madness, Madness, I Tell You! (10)](https://retroachievements.org/achievement/596164)
+_Defeat the Mad Doctor in the Attic_
+</pre></big>
+<br>
+
+Before leaving, hop onto the machines behind to find **Extra Content - The Mad Doctor Pod (33/50)** and if you hop onto the Beetleworx Replicator, you'll find a chest containing **a Gold Pin (15/20)**.
+
+When you're ready to head out, head through the projector screen at any time.
+<br>
+
+## Part 7 - The Shadow Blot
+
+### <ins>Bog Easy 2
+_You can return to this area later_
+
+Upon your return, the ghosts will approach you. They will thank you for fixing the **Pipe Organ** (which you should've done, and is the only state of **Bog Easy** this guide will cover, as the other state will only have 2 quests that reward you with E-Tickets and nothing more). **Gabriel** will then hand you over **Animatronic Donald's Left Arm (4/4)** for helping them return home, and swiftly peace out, saying that something massive is happening on **Mickeyjunk Mountain**.
+
+If you returned the book to **Madame Leona**, **Ian** will be waiting for you to give thanks in saving his (metaphorical) skin. He'll reward you with **Special Pin - Well Read Pin (29/48)** before promptly disappearing back home.
+
+Head to **Animatronic Donald** and repair him to get the cutscene, as well as **Special Pin - Animatronic Donald Pin (30/48)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676316.png">
+
+<big><pre>
+[Those Mechanical $%@! Broke Me #@$?! (10)](https://retroachievements.org/achievement/596201)
+_Return all of the Animatronic parts to Donald_
+</pre></big>
+<br>Head to the entrance and talk to **Metairie**, she'll tell you that the ghosts thinned the bridges. Paint them in, and she'll reward you with **a Power Spark (39/42)** and **a Bronze Pin 18/20)**.
+
+Head to **Bertrand** and he'll tell you he wants to open the **Bog Easy Shop** . Find the sign behind **Louis' Shack** and he'll open it for you.
+
+**New Items for Sale**
+
+**Special Pin - Lonesome Manor Pin (31/48)** - Bog Easy Shop (200 E-Tickets)<br>
+**Extra Content - Bog Easy (34/50)** - Bog Easy Shop (200 E-Tickets)<br>
+**Anvil  Sketch Upgrade (2/3)** - Bog Easy Shop (500 E-Tickets)<br>
+**Animatronic Donald's Left Arm** - Bog Easy Shop (1000 E-Tickets if not found in Lonesome Manor)<br>
+**Animatronic Donald's Right Arm** - Bog Easy Shop (1000 E-Tickets if not found in Lonesome Manor)<br>
+**Animatronic Donald's Left Leg** - Bog Easy Shop (1000 E-Tickets if not found in Lonesome Manor)<br>
+**Animatronic Donald's Right Leg** - Bog Easy Shop (1000 E-Tickets if not found in Lonesome Manor)<br>
+<br>
+<br>
+
+While you're getting the shop sign, talk to **Louis** at his shack and he'll ask you to find the **Bell Pieces** in various other shops around Wasteland so Bog Easy can fix their Bell. The 2 Bell Pieces are at the **Emporium** on Mean Street and the **Tiki Hut** in Ventureland for 300 E-Tickets each. 
+
+**WARNING: DO NOT, UNDER ANY CIRCUMSTANCES, DO THIS QUEST WHILE IGNORING HOOK'S MACHINE**. If you **ignored Hook's Machine**, and you buy the piece in **Ventureland**, **You will trigger a glitch that will skip a SIGNIFICANT amount of the next section, including the next boss, as well as softlocking your SAVE FILE should you ever dare set foot in OsTown again.** This is also not good if you're not trying to maximise and simply go for [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) or  [The Thinner Path (50)](https://retroachievements.org/achievement/596198) as quickly as possible, since the next boss is **required** for the logic of those achievements to work, nor is it good for speedrunning subsequent playthroughs since you'll miss out on the alternate pins for the boss. **If you fit the criteria, avoid at all cost unless you're solely playing the game to Speedrun it, in which case, have fun!**
+
+Buying both will net you the greatest reward in the game: **An infinitely ringable Bell in Bog Easy Square**. It does absolutely nothing but it's fun that it's there. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676270.png">
+
+<big><pre>
+[For the Bog the Bell Tolls (5)](https://retroachievements.org/achievement/596155)
+_Restore the Bell at Bog Easy_
+</pre></big>
+
+<br>
+
+Once you go out in the swamp and return to **Bog Easy Square**, you might trigger a cutscene in which **Animatronic Donald** is going haywire (provided you repaired him). He has been cursed by a **Voodoo Doll**! To find it, head out to Louis' Shack and on one of the islands, a cutscene will be triggered in which a  **Spatter** is tormenting poor Donald.
+
+To get the **Voodoo Doll** back, you must kill the Spatter with thinner. Paint will do nothing (unlike in Rebrushed).
+
+Return to Donald and he will ask you to give the doll to someone who likes him and will take good care of it. (Whoever you give it to will not affect Donald's ending. If you repaired him, it will always be the good ending).
+
+You can bring the doll to **Daisy**, of which she will be delighted to have the doll and promises you to take very good care of it, and a satisfying ending to Donald's troubles.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676320.png">
+
+<big><pre>
+[Voodoo Who Do (5)](https://retroachievements.org/achievement/596205)
+_Give the Voodoo Doll to Daisy_
+</pre></big>
+<br>
+Alternatively, you can also bring the doll to **Big Bad Pete**, who will outright pay you to have the doll. Do so will net you  a bundle of E-Tickets and a rather scary ending to Donald's troubles.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676295.png">
+
+<big><pre>
+[Pete's Amusement (5)](https://retroachievements.org/achievement/596180)
+_Give the Voodoo Doll to Pete_
+</pre></big>
+<br>
+
+Alternatively to the alternative, you can also bring the doll to **Laralee** in the Museum who will watch over it. This guide has no idea what rewards this will give you as it was just learned you could do that at the time of writing.
+
+**Donald** will also give you a **gear** for his sunken boat in OsTown, provided you didn't squish **Moody** with a safe. This will provide you with 100 E-Tickets on the boat when fixed.
+
+Lastly, **Gilda** will be near the Sunken Steamer at the entrance to Bog Easy for her final **Time Trial**. Finish in the alloted time for the achievement, as well as her final **Power Spark (40/42)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676308.png">
+
+<big><pre>
+[The Final Race (3)](https://retroachievements.org/achievement/596193)
+_In Bog Easy, finish Gilda's race before the timer goes below 0:15_
+</pre></big>
+<br>
+When you're all done with your chores, it's time to say Goodbye to Bog Easy and head back to Mean Street.
+<br>
+
+### <ins>Mean Street 5
+_You can return to this area later_
+
+**New Items for Sale**
+
+**Special Pin - Mean Street Resident (32/48)** - Emporium (200 E-Tickets)<br>
+<br>
+
+**Available Side Quests**<br>
+_Note: these side quests will expire once you enter the next action stage._
+
+Detective Mickey IV - Horace (Reward: **Power Spark (41/42)**)<br>
+Bunny Roundup IV - Big Bad Pete (Reward: **Power Spark (42/42)**)<br>
+Secret Door - Markus (Reward: E-Tickets and **Extra Content**)<br>
+<br>
+
+This is your **final** piece of true downtime in the entire game. The moment you head to **Mickeyjunk Mountain**, **Every Quest you have so far, bar collecting the film reels, will expire**, so be ABSOLUTELY sure you've redeemed and completed everything you need. **You have been warned.**
+
+Let's finish up here and move on to the penultimate act of the game.
+<br>
+
+**The Usher**
+
+Starting with the Usher, a quick reminder: **DO NOT REDEEM ANY MORE FILM REELS IF YOU HAVEN'T DONE THE FOLLOWING**
+
+- Repaired Animatronic Goofy
+- Given Ortensia's Locket to Oswald
+- Fixed Hook's Machine
+- Fixed the Pipe Organ
+
+**Doing so while not having done any of the above will PERMANENTLY lock you out of the achievements for [Healthy Mouse (10)](https://retroachievements.org/achievement/596159) and [Always an Anvil (5)](https://retroachievements.org/achievement/596143) for your ENTIRE SAVE FILE (including NG+).**
+
+If you **HAVE** done all the above, feel free to redeem for an **Anvil Sketch Upgrade (3/3)** and a **Health Upgrade (4/5)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676258.png">
+
+<big><pre>
+[Always an Anvil (5)](https://retroachievements.org/achievement/596143)
+_Upgrade the Anvil Sketch three times_
+</pre></big>
+<br>
+
+**Town Hall**
+
+Return the **History of Colonel Pete Cartoons** to Big Bad Pete and he'll reward you with **a Power Spark (43/42)**, as well as a boat load of E-Tickets, as well as gratitude for not seeing the true value of this antique.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676276.png">
+
+<big><pre>
+[History of Colonel Pete (5)](https://retroachievements.org/achievement/596161)
+_Return the History of Colonel Pete to Pete in Mean Street_
+</pre></big>
+<br>
+
+He will also offer you the final **Bunny Roundup** quest, and this time, there's an achievement related to it. It's relatively easy though, the timer starts when **the first bunny is sucked up**, so just make sure to push all the bunny children onto the street, and sweep em all in no time for the **Power Spark** and the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676298.png">
+
+<big><pre>
+[Quick as a Mouse (5)](https://retroachievements.org/achievement/596183)
+_Catch all of the bunnies in under 1 minute and 30 seconds on Bunny Roundup IV_
+</pre></big>
+<br>
+
+**Detective Agency**
+
+Talk to Horace and give him the **Hatchet**.  He will be relieved that you found the murder weapon, and award you with **Special Pin - Case Closed (33/48)**. He will also give you **Detective Mickey IV** for that juicy juicy **Power Spark**.
+<br>
+
+**Penny Arcade**
+
+By  now, you should have more than **42 Power Sparks**. If you don't, you can easily buy some more at the **Emporium** for 200 E-Tickets per spark. 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676307.png">
+
+<big><pre>
+[The Answer to All Things (10)](https://retroachievements.org/achievement/596192)
+_Collect at least 42 Power Sparks_
+</pre></big>
+<br>
+**Gremlin Markus** will also mention that he found a secret compartment leading to a secret door in Mean Street, and it'll require **30 Power Sparks** to activate it. Doing so will activate a door in the **Fire Department**, on the second floor that leads to **Walt's Apartment**. Gus will start getting a little choked up (although understandable, it's a little weird since the Gremlins were not created by Walt Disney, but rather Roald Dahl). Inside the apartment lies 2 golden E-Tickets (worth 100 each) and **Extra Content - Mickey and Oswald (35/50)**.
+
+When you've done everything you wanted to do in the downtime of the game, head to **OsTown** and enter the projector screen to **Mickeyjunk Mountain**. 
+
+**Reminder**: if you were leaving some quests or achievements to do, this is again your last opportunity to do them. You **will** be able to go back to the shops in each area afterwards, as well as interact with **The Usher**, but as it stands, this is the last **true** downtime you have. All quests not related to the main story or film reels **will expire** after you enter that projector screen.
+<br> 
+
+### <ins>Mount Osmore - Caverns (revisit)
+_You cannot return to this area_<br>
