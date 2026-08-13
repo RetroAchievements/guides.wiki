@@ -1812,4 +1812,172 @@ Head into the projector screen and get yourself **Film Reel - Sleeping Beauty (3
 ### <ins>Throne Room
 _You cannot return to this area_
 
+Immediately upon entering, you'll encounter another **Slobber**, along with 2 **Sweepers** on the upper balcony.
+
+Above the entrance is a **Gold Pin (17/20)** floating in midair that you must drop down to reach from the upper floor.
+
+Head to the right of the bottom floor to find a thinnable toon wall, with a corridor filled with **Bloticles**. Walk through to the end and fall in the hole underneath the toon to get **Extra Content - Oswald and Ortensia (41/50)**. 
+
+Head to the left now, and you'll find a corridor with a boulder rolling down it. On the left side will be a toon wall with **Extra Content - The Throne Room (42/50)** inside. 
+
+To finish this room proper, there are 2 ways to do this.
+<br>
+**Mouseterpiece (Paint path)**
+
+Doing this path will award you with a **Special Pin**.
+
+Paint in all the murals in the throne room, both good and bad ones, to activate a crystal and the Gargoyles. Be sure to paint in the stained glass mural in the center, and align the light with the gargoyles to activate and fully repair the throne room. This will give you access to the main projector.
+<br>
+
+**Off with his head! (Thinner path)**
+
+Doing this path will not award you with anything, but will give you access to an alternate film screen for a hidden **Film Reel**.
+
+Behind a few toon walls will be **Chandelier** supports. Thin them all to send the **Chandelier** crashing down onto the throne and breaking the wall. 
+<br>
+
+Once you're done here, head inside the projector. If you did the **Paint path**, grab **Film Reel - Fantasia Part II (32/36)**. If you did the **Thinner path**, grab **Film Reel - Fantasia Part I (32/36)**.
+<br>
+
+### <ins>Fireworks Control Tower
+_You cannot return to this area_
+
+No matter which projector you took, you will always arrive at the same place and be greeted by **Oswald**. If you **restored the throne room**, he'll give you **Special Pin - Oswald Pin (39/48)** if you talk to him again, as well as some rather sweet words about him and Mickey's relationship. 
+
+Behind the Fireworks Control Panel is **Extra Content - Sleeping Ortensia (43/50)**.
+
+Exit through the door Oswald opens for you to continue.
+<br>
+
+### <ins>Utilidor IV and Sorrow Tower
+_You cannot return to this area_
+
+Make your way through the chandeliers. On one Chandelier that you can ride up, there will be a thinnable wall with **Extra Content - Dark Beauty Castle II (44/50)**.
+
+Near there, there is also another thinnable wall that will lead you to a secret corridor, and in that corridor is a chest containing **a Silver Pin (15/17)**.
+
+Keep platforming until you reach the **Sorrow Tower**, and make your way to the top to fight the **Blot** to activate the fireworks. Spin the **Gargoyles** and paint their faces so they shoot a beam into the gem in the middle. Once all are activated and pointing to the gem, the **Blot** will flee and the exit will open.
+
+Before going inside the exit, there is **Extra Content - Horned Blot (45/50)** in the room near the projector.
+
+Hop inside the projector and collect **Film Reel - Fantasia Part III (33/36)**.
+<br>
+
+### <ins>Grief Tower
+_You cannot return to this area_
+
+As you arrive at the Grief Tower, to the right of you will be a chest containing **a Gold Pin (18/20)**.
+
+Now walk up the spiral ramp until you reach the top, it's rather uneventful. There is **Extra Content - Blot Attack I (46/50)** on the way up, so be sure to grab that.
+
+Make it to the top, then do the same thing you did on **Sorrow Tower**. Once that's done, near the projector is **Extra Content - Slobber Charge (47/50)**, so be sure to nab it before walking in.
+
+Head inside the projector and grab **Film Reel - Fantasia Part IV (34/36)**.
+<br>
+### <ins>Loss Tower
+_You cannot return to this area_
+
+This is an enemy gauntlet, where you'll go on 3 floors of fights in a cramped room. You will fight **2 Spatters** and **a Sweeper**, then **2 Sweepers** and **a Spatter** and then **2 Spatters** and a **Slobber**.
+
+Before the chamber with the **Slobber** is a chest underneath the entrance with **a Gold Pin 19/20)** inside of it. Once you've taken care of it all, head to the top and activate the Gargoyles and the Crystal. 
+
+Head to the projector and collect **Film Reel - Fantasia Part V-** Nevermind...
+
+The **Blot** will destroy the floor beneath you and prepare yourself to fall through all the floors of **Loss Tower**. As you fall, you can pick up **Sketches, Health, Refills** and **Extra Content  - The Blot (48/50)**.
+
+Once you've reached the bottom, there will be a chest containing **Special Pin - Skydiver Pin (40/48)**.
+
+Make your way to a Chandelier with toon walls beside it. Paint in the gear to raise the chandelier, then paint in the toon chandelier to grab the **last Silver Pin (16/17)** there is.
+
+As you get the **Silver Pin**, you will be faced with a corridor with 2 other chandeliers. The corridor will fall a bit and the 2nd chandelier will fall. Either use a **Watch Sketch** to jump on the falling chandelier or make a precise jump off the 1st chandelier to make it to an upper floor with the **final Gold Pin (20/20)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676271.png">
+
+<big><pre>
+[Gold Mouse (25)](https://retroachievements.org/achievement/596156)
+_Collect all 20 Gold Pins_
+</pre></big>
+
+<BR>
+
+Before hopping down, be sure to grab **Extra Content - Blot Attack II (49/50)** and progress through until reaching the **Fireworks Control Tower**. Once you reach the end, it's time to finish this once and for all.
+<br>
+
+### <ins>Inside the Blot
+_You cannot return to this area_
+
+You are now inside the **Blot**, looking to get your heart back as quick as possible. Make your way through a few hallways of **Spladooshes** to reunite with **Gus**. If you saved all **31 Gremlins**, **Gus** will not teleport away once you finished talking to him. Talking to him again will award you with the last **Special Pin - Gremlin Guardian Pin (41/48).**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676273.png">
+
+<big><pre>
+[Gremlin's Hero (25)](https://retroachievements.org/achievement/596158)
+_Receive the Gremlin Guardian Pin from Gus_
+</pre></big>
+<br>
+
+In the next room after talking to **Gus**, there is a thinned out chest on the bottom of the ledges with the **final Bronze Pin (20/20)**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676262.png">
+
+<big><pre>
+[Bronze Mouse (25)](https://retroachievements.org/achievement/596147)
+_Collect all 20 Bronze Pins_
+</pre></big>
+<br>
+
+
+Keep moving until you reach the **Heart Chamber**. As you descend, head **right** and on a little ledge behind the **Bloticle** is the final **Extra Content - Lonesome Manor III (50/50)**. Why Lonesome Manor inside the blot? Don't ask questions no one knows the answer to.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676325.png">
+
+<big><pre>
+[Yen Sid's Mockups (50)](https://retroachievements.org/achievement/596210)
+_Collect all 50 concept art_
+</pre></big>
+<br>
+
+There are no more collectibles in this final stretch. All you have to do is **defeat the enemies** and **destroy the Bloticles**. As you destroy, you'll open new parts of the **Blot** which will show the final **Blotling** type: the **Blot Spirits**. These are the lost essences of toons throughout the Wasteland. Depending on your actions, you may only see regular cow, dog and goat toons. However, if you didn't help them out, you may find the **Petes** being here as well. **Blot Spirits** are invincible to everything, so you must do your best to avoid them as you pop the **Bloticles**.
+
+Once you reach a certain stage, **Sweepers** will begin spawning on upper ledges. These guys drop health on being thinned and immediately respawn. If you haven't gotten it before, this is a perfect opportunity to grab [Tints and Turps (10)](https://retroachievements.org/achievement/596202).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676317.png">
+
+<big><pre>
+[Tints and Turps (10)](https://retroachievements.org/achievement/596202)
+_In a single session, use up either Tints or Turps 12 times without thinning out, or going to the main menu_
+</pre></big>
+<br>
+
+Clear out the 3 rooms with the **Bloticles** to finally be able the last one, and finally **free your Heart**.
+ 
+ **CONGRATULATIONS! YOU HAVE BEATEN EPIC MICKEY!**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676321.png">
+
+<big><pre>
+[Wastelander (25)](https://retroachievements.org/achievement/596206)
+_Finally return home_
+</pre></big>
+<br>
+
+If you've saved every **Gremlin**, repaired all 3 **Animatronics**, redeemed every boss, solved every case for **Horace** (not counting Detective Mickey), helped **Pete** out with his missions (not counting Bunny Roundup) and maxed out your **Paint** capacity, you have proven yourself as [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676309.png">
+
+<big><pre>
+[The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194)
+_On a non-New Game+ save file, achieve the good ending; paint every boss, reassemble each Animatronic, complete all of Pete and Horace's quests, and max out Paint capacity_
+</pre></big>
+<br>
+
+If you've kept every **Gremlin** caged (except **Markus**), left all 3 **Animatronics** broken, thinned out every boss, ignored **Horace's** cases, gave **Small Pete's** ship log to **Gremlin Shaky** and didn't free the **Sprite** and maxed out your **Thinner** capacity, you have fully walked [The Thinner Path (50)](https://retroachievements.org/achievement/596198).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676313.png">
+
+<big><pre>
+[The Thinner Path (50)](https://retroachievements.org/achievement/596198)
+_On a non-New Game+ save file, achieve the bad ending; keep every Gremlin caged except for Markus, give Small Pete's Ship Log to Gremlin Shaky, do not return the Hatchet to Horace, max out Thinner capacity, and leave each Animatronic disassembled_
+</pre></big>
+<br>
+
 
