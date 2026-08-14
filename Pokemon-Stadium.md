@@ -49,6 +49,8 @@ Attacking Move | Damage Range *Crit Damage Range*
 
 Since HP is visible in this game, this should be helpful for critical decisions.
 
+Finally, team lists were scrapped from [Serebii](https://www.serebii.net/stadium/). I caught a few mistakes in their lists, but I may not have caught them all. Please let me know if something is incorrect, or feel free to edit this page and fix it yourself.
+
 I won't sugarcoat it. The rentals provided are almost all trash. Their movesets are abyssmal and they're all at the lowest level possible for the provided cup (except Prime Cup where everything is 100). That said, it can be done! 
 
 
@@ -314,7 +316,7 @@ On the main menu, select "Subsystems" > "Load N64 Transferpak" > your rom save f
 
 
 
-Do that 2 more times and select the gb rom, and n64 rom. It will look like this:
+Do that 2 more times and select the gb rom, and n64 rom. It will look like this:<br>
 <img width="auto" height="auto" alt="Pasted image 20260811160345" src="https://github.com/user-attachments/assets/df28b890-d4ba-48fb-ad55-5fc9adbf61db" />
 
 Now click Start N64 Transferpak to load the game, and you will see your file on the main screen:
@@ -480,8 +482,8 @@ It's a pretty even fight, and all the Pokemon have great movesets. This might ta
  <big><pre> [Legend of the League (5)](https://retroachievements.org/achievement/79866)
 _Win the Poké Cup - Poké Ball in Stadium mode_</pre></big>
 Now onto the real challenge. If you prepared a team on your GB file for this, go ahead and use it, you will have a lot easier of a time getting through these fights than using the rentals. For accessability, here is how BananaBoatKid beats Poke Cup - Poke Ball with rentals.
-
-TEAM:
+<br>
+**TEAM:**
 1. Nidoking
 2. Kadabra
 3. Weepinbell
@@ -489,57 +491,62 @@ TEAM:
 5. Jynx
 6. Jolteon
 
-### BATTLE 1 vs Biker:
+### BATTLE 1 vs Biker
 
 #### Team
 Kadabra, Jynx, Starmie *(C-Left, C-Down, A)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Nidoran F<ul>
-<li>Double Kick</li>
-<li>Body Slam</li>
-<li>Blizzard</li>
-<li>Toxic</li>
-</ul>
-</li>
-<li>Nidoran M<ul>
-<li>Horn Attack</li>
-<li>Fury Attack</li>
-<li>Thunder</li>
-<li>Reflect</li>
-</ul>
-</li>
-<li>Ekans<ul>
-<li>Glare</li>
-<li>Acid</li>
-<li>Bite</li>
-<li>Rock Slide</li>
-</ul>
-</li>
-<li>Hitmonlee<ul>
-<li>Hi Jump Kick</li>
-<li>Mega Kick</li>
-<li>Seismic Toss</li>
-<li>Meditate</li>
-</ul>
-</li>
-<li>Machop<ul>
-<li>Low Kick</li>
-<li>Krate Chopp</li>
-<li>Fire Blast</li>
-<li>Mega Kick</li>
-</ul>
-</li>
-<li>Mankey<ul>
-<li>Submission</li>
-<li>Thrash</li>
-<li>Dig</li>
-<li>Thunderbolt</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Nidoran F</th>
+<th>Nidoran M</th>
+<th>Ekans</th>
+<th>Hitmonlee</th>
+<th>Machop</th>
+<th>Mankey</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double Kick</td>
+<td>Horn Attack</td>
+<td>Glare</td>
+<td>Hi Jump Kick</td>
+<td>Low Kick</td>
+<td>Submission</td>
+</tr>
+<tr>
+<td>Body Slam</td>
+<td>Fury Attack</td>
+<td>Acid</td>
+<td>Mega Kick</td>
+<td>Karate Chop</td>
+<td>Thrash</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Thunder</td>
+<td>Bite</td>
+<td>Seismic Toss</td>
+<td>Fire Blast</td>
+<td>Dig</td>
+</tr>
+<tr>
+<td>Toxic</td>
+<td>Reflect</td>
+<td>Rock Slide</td>
+<td>Meditate</td>
+<td>Mega Kick</td>
+<td>Thunderbolt</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -651,63 +658,62 @@ Kadabra, Jynx, Starmie *(C-Left, C-Down, A)*
 #### Strategy
 Sweep with Psychic
 
-### BATTLE 2 vs Rocker:
+### BATTLE 2 vs Rocker
 
 #### Team
 Kadabra, Jynx, Nidoking *(C-Left, C-Down, B)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Voltorb
-<ul>
-<li>Swift</li>
-<li>Explosion</li>
-<li>Screech</li>
-<li>Thunderbolt</li>
-</ul>
-</li>
-<li>Magnemite
-<ul>
-<li>Swift</li>
-<li>Screech</li>
-<li>Thunder Wave</li>
-<li>Thundershock</li>
-</ul>
-</li>
-<li>Pikachu
-<ul>
-<li>Thunder</li>
-<li>Quick Attack</li>
-<li>Thunder Wave</li>
-<li>Seismic Toss</li>
-</ul>
-</li>
-<li>Bellsprout
-<ul>
-<li>Razor Leaf</li>
-<li>Slam</li>
-<li>Acid</li>
-<li>Sleep Powder</li>
-</ul>
-</li>
-<li>Bulbasaur
-<ul>
-<li>Solarbeam</li>
-<li>Leech Seed</li>
-<li>Cut</li>
-<li>Toxic</li>
-</ul>
-</li>
-<li>Oddish
-<ul>
-<li>Petal Dance</li>
-<li>Acid</li>
-<li>Mega Drain</li>
-<li>Stun Spore</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Voltorb</th>
+<th>Magnemite</th>
+<th>Pikachu</th>
+<th>Bellsprout</th>
+<th>Bulbasaur</th>
+<th>Oddish</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Swift</td>
+<td>Swift</td>
+<td>Thunder</td>
+<td>Razor Leaf</td>
+<td>Solarbeam</td>
+<td>Petal Dance</td>
+</tr>
+<tr>
+<td>Explosion</td>
+<td>Screech</td>
+<td>Quick Attack</td>
+<td>Slam</td>
+<td>Leech Seed</td>
+<td>Acid</td>
+</tr>
+<tr>
+<td>Screech</td>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Acid</td>
+<td>Cut</td>
+<td>Mega Drain</td>
+</tr>
+<tr>
+<td>Thunderbolt</td>
+<td>Thundershock</td>
+<td>Seismic Toss</td>
+<td>Sleep Powder</td>
+<td>Toxic</td>
+<td>Stun Spore</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -816,50 +822,62 @@ Sweep with Psychic.<br>
 Magnemite requires 2 hits, Voltorb may require 2 hits.<br>
 If Kadabra is paralyzed by Magnemite, go to Jynx
 
-### BATTLE 3 vs Juggler:
+### BATTLE 3 vs Juggler
 
 #### Team
 Jynx, Kadabra, Nidoking *(C-Down, C-Left, B)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Drowzee
-<ul>
-<li>Hypnosis</li>
-<li>Dream Eater</li>
-<li>Metronome</li>
-</ul>
-</li>
-<li>Gastly
-<ul>
-<li>Hypnosis</li>
-<li>Dream Eater</li>
-<li>Psywave</li>
-</ul>
-</li>
-<li>Hitmonchan
-<ul>
-<li>Metronome</li>
-</ul>
-</li>
-<li>Machoke
-<ul>
-<li>Metronome</li>
-</ul>
-</li>
-<li>Geodude
-<ul>
-<li>Metronome</li>
-</ul>
-</li>
-<li>Clefairy
-<ul>
-<li>Sing</li>
-<li>Metronome</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Drowzee</th>
+<th>Gastly</th>
+<th>Hitmonchan</th>
+<th>Machoke</th>
+<th>Geodude</th>
+<th>Clefairy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypnosis</td>
+<td>Hypnosis</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Sing</td>
+</tr>
+<tr>
+<td>Dream Eater</td>
+<td>Dream Eater</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Metronome</td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Psywave</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -976,56 +994,55 @@ Weepinbell, Starmie, Kadabra *(C-Up, A, C-Left)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Horsea
-<ul>
-<li>Hydro Pump</li>
-<li>Smokescreen</li>
-<li>Blizzard</li>
-<li>Leer</li>
-</ul>
-</li>
-<li>Staryu
-<ul>
-<li>Surf</li>
-<li>Swift</li>
-<li>Minimize</li>
-<li>Light Screen</li>
-</ul>
-</li>
-<li>Shellder
-<ul>
-<li>Ice Beam</li>
-<li>Clamp</li>
-<li>Take Down</li>
-<li>Self Destruct</li>
-</ul>
-</li>
-<li>Kabuto
-<ul>
-<li>Hydro Pump</li>
-<li>Slash</li>
-<li>Leer</li>
-<li>Absorb</li>
-</ul>
-</li>
-<li>Cubone
-<ul>
-<li>Bone Club</li>
-<li>Headbutt</li>
-<li>Fire Blast</li>
-<li>Leer</li>
-</ul>
-</li>
-<li>Rhyhorn
-<ul>
-<li>Stomp</li>
-<li>Rock Slide</li>
-<li>Dig</li>
-<li>Thunderbolt</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Horsea</th>
+<th>Staryu</th>
+<th>Shellder</th>
+<th>Kabuto</th>
+<th>Cubone</th>
+<th>Rhyhorn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydro Pump</td>
+<td>Surf</td>
+<td>Ice Beam</td>
+<td>Hydro Pump</td>
+<td>Bone Club</td>
+<td>Stomp</td>
+</tr>
+<tr>
+<td>Smokescreen</td>
+<td>Swift</td>
+<td>Clamp</td>
+<td>Slash</td>
+<td>Headbutt</td>
+<td>Rock Slide</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Minimize</td>
+<td>Take Down</td>
+<td>Leer</td>
+<td>Fire Blast</td>
+<td>Dig</td>
+</tr>
+<tr>
+<td>Leer</td>
+<td>Light Screen</td>
+<td>Self Destruct</td>
+<td>Absorb</td>
+<td>Leer</td>
+<td>Thunderbolt</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -1147,56 +1164,54 @@ Kadabra, Jynx, Jolteon *(C-Left, C-Down, C-Right)*
 #### Enemy Team
 <details>
     <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
-<ol>
-<li>Gastly
-<ul>
-<li>Confuse Ray</li>
-<li>Night Shade</li>
-<li>Thunder</li>
-<li>Lick</li>
-</ul>
-</li>
-<li>Vulpix
-<ul>
-<li>Confuse Ray</li>
-<li>Flamethrower</li>
-<li>Quick Attack</li>
-<li>Tail Whip</li>
-</ul>
-</li>
-<li>Zubat
-<ul>
-<li>Confuse Ray</li>
-<li>Bite</li>
-<li>Wing Attack</li>
-<li>Toxic</li>
-</ul>
-</li>
-<li>Goldeen
-<ul>
-<li>Supersonic</li>
-<li>Waterfall</li>
-<li>Horn Attack</li>
-<li>Tail Whip</li>
-</ul>
-</li>
-<li>Tentacool
-<ul>
-<li>Supersonic</li>
-<li>Hydro Pump</li>
-<li>Acid</li>
-<li>Screech</li>
-</ul>
-</li>
-<li>Butterfree
-<ul>
-<li>Supersonic</li>
-<li>Psybeam</li>
-<li>Gust</li>
-<li>Toxic</li>
-</ul>
-</li>
-</ol>
+
+<table>
+<thead>
+<tr>
+<th>Gastly</th>
+<th>Vulpix</th>
+<th>Zubat</th>
+<th>Goldeen</th>
+<th>Tentacool</th>
+<th>Butterfree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confuse Ray</td>
+<td>Confuse Ray</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Supersonic</td>
+<td>Supersonic</td>
+</tr>
+<tr>
+<td>Night Shade</td>
+<td>Flamethrower</td>
+<td>Bite</td>
+<td>Waterfall</td>
+<td>Hydro Pump</td>
+<td>Psybeam</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Quick Attack</td>
+<td>Wing Attack</td>
+<td>Horn Attack</td>
+<td>Acid</td>
+<td>Gust</td>
+</tr>
+<tr>
+<td>Lick</td>
+<td>Tail Whip</td>
+<td>Toxic</td>
+<td>Tail Whip</td>
+<td>Screech</td>
+<td>Toxic</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -1314,50 +1329,55 @@ Starmie, Kadabra, Jynx *(A, C-Left, C-Down)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Rattata
-<ul>
-<li>Dig</li>
-<li>Hyper Fang</li>
-<li>Thunderbolt</li>
-</ul>
-</li>
-<li>Growlithe
-<ul>
-<li>Dig</li>
-<li>Bite</li>
-<li>Flamethrower</li>
-</ul>
-</li>
-<li>Cubone
-<ul>
-<li>Dig</li>
-<li>Thrash</li>
-<li>Seismic Toss</li>
-</ul>
-</li>
-<li>Sandshrew
-<ul>
-<li>Dig</li>
-<li>Slash</li>
-<li>Rock Slide</li>
-</ul>
-</li>
-<li>Charmander
-<ul>
-<li>Dig</li>
-<li>Fire Spin</li>
-<li>Slash</li>
-</ul>
-</li>
-<li>Squirtle
-<ul>
-<li>Dig</li>
-<li>Surf</li>
-<li>Strength</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Rattata</th>
+<th>Growlithe</th>
+<th>Cubone</th>
+<th>Sandshrew</th>
+<th>Charmander</th>
+<th>Squirtle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dig</td>
+<td>Dig</td>
+<td>Dig</td>
+<td>Dig</td>
+<td>Dig</td>
+<td>Dig</td>
+</tr>
+<tr>
+<td>Hyper Fang</td>
+<td>Bite</td>
+<td>Thrash</td>
+<td>Slash</td>
+<td>Fire Spin</td>
+<td>Surf</td>
+</tr>
+<tr>
+<td>Thunderbolt</td>
+<td>Flamethrower</td>
+<td>Seismic Toss</td>
+<td>Rock Slide</td>
+<td>Slash</td>
+<td>Strength</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -1481,56 +1501,55 @@ Jolteon, Jynx, Starmie *(C-Right, C-Down, A)*
 
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Abra
-<ul>
-<li>Psychic</li>
-<li>Mega Kick</li>
-<li>Seismic Toss</li>
-<li>Flash</li>
-</ul>
-</li>
-<li>Slowpoke
-<ul>
-<li>Psychic</li>
-<li>Surf</li>
-<li>Headbutt</li>
-<li>Disable</li>
-</ul>
-</li>
-<li>Exeggcute
-<ul>
-<li>Solarbeam</li>
-<li>Egg Bomb</li>
-<li>Sleep Powder</li>
-<li>Leech Seed</li>
-</ul>
-</li>
-<li>Doduo
-<ul>
-<li>Drill Peck</li>
-<li>Tri Attack</li>
-<li>Toxic</li>
-<li>Substitute</li>
-</ul>
-</li>
-<li>Farfetch'd
-<ul>
-<li>Fly</li>
-<li>Slash</li>
-<li>Swords Dance</li>
-<li>Reflect</li>
-</ul>
-</li>
-<li>Pidgeotto
-<ul>
-<li>Fly</li>
-<li>Quick Attack</li>
-<li>Sand Attack</li>
-<li>Mirror Move</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Abra</th>
+<th>Slowpoke</th>
+<th>Exeggcute</th>
+<th>Doduo</th>
+<th>Farfetch'd</th>
+<th>Pidgeotto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>Psychic</td>
+<td>Solarbeam</td>
+<td>Drill Peck</td>
+<td>Fly</td>
+<td>Fly</td>
+</tr>
+<tr>
+<td>Mega Kick</td>
+<td>Surf</td>
+<td>Egg Bomb</td>
+<td>Tri Attack</td>
+<td>Slash</td>
+<td>Quick Attack</td>
+</tr>
+<tr>
+<td>Seismic Toss</td>
+<td>Headbutt</td>
+<td>Sleep Powder</td>
+<td>Toxic</td>
+<td>Swords Dance</td>
+<td>Sand Attack</td>
+</tr>
+<tr>
+<td>Flash</td>
+<td>Disable</td>
+<td>Leech Seed</td>
+<td>Substitute</td>
+<td>Reflect</td>
+<td>Mirror Move</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -1654,53 +1673,55 @@ If Jolteon is put to sleep by Exeggute, swap to Jynx and Ice Punch.
 Kadabra, Jynx, Nidoking *(C-Left, C-Down, B)*
 #### Enemy Team
 <details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary><ol>
-<li>Dratini
-<ul>
-<li>Hyper Beam</li>
-<li>Fire Blast</li>
-<li>Slam</li>
-<li>Thunder Wave</li>
-</ul>
-</li>
-<li>Seel
-<ul>
-<li>Ice Beam</li>
-<li>Surf</li>
-<li>Headbutt</li>
-<li>Rest</li>
-</ul>
-</li>
-<li>Ditto
-<ul>
-<li>Transform</li>
-</ul>
-</li>
-<li>Magnemite
-<ul>
-<li>Thunderbolt</li>
-<li>Swift</li>
-<li>Flash</li>
-<li>Thunderwave</li>
-</ul>
-</li>
-<li>Beedrill
-<ul>
-<li>Twineedle</li>
-<li>Double-edge</li>
-<li>Mega Drain</li>
-<li>Swords Dance</li>
-</ul>
-</li>
-<li>Porygon
-<ul>
-<li>Tri Attack</li>
-<li>Psychic</li>
-<li>Agility</li>
-<li>Conversion</li>
-</ul>
-</li>
-</ol>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Dratini</th>
+<th>Seel</th>
+<th>Ditto</th>
+<th>Magnemite</th>
+<th>Beedrill</th>
+<th>Porygon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hyper Beam</td>
+<td>Ice Beam</td>
+<td>Transform</td>
+<td>Thunderbolt</td>
+<td>Twineedle</td>
+<td>Tri Attack</td>
+</tr>
+<tr>
+<td>Fire Blast</td>
+<td>Surf</td>
+<td></td>
+<td>Swift</td>
+<td>Double-edge</td>
+<td>Psychic</td>
+</tr>
+<tr>
+<td>Slam</td>
+<td>Headbutt</td>
+<td></td>
+<td>Flash</td>
+<td>Mega Drain</td>
+<td>Agility</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Rest</td>
+<td></td>
+<td>Thunderwave</td>
+<td>Swords Dance</td>
+<td>Conversion</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
 #### Damage Calc Table
@@ -1809,3 +1830,2712 @@ Sweep with Psychic.<br>
 Porygon and Seel take 2 hits.<br>
 If Magnimite comes out, swap to Nidoking and sweep with EQ.<br>
 Dratini may take 2 hits with EQ.
+
+---
+<h3 id="PS3"/>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/85868.png">
+
+ <big><pre> [Legend of the Great League (5)](https://retroachievements.org/achievement/79867)
+_Win the Poké Cup - Great Ball in Stadium mode_</pre></big>
+You are free to use your transfered mons for this one as well. For accessability, here is how BananaBoatKid beats Poke Cup - Great Ball with rentals.
+<br>
+**TEAM:**
+1. Nidoking
+2. Kadabra
+3. Weepinbell
+4. Graveler
+5. Starmie
+6. Jolteon
+
+### BATTLE 1 vs Biker
+
+#### Team
+Kadabra, Nidoking, Graveler *(C-Left, B, A)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Nidorina</th>
+<th>Nidorino</th>
+<th>Grimer</th>
+<th>Koffing</th>
+<th>Machoke</th>
+<th>Hitmonchan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double Kick</td>
+<td>Double Kick</td>
+<td>Sludge</td>
+<td>Sludge</td>
+<td>Low Kick</td>
+<td>Ice Punch</td>
+</tr>
+<tr>
+<td>Fury Swipes</td>
+<td>Body Slam</td>
+<td>Body Slam</td>
+<td>Thunderbolt</td>
+<td>Strength</td>
+<td>Strength</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Thunder</td>
+<td>Thunderbolt</td>
+<td>Fire Blast</td>
+<td>Rock Slide</td>
+<td>Submission</td>
+</tr>
+<tr>
+<td>Toxic</td>
+<td>Focus Energy</td>
+<td>Minimize</td>
+<td>Smokescreen</td>
+<td>Focus Energy</td>
+<td>Seismic Toss</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th>Kadabra</th>
+<th>Nidorina (146)</th>
+<th>Nidorino (137)</th>
+<th>Grimer (156)</th>
+<th>Koffing (116)</th>
+<th>Machoke (156)</th>
+<th>Hitmonchan (126)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>200-236 <em>379-446</em></td>
+<td>200-236 <em>379-446</em></td>
+<td>250-294 <em>471-554</em></td>
+<td>188-222 <em>354-416</em></td>
+<td>214-252 <em>405-476</em></td>
+<td>277-326 <em>525-618</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>54-64 <em>100-118</em></td>
+<td>59-70 <em>112-132</em></td>
+<td>66-78 <em>122-144</em></td>
+<td>40-48 <em>76-90</em></td>
+<td>26-31 <em>48-57</em></td>
+<td>23-28 <em>44-52</em></td>
+</tr>
+<tr>
+<td><strong>Nidoking</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>148-174 <em>277-326</em></td>
+<td>165-194 <em>313-368</em></td>
+<td>183-216 <em>343-404</em></td>
+<td>112-132 <em>211-248</em></td>
+<td>71-84 <em>135-159</em></td>
+<td>64-76 <em>122-144</em></td>
+</tr>
+<tr>
+<td>Rage</td>
+<td>11-13 <em>19-23</em></td>
+<td>11-14 <em>22-26</em></td>
+<td>13-16 <em>23-28</em></td>
+<td>8-10 <em>15-18</em></td>
+<td>10-12 <em>18-22</em></td>
+<td>9-11 <em>17-20</em></td>
+</tr>
+<tr>
+<td><strong>Graveler</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>158-186 <em>296-348</em></td>
+<td>175-206 <em>333-392</em></td>
+<td>194-228 <em>364-428</em></td>
+<td>119-140 <em>224-264</em></td>
+<td>76-90 <em>142-168</em></td>
+<td>68-81 <em>130-153</em></td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>42-50 <em>79-93</em></td>
+<td>47-56 <em>89-105</em></td>
+<td>51-61 <em>97-115</em></td>
+<td>32-38 <em>59-70</em></td>
+<td>40-48 <em>76-90</em></td>
+<td>37-44 <em>69-82</em></td>
+</tr>
+<tr>
+<td>Self-Destruct</td>
+<td>134-158 <em>254-299</em></td>
+<td>151-178 <em>287-338</em></td>
+<td>168-198 <em>319-376</em></td>
+<td>102-120 <em>193-227</em></td>
+<td>131-154 <em>249-293</em></td>
+<td>118-139 <em>224-264</em></td>
+</tr>
+</tbody>
+</table>
+</details>
+
+#### Strategy
+Sweep with Psychic.
+
+### BATTLE 2 vs Rocker
+
+#### Team
+Kadabra, Nidoking, Graveler *(C-Left, B, A)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Magneton</th>
+<th>Electabuzz</th>
+<th>Voltorb</th>
+<th>Weepinbell</th>
+<th>Ivysaur</th>
+<th>Gloom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thunderbolt</td>
+<td>Thunderpunch</td>
+<td>Thunderbolt</td>
+<td>Mega Drain</td>
+<td>Razor Leaf</td>
+<td>Petal Dance</td>
+</tr>
+<tr>
+<td>Screech</td>
+<td>Flash</td>
+<td>Swift</td>
+<td>Acid</td>
+<td>Body Slam</td>
+<td>Acid</td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>Quick Attack</td>
+<td>Reflect</td>
+<td>Cut</td>
+<td>Mega Drain</td>
+<td>Mega Drain</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Stun Spore</td>
+<td>Leech Seed</td>
+<td>Stun Spore</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Kadabra</strong></th>
+<th>Magneton (126)</th>
+<th>Electabuzz (141)</th>
+<th>Voltorb (116)</th>
+<th>Weepinbell (141)</th>
+<th>Ivysaur (136)</th>
+<th>Gloom (136)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>54-64 <em>102-120</em></td>
+<td>72-85 <em>136-160</em></td>
+<td>100-118 <em>189-223</em></td>
+<td>144-170 <em>272-320</em></td>
+<td>149-176 <em>285-336</em></td>
+<td>144-170 <em>272-320</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>40-48 <em>76-90</em></td>
+<td>59-70 <em>112-132</em></td>
+<td>66-78 <em>122-144</em></td>
+<td>33-39 <em>61-72</em></td>
+<td>28-33 <em>52-62</em></td>
+<td>26-31 <em>48-57</em></td>
+</tr>
+<tr>
+<td><strong>Nidoking</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>112-132 <em>211-248</em></td>
+<td>165-194 <em>313-368</em></td>
+<td>183-216 <em>343-404</em></td>
+<td>91-108 <em>171-202</em></td>
+<td>77-91 <em>146-172</em></td>
+<td>71-84 <em>135-159</em></td>
+</tr>
+<tr>
+<td>Rage</td>
+<td>8-10 <em>15-18</em></td>
+<td>11-14 <em>22-26</em></td>
+<td>13-16 <em>23-28</em></td>
+<td>13-16 <em>23-28</em></td>
+<td>11-13 <em>20-24</em></td>
+<td>10-12 <em>18-22</em></td>
+</tr>
+<tr>
+<td><strong>Graveler</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>119-140 <em>224-264</em></td>
+<td>175-206 <em>333-392</em></td>
+<td>194-228 <em>364-428</em></td>
+<td>97-114 <em>182-214</em></td>
+<td>81-96 <em>155-183</em></td>
+<td>76-90 <em>142-168</em></td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>32-38 <em>59-70</em></td>
+<td>47-56 <em>89-105</em></td>
+<td>51-61 <em>97-115</em></td>
+<td>51-61 <em>97-115</em></td>
+<td>44-52 <em>83-98</em></td>
+<td>40-48 <em>76-90</em></td>
+</tr>
+<tr>
+<td>Self-Destruct</td>
+<td>102-120 <em>193-227</em></td>
+<td>151-178 <em>287-338</em></td>
+<td>168-198 <em>319-376</em></td>
+<td>168-198 <em>319-376</em></td>
+<td>140-165 <em>267-314</em></td>
+<td>131-154 <em>249-293</em></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Use psychic on all poison/grass types and Voltorb.<br>
+If Electabuzz or Megneton lead or swap in, switch to Nidoking and sweep with EQ.<br>
+If a poison/grass type switches in on Nidoking, use substitute before continuing to EQ.
+
+### BATTLE 3 vs Juggler
+
+#### Team
+Graveler, Kadabra, Starmie *(A, C-Left, C-Down)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Drowzee</th>
+<th>Haunter</th>
+<th>Poliwhirl</th>
+<th>Hitmonlee</th>
+<th>Clefable</th>
+<th>Graveler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypnosis</td>
+<td>Hypnosis</td>
+<td>Hypnosis</td>
+<td>Metronome</td>
+<td>Sing</td>
+<td>Metronome</td>
+</tr>
+<tr>
+<td>Dream Eater</td>
+<td>Dream Eater</td>
+<td>Metronome</td>
+<td></td>
+<td>Metronome</td>
+<td></td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Psywave</td>
+<td>Counter</td>
+<td></td>
+<td>Counter</td>
+<td></td>
+</tr>
+<tr>
+<td>Counter</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Graveler</strong></th>
+<th>Drowzee (136)</th>
+<th>Haunter (121)</th>
+<th>Poliwhirl (141)</th>
+<th>Hitmonlee (128)</th>
+<th>Clefable (172)</th>
+<th>Graveler (131)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earthquake</td>
+<td>104-123 <em>196-231</em></td>
+<td>209-246 <em>393-462</em></td>
+<td>79-94 <em>151-178</em></td>
+<td>90-106 <em>171-201</em></td>
+<td>74-87 <em>138-163</em></td>
+<td>102-120 <em>190-224</em></td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>56-66 <em>105-124</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>43-51 <em>80-95</em></td>
+<td>48-57 <em>91-108</em></td>
+<td>39-46 <em>74-87</em></td>
+<td>13-16 <em>25-30</em></td>
+</tr>
+<tr>
+<td>Self-Destruct</td>
+<td>178-210 <em>339-399</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>137-161 <em>260-306</em></td>
+<td>154-182 <em>294-346</em></td>
+<td>125-148 <em>238-280</em></td>
+<td>43-51 <em>82-97</em></td>
+</tr>
+<tr>
+<td><strong>Kadabra</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Psychic</td>
+<td>34-40 <em>63-75</em></td>
+<td>112-132 <em>211-248</em></td>
+<td>107-126 <em>202-238</em></td>
+<td>262-308 <em>496-584</em></td>
+<td>72-85 <em>136-160</em></td>
+<td>114-135 <em>217-256</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>35-42 <em>66-78</em></td>
+<td>71-84 <em>132-156</em></td>
+<td>27-32 <em>51-60</em></td>
+<td>30-36 <em>57-68</em></td>
+<td>25-30 <em>46-55</em></td>
+<td>35-42 <em>64-76</em></td>
+</tr>
+<tr>
+<td><strong>Starmie</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Surf</td>
+<td>59-70 <em>112-132</em></td>
+<td>49-58 <em>91-108</em></td>
+<td>46-55 <em>88-104</em></td>
+<td>114-135 <em>217-256</em></td>
+<td>63-75 <em>118-139</em></td>
+<td>401-472 <em>765-900</em></td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>50-59 <em>94-111</em></td>
+<td>40-48 <em>77-91</em></td>
+<td>158-186 <em>299-352</em></td>
+<td>97-114 <em>182-215</em></td>
+<td>52-62 <em>100-118</em></td>
+<td>0-0 <em>0-0</em></td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>34-40 <em>63-75</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>26-31 <em>49-58</em></td>
+<td>29-35 <em>55-65</em></td>
+<td>23-28 <em>45-53</em></td>
+<td>8-10 <em>15-18</em></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with EQ.<br>
+All except Haunter will take 2 hits.<br>
+Explode against Poliwhirl, it has an 82% chance to OHKO.<br>
+If put to sleep by Drowzee swap to Starmie to finish the battle Surf and Thunder.<br>
+If put to sleep by Haunter, Clefable, or Poliwhirl swap to Kadabra to finish the battle with Psychic.<br>
+If Kadabra vs Drowzee, swap out to Starmie.<br>
+
+Just like the previous cup almost all these Pokemon know is metronome, it's safe to swap in on any of them.
+
+### BATTLE 4 vs Beauty
+
+#### Team
+Weepinbell, Starmie, Kadabra *(C-Up, C-Down, C-Left)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Krabby</th>
+<th>Wartortle</th>
+<th>Omanyte</th>
+<th>Seadra</th>
+<th>Graveler</th>
+<th>Onix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+</tr>
+<tr>
+<td>Crabhammer</td>
+<td>Hydro Pump</td>
+<td>Surf</td>
+<td>Surf</td>
+<td>Rock Slide</td>
+<td>Rock Slide</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Strength</td>
+<td>Double-edge</td>
+<td>Take Down</td>
+<td>Dig</td>
+<td>Earthquake</td>
+</tr>
+<tr>
+<td>Stomp</td>
+<td>Ice Beam</td>
+<td>Leer</td>
+<td>Smokescreen</td>
+<td>Strength</td>
+<td>Explosion</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Weepinbell</strong></th>
+<th>Krabby (105)</th>
+<th>Wartortle (135)</th>
+<th>Omanyte (110)</th>
+<th>Seadra (131)</th>
+<th>Graveler (131)</th>
+<th>Onix (110)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Razor Leaf</td>
+<td>159-188 <em>301-354</em></td>
+<td>83-98 <em>158-186</em></td>
+<td>132-156 <em>245-288</em></td>
+<td>62-74 <em>117-138</em></td>
+<td>217-256 <em>408-480</em></td>
+<td>285-336 <em>541-636</em></td>
+</tr>
+<tr>
+<td>Acid</td>
+<td>25-30 <em>45-54</em></td>
+<td>28-33 <em>51-60</em></td>
+<td>11-13 <em>20-24</em></td>
+<td>23-28 <em>44-52</em></td>
+<td>5-6 <em>9-11</em></td>
+<td>3-4 <em>6-8</em></td>
+</tr>
+<tr>
+<td>Wrap</td>
+<td>6-8 <em>11-14</em></td>
+<td>7-9 <em>13-16</em></td>
+<td>3-4 <em>5-6</em></td>
+<td>6-8 <em>11-14</em></td>
+<td>2-3 <em>5-6</em></td>
+<td>2-3 <em>3-4</em></td>
+</tr>
+<tr>
+<td><strong>Starmie</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Surf</td>
+<td>74-87 <em>140-165</em></td>
+<td>38-45 <em>73-86</em></td>
+<td>59-70 <em>112-132</em></td>
+<td>28-33 <em>53-63</em></td>
+<td>401-472 <em>765-900</em></td>
+<td>534-628 <em>1014-1192</em></td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>250-294 <em>474-558</em></td>
+<td>131-154 <em>246-290</em></td>
+<td>100-118 <em>188-222</em></td>
+<td>97-114 <em>182-214</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>0-0 <em>0-0</em></td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>20-24 <em>38-45</em></td>
+<td>22-27 <em>41-49</em></td>
+<td>9-11 <em>17-20</em></td>
+<td>19-23 <em>36-43</em></td>
+<td>8-10 <em>15-18</em></td>
+<td>5-7 <em>11-14</em></td>
+</tr>
+<tr>
+<td><strong>Kadabra</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Psychic</td>
+<td>169-199 <em>321-378</em></td>
+<td>89-105 <em>166-196</em></td>
+<td>68-81 <em>128-151</em></td>
+<td>64-76 <em>123-145</em></td>
+<td>114-135 <em>217-256</em></td>
+<td>151-178 <em>289-340</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>21-25 <em>39-47</em></td>
+<td>23-28 <em>43-51</em></td>
+<td>39-46 <em>73-86</em></td>
+<td>20-24 <em>38-45</em></td>
+<td>35-42 <em>64-76</em></td>
+<td>27-32 <em>49-58</em></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with razor leaf. <br>
+It will OHKO everything except Wartortle and Seadra without crits.
+
+### BATTLE 5 vs Medium
+#### Team
+Kadabra, Jolteon, Nidoking *(C-Left, C-Right, B)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Haunter</th>
+<th>Gastly</th>
+<th>Seaking</th>
+<th>Golbat</th>
+<th>Lickitung</th>
+<th>Magnemite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confuse Ray</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Supersonic</td>
+</tr>
+<tr>
+<td>Mega Drain</td>
+<td>Thunderbolt</td>
+<td>Surf</td>
+<td>Screech</td>
+<td>Strength</td>
+<td>Thunderbolt</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Psychic</td>
+<td>Take Down</td>
+<td>Mega Drain</td>
+<td>Earthquake</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td>Night Shade</td>
+<td>Night Shade</td>
+<td>Tail Whip</td>
+<td>Hyper Beam</td>
+<td>Seismic Toss</td>
+<td>Flash</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Kadabra</strong></th>
+<th>Haunter (121)</th>
+<th>Gastly (105)</th>
+<th>Seaking (156)</th>
+<th>Golbat (151)</th>
+<th>Lickitung (167)</th>
+<th>Magnemite (100)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>112-132 <em>211-248</em></td>
+<td>124-146 <em>236-278</em></td>
+<td>74-88 <em>142-168</em></td>
+<td>158-186 <em>301-354</em></td>
+<td>94-111 <em>177-208</em></td>
+<td>64-76 <em>123-145</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>71-84 <em>132-156</em></td>
+<td>91-108 <em>173-204</em></td>
+<td>27-32 <em>51-60</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>24-29 <em>45-54</em></td>
+<td>52-62 <em>97-114</em></td>
+</tr>
+<tr>
+<td><strong>Jolteon</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Thunderbolt</td>
+<td>53-63 <em>99-117</em></td>
+<td>59-70 <em>112-132</em></td>
+<td>142-168 <em>270-318</em></td>
+<td>149-176 <em>285-336</em></td>
+<td>89-105 <em>168-198</em></td>
+<td>30-36 <em>58-69</em></td>
+</tr>
+<tr>
+<td>Pin Missile</td>
+<td>8-10 <em>14-17</em></td>
+<td>10-12 <em>18-22</em></td>
+<td>6-8 <em>11-13</em></td>
+<td>5-7 <em>11-13</em></td>
+<td>5-7 <em>10-12</em></td>
+<td>5-7 <em>11-13</em></td>
+</tr>
+<tr>
+<td><strong>Nidoking</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>195-230 <em>369-434</em></td>
+<td>256-302 <em>486-572</em></td>
+<td>74-88 <em>142-168</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>67-79 <em>127-150</em></td>
+<td>142-168 <em>270-318</em></td>
+</tr>
+<tr>
+<td>Rage</td>
+<td>0-0 <em>0-0</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>11-13 <em>20-24</em></td>
+<td>10-12 <em>18-22</em></td>
+<td>10-12 <em>17-21</em></td>
+<td>10-12 <em>18-22</em></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Psychic.<br>
+Lickitung and Megnemite take 2 hits, swap to Nidoking and EQ if Kadabra is paralyzed.<br>
+Hautner may take 2 hits, Seaking may take 3 hits.<br>
+If you die to confuse haxs, sweep with Nidoking EQ or Jolteon Thunderbolt
+
+### BATTLE 6 vs Tamer
+
+#### Team
+Starmie, Kadabra, Nidoking *(C-Down, C-Left, B)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Eevee</th>
+<th>Ponyta</th>
+<th>Marowak</th>
+<th>Diglett</th>
+<th>Lickitung</th>
+<th>Raticate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toxic</td>
+<td>Toxic</td>
+<td>Toxic</td>
+<td>Toxic</td>
+<td>Toxic</td>
+<td>Toxic</td>
+</tr>
+<tr>
+<td>Reflect</td>
+<td>Fire Spin</td>
+<td>Bonemerang</td>
+<td>Slash</td>
+<td>Stomp</td>
+<td>Super Fang</td>
+</tr>
+<tr>
+<td>Double-edge</td>
+<td>Stomp</td>
+<td>Blizzard</td>
+<td>Earthquake</td>
+<td>Fire Blast</td>
+<td>Hyper Fang</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Starmie</strong></th>
+<th>Eevee (131)</th>
+<th>Ponyta (126)</th>
+<th>Marowak (136)</th>
+<th>Diglett (85)</th>
+<th>Lickitung (167)</th>
+<th>Raticate (131)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surf</td>
+<td>77-91 <em>146-172</em></td>
+<td>154-182 <em>292-344</em></td>
+<td>188-222 <em>354-416</em></td>
+<td>200-236 <em>382-450</em></td>
+<td>82-97 <em>155-183</em></td>
+<td>94-111 <em>177-208</em></td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>65-77 <em>123-145</em></td>
+<td>65-77 <em>123-145</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>68-81 <em>131-154</em></td>
+<td>79-93 <em>149-176</em></td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>31-37 <em>59-70</em></td>
+<td>29-35 <em>55-65</em></td>
+<td>17-21 <em>32-38</em></td>
+<td>49-58 <em>92-109</em></td>
+<td>23-28 <em>44-52</em></td>
+<td>28-33 <em>51-61</em></td>
+</tr>
+<tr>
+<td><strong>Kadabra</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Psychic</td>
+<td>89-105 <em>166-196</em></td>
+<td>89-105 <em>166-196</em></td>
+<td>107-126 <em>202-238</em></td>
+<td>114-135 <em>217-256</em></td>
+<td>94-111 <em>177-208</em></td>
+<td>107-126 <em>202-238</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>33-39 <em>61-72</em></td>
+<td>61-72 <em>115-136</em></td>
+<td>18-22 <em>34-40</em></td>
+<td>51-60 <em>97-114</em></td>
+<td>24-29 <em>45-54</em></td>
+<td>28-34 <em>54-64</em></td>
+</tr>
+<tr>
+<td><strong>Nidoking</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>91-108 <em>171-202</em></td>
+<td>170-200 <em>321-378</em></td>
+<td>49-58 <em>92-109</em></td>
+<td>142-168 <em>270-318</em></td>
+<td>67-79 <em>127-150</em></td>
+<td>79-94 <em>151-178</em></td>
+</tr>
+<tr>
+<td>Rage</td>
+<td>13-16 <em>23-28</em></td>
+<td>12-15 <em>22-26</em></td>
+<td>7-9 <em>13-16</em></td>
+<td>20-24 <em>37-44</em></td>
+<td>10-12 <em>17-21</em></td>
+<td>11-14 <em>21-25</em></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Surf (it is stronger than Thunder against all).<br>
+Raticate, Lickitung, and Eevee take 2 hits. If faint Psychic or EQ.
+
+
+### BATTLE 7 vs Psychic
+
+#### Team
+Jolteon, Starmie, Graveler *(C-Right, C-Down, A)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Kadabra</th>
+<th>Abra</th>
+<th>Mr. Mime</th>
+<th>Jynx</th>
+<th>Pidgeot</th>
+<th>Fearow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psybeam</td>
+<td>Psychic</td>
+<td>Thunderbolt</td>
+<td>Ice Punch</td>
+<td>Fly</td>
+<td>Drill Peck</td>
+</tr>
+<tr>
+<td>Mega Punch</td>
+<td>Tri Attack</td>
+<td>Mega Punch</td>
+<td>Bubblebeam</td>
+<td>Hyper Beam</td>
+<td>Double-edge</td>
+</tr>
+<tr>
+<td>Flash</td>
+<td>Submission</td>
+<td>Light Screen</td>
+<td>Doubleslap</td>
+<td>Quick Attack</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td>Disable</td>
+<td>Substitute</td>
+<td>Meditate</td>
+<td>Lovely Kiss</td>
+<td>Sand Attack</td>
+<td>Mirror Move</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Jolteon</strong></th>
+<th>Kadabra (116)</th>
+<th>Abra (100)</th>
+<th>Mr. Mime (116)</th>
+<th>Jynx (141)</th>
+<th>Pidgeot (159)</th>
+<th>Fearow (141)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thunderbolt</td>
+<td>53-63 <em>99-117</em></td>
+<td>58-69 <em>109-129</em></td>
+<td>61-72 <em>113-133</em></td>
+<td>63-75 <em>118-139</em></td>
+<td>158-186 <em>301-354</em></td>
+<td>175-206 <em>333-392</em></td>
+</tr>
+<tr>
+<td>Pin Missile</td>
+<td>20-24 <em>37-44</em></td>
+<td>28-34 <em>51-60</em></td>
+<td>13-16 <em>22-26</em></td>
+<td>18-22 <em>34-40</em></td>
+<td>2-3 <em>5-6</em></td>
+<td>3-4 <em>5-6</em></td>
+</tr>
+<tr>
+<td><strong>Starmie</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Surf</td>
+<td>49-58 <em>91-108</em></td>
+<td>54-64 <em>102-120</em></td>
+<td>56-66 <em>105-124</em></td>
+<td>58-69 <em>109-129</em></td>
+<td>74-87 <em>138-163</em></td>
+<td>81-96 <em>154-181</em></td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>40-48 <em>77-91</em></td>
+<td>45-53 <em>85-101</em></td>
+<td>46-55 <em>88-104</em></td>
+<td>49-58 <em>91-108</em></td>
+<td>122-144 <em>233-274</em></td>
+<td>136-160 <em>258-304</em></td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>44-52 <em>83-98</em></td>
+<td>62-74 <em>119-140</em></td>
+<td>26-31 <em>49-58</em></td>
+<td>39-47 <em>74-88</em></td>
+<td>23-28 <em>44-52</em></td>
+<td>26-31 <em>49-58</em></td>
+</tr>
+<tr>
+<td><strong>Graveler</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>136-160 <em>258-304</em></td>
+<td>194-228 <em>370-435</em></td>
+<td>79-94 <em>151-178</em></td>
+<td>122-144 <em>232-273</em></td>
+<td>0-0 <em>0-0</em></td>
+<td>0-0 <em>0-0</em></td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>73-86 <em>138-163</em></td>
+<td>103-122 <em>197-232</em></td>
+<td>43-51 <em>80-95</em></td>
+<td>65-77 <em>124-146</em></td>
+<td>39-46 <em>73-86</em></td>
+<td>43-51 <em>80-95</em></td>
+</tr>
+<tr>
+<td>Self-Destruct</td>
+<td>234-276 <em>447-526</em></td>
+<td>344-405 <em>656-772</em></td>
+<td>137-161 <em>260-306</em></td>
+<td>210-247 <em>399-470</em></td>
+<td>123-145 <em>234-275</em></td>
+<td>137-161 <em>260-306</em></td>
+</tr>
+</tbody>
+</table>
+</details>
+
+#### Strategy
+Sweep with Thunderbolt.<br>
+If Jynx, swap to Starmie and Surf until put to sleep, then return to Jolteon.
+
+### BATTLE 8 vs Old Man
+
+#### Team
+Kadabra, Graveler, Jolteon *(C-Left, A, C-Right)*
+
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Dragonair</th>
+<th>Venomoth</th>
+<th>Wigglytuff</th>
+<th>Parasect</th>
+<th>Poliwhirl</th>
+<th>Charmeleon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ice Beam</td>
+<td>Psychic</td>
+<td>Doubleslap</td>
+<td>Slash</td>
+<td>Hydro Pump</td>
+<td>Flamethrower</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Take Down</td>
+<td>Blizzard</td>
+<td>Mega Drain</td>
+<td>Seismic Toss</td>
+<td>Slash</td>
+</tr>
+<tr>
+<td>Fire Blast</td>
+<td>Toxic</td>
+<td>Disable</td>
+<td>Leech Life</td>
+<td>Doubleslap</td>
+<td>Dig</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Supersonic</td>
+<td>Sing</td>
+<td>Spore</td>
+<td>Hypnosis</td>
+<td>Swords Dance</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+<table>
+<thead>
+<tr>
+<th><strong>Kadabra</strong></th>
+<th>Dragonair (137)</th>
+<th>Venomoth (146)</th>
+<th>Wigglytuff (218)</th>
+<th>Parasect (140)</th>
+<th>Poliwhirl (141)</th>
+<th>Charmeleon (134)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>84-99 <em>158-186</em></td>
+<td>137-162 <em>256-302</em></td>
+<td>107-126 <em>202-238</em></td>
+<td>72-85 <em>137-162</em></td>
+<td>107-126 <em>202-238</em></td>
+<td>89-105 <em>166-196</em></td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>27-32 <em>51-60</em></td>
+<td>28-34 <em>54-64</em></td>
+<td>35-42 <em>66-78</em></td>
+<td>5-6 <em>10-12</em></td>
+<td>27-32 <em>51-60</em></td>
+<td>59-70 <em>110-130</em></td>
+</tr>
+<tr>
+<td><strong>Graveler</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Earthquake</td>
+<td>79-94 <em>151-178</em></td>
+<td>85-100 <em>160-189</em></td>
+<td>104-123 <em>196-231</em></td>
+<td>16-19 <em>30-36</em></td>
+<td>79-94 <em>151-178</em></td>
+<td>173-204 <em>328-386</em></td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>43-51 <em>80-95</em></td>
+<td>45-54 <em>85-101</em></td>
+<td>56-66 <em>105-124</em></td>
+<td>35-42 <em>67-79</em></td>
+<td>43-51 <em>80-95</em></td>
+<td>46-55 <em>88-104</em></td>
+</tr>
+<tr>
+<td>Self-Destruct</td>
+<td>137-161 <em>260-306</em></td>
+<td>147-173 <em>279-329</em></td>
+<td>178-210 <em>339-399</em></td>
+<td>114-134 <em>216-254</em></td>
+<td>137-161 <em>260-306</em></td>
+<td>151-178 <em>287-338</em></td>
+</tr>
+<tr>
+<td><strong>Jolteon</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Thunderbolt</td>
+<td>39-46 <em>74-88</em></td>
+<td>64-76 <em>122-144</em></td>
+<td>102-120 <em>192-226</em></td>
+<td>34-40 <em>64-76</em></td>
+<td>204-240 <em>384-452</em></td>
+<td>84-99 <em>158-186</em></td>
+</tr>
+<tr>
+<td>Pin Missile</td>
+<td>6-8 <em>11-13</em></td>
+<td>13-16 <em>23-28</em></td>
+<td>8-10 <em>14-17</em></td>
+<td>11-14 <em>18-22</em></td>
+<td>6-8 <em>11-13</em></td>
+<td>3-4 <em>5-7</em></td>
+</tr>
+</tbody>
+</table>
+</details>
+
+#### Strategy
+Sweep with Psychic<br>
+If Kadabra faints against Parasect, change to Jolteon and Pin Missile (above calc is for a single hit of Pin Missile).<br>
+If Dragonair comes in against Jolteon, swap to Graveler and use Self-Destruct.
+
+---
+
+<h3 id="PS4"/>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/85869.png">
+
+ <big><pre> [Legend of the Ultra League (5)](https://retroachievements.org/achievement/79868)
+_Win the Poké Cup - Ultra Ball in Stadium mode_</pre></big>
+You are free to use your transfered mons for this one as well. For accessability, here is how BananaBoatKid beats Poke Cup - Ultra Ball with rentals.
+<br>
+**TEAM:**
+1. Nidoking
+2. Kadabra
+3. Starmie
+4. Jolteon
+5. Articuno
+6. Zapdos
+
+### BATTLE 1 vs Biker
+
+#### Team
+Kadabra, Zapdos, Jolteon *(C-Left, C-Right, A)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Arbok</th>
+<th>Venomoth</th>
+<th>Muk</th>
+<th>Poliwrath</th>
+<th>Machoke</th>
+<th>Primeape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Acid</td>
+<td>Psybeam</td>
+<td>Sludge</td>
+<td>Surf</td>
+<td>Submission</td>
+<td>Submission</td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>Mega Drain</td>
+<td>Body Slam</td>
+<td>Submission</td>
+<td>Strength</td>
+<td>Rock Slide</td>
+</tr>
+<tr>
+<td>Mega Drain</td>
+<td>Psywave</td>
+<td>Fire Blast</td>
+<td>Doubleslap</td>
+<td>Dig</td>
+<td>Thunder</td>
+</tr>
+<tr>
+<td>Glare</td>
+<td>Sleep Powder</td>
+<td>Screech</td>
+<td>Hypnosis</td>
+<td>Leer</td>
+<td>Thrash</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Kadabra</strong></th><th>Arbok (143)</th><th>Venomoth (148)</th><th>Muk (184)</th><th>Poliwrath (169)</th><th>Machoke (164)</th><th>Primeape (143)</th></tr></thead><tbody>
+<tr><td>Psychic</td><td>168-198 <em>316-372</em></td><td>134-158 <em>251-296</em></td><td>173-204 <em>326-384</em></td><td>163-192 <em>308-362</em></td><td>204-240 <em>384-452</em></td><td>183-216 <em>347-408</em></td></tr>
+<tr><td>Dig</td><td>49-58 <em>91-108</em></td><td>28-33 <em>52-62</em></td><td>47-56 <em>90-106</em></td><td>20-24 <em>37-44</em></td><td>24-29 <em>45-53</em></td><td>28-33 <em>52-62</em></td></tr>
+<tr><td><strong>Zapdos</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>85-100 <em>161-190</em></td><td>68-81 <em>130-153</em></td><td>89-105 <em>168-198</em></td><td>168-198 <em>318-374</em></td><td>104-123 <em>197-232</em></td><td>94-111 <em>178-210</em></td></tr>
+<tr><td>Sky Attack</td><td>89-105 <em>169-199</em></td><td>205-242 <em>389-458</em></td><td>87-103 <em>165-195</em></td><td>144-170 <em>272-320</em></td><td>175-206 <em>333-392</em></td><td>205-242 <em>389-458</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>79-93 <em>150-177</em></td><td>63-75 <em>119-141</em></td><td>81-96 <em>155-183</em></td><td>154-182 <em>292-344</em></td><td>95-112 <em>182-214</em></td><td>86-102 <em>164-193</em></td></tr>
+<tr><td>Pin Missile</td><td>11-14 <em>20-24</em></td><td>13-16 <em>23-28</em></td><td>11-14 <em>20-24</em></td><td>2-3 <em>4-5</em></td><td>2-3 <em>5-6</em></td><td>3-4 <em>5-7</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Psychic.
+
+### BATTLE 2 vs Rocker
+
+#### Team
+Nidoking, Kadabra, Articuno *(B, C-Left, C-Down)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Electabuzz</th>
+<th>Electrode</th>
+<th>Raichu</th>
+<th>Tangela</th>
+<th>Vileplume</th>
+<th>Victreebel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thunderpunch</td>
+<td>Thunder</td>
+<td>Thunderbolt</td>
+<td>Mega Drain</td>
+<td>Petal Dance</td>
+<td>Razor Leaf</td>
+</tr>
+<tr>
+<td>Submission</td>
+<td>Hyper Beam</td>
+<td>Seismic Toss</td>
+<td>Hyper Beam</td>
+<td>Acid</td>
+<td>Body Slam</td>
+</tr>
+<tr>
+<td>Mega Punch</td>
+<td>Explosion</td>
+<td>Swift</td>
+<td>Growth</td>
+<td>Take Down</td>
+<td>Mega Drain</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Stun Spore</td>
+<td>Stun Spore</td>
+<td>Leech Seed</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Nidoking</strong></th><th>Electabuzz (143)</th><th>Electrode (146)</th><th>Raichu (136)</th><th>Tangela (141)</th><th>Vileplume (153)</th><th>Victreebel (156)</th></tr></thead><tbody>
+<tr><td>Earthquake</td><td>163-192 <em>306-360</em></td><td>132-156 <em>250-294</em></td><td>168-198 <em>318-374</em></td><td>23-28 <em>45-53</em></td><td>59-70 <em>113-133</em></td><td>74-88 <em>141-166</em></td></tr>
+<tr><td>Rage</td><td>11-14 <em>21-25</em></td><td>10-12 <em>17-21</em></td><td>11-14 <em>22-26</em></td><td>7-9 <em>12-15</em></td><td>9-11 <em>16-19</em></td><td>11-13 <em>19-23</em></td></tr>
+<tr><td><strong>Kadabra</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Psychic</td><td>69-82 <em>132-156</em></td><td>69-82 <em>132-156</em></td><td>68-81 <em>128-151</em></td><td>62-73 <em>118-139</em></td><td>124-146 <em>231-272</em></td><td>124-146 <em>236-278</em></td></tr>
+<tr><td>Dig</td><td>59-70 <em>110-130</em></td><td>47-56 <em>90-106</em></td><td>61-72 <em>114-134</em></td><td>8-10 <em>16-19</em></td><td>22-26 <em>40-48</em></td><td>27-32 <em>50-59</em></td></tr>
+<tr><td><strong>Articuno</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ice Beam</td><td>71-84 <em>135-159</em></td><td>71-84 <em>135-159</em></td><td>69-82 <em>132-156</em></td><td>129-152 <em>241-284</em></td><td>127-150 <em>239-282</em></td><td>129-152 <em>241-284</em></td></tr>
+<tr><td>Sky Attack</td><td>51-60 <em>96-113</em></td><td>41-49 <em>79-93</em></td><td>52-62 <em>99-117</em></td><td>119-140 <em>226-266</em></td><td>149-176 <em>285-336</em></td><td>188-222 <em>354-416</em></td></tr>
+<tr><td>Razor Wind</td><td>39-46 <em>74-87</em></td><td>32-38 <em>60-71</em></td><td>40-48 <em>77-91</em></td><td>23-28 <em>44-52</em></td><td>28-34 <em>54-64</em></td><td>36-43 <em>68-80</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with EQ.<br>
+If there is a grass type, use substitute.<br>
+If Tangela swaps in, use substitute to avoid para, then swap to Articuno and use Ice Beam.<br>
+Continue sweeping with Ice Beam, until an electric type swaps in, in which case swap back to Nidoking.
+
+### BATTLE 3 vs Juggler
+
+#### Team
+Nidoking, Articuno, Starmie *(B, C-Down, C-Up)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Hypno</th>
+<th>Gengar</th>
+<th>Primeape</th>
+<th>Mr. Mime</th>
+<th>Golem</th>
+<th>Chansey</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypnosis</td>
+<td>Hypnosis</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Sing</td>
+</tr>
+<tr>
+<td>Dream Eater</td>
+<td>Dream Eater</td>
+<td>Counter</td>
+<td>Counter</td>
+<td>Counter</td>
+<td>Metronome</td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Metronome</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Counter</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Nidoking</strong></th><th>Hypno (161)</th><th>Gengar (136)</th><th>Primeape (151)</th><th>Mr. Mime (118)</th><th>Golem (167)</th><th>Chansey (332)</th></tr></thead><tbody>
+<tr><td>Earthquake</td><td>71-84 <em>133-157</em></td><td>158-186 <em>297-350</em></td><td>74-87 <em>138-163</em></td><td>74-87 <em>138-163</em></td><td>81-96 <em>153-180</em></td><td>237-279 <em>450-529</em></td></tr>
+<tr><td>Rage</td><td>10-12 <em>18-22</em></td><td>0-0 <em>0-0</em></td><td>11-13 <em>19-23</em></td><td>11-13 <em>19-23</em></td><td>3-4 <em>5-6</em></td><td>32-38 <em>61-72</em></td></tr>
+<tr><td><strong>Articuno</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ice Beam</td><td>57-67 <em>108-127</em></td><td>51-61 <em>97-115</em></td><td>89-105 <em>168-198</em></td><td>63-75 <em>119-141</em></td><td>180-212 <em>338-398</em></td><td>61-72 <em>114-135</em></td></tr>
+<tr><td>Sky Attack</td><td>89-105 <em>168-198</em></td><td>99-117 <em>188-222</em></td><td>185-218 <em>352-414</em></td><td>92-109 <em>176-207</em></td><td>25-30 <em>47-56</em></td><td>298-351 <em>569-669</em></td></tr>
+<tr><td>Razor Wind</td><td>34-41 <em>64-76</em></td><td>0-0 <em>0-0</em></td><td>35-42 <em>67-79</em></td><td>35-42 <em>67-79</em></td><td>10-12 <em>18-22</em></td><td>114-134 <em>217-255</em></td></tr>
+<tr><td><strong>Starmie</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Surf</td><td>49-58 <em>91-108</em></td><td>44-52 <em>82-97</em></td><td>76-90 <em>142-168</em></td><td>54-64 <em>102-120</em></td><td>306-360 <em>582-684</em></td><td>51-61 <em>97-115</em></td></tr>
+<tr><td>Thunder</td><td>40-48 <em>77-91</em></td><td>37-44 <em>69-82</em></td><td>63-75 <em>120-142</em></td><td>45-53 <em>85-101</em></td><td>0-0 <em>0-0</em></td><td>43-51 <em>82-97</em></td></tr>
+<tr><td>Swift</td><td>24-29 <em>45-54</em></td><td>0-0 <em>0-0</em></td><td>25-30 <em>47-56</em></td><td>25-30 <em>47-56</em></td><td>6-8 <em>12-15</em></td><td>80-95 <em>154-181</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with EQ. <br>
+Use substitute on Chancy or Hypno first to avoid sleep. <br>
+Go Articuno and sweep with Ice Beam if fainted to a lucky Metronome roll.
+
+### BATTLE 4 vs Beauty
+
+#### Team
+Zapdos, Starmie, Jolteon *(C-Right, C-Up, A)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Kabutops</th>
+<th>Dewgong</th>
+<th>Blastoise</th>
+<th>Starmie</th>
+<th>Golem</th>
+<th>Dugtrio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+</tr>
+<tr>
+<td>Surf</td>
+<td>Surf</td>
+<td>Hydro Pump</td>
+<td>Hydro Pump</td>
+<td>Earthquake</td>
+<td>Earthquake</td>
+</tr>
+<tr>
+<td>Slash</td>
+<td>Ice Beam</td>
+<td>Strength</td>
+<td>Thunder</td>
+<td>Rock Slide</td>
+<td>Slash</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Strength</td>
+<td>Dig</td>
+<td>Swift</td>
+<td>Fire Blast</td>
+<td>Rock Slide</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Zapdos</strong></th><th>Kabutops (143)</th><th>Dewgong (166)</th><th>Blastoise (155)</th><th>Starmie (136)</th><th>Golem (161)</th><th>Dugtrio (121)</th></tr></thead><tbody>
+<tr><td>Thunderbolt</td><td>159-188 <em>306-360</em></td><td>134-158 <em>251-296</em></td><td>144-170 <em>275-324</em></td><td>129-152 <em>241-284</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td></tr>
+<tr><td>Sky Attack</td><td>32-38 <em>60-71</em></td><td>84-99 <em>159-187</em></td><td>71-84 <em>133-157</em></td><td>79-94 <em>151-178</em></td><td>27-32 <em>51-61</em></td><td>109-129 <em>207-244</em></td></tr>
+<tr><td><strong>Starmie</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Surf</td><td>68-81 <em>130-153</em></td><td>28-33 <em>53-63</em></td><td>30-36 <em>58-69</em></td><td>27-32 <em>51-60</em></td><td>336-396 <em>636-748</em></td><td>134-158 <em>251-296</em></td></tr>
+<tr><td>Thunder</td><td>115-136 <em>219-258</em></td><td>97-114 <em>182-214</em></td><td>105-124 <em>199-234</em></td><td>91-108 <em>173-204</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td></tr>
+<tr><td>Swift</td><td>8-10 <em>16-19</em></td><td>22-26 <em>41-49</em></td><td>18-22 <em>34-41</em></td><td>21-25 <em>39-47</em></td><td>7-9 <em>13-16</em></td><td>28-34 <em>54-64</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>149-176 <em>280-330</em></td><td>124-146 <em>234-276</em></td><td>134-158 <em>255-300</em></td><td>119-140 <em>224-264</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td></tr>
+<tr><td>Pin Missile</td><td>4-5 <em>7-9</em></td><td>5-7 <em>9-11</em></td><td>5-6 <em>8-10</em></td><td>10-12 <em>18-22</em></td><td>4-5 <em>6-8</em></td><td>6-8 <em>11-14</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Thunderbolt.<br>
+Swap to Starmie on ground types and sweep with Surf or Thunder as needed.
+
+### BATTLE 5 vs Medium
+#### Team
+Kadabra, Nidoking, Jolteon *(C-Left, B, A)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Gengar</th>
+<th>Magneton</th>
+<th>Tentacruel</th>
+<th>Magmar</th>
+<th>Golbat</th>
+<th>Cloyster</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Supersonic</td>
+<td>Confuse Ray</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+</tr>
+<tr>
+<td>Psychic</td>
+<td>Screech</td>
+<td>Screech</td>
+<td>Leer</td>
+<td>Screech</td>
+<td>Leer</td>
+</tr>
+<tr>
+<td>Mega Drain</td>
+<td>Thunderbolt</td>
+<td>Hydro Pump</td>
+<td>Fire Punch</td>
+<td>Hyper Beam</td>
+<td>Ice Beam</td>
+</tr>
+<tr>
+<td>Night Shade</td>
+<td>Take Down</td>
+<td>Acid</td>
+<td>Strength</td>
+<td>Mega Drain</td>
+<td>Tri Attack</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Kadabra</strong></th><th>Gengar (136)</th><th>Magneton (126)</th><th>Tentacruel (158)</th><th>Magmar (143)</th><th>Golbat (162)</th><th>Cloyster (135)</th></tr></thead><tbody>
+<tr><td>Psychic</td><td>102-120 <em>190-224</em></td><td>54-64 <em>102-120</em></td><td>107-126 <em>200-236</em></td><td>69-82 <em>132-156</em></td><td>148-174 <em>277-326</em></td><td>66-78 <em>125-147</em></td></tr>
+<tr><td>Dig</td><td>57-68 <em>107-126</em></td><td>40-48 <em>76-90</em></td><td>54-64 <em>100-118</em></td><td>59-70 <em>110-130</em></td><td>0-0 <em>0-0</em></td><td>11-14 <em>21-25</em></td></tr>
+<tr><td><strong>Nidoking</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Earthquake</td><td>158-186 <em>297-350</em></td><td>112-132 <em>211-248</em></td><td>148-174 <em>277-326</em></td><td>163-192 <em>306-360</em></td><td>0-0 <em>0-0</em></td><td>30-36 <em>57-67</em></td></tr>
+<tr><td>Rage</td><td>0-0 <em>0-0</em></td><td>8-10 <em>15-18</em></td><td>11-13 <em>19-23</em></td><td>11-14 <em>21-25</em></td><td>10-12 <em>17-21</em></td><td>5-6 <em>8-10</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>48-57 <em>90-106</em></td><td>25-30 <em>48-57</em></td><td>102-120 <em>190-224</em></td><td>66-78 <em>125-147</em></td><td>139-164 <em>262-308</em></td><td>127-150 <em>236-278</em></td></tr>
+<tr><td>Pin Missile</td><td>6-8 <em>11-14</em></td><td>5-6 <em>8-10</em></td><td>13-16 <em>22-26</em></td><td>3-4 <em>5-7</em></td><td>5-7 <em>10-12</em></td><td>3-4 <em>5-6</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Psychic.<br>
+Fight through confusion.<br>
+If Megneton comes in, swap to Nidoking and sweep with EQ.<br>
+If Golbat or Cloyster come in, wait until you get confused then swap back to Kadabra or Jolteon respectively.
+
+### BATTLE 6 vs Tamer
+
+#### Team
+Articuno, Jolteon, Kadabra *(C-Down, A, C-Left)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Persian</th>
+<th>Sandslash</th>
+<th>Venusaur</th>
+<th>Charizard</th>
+<th>Primeape</th>
+<th>Kingler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slash</td>
+<td>Slash</td>
+<td>Razor Leaf</td>
+<td>Slash</td>
+<td>Karate Chop</td>
+<td>Crabhammer</td>
+</tr>
+<tr>
+<td>Bubblebeam</td>
+<td>Seismic Toss</td>
+<td>Cut</td>
+<td>Dragon Rage</td>
+<td>Seismic Toss</td>
+<td>Cut</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Articuno</strong></th><th>Persian (143)</th><th>Sandslash (153)</th><th>Venusaur (158)</th><th>Charizard (156)</th><th>Primeape (143)</th><th>Kingler (138)</th></tr></thead><tbody>
+<tr><td>Ice Beam</td><td>89-105 <em>168-198</em></td><td>200-236 <em>379-446</em></td><td>127-150 <em>239-282</em></td><td>142-168 <em>270-318</em></td><td>94-111 <em>178-210</em></td><td>51-61 <em>98-116</em></td></tr>
+<tr><td>Sky Attack</td><td>97-115 <em>186-219</em></td><td>61-72 <em>115-136</em></td><td>153-180 <em>291-342</em></td><td>81-96 <em>153-180</em></td><td>195-230 <em>372-438</em></td><td>57-67 <em>108-127</em></td></tr>
+<tr><td>Razor Wind</td><td>38-45 <em>71-84</em></td><td>23-28 <em>45-53</em></td><td>29-35 <em>56-66</em></td><td>31-37 <em>58-69</em></td><td>38-45 <em>71-84</em></td><td>22-26 <em>41-49</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>81-96 <em>155-183</em></td><td>0-0 <em>0-0</em></td><td>28-34 <em>54-64</em></td><td>132-156 <em>250-294</em></td><td>86-102 <em>164-193</em></td><td>190-224 <em>364-428</em></td></tr>
+<tr><td>Pin Missile</td><td>6-8 <em>11-14</em></td><td>4-5 <em>7-9</em></td><td>20-24 <em>37-44</em></td><td>0-1 <em>2-3</em></td><td>3-4 <em>5-7</em></td><td>4-5 <em>7-9</em></td></tr>
+<tr><td><strong>Kadabra</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Psychic</td><td>86-102 <em>163-192</em></td><td>97-115 <em>184-217</em></td><td>124-146 <em>231-272</em></td><td>69-82 <em>132-156</em></td><td>183-216 <em>347-408</em></td><td>102-120 <em>192-226</em></td></tr>
+<tr><td>Dig</td><td>28-33 <em>52-62</em></td><td>17-21 <em>33-39</em></td><td>22-26 <em>41-49</em></td><td>0-0 <em>0-0</em></td><td>28-33 <em>52-62</em></td><td>17-20 <em>31-37</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Ice Beam.<br>
+Swap to Jolteon if Kingler comes in and thunderbolt.<br>
+If Primapte comes in and Articuno is weak, swap to Kadabra.
+
+
+### BATTLE 7 vs Psychic
+
+#### Team
+Jolteon, Zapdos, Starmie *(A, C-Right, C-Up)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Alakazam</th>
+<th>Hypno</th>
+<th>Slowbro</th>
+<th>Aerodactyl</th>
+<th>Scyther</th>
+<th>Dodrio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psybeam</td>
+<td>Psychic</td>
+<td>Surf</td>
+<td>Fly</td>
+<td>Double-edge</td>
+<td>Drill Peck</td>
+</tr>
+<tr>
+<td>Tri Attack</td>
+<td>Headbutt</td>
+<td>Psychic</td>
+<td>Hyper Beam</td>
+<td>Wing Attack</td>
+<td>Tri Attack</td>
+</tr>
+<tr>
+<td>Flash</td>
+<td>Disable</td>
+<td>Headbutt</td>
+<td>Fire Blast</td>
+<td>Swords Dance</td>
+<td>Double Team</td>
+</tr>
+<tr>
+<td>Disable</td>
+<td>Hypnosis</td>
+<td>Disable</td>
+<td>Reflect</td>
+<td>Toxic</td>
+<td>Toxic</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Jolteon</strong></th><th>Alakazam (135)</th><th>Hypno (161)</th><th>Slowbro (171)</th><th>Aerodactyl (158)</th><th>Scyther (156)</th><th>Dodrio (141)</th></tr></thead><tbody>
+<tr><td>Thunderbolt</td><td>44-52 <em>84-99</em></td><td>53-63 <em>99-117</em></td><td>142-168 <em>267-314</em></td><td>173-204 <em>328-386</em></td><td>175-206 <em>333-392</em></td><td>170-200 <em>321-378</em></td></tr>
+<tr><td>Pin Missile</td><td>15-18 <em>27-32</em></td><td>11-14 <em>20-24</em></td><td>10-12 <em>15-18</em></td><td>3-4 <em>5-6</em></td><td>2-3 <em>4-5</em></td><td>2-3 <em>5-6</em></td></tr>
+<tr><td><strong>Zapdos</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>48-57 <em>90-106</em></td><td>57-67 <em>108-127</em></td><td>153-180 <em>291-342</em></td><td>188-222 <em>357-420</em></td><td>190-224 <em>359-422</em></td><td>183-216 <em>347-408</em></td></tr>
+<tr><td>Sky Attack</td><td>123-145 <em>234-276</em></td><td>92-109 <em>176-207</em></td><td>64-76 <em>123-145</em></td><td>48-57 <em>91-108</em></td><td>158-186 <em>297-350</em></td><td>90-106 <em>171-201</em></td></tr>
+<tr><td><strong>Starmie</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Surf</td><td>41-49 <em>77-91</em></td><td>49-58 <em>91-108</em></td><td>33-39 <em>61-72</em></td><td>159-188 <em>302-356</em></td><td>81-96 <em>154-181</em></td><td>79-93 <em>148-174</em></td></tr>
+<tr><td>Thunder</td><td>34-41 <em>65-77</em></td><td>40-48 <em>77-91</em></td><td>110-130 <em>207-244</em></td><td>134-158 <em>255-300</em></td><td>136-160 <em>258-304</em></td><td>132-156 <em>250-294</em></td></tr>
+<tr><td>Swift</td><td>32-38 <em>61-72</em></td><td>24-29 <em>45-54</em></td><td>17-21 <em>32-38</em></td><td>12-15 <em>23-28</em></td><td>21-25 <em>39-46</em></td><td>23-28 <em>44-52</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Thunderbolt<br>
+Continue sweeping with Thunderbolt on Zapdos if Jolteon faints or is put to sleep.
+
+### BATTLE 8 vs Old Man
+
+#### Team
+Kadabra, Articuno, Nidoking *(C-Left, C-Down, B)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Dragonite</th>
+<th>Pinsir</th>
+<th>Flareon</th>
+<th>Nidoking</th>
+<th>Golduck</th>
+<th>Electrode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dragon Rage</td>
+<td>Slash</td>
+<td>Fire Blast</td>
+<td>Earthquake</td>
+<td>Surf</td>
+<td>Thunderbolt</td>
+</tr>
+<tr>
+<td>Hyper Beam</td>
+<td>Submission</td>
+<td>Body Slam</td>
+<td>Thunderbolt</td>
+<td>Dig</td>
+<td>Explosion</td>
+</tr>
+<tr>
+<td>Blizzard</td>
+<td>Seismic Toss</td>
+<td>Reflect</td>
+<td>Mega Punch</td>
+<td>Strength</td>
+<td>Hyper Beam</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Toxic</td>
+<td>Sand Attack</td>
+<td>Focus Energy</td>
+<td>Disable</td>
+<td>Thunder Wave</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Kadabra</strong></th><th>Dragonite (182)</th><th>Pinsir (141)</th><th>Flareon (141)</th><th>Nidoking (157)</th><th>Golduck (156)</th><th>Electrode (136)</th></tr></thead><tbody>
+<tr><td>Psychic</td><td>57-67 <em>108-127</em></td><td>99-117 <em>187-220</em></td><td>58-69 <em>109-129</em></td><td>158-186 <em>296-348</em></td><td>74-88 <em>141-166</em></td><td>74-88 <em>141-166</em></td></tr>
+<tr><td>Dig</td><td>0-0 <em>0-0</em></td><td>9-11 <em>17-21</em></td><td>57-68 <em>107-126</em></td><td>47-56 <em>88-104</em></td><td>23-28 <em>44-52</em></td><td>51-60 <em>95-112</em></td></tr>
+<tr><td><strong>Articuno</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ice Beam</td><td>234-276 <em>442-520</em></td><td>102-120 <em>192-226</em></td><td>59-70 <em>112-132</em></td><td>159-188 <em>306-360</em></td><td>38-45 <em>72-85</em></td><td>76-90 <em>145-171</em></td></tr>
+<tr><td>Sky Attack</td><td>64-76 <em>120-142</em></td><td>134-158 <em>255-300</em></td><td>99-117 <em>188-222</em></td><td>82-97 <em>156-184</em></td><td>81-96 <em>154-181</em></td><td>44-52 <em>84-99</em></td></tr>
+<tr><td>Razor Wind</td><td>25-30 <em>46-55</em></td><td>26-31 <em>49-58</em></td><td>38-45 <em>72-85</em></td><td>32-38 <em>60-71</em></td><td>31-37 <em>59-70</em></td><td>34-41 <em>64-76</em></td></tr>
+<tr><td><strong>Nidoking</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Earthquake</td><td>0-0 <em>0-0</em></td><td>26-31 <em>50-59</em></td><td>158-186 <em>297-350</em></td><td>132-156 <em>246-290</em></td><td>64-76 <em>122-144</em></td><td>142-168 <em>267-314</em></td></tr>
+<tr><td>Rage</td><td>7-9 <em>13-16</em></td><td>8-10 <em>14-17</em></td><td>11-14 <em>21-25</em></td><td>10-12 <em>17-21</em></td><td>9-11 <em>17-20</em></td><td>10-12 <em>18-22</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Psychic.<br>
+If Electrode or Flareon come in, swap to Nidoking and sweep with EQ.<br>
+Wait until your current Pokemon faints against Dragonite to send in Articuno against it--do not swap in and eat an attack.
+
+---
+
+<h3 id="PS5"/>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/85870.png">
+
+ <big><pre> [Legend of the Master League (10)](https://retroachievements.org/achievement/79869)
+_Win the Poké Cup - Master Ball in Stadium mode_</pre></big>
+You are free to use your transfered mons for this one as well. For accessability, here is how BananaBoatKid beats Poke Cup - Master Ball with rentals.
+<br>
+**TEAM:**
+1. Nidoking
+2. Kadabra
+3. Starmie
+4. Jolteon
+5. Articuno
+6. Zapdos
+
+### BATTLE 1 vs Biker
+
+#### Team
+Kadabra, Starmie, Nidoking *(C-Left, C-Up, B)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Weezing</th>
+<th>Muk</th>
+<th>Nidoqueen</th>
+<th>Machamp</th>
+<th>Primeape</th>
+<th>Poliwrath</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sludge</td>
+<td>Sludge</td>
+<td>Strength</td>
+<td>Submission</td>
+<td>Submission</td>
+<td>Hydro Pump</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Mega Drain</td>
+<td>Surf</td>
+<td>Seismic Toss</td>
+<td>Thunderbolt</td>
+<td>Submission</td>
+</tr>
+<tr>
+<td>Fire Blast</td>
+<td>Fire Blast</td>
+<td>Rock Slide</td>
+<td>Dig</td>
+<td>Thrash</td>
+<td>Psychic</td>
+</tr>
+<tr>
+<td>Smokescreen</td>
+<td>Minimize</td>
+<td>Toxic</td>
+<td>Focus Energy</td>
+<td>Screech</td>
+<td>Hypnosis</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Kadabra</strong></th><th>Weezing (144)</th><th>Muk (185)</th><th>Nidoqueen (173)</th><th>Machamp (173)</th><th>Primeape (144)</th><th>Poliwrath (173)</th></tr></thead><tbody>
+<tr><td>Psychic</td><td>139-164 <em>262-308</em></td><td>170-200 <em>323-380</em></td><td>149-176 <em>285-336</em></td><td>168-198 <em>316-372</em></td><td>180-212 <em>342-402</em></td><td>158-186 <em>301-354</em></td></tr>
+<tr><td>Dig</td><td>34-40 <em>61-72</em></td><td>47-56 <em>88-104</em></td><td>42-50 <em>78-92</em></td><td>22-26 <em>41-49</em></td><td>28-33 <em>52-62</em></td><td>19-23 <em>36-43</em></td></tr>
+<tr><td><strong>Starmie</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Surf</td><td>61-72 <em>114-135</em></td><td>74-88 <em>141-166</em></td><td>132-156 <em>250-294</em></td><td>74-87 <em>138-163</em></td><td>79-93 <em>150-177</em></td><td>34-41 <em>65-77</em></td></tr>
+<tr><td>Thunder</td><td>51-60 <em>96-113</em></td><td>62-74 <em>119-140</em></td><td>0-0 <em>0-0</em></td><td>61-72 <em>116-137</em></td><td>66-78 <em>125-148</em></td><td>117-138 <em>221-260</em></td></tr>
+<tr><td>Swift</td><td>16-19 <em>29-35</em></td><td>22-27 <em>42-50</em></td><td>20-24 <em>37-44</em></td><td>21-25 <em>39-47</em></td><td>27-32 <em>50-59</em></td><td>18-22 <em>34-41</em></td></tr>
+<tr><td><strong>Nidoking</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Earthquake</td><td>91-108 <em>170-200</em></td><td>132-156 <em>246-290</em></td><td>114-134 <em>216-254</em></td><td>61-72 <em>115-136</em></td><td>77-91 <em>146-172</em></td><td>53-63 <em>100-118</em></td></tr>
+<tr><td>Rage</td><td>6-8 <em>12-15</em></td><td>10-12 <em>17-21</em></td><td>8-10 <em>15-18</em></td><td>9-11 <em>16-19</em></td><td>11-13 <em>20-24</em></td><td>8-10 <em>14-17</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Psychic
+
+### BATTLE 2 vs Rocker
+
+#### Team
+Articuno, Nidoking, Kadabra *(C-Down, B, C-Left)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Zapdos</th>
+<th>Jolteon</th>
+<th>Electrode</th>
+<th>Exeggutor</th>
+<th>Tangela</th>
+<th>Venusaur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thunder</td>
+<td>Thunder</td>
+<td>Thunderbolt</td>
+<td>Mega Drain</td>
+<td>Mega Drain</td>
+<td>Razor Leaf</td>
+</tr>
+<tr>
+<td>Fly</td>
+<td>Double-edge</td>
+<td>Hyper Beam</td>
+<td>Egg Bomb</td>
+<td>Double-edge</td>
+<td>Body Slam</td>
+</tr>
+<tr>
+<td>Take Down</td>
+<td>Pin Missile</td>
+<td>Swift</td>
+<td>Leech Seed</td>
+<td>Growth</td>
+<td>Growth</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Thunder Wave</td>
+<td>Stun Spore</td>
+<td>Stun Spore</td>
+<td>Leech Seed</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Articuno</strong></th><th>Zapdos (160)</th><th>Jolteon (149)</th><th>Electrode (149)</th><th>Exeggutor (170)</th><th>Tangela (144)</th><th>Venusaur (159)</th></tr></thead><tbody>
+<tr><td>Ice Beam</td><td>112-132 <em>209-246</em></td><td>56-66 <em>105-124</em></td><td>69-82 <em>132-156</em></td><td>107-126 <em>204-240</em></td><td>124-146 <em>236-278</em></td><td>124-146 <em>236-278</em></td></tr>
+<tr><td>Sky Attack</td><td>40-48 <em>76-90</em></td><td>46-55 <em>88-104</em></td><td>40-48 <em>76-90</em></td><td>154-182 <em>292-344</em></td><td>117-138 <em>221-260</em></td><td>153-180 <em>287-338</em></td></tr>
+<tr><td>Razor Wind</td><td>31-37 <em>58-69</em></td><td>36-43 <em>68-80</em></td><td>31-37 <em>58-69</em></td><td>29-35 <em>56-66</em></td><td>22-27 <em>42-50</em></td><td>29-35 <em>55-65</em></td></tr>
+<tr><td><strong>Nidoking</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Earthquake</td><td>0-0 <em>0-0</em></td><td>149-176 <em>282-332</em></td><td>129-152 <em>241-284</em></td><td>30-36 <em>57-68</em></td><td>22-27 <em>43-51</em></td><td>61-72 <em>113-133</em></td></tr>
+<tr><td>Rage</td><td>9-11 <em>17-20</em></td><td>11-13 <em>19-23</em></td><td>9-11 <em>17-20</em></td><td>9-11 <em>16-19</em></td><td>7-9 <em>12-15</em></td><td>9-11 <em>16-19</em></td></tr>
+<tr><td><strong>Kadabra</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Psychic</td><td>54-64 <em>102-120</em></td><td>54-64 <em>102-121</em></td><td>68-81 <em>128-151</em></td><td>25-30 <em>49-58</em></td><td>61-72 <em>115-136</em></td><td>122-144 <em>231-272</em></td></tr>
+<tr><td>Dig</td><td>0-0 <em>0-0</em></td><td>54-64 <em>100-118</em></td><td>47-56 <em>86-102</em></td><td>11-13 <em>20-24</em></td><td>8-10 <em>16-19</em></td><td>22-26 <em>40-48</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Ice Beam.<br>
+If Jolteon or Electrode switch in, swap to Nidoking and EQ.<br>
+If Zapdos comes in against Nidoking, swap back to Articuno and Ice Beam.<br>
+If a grass type comes in against Nidoking, use substitute to dodge a para and then swap back to Articuno.
+
+### BATTLE 3 vs Juggler
+
+#### Team
+Nidoking, Jolteon, Starmie *(B, A, C-Up)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Hypno</th>
+<th>Gengar</th>
+<th>Magmar</th>
+<th>Machamp</th>
+<th>Jynx</th>
+<th>Snorlax</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypnosis</td>
+<td>Hypnosis</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Metronome</td>
+<td>Metronome</td>
+</tr>
+<tr>
+<td>Dream Eater</td>
+<td>Dream Eater</td>
+<td>Counter</td>
+<td></td>
+<td>Counter</td>
+<td></td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Metronome</td>
+<td></td>
+<td></td>
+<td>Lovely Kiss</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Nidoking</strong></th><th>Hypno (165)</th><th>Gengar (139)</th><th>Magmar (142)</th><th>Machamp (179)</th><th>Jynx (142)</th><th>Snorlax (250)</th></tr></thead><tbody>
+<tr><td>Earthquake</td><td>68-81 <em>130-153</em></td><td>154-182 <em>292-344</em></td><td>163-192 <em>306-360</em></td><td>59-70 <em>112-132</em></td><td>110-130 <em>210-247</em></td><td>71-84 <em>133-157</em></td></tr>
+<tr><td>Rage</td><td>10-12 <em>18-22</em></td><td>0-0 <em>0-0</em></td><td>11-14 <em>21-25</em></td><td>9-11 <em>16-19</em></td><td>16-19 <em>28-34</em></td><td>10-12 <em>18-22</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>51-61 <em>97-115</em></td><td>46-55 <em>87-103</em></td><td>67-79 <em>125-148</em></td><td>76-90 <em>145-171</em></td><td>61-72 <em>115-136</em></td><td>79-93 <em>148-174</em></td></tr>
+<tr><td>Pin Missile</td><td>11-14 <em>20-24</em></td><td>6-8 <em>11-14</em></td><td>3-4 <em>5-7</em></td><td>2-3 <em>4-5</em></td><td>18-22 <em>32-38</em></td><td>5-7 <em>10-12</em></td></tr>
+<tr><td><strong>Starmie</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Surf</td><td>48-57 <em>90-106</em></td><td>43-51 <em>81-96</em></td><td>124-146 <em>234-276</em></td><td>71-84 <em>133-157</em></td><td>57-67 <em>107-126</em></td><td>72-85 <em>137-162</em></td></tr>
+<tr><td>Thunder</td><td>39-47 <em>75-89</em></td><td>36-43 <em>68-81</em></td><td>51-61 <em>97-115</em></td><td>59-70 <em>113-133</em></td><td>47-56 <em>90-106</em></td><td>61-72 <em>115-136</em></td></tr>
+<tr><td>Swift</td><td>23-28 <em>45-53</em></td><td>0-0 <em>0-0</em></td><td>28-33 <em>52-62</em></td><td>21-25 <em>38-45</em></td><td>38-45 <em>72-85</em></td><td>24-29 <em>45-54</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Consider using substitute right away. Sweep with EQ.<br>
+If Hypno or Jynx come in, definitely use substitute first to dodge sleep.
+
+### BATTLE 4 vs Beauty
+
+#### Team
+Starmie, Articuno, Jolteon *(C-Up, C-Down, A)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Gyarados</th>
+<th>Tentacruel</th>
+<th>Starmie</th>
+<th>Omastar</th>
+<th>Rhydon</th>
+<th>Sandslash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydro Pump</td>
+<td>Hydro Pump</td>
+<td>Hydro Pump</td>
+<td>Hydro Pump</td>
+<td>Dig</td>
+<td>Earthquake</td>
+</tr>
+<tr>
+<td>Hyper Beam</td>
+<td>Acid</td>
+<td>Psychic</td>
+<td>Ice Beam</td>
+<td>Stomp</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td>Fire Blast</td>
+<td>Mega Drain</td>
+<td>Thunder</td>
+<td>Submission</td>
+<td>Blizzard</td>
+<td>Seismic Toss</td>
+</tr>
+<tr>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+<td>Double Team</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Starmie</strong></th><th>Gyarados (181)</th><th>Tentacruel (157)</th><th>Starmie (139)</th><th>Omastar (152)</th><th>Rhydon (185)</th><th>Sandslash (152)</th></tr></thead><tbody>
+<tr><td>Surf</td><td>25-30 <em>48-57</em></td><td>22-27 <em>43-51</em></td><td>26-31 <em>50-59</em></td><td>46-55 <em>87-103</em></td><td>388-456 <em>728-856</em></td><td>170-200 <em>323-380</em></td></tr>
+<tr><td>Thunder</td><td>173-204 <em>326-384</em></td><td>78-92 <em>148-174</em></td><td>90-106 <em>170-200</em></td><td>78-92 <em>148-174</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td></tr>
+<tr><td>Swift</td><td>21-25 <em>39-47</em></td><td>25-30 <em>47-56</em></td><td>21-25 <em>38-45</em></td><td>7-9 <em>13-16</em></td><td>7-9 <em>14-17</em></td><td>17-21 <em>32-38</em></td></tr>
+<tr><td><strong>Articuno</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ice Beam</td><td>61-72 <em>113-133</em></td><td>27-32 <em>51-60</em></td><td>30-36 <em>58-69</em></td><td>27-32 <em>51-60</em></td><td>226-266 <em>428-504</em></td><td>200-236 <em>379-446</em></td></tr>
+<tr><td>Sky Attack</td><td>76-90 <em>145-171</em></td><td>92-109 <em>176-207</em></td><td>74-88 <em>141-166</em></td><td>27-32 <em>51-60</em></td><td>28-33 <em>53-63</em></td><td>62-73 <em>117-138</em></td></tr>
+<tr><td>Razor Wind</td><td>29-35 <em>56-66</em></td><td>35-42 <em>67-79</em></td><td>28-34 <em>54-64</em></td><td>10-12 <em>19-23</em></td><td>11-13 <em>20-24</em></td><td>23-28 <em>45-53</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>224-264 <em>422-496</em></td><td>102-120 <em>190-224</em></td><td>117-138 <em>219-258</em></td><td>102-120 <em>190-224</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td></tr>
+<tr><td>Pin Missile</td><td>2-3 <em>4-5</em></td><td>13-16 <em>22-26</em></td><td>10-12 <em>18-22</em></td><td>4-5 <em>6-8</em></td><td>4-5 <em>6-8</em></td><td>4-5 <em>7-9</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Surf and Thunder as needed.<br>
+Swap to Articuno if fainted against a ground type, and Jolteon if fainted against a water type.<br>
+If Rhydon comes in against Jolteon, swap to Articuno.
+
+### BATTLE 5 vs Medium
+#### Team
+Starmie, Jolteon, Kadabra *(C-Up, A, C-Left)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Gengar</th>
+<th>Haunter</th>
+<th>Cloyster</th>
+<th>Ninetales</th>
+<th>Aerodactyl</th>
+<th>Lapras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confuse Ray</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Confuse Ray</td>
+<td>Supersonic</td>
+<td>Confuse Ray</td>
+</tr>
+<tr>
+<td>Psychic</td>
+<td>Psychic</td>
+<td>Ice Beam</td>
+<td>Flamethrower</td>
+<td>Fly</td>
+<td>Ice Beam</td>
+</tr>
+<tr>
+<td>Thunderbolt</td>
+<td>Night Shade</td>
+<td>Surf</td>
+<td>Dig</td>
+<td>Take Down</td>
+<td>Hydro Pump</td>
+</tr>
+<tr>
+<td>Night Shade</td>
+<td>Explosion</td>
+<td>Spike Cannon</td>
+<td>Swift</td>
+<td>Fire Blast</td>
+<td>Dragon Rage</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Starmie</strong></th><th>Gengar (137)</th><th>Haunter (126)</th><th>Cloyster (136)</th><th>Ninetales (152)</th><th>Aerodactyl (165)</th><th>Lapras (207)</th></tr></thead><tbody>
+<tr><td>Surf</td><td>44-52 <em>82-97</em></td><td>46-55 <em>87-103</em></td><td>28-33 <em>53-63</em></td><td>107-126 <em>200-236</em></td><td>153-180 <em>291-342</em></td><td>28-33 <em>53-63</em></td></tr>
+<tr><td>Thunder</td><td>37-44 <em>69-82</em></td><td>39-46 <em>74-87</em></td><td>97-114 <em>183-216</em></td><td>45-53 <em>85-100</em></td><td>129-152 <em>243-286</em></td><td>95-112 <em>180-212</em></td></tr>
+<tr><td>Swift</td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td><td>11-13 <em>20-24</em></td><td>22-27 <em>42-50</em></td><td>11-14 <em>22-27</em></td><td>22-26 <em>40-48</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>48-57 <em>89-105</em></td><td>51-60 <em>95-112</em></td><td>124-146 <em>234-276</em></td><td>58-69 <em>109-129</em></td><td>165-194 <em>313-368</em></td><td>122-144 <em>231-272</em></td></tr>
+<tr><td>Pin Missile</td><td>6-8 <em>11-14</em></td><td>7-9 <em>13-16</em></td><td>3-4 <em>5-6</em></td><td>2-3 <em>5-6</em></td><td>2-3 <em>5-6</em></td><td>5-7 <em>9-11</em></td></tr>
+<tr><td><strong>Kadabra</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Psychic</td><td>102-120 <em>188-222</em></td><td>107-126 <em>200-236</em></td><td>66-78 <em>123-145</em></td><td>61-72 <em>115-136</em></td><td>87-103 <em>165-195</em></td><td>64-76 <em>122-144</em></td></tr>
+<tr><td>Dig</td><td>56-66 <em>105-124</em></td><td>66-78 <em>125-148</em></td><td>11-14 <em>21-25</em></td><td>47-56 <em>88-104</em></td><td>0-0 <em>0-0</em></td><td>22-27 <em>42-50</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Surf. Use Thunder against Lapras and Cloyster.<br>
+If confused against Haunter or Gengar, swap to Kadabra, otherwise Jolteon.
+
+### BATTLE 6 vs Tamer
+
+#### Team
+Starmie, Jolteon, Zapdos *(C-Up, A, C-Right)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Tauros</th>
+<th>Snorlax</th>
+<th>Rapidash</th>
+<th>Kangaskhan</th>
+<th>Arcanine</th>
+<th>Vaporeon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hyper Beam</td>
+<td>Hyper Beam</td>
+<td>Hyper Beam</td>
+<td>Hyper Beam</td>
+<td>Hyper Beam</td>
+<td>Hyper Beam</td>
+</tr>
+<tr>
+<td>Thunder</td>
+<td>Rock Slide</td>
+<td>Fire Spin</td>
+<td>Surf</td>
+<td>Dragon Rage</td>
+<td>Aurora Beam</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Starmie</strong></th><th>Tauros (154)</th><th>Snorlax (235)</th><th>Rapidash (147)</th><th>Kangaskhan (192)</th><th>Arcanine (173)</th><th>Vaporeon (207)</th></tr></thead><tbody>
+<tr><td>Surf</td><td>71-84 <em>133-157</em></td><td>77-91 <em>146-172</em></td><td>127-150 <em>236-278</em></td><td>100-118 <em>191-225</em></td><td>127-150 <em>236-278</em></td><td>25-30 <em>47-56</em></td></tr>
+<tr><td>Thunder</td><td>59-70 <em>113-133</em></td><td>65-77 <em>123-145</em></td><td>52-62 <em>100-118</em></td><td>85-100 <em>160-189</em></td><td>52-62 <em>100-118</em></td><td>85-100 <em>159-188</em></td></tr>
+<tr><td>Swift</td><td>19-23 <em>35-42</em></td><td>26-31 <em>49-58</em></td><td>23-28 <em>44-52</em></td><td>21-25 <em>39-46</em></td><td>21-25 <em>39-47</em></td><td>27-32 <em>51-60</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>76-90 <em>145-171</em></td><td>84-99 <em>158-186</em></td><td>68-81 <em>128-151</em></td><td>109-129 <em>206-243</em></td><td>68-81 <em>128-151</em></td><td>108-128 <em>205-242</em></td></tr>
+<tr><td>Pin Missile</td><td>5-6 <em>8-10</em></td><td>6-8 <em>11-13</em></td><td>2-3 <em>5-6</em></td><td>5-6 <em>9-11</em></td><td>2-3 <em>4-5</em></td><td>6-8 <em>11-14</em></td></tr>
+<tr><td><strong>Zapdos</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>82-97 <em>156-184</em></td><td>90-106 <em>171-202</em></td><td>74-87 <em>138-163</em></td><td>118-139 <em>224-264</em></td><td>74-87 <em>138-163</em></td><td>117-138 <em>221-260</em></td></tr>
+<tr><td>Sky Attack</td><td>71-84 <em>135-159</em></td><td>99-117 <em>188-222</em></td><td>89-105 <em>169-199</em></td><td>79-94 <em>150-177</em></td><td>81-96 <em>153-180</em></td><td>102-121 <em>194-229</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Surf. Thunder vs Vaporeon.<br>
+Send in Zapdos if Starmie faints.
+
+
+### BATTLE 7 vs Psychic
+
+#### Team
+Zapdos, Jolteon, Articuno *(C-Right, A, C-Down)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Alakazam</th>
+<th>Kadabra</th>
+<th>Exeggutor</th>
+<th>Starmie</th>
+<th>Charizard</th>
+<th>Zapdos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Psychic</td>
+<td>Psychic</td>
+<td>Psychic</td>
+<td>Psychic</td>
+<td>Flamethrower</td>
+<td>Thunderbolt</td>
+</tr>
+<tr>
+<td>Dig</td>
+<td>Seismic Toss</td>
+<td>Stomp</td>
+<td>Surf</td>
+<td>Fly</td>
+<td>Fly</td>
+</tr>
+<tr>
+<td>Skull Bash</td>
+<td>Thunder Wave</td>
+<td>Mimic</td>
+<td>Harden</td>
+<td>Rage</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td>Disable</td>
+<td>Rest</td>
+<td>Leech Seed</td>
+<td>Minimize</td>
+<td>Leer</td>
+<td>Bide</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Zapdos</strong></th><th>Alakazam (132)</th><th>Kadabra (123)</th><th>Exeggutor (172)</th><th>Starmie (142)</th><th>Charizard (163)</th><th>Zapdos (165)</th></tr></thead><tbody>
+<tr><td>Thunderbolt</td><td>49-58 <em>94-111</em></td><td>51-61 <em>97-115</em></td><td>26-31 <em>50-59</em></td><td>124-146 <em>231-272</em></td><td>137-162 <em>260-306</em></td><td>53-63 <em>102-120</em></td></tr>
+<tr><td>Sky Attack</td><td>125-147 <em>238-280</em></td><td>154-181 <em>293-345</em></td><td>159-188 <em>301-354</em></td><td>76-90 <em>145-171</em></td><td>81-96 <em>153-180</em></td><td>40-48 <em>77-91</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>45-54 <em>86-102</em></td><td>48-57 <em>90-106</em></td><td>24-29 <em>45-54</em></td><td>114-134 <em>214-252</em></td><td>127-150 <em>239-282</em></td><td>49-58 <em>94-111</em></td></tr>
+<tr><td>Pin Missile</td><td>15-18 <em>27-32</em></td><td>18-22 <em>34-40</em></td><td>20-24 <em>37-44</em></td><td>10-12 <em>18-22</em></td><td>0-1 <em>1-2</em></td><td>2-3 <em>4-5</em></td></tr>
+<tr><td><strong>Articuno</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ice Beam</td><td>49-58 <em>94-111</em></td><td>51-61 <em>97-115</em></td><td>107-126 <em>200-236</em></td><td>30-36 <em>57-68</em></td><td>137-162 <em>260-306</em></td><td>107-126 <em>204-240</em></td></tr>
+<tr><td>Sky Attack</td><td>119-141 <em>227-267</em></td><td>148-174 <em>280-330</em></td><td>153-180 <em>287-338</em></td><td>74-87 <em>138-163</em></td><td>77-91 <em>146-172</em></td><td>39-46 <em>74-87</em></td></tr>
+<tr><td>Razor Wind</td><td>45-54 <em>86-102</em></td><td>57-67 <em>107-126</em></td><td>29-35 <em>55-65</em></td><td>28-34 <em>53-63</em></td><td>29-35 <em>56-66</em></td><td>30-36 <em>57-67</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Thunderbolt.<br>
+If Zapdos or Alakazam come in, Thunder Wave first, then Thunderbolt.<br>
+If Zapdos faints, sweep with Thunderbolt on Jolteon. Jolteon uses Pin Missile against Exeggutor.<br>
+If Zapdos vs Exeggutor, swap to Articuno.<br>
+Articuno vs Alakazam, use Sky Attack.
+
+### BATTLE 8 vs Old Man
+
+#### Team
+Zapdos, Nidoking, Jolteon *(C-Right, B, A)*
+#### Enemy Team
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open enemy team</summary>
+
+<table>
+<thead>
+<tr>
+<th>Dragonite</th>
+<th>Articuno</th>
+<th>Moltres</th>
+<th>Jolteon</th>
+<th>Tauros</th>
+<th>Lapras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Take Down</td>
+<td>Blizzard</td>
+<td>Fire Blast</td>
+<td>Thunderbolt</td>
+<td>Strength</td>
+<td>Surf</td>
+</tr>
+<tr>
+<td>Surf</td>
+<td>Sky Attack</td>
+<td>Fly</td>
+<td>Pin Missile</td>
+<td>Fire Blast</td>
+<td>Ice Beam</td>
+</tr>
+<tr>
+<td>Dragon Rage</td>
+<td>Double-edge</td>
+<td>Swift</td>
+<td>Quick Attack</td>
+<td>Thunder</td>
+<td>Sing</td>
+</tr>
+<tr>
+<td>Thunder Wave</td>
+<td>Reflect</td>
+<td>Double Team</td>
+<td>Thunder Wave</td>
+<td>Bide</td>
+<td>Mist</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+#### Damage Calc Table
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the damage table</summary>
+
+<table>
+<thead><tr><th><strong>Zapdos</strong></th><th>Dragonite (183)</th><th>Articuno (165)</th><th>Moltres (165)</th><th>Jolteon (142)</th><th>Tauros (152)</th><th>Lapras (226)</th></tr></thead><tbody>
+<tr><td>Thunderbolt</td><td>58-69 <em>110-130</em></td><td>107-126 <em>204-240</em></td><td>107-126 <em>204-240</em></td><td>28-34 <em>55-65</em></td><td>84-99 <em>159-187</em></td><td>122-144 <em>229-270</em></td></tr>
+<tr><td>Sky Attack</td><td>67-79 <em>125-148</em></td><td>71-84 <em>133-157</em></td><td>77-91 <em>146-172</em></td><td>51-60 <em>97-114</em></td><td>72-85 <em>137-162</em></td><td>76-90 <em>145-171</em></td></tr>
+<tr><td><strong>Nidoking</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Earthquake</td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td><td>0-0 <em>0-0</em></td><td>154-182 <em>296-348</em></td><td>56-66 <em>104-123</em></td><td>58-69 <em>109-129</em></td></tr>
+<tr><td>Rage</td><td>7-9 <em>13-16</em></td><td>8-10 <em>14-17</em></td><td>8-10 <em>16-19</em></td><td>11-13 <em>20-24</em></td><td>8-10 <em>15-18</em></td><td>8-10 <em>15-18</em></td></tr>
+<tr><td><strong>Jolteon</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Thunderbolt</td><td>54-64 <em>102-120</em></td><td>98-116 <em>188-222</em></td><td>98-116 <em>188-222</em></td><td>27-32 <em>51-60</em></td><td>77-91 <em>146-172</em></td><td>112-132 <em>211-248</em></td></tr>
+<tr><td>Pin Missile</td><td>2-3 <em>3-4</em></td><td>2-3 <em>4-5</em></td><td>0-1 <em>1-2</em></td><td>6-8 <em>11-14</em></td><td>5-6 <em>8-10</em></td><td>5-6 <em>9-11</em></td></tr>
+</tbody>
+</table>
+
+</details>
+
+#### Strategy
+Sweep with Thunderbolt.<br>
+If Jolteon comes in, swap to Nidoking and use EQ.<br>
+If Articuno comes in, swap to Jolteon and Thunderbolt, then back to Zapdos.<br>
+If Nidoking vs Tauros, use substitute to avoid Bide damage.
+
+---
+
+
+<h3 id="PS6"/>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/85871.png">
+
+ <big><pre> [Toppler of Triple Digits (5)](https://retroachievements.org/achievement/79870)
+_Win the Prime Cup - Poké Ball in Stadium mode_</pre></big>
+
+You are free to use your transfered mons for this one as well. For accessability, here is how BananaBoatKid beats Prime Cup - Poke Ball with rentals.
