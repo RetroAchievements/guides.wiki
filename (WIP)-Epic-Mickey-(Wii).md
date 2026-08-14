@@ -10,28 +10,92 @@ WIP Guide for Epic Mickey (Wii)
 |Minimum numbers of playthroughs needed|4 (for reasons that will be explained in this guide)|
 |Number of missable achievements|44|
 
-## Table of Contents
+# Table of Contents
 
-## General Info
+# General Info
 
-### ***Game Synopsis***
+## ***Game Synopsis***
 
-Epic Mickey is a puzzle-platforming game that defines itself by a "morality" system. The actions you take in this game will affect certain events later throughout your playthrough. As such, it goes without saying that **you can NOT 100% this game with only 1 playthrough.** Due to the strict linearity of this game, there are also a lot of missable achievements that the player can accidentally skip over without realizing it. This game is absolutely LITTERED with points of no return, so it's up to the player to be absolutely sure that they themselves are ready before they leave an area. Of course, there are exceptions to this, of which this guide will make evident.
+Epic Mickey is a puzzle-platforming game that defines itself by a "morality" system. The actions you take in this game will affect certain events later throughout your playthrough. 
+
+You take control of Mickey Mouse, traveling through a land of forgotten cartoons called the Cartoon Wasteland. Blessed with a Magic Brush, he will use Paint and Thinner to venture through this grim and dark land and hopefully save the world from the terrifying Shadow Blot. 
 <br>
 
-### ***Why 4 Playthroughs?***
-(redo this, too messy)
+## ***Why 4 Playthroughs?***
 
-### ***Why so many missable Achievements?***
+Certain achievements and collectibles are impossible to get in the same playthrough due to the choices that are made by the player throughout the game. With most puzzles and stages, there's more often than not multiple ways to solve puzzles and advance through the game. While most collectibles can be collected regardless of player choice, a few will remain locked out due to said choices.
 
-### ***Recommended Controls***
+A big example of this are the **Boss Pins** which are given depending on the way the player deals with certain bosses. For instance, if the player does the paint route on The Clock Tower, they will receive the **Special Pin - Stop the Music** whereas if they thin The Clock Tower, they receive **Special Pin - Unwind the Clock**.
 
-### ***What is New Game+?***
+There are 3 other factors for why it takes so many playthroughs:
 
-### ***What are the criteria for the 2 Achievements that cannot be done on New Game+?***
+- There is an NPC in Ventureland named **Damien Salt** that locks out 4 collectibles behind 3 separate playthroughs. 3 **Silver Pins** and 1 **Special Pin** and it all hinges on if he gets with **Henrietta** or not. More explained in the **1st Playthrough Guide**.
+
+- The [Absolute Cinema (50)](https://retroachievements.org/achievement/596142) achievement requires 3 playthroughs as there are 2 sets of **Film Reels** that are on branching paths, requiring 2 playthroughs to get them all. However, to get the **Special Pin - Cartoon Buff** requires starting a 3rd playthrough up until you reach Mean Street since one of the other alternate **Film Reels** is in the final stretch of the game, long after you lose the ability to return to Mean Street and speak to **The Usher**. Additionally, it also requires 2 playthroughs to get all cutscenes, as one cutscene hinges on the decisions made with **Damien Salt**, as you get 2 cutscenes with him, but it depends on the choices you made.
+
+- [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194) and [The Thinner Path (50)](https://retroachievements.org/achievement/596198) require the player to do these on **non New Game+** files, which means you cannot do these back to back on the same file to get the pins you'd get by doing the other route. This means you will technically have to do one of these routes **twice** to 100% the game.
+<br>
+
+## ***Why so many missable Achievements?***
+
+This game is very linear with it's levels. The game is very much littered with many miniature points of no return. In Action Stages, once you enter a new area, you rarely can go back to previous areas to collect any collectible or achievements you may have missed. On certain stages, there is possibilities of revisits (such as Tomorrow Square), but for many you can never go back once you leave.
+
+Additionally, a lot of achievements end up being missable due to them being choices. For example, [Heartful Mouse (3)](https://retroachievements.org/achievement/596160) and [Mischievous Mouse (3)](https://retroachievements.org/achievement/596173) are impossible to get on the same playthrough as it hinges on different outcomes of the same event.
+
+Finally, this game has a very rigid **autosave** feature, meaning at times if you wish to restart an achievement, it may not work due to it having autosaved before you could retry.
+<br>
+
+## ***Recommended Controls***
+
+The most optimal way to play this game is with a regular **Wii Remote and Nunchuk**. The game works really well, and since the camera is controlled with the D-Pad, it ends up feeling the most comfortable.
+
+The second most optimal way to play this game is with **Mouse and Keyboard**. Configuring this akin to a rather wonky TPS works wonders, putting Mouse 1 for Thinner (Z) and Mouse 2 for Paint (B) is actually quite comfortable. The only caveat there is lies within the camera and how to spin. It's recommended to put the left and right D-Pad buttons near the W key and to configure a single button as "Shake" for the spin move.
+
+It's not that recommended to use any traditional controller for this game as the camera controls and the aiming can be super clunky, as this game relies **heavily** on the Wii Remote Pointer. However, if this is more comfortable for you, by all means go for it!
+<br>
 
 
-## 1st Playthrough Guide
+## ***What is New Game+?***
+
+How NG+ works in this game is that every collectible is saved between playthroughs if it's on the same file. That means every **Bronze, Silver, Gold and Special Pin, Extra Content, Cartoon and Cutscene** will have been collected on that save, allowing the players to collect anything that they missed from the first go-around. Meaning that if you got **Special Pin - Unwind the Clock**, it will still be there once you start a new Playthrough. 
+
+**However, any rewards from The Usher will be unable to be received again, so be careful.**
+
+E-Tickets, Paint/Thinner Upgrades and Health/Sketch Upgrades will not save between playthroughs.
+<br>
+
+## ***What are the criteria for the 2 Achievements that cannot be done on New Game+?***
+
+[The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194)
+
+- Show Small Pete's Ship Log to Gremlin Bennet and receive the **Special Pin - Small Pete Pin** from Big Bad Pete
+- Redeem The Clock Tower and receive the **Special Pin - Stop the Music Pin**
+- Redeem Petetronic and receive the **Special Pin - Redeem Petetronic Pin**
+- Save the Sprite without destroying Captain Hook and receive the **Special Pin - Hook vs Pete Pan Pin**
+- Save every gremlin
+- Repair Animatronic Goofy, Donald and Daisy
+- Get every Paint Upgrade
+- Find the **Dog Tags**, rescue **Rigger Greene** and find the **Hatchet** and return them all to **Horace**.
+- Redeem Petetronic, Pete Pan and find the **Colonel Pete Cartoons** and return to **Big Bad Pete**.
+- Redeem the Shadow Blot and receive the **Special Pin - Me and My Shadow**
+<br>
+
+[The Thinner Path (50)](https://retroachievements.org/achievement/596198)
+
+- Show Small Pete's Ship Log to Gremlin Shaky and receive the **Special Pin - Gremlin Pin**
+- Thin The Clock Tower and receive the **Special Pin - Unwind the Clock Pin**
+- Defeat Petetronic and receive the **Special Pin - Defeated Petetronic Pin**
+- Defeat Captain Hook by either smashing him to bits or making him walk the plank and receive the **Special Pin - Captain Hook Pin**.
+- Ignore every gremlin EXCEPT Gremlin Markus
+- Ignore every animatronic and leave them broken
+- Get every Thinner upgrade
+- Ignore **Horace's** detective quests
+- Make **Big Bad Pete** upset by thinning Petetronic, not redeeming Pete Pan and not finding the **Colonel Pete Cartoons**
+- Thin the Shadow Blot and receive the **Special Pin - Shadow Boxing**
+<br>
+
+
+# 1st Playthrough Guide
 
 The purpose of this 1st Playthrough Guide is to help new players get the most out of their first run. If you skip anything, rest assured that you can get it again in New Game +
 
@@ -1979,5 +2043,11 @@ If you've kept every **Gremlin** caged (except **Markus**), left all 3 **Animatr
 _On a non-New Game+ save file, achieve the bad ending; keep every Gremlin caged except for Markus, give Small Pete's Ship Log to Gremlin Shaky, do not return the Hatchet to Horace, max out Thinner capacity, and leave each Animatronic disassembled_
 </pre></big>
 <br>
+
+## Additional Playthroughs
+
+### 2nd Playthrough
+
+This should be you mainly focusing on cleaning up.  Insert list of the pins beneath this Im going to bed rn
 
 
