@@ -85,11 +85,32 @@ https://retroachievements.org/achievement/39469 - The Honorable Restoration
 During the cutscene following the final boss, Ryoma will ask if you want to join him. Pick "Interesting." and the achievement will follow.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-
 https://retroachievements.org/achievement/39453 - You Have Brought Shame Upon Your Family
 
 Load your save just before Ryoma joins the party and start killing guards. You'll want to be at least level 10, though going higher isn't a bad idea. The Outcast Ending is only obtainable while Oboro is by himself. I don't know if it's possible with O-robo, but Ryoma will stop you. Once you're ready, head back to the entrance where you ran away from those guards, and kill them to leave the castle. After multiple confirmation text boxes, a gauntlet of battles will begin. At the start of the normal enemy battles, move behind an enemy, kill it with Wind Blade, and take out the rest of them while moving as little as possible. Eventually, a boss fight will start, which is a lot harder. It's 3AM right now, and I don't have a save ready, so I'll work on this part later. Just win.
 
 https://retroachievements.org/achievement/39464 - The Deadly Arts
 
-Replay the chapter, but kill 100 guys. When I finish this guide, I won't go as in detail since the castle is pretty much free reign, but I will go over the missable kills. 
+https://gamefaqs.gamespot.com/snes/562650-live-a-live/faqs/64434
+
+This is a Gamefaqs list that goes over every possible kill in the chapter. It doesn't go into too much detail. I'll go over the missables and more elaborate kills in too much detail. First, make sure you don't kill any women before the sixth floor. The woman who gives you the Medicine Box won't appear, making her a missable kill. 
+
+Outside of the Castle: 4 humans guarding the enterance, 5 humans in the first house (1 woman), 5 humans between the two houses. Your first two missable kills are the guards who ask for the password. Pick any option other than the correct one to fight them. There is also a man hiding beneath the roof to the northwest of them. 
+
+Second house has 20 humans (8 women). 6 of these are missable. The first is the Ronin in the room directly north of the entrance, missed by witnessing the Watanabe Event. Second is the Ninja through the false wall in the room on the right. He'll ask for the password, and won't accept a nonsense answer. Save before, or remember the password and pick the wrong one out of "River" and "Origin." Don't go into the attic yet. The left door before the hallway is where 6 women are located. Down the left hall, at the end is a man asking for the password. The room he guards will house two kills, one man and one missable woman. Killing the man first will make her run, so save these two for after the sixth floor. You may want to hold off on the man in the next room for a moment as well. Go through the false wall next to him and up the rope ladder. Open the two chests, then stand over the leftmost peephole and no others. With your new armor and likely being level 5, you can fight that man now. Go up the hall, and through the rightmost south door for two more missables. Standing over the north peephole will despawn these two. You should have 25 kills by now.
+
+Exiting the attic to the left, on the wall are five* kills. Once you get the Storehouse Key, do not obtain the Basement Key. Instead, fall right into the dungeon, where a missable kill will taunt you. Go invisible until he opens your cell door, then kill him. The man in the cell next to you and the cell below him are both missables. The top will dissapear after defeating Gennai, and the bottom will kill himself if you feed him. There aren't any more missable kills down here, but if you don't go through the false wall and into Ryoma's cell before defeating Gennai, you'll miss 8 kills way later. 
+
+https://retroachievements.org/achievement/39462 - The Fall of the Shinobi
+
+To defeat the ghost in here, you need to kill all other ghosts in the room and get to it immediately. Her dialog will change when you've done it right. Keep throwing Shuriken Storms at her and she'll go down eventually.
+
+https://retroachievements.org/achievement/39463 - I Will Cure You of the Disease Called Life
+
+Ryoma will join your party after. There's a man in the cell next to where he was. Save, kill him, then head through the false wall to the right, and you'll be in the moat. If you bump into Lord Iwama, run away. Other than the fish, there are 3 men here. Continue through to the other side, climb the tree, and go back to the storehouse where you got the Basement Key in 0 kills. In here are 7 humans. Reenter and exit the house north. Outside 2 has 3 humans. By this point, I had 46 kills. You can ignore the storehouse. You'll have to loop back around to enter the castle from the dungeon.
+
+First floor has 13 humans (3 women). Obtain the Izanagi's Scroll from the box woman. If it's time to kill her, exit and reenter, check the box, and go invisible for a long time. She'll peek out eventually. Encounter that woman you used to grind EXP in 0 kills. This floor's only missable is a password Ronin. You'll see a Ninja through one of the walls, but you won't be able to get to him. Two women next door. Head to the next floor with 55 kills. 
+
+Second floor has 5 humans (1 woman). Through the screen door hall, there's one missable man who asks for the password. Back through the false wall in the screen door hall, go down the stairs. You should be in a room with stairs and a rope ladder, and two chests in the room below. These chests may already have been opened by you. Go invisible in here for a long time, and a human will appear. Go back up the stairs, through the two screen halls, and go up the set of stairs at the end. 59.
+
+Third floor has 8 humans, five of which are missable. When you see a woman wearing purple around a corner, save before going around the corner. If you aren't fast enough, you'll lose a kill. Interact with all guards as soon as possible, and do not interact with the man in black. After defeating all guards (if MIB says "One!" you failed), save and speak with him. 
