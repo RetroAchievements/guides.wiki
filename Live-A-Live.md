@@ -63,9 +63,9 @@ While sniffing around inbetween the cave and your old home, you might smell some
 
 https://retroachievements.org/achievement/39437 - They Say That Coca-Cola Can Dissolve Your Bones...
 
-You're going to be defeating the final boss twice. With the Cola Bottle unequipped, head through the skull door next to where the female gorillas are, then through the next skull door. After defeating three Ku Tribesmen, the event should end. If not, exit the room, interact with the female gorilla that followed you, reenter the room and do it again. The next room is the point of no return. Anyway, I mentioned defeating the final boss twice? When the battle starts, have Pogo use the Cola Bottle on it. When the achievement pops, load your save, equip the bottle to Pogo, and fight it again.
+You're going to be defeating the final boss twice. With the Cola Bottle unequipped, head through the skull door next to where the female gorillas are, then through the next skull door. After defeating three Ku Tribesmen, the event should end. If not, exit the room, interact with the female gorilla that followed you, reenter the room and do it again. The next room is the point of no return. Anyway, I mentioned defeating the final boss twice? When the battle starts, have Pogo use the Cola Bottle on it. When the achievement pops, load your save, equip the bottle to Pogo, and fight it again. You could theoretically master the game without equipping the bottle, but it'll save a huge headache later, so do it.
 
-First, Zaki. PushPush a few times. When the main event begins, Pogo's on PushPush, Bel moves behind him and begins Laa Laa, then starts healing with Wavewave. Gori uses Eeeh! right on top of it followed by Ngah!, and Zaki? You just be Zaki. He's kinda weak.
+First, Zaki. PushPush a few times. When the main event begins, Pogo's on PushPush, Bel moves behind him and begins Laa Laa, then starts healing with Wavewave. Gori uses Eeeh! right on top of it followed by Ngah!, and Zaki? You just be Zaki. *points at Zaki* He's kinda weak.
 
 https://retroachievements.org/achievement/39438 - ... LOOOVE!
 
