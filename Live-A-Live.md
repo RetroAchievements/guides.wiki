@@ -1,3 +1,15 @@
+Select Scenario by pressing ctrl and F at the same time, and type in the genre written over that protagonist's head when you start.
+
+Prehistory - caveman! (NOTHING)
+Near Future - mecha! (NOTHING)
+Edo Japan - ninja!
+Imperial China - kungfu! (NOTHING)
+Distant Future - scifi! (NOTHING)
+Modern Day - wrestler! (WIP)
+Wild West - cowboy! (NOTHING)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Twilight of Edo Japan (ninja!)
 
 This chapter hates you. That's why I'm writing a guide for it, specifically. Due to the 0 and 100 kill achievements, you should save in two slots when given the chance. 
@@ -5,8 +17,6 @@ This chapter hates you. That's why I'm writing a guide for it, specifically. Due
 https://www.youtube.com/watch?v=h2lmrCJ6Zgg
 
 This is a link to a 0 kills TAS. It does a few things differently, but it's still a good visual reference.
-
----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 https://retroachievements.org/achievement/39467 - Give Peace a Chance
 
@@ -82,7 +92,6 @@ https://retroachievements.org/achievement/39469 - The Honorable Restoration
 
 During the cutscene following the final boss, Ryoma will ask if you want to join him. Pick "Interesting." and the achievement will follow.
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
 https://retroachievements.org/achievement/39453 - You Have Brought Shame Upon Your Family
 
 Load your save just before Ryoma joins the party and start killing guards. You'll want to be at least level 10, though going higher isn't a bad idea. The Outcast Ending is only obtainable while Oboro is by himself. I don't know if it's possible with O-robo, but Ryoma will stop you. Once you're ready, head back to the entrance where you ran away from those guards, and kill them to leave the castle. After multiple confirmation text boxes, a gauntlet of battles will begin. At the start of the normal enemy battles, move above and behind a topmost enemy, kill it with Blade of Wind, and take out the rest of them with it while moving as little as possible. 
@@ -122,5 +131,45 @@ Fifth floor has 11 humans. They're all on the route to Ode Iou. Once everyone in
 Sixth floor is a turning point. One woman, and you are killing her. Afterwards, throwing yourself down to the dungeon is the fastest way down. Moving through the lower floors is a good time to finally kill that woman that's been chasing you. Exiting the dungeon, head into the secret room with the Izanagi's Scroll and and box woman. Interact with the box, go invisible, and wait. She'll peek out eventually. Exit the castle, and go to the second house. Enter the middlemost south door, and kill all women inside. If you haven't killed the one that follows you yet, you'll be at 93. Exit south, then go through the left hall and enter the last door. You'll find the old man and woman from the peephole earlier. Kill the woman first. If you kill the man first, she will escape and you'll miss the kill. 95. Return to the first house, and enter the first door when you enter. 96. Return to the first floor. You may have to enter through the dungeon. Right of the chasing woman's room and through the middle door are two women. 98. Up the stairs and through the door in the bottom right is woman 99, and the chasing woman is 100. Achievement will pop on Oboro's "I've slain 100 people..." thought.
 
 https://retroachievements.org/achievement/39458 - You Can't Deny My Love!
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Modern Day (wrestler!)
+
+https://retroachievements.org/achievement/39485 - Adaptable
+
+This is by far the simplest chapter. Three achievements in total, including the one for beating it. Since you can't see your opponent's names until you challenge them, I'll number them. Top left is 1, top middle is 2, bottom left is 4, and so on. For Adaptable, I suggest fighting opponents in this order: 452316
+
+https://retroachievements.org/achievement/39484 - Was That Really Watanabe?
+
+1 - Namcat
+
+His moves are Punchama Kick and Spiral Knee. Panchama Kick is activated right in front of him, and Spiral Knee is activated two tiles away. Once you have both, get in a blind spot and use something he can't counter.
+
+2 - Great Asia
+
+His moves are Frankensteiner and Tornado Press. Both are really strong, so make space and heal if you need to. Frankensteiner is used in the tiles surrounding the direction he's looking, and Tornado Press is one to two tiles away from him, horizontal vertical or diagonal. You'll wanna drag him to the bottom right corner for the Watanabe Event, so get him as close as you can with movement before using Max Bomber to get him all the way in. Get him facing up and to the left, then stand two tiles away so he keeps using Bite and mash Battle Cry to heal. It may take a while, but eventually, the event will occur.
+
+3 - Tula Han
+
+The two skills you learn from him are Arm Lock and Cross Heel Hold. Both are counters activated by attacking him with either you hands or feet while close enough. Of course, if both your hands and feet are bound, it'll be hard to not take a beating after. 
+
+4 - Moribe Seishi
+
+His moves are Abise-Geri and Tsuda. Tsuda is activated in the four tiles around the direction he's facing. Abise-Geri is activated two tiles away from him, horizontal vertical or diagonal. He has other moves that hit these areas, so you may have to wait and heal a while. Abise-Geri is pretty useful, dealing good damage and occasionally making the opponent turn.
+
+5 - Max Morgan
+
+His moves are Max Bomber and German Suplex. It is possible to acquire both one after another by standing in the tile diagonal to him. German Suplex is powerful, while Max Bomber can knock opponents back. 
+
+6 - Jackie Iaukea
+
+He has three skills you need to learn. Aloha Clap, Ogre Grip, and Earth-rending Fury. Aloha Clap is activated right in front of him, and Ogre Grip is activated around the direction he's facing. If he stops moving for multiple turns, Get The Hell Out Of Dodge. His third skill, Earth-rending Fury, is activated in a wide area in front of him. It will deal over 200 damage. If you have both of his other skills and want it out faster, bind his hands with Arm Lock, and he'll be forced to use it. To kill him easily, bind his hands, use Battle Cry to see if he stops moving, then get behind him and use Spiral Knee a few times. You should get Adaptable during this fight.
+
+7 - Odie Oldbright
+
+No need to learn moves here. At the start of battle, use Earth-Rending Fury to the left to deal 200 damage immediately, and understand just how long it actually takes. Then, get in a blindspot and mash Abise-Geri.
+
+https://retroachievements.org/achievement/39486 - The World Warrior
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
