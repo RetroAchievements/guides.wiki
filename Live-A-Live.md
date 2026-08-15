@@ -1,12 +1,73 @@
 Select Scenario by pressing ctrl and F at the same time, and type in the genre written over that protagonist's head when you start.
 
-Prehistory - caveman! (NOTHING)
+Prehistory - caveman!
 Near Future - mecha! (NOTHING)
 Edo Japan - ninja!
 Imperial China - kungfu! (NOTHING)
 Distant Future - scifi! (NOTHING)
 Modern Day - wrestler!
 Wild West - cowboy! (NOTHING)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Prehistory (caveman!)
+
+After the intro, you'll gain control immediately. Wake up your friend, then check your wardrobe. Wake up the other guy, then enter the room right of yours. 
+
+https://retroachievements.org/achievement/39427 - Caveman's Game
+
+To win the "minigame", you must interact with any caveman 19 times, then interact with the last caveman to enter the room. Stand in front of the door and you'll just need to be able to count to 19. You'll get some assorted crafting materials. I suggest doing this at least three times for the next achievement.
+
+https://retroachievements.org/achievement/39428 - Homo Habilis
+
+There are more materials in this room and the next room by searching wardrobes and cupboards. Once you're done, head out southwest and enter the southwest door. Interact with the guy behind the rocks, and craft Bone + Hard Rock twice for two Stone Knives. Stone Knife + normal Hide for a Leather Cord, then Leather Cord + normal Hide for Wild Dress. Beast Horn + Beast Fang for Nose Ornament, Beast Horn + Stone Knife for Clack Case. Big Stick + Bone for Shiny Spear, Big Stick + Beast Fang for Spiky Club, Big Stick + normal Hide for Burning Club, Big Stick + Tough Hide for Bang Bang Drum, Tough Hide + Hard Rock for Gatsun Glove. You should now have 15 items in your inventory. Feel free to experiment with more crafting as you get more materials.
+
+Optimize Pogo's equipment, and give Gori naught but a single Hide. Exit the crafting room and enter the northwest room. Go to the guy with white hair. Afterwards, exit the room and go into the middle room. Take the right exit, and speak with the guy in front of the white hair guy, save, speak with the... let's just call him Leader. Pressing Y will have Pogo sniff out enemies. Find and defeat some enemies. Once you have three Meaty Bones, return to Leader. Experiment with your moves while you're out here. Meaty Bones are decent healing items, so get some more afterwards if you wish by speaking with the guy who takes Leader's place and fighting more enemies. Leave the way you came in, and return to Pogo's room in the southeast, and go to bed. 
+
+When you wake up, go to the main area and enter the northeast door. Check the meatless bone, then Gori. Leave, then reenter, and check the bush that had meat in front of it before. Find the bush with the woman in it twice, then use you Y button to find her a third time. When she moves again, pick up the third Meaty Bone on the ground, walk towards her and use it. Exit and reenter the room, and go back to the bush. 
+
+https://retroachievements.org/achievement/39429 - World's First Stealth Mission
+
+Don't try to give Bel the Clack Case or Wild Dress yet. Interact with Gori, and return to your room. Go to the Leader's room, and then the entrance in the top right. After the cutscene, return to the food room where you found Bel, and interact with a bush. Finally, return to your room and hit the hay. When you wake up, check the bush. Check it again, and use your Wild Dress-
+
+https://retroachievements.org/achievement/39431 - !!!
+
+-and Clack Case.
+
+https://retroachievements.org/achievement/39430 - Not Interested, Huh?
+
+You'll lose the dress, but keep the Clack Case, so reequip it. If you have some, use two Meaty Bones on the bush afterwards. If not, kill some things for two. Once you leave Pogo's room and don't hear Bel's stomach growl, go to the hub, through the middle door, save, and interact with the guy facing away.
+Exit south, and interact with the car in your way. Try to win without Bel dying, she'll need the EXP. After the cutscene, you'll be given three Giant Meaty Bones.
+
+https://retroachievements.org/achievement/39432 - Can You Hear The Bel?
+
+Bel learns Laa Laa at level 7, so fight enemies out here until then. Don't enter the cave in the top right yet, or she will leave the party. A character goes unconscious when their HP hits 0, and they die when they're hit after this. You can heal an unconscious character with normal healing items, and they will still gain EXP, unlike dead characters. The dead return to life after battle. Bel unfortunately sucks bad, so the best thing you can do with her is stay out of the way and pass so Gori can move faster. Her Wavewave is pretty good healing, though. Once you've cleared out every enemy, enter the cave and immediately exit it without going further in to respawn them. 
+
+While grinding, Pogo will learn PushPush. If you make a bunch of Nose Ornaments and put them all on him, it'll be the most damage he can deal right now. They're made with Beast Horn + Beast Fang, and the guy in the top left can make them for you. Any other item that raises IQ will help, too.
+
+After you learn Laa Laa, you'll get the achievement. Enter the cave, and if you see a cutscene, interact with the sticks on the ground to progress. Go through the entrance, and win again. PushPush is easy money here. Go get Gori and follow him. Fall for it, and pick any direction and walk. Use you superior sense of smell to get your bearings. There's some food down here, and you won't be able to come back after, but it's nothing important. Go right and down until you're on the outer loop, then go to the top and keep interacting with the thing that smells like Zaki. If the room gets brighter, you're in the right place. Go north and you'll end up outside again. 
+
+Follow the path until you go through an entrance, and go right and stand at the edge. Make your way down the left path. Do not enter the left or middle entrance, go in the right one instead. Interact with Gori five times. Get some more materials here if you wish, or head back the way you came. The point of no return is coming up, and theres still some cleanup left.
+
+https://retroachievements.org/achievement/39433 - A Prehistoric Gag
+
+Back at the hole you fell down, the Watanabe Event will occur. Jump over it, and make sure you have a bone. 
+
+https://retroachievements.org/achievement/39434 - Rock and Roll, Baby!
+
+See that rock on the cliff next to the cave's entrance? Interact with it facing north 100 times. Not 99. Not 101. One hundred. When you do it right, you'll hear a very quiet click. Now get over to the left side of this area. A new cave has opened up. Enter it, and use your Bone on it in exchange for the Basic Rock. Equip it on Pogo immediately.
+
+https://retroachievements.org/achievement/39435 - The Gods Must Be Crazy!
+
+While sniffing around inbetween the cave and your old home, you might smell something that smells different. Kill other nearby enemies, save, and chase it down while mashing interact. Some sources say it spawns near the tree, but I found it on the far left side and on the far right side. Eventually, EVENTUALLY, you'll get into a fight with King Mammoth. Move Pogo diagonal of it and try to get it asleep with Zzz Zzz, then hammer it with PushPush. If it moves again, go back to Zzz Zzz. Move Gori diagonal of both and heal with Giant Meaty Bones or pass. You want this thing to have as few turns as possible. It has 992 HP, but it feels like a lot more. Even after all of this, the Cola Bottle is still only a 1/3 chance of dropping. If it's too much trouble, grind to level 16 for Pogo's Dodegesden. Equip the King's Fang to Pogo, but not the Cola Bottle yet, and head back to where you got Gori back.
+
+https://retroachievements.org/achievement/39437 - They Say That Coca-Cola Can Dissolve Your Bones...
+
+You're going to be defeating the final boss twice. With the Cola Bottle unequipped, head through the skull door next to where the female gorillas are, then through the next skull door. After defeating three Ku Tribesmen, the event should end. If not, exit the room, interact with the female gorilla that followed you, reenter the room and do it again. The next room is the point of no return. Anyway, I mentioned defeating the final boss twice? When the battle starts, have Pogo use the Cola Bottle on it. When the achievement pops, load your save, equip the bottle to Pogo, and fight it again.
+
+First, Zaki. PushPush a few times. When the main event begins, Pogo's on PushPush, Bel moves behind him and begins Laa Laa, then starts healing with Wavewave. Gori uses Eeeh! right on top of it followed by Ngah!, and Zaki? You just be Zaki. He's kinda weak.
+
+https://retroachievements.org/achievement/39438 - ... LOOOVE!
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
