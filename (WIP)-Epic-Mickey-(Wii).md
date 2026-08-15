@@ -2048,6 +2048,72 @@ _On a non-New Game+ save file, achieve the bad ending; keep every Gremlin caged 
 
 ### 2nd Playthrough
 
-This should be you mainly focusing on cleaning up.  Insert list of the pins beneath this Im going to bed rn
+This should be you mainly focusing on cleaning up everything you've missed from your choices in the 1st playthrough. The big ones should be:
+
+- **Special Pin - Small Pete Pin/Gremlin Pin (42/48)**
+- **Film Reel - Steamboat Willie Part II/Clock Cleaners Part II (35/36)**
+- **Special Pin - Stop the Music Pin/Unwind the Clock Pin (43/48)**
+- **Special Pin - Pie Pin/Ice Cream Cake Pin (44/48)**
+- **Special Pin - Redeem Petetronic Pin/Defeated Petetronic Pin (45/48)**
+- **Special Pin - Captain Hook Pin/Hook vs Pete Pan Pin (46/48)**
+- **Special Pin - Shadow Boxing Pin/Me and My Shadow Pin (47/48)**
+- **Film Reel - Fantasia Part I/Fantasia Part II (36/36)**
+
+You should as well be focusing on doing another path in the **Damien Salt** quests, for either the **Silver Pins** that you missed or the **Special Pin** Henrietta gives you if the pirates leave and you got her and Damien together, as well as getting any cutscenes you missed.
+<br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676257.png">
+
+<big><pre>
+[Absolute Cinema (50)](https://retroachievements.org/achievement/596142)
+_Collect all 36 Film Reels and watch every movie in Wasteland_
+</pre></big>
+<br>
+
+## 3rd Playthrough
+
+Speed through **Gremlin Village** to reach **Mean Street** and talk to **The Usher** for your final **Special Pin - Cartoon Buff Pin (48/48)**. Then, progress through the game to reach **Ventureland** and claim the final **Pins** left to you to finish your collection.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/676301.png">
+
+<big><pre>
+[Silver Mouse (50)](https://retroachievements.org/achievement/596186)
+_Collect all 17 Silver Pins_
+</pre></big>
+<br>
+<big><pre>
+[Epic Pin Collector (50)](https://retroachievements.org/achievement/596154)
+_Collect all 48 Special Pins_
+</pre></big>
+<br>
+
+## 4th Playthrough
+
+All that's left for you to do now is enter a new **Save File** and finish the game to get either [The Thinner Path (50)](https://retroachievements.org/achievement/596198) or [The Hero of Wasteland (50)](https://retroachievements.org/achievement/596194), and finally achieve **Mastery**.
+<br>
+
+# Collectible List
+
+This part serves to highlight every collectible individually rather than in one long winded guide.
+
+## Bronze Pins
+
+## Silver Pins
+
+## Gold Pins
+
+## Special Pins
+
+## Extra Content
+
+## Cutscenes
+<br>
+
+# Achievement List
+
+This part serves to highlight every achievement individually and the base criteria rather than in one long winded guide
+
+
+
 
 
