@@ -5,7 +5,7 @@ Near Future - mecha! (NOTHING)
 Edo Japan - ninja!
 Imperial China - kungfu! (NOTHING)
 Distant Future - scifi! (NOTHING)
-Modern Day - wrestler! (WIP)
+Modern Day - wrestler!
 Wild West - cowboy! (NOTHING)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
