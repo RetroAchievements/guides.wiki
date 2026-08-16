@@ -6,7 +6,7 @@ Edo Japan - ninja!
 Imperial China - kungfu! (NOTHING)
 Distant Future - scifi! (NOTHING)
 Modern Day - wrestler!
-Wild West - cowboy! (NOTHING)
+Wild West - cowboy!
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
