@@ -201,11 +201,11 @@ https://retroachievements.org/achievement/39485 - Adaptable
 
 This is by far the simplest chapter. Three achievements in total, including the one for beating it. Since you can't see your opponent's names until you challenge them, I'll number them. Top left is 1, top middle is 2, bottom left is 4, and so on. For Adaptable, I suggest fighting opponents in this order: 452316
 
-https://retroachievements.org/achievement/39484 - Was That Really Watanabe?
-
 1 - Namcat
 
 His moves are Punchama Kick and Spiral Knee. Panchama Kick is activated right in front of him, and Spiral Knee is activated two tiles away. Once you have both, get in a blind spot and use something he can't counter.
+
+https://retroachievements.org/achievement/39484 - Was That Really Watanabe?
 
 2 - Great Asia
 
@@ -232,5 +232,71 @@ He has three skills you need to learn. Aloha Clap, Ogre Grip, and Earth-rending 
 No need to learn moves here. At the start of battle, use Earth-Rending Fury to the left to deal 200 damage immediately, and understand just how long it actually takes. Then, get in a blindspot and mash Abise-Geri.
 
 https://retroachievements.org/achievement/39486 - The World Warrior
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Wild West (cowboy!)
+
+Howdy, pardner. Mad Dog is pathetically easy. Down two, left one, Double Shot. Waltz on in to the double-doored building labelled Crystal Bar. You'll have to interact with building doors to enter them. Sit down at the bar, and speak with the barkeep.
+
+https://retroachievements.org/achievement/39472 - Glass o' Milk
+
+When the guy who threw a kid at you passes you a glass, pick "Drink". The achievement will trigger. He'll send another, so send it back. Tell him to get lost, then double tap him in the head. Tell Billy it's true, then get the Bourbon in the pot behind the bar before heading outside. Afterwards, talk around the bar with everyone, then speak with Mad Dog twice to move on. Follow your new partner's advice and save. Is now a good time to mention you can run by holding B? Also, when you need to stand still for a moment, perhaps to read something, open the menu. The timer will stop ticking while paused.
+
+Every building has traps, and you'll need all of them. Starting with the Bar, speak with Billy to obtain the Slingshot, then rush through the door behind the counter. Snag another Bourbon from the crate, then interact with the wardrobe on the right to move it. Through the door, the Dresser has-
+
+https://retroachievements.org/achievement/39475 - Nice Jacket
+
+the Jacket. Downstairs in the pot is Oil, and in the crate is an Empty Bottle. Every time Mad Dog asks if you want to make a Molotov Cocktail, say "Yeah..." Head back to the room with everyone. Through the door next to the stairs, one pot has Oil, and two crates have Bourbon and Tequila, respectively. Get out and up the stairs. Left room has a box with a Cigar. Check the dresser in the middle room, then check the dresser in the right room for a Barman's Poster. Ignore the sack of money, and exit the bar. You should have 3 Bourbon, 1 Slingshot, 1 Jacket, 1 Molotov Cocktail, 1 Oil, 1 Tequila, 1 Cigar, and 1 Barman's Poster.
+
+Going clockwise, enter the building to the right. Through the door behind the stairs and hit the box for a Cigar. Continue through the left door, and open the box behind the counter for an Empty Bottle > Molotov Cocktail. I heard the first bell around now. Go up the stairs, skip the right door, and enter the left door. There's another Bourbon to the right of where you enter. Scatter. +1 Bourbon, +1 Molotov Cocktail, +1 Cigar.
+
+Building to the right is the Sheriff's Office. Interact with the middle of the desk for a Cigar, open one of the boxes for a Dynamite, then check the shelf for a Peacemaker. Go upstairs into the room and check the shelf for a Buntline. Get going. +1 Dynamite, +1 Cigar, +1 Peacemaker, +1 Buntline.
+
+Hold down until you're in the next building. Get through the door and open the box right next to you for an Empty Bottle. That's all.
+
+Run left and walk down into the middle of the next building, the Barn. Stand in the middle of the cart and search it for a Shovel, and keep moving.
+
+To the left, enter the middle of the next building. Hit the jar with Oil > Molotov Cocktail. Through the south door, get the Frying Pan off of the wall and the Carrot from the jar. Mosey along. +1 Molotov Cocktail, +1 Frying Pan, +1 Carrot.
+
+Left again, middle of the big building. Into the next room, run under the stairs and go north for a secret room. There's a rope in the box. That'll be all. I heard the second bell on the way out.
+
+Leftways into the next Barn. Middle. Carrot in the downstairs box, Horse Dung in the haystack next to it, Empty Bottle upstairs. Keep moving. +1 Carrot, +1 Horse Dung, +1 Empty Bottle.
+
+North into another barn. Bottom right barrel has Coal Tar, top left boxes both have Carrots. Kick the bricks. +2 Carrot, +1 Coal Tar. 
+
+Building to the right. Door behind the stairs has Oil > Molotov Cocktail. Proceed.
+
+Right into the barn next to the bar. Box in the top right has Tequila. Back into the bar.
+
+Final item total: 4 Bourbon, 1 Slingshot, 1 Jacket, 4 Molotov Cocktail, 1 Dynamite, 2 Tequila, 3 Cigar, 1 Barman's Poster, 1 Peacemaker, 1 Buntline, 1 Frying Pan, 1 Shovel, 4 Carrot, 1 Rope, 1 Horse Dung, 1 Coal Tar.
+
+Equip the Peacemakers to both characters Right Hand (Sundown has one in his right hand already) and Buntlines to both characters Left Hand. Equip the Jacket to Sundown. Before doing anything else, save in two slots. You'll need to beat the final boss in two ways. Do all traps first, and do no traps second.
+
+https://retroachievements.org/achievement/39476 - Reversing the Odds
+
+First, speak to the Sheriff twice and pick "Yeah..." to be able to set characters to set up traps. Give the Slingshot to Billy, the Barman's Poster to the Barman, and the Frying Pan to Annie. 
+
+https://retroachievements.org/achievement/39473 - How Will You Use That, Cowboy?
+
+While Annie's out, rush into the upstairs middle room and take Annie's Nightie from her wardrobe. Third bell. Give all three of the band members Carrots. The middle one came back fast, so give him the Shovel. Give the four men around the table Molotov Cocktails, and the woman standing next to it the fourth Carrot. Give the Sheriff the Dynamite. The bar will be empty, so wait or toggle Fast Forward. The Sheriff got back first, so I gave him the Rope. 
+
+https://retroachievements.org/achievement/39474 - Don't be Stupid!
+
+Next to return was Annie. Show her her nightie. I'm sure she'll be real pleased. She'll keep it, but it's not a trap, so it's fine. Give Annie the Coal Tar. Last who needed to return was the Barman, so I gave him the Horse Dung. You have no more items that can be classified as traps. Fast Forward until the seventh bell. Everyone should be back in by now or soon, so save.
+
+https://retroachievements.org/achievement/39482 - And Watanabe...
+
+The event will play after the eighth bell rings, and before you see your results. Once you walk out of the bar, if Dio is the only man left standing, Reversing the Odds will trigger. You can either load your save now, or battle Dio to see how he fights. 
+
+https://retroachievements.org/achievement/39478 - The Fastest Finger in the West
+
+So, we're doing things the hard way... Equip the Frying Pan onto Sundown, and fast forward or speak with the Barman until the eighth bell. Including Dio, there will be 15 men outside. Kill 'em all. You have your Molotov Cocktails and Dynamite for a reason. Depending on your use for them, you can kill 8 with those alone. Once you're outta those, Sundown's Piercing Shot and Mad Dog's Texas Jitterbug can handle the rest. Once all but Dio are through, try to stay in his blind spots, away from his diagonals. Tequila is your only area heal, so if someone goes down after you're out, fight like hell.
+
+https://retroachievements.org/achievement/39480 - A Fine Duel
+
+After the following cutscene, a battle will occur. Run from it. Try not to mix up who's saying what after. You'll get this achievement after the credits.
+
+https://retroachievements.org/achievement/39479 - Into the Sunset
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
