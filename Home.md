@@ -74,6 +74,7 @@ List of platforms with guides:
 * [Apple II](Apple-II)
 * [Arcade](Arcade)
 * [MSX](MSX)
+* [Standalone](Standalone)
 * [Watara Supervision](Watara-Supervision)
 * [WonderSwan](WonderSwan)
 * [Misc. Pages](Misc.-Pages)
