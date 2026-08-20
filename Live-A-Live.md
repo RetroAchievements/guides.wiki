@@ -3,8 +3,8 @@ Select Scenario by pressing ctrl and F at the same time, and type in the genre w
 Prehistory - caveman!
 Near Future - mecha! (NOTHING)
 Edo Japan - ninja!
-Imperial China - kungfu! (NOTHING)
-Distant Future - scifi! (NOTHING)
+Imperial China - kungfu!
+Distant Future - scifi!
 Modern Day - wrestler!
 Wild West - cowboy!
 
@@ -69,6 +69,45 @@ First, Zaki. PushPush a few times. When the main event begins, Pogo's on PushPus
 
 https://retroachievements.org/achievement/39438 - ... LOOOVE!
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Imperial China (kungfu!)
+
+Remember that, while naming something, you only have space for 6 letters. Even if the martial art is named Xin Shan Quan, the most you'd be able to fit writing yourself is Xin Sh. That is enough letters for Jarona, however. Before leaving your house, check all of the cabinets and pots for equipment and items. You can also take the plants outside.
+
+Once down the mountain, I went southeast first, to Yuan Hua Street. Go up the street until a cutscene plays. Interact with the man in blue. Pick "Calm down" then "Fine...", or pick "Sure" if you want a fight. Sammo joins the party. Talk around if you want, then exit south and go west into the Bamboo Forest.
+
+Continue through the forest, getting in some fights if you want. Collect the green plants, some of them are Healing Plant. You'll need 4 of these by the time you leave. Eventually, a bandit will stop you. Make sure you pick "I'm broke". The master's strongest move is LaoHuZhiWu. Li joins the party. Once you have all four Healing Plants and Li, exit the forest the way you came and head southwest, into Wong Town.
+
+https://retroachievements.org/achievement/39441 - Art of Healing
+
+Once inside, use your four Healing Plants on most of the people who are hunched over. You'll get some items for your troubles. There will be one more hunched over person than there are Healing Plants. Use a Meat Bun on them, and they'll admit they were hungry.
+
+After using a Healing Plant on the middle woman, someone will bolt past you. Interact with the man blocking the fence at the bottom of the room when you're ready. Interact again, and pick "Pardon me...", then walk up to the person. It's not hard. 
+
+https://retroachievements.org/achievement/39442 - Please, Master!
+
+After the battle, pick "Sorry, but...", then "No way". Return to your house. Yuan will get in your way every step of the way. Keep picking "No way" until he's blocking your front door, then pick "Oh, alright". Save, then enter your house. 
+
+
+https://retroachievements.org/achievement/39443 - This Old Body Gave Up Sooner Than Expected...!
+
+Stand in front of a pupil, and keep passing turns until you die. You'll game over, but you'll earn the achievement. Load, then mash LaoHuZhiWu until you win. After the cutscene, you'll be on top of the mountain. 
+
+https://retroachievements.org/achievement/39445 - Watanabe Master
+
+For this achievement, Sammo needs to be your pupil. Train with only him to be optimal. After twelve consecutive Sammo Smackdowns, you'll get another cutscene. The achievement will trigger way later. Head to the southeast Yuan Hua Street. Go up the street until you see some guys, and stand in the middle of them and talk. Once again, use LaoHuZhiWu to defeat them.
+
+https://retroachievements.org/achievement/39444 - That's a Beautiful Peach!
+
+After the battle, speak with the leftmost woman. You'll be given dinner and a show... sorry. Return to your house. If you did everything right, the master will teach Sammo his ultimate art. Check out those new rocks on top of the mountain, then go back to the Bamboo Forest and go all the way through. After a battle, you'll see the Watanabe Event and get the achievement.
+
+Go inside and start putting BTA. It's possible to run around some enemies, but it's easier to go through them. Once inside, don't forget to check the pots for items. Once you get to a room with a bunch of people around a table, save. Step inside, and Sammo will rejoin the party before a fight. Sammo's strongest attack here is QingJiaoNiuRouSi, though BangBangJi and LaoHuZhiWu do have their uses. Once you get to the second room with a big table, save again. You'll be given the chance to save inbetween every battle. Sammo has a lot of health, so if the master gets low, move him behind Sammo and use Squirrel Kick. Don't forget about your items, either. Definitely save before the last two battles. Once you've won against everyone, save one more time before interacting with Lee.
+
+https://retroachievements.org/achievement/39446 - New School
+
+Once battle begins, do not use the skill "XuanYaLianShanQuan". Instead, use Pig's Feet for damage. If you're feeling really lucky, you can try HuiGuoRou, but it may not be worth it. If you have the Fukei's Feather, that's more damage. The Gourd isn't worth it. Once you win, the achievement will trigger.
+
+https://retroachievements.org/achievement/39447 - Honorable Inheritance
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Twilight of Edo Japan (ninja!)
@@ -194,7 +233,46 @@ Sixth floor is a turning point. One woman, and you are killing her. Afterwards, 
 https://retroachievements.org/achievement/39458 - You Can't Deny My Love!
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Distant Future (scifi!)
 
+When the blue hat guy stops talking, move. Follow him out and speak with him. Interact with him again. Check the terminal if you wish, then exit and go north and speak with Kato again. Go inside, interact with the device above everyone, and choose "Press it." After Kato comes in, interact with Huey. Time to earn your first achievement.
+
+https://retroachievements.org/achievement/39498 - What Do These Buttons Do?
+
+Exit north and continue north, save, and go into the elevator at the end of the hall. Select "Level 1", exit, and go into the door on the left. Really stressing that you should save before doing this... Interact with the screen, press 1, then 2. Load your save before the elevator, and go southwest, into the first south-facing entrance you see.
+
+https://retroachievements.org/achievement/39499 - Holy Crap, He Just Beat the Game!
+
+Now that you're in the Break Room, interact with Kirk in the bottom left. He'll let you try his arcade game. Stage 1, Mercury. 4 Clicker Rocks. Spinning Star on everything should work. Stage 2, Venus. 6 Heading Birds. Try to Supernova in the middle of all of them, then Spinning Star after. Stage 3, Earth. 1 Fire, 4 Water. Lure a Water near the Fire so it'll use Aqua Flare on it, dooming the Fire to die to tile damage. Move away from the Fire, and Spinning Star everything else. Stage 4, Mars. 1 Mother Tail, 6 Happy Tail. Quark Sword on the Mother Tail., it's purple. Get away and Space Phage until it dies, the Happy Tails will break down. Stage 5, Jupiter. 6 Cosmo Stroller. Don't be on the same horizontal line as one for too long. Space Phage or Spinning Star will work here, or Plasma Ball if you get bored. 
+
+Stage 6, Saturn. 3 Gem Parapet. This thing's range is infinite in all three directions it's looking, horizontal vertical and diagonal. Get in a blind spot to all three of them and Quark Sword, one at a time. If some are in a weird spot, you can also use a few Space Phages, but move as soon as they do. Stage 7, Uranus. 1 Electric Mirage, ? Pimuri. This one's annoying. Stand below them all and use Plasma Charge a few times. Once the robot shows itself, nail it with Supernova so it's on a fire tile. If a Pimuri uses Shock Massage, use Supernova again. Once the robot's down, the Pimuri will break down. Stage 8, Neptune. 14 La Lu, 1 La La. During the battle intro that shows enemy names, find the one named La La. Ignore every other enemy, beeline towards it, and use Tachyon Sword a few times. You'll want to deal two damage to it. It may take zero. Keep at it. The La Lu will break down after La La. Final Stage, Pluto. Polka-dot Q, R, Z, and X, 3 of each. Find the ones named X and stay away from them and kill them first. They're white with red dots. Space Phage as usual. Plasma Ball will deal more damage, but they absorb electric tiles, so it's not really worth it. After the Xs are dead, kill whichever are closest to you, and you'll make it out. Achievement will pop after the credits.
+
+Now that that's done, interact with Huey and pick Yes. Check the thing next to Kato, and pick Use. Feel free to give everyone coffee, but give some to Darth last. After the meeting, feel free to explore. Once you're done, head north or south, to the elevator, and go to Level 3. Go through the north door on the left, and speak with Rachel. Speak with everyone, Kirk last, and go back to the elevator. Level 1, enter the door on the left. Interact with Huey. Return to Level 3, enter the left door. Speak with Huey.
+
+https://retroachievements.org/achievement/39500 - Get It?
+
+Now that Rachel's moved from her spot in here, stand where she was and check her terminal. Back to the elevator, go to Level 2. Go down the right hall, past the sleep chambers, into the south-facing door. Speak with Darth, then with Rachel. Return to Level 3, enter the north left door, and speak with Kato. Speak with Huey, and give your Coffee from earlier to him. Exit south, through the hall, and check the device next to the leftmost door. Enter what you named Cube, and enter.
+
+https://retroachievements.org/achievement/39501 - Corrupt Data
+
+Once inside Kirk's room, speak with Kato and Darth. Check the device next to his bed, and enter "Warp". Check the bottom of his bed for a Memory Card. Exit and go north, back inside the break room. Check the device next to the arcade cabinet, and pick "Yes". The achievement will trigger after.
+
+Back to Level 1, enter the airlock and speak with Huey. Return to Level 2, and head to the sick bay. Mess around, and return to Huey. Return once again to the sick bay. After the cutscene, you'll be near Kirk's room. Return to the airlock. Interact with everyone, then save. Go two rooms down, and enter the bunker. Exit. From this point onwards, whenever you enter a room, there's a chance the Behemoth will spawn. Cube cannot fight, so don't even go near it. Return to Huey. After the cutscene, you'll be in the break room. Give some coffee to Rachel. Speak to Kato twice, then exit south through the south hallway. Go south, past the elevator, and north right. The Behemoth is guaranteed to spawn in here, so get around it and enter the door. Interact with the terminal, then head north into the cold sleep room.
+
+After the cutscene, you'll get 10 uses of the Power Jack. You're screwed if you run out of these, but you should only need 3. Enter the room. Speak with everyone and check the device, then exit the room and go south. In the room after the hall, you'll hear a noise. Check the bottom left room's device, and enter what you named Cube. Enter, check the device, and return to Kato. Once the cutscene ends, use your Power Jack on the north door. If you don't mind using a few more Power Jacks, now's also a good time to explore. Those arrows next to the elevators lead to vents. I don't know what's in them, they scare me. Once you're done, go to Level 3 and go into the southmost room, then interact with That. Head to level 1 through the south elevator, go to the north elevator and head to level 3, and return to the room with That. Check the device behind it, and go to Level 2 through the south elevator. Follow it, and save before entering Kato's room. 
+
+https://retroachievements.org/achievement/39502 - Memory Data Not Found
+
+Interact with it, and give any name other than Rover. Pick a swear or a slur, I don't care. Achievement will pop after. Once you have it, load, interact with it again, and enter Rover. Elevators will stop working at this point, so you'll need to use the Power Jack to get into a vent next to a north elevator. Go down the ladder twice, and exiting will bring you to Level 2. Go back to Kato's room and speak with him. Return to Darth on the third floor. You'll get the Transponder Unit. Occasionally, while walking around, Darth will call you on it. Use it when he does. Go back to the break room, and save. Interact with the Captain Square cabinet, and use your Transponder Unit.
+
+Stand directly beneath OD-10, and use Info Research on it. It'll counter by turning the floor to electric. Stand diagonal to one of the smaller machines and use Maser Cannon to hit both it and OD-10. Repeat use of Maser Cannon until only OD-10 remains. If you get too low, use Upgrade a few times. Once only it remains, stand next to it and keep upgrading. Eventually, your counter plus the electric field will take it down without it healing.
+
+https://retroachievements.org/achievement/39504 - Secret Log
+
+After the cutscene, do not give Darth coffee yet. Go back to where you named Cube, and check the terminal. Go to Level 3, and into the middle room Darth couldn't enter earlier. The password is JUDGE. Check the thing in the middle. Press 1 if you want, then press 2. The password is OAKFDE. You'll get your achievement. On Level 2, feel free to check the cold sleep room one last time, then return to the break room and give Darth his coffee.
+
+https://retroachievements.org/achievement/39505 - What Else?
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Modern Day (wrestler!)
 
 https://retroachievements.org/achievement/39485 - Adaptable
