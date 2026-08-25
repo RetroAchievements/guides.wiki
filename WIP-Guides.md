@@ -37,12 +37,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Disgaea DS|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Disgaea-1-(PSP-and-DS))|[9501](https://retroachievements.org/game/9501)
 |Final Fantasy IV|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)|
 
-### Wii
-
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Epic Mickey|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Epic-Mickey-(Wii))|[115](https://retroachievements.org/game/115)
-
 ## Atari
 
 ### Atari 2600
