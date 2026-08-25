@@ -45,6 +45,7 @@ The set has 132 achievements and 700 points.
 - I will not cover in-depth battle strategies. However, you shouldn't underestimate your buffing tools like Defense Down and Offense Up.
 - The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
 - The Battle Memory is obtained in chapter 2, but enemies are still tracked before that. 
+- Enemies have a secondary sprite that is tracked in the Battle Memory.
 - As a general rule of thumb, enemies that have "forced" encounters cannot be flipped during the battle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable.
 - Bosses show their alt sprites when the fight progresses.
 - Not every enemy has an alternative sprite.
@@ -64,7 +65,7 @@ Self explanatory. As soon as you wake up look in the mirror.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/185389.png"> | That Bread is Mine, Mother. | Steal some bread from Hinawa. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/185389.png"> | That Bread is Mine, Mother | Steal some bread from Hinawa | 1 | Missable
 
 Change your clothes, then run into Hinawa to obtain some bread.
 
@@ -72,21 +73,21 @@ Complete the running tutorial and fight your first enemy.
 
 - Battle Memory: ![Mole Cricket](https://cdn.wikibound.info/3/33/Mole_Cricket.png) Mole Cricket (forced)
 
-Battles use the "Sound System". Pressing A to the beat of the song during a bash will start a combo up to 16 hits.
+Bashing has a special effect. Pressing A to the beat of the song will start a combo up to 16 hits.
 
-Note for the guide: rarely some enemy sprites won't show up. I don't know why but if it does happen refresh the page and it should appear.
+(Rarely some enemy sprites in the guide don't show up. I don't know why but if it does happen refresh the page and it should appear.)
 
 ## Chapter 1: Night of the Funeral
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205023.png"> | Better than Nothing | Obtain a stick from Boney's doghouse | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205023.png"> | Better than Nothing | Obtain the Stick from Boney's doghouse | 1 | Missable
 
 When you first gain control of Flint, look inside Boney's doghouse for the Stick.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204958.png"> | Oh Wow, a Present! | Open your first present. | 1 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/204958.png"> | Oh Wow, a Present! | Open your first present | 1 | Normal
 
 > 1 present around Flint's house (1/26)
 
@@ -98,7 +99,7 @@ Stop by the sanctuary and give your name.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204871.png"> | Cookie Monster | Take all of Mike's slightly unclean cookies during the forest fire. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204871.png"> | Cookie Monster | Take all of Mike's slightly unclean cookies during the forest fire | 1 | Missable
 
 Keep pestering Mike at the start of the forest for all of his cookies.
 
@@ -160,7 +161,7 @@ After Duster lets you scale up the wall, go to the cave on the right for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204960.png"> | Deconstructed Caribou | Defeat the Reconstructed Caribou. | 5 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204960.png"> | Deconstructed Caribou | Defeat the Reconstructed Caribou | 5 | Progression
 
 By now you should have 9/170 enemy sprites and 3/144 alternative sprites.
 
@@ -206,7 +207,7 @@ This is also where you'll grind for...
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205054.png"> | Father Figure | Achieve level 20 with Flint | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205054.png"> | Father Figure | Reach Level 20 with Flint | 10 | Missable
 
 
 - Battle Memory: ![](https://cdn.wikibound.info/1/17/Beanling.png) ![](https://cdn.wikibound.info/0/05/Beanling2.png) Beanling
@@ -240,7 +241,7 @@ By now you should have 17/170 normal sprites, 12/144 alt sprites and 16/26 prese
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205039.png"> | Refrigeration Might Help Next Time | Drink some Rotten Milk outside of battle. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205039.png"> | Refrigeration Might Help Next Time | Drink some Rotten Milk outside of battle | 3 | Missable
 
 The cow near the frog gives you Fresh Milk. Wait long enough so it turns into Rotten Milk.
 
@@ -271,7 +272,7 @@ Pick up Claus's shoe.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204872.png"> | Presents for a Cowboy | Open all available Chapter 1 Present Boxes. [26] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204872.png"> | Presents for a Cowboy | Open all 26 presents available in Chapter 1 | 10 | Missable
 
 The last 2 presents are found in the room with the Child's Shoe.
 
@@ -281,7 +282,7 @@ Before you fight it, unequip everything you have for...
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204963.png"> | Dragon Decimator | Defeat the Mecha-Drago without any equipment. | 25 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204963.png"> | Dragon Decimator | Defeat the Mecha-Drago without having anything equipped | 25 | Missable
 
 Bombs are your best friend.
 
@@ -389,7 +390,7 @@ Once you get to the dining room, enter the kitchen for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205044.png"> | Vicious and Delicious | Defeat a Strawberry Slime without using EXP altering items. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205044.png"> | Vicious and Delicious | Defeat a Strawberry Slime without using EXP altering items | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/1/1c/StrawberrySlime.png) Strawberry Slime
 
@@ -419,15 +420,15 @@ Before you fight the entire armor, get the sprites for the singular pieces. Yes,
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204928.png"> | Night-Knight | Defeat the Ghost Knight in Osohe Castle during Chapter 2. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204928.png"> | Night-Knight | Defeat the Ghost Knight in Osohe Castle during Chapter 2 | 3 | Missable
 
 You can do this later if you want, but if you want an extra challenge you can do it right now.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205040.png"> | Dairy Expert | Eat some Yogurt outside of battle. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205040.png"> | Dairy Expert | Eat some Yogurt outside of battle | 3 | Missable
 
-The Ghost Knight will drop Yogurt 70% of the time. If you don't get it, it's fine. I'll remind you later. (You can also refight the miniboss)
+The Ghost Knight will drop Yogurt 70% of the time. If you don't get it, it's fine. I'll remind you later. You can alternatively refight the miniboss.
 
 Keep advancing.
 
@@ -475,7 +476,7 @@ After the dance party, you'll finally meet Kumatora who will join you.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204930.png"> | Presents for a Thief | Open all available Chapter 2 Present Boxes. [24] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204930.png"> | Presents for a Thief | Open all 24 presents available in Chapter 2 | 10 | Missable
 
 1 present at the end of the final hallway.
 
@@ -489,7 +490,7 @@ You cannot use Kumatora's PSI during the fight.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204929.png"> | Oh-So-Little Magic Power | Defeat the Oh-So-Snake without using any of Kumatora's PP. | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204929.png"> | Oh-So-Little Magic Power | Defeat the Oh-So-Snake without using any of Kumatora's PP | 10 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -521,7 +522,7 @@ You don't have Duster anymore, so you'll have to do the old green swirl method. 
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204971.png"> | Not So Great Antlion | Defeat a Great Antlion using bug spray on the first turn. (excluding the frog Great Antlion) | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204971.png"> | Not-So-Great Antlion | Defeat any Great Antlion, excluding the one with the frog, by using Bug Spray on the first turn | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/a/a8/GreatAntlion.png) ![](https://cdn.wikibound.info/5/5c/GreatAntlion2.png) Great Antlion
 
@@ -565,7 +566,7 @@ Fassad will tell you to deliver four Happy Boxes to the residents, but you only 
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204931.png"> | Special Delivery! | Complete the Carrier Monkey event within 5 minutes or less. (But you're still punished, Bad Monkey!) | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204931.png"> | Special Delivery! | Complete the Carrier Monkey event within 5 minutes or less (But you're still punished, Bad Monkey!) | 10 | Missable
 
 **IMPORTANT**: Do NOT use fast-forward at all!
 
@@ -612,7 +613,7 @@ You will now go to Osohe Castle with Fassad. Try to go to the top floor and be t
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204932.png"> | Presents for a Monkey | Open all available Chapter 3 Present Boxes. [19] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204932.png"> | Presents for a Monkey | Open all 19 presents available in Chapter 3 | 10 | Missable
 
 1 present to the left.
 
@@ -728,9 +729,9 @@ The enemies are incredibly strong at this point of the game, so running is advis
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205041.png"> | Boiling Point | Eat a Hot Spring Egg outside of battle. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205041.png"> | Boiling Point | Eat a Hot Spring Egg outside of battle | 1 | Missable
 
-When you reach the hot spring, talk to the chicken for an egg. Take it with you into the hot spring to turn it into the Hot Spring Egg.
+When you reach the Hot Spring, talk to the chicken for an Egg. Take it with you into the Hot Spring to turn it into the Hot Spring Egg.
 
 > 1 present by a tree (15/25)
 
@@ -814,7 +815,7 @@ When you're ready, go left.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204934.png"> | Presents from a Modern Era | Open all available Chapter 4 Present Boxes. [25] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204934.png"> | Presents from a Modern Era | Open all 25 presents available in Chapter 4 | 10 | Missable
 
 1 present behind the Beaten Drum.
 
@@ -828,13 +829,13 @@ I hope you counted your level ups until now!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204933.png"> | Come Together, Right Now, Over Me | Defeat the Jealous Bass with a combined party level of 35 or less. | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204933.png"> | Come Together, Right Now, Over Me | Defeat the Jealous Bass with a combined party level of 35 or less | 10 | Missable
 
 There's no shame in resetting if you run out of bombs.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204981.png"> | Club Titiboo | Complete Chapter 4. | 1 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204981.png"> | Club Titiboo | Complete Chapter 4 | 1 | Progression
 
 ## Chapter 5: Tower of Thunder
 
@@ -856,7 +857,7 @@ In Sunshine Forest:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/9/90/BlackBeanling.png) ![adding alt text fixes it not rendering for some reason](https://cdn.wikibound.info/b/b0/BlackBeanling2.png) Black Beanling
 
@@ -864,7 +865,7 @@ Will rarely appear in the same room where the normal Beanling does.
 
 Use the bottom-left loading zone and run below the Yammonster in the middle and back.
 
-I recommend killing two to be set in levels for the whole chapter, or not if you want.
+I recommend killing two to be set in levels for the whole chapter, or not if you want extra challenge.
 
 ![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling%203.png?raw=true)
 
@@ -908,7 +909,7 @@ Entering the Clayman Factory you'll see that the Pigmasks think you're someone e
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204935.png"> | Strictly in a Friend Sense! | Obtain a Secret Herb from a Pigmask. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204935.png"> | Strictly in a Friend Sense! | Obtain a Secret Herb from a Pigmask | 1 | Missable
 
 Talk to the Pigmask on the left.
 
@@ -936,7 +937,7 @@ Go left.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205046.png"> | Plaque Attack | Defeat a Bright Smile without using EXP altering items. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205046.png"> | Plaque Attack | Defeat a Bright Smile without using EXP altering items | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/8/82/Bright_Smile.png) ![](https://cdn.wikibound.info/b/bf/BrightSmile2.png) Bright Smile
 
@@ -960,7 +961,7 @@ Turn around, since this leads to Candrum Underpass.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204936.png"> | You Hooligans! | Add Soup to a sign. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204936.png"> | You Hooligans! | Add Soup to a sign | 1 | Missable
 
 From the last present, you'll find it to the east.
 
@@ -968,7 +969,7 @@ From the last present, you'll find it to the east.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204985.png"> | RECHARGE ME PLEASE | Recharge and receive 100 DP from the Robot | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204985.png"> | RECHARGE ME PLEASE | Recharge the Robot and receive 100 DP | 5 | Missable
 
 Get your timer ready for this one.
 
@@ -978,7 +979,7 @@ Go left from the parking area.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204984.png"> | 7 Blind Mice | Find Mother Mouse's 7 children and receive her reward | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204984.png"> | 7 Blind Mice | Find Mother Mouse's seven children and receive her reward | 5 | Missable
 
 <details>
 <summary>
@@ -1023,11 +1024,11 @@ Don't use PSI when fighting the Fierce Pork Trooper.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204987.png"> | Grab the Hog by the Bigger Horns | Defeat the Fierce Pork Trooper... again. | 5 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204987.png"> | Grab the Hog by the Bigger Horns | Defeat the Fierce Pork Trooper... again | 5 | Progression
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204937.png"> | Number 1 Fan of Physically Beating You | Defeat the Fierce Pork Trooper in Thunder Tower without spending any PP. | 19 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204937.png"> | Number 1 Fan of Physically Beating You | Defeat the Fierce Pork Trooper in Thunder Tower without using any PP | 19 | Missable
 
 Fassad will foil your plans, so you make a run for it.
 
@@ -1039,7 +1040,7 @@ Enter King P's room for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204988.png"> | What a Lousy Gift | Defeat the Surprise Box. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204988.png"> | What a Lousy Gift | Defeat the Surprise Box | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/e/e9/SurpriseBox.png) Surprise Box
 
@@ -1047,7 +1048,7 @@ The top-most present will attack you.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204939.png"> | Presents from a Tower | Open all available Chapter 5 Present Boxes. [18] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204939.png"> | Presents from a Tower | Open all 18 presents available in Chapter 5 | 10 | Missable
 
 3 presents in King P's room.
 
@@ -1075,17 +1076,17 @@ You should have 100/170 enemy sprites and 83/144 alt sprites before fighting the
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204938.png"> | Overcharged | Defeat Mr. Genetor while no one has any Rubber items equipped. | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204938.png"> | Overcharged | Defeat Mr. Genetor without having any rubber items equipped | 10 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204991.png"> | Tower of Thunder | Complete Chapter 5. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204991.png"> | Tower of Thunder | Complete Chapter 5 | 1 | Missable
 
 ## Chapter 6: Sunflower Fields
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204992.png"> | Sunflower Fields | Complete Chapter 6. | 1 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204992.png"> | Sunflower Fields | Complete Chapter 6 | 1 | Progression
 
 ## Chapter 7: The Seven Needles
 
@@ -1097,7 +1098,7 @@ Now onto the chapter.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise. | 1 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise | 1 | Normal
 
 Talk to Ionia and take the boat.
 
@@ -1155,7 +1156,7 @@ Peace is paved with Valley saved. Hurrah to Duster our only hero!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205000.png"> | S-S-Sorry! | Receive an apology from the rope snake | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205000.png"> | S-S-Sorry! | Receive an apology from the Rope Snake | 1 | Missable
 
 Talk to the Rope Snake.
 
@@ -1165,7 +1166,7 @@ Talk to the Rope Snake.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204943.png"> | Give Thanks to You? | Obtain the Silver Dragonfly gift from a Mr. Saturn | 1 | Missable
 
-A Mr. Saturn will give you a yes or no choice. Say yes for the Silver Dragonfly. Strangely, if you say no it'll give you a Dragonfly which is worth slightly more (but won't trigger the achievement!).
+A Mr. Saturn will give you a yes or no choice. Say yes for the Silver Dragonfly. Fun fact: if you say no it'll give you a Dragonfly which is worth slightly more (but won't trigger the achievement!).
 
 Enter the cave to reach the hot springs and
 
@@ -1195,7 +1196,7 @@ We're now ready to go to the Chimera Lab.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204940.png"> | Green, Green | Experience the joy of riding a green-colored train. [3+ Party] | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204940.png"> | Green, Green | Experience the joy of riding a green-colored train with at least 3 party members | 1 | Missable
 
 Don't run on the tracks, instead say yes to riding a train and pay 300 DP to ride the green train.
 
@@ -1239,7 +1240,7 @@ With Salsa in your party it's time for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205055.png"> | Spicy Li'l Monkey | Achieve level 25 with Salsa | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205055.png"> | Spicy Li'l Monkey | Reach Level 25 with Salsa | 10 | Missable
 
 It's best to grind the
 
@@ -1251,7 +1252,7 @@ Enter the Lab again.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204941.png"> | Thanks, Little Monkey | Allow Salsa to grab some out of reach items for you in the Chimera Lab. | 2 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204941.png"> | Thanks, Little Monkey | Allow Salsa to grab some out of reach items for you in the Chimera Lab | 2 | Missable
 
 The shelves are here:
 
@@ -1279,7 +1280,7 @@ New enemies appear in the Lab.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205048.png"> | I'm the Top Dog Now | Defeat a solo Top Dogfish without using EXP altering items. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205048.png"> | I'm the Top Dog Now | Defeat a solo Top Dogfish without using EXP altering items | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/1/18/TopDogfish.png) ![](https://cdn.wikibound.info/a/a5/TopDogfish2.png) Top Dogfish
 
@@ -1289,13 +1290,13 @@ Rarely spawns on the left side of the lake.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204942.png"> | Very Little Was Accomplished! | Choose both of the wrong Chimera for the water switching task. | 2 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204942.png"> | Very Little Was Accomplished! | Choose both of the wrong Chimera for the water-switching task | 2 | Missable
 
 Pick the first two.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204997.png"> | Chimeramazing | Choose the correct chimera for the job. | 1 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204997.png"> | Chimeramazing | Choose the correct chimera for the job | 1 | Progression
 
 Pull the Needle and unlock your beta inner power.
 
@@ -1317,7 +1318,7 @@ In Snowcap Mountain:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205047.png"> | Colder Shoulder | Defeat a Frosted Bun without using EXP altering items. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205047.png"> | Colder Shoulder | Defeat a Frosted Bun without using EXP altering items | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/d/da/Frostedbun.png) ![](https://cdn.wikibound.info/6/63/FrostedBun2.png) Frosted Bun
 
@@ -1329,7 +1330,7 @@ Seems like you arrived too late to the Needle.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204944.png"> | The Snowy Mountains | Defeat the Steel Mechorilla atop the Snowy Mountains. | 2 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/204944.png"> | The Snowy Mountains | Defeat the Steel Mechorilla atop the Snowy Mountains | 2 | Progression
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1429,7 +1430,7 @@ In the room with the holes:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204947.png"> | My Home! | Return the Hermit Crab Shell to the Hermit Crab. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204947.png"> | My Home! | Return the Hermit Crab Shell to the hermit crab | 3 | Missable
 
 The first hole you see has the Hermit Crab Shell, backtrack to the junction while staying left and you'll find it.
 
@@ -1447,7 +1448,7 @@ For the next fight, unequip all of your weapons.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204948.png"> | Water Polo | Defeat Master Eddy with no weapons equipped. | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204948.png"> | Water Polo | Defeat Master Eddy without having any weapons equipped | 10 | Missable
 
 ### 7.5 - Joy on Tanetane
 
@@ -1459,7 +1460,7 @@ You'll obviously lose; now reload and take the mushrooms
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205002.png"> | Parental Abuse | Defeat your "Dad". | 3 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/205002.png"> | Parental Abuse | Defeat your "Dad" | 3 | Progression
 
 - Battle Memory: ![](https://cdn.wikibound.info/e/e4/EerieSmile.png) Eerie Smile
 
@@ -1485,7 +1486,7 @@ When you get healed, look for the enemies that you viewed as Eerie Smiles.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205034.png"> | Goddess' Gloves | Obtain and equip the Mystical Gloves dropped by a Monkalrus | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205034.png"> | Goddess's Gloves | Obtain and equip the Mystical Gloves dropped by a Monkalrus | 5 | Missable
 
 To make the next boss slightly easier, we'll do this right now.
 
@@ -1505,7 +1506,7 @@ Past the Magypsy House:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205003.png"> | Three's a Crowd | Defeat the Barrior Trio  without using consumable items. | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205003.png"> | Three's a Crowd | Defeat the Barrier Trio without using consumable items | 5 | Missable
 
 Watch for when they call out poses:
 
@@ -1523,7 +1524,7 @@ You'll drop the Jar of Pickles on the way and you have to search for it.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204949.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass. | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204949.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass after dropping the jar | 1 | Missable
 
 The top-left item away from everyone else is the Jar of Pickles, so grab it last.
 
@@ -1547,7 +1548,7 @@ Go left first.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205030.png"> | Goddess' Outfit | Obtain the Goddess Bustier from the Outland Dungeon | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205030.png"> | Goddess's Outfit | Obtain the Goddess Bustier from the Outland Dungeon | 3 | Missable
 
 > 1 present in a pit (46/49)
 
@@ -1573,7 +1574,7 @@ Grind for it here:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204950.png"> | Presents from the Magypsies | Open all available Chapter 7 Present Boxes. [49] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204950.png"> | Presents from the Magypsies | Open all 49 presents available in Chapter 7 | 10 | Missable
 
 1 present in the corner.
 
@@ -1583,7 +1584,7 @@ You should have 148/170 enemy sprites and 125/144 alt sprites before fighting th
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205004.png"> | Ride the Lightning | Defeat the Masked Man. | 10 | Progression
+|<img align="middle" src="https://media.retroachievements.org/Badge/205004.png"> | Ride the Lightning | Defeat the Masked Man | 10 | Progression
 
 This is your last chance to get things you missed! Using the Waters of Time is a point of no return.
 
@@ -1609,7 +1610,7 @@ Interact with everything in the arcade.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205009.png"> | A Blast From The Past | Check out what's playing at the New Pork Threatre | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205009.png"> | A Blast from the Past | Check out what's playing at the New Pork Threatre | 1 | Missable
 
 While you're here, the people will talk about a stinkbug in the vicinity. Interact with one of the chairs and Boney will follow it to the basement.
 
@@ -1641,7 +1642,7 @@ After the massive lore dump, unequip everything you have before leaving as you'l
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205011.png"> | A True Miracle | Defeat Miracle Fassad without any equipment | 25 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205011.png"> | A True Miracle | Defeat Miracle Fassad without having anything equipped | 25 | Missable
 
 A lot of people seem to be blocking paths now. Head to the garden with 3000 DP, buy a New Year's Eve Bomb and interact with the Porky Statue a few times.
 
@@ -1687,7 +1688,7 @@ Go down after the forced encounter.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205013.png"> | No Love and No Kisses | Refuse all of Porky's Fans' options | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205013.png"> | No Love and No Kisses | Refuse every option from Porky's fans | 1 | Missable
 
 Say no to everyone.
 
@@ -1703,7 +1704,7 @@ Say no to everyone.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205016.png"> | That Is One Big Pile Of... | Find the giant toilet in the Empire Porky Building | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205016.png"> | That Is One Big Pile of... | Find the giant toilet in the Empire Porky Building | 1 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1717,7 +1718,7 @@ After the frog, repeatedly try to enter the right-most room.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205032.png"> | No More Fear | Obtain the Awesome Ring by dodging an old foe | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205032.png"> | No More Fear | Obtain the Awesome Ring by dodging an old foe in the Empire Porky Building | 5 | Missable
 
 > 1 present (10/25)
 
@@ -1777,7 +1778,7 @@ Go back to the beginning room and head north.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205036.png"> | Captain Falcon | Obtain and equip the Horus Bandana dropped by a<sup>[sic]</sup> Upgraded Robot | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205036.png"> | Captain Falcon | Obtain and equip the Horus Bandana dropped by an Upgraded Robot | 5 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1803,7 +1804,7 @@ You'll have to duel with the Mini-Porky in 3 minigames. You're supposed to just 
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204952.png"> | Inflate Your Balloon, Not Your Ego! | Complete the Balloon Popping game before Porky Bot reaches the second balloon size. | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204952.png"> | Inflate Your Balloon, Not Your Ego! | Complete the balloon popping game before Porky Bot reaches the second balloon size | 3 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1813,7 +1814,7 @@ PK Ground does damage based on the target's max HP.
 
 By now you should have 165/170 enemy sprites, 140/144 alt sprites and 23/25 presents. Taking the boat is a point of no return.
 
-### 8.9 - ...must come to an end.
+### 8.9 - ...may come to an end.
 
 > 1 present with the Pencil Eraser (24/25)
 
@@ -1839,7 +1840,7 @@ Keep talking to Flint, even if dialogue seems the same.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204954.png"> | Presents from a Big City | Open all available Chapter 8 Present Boxes. [25] | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204954.png"> | Presents from a Big City | Open all 25 presents available in Chapter 8 | 10 | Missable
 
 1 present on the left bridge.
 
@@ -1849,43 +1850,43 @@ Keep talking to Flint, even if dialogue seems the same.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205056.png"> | Encounter Expert | Encounter the front sprite of every enemy in the game. | 50 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205056.png"> | Encounter Expert | Encounter the front sprite of every enemy in the game | 50 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204956.png"> | Alternative Encounter Expert | Encounter all alternative sprite<sup>[sic]</sup> of every possible enemy in the game. (Note, not all have an alt) | 50 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/204956.png"> | Alternative Encounter Expert | Encounter the alternative sprite of every possible enemy in the game | 50 | Missable
 
 With a hot spring in the vicinity (you can use the top loading zone, just don't go too far) grind for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205050.png"> | A Man Now | Achieve level 70 with Lucas | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/205050.png"> | A Man Now | Reach Level 70 with Lucas | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205051.png"> | Master Thief | Achieve level 70 with Duster | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/205051.png"> | Master Thief | Reach Level 70 with Duster | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205052.png"> | Osohe Queen | Achieve level 70 with Kumatora | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/205052.png"> | Osohe Queen | Reach Level 70 with Kumatora | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205053.png"> | Attack Dog | Achieve level 70 with Boney | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/205053.png"> | Attack Dog | Reach Level 70 with Boney | 10 | Normal
 
 Before you continue, unequip everything you have.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205021.png"> | The Finale | Defeat the final boss without any equipment | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/205021.png"> | The Finale | Defeat the final boss without having anything equipped | 10 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204955.png"> | I Can Fix that Dang Door Now | Picked up the Doorknob | 1 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/204955.png"> | I Can Fix That Dang Door Now | Pick up the Doorknob | 1 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205022.png"> | All Things... | Complete Chapter 8. | 10 | Win Condition
+|<img align="middle" src="https://media.retroachievements.org/Badge/205022.png"> | All Things... | Complete Chapter 8 | 10 | Win Condition
 
 # Acknowledgements
 
