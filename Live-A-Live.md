@@ -70,6 +70,66 @@ First, Zaki. PushPush a few times. When the main event begins, Pogo's on PushPus
 https://retroachievements.org/achievement/39438 - ... LOOOVE!
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Near Future (mecha!)
+
+This chapter has flashing lights. A lot of 'em. I'll point out when they'll happen, but if you're sensitive to that, keep your room lights on while you play.
+
+Pick either option. After the cutscene, feel free to walk around and speak with people or read their minds by pressing Y. Once you're done, walk to the right of the Taiyaki stand. Read the mind of the guy behind you.
+
+By himself, Akira sucks in battles, especially in early game. Park yourself behind the Taiyaki guy and use Mother Image or Sleet Image. On Matsu's turn, some Pissed Fists should handle things. After the battle, read Matsu's mind.
+
+https://www.youtube.com/watch?v=pOaD_nka3NY - Here's what you missed by not playing Remake. 
+
+After the cutscene, head inside. Walk and talk around all you want. Once you wanna move on, talk to the boy wearing green, closest to the TV, then check the TV. Talk to Watanabe (no relation) again, then head into the leftmost room and read the mind of the girl in yellow. Exit the orphanage, and you'll be on the map. 
+
+Try to evade fights, since Akira's alone. If you do get in a fight, ignore the small enemies and Elbow the big one, named Crusader. Make your way to the left side of the map, to the house that has the ANTIQUES sign. Read the mind of the door in the back. Follow Toei down the stairs, and get on the red platform. Flashing lights for this cutscene. Speak to Toei, then head back to the orphanage. In the far left room, speak with Kaori. Check the bottom right corner of the room to find the outlet. Read the green thing's mind, then Toei's.
+
+https://retroachievements.org/achievement/39489 - Worth It
+
+Go into the top left room and speak with the boy in the bottom left bed. Enter the far right room of the house, and speak with Taeko. Check the washing machine behind her, then enter the right room and sit on the toilet. Keep getting on and off of the toilet until you obtain Taeko's Panties. Now, equip them to your head, then take them off after you earn the achievement.
+
+https://retroachievements.org/achievement/39493 - It Was An "Accident"
+
+Now that Taro's in your party, using Teleport to escape a field battle will very rarely end you up in an occupied orphanage bathroom. I don't know what the chance is, but it's pretty low. If you get fed up with grinding for a two-point achievement, there is an alternative method that was absolutely unintentional. I'll go over it when it comes up.
+
+https://retroachievements.org/achievement/39490 - Come On, Buriki Daioh...
+
+Make your way back to the Antique shop. Go downstairs and keep going until you reach a door. Speak with Toei, and select Yeah. Go back upstairs. Feel free to toggle fast forward for these stairs if you get bored. Once upstairs, speak with Toei and interact with things in the order he tells you to. Pink statue, Toei's book, xylophone, blue mask near Toei, Buriki Daioh, sink, toilet. Everything except Buriki Daioh is upstairs. Follow Toei out, then interact with anything or everything. Once you're done, get back on the toilet.
+
+https://retroachievements.org/achievement/39491 - I Don't Want To Know How This Happened...
+
+Exit the bathroom and save before speaking with Toei. Pick "Refine," then "Taeko's Panties." This achievement is also RNG dependent. If you get Rider Boots, load your save and try again. It HAS to be a Potion No.9. While you're at it, return to the orphanage and check the clothesline in front of Taeko a few times for multiple more items to refine.
+
+https://retroachievements.org/achievement/39494 - Gadget Maniac
+
+It's possible to fully equip Taro right now with items refined by Toei. First, Optimize its equipment to get the Head, Left and Right Arm, and Body out of the way. If you wish, you can also unequip Akira's Sneaks and give them to it for Feet. Taeko's Stockings, Punk Jackets, and Full-body Tights can be refined into Rider Belts, which can fill out Taro's accessories. If you refine everything else (excluding the First Aid and Potion No.9) you should have enough to mostly equip Akira, too.
+
+Once that's all done, exit the Antique shop and go to the park on the left. Stand next to Matsu and check the Taiyaki booth. A customer will come up and ask for one. Depending on the customer, you can charge them more or less. A little kid will buy for 100 or 300, a woman will buy for 300 or 1000, a man in blue will buy for 1000 or 10,000, and an old woman will buy for 100 or 10,000. A successful sale will earn you some snacks for the orphanage which can also be used as healing items. 100 = Taiyaki, 300 = Banana Crepe, 1000 = Gutsy Taiyaki, 10,000 = Misawa Taiyaki. I suggest going until you have around 3 of each.
+
+Return to the orphanage. The boy outside wants Gutsy Taiyaki. Enter the building. If something happens outside, ignore it. In the top left room, Watanabe wants a Banana Crepe, Yuki wants a Misawa Taiyaki, and Akki wants a Taiyaki. If something outside hasn't happened yet, it probably will by the time you walk past the cupboards near the entrance. If you still want It Was An Accident, do not go outside yet. Instead, head into the bathroom and it will trigger. I submitted a ticket about this achievement a month ago, and it hasn't been resolved. The person who made this set was last online... in 2017? Let's just say it's intentional. 
+
+Head outside and read Taeko's mind. After the cutscene, you'll be at the docks. Go left, and keep following the grunts. Walk around randomly if you must. Once they exit the room south, follow and walk up to Matsu. The fight shouldn't be too hard. Afterwards, read a grunt's mind and speak with Matsu, then read his mind. Follow him out, and return to the orphanage. Enter the room on the bottom left, and read Kaoru's mind. Exit and go to the building on the right of the map. Before entering, you should be at least level 9.
+
+Save. Walk inbetween the guards and pick "Nope." Move Akira right inbetween them and pick "Flame Image", and move Taro right. It should get hit, counter, and activate Akira's attack. Akira's most important stats are Speed and IQ, since he's mostly using magic that takes charge time. As you make your way through the building, if you get in a fight with multiple types of enemies, try to determine which is the "leader" and take it out first. 
+
+This place is mostly a straight line, but it's still easy to get lost. Go up the escalator and into the rightmost room, then check the lockers for a Throwing Knife and Hand Grenade. Go back down the escalator and through the double door, then into the south room for more lockers. Continue through the hall up an escalator, then south. Go down the right escalator, and into the south room. The door being guarded has 7 lockers, and the door next to it has 4. Exit, go up the escalator, through the door, and down the left escalator. Equipping Taro with the Plasma Spark or 100V Laser will give it new moves. The door being guarded has another battle behind it. This battle is the point of no return. If you need any achievements other than the Watanabe Event and completion, turn around and do them now. 
+
+After the battle, Matsu will rejoin you. Go through where he came from and save. The second door is locked, and the third is guarded. The easiest way to win against it is to have Akira keep healing with Heal Touch or Self Heal as Taro and Matsu pummel him with 100V Laser and Heavy Blow. Go on through, check the empty terminal, then go through the next door. Navigate and read the mind of the person in the back. Return to the double doors, save, and select F49F.
+
+https://retroachievements.org/achievement/39492 - Oh, Watanabe!!!
+
+This thing's weakness becomes clear as soon as it turns around. Move Akira all the way up and left one, then pass. Have Taro walk behind it and use Taro Punch. If you don't miss, you'll win. Flashing lights during the battle after you connect, then after the word "HOUSE" in the cutscene after. The achievement triggers here. 
+
+After the cutscene, go to the Antiques shop and read Toei's mind. Head north of the small building between the orphanage and the shrine. Talk to Matsu, then return to the orphanage. You should probably move Taro's equipment that gave him more moves over to Akira now. You don't have to, but you can. Speak with Kaori to the left, enter and exit a room, then enter the top left room and speak with Kaori, then read her mind. Kids, do not try this at home. Flashing lights for multiple seconds after three guys fire an attack, then some more seconds after "S'nuff!" and the two dialogs following it. After the cutscene, read Matsu's mind. 
+
+Start moving towards the temple. You'll be attacked on the way, marking the perfect time to try your new moves. Babylon Kick for single target Jomjom Bullet or Halogen Laser for multiple. Save after the battle against Donryu before reaching the shrine. Flashing lights when the animals start moving until a rumbling noise starts. 
+
+This fight's easy. Just mash Babylon Kick until it dies. If your legs get bound use Metal Hit, and if your arms get bound use Jomjom Bullet. 
+
+https://retroachievements.org/achievement/39495 - Rejecting Human Instrumentality
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Imperial China (kungfu!)
 
 Remember that, while naming something, you only have space for 6 letters. Even if the martial art is named Xin Shan Quan, the most you'd be able to fit writing yourself is Xin Sh. That is enough letters for Jarona, however. Before leaving your house, check all of the cabinets and pots for equipment and items. You can also take the plants outside.
@@ -108,8 +168,8 @@ https://retroachievements.org/achievement/39446 - New School
 Once battle begins, do not use the skill "XuanYaLianShanQuan". Instead, use Pig's Feet for damage. If you're feeling really lucky, you can try HuiGuoRou, but it may not be worth it. If you have the Fukei's Feather, that's more damage. The Gourd isn't worth it. Once you win, the achievement will trigger.
 
 https://retroachievements.org/achievement/39447 - Honorable Inheritance
----------------------------------------------------------------------------------------------------------------------------------------------------------
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Twilight of Edo Japan (ninja!)
 
 This chapter hates you. That's why I'm writing a guide for it, specifically. Due to the 0 and 100 kill achievements, you should save in two slots when given the chance. 
@@ -272,6 +332,7 @@ https://retroachievements.org/achievement/39504 - Secret Log
 After the cutscene, do not give Darth coffee yet. Go back to where you named Cube, and check the terminal. Go to Level 3, and into the middle room Darth couldn't enter earlier. The password is JUDGE. Check the thing in the middle. Press 1 if you want, then press 2. The password is OAKFDE. You'll get your achievement. On Level 2, feel free to check the cold sleep room one last time, then return to the break room and give Darth his coffee.
 
 https://retroachievements.org/achievement/39505 - What Else?
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Modern Day (wrestler!)
 
@@ -312,7 +373,6 @@ No need to learn moves here. At the start of battle, use Earth-Rending Fury to t
 https://retroachievements.org/achievement/39486 - The World Warrior
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-
 Wild West (cowboy!)
 
 Howdy, pardner. Mad Dog is pathetically easy. Down two, left one, Double Shot. Waltz on in to the double-doored building labelled Crystal Bar. You'll have to interact with building doors to enter them. Sit down at the bar, and speak with the barkeep.
