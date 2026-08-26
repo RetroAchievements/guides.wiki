@@ -1,7 +1,7 @@
 Select Scenario by pressing ctrl and F at the same time, and type in the genre written over that protagonist's head when you start.
 
 Prehistory - caveman!
-Near Future - mecha! (NOTHING)
+Near Future - mecha!
 Edo Japan - ninja!
 Imperial China - kungfu!
 Distant Future - scifi!
@@ -438,3 +438,84 @@ After the following cutscene, a battle will occur. Run from it. Try not to mix u
 https://retroachievements.org/achievement/39479 - Into the Sunset
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Don't scroll any further. You'll know when it's time.
+
+.
+
+.
+
+.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Medieval (knight!)
+
+https://retroachievements.org/achievement/39508 - Watanabe Out
+
+Oersted's strongest attack for a while is V Shine. Just get behind him and use it a few times. Repeat this for the next guy, too. Once you can move, go to the left and right rooms of the castle for some equipment by checking armor, swords and shields on the wall, and barrels or pots. Exit and continue south until you're back inside and do it again. Exit south, and some townspeople will give you more items. Once you're out, you'll gain a party member. Give him equipment too, including the Unicorn Horn. 
+
+https://retroachievements.org/achievement/39509 - Yggdrasil's Leaves
+
+Once you're out in the field, random encounters can trigger. Continue down the path until you reach a sign indicating the Familia Village and Forbidden Land. Go right of it, into a clearing with one greener tree for two Joshua Seeds on the ground. Continue right to the area where the color of the trees change, and go south, inbetween the darker trees. Interacting with any plant down here will trigger the achievement. These items will respawn if you leave and reenter the room.
+
+Once you have enough, exit and continue right, past the Forbidden Land sign. Check the weird wall, then leave. Go back to the Familia Village sign and go left. Speak with the old person outside of a house, then go inside and check the shield on the wall. Go back to the sign and go north on the path. When there's an opening in the trees, go north up Hero Mountain. If you encounter a Nuggiebear while ascending, run away. At the top of the mountain, you'll find a grave. Go southwest until you get to a cabin. Speak with the man, follow him inside, and check his shield on the wall. Return to Familia Village. 
+
+By this point, you should have Sword Wind and Hammer Power on Oersted, and Red Cage and Silver Wind on Straybow. Some enemies take more damage depending on the element. If you're not oneshotting enemies, try another element. Back in Familia Village, enter the home of the old man from earlier and check his shield again. After the cutscene, check the shield one more time to get it. Return to the cabin on Hero Mountain. Uranus is an excellent healer, but struggles in attacking. If nobody needs healing, just pass his turn. You may have more of a chance against the Nuggiebear now. The fight will still take a while, so run anyway. 
+
+Once you return to the cabin, a cutscene will play, and you'll gain another party member. Grab the shield on the wall, and go back to the grave on the top of the mountain. You'll get the Brion, which must be equipped to Hash. Now that you have a full party and Hash's sword, return to the Forbidden Land wall. Hash's strongest move by far is Jump Shot. Take full advantage of it. Once Hash opens the wall for you, save. 
+
+There's some good items in here that you should absolutely get, but if you don't like detours, stay left until you're through a door, then go northeast. It may be wise to pass Oersted's and Straybow's turns so Uranus and Hash can attack faster. Once you're in a more green area, go northwest, then northeast. After you make it to the statue room, it's a good idea to go to the room before and get Oersted to level 8. Before passing through the double doors, save. 
+
+Check the demon. Keep Oersted and Straybow where they are and hit it with whatever you can, including battle items. Uranus' Sanctuary won't deal any damage, so keep him healing or using Voice of God. Hash mashes Jump Shot. Straybow will probably die, but that's fine. If it gets too close, use Oersted's Spindle. Eventually, with the Amon Blood's fire field and enough Jump Shots, etc., you will win. After the cutscene, leave the room. Oersted will get a new sword, so head back to the castle with it. Just keep going south, and you'll probably make it out. Random encounters will be off until you return to the castle. 
+
+Once you're back in the castle, speak with the King, then enter the room to the left and get in a bed. After the cutscene, leave the room and interact with the demon. After the cutscene, leave the castle and return to Hero Mountain. At the grave, you'll get a cutscene. Afterwards, you can also get another cutscene in a house in Familia Village. After the grave, return to the castle. Interact with the middle of the north wall. 
+
+https://retroachievements.org/achievement/39510 - Enemy of the Kingdom
+
+After the cutscene, exit your cell and just start swinging. Once you're out of the prison, exit north and go to the throne room. You don't have to kill every guard, but they're quick fights worth some EXP, so I think it's worth it. Fast forward if you want. Once back in the throne room, speak with the man sitting on one. The achievement triggers once you do. 
+
+Now, leave the castle and get back to the Forbidden Land. Since you're alone, save before entering. You'll find stronger enemies inside. Take the same path as last time, but save before entering each door. Behind the first door is a Claustrophobia. Keep using Hammer Power on it. Behind the second door is a Scotophobia. At level 11, Oersted will learn Jump Shot, so switch to that when you get it. Each of the -Phobias can drop items rarely, but you won't need any except one. 
+
+https://retroachievements.org/achievement/39511 - Hot Stuff
+
+Before entering the third door, save. Behind the third door is four Acrophobias and one Acrophobia Container. Killing the container will Break Down the others. Keep killing it and loading a save until you get the Flame Armor. Behind the fourth door is a Gynophobia. Try to stay away from it as you use Jump Shot. Don't forget about your Naorigusas and Joshua Seeds. Its Sweet Whisper will make you drunk, forcing you to use your most basic attack and move in random directions. After winning, you should be in the statue room. Go to the next room and check the middle of the statue. Proceed through the passage and save before going into the next room. Enter and check the statue. 
+
+The final battle may give you a little trouble. I suggest keeping 3 tiles away and mashing Jump Shot. If you get too close to 100 HP, use a couple of Naorigusas. If he moves towards you, move away. 
+
+https://retroachievements.org/achievement/39512 - King of Demons
+
+Save your Medieval clear data in multiple slots. 2 or 3 should suffice. You'll need to load from it 3 times in total. 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Dominion of Hate - Oersted (hate!)
+
+For the finale protagonist, select Oersted. If you didn't save Medieval clear data in multiple slots, make absolutely sure you don't save over it. Return to the statue room and save. Pick a statue and check it to start a battle. 
+
+https://retroachievements.org/achievement/39514 - Armageddon
+
+You can get this ending as any character, but it's easiest as Oersted playing as O. Dio. Check the top right statue, the one with the guy from Wild West. Stand diagonal of Sundown and Mad Dog, and turn around and pass turns. When you go under 200 HP, your Run command will be replaced by Armageddon. Turn your volume down before selecting it.
+
+Reload your save, and select each Odio incarnation and win. You're the boss, so it won't be too hard. For reference, O. Dio's strongest move is Gatling Shots, OD-10's is Drive Back, Odi Wang Lee's is Kuang Zhuan Yan Wu, Frogsnake Demon's is Drink Blood, O-D-O's is Crushing Bite, Odie Oldbright's is Acro DDO, and Great Inko Statue's is Keruru Story. 
+
+https://retroachievements.org/achievement/39515 - Nothing... But Demons...
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Dominion of Hate - Finale (live!)
+
+Under construction...
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Dominion of Hate - Solo (kill!)
+
+https://retroachievements.org/achievement/39538 - The Chosen Hero
+
+While looking through Pogo's inventory, did he have the Cola Bottle equipped? If so, pick him. If not, Masaru's your last hope. If you're Pogo with the Cola Bottle, unequip it and use it in every battle you get into. As Pogo, this will be easy. As Masaru, it won't be. Like last time, go get the Brion from the hero's headstone. On your way there, go to where you'd get your last protagonist as a party member and recruit them, then load an earlier save for the achievement. Other than them, make sure you don't accidentally recruit someone. Don't walk up to Akira, don't check the sign before the Forbidden Land, don't enter the prison cell, don't play with Pogo, don't follow Sundown. This guide will assume you are playing as Masaru. If you're Pogo, you won't need it.
+
+If you learned a skill from a boss in Modern Day, you'll still have it here. If you missed one, you'll learn it through level ups. Use German Suplex or Abise-Geri to fight normal enemies. If something keeps dodging, Tornado Press has it's own set miss rate, so use that instead. If you're surrounded, use Max Bomber. Make your way down to the Naorigusa Grove where Pogo is, but don't play with him. Instead, just farm Naorigusa. I got 20. 
+
+As you make your way up the mountain, ignore Masaru's dungeon for now. After you have the Brion, get up to level 7 before trying it. The boss outside might stone you, so save. A strategy I found worked was to stand directly diagonal of it and use Tsuda repeatedly. It has to miss with Silver Fang multiple times, but Tsuda can lower the chance of it connecting. Once Masaru has the Super Bandage, he will deal much more damage. Additionally, the chests in here have the only equipment Masaru can obtain by himself. 
+
+Once you're out, head to the Forbidden Land and use the Brion to get in. Like last time, make your way to Oersted. After Odio appears, leave south and fight the Headhunter again. Keep using Tsuda to lower its stats, and use Naorigusas to heal. After winning, you'll get Ariel Boots, which will nullify getting stoned. If you want more protection, run away from 100 battles and fight the Death Prophet again. I wouldn't attempt Pure Odio without it. Strategy is the same with using Tsuda repeatedly. Afterwards, go back to Orca's dungeon and hit level 15, then go to the Naorigusa grove and get about 50.
+
+Return to Oersted. Save before the fight. Phase 1 should be easy enough, just use Tsuda on the parts until it's just one eye and the mole left, then heal before taking out the eye. In phase 2, he can do Saint Alicia into Cancel Ray which can leave you in peril. Use your full heals when this happens. Pick a corner and hope he's not facing it, then use any Fuma Shurikens you have until you're out, then Abise-Geri. If you go under 200 HP, use Naorigusas until you're at around 500. If you go under 100, use a Great Heal, like an Izanagi's Scroll or Potion No.9. Even if you use everything you have, you might still fail. Be patient, and you'll win eventually. Achievement will trigger after you win.
+
+If you picked Pogo, just use the Cola Bottle a few times. It's actually just that easy.
