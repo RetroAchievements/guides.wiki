@@ -27,7 +27,10 @@ Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game t
 
 <details>
     <summary><b><u>Click here</u> ◂</b> to toggle open the individual achievement table of contents</summary>
-    <ol>
+
+<ul>
+<li><b>ROUND 1</b></li>
+<ol type="1">
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS1"><sub><img src="https://media.retroachievements.org/Badge/85910.png" height="24" width="24" ></sub> Thirsty for Battle</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS2"><sub><img src="https://media.retroachievements.org/Badge/85867.png" height="24" width="24" ></sub> Legend of the League</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS3"><sub><img src="https://media.retroachievements.org/Badge/85868.png" height="24" width="24" ></sub> Legend of the Great League</a></li>
@@ -49,6 +52,9 @@ Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game t
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS19"><sub><img src="https://media.retroachievements.org/Badge/85861.png" height="24" width="24" ></sub> The Self-Proclaimed Strongest Trainer</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS20"><sub><img src="https://media.retroachievements.org/Badge/85863.png" height="24" width="24" ></sub> Cheevo Was Here - Blue Is a Loser!</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS22"><sub><img src="https://media.retroachievements.org/Badge/85885.png" height="24" width="24" ></sub> Genetic Showdown</a></li>
+</ol>
+<li><b>ROUND 2</b></li>
+<ol type="1">
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS23"><sub><img src="https://media.retroachievements.org/Badge/85911.png" height="24" width="24" ></sub> Right Here, Right Now</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS24"><sub><img src="https://media.retroachievements.org/Badge/85877.png" height="24" width="24" ></sub> Silph Shows Strength</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS25"><sub><img src="https://media.retroachievements.org/Badge/85878.png" height="24" width="24" ></sub> Silph Shows Great Strength</a></li>
@@ -76,6 +82,9 @@ Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game t
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS47"><sub><img src="https://media.retroachievements.org/Badge/85909.png" height="24" width="24" ></sub> I Rent, Therefore I Own!</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS48"><sub><img src="https://media.retroachievements.org/Badge/85886.png" height="24" width="24" ></sub> Mewtwo Strikes Back!</a></li>
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS49"><sub><img src="https://media.retroachievements.org/Badge/85888.png" height="24" width="24" ></sub> Rent-a-Mew</a></li>
+</ol>
+<li><b>EXTRAS</b></li>
+<ol type="1">
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS50"><sub><img src="https://media.retroachievements.org/Badge/85890.png" height="24" width="24" ></sub> The Ultimate Reward!</a></li>
 
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS21"><sub><img src="https://media.retroachievements.org/Badge/85918.png" height="24" width="24" ></sub> Take Me With You!</a></li>
@@ -106,6 +115,7 @@ Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game t
 <li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS72"><sub><img src="https://media.retroachievements.org/Badge/85904.png" height="24" width="24" ></sub> I Swear, They're Cheating</a></li>
 
 </ol>
+</ul>
 </details>
 
 <h1 id=AchievementGuide>
