@@ -191,7 +191,7 @@ After teaching Pikachu Surf you'll get your achievements.
  <big><pre> [Teamwork Makes the Dream Work (10)](https://retroachievements.org/achievement/79896)
 _Win a Cup in Stadium mode using only Rental Pokémon and without letting any faint_</pre></big>
 
-If you did the entire game with rentals only, there is a pretty good chance this happened during Round 1 Prime Cup or Poke Cup Pokeball. Refer to the guide for that section [here](#PS2), Battles 3 and 5 may troll you, just take your time, be safe, and you will get it.
+If you did the entire game with rentals only, there is a pretty good chance this happened during Round 1 Prime Cup or Poke Cup Pokeball. Refer to the guide for that section [here](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS2), Battles 3 and 5 may troll you, just take your time, be safe, and you will get it.
 
 Alternatively, [Viktorovski](https://retroachievements.org/user/Viktorovski) left a comment on the achievement with a [video](https://steamcommunity.com/sharedfiles/filedetails/?id=3498071648) he uploaded completing the achievement in Petit Cup.
 
