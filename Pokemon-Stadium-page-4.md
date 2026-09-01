@@ -161,6 +161,8 @@ Head over to Prime Cup Masterball Round 1, select your Mewtwo and 5 others that 
 Making a list of all the Pokemon currently in the Hall of Fame and updating it as you go will be useful for this. Good luck!
 
 ---
+<h3 id="MG" />
+
 ## 🏆 Minigames
 
 This section will cover the following achievements:
@@ -199,6 +201,7 @@ Get your turbo button ready, and let's hop in. We'll start with the individual g
 
  <big><pre> [Fish Out of Water (5)](https://retroachievements.org/achievement/79911)
 _Win a game of "Magikarp's Splash" in Kids Club mode against 3 COMs on Hard difficulty with a score of at least 30 points and without pausing [1P]_</pre></big>
+
 ---
 
 **Navigator**
