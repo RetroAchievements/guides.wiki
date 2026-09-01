@@ -19,9 +19,9 @@ Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game t
     - 📜 [Introduction](#Introduction)
     - ⚙️ [Transfer Pak Setup](#TPSetup)
     - 💥 [Battle Mechanics](#BM)
-    - 🏆 [Round 1 Cups](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2)
-    - 🏆 [Round 2 Cups](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3)
-    - 🏆 [Extra Cup Challenge Roundup](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4)
+    - 🏆 [Round 1 Cups](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#R1)
+    - 🏆 [Round 2 Cups](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#R2)
+    - 🏆 [Extra Cup Challenge Roundup](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#R3)
     - 🏆 [Minigames](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#MG)
 - 📜 **[Credits](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#Credits)**
 
