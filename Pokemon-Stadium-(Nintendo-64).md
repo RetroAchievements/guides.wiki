@@ -14,6 +14,7 @@ This guide wound up being massive. Everything would not fit on 1 page, not even 
 Pokemon Stadium was released on 30 Apr, 1999 on the N64 and is the second game that allows players to see their Pokemon in glorious 3D (after [Pocket Monster Stadium](https://retroachievements.org/game/10650) that was never released outside of Japan). It allowed players to use their Pokemon they caught and trained through their Pokemon journeys through the use of the Transfer Pak, or provided rental Pokemon for those of us who couldn't get our hands on those peripherals. It also provided a host of party minigames for those who wanted a break from battling.
 
 <h3 id=ToC>  Table of Contents</h3>
+
 - 💎 **[Achievement Guide](#AchievementGuide)**
     - 📜 [Introduction](#Introduction)
     - ⚙️ [Transfer Pak Setup](#TPSetup)
