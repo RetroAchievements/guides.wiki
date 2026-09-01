@@ -1,3 +1,104 @@
+**Navigator**
+- [Home](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium%20(Nintendo%2064))
+- **Round 1 guide**
+- [Round 2 guide](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3)
+- [Extras](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4)
+
+<details>
+    <summary><b><u>Click here</u> ◂</b> to toggle open the full achievement table of contents</summary>
+
+<ul>
+<li><b>ROUND 1</b></li>
+<ol type="1">
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS1"><sub><img src="https://media.retroachievements.org/Badge/85910.png" height="24" width="24" ></sub> Thirsty for Battle</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS2"><sub><img src="https://media.retroachievements.org/Badge/85867.png" height="24" width="24" ></sub> Legend of the League</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS3"><sub><img src="https://media.retroachievements.org/Badge/85868.png" height="24" width="24" ></sub> Legend of the Great League</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS4"><sub><img src="https://media.retroachievements.org/Badge/85869.png" height="24" width="24" ></sub> Legend of the Ultra League</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS5"><sub><img src="https://media.retroachievements.org/Badge/85870.png" height="24" width="24" ></sub> Legend of the Master League</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS6"><sub><img src="https://media.retroachievements.org/Badge/85871.png" height="24" width="24" ></sub> Toppler of Triple Digits</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS7"><sub><img src="https://media.retroachievements.org/Badge/85872.png" height="24" width="24" ></sub> Toppler of Great Triple Digits</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS8"><sub><img src="https://media.retroachievements.org/Badge/85873.png" height="24" width="24" ></sub> Toppler of Ultra Triple Digits</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS9"><sub><img src="https://media.retroachievements.org/Badge/85874.png" height="24" width="24" ></sub> Toppler of Master Triple Digits</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS10"><sub><img src="https://media.retroachievements.org/Badge/85865.png" height="24" width="24" ></sub> Bite-Sized Brawler</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS11"><sub><img src="https://media.retroachievements.org/Badge/85866.png" height="24" width="24" ></sub> Make the Mascot Proud</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS12"><sub><img src="https://media.retroachievements.org/Badge/85847.png" height="24" width="24" ></sub> The Rock-Solid Pokémon Trainer</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS13"><sub><img src="https://media.retroachievements.org/Badge/85849.png" height="24" width="24" ></sub> The Tomboyish Mermaid</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS14"><sub><img src="https://media.retroachievements.org/Badge/85851.png" height="24" width="24" ></sub> The Lightning American</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS15"><sub><img src="https://media.retroachievements.org/Badge/85853.png" height="24" width="24" ></sub> The Nature-Loving Princess</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS16"><sub><img src="https://media.retroachievements.org/Badge/85855.png" height="24" width="24" ></sub> The Poisonous Ninja Master</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS17"><sub><img src="https://media.retroachievements.org/Badge/85857.png" height="24" width="24" ></sub> The Mistress of Psychic Pokémon</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS18"><sub><img src="https://media.retroachievements.org/Badge/85859.png" height="24" width="24" ></sub> The Hotheaded Quiz Master</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS19"><sub><img src="https://media.retroachievements.org/Badge/85861.png" height="24" width="24" ></sub> The Self-Proclaimed Strongest Trainer</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS20"><sub><img src="https://media.retroachievements.org/Badge/85863.png" height="24" width="24" ></sub> Cheevo Was Here - Blue Is a Loser!</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-2#PS22"><sub><img src="https://media.retroachievements.org/Badge/85885.png" height="24" width="24" ></sub> Genetic Showdown</a></li>
+</ol>
+<li><b>ROUND 2</b></li>
+<ol type="1">
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS23"><sub><img src="https://media.retroachievements.org/Badge/85911.png" height="24" width="24" ></sub> Right Here, Right Now</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS24"><sub><img src="https://media.retroachievements.org/Badge/85877.png" height="24" width="24" ></sub> Silph Shows Strength</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS25"><sub><img src="https://media.retroachievements.org/Badge/85878.png" height="24" width="24" ></sub> Silph Shows Great Strength</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS26"><sub><img src="https://media.retroachievements.org/Badge/85879.png" height="24" width="24" ></sub> Silph Shows Ultra Strength</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS27"><sub><img src="https://media.retroachievements.org/Badge/85880.png" height="24" width="24" ></sub> Silph Shows Master Strength</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS28"><sub><img src="https://media.retroachievements.org/Badge/85907.png" height="24" width="24" ></sub> Mail-Order Master</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS29"><sub><img src="https://media.retroachievements.org/Badge/85881.png" height="24" width="24" ></sub> Leveler of the Hundredth Level</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS30"><sub><img src="https://media.retroachievements.org/Badge/85882.png" height="24" width="24" ></sub> Leveler of the Great Hundredth Level</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS31"><sub><img src="https://media.retroachievements.org/Badge/85883.png" height="24" width="24" ></sub> Leveler of the Ultra Hundredth Level</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS32"><sub><img src="https://media.retroachievements.org/Badge/85884.png" height="24" width="24" ></sub> Leveler of the Master Hundredth Level</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS33"><sub><img src="https://media.retroachievements.org/Badge/85908.png" height="24" width="24" ></sub> Battling on Borrowed Time</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS34"><sub><img src="https://media.retroachievements.org/Badge/85875.png" height="24" width="24" ></sub> All Victors, Great and Small</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS35"><sub><img src="https://media.retroachievements.org/Badge/85905.png" height="24" width="24" ></sub> A Small Loan of 6 Monsters</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS36"><sub><img src="https://media.retroachievements.org/Badge/85876.png" height="24" width="24" ></sub> Fully Re-Charged</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS37"><sub><img src="https://media.retroachievements.org/Badge/85906.png" height="24" width="24" ></sub> High-Voltage Gambit</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS38"><sub><img src="https://media.retroachievements.org/Badge/85848.png" height="24" width="24" ></sub> Rocking Pewter Powerhouse</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS39"><sub><img src="https://media.retroachievements.org/Badge/85850.png" height="24" width="24" ></sub> Aquatic Cerulean Beauty</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS40"><sub><img src="https://media.retroachievements.org/Badge/85852.png" height="24" width="24" ></sub> Electrical Vermillion Vanquisher</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS41"><sub><img src="https://media.retroachievements.org/Badge/85854.png" height="24" width="24" ></sub> Botanic Celadon Cutie</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS42"><sub><img src="https://media.retroachievements.org/Badge/85856.png" height="24" width="24" ></sub> Toxic Fuchsia Fiend</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS43"><sub><img src="https://media.retroachievements.org/Badge/85858.png" height="24" width="24" ></sub> Clairvoyant Saffron Siren</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS44"><sub><img src="https://media.retroachievements.org/Badge/85860.png" height="24" width="24" ></sub> Fiery Cinnabar Clash</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS45"><sub><img src="https://media.retroachievements.org/Badge/85862.png" height="24" width="24" ></sub> Tectonic Viridian Vengeance</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS46"><sub><img src="https://media.retroachievements.org/Badge/85864.png" height="24" width="24" ></sub> Return of the Champion</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS47"><sub><img src="https://media.retroachievements.org/Badge/85909.png" height="24" width="24" ></sub> I Rent, Therefore I Own!</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS48"><sub><img src="https://media.retroachievements.org/Badge/85886.png" height="24" width="24" ></sub> Mewtwo Strikes Back!</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3#PS49"><sub><img src="https://media.retroachievements.org/Badge/85888.png" height="24" width="24" ></sub> Rent-a-Mew</a></li>
+</ol>
+<li><b>EXTRAS</b></li>
+<ol type="1">
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS50"><sub><img src="https://media.retroachievements.org/Badge/85890.png" height="24" width="24" ></sub> The Ultimate Reward!</a></li>
+
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS21"><sub><img src="https://media.retroachievements.org/Badge/85918.png" height="24" width="24" ></sub> Take Me With You!</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS51"><sub><img src="https://media.retroachievements.org/Badge/85913.png" height="24" width="24" ></sub> Bring Your Pokémon to Work Day</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS52"><sub><img src="https://media.retroachievements.org/Badge/85917.png" height="24" width="24" ></sub> Raised Him Myself</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS53"><sub><img src="https://media.retroachievements.org/Badge/85914.png" height="24" width="24" ></sub> What's a Lapras to a Pikachu?</a></li>
+
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS54"><sub><img src="https://media.retroachievements.org/Badge/85887.png" height="24" width="24" ></sub> Teamwork Makes the Dream Work</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS55"><sub><img src="https://media.retroachievements.org/Badge/85891.png" height="24" width="24" ></sub> The Struggle Is Real</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS56"><sub><img src="https://media.retroachievements.org/Badge/85889.png" height="24" width="24" ></sub> House Advantage</a></li>
+
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS57"><sub><img src="https://media.retroachievements.org/Badge/85915.png" height="24" width="24" ></sub> A Respectable Start</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS58"><sub><img src="https://media.retroachievements.org/Badge/85916.png" height="24" width="24" ></sub> Most of the Way There</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS59"><sub><img src="https://media.retroachievements.org/Badge/85912.png" height="24" width="24" ></sub> It's All a Blur</a></li>
+
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS60"><sub><img src="https://media.retroachievements.org/Badge/86593.png" height="24" width="24" ></sub> Fish Out of Water</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS61"><sub><img src="https://media.retroachievements.org/Badge/86594.png" height="24" width="24" ></sub> Honor Student</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS62"><sub><img src="https://media.retroachievements.org/Badge/86595.png" height="24" width="24" ></sub> Rat Race</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS63"><sub><img src="https://media.retroachievements.org/Badge/86596.png" height="24" width="24" ></sub> Hypnotherapy</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS64"><sub><img src="https://media.retroachievements.org/Badge/86597.png" height="24" width="24" ></sub> Lightning Fast</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS65"><sub><img src="https://media.retroachievements.org/Badge/86598.png" height="24" width="24" ></sub> No Chopsticks Required</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS66"><sub><img src="https://media.retroachievements.org/Badge/86599.png" height="24" width="24" ></sub> Shoot Some Hoops</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS67"><sub><img src="https://media.retroachievements.org/Badge/86600.png" height="24" width="24" ></sub> Tough It Out</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS68"><sub><img src="https://media.retroachievements.org/Badge/86601.png" height="24" width="24" ></sub> Water at the End of the Tunnel</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS69"><sub><img src="https://media.retroachievements.org/Badge/85901.png" height="24" width="24" ></sub> COM Sweep</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS70"><sub><img src="https://media.retroachievements.org/Badge/85902.png" height="24" width="24" ></sub> Go Hard or Go Home</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS71"><sub><img src="https://media.retroachievements.org/Badge/85903.png" height="24" width="24" ></sub> Hyperactive COMs</a></li>
+<li><a href="https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4#PS72"><sub><img src="https://media.retroachievements.org/Badge/85904.png" height="24" width="24" ></sub> I Swear, They're Cheating</a></li>
+
+</ol>
+</ul>
+</details>
+
+---
+
 <h3 id="R1" />
 
 ## 🏆 Round 1 Cups
@@ -11598,3 +11699,15 @@ If both screeches miss, Explode with Onix and then again with Exeggute, then go 
 
 **Alternate Strategy**
 Fish for a freeze with Pokemon like Articuno, Cloyster, Dragonair, or Lapras. If Mewtwo is frozen, it will never thaw out and you can slowly chip away at it until you win.
+
+---
+
+[NEXT PAGE](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3)
+
+---
+
+**Navigator**
+- [Home](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium%20(Nintendo%2064))
+- **Round 1 guide**
+- [Round 2 guide](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-3)
+- [Extras](https://github.com/RetroAchievements/guides/wiki/Pokemon-Stadium-page-4)
