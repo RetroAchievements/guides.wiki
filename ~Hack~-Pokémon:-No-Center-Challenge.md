@@ -206,7 +206,7 @@ This guide provides a streamlined path to complete the game efficiently using a 
 
 | RA User | Role |
 |:---:|---|
-| <h4>[Cnat](https://retroachievements.org/user/Cnat)</h4> <img src="https://media.retroachievements.org/UserPic/SrLeo12.png" alt="User Avatar" width="96" height="96"> | ** Set Developer** |
+| <h4>[Cnat](https://retroachievements.org/user/Cnat)</h4> <img src="https://media.retroachievements.org/UserPic/SrLeo12.png" alt="User Avatar" width="96" height="96"> | **Set Developer** |
 | <h4>[KanameMadoka](https://retroachievements.org/user/KanameMadoka)</h4> <img src="https://media.retroachievements.org/UserPic/KanameMadoka.png" alt="User Avatar" width="96" height="96"> | **Guide Author** \| **Technical Data \| Track Strategies** |
 
 <br>
