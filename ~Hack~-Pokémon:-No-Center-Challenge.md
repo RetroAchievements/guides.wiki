@@ -96,7 +96,7 @@ This guide provides a streamlined path to complete the game efficiently using a 
 
 ### Koga's Gym
 1. Get the **Super Rod** south of Lavender Town
-2. Catch a **Magikarp** and evolve into Gyarados
+2. Catch a **Gyarados**
 3. **Move Deleter Strategy:**
    - Delete Surf and Strength
    - Re-teach them repeatedly to reset PP
@@ -202,13 +202,11 @@ This guide provides a streamlined path to complete the game efficiently using a 
 - Save before difficult battles to account for RNG
 - Use the Move Deleter strategically to manage HM moves
 
-<h1 id=Credits>
-    Credits
-</h1>
+<h1 id="Credits">Credits</h1>
 
 | RA User | Role |
 |:---:|---|
-| <h4>[Cnat](https://retroachievements.org/user/Cnat)</h4> <img src="https://media.retroachievements.org/UserPic/SrLeo12.png" alt="User Avatar" width="96" height="96"> | **🟉 *Set Developer* \| *Badge Design* \| *Guide Author*** |
-| <h4>[KanameMadoka](https://retroachievements.org/user/Cnat)</h4> <img src="https://media.retroachievements.org/UserPic/KanameMadoka.png" alt="User Avatar" width="96" height="96"> | **Technical Data & Track Strategies** |
+| <h4>[Cnat](https://retroachievements.org/user/Cnat)</h4> <img src="https://media.retroachievements.org/UserPic/SrLeo12.png" alt="User Avatar" width="96" height="96"> | ** Set Developer** |
+| <h4>[KanameMadoka](https://retroachievements.org/user/KanameMadoka)</h4> <img src="https://media.retroachievements.org/UserPic/KanameMadoka.png" alt="User Avatar" width="96" height="96"> | **Guide Author** \| **Technical Data \| Track Strategies** |
 
 <br>
