@@ -122,7 +122,7 @@ This guide provides a streamlined path to complete the game efficiently using a 
 
 ### Viridian Gym - Joy
 **Preparation:**
-- Use 6 X-Defense + 6 X-Attack on Gyarados
+- Use 4 X-Attack on Gyarados
 - **Tactic:** OHKO everything with Strength
 - **Risk:** Clefable might buff itself; needs slight luck
 
