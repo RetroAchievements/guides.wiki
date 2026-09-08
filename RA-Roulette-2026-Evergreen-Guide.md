@@ -1091,6 +1091,72 @@ Estimated Time: X hours | Difficulty: X/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609869.png">
+
+<big><pre>
+[Fishing Master](https://retroachievements.org/achievement/579213)
+_Receive the Super Rod in Mossdeep City_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/40628.png">
+
+<big><pre>
+[The Heart of Pete's Castle 1](https://retroachievements.org/achievement/579214)
+_Buy a heart container in either Castle Baron shop_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335503.png">
+
+<big><pre>
+[Lightning Cup Master - 50cc](https://retroachievements.org/achievement/579215)
+_Finish Lightning Cup on 50cc and Earn at least a 1 Star Ranking_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/173984.png">
+
+<big><pre>
+[Meddling Kids](https://retroachievements.org/achievement/579216)
+_Complete Episode 4: The Case of the Classic Creeps (don't skip cutscene)_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/200882.png">
+
+<big><pre>
+[Arcade Ririn](https://retroachievements.org/achievement/579217)
+_Finish the Arcade Mode with Ririn [Any Mode, Normal or Higher]_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/427106.png">
+
+<big><pre>
+[World Warriors](https://retroachievements.org/achievement/579218)
+_Finish the game using only E. Honda, Dhalsim and Blanka (default settings)._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
