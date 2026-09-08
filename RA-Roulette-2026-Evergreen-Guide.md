@@ -881,3 +881,12 @@ _Succesfully dodge a Blue Shell_
 </pre></big>
 
 ---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450238.png">
+
+<big><pre>
+[The Sea of Doors](https://retroachievements.org/achievement/634891) from [Tales of the Abyss (PS2)](https://retroachievements.org/game/3298)
+_Find Natalia and Ion in the Oracle Headquarters._
+</pre></big>
+
+---
