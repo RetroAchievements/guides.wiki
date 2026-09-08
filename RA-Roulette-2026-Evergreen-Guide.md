@@ -98,6 +98,15 @@ _Complete Stage 2_
 _[S3] Get a Perfect on Special Stage 1 without using level select or debug mode_
 </pre></big>
 
+Estimated Time: 5-10 minutes | Difficulty: 3/10
+
+To get to a bonus stage, Sonic has to find a giant ring. There are several throughout the first level, but the easiest giant ring to get through is right after a cliff with the swings near the start. Go towards the left, spindash through the rock wall, and a giant ring will be there.
+
+Once inside the bonus stage, the objective is to collect every single ring to obtain a perfect ranking before changing all the balls from blue to red. Since it is the first special stage, it is not too difficult and if you fail you can just reset the game and get back there quickly (or find another giant ring). One thing to keep in mind is that whenever a square of balls have any balls in the middle, you want to turn all of the outer balls red in order to turn the whole set into rings that counts towards the perfect. Easier to do than to explain honestly.
+
+Here is a map of the special stage posted by [Molson](https://retroachievements.org/user/Molson):
+
+![alt](https://cdn.discordapp.com/attachments/1467156494880608296/1472487462159777844/600px-Sonic3_MD_Map_SpecialStage_1.png?ex=6aa1ac90&is=6aa05b10&hm=3f141ed4b2513c9b5d080659c13c1f57662dc0bc16428741486c4b42d3aa350c)
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
