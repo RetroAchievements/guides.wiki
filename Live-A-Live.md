@@ -501,7 +501,72 @@ https://retroachievements.org/achievement/39515 - Nothing... But Demons...
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Dominion of Hate - Finale (live!)
 
-Under construction...
+
+The finale is unique because it lets you choose any protagonist, as long as it's either Akira or Oboro. Pogo and Masaru, although both are excellent combatants, should only be chosen on a later playthrough. Oersted cannot be chosen for obvious reasons, and Sundown, Cube, and Sammo all take too long to obtain comfortably in the next playthrough. After selecting your character, walk (or run) downwards. You'll be stopped for a moment, but keep moving down until you reach some stairs. Walk up them to wake up somewhere in Lucretia. Every character spawns somewhere different, and these spawn locations are also where you can find that character.
+
+For this guide, I will write where you can find a character, followed by where you can find that character's dungeon and how to get through it. Pogo - POGSPW, POGDUN. Akira - AKISPW, AKIDUN. Xin Shan Quan Master - XSQSPW, XSQDUN. Oboro - OBOSPW, OBODUN. Cube - CUBSPW, CUBDUN. Masaru - MASSPW, MASDUN. Sundown - SUNSPW, SUNDUN. I suggest going for Pogo first, and not challenging any dungeons until you have a full party. 
+
+https://retroachievements.org/achievement/39516 - Homo Troglodytes (POGSPW)
+
+Pogo spawns and can be located in the Naorigusa grove. Inbetween the signs that used to say "Forbidden Land" and "Familia Village", where the trees change color, go through the south clearing to get in. Once you walk towards him, he'll want to play hide and seek. Pick up the Naorigusas so you can move easier, then find and talk to him three times. He'll be hiding behind trees. First spot is the middle of the rightmost bottom tree that makes up the W. Second spot is in the small clearing just left of the W. Third spot is to the left of the patch of Naorigusas. After the third, he'll start running around, so catch him. Don't leave the room before this point, or you'll lose him and have to load a save. After talking to him, he'll fight you. As usual with party fights, get behind him or zone him out with magic. He'll mash Ohh! Ohh! if you keep away. After the fight, pick the top option to recruit him and get the achievement. While he's in your party, check his equipment. Does Pogo have the Cola bottle equipped? If not, no big deal, that's fine. If he does, awesome! Unequip it and equip it to Akira. It'll speed up his charge moves significantly. 
+
+https://retroachievements.org/achievement/39523 - Dungeon of Instinct (POGDUN)
+
+//
+
+https://retroachievements.org/achievement/39521 - Flow (AKISPW)
+
+West of the hub, in Familia Village, you'll find Akira snoozing as usual. Talk with him. Pick the first option for a fight, or the second to skip it. When he asks if you want some help, pick the top option to recruit him and get the achievement. 
+
+https://retroachievements.org/achievement/39528 - Dungeon of Mind (AKIDUN)
+
+To get into Akira's dungeon, while he's in the party, run away from battles using his Teleport. It may take a few tries, but that's a surprise tool that can help us later. This place can get pretty confusing. I've heard that where you spawn in here is random, but I've spawn in the bottom left of the second floor three times, so I dunno. Walk north, up the first set of stairs, then head east then south, and go through the first south door. Down some stairs, you'll find a chest containing a Coral Ring. Back upstairs, go west and downstairs, then follow the path for a chest containing a Bloody Magic Robe. Go all the way back to where you spawned. 
+
+Once back at the first set of stairs, go northeast and up the second. Check the flame and read its mind if you wish. Through the south door is a chest containing a Nightmare Helmet. Go back downstairs, then southeast down more stairs. All of these knight guys say the same thing. Continue east to find a chest with Holy Water. Go south, for another flame, then head southwest to another pillar. Go east then south of it through a door. Down some stairs, you'll find a flame with someone familiar in it. Go downstairs in here, then interact with the Gutsy Glove to get it and the achievement. After reading this person's mind, you'll be teleported out, into the castle. Put the Gusty Glove on Akira's Right Hand.
+
+https://retroachievements.org/achievement/39517 - Inheritor (XSQSPW)
+
+It may be wise to save Sammo for later. He'll be at Hash's grave, desperate for some food. Real food that some enemies may drop can fill him up faster, or you can just give him 20 Naorigusas. Pick the top option to recruit him and get the achievement. While you're here, interact with the grave for the Brion.
+
+https://retroachievements.org/achievement/39524 - Dungeon of Technique (XSQDUN)
+
+Two rooms south of where you found Sammo, interact with the weird rock near the top left. Sammo will break it for you, opening the dungeon. This dungeon's all about rocks that Sammo can break with his abilities from levelling up. Assuming Sammo is level 12 when you enter, he won't be able to break the first rock inside. Walk down the stairs and check the rock on the left, and use LaoHuZhiWu to break it. This dungeon has a running gag that will get old very quickly. The chest inside contains a Goddess Gauntlet, and a path south of it. Back in the first room, Sammo cannot break the third rock, but the fourth down the first set of stairs can be broken with Monkey Fist. Inside the chest is a Golden Hairpin, and another path south. Back to the first room, down the second set of stairs, break the fifth rock with Lion Hand. Inside is a chest with an Ice Helm and yet another south path. First room, don't go down any stairs. On this path, the north rock can be broken with Bai Li Dao Yi Bu Jiao. Inside is a chest with Chario Boots. South of where you entered that room is another rock, broken by Long Hu Liang PoWan. The chest in here has Holy Water. Finally, take the most southern exit of this room. 
+
+The rock to the northeast can be broken with Lion Hand. This chest has Amon Blood. Exit this room south and go into the first entrance you see for a Clack Case. Exit and go into the entrance to the northwest for another chest with Holy Water. Exit, go south, and up the left set of stairs for a chest containing Baal Blood. Exit and go west into the entrance for a Maria's Veil. Exit, go back to the intersection with two stairs, and go up the right one and up the left path for a Goddess Gauntlet. Exit and, still up the stairs, go up the right path for another rock. Break it with LaoHuZhiWu, and the Master's Nunchaku will be inside. Pick the top option to end this bit for good. Grab and equip it to Sammo's Right Hand. Exit, go down the stairs and right, and open the chest inside for a Mermaid Bottom. Go back to the door you entered this floor through, and leave the dungeon. There's more loot, but you won't need it. 
+
+https://retroachievements.org/achievement/39518 - Shadow Dancer (OBOSPW)
+
+Oboro can be found by interacting with the sign just outside of the Forbidden Land. Beat him in a fight, then pick the top option to recruit him and get the achievement.
+
+https://retroachievements.org/achievement/39525 - Dungeon of Keys (OBODUN)
+
+With Oboro in the party, head to the houses within the castle walls. In this dungeon, you'll have to fight Shadow ninjas to obtain keys for locked doors. 
+
+https://retroachievements.org/achievement/39522 - Mechanical Heart (CUBSPW)
+
+Cube can be found at the castle balcony where the princess was first kidnapped. However, it won't be active. To activate it, go back to the mountain inbetween where Sundown and Sammo were, and you may find a white sparkle if you walk around enough. Most characters won't know what this is, but Akira will correctly identify it as a Battery. Bring it back to Cube and pick the top option to have it join you and to get the achievement. 
+
+https://retroachievements.org/achievement/39529 - Dungeon of Intelligence (CUBDUN)
+
+//
+
+https://retroachievements.org/achievement/39520 - The World's Strongest (MASSPW)
+
+In the castle, in the east dungeon where Oersted was imprisoned is where you'll find Masaru. Pick the top option for a fight, or the bottom option to skip it. When he asks if you want to work together, pick the top option to recruit him and get the achievement. Masaru joins you at level 2 and has no equipment, so definitely get in a few fights before going for his dungeon. 
+
+https://retroachievements.org/achievement/39527 - Dungeon of Strength (MASDUN)
+
+Near the room transition to the mountain, if you hang right with Masaru in the party, you'll see a weird red fish thing? Go through the trees to fight it, but definitely save first. Apophisphio is powerful, and can stone you. Try to keep everyone separated and out of it's diagonal as you use your strongest attacks. After winning, it will reveal a cave. Go inside, hold up, and ignore any chests. At the end of it will be the Super Bandage. Once you have it, the chests will be unlocked, but enemies will start spawning. Equip the Super Bandage to Masaru's Right Hand, and go open those chests. 
+
+Top to bottom, left to right, the chests in the first room contain a Mermaid Bottom and an Ice Helm. The second room has a Bloody Magic Robe, a Gold Topknot (!!), an Amethyst Shield, nothing, a Goddess Gauntlet, and Chario Boots. The third room has nothing, Holy Water, and a Magic Pendant. 
+
+https://retroachievements.org/achievement/39519 - Best in the West (SUNSPW)
+
+Sundown can be found outside of Hash's cabin on the mountain. After speaking with him, he'll walk away. It's a good idea to keep talking with Sundown as you get other characters and dungeons, since he can take a while. Sundown will now be on the right side of the mountain ascent, near Pogo's dungeon. Next, he'll go to the sign in front of the mountain, the left side of houses inside the castle walls, the armory on the opposite side of the cells, in front of the king's throne, inside Oersted's room, inside the room opposite to Oersted's, and finally, outside of the castle. Picking the bottom option will lock you out of getting Sundown as a party member, and all achievements related. Pick the top option twice, and he'll join your party and unlock one achievement. 
+
+https://retroachievements.org/achievement/39526 - Dungeon of Time (SUNDUN)
+
+//
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Dominion of Hate - Solo (kill!)
