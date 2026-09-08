@@ -1025,6 +1025,72 @@ Estimated Time: 1-2 hours | Difficulty: 4/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105385.png">
+
+<big><pre>
+[Dark Geode](https://retroachievements.org/achievement/579207)
+_Find the Dark Geode_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/530906.png">
+
+<big><pre>
+[Mushroom Cup 100cc Champ](https://retroachievements.org/achievement/579208)
+_Obtain a gold trophy in Mushroom Cup on 100cc class._
+</pre></big>
+
+Estimated Time: 10-15 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185642.png">
+
+<big><pre>
+[Flapping Wings](https://retroachievements.org/achievement/579209)
+_Break the Windcallers barrier in Norn Peaks._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/687494.png">
+
+<big><pre>
+[Kamikaze Spirit](https://retroachievements.org/achievement/579210)
+_Field 2: Rank B - Defeated ☆Miracle Divine Wind for the first time._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482251.png">
+
+<big><pre>
+[Mickey, the Detective](https://retroachievements.org/achievement/579211)
+_Successfully find Minnie in a game of hide-and-seek 5 times_
+</pre></big>
+
+Estimated Time: 1-2 minutes | Difficulty: 1/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/442387.png">
+
+<big><pre>
+[Real Speed](https://retroachievements.org/achievement/579212)
+_Return the Toy Car to Chucky_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
