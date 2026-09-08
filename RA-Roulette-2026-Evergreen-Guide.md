@@ -860,6 +860,39 @@ Estimated Time: X hours | Difficulty: X/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/308533.png">
+
+<big><pre>
+[Docked Out](https://retroachievements.org/achievement/579192)
+_Complete the "Rocking the Docks" level. (No Extras)_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189813.png">
+
+<big><pre>
+[Chatot](https://retroachievements.org/achievement/579193)
+_Catch a Chatot_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627627.png">
+
+<big><pre>
+[A Kitty in Miss Tio's Court](https://retroachievements.org/achievement/579194)
+_We finished assisting Jona with his hacker troubles and got plenty of information about Revache as compensation. While day two of the festival has ended, the next morning has shown me how my friendships have developed._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
