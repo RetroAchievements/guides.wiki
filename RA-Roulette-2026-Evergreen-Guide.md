@@ -893,6 +893,72 @@ Estimated Time: X hours | Difficulty: X/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/691191.png">
+
+<big><pre>
+[Bowser Jr. - Singles World Open Champion](https://retroachievements.org/achievement/579195)
+_As Bowser Jr., win all 3 World Open Singles Tournaments_
+</pre></big>
+
+Estimated Time: 1-3 hours | Difficulty: 6/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496150.png">
+
+<big><pre>
+[Canada](https://retroachievements.org/achievement/579196)
+_Finish all races in Canada on any difficulty._
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 5/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/227000.png">
+
+<big><pre>
+[Normal 12](https://retroachievements.org/achievement/579197)
+_Clear Normal or Hard stage 12._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693584.png">
+
+<big><pre>
+[Savant Warrior: Kung fu](https://retroachievements.org/achievement/579198)
+_Learn 15 different Kung fu techniques_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492460.png">
+
+<big><pre>
+[I Have Special Eyes](https://retroachievements.org/achievement/579199)
+_View Ganondorf's glowing eyes in the Trophy Gallery_
+</pre></big>
+
+Estimated Time: 2-3 hours | Difficulty: 5/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/393322.png">
+
+<big><pre>
+[Dr. Duckyll](https://retroachievements.org/achievement/579200)
+_Add every photo idea obtainable inside Dr. Dell's clinic to your Idea Book 📘, then open it_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 4/10
+
+---
+
 ## Bonus
 
 ---
