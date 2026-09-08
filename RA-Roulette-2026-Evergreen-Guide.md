@@ -959,6 +959,72 @@ Estimated Time: 1-2 hours | Difficulty: 4/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/618290.png">
+
+<big><pre>
+[Aquatic Beast](https://retroachievements.org/achievement/579201)
+_Obtain the Gift Lapras in Silph Co._
+</pre></big>
+
+Estimated Time: 8-12 hours | Difficulty: 5/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/630761.png">
+
+<big><pre>
+[Don't Stop Defending](https://retroachievements.org/achievement/579202)
+_Clear Wave 10 with at least 1 resident alive_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/227714.png">
+
+<big><pre>
+[Mofn](https://retroachievements.org/achievement/579203)
+_Clear Stage 1_
+</pre></big>
+
+Estimated Time: 10-15 minutes | Difficulty: 2/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697036.png">
+
+<big><pre>
+[Crowned Champion: Predator](https://retroachievements.org/achievement/579204)
+_Unlock the Champion version of "Predator"._
+</pre></big>
+
+Estimated Time: 30-60 minutes | Difficulty: 4/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/125712.png">
+
+<big><pre>
+[Swamp Gem](https://retroachievements.org/achievement/579205)
+_Place the gem in Midoro Palace._
+</pre></big>
+
+Estimated Time: 2-3 hours | Difficulty: 6/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544581.png">
+
+<big><pre>
+[Home Battery Charge](https://retroachievements.org/achievement/579206)
+_Collect the Batteries_
+</pre></big>
+
+Estimated Time: 1-2 hours | Difficulty: 4/10
+
+---
+
 ## Bonus
 
 ---
