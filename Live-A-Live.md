@@ -501,7 +501,6 @@ https://retroachievements.org/achievement/39515 - Nothing... But Demons...
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Dominion of Hate - Finale (live!)
 
-
 The finale is unique because it lets you choose any protagonist, as long as it's either Akira or Oboro. Pogo and Masaru, although both are excellent combatants, should only be chosen on a later playthrough. Oersted cannot be chosen for obvious reasons, and Sundown, Cube, and Sammo all take too long to obtain comfortably in the next playthrough. After selecting your character, walk (or run) downwards. You'll be stopped for a moment, but keep moving down until you reach some stairs. Walk up them to wake up somewhere in Lucretia. Every character spawns somewhere different, and these spawn locations are also where you can find that character.
 
 For this guide, I will write where you can find a character, followed by where you can find that character's dungeon and how to get through it. Pogo - POGSPW, POGDUN. Akira - AKISPW, AKIDUN. Xin Shan Quan Master - XSQSPW, XSQDUN. Oboro - OBOSPW, OBODUN. Cube - CUBSPW, CUBDUN. Masaru - MASSPW, MASDUN. Sundown - SUNSPW, SUNDUN. I suggest going for Pogo first, and not challenging any dungeons until you have a full party. 
@@ -512,7 +511,15 @@ Pogo spawns and can be located in the Naorigusa grove. Inbetween the signs that 
 
 https://retroachievements.org/achievement/39523 - Dungeon of Instinct (POGDUN)
 
-//
+Make sure you bring Akira, and have obtained the Gold Topknot from Masaru's dungeon. With Pogo in the party, go to the bottom of mountain ascent and hug the right wall of trees as you go up as best you can. Eventually, you'll reach a weirdly open wall. Checking it with Pogo will open the dungeon. All of the dungeons have pretty good loot, but I get bored halfway through this part and stop saying where every chest is. You'll need to grind a little anyway, so... Uh, go northwest for two rooms, then go south. Continue down the passage until you get to an area with three entrances next to eachother. 
+
+https://retroachievements.org/achievement/39535 - Watanabe's Fate
+
+Enter the middle entrance and go through the hall. Speak with the two frozen people. then read their minds with Akira's Y. Try to keep their warnings in mind. The left and right entrances have chests with an Alice Biscuit and a Unicorn Horn, respectively. Continue through the middle entrance and enter the first entrance on the left for an Astrapia Plume, then keep going. Both paths lead to the same room. Don't go through the left entrance yet. Continue south until the path makes you go north, and eventually you'll find the Bone Axe. Equip it to Pogo's Right Hand. While we're in Pogo's dungeon, I wanna come clean. The Cola Bottle's best use isn't being equipped to Akira. When it one-shot O-D-O back in Prehistory, it didn't get used up. If you wanted to, you could go through this whole chapter just oneshotting things with it, since it's not a consumable. However, I believe doing that to be a great disservice to this game, as it robs you of the experience of playing it. Taking all of these characters you lovingly grew, and just replacing them with The Cola Bottle User isn't how the devs intended you to play, and it isn't fun to play that way. I can't stop anyone from doing it, so you'll have to stop yourself. 
+
+https://retroachievements.org/achievement/39531 - Poseidon's Whip
+
+Go back to the last intersection before the Bone Axe, and enter the left entrance. If you have the Gold Topknot equipped, unequip it, then save. I went into this fight with Oboro as the protagonist and Pogo, Akira, and Cube. Walk to the edge of the water and interact with it. Pick the top option, then give it the Gold Topknot. Compared to other equipment you have, it's not that great. Pick the top option twice and a fight will start. Have your damage dealers deal damage as Akira and Cube heal whoever takes damage. I cannot overstate how powerful Pogo's Dodegesden is, especially with his Bone Axe. Oboro's Shadow Mirror and Bronze Leaf do good damage. Akira's Holy Image can halve all of the enemy's stats, but it can miss. If Cube has Taro's battle weapons equipped, it can use them for more damage than it can usually deal. After the fight, the fish will award you with the Ariel Ring and let you ask it some questions. You can ask as many questions as you want, but you only have three choices. Don't equip the Ariel Ring yet. Leave the dungeon.
 
 https://retroachievements.org/achievement/39521 - Flow (AKISPW)
 
@@ -540,15 +547,21 @@ Oboro can be found by interacting with the sign just outside of the Forbidden La
 
 https://retroachievements.org/achievement/39525 - Dungeon of Keys (OBODUN)
 
-With Oboro in the party, head to the houses within the castle walls. In this dungeon, you'll have to fight Shadow ninjas to obtain keys for locked doors. 
+With Oboro in the party, head to the houses within the castle walls. In this dungeon, you'll have to fight Shadow ninjas to obtain Rusted Keys for locked doors. The act of fighting them isn't too hard, just hit them for 200 HP. I suggest this order: In the bottom left house, use a key on the left door. Use a second key on the first door you see, then go north through the entrance and use a third key on the door facing south. Inside this chest is a Suzaku Key. Go back to the second door and go downstairs, then head north upstairs into a room with a lion fountain. Use key four on the south door in here. Go east for a Genbu Key. Exit the way you came in, then go to the house above's right door and use key five. Go down the stairs and use key six on the south door. Continue south into the entrance and use key seven on the door for a Seiryu Key. Exit, go back downstairs, and keep going right until you go upstairs. Go upstairs, head right use key eight. Go northwst, southwest then middle for a Parasite Sword. If you got the Yoshiyuki from Edo Japan, Oboro can't equip it in his Right Hand. Go back downstairs, then down the second set of stairs. Go north of the third set of stairs to the right for the Byakko Key, then go down those stairs. Use the keys in this order: Genbu, Byakko, Seiryu, Suzaku. Inside is the Murasame. Equip it to Oboro's right hand, or hang on to the Yoshiyuki if you want. It won't do anything, but maybe you feel like keeping Ryoma's cool sword. Exit however by going back upstairs to where the maze room was, and using key eight on the southwest door.
 
 https://retroachievements.org/achievement/39522 - Mechanical Heart (CUBSPW)
 
-Cube can be found at the castle balcony where the princess was first kidnapped. However, it won't be active. To activate it, go back to the mountain inbetween where Sundown and Sammo were, and you may find a white sparkle if you walk around enough. Most characters won't know what this is, but Akira will correctly identify it as a Battery. Bring it back to Cube and pick the top option to have it join you and to get the achievement. 
+Cube can be found at the castle balcony where the princess was first kidnapped. However, it won't be active. To activate it, go back to the mountain inbetween where Sundown and Sammo were, and you may find a white sparkle if you walk around enough. Most characters won't know what this is, but Akira will correctly identify it as a Battery. Bring it back to Cube and pick the top option to have it join you and to get the achievement. While it's in the party, if Akira has any of Taro's weapons equipped, give them to Cube and it will be able to use them. Like with Taro, Cube cannot level up, but will gain max HP though robot parts. 
 
 https://retroachievements.org/achievement/39529 - Dungeon of Intelligence (CUBDUN)
 
-//
+With Cube in the party, head to Familia Village and enter either house. Go downstairs and through the entrance. Speak with the person in here, then go through to the next room. Go down the stairs, check the chair, and enter the next room. The red floor in here will swap your controls. The first layer will swap your left and right, the second will swap up and down, and the third will rotate your controls clockwise. Up is right, left is up, etc. Enter the room at the top. If it's empty, leave and walk right into the next one.
+
+Check the chair, then follow the directions the mirror goes in. Remember that going up and down isn't going "up" or "down", but changing how close you are to the mirror. Go right, right, up, up, up, left, left, up, and check the sphere. In the next room, check the chair, then go right, up, up, left, up, up. In the third room, go in the directions not shown in the mirrors. Right, right, up, left, up, up, right, right, right, up. Check the chair, then follow the direction of the arrow out of the room. The arrow may change direction when you enter. In the final corridor, check the spheres in clockwise order. Check top right, bottom right, bottom left, top left, middle. In the final room, you'll obtain the 17 Diode before being teleported to Hash's cabin. Equip it to Cube's Right Hand.
+
+https://retroachievements.org/achievement/39534 - Diode Hearts
+
+After you have the 17 Diode, return to Cube's dungeon. Get to before the room with red floors, and save. My party going in, with Oboro as the protagonist, was Pogo, Akira, and Cube. Erauqs spawns on the third layer, but can move lower. Despite appearances, this thing's actually pretty fast. Use Cube's High Speed Op and Akira's Heal Touch to heal whoever's keeping it busy while another DPS attacks from behind. If you land Oboro's Shadow Mirror on it, you can Stone it, which will count as an instant kill. After showing Erauqs the heart of a true hero, you'll get the Ariel Helm. Honestly, the hard part is getting out of the dungeon. Don't equip the Ariel Helm yet. 
 
 https://retroachievements.org/achievement/39520 - The World's Strongest (MASSPW)
 
@@ -566,8 +579,37 @@ Sundown can be found outside of Hash's cabin on the mountain. After speaking wit
 
 https://retroachievements.org/achievement/39526 - Dungeon of Time (SUNDUN)
 
-//
+While walking toward or away from the Forbidden Land with Sundown in the party, you'll see a horse in the trees. Follow that horse until you end up in a dungeon. Walk out and save. You're gonna want to haul ass while you're in there. I've found the fastest path in and out to be going down and left as best you can until you're in the bottom left corner, then going up and left through the entrance, Go up the right path, then down the stairs. Get to the bottom of this room and take the left entrance, then go down the stairs into the entrance, and snag the .44 Magnum. Equip it to Sundown, though it may not make a difference for what's coming up. 
 
+https://retroachievements.org/achievement/39533 - Space Phage
+
+Normally, you'd want to get the hell out of dodge once you have the .44 Magnum, but there's a Retroachievement for not doing that, so you won't. With Oboro as my protagonist, I brought Pogo, Akira, and Sundown to this fight. Wait until the eight bells have rung, and a fight will start with four Jaggy Eggs. Focus on one at a time. Pogo's Ohh! Ohh! can turn multiple around, which may be useful, but he's better as raw damage with Dodegesgen or Zdogeradein. Akira's the healer, though if he has a spare turn Holy Image can significantly weaken a few if he's in the middle. If Sundown is levelled a little, he can learn Quad Shot for his best damage. Oboro has multiple strong moves, but I like Shadow Mirror and Bronze Leaf. Winning this fight will get you the Ariel Glove. This dungeon has more loot, but you won't need it. Don't equip the Ariel Glove yet. 
+
+Whoever you chose as the protagonist will not be able to award you the achievement for adding them to the party, however you will still be able to get their dungeon achievements. I suggest having the final party of Pogo, Akira, Cube, and Oboro. 
+
+Once you have done all you can in one playthrough, with the Brion, head to the Forbidden Land and check the wall. You've been through this place a few times now, so you should know the way back to where Oersted was. Once at the statue where Straybow was hiding, save before checking it. You can get the last two pieces of Ariel armor right now if you want, or you can save them for the solo playthrough. Here's how you'd get them. 
+
+https://retroachievements.org/achievement/39530 - Wesan Blade
+
+After interacting with the statue, leave south. You'll be stopped. Continue walking away. You'll end up somewhere. Keep walking south until more dialog appears. A fight will start. This thing knows one move, and it will do a lot of damage. It works by targetting one party member, then attacking only them with it until they're gone. Make it target Pogo, then get everyone else away to zone it out or heal. The more Head Plucker uses Wesan Blade, the lower its stats will get, so this is an endurance fight. Once you live for long enough to kill it, you'll get the Ariel Boots. Exit this area south. 
+
+https://retroachievements.org/achievement/39532 - Dimensional Rift
+
+Now is a good time to equip your Ariel equipment. Put one Ariel item on each character. As badass as it would be to have one character wearing everything, every Ariel armor has the hidden ability of stopping the wearer from getting Stoned, so they should be spread out. Now, to fight the Death Prophet, you'll need to run away from 100 battles. Or Teleport, if Akira's in the party. The best place to do this is going up and down two tiles left of the sign where Oboro was. Use fast forward, and if your hand starts cramping, take a break. Eventually, a voice will mention you running away, and start counting down. When it gets to 1, save, then run away one more time. 
+
+Death Prophet likes to Stone you. Good thing you got that Ariel equipment first. Use your strongest attacks on it until it dies, as usual. Dimensional Rift and Petrify Sphere can do some damage to you, but you'll probably be fine with both healers and plenty of items. Once you win, you'll get the strongest Ariel armor, the Ariel Mail. Put it on whoever's taking the most damage, and make your way back to Odio. 
+
+https://retroachievements.org/achievement/39537 - Demon King No More
+
+First, before speaking with Odio, save in two slots. You can technically get both achievements from this fight at once, but its better to defeat Odio normally first. Once battle begins, target the mouth until it dies, then the eyes. I suggest getting Akira right in the middle and using Flame Image on all of them at once. Bronze Leaf will also do plenty of damage. Don't attack the mole. Once only one eye is left, try to move your party to the top half of the screen before killing it. Flashing lights warning until the noises stop.
+
+Pure Odio. Try to keep your party separate, but keep one healer near one DPS. I suggest Cube with Pogo and Akira with Oboro. If it uses Saint Alicia, turn your volume down. Just keep attacking, and don't forget about your items. Attacks that take time to charge are a more efficient way to pass turns, if you need someone to heal. If anyone else was the protagonist, I would've replaced Oboro with Masaru and made this way faster, but I didn't... When it dies, it'll make a really loud sound for a few seconds. You'll get the achievement during this.
+
+https://retroachievements.org/achievement/39536 - Saint Alicia's Boon
+
+After the fight, decline Oersted's offer. Save in a different slot, then load your pre-Odio one. Now, if possible, replace Oboro or Masaru with Sammo. If not, replace Cube. The fastest way out of the Forbidden Land is running away from Odio again. To rerecruit a party member, go to where they were and talk to them. Like usual, Sammo's at Top of Mountain. Save before the Odio fight, then unequip the Cola Bottle.
+
+Ignore the mouth and go straight for the eyes. Once they're both dead, get everyone right next to the mole. Make everyone who has attacks weaker than the Cola Bottle use it, and have Sammo use HuiGuoRou. Just don't accidentally use the Cola Bottle on the mouth. You'll have to start over if you do. The mouth can't move up too much, so you're free to kick the hell out of the mole. The mole has 992 HP, so it'll take a while. HuiGuoRou does a random amount of unscaled damage, meaning it could do either 2 or softlock you forever. It's pretty unlikely, but I've seen it do up to 82 damage. It also doesn't trigger the Mole's counter, which is a plus.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Dominion of Hate - Solo (kill!)
 
