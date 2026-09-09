@@ -609,7 +609,13 @@ https://retroachievements.org/achievement/39536 - Saint Alicia's Boon
 
 After the fight, decline Oersted's offer. Save in a different slot, then load your pre-Odio one. Now, if possible, replace Oboro or Masaru with Sammo. If not, replace Cube. The fastest way out of the Forbidden Land is running away from Odio again. To rerecruit a party member, go to where they were and talk to them. Like usual, Sammo's at Top of Mountain. Save before the Odio fight, then unequip the Cola Bottle.
 
-Ignore the mouth and go straight for the eyes. Once they're both dead, get everyone right next to the mole. Make everyone who has attacks weaker than the Cola Bottle use it, and have Sammo use HuiGuoRou. Just don't accidentally use the Cola Bottle on the mouth. You'll have to start over if you do. The mouth can't move up too much, so you're free to kick the hell out of the mole. The mole has 992 HP, so it'll take a while. HuiGuoRou does a random amount of unscaled damage, meaning it could do either 2 or softlock you forever. It's pretty unlikely, but I've seen it do up to 82 damage. It also doesn't trigger the Mole's counter, which is a plus.
+Ignore the mouth and go straight for the eyes. Once they're both dead, get everyone right next to the mole. Make everyone who has attacks weaker than the Cola Bottle use it, and have Sammo use HuiGuoRou. Just don't accidentally use the Cola Bottle on the mouth. You'll have to start over if you do. The mouth can't move up too much, so you're free to kick the hell out of the mole. The mole has 992 HP, so it'll take a while. HuiGuoRou does a random amount of unscaled damage, meaning it could do either 2 or softlock you forever. It's pretty unlikely, but I've seen it do up to 92 damage. It also doesn't trigger the Mole's counter, which is a plus. When it dies, it'll do so without fanfare. Kill the mouth for the achievement.
+
+Finally, reload your save or just go back to the statue room. Save before talking to anyone. Flashing lights warning inbetween the next 8 textboxes (ending when he walks forward). You've seen all of these following cutscenes before. You know these strategies. 
+
+https://retroachievements.org/achievement/39539 - Live A Live
+
+And so... Life goes on.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Dominion of Hate - Solo (kill!)
 
@@ -626,3 +632,9 @@ Once you're out, head to the Forbidden Land and use the Brion to get in. Like la
 Return to Oersted. Save before the fight. Phase 1 should be easy enough, just use Tsuda on the parts until it's just one eye and the mole left, then heal before taking out the eye. In phase 2, he can do Saint Alicia into Cancel Ray which can leave you in peril. Use your full heals when this happens. Pick a corner and hope he's not facing it, then use any Fuma Shurikens you have until you're out, then Abise-Geri. If you go under 200 HP, use Naorigusas until you're at around 500. If you go under 100, use a Great Heal, like an Izanagi's Scroll or Potion No.9. Even if you use everything you have, you might still fail. Be patient, and you'll win eventually. Achievement will trigger after you win.
 
 If you picked Pogo, just use the Cola Bottle a few times. It's actually just that easy.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+If you read this guide to the end, thanks. Writing this has really been the first thing I've "done" in a while. Thank you to Retroachievements for reminding me retro games existed, thank you to AeonGenesis for making this spectacular translation patch, and thank you to everyone at SquareSoft who made this game, including the chapter designers Yoshinori Kobayashi, Kazuhiko Shimamoto, Yoshihide Fujiwara, Ryouji Minagawa, Osamu Ishiwata, Yumi Tamura, and Goshow Aoyama. This game seriously kicked ass, and I was happy to see why it inspired Undertale. Takashi Tokita, you cooked. 
+
+If you need to contact me for mistakes in this guide or something, do it on RetroAchievements. My username is SleepingTableP3. 
