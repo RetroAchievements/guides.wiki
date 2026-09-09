@@ -29,7 +29,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Live A Live|[WIP](https://github.com/RetroAchievements/guides/wiki/Live-A-Live)|[1411](https://retroachievements.org/game/1411)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
