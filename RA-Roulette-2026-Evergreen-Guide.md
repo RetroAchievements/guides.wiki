@@ -96,6 +96,18 @@ Don't hesitate to move away from the boss during the missile attack. Go under th
 _Win a game of Go Fish on Smart or higher difficulty_
 </pre></big>
 
+Estimated Time: 20-30 minutes | Difficulty: 3/10
+
+Once the game is set up for RA, it should be a pretty simple cheevo to get. The game is slow so it does require some patience (and the AI sort of cheats), but it still is not too difficult if you know how to play some Go Fish
+
+Some additional tips by [Johan](https://retroachievements.org/user/Johan):
+
+Set your speed to uncapped and just show every card, try to show a different one if the one you showed didnt gave you a point, its gonna be tricky to pick a specific card at that speed but its honestly faster than waiting
+
+[Digifiend](https://retroachievements.org/user/Digifiend) also added:
+
+Memorize what you get shown! Maybe write them down. If you draw a card you know they have, show it next turn.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/635194.png">
