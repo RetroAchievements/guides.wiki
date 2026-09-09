@@ -62,6 +62,31 @@ Tip from [Frenchy70](https://retroachievements.org/user/Frenchy70): A consistent
 _Get through the Area Zero in pursuit of Dr.Weil_
 </pre></big>
 
+Estimated Time: 15-30 minutes | Difficulty: 4/10
+
+Early progression achievement, nothing too bad but requires some skill. 
+
+Here is general breakdown of the bosses and general gameplay posted by [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho):
+
+Achievement is for the second intro stage.
+You always have two weapons equipped. Your main weapon is used with the B button, while your sub weapon has three ways to use it (change in the pause menu):
+- Hold R and press B (default)
+- Press R
+- Press R to switch weapon used with B
+I recommend using the Z-Saber, as its triple attack while standing still works great on bosses.
+The Z-Knuckle lets you grab weapons from enemies and use them. You can throw what you grabbed by pressing select.
+To grab onto rails, hold Up.
+
+Bosses
+Intro stage 1 boss
+Pretty simple, but its laser attack can be difficult to avoid unless you use the Z-Knuckle to rip out the wires underneath it.
+Z-Saber works great to take it down.
+
+Intro stage 2 boss
+You need to attack the head. Its body won't hurt you unless it's doing an attack.
+Again, the Z-Saber is great for this fight.
+Don't hesitate to move away from the boss during the missile attack. Go under the platforms to avoid them.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/413338.png">
