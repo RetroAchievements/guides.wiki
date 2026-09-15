@@ -217,6 +217,10 @@ _Obtain the Ryu Book II_
 _Max out the experience points for the Polar Star._
 </pre></big>
 
+Estimated Time: 5-15 minutes | Difficulty: 2/10
+
+Pretty easy one. The Polar Star is the first one you get and is required for progression. To get the cheevo, you can progress through the story and it will come pretty quickly. However, an even easier and faster method pointed out by [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) is to simply grind out the enemies in the starting cave of the game by respawning them via entering the starting room over and over. With that method, the cheevo should not take more than 5 minutes.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339197.png">
