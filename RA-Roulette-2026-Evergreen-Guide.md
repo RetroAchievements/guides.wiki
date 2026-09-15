@@ -117,6 +117,8 @@ Memorize what you get shown! Maybe write them down. If you draw a card you know 
 _Help Ozuno in underworld_
 </pre></big>
 
+Estimated Time: X hours | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/533459.png">
@@ -125,6 +127,19 @@ _Help Ozuno in underworld_
 [Let's Get Outta Here!](https://retroachievements.org/achievement/579129) from [The Goonies (MSX)](https://retroachievements.org/game/25185)
 _Complete Stage 2_
 </pre></big>
+
+Estimated Time: 45-60 minutes | Difficulty: 5/10
+
+This game has some rather obtuse and archaic design, so following a longplay/walkthrough is advisable. Here are some specific tips provided by RAWR players. Note you need to use your own passwords to get the achievement, using a password you did not earn can put you at risk of being untracked, so it is best practice not to do so.
+
+[WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) provided the following video guide for a route through stage 2: https://youtu.be/gGz9Az9Yd4Y
+
+[foiebump](https://retroachievements.org/user/foiebump) also gave this tip on items and passwords: If you have cleared stage 1 previously and gotten the stage 2 password, you do not have to replay all of  stage 1 to regain your items. All you have to do is start stage 1 and get the items you want (I usually got the helmet and the speed shoes), then purposely die to go back to the title screen. Finally, pressing Ctrl + K, you can enter the password for stage 2, starting the level with the items you just got from stage 1. 
+
+[heintsi](https://retroachievements.org/user/heintsi) gave this useful hint: You can destroy those bones skeletons throw at you by punching. Useful when in tight spot and can't jump
+
+Finally, [Tyrota](https://retroachievements.org/user/Tyrota) posted the following map (again, do not use passwords you have not earned): 
+![alt](https://www.vgmaps.com/atlas/MSX/Goonies(E)-Maps.png)
 
 ---
     
