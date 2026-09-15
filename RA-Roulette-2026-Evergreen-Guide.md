@@ -168,6 +168,10 @@ Here is a map of the special stage posted by [Molson](https://retroachievements.
 _Congratulations! You have saved Teddy and completed the game!_
 </pre></big>
 
+Estimated Time: 3-5 hours | Difficulty: 4/10
+
+So, you gotta beat the game to get this cheevo. Good news, the game is extremely simple and offers little in the way of challenge. Bad news, it is a sloooog. Through all nine levels of this game, you have to collect 750 cat biscuits (each level has 100) and all of the puzzle pieces to reach the end. There is not really anything specific to point out here, it is just an extremely poorly made game to get through. If you can stomach some less than stellar platforming, then you should be fine.
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/309177.png">
@@ -790,7 +794,7 @@ _Perform a butt slide for at least 10 seconds._
 
 Estimated Time: 1-5 minutes | Difficulty: 1/10
 
-This video from[WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes the achievement extremely easy and quick: https://youtu.be/64w13ILB0GA.
+This video from [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho) makes the achievement extremely easy and quick: https://youtu.be/64w13ILB0GA.
 
 ---
 
