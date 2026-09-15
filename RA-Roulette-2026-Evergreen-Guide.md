@@ -675,7 +675,7 @@ Estimated Time: 1-3 hours | Difficulty: 7/10
 _Clear the "Neighbor's House" area on Normal mode and unlock the "Sizzlin' Desert" area_
 </pre></big>
 
-Estimated Time: 45-60 minutes | Difficulty: 3/10
+Estimated Time: 45-60 minutes | Difficulty: 4/10
 
 ---
 
@@ -1216,6 +1216,39 @@ Estimated Time: X hours | Difficulty: X/10
 <big><pre>
 [World Warriors](https://retroachievements.org/achievement/579218)
 _Finish the game using only E. Honda, Dhalsim and Blanka (default settings)._
+</pre></big>
+
+Estimated Time: 10-20 minutes | Difficulty: 3/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375978.png">
+
+<big><pre>
+[Byakuya](https://retroachievements.org/achievement/579219)
+_Unlock Byakuya_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87140.png">
+
+<big><pre>
+[Trial Run - Random Distance](https://retroachievements.org/achievement/579220)
+_Get 7 points in Mode 3_
+</pre></big>
+
+Estimated Time: 5-10 minutes | Difficulty: 2/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/442565.png">
+
+<big><pre>
+[Prototype Model](https://retroachievements.org/achievement/579221)
+_Defeat Kaiser Dist R onboard the Katsbert Ferry._
 </pre></big>
 
 Estimated Time: X hours | Difficulty: X/10
