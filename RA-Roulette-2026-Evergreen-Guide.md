@@ -143,7 +143,7 @@ Once inside the bonus stage, the objective is to collect every single ring to ob
 
 Here is a map of the special stage posted by [Molson](https://retroachievements.org/user/Molson):
 
-![alt](https://cdn.discordapp.com/attachments/1467156494880608296/1472487462159777844/600px-Sonic3_MD_Map_SpecialStage_1.png?ex=6aa1ac90&is=6aa05b10&hm=3f141ed4b2513c9b5d080659c13c1f57662dc0bc16428741486c4b42d3aa350c)
+![alt](https://info.sonicretro.org/images/c/c0/Sonic3_MD_Map_SpecialStage_1.png)
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
