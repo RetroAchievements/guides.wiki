@@ -216,7 +216,7 @@ _Obtain the Ryu Book II_
 
 Estimated Time: 1-2 hours | Difficulty: 3/10
 
-A relatively easy and quick one.[BlueShellBeast](https://retroachievements.org/user/BlueShellBeast) posted this helpful guide for the cheevo:
+A relatively easy and quick one. [BlueShellBeast](https://retroachievements.org/user/BlueShellBeast) posted this helpful guide for the cheevo:
 
 In order to get this book, you will have to use Data Drain 20 times. Follow the story up until Kite turns orange (Post Hidden Forbidden Holy Ground), log back into The World, invite BlackRose back into your party, and proceed to grind in a Level 1 area. Data Drain costs 10 SP to use and can be used on any enemy that has had enough damage done to them. The text PROTECTION BREAK, followed by "Data Drain OK" will appear over the enemy, letting you know it's hit that threshold. 
 
@@ -283,6 +283,7 @@ The AFK method:
 Some other things to note:
 * There has been several accounts of this game crashing frequently. This is usually after the game has saved, so thankfully no progress has been undone, but it could be an annoyance.
 * As [SnowWolf](https://retroachievements.org/user/SnowWolf) pointed out, there were flashing lights observed within one of Mrs. Puff's levels. Please be aware if you are sensitive to flashing lights.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221996.png">
@@ -351,6 +352,8 @@ For the arena missions, [Verros](https://retroachievements.org/user/Verros) recc
 _Make your way through the Hand HQ and defeat Lady Deathstrike_
 </pre></big>
 
+Estimated Time: X hours | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/29020.png">
@@ -388,6 +391,8 @@ I used to try getting super close to freeze their turning, but the timing was al
 _Defeat Sabrina for the Marsh Badge._
 </pre></big>
 
+Estimated Time: X hours | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/655473.png">
@@ -410,6 +415,10 @@ Rather simple achievement as it is in the first star of the first level (Bob-omb
 _Beat Bowser in the Sky as Mario without taking damage or using any Caps at any point during the stage_
 </pre></big>
 
+Estimated Time: 4-5 hours | Difficulty: 5/10
+
+Bowser in the Sky is the final level of the game, requiring 80 out of 150 power stars to access it in normal play. If you are familiar with SM64 progress, then this should not be too much of a tall order (other than adjusting to the controls). The cheevo itself is pretty simple, just go through the stage and beat the final Bowser fight without taking damage. There are shortcuts you can take to speed things along, but they are not mandatory, as the stage is not too hard. Just keep going at it and you will get it with a couple tries!
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/342871.png">
@@ -418,6 +427,8 @@ _Beat Bowser in the Sky as Mario without taking damage or using any Caps at any 
 [Fifty In 505 Letters](https://retroachievements.org/achievement/579147)
 _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options][1P]_
 </pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
 
 ---
     
@@ -428,6 +439,8 @@ _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options
 _Obtain the Sword Laser power up._
 </pre></big>
 
+Estimated Time: X minutes | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/232972.png">
@@ -436,6 +449,8 @@ _Obtain the Sword Laser power up._
 [Why Were We Here Again?](https://retroachievements.org/achievement/579149)
 _Reach 10,000 points without picking up an artifact._
 </pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
 
 ---
 
@@ -446,6 +461,8 @@ _Reach 10,000 points without picking up an artifact._
 _Clear Haena Hills (B)_
 </pre></big>
 
+Estimated Time: X minutes | Difficulty: X/10
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/252296.png">
@@ -454,6 +471,8 @@ _Clear Haena Hills (B)_
 [With Friends Like These, Who Needs Enemies](https://retroachievements.org/achievement/579151)
 _Choose one of your friends to sacrifice for the cause_
 </pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
 
 ---
 
