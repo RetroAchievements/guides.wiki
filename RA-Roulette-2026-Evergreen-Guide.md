@@ -214,6 +214,20 @@ Estimated Time: X hours | Difficulty: X/10
 _Obtain the Ryu Book II_
 </pre></big>
 
+Estimated Time: 1-2 hours | Difficulty: 3/10
+
+A relatively easy and quick one.[BlueShellBeast](https://retroachievements.org/user/BlueShellBeast) posted this helpful guide for the cheevo:
+
+In order to get this book, you will have to use Data Drain 20 times. Follow the story up until Kite turns orange (Post Hidden Forbidden Holy Ground), log back into The World, invite BlackRose back into your party, and proceed to grind in a Level 1 area. Data Drain costs 10 SP to use and can be used on any enemy that has had enough damage done to them. The text PROTECTION BREAK, followed by "Data Drain OK" will appear over the enemy, letting you know it's hit that threshold. 
+
+In true roulette fashion, as your infection level (noted by the color of Kite's silhouette in the menu) gets higher, more effects will occur from using this. You can bring it back down by killing enemies. This is mostly notable as if you hit 100% infection (Noted by the Red with DANGER), there is a chance you can Game Over. While you can gamble with it, you'll lose all of your progress since your last save. I wouldn't risk it.
+
+Note: You can go into the settings to turn off the Data Drain animation. 
+
+[foiebump](https://retroachievements.org/user/foiebump) also added: 
+
+I found that entering and exiting the dungeon in the Discovered Primitive Touchstone area usually made a group of enemies spawn right outside the entrance.
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560245.png">
