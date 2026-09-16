@@ -181,6 +181,8 @@ So, you gotta beat the game to get this cheevo. Good news, the game is extremely
 _Recruit 150 Pokémon to your team._
 </pre></big>
 
+Estimated Time: X hours | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497022.png">
@@ -190,6 +192,8 @@ _Recruit 150 Pokémon to your team._
 _Pass your 40th opponent._
 </pre></big>
 
+Estimated Time: X minutes | Difficulty: X/10
+
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/522831.png">
@@ -198,6 +202,8 @@ _Pass your 40th opponent._
 [Aztec Power](https://retroachievements.org/achievement/579134) from [~Hack~ The Legend of Zelda: Time Lost (N64)](https://retroachievements.org/game/30717)
 _Complete the Aztec Grotto dungeon_
 </pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
 
 ---
     
