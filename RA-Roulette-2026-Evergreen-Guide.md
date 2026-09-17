@@ -139,7 +139,10 @@ This game has some rather obtuse and archaic design, so following a longplay/wal
 [heintsi](https://retroachievements.org/user/heintsi) gave this useful hint: You can destroy those bones skeletons throw at you by punching. Useful when in tight spot and can't jump
 
 Finally, [Tyrota](https://retroachievements.org/user/Tyrota) posted the following map (again, do not use passwords you have not earned): 
-![alt](https://www.vgmaps.com/atlas/MSX/Goonies(E)-Maps.png)
+<details> 
+<summary> Image </summary>
+<img src="https://www.vgmaps.com/atlas/MSX/Goonies(E)-Maps.png">
+</details>
 
 ---
     
@@ -158,7 +161,10 @@ Once inside the bonus stage, the objective is to collect every single ring to ob
 
 Here is a map of the special stage posted by [Molson](https://retroachievements.org/user/Molson):
 
-![alt](https://info.sonicretro.org/images/c/c0/Sonic3_MD_Map_SpecialStage_1.png)
+<details> 
+<summary> Image </summary>
+<img src="https://info.sonicretro.org/images/c/c0/Sonic3_MD_Map_SpecialStage_1.png">
+</details>
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
@@ -904,7 +910,10 @@ Estimated Time: 1-5 minutes | Difficulty: 1/10
 
 Hardest part of this achievement is setting up the emulator. When you got that working with RA, just type in the latin alphabet letters prompted and the cheevo is done, extremely easy. Look at the copy protection sheet below to get past the beginning screen.
 
-![alt](https://archive.org/services/img/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/full/pct:200/0/default.jpg)
+<details> 
+<summary> Image </summary>
+<img src="https://archive.org/services/img/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/full/pct:200/0/default.jpg">
+</details>
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623148.png">
