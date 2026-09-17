@@ -492,7 +492,21 @@ Also, [Digifiend](https://retroachievements.org/user/Digifiend) provided the loc
 _Reach 10,000 points without picking up an artifact._
 </pre></big>
 
-Estimated Time: X minutes | Difficulty: X/10
+Estimated Time: 5-10 minutes | Difficulty: 3/10
+
+Atari shooter, pretty easy overall though takes some extra infomation to get the cheevo comfortably.
+
+Thankfully, [Ghosty](https://retroachievements.org/user/Ghosty) has that extra information with the following tips:
+
+Press Start to actually start playing and earning points.
+
+Also, try to stay roughly in the middle of the screen and move up and down to dodge, don't take any risks. The spiky mines are worth 200 points to shoot down while everything else is 50, so focus on those when you have the choice.
+
+You pick up artifacts by holding down against the seabed, so, don't do that
+
+Additionally, [DietDoctorFunk](https://retroachievements.org/user/DietDoctorFunk) had this tip:
+
+Only the mines will kill you. The UFO and the sea creatures will cause you to lose 100 points, but no life lost.
 
 ---
 
