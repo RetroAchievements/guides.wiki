@@ -4,6 +4,10 @@ Below are mostly compiled from various users of the RetroAchievements Discord se
 
 It is highly recommended to do <kbd>CTRL</kbd>+<kbd>F</kbd> (or <kbd>CMD</kbd>+<kbd>F</kbd>) to find the achievement you need help with. These  should be in display order as well. Maybe!
 
+Unless the game is obtuse progression and/or has confusing mechanics, progression cheevos will not be covered in detail here unless there is a trick/cheese to make it easier.
+
+These guides will assume the player is new to these games (i.e. have not unlocked any cheevos in the set). Of course, if you have progress in these games, then it will likely be easier for you to get the event cheevo.
+
 [View the current event here!](https://retroachievements.org/event/200-ra-roulette-2026)
 
 ---
