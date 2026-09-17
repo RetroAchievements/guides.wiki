@@ -1325,7 +1325,9 @@ Estimated Time: 5-10 minutes | Difficulty: 2/10
 _Defeat Kaiser Dist R onboard the Katsbert Ferry._
 </pre></big>
 
-Estimated Time: X hours | Difficulty: X/10
+Estimated Time: 3-5 hours | Difficulty: 4/10
+
+Progression cheevo, a good bit but definitely can sped up by using fast forward, turbo X, and a GameFAQs guide. Combat is largely pretty easy at this early point of the game, so you could even set your character to auto battle if you want and you will mostly be OK. Only possible pressure point is the boss fight prior to the RAWR cheevo, the one in Choral Castle. There you want to target Arietta and try to take her down as quickly as possible before dealing with the other foes. Otherwise, it is not too hard to get this cheevo.
 
 ---
 
