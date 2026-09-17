@@ -435,7 +435,21 @@ Bowser in the Sky is the final level of the game, requiring 80 out of 150 power 
 _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options][1P]_
 </pre></big>
 
-Estimated Time: X minutes | Difficulty: X/10
+Estimated Time: 1-5 minutes | Difficulty: 1/10
+
+Pretty dang simple one if you know how to play scrabble (and even if you do not, its still pretty easy and self explanatory).
+
+Here are some tips from [Ghosty](https://retroachievements.org/user/Ghosty):
+
+Turn off Hints/Exchanges in the options screen before you start, I'd also suggest you turn off the music.
+
+You can play Classic mode with 505 tiles to have unlimited time to make words.
+
+The Red squares triple your word score, and the Pink squares double it, so try to use them when you can.
+
+Also, tiles can be linked diagonally. 
+
+Moreover, [Firman3250](https://retroachievements.org/user/Firman3250) posted this website that may be helpful: https://boggle.wordsmuggler.com/.
 
 ---
     
