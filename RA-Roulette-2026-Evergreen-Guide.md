@@ -464,7 +464,24 @@ Moreover, [Firman3250](https://retroachievements.org/user/Firman3250) posted thi
 _Obtain the Sword Laser power up._
 </pre></big>
 
-Estimated Time: X minutes | Difficulty: X/10
+Estimated Time: 30-60 minutes | Difficulty: 4/10
+
+The powerup is found relatively early in the game a couple stages in. If you like Genesis era side scrollers, then this should be up your alley.
+
+[Ghosty](https://retroachievements.org/user/Ghosty) shared some tips for the cheevo:
+
+The laser sword powerup is in stage 3-1 (and later stages).
+
+In the first stage, high jump (dpad up+jump) up the buildings to find all the bullet powerups. With 3 of them, you'll fire in a cone pattern in front of you.
+Both bosses before stage 3 can be beaten by spamming that at them.
+For the first boss, you'll still need to high jump while he's causing earthquakes to avoid damage. 
+
+Also, [Digifiend](https://retroachievements.org/user/Digifiend) provided the location of the laser sword in a screenshot:
+
+<details> 
+<summary> Image </summary>
+<img src="https://cdn.discordapp.com/attachments/1467156494880608296/1487538501909221376/Valis_USA-260328-194513.png?ex=6aacec6f&is=6aab9aef&hm=cbc4cfe586c5fe8844bdc6025db7c95c91a34f9604709bca88c5bc1f39c9fd62">
+</details>
 
 ---
     
