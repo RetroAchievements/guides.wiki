@@ -165,6 +165,7 @@ Here is a map of the special stage posted by [Molson](https://retroachievements.
 <summary> Image </summary>
 <img src="https://info.sonicretro.org/images/c/c0/Sonic3_MD_Map_SpecialStage_1.png">
 </details>
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/604696.png">
