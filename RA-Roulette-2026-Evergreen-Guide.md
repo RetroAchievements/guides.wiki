@@ -424,7 +424,7 @@ Bowser in the Sky is the final level of the game, requiring 80 out of 150 power 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/342871.png">
 
 <big><pre>
-[Fifty In 505 Letters](https://retroachievements.org/achievement/579147)
+[Fifty In 505 Letters](https://retroachievements.org/achievement/579147) from [Scrabble Blast! (GBA)](https://retroachievements.org/game/6949)
 _Score a 50+ pointer during a '505 Letters' game.[Hints/Exchanges OFF in Options][1P]_
 </pre></big>
 
@@ -435,7 +435,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/256859.png">
 
 <big><pre>
-[Sword Laser](https://retroachievements.org/achievement/579148)
+[Sword Laser](https://retroachievements.org/achievement/579148) from [Valis (MD)](https://retroachievements.org/game/2367)
 _Obtain the Sword Laser power up._
 </pre></big>
 
@@ -446,7 +446,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/232972.png">
 
 <big><pre>
-[Why Were We Here Again?](https://retroachievements.org/achievement/579149)
+[Why Were We Here Again?](https://retroachievements.org/achievement/579149) from [Bermuda Triangle (2600)](https://retroachievements.org/game/16936)
 _Reach 10,000 points without picking up an artifact._
 </pre></big>
 
@@ -457,7 +457,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/503836.png">
 
 <big><pre>
-[Royal Rumble](https://retroachievements.org/achievement/579150)
+[Royal Rumble](https://retroachievements.org/achievement/579150) from [Tactics Ogre: The Knight of Lodis (GBA)](https://retroachievements.org/game/5029)
 _Clear Haena Hills (B)_
 </pre></big>
 
@@ -468,7 +468,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/252296.png">
 
 <big><pre>
-[With Friends Like These, Who Needs Enemies](https://retroachievements.org/achievement/579151)
+[With Friends Like These, Who Needs Enemies](https://retroachievements.org/achievement/579151) from [Breath of Fire II (SNES)](https://retroachievements.org/game/450)
 _Choose one of your friends to sacrifice for the cause_
 </pre></big>
 
@@ -479,7 +479,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/129305.png">
 
 <big><pre>
-[Demolitionist](https://retroachievements.org/achievement/579152)
+[Demolitionist](https://retroachievements.org/achievement/579152) from [The Legend of Zelda: A Link to the Past & Four Swords (GBA)](https://retroachievements.org/game/580)
 _Acquire some Bombs_
 </pre></big>
 
@@ -492,7 +492,7 @@ Pretty simple one. After bringing Zelda to the sanctuary at the beginning of the
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/262998.png">
 
 <big><pre>
-[Lets Start Digging](https://retroachievements.org/achievement/579153)
+[Lets Start Digging](https://retroachievements.org/achievement/579153) from [Suleiman's Treasure (DUCK)](https://retroachievements.org/game/10790)
 _Clear Levels 1-5 on easy_
 </pre></big>
 
@@ -505,7 +505,7 @@ The objective for each level is to eat all of the pellets within the time limit.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/297250.png">
 
 <big><pre>
-[Stealing My Weight in Gold](https://retroachievements.org/achievement/579154)
+[Stealing My Weight in Gold](https://retroachievements.org/achievement/579154) from [Bonanza Bros. (MD)](https://retroachievements.org/game/4123)
 _Beat Underground Gold Bars on any difficulty_
 </pre></big>
 
@@ -518,7 +518,7 @@ This cheevo unlocks upon completing the fifth level in the game. Generally, best
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/30069.png">
 
 <big><pre>
-[The Science of Picross](https://retroachievements.org/achievement/579155)
+[The Science of Picross](https://retroachievements.org/achievement/579155) from [Mario no Super Picross (SNES)](https://retroachievements.org/game/3227)
 _Complete Puzzles I, J, K and L in Level 3._
 </pre></big>
 
@@ -531,7 +531,7 @@ Level 3 is unlocked as soon as all level 1 puzzles are completed, with the I-L p
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/507753.png">
 
 <big><pre>
-[Time in Place](https://retroachievements.org/achievement/579156)
+[Time in Place](https://retroachievements.org/achievement/579156) from [Mega Man X Collection (GC)](https://retroachievements.org/game/6928)
 _[X5] Acquire the Dark Hold_
 </pre></big>
 
@@ -544,34 +544,40 @@ The Dark Hold is acquired by beating Dark Necrobat, with their stage unlocked ri
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/134104.png">
 
 <big><pre>
-[Human Resource Advisor](https://retroachievements.org/achievement/579157)
+[Human Resource Advisor](https://retroachievements.org/achievement/579157) from [Pirates of the Caribbean: Dead Man's Chest (GBA)](https://retroachievements.org/game/9284)
 _Recruit ten swabbies to your cause_
 </pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/589000.png">
 
 <big><pre>
-[Meddling or Matchmaking?](https://retroachievements.org/achievement/579158)
+[Meddling or Matchmaking?](https://retroachievements.org/achievement/579158) from [SaGa 3: Jikuu no Hasha - Shadow or Light (DS)](https://retroachievements.org/game/3895)
 _Complete the "Meant To Be" event._
 </pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/41072.png">
 
 <big><pre>
-[Lightning](https://retroachievements.org/achievement/579159)
+[Lightning](https://retroachievements.org/achievement/579159) from [Light Crusader (MD)](https://retroachievements.org/game/207)
 _Found and equipped Lightning_
 </pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579677.png">
 
 <big><pre>
-[Getaway Wagon](https://retroachievements.org/achievement/579160)
+[Getaway Wagon](https://retroachievements.org/achievement/579160) from [Wirehead (SCD)](https://retroachievements.org/game/15706)
 _Escape from the sheriff on the wagon_
 </pre></big>
 
@@ -603,7 +609,7 @@ Here is the inputs for the fastest route through the game (which includes the ac
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/571044.png">
 
 <big><pre>
-[Hey Boy! Come On!](https://retroachievements.org/achievement/579161)
+[Hey Boy! Come On!](https://retroachievements.org/achievement/579161) from [Mega Man 8 (PS1)](https://retroachievements.org/game/11365)
 _Defeat Search Man and get the Homing Sniper_
 </pre></big>
 
@@ -620,7 +626,7 @@ Intro -> Grenademan -> Frostman -> Tenguman -> Clownman -> Mid-stage -> Aquaman 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/78880.png">
 
 <big><pre>
-[Frozen Frontier](https://retroachievements.org/achievement/579162)
+[Frozen Frontier](https://retroachievements.org/achievement/579162) from [Tiny Toon Adventures: Buster's Hidden Treasure (MD)](https://retroachievements.org/game/42)
 _Free Hamton and clear the Glacier_
 </pre></big>
 
@@ -633,7 +639,7 @@ Despite this cheevo being the second to last progression achievement, it is more
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/312022.png">
 
 <big><pre>
-[Slay the Battle Tower](https://retroachievements.org/achievement/579163)
+[Slay the Battle Tower](https://retroachievements.org/achievement/579163) from [\~Hack~ Pokémon Emerald Rogue (GBA)](https://retroachievements.org/game/21360)
 _Get the 3rd badge_
 </pre></big>
 
@@ -646,7 +652,7 @@ This rom hack is a roguelike Pokémon experience, so it involves a some luck. Ye
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/549121.png">
 
 <big><pre>
-[Rupees Before Swine](https://retroachievements.org/achievement/579164)
+[Rupees Before Swine](https://retroachievements.org/achievement/579164) from [The Legend of Zelda: Collector's Edition (GC)](https://retroachievements.org/game/2198)
 _[WW] Help find Dampa's pig for a reward_
 </pre></big>
 
@@ -659,7 +665,7 @@ Pretty simple one. Launch the Wind Waker demo, and select the island save file. 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264802.png">
 
 <big><pre>
-[Prove the Will of Fire](https://retroachievements.org/achievement/579165)
+[Prove the Will of Fire](https://retroachievements.org/achievement/579165) from [Naruto: Ultimate Ninja Heroes 2 - The Phantom Fortress (PSP)](https://retroachievements.org/game/20273)
 _Complete Heroes Mode on Normal_
 </pre></big>
 
@@ -670,7 +676,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/549102.png">
 
 <big><pre>
-[Is That...Your True Face?](https://retroachievements.org/achievement/579166)
+[Is That...Your True Face?](https://retroachievements.org/achievement/579166) from [The Legend of Zelda: Collector's Edition (GC)](https://retroachievements.org/game/2198)
 _[OoT] Talk to Princess Zelda while wearing the Bunny, Spooky, Keaton, or Skull mask_
 </pre></big>
 
@@ -681,7 +687,7 @@ Estimated Time: 30-60 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/409748.png">
 
 <big><pre>
-[Compendium - Tree](https://retroachievements.org/achievement/579167)
+[Compendium - Tree](https://retroachievements.org/achievement/579167) from [Shin Megami Tensei: Strange Journey (DS)](https://retroachievements.org/game/11644)
 _Register each Tree type demon in the compendium (password demons do not count)_
 </pre></big>
 
@@ -692,7 +698,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/599894.png">
 
 <big><pre>
-[Reaching Greatness on the Shoulders of Weirdos](https://retroachievements.org/achievement/579168)
+[Reaching Greatness on the Shoulders of Weirdos](https://retroachievements.org/achievement/579168) from [Irozuki Tingle no Koi no Balloon Trip (DS)](https://retroachievements.org/game/14790)
 _With the help of your friends, sneak your way through the heavily guarded corridors of the castle and into the ballroom to clear Page 13_
 </pre></big>
 
@@ -703,7 +709,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/678830.png">
 
 <big><pre>
-[At Death's Door](https://retroachievements.org/achievement/579169)
+[At Death's Door](https://retroachievements.org/achievement/579169) from [Akumajou Dracula (FDS)](https://retroachievements.org/game/36892)
 _Defeat Death and clear Stage 15_
 </pre></big>
 
@@ -714,7 +720,7 @@ Estimated Time: 1-3 hours | Difficulty: 7/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671488.png">
 
 <big><pre>
-[Home Comforts](https://retroachievements.org/achievement/579170)
+[Home Comforts](https://retroachievements.org/achievement/579170) from [Marble Saga: Kororinpa (Wii)](https://retroachievements.org/game/34612)
 _Clear the "Neighbor's House" area on Normal mode and unlock the "Sizzlin' Desert" area_
 </pre></big>
 
@@ -725,7 +731,7 @@ Estimated Time: 45-60 minutes | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/53089.png">
 
 <big><pre>
-[It's Only a Matter of TIME, Tarzan!](https://retroachievements.org/achievement/579171)
+[It's Only a Matter of TIME, Tarzan!](https://retroachievements.org/achievement/579171) from [Tarzan (N64)](https://retroachievements.org/game/10298)
 _Defeat Clayton and finish the game on any difficulty._
 </pre></big>
 
@@ -737,7 +743,7 @@ Estimated Time: 1-3 hours | Difficulty: 5/10
 https://media.retroachievements.org/Badge/521698.png">
 
 <big><pre>
-[Tourist Trap](https://retroachievements.org/achievement/579172)
+[Tourist Trap](https://retroachievements.org/achievement/579172) from [Spyro: Shadow Legacy (DS)](https://retroachievements.org/game/15336)
 _Complete every Side Quest in Dragon Shores._
 </pre></big>
 
@@ -748,7 +754,7 @@ Estimated Time: 1-2 hours | Difficulty: 4/10 | **Missable**
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623588.png">
 
 <big><pre>
-[It's No Use](https://retroachievements.org/achievement/579173)
+[It's No Use](https://retroachievements.org/achievement/579173) from [Super Smash Bros. Brawl (Wii)](https://retroachievements.org/game/195)
 _Clear Target Smash level 3 with every character._
 </pre></big>
 
