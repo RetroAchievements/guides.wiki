@@ -929,6 +929,7 @@ Hardest part of this achievement is setting up the emulator. When you got that w
 <summary> Image </summary>
 <img src="https://archive.org/services/img/a2_The_Walt_Disney_Company_Donalds_Alphabet_Chase_Copy_Protection_Sheet/full/pct:200/0/default.jpg">
 </details>
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623148.png">
