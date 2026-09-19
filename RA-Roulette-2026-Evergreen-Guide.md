@@ -1366,6 +1366,39 @@ Progression cheevo, a good bit but definitely can sped up by using fast forward,
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/166970.png">
+
+<big><pre>
+[Living in a Big House ](https://retroachievements.org/achievement/579222)from [Mr. Nutz (GB)](https://retroachievements.org/game/3651)
+_Defeat the Octopus and beat the House._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558490.png">
+
+<big><pre>
+[Escort Mission Complete ](https://retroachievements.org/achievement/579223)from [SaGa 3: Jikuu no Hasha - Shadow or Light (DS)](https://retroachievements.org/game/3895)
+_Escort Freyja to Dharm. New Game+ not allowed._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/586862.png">
+
+<big><pre>
+[Clash in the Volcano ](https://retroachievements.org/achievement/579224)from [Transformers | Transformers Armada: Prelude to Energon (PS2)](https://retroachievements.org/game/19091)
+_Defeat Megatron in the Volcano._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
@@ -1377,6 +1410,8 @@ Progression cheevo, a good bit but definitely can sped up by using fast forward,
 _Collect the Key Sword_
 </pre></big>
 
+Estimated Time: X minutes | Difficulty: X/10
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/671884.png">
@@ -1386,6 +1421,8 @@ _Collect the Key Sword_
 _Succesfully dodge a Blue Shell_
 </pre></big>
 
+Estimated Time: X minutes | Difficulty: X/10
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450238.png">
@@ -1394,5 +1431,18 @@ _Succesfully dodge a Blue Shell_
 [The Sea of Doors](https://retroachievements.org/achievement/634891) from [Tales of the Abyss (PS2)](https://retroachievements.org/game/3298)
 _Find Natalia and Ion in the Oracle Headquarters._
 </pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/425718.png">
+
+<big><pre>
+[Going for a Swim at the Salt Lake ](https://retroachievements.org/achievement/579281)from [Dick Vitale's "Awesome, Baby!" College Hoops (MD)](https://retroachievements.org/game/8899)
+_Win a Practice Mode Match with Utah_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
 
 ---
