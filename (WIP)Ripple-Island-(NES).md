@@ -97,13 +97,19 @@ _Complete the area and move on to the next._
 
 
 ### Area 2
-    
+
+<img width="1046" height="758" alt="Ripple Island - Area 2" src="https://github.com/user-attachments/assets/6e308b06-5e8b-4441-9c2f-6d71bc487ac8" />
+
+Go to screen 1 and `TAKE` one of the blades of grass on either side of the foxes. The Female Fox will give you the _WhiteFlower_, unocking the following achievement:
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292650.png">
 
 <big><pre>
 [Uh Thanks I Guess (2)](https://retroachievements.org/achievement/264148)
 _Get a flower from the foxes._
 </pre></big>
+
+Move to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ that appears. Then go to screen 3 and `TALK` to Crell the squirrel. Once he comes down from the tree, `GIVE` him the _Red Fruit_ to obtain the _Walnut_ and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292651.png">
 
@@ -112,12 +118,25 @@ _Get a flower from the foxes._
 _Give the squirrel some food to make him talk._
 </pre></big>
 
+Go back to screen 2 and repeat the same procedure as before to obtain another _Red Fruit_. Then move to screen 4 and `TAKE` the _Kiwi Fruit_ from the tree on top. Move to screen 5, `PUSH` on the rightmost tree at the edge of the screen and `TAKE` the acorn that falls down. Finally, go to screen 6 and, before doing anything else, `TALK` to the owl. Then, `GIVE` him the _Red Fruit_, _Walnut_, _Acorn_, and _Kiwi Fruit_ to learn the location of the wise old man and unlock the following achievement:
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292652.png">
 
 <big><pre>
 [Feed the Owl (2)](https://retroachievements.org/achievement/264150)
 _Load the owl up with food so he'll spill the beans._
 </pre></big>
+
+Go back to screen 2 and repeat once again the procedure to make a _Red Fruit_ appear, but do not take it this time. Instead, `USE` the _WhiteFlower_ on it to obtain the _Red Flower_ and unlock the following achievement:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292654.png">
+
+<big><pre>
+[Collect All Items in Area 2 (3)](https://retroachievements.org/achievement/264152)
+_Gather all the items you can find in Area 2._
+</pre></big>
+
+Move north to screen 7 and `ENTER` the waterfall, where you will meet the wise old man. `TALK` to him, then `GIVE` him the _Red Flower_ to obtain the password and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292653.png">
 
@@ -126,12 +145,7 @@ _Load the owl up with food so he'll spill the beans._
 _Retrieve the password from the creepy man in the waterfall._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292654.png">
-
-<big><pre>
-[Collect All Items in Area 2 (3)](https://retroachievements.org/achievement/264152)
-_Gather all the items you can find in Area 2._
-</pre></big>
+Now go to screen 8 and `TALK` to retrieve the sacred treasure. Then move to screen 9 and `PUSH` on the tree with the hole. The Flying Squirrel will appear and, upon seeing that you are carrying the sacred treasure, will agree to take you to the mountains. This will complete the area and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292655.png">
 
