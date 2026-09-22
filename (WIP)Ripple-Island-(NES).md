@@ -47,9 +47,12 @@ TBD
 | <img width="32" height="32" alt="Password" src="https://github.com/user-attachments/assets/d72ff094-d524-473a-86f9-6eb18d746b6b" /> | `PASSWORD` | Change position with D-pad left/right, cycle letters up/down with A/B, press START to confirm |
 
 
-# Main Playthrough
+# Main Playthrough – True Ending
 
 This must be done in a **single session** and without ever touching `PASSWORD` button. For each area, I provide a full map consisting of **transition** screens (unnumbered) and **key** screens. The latter are where some action must be performed, and they are numbered in the order they are first visited. Screen 0 is the location we start from. We can travel from one screen to the next only if they are connected by an arrow, which indicates the direction of movement (North, South, East, West). Screens with a red border become accessible only after specific actions are performed.
+
+<!-- Be also careful to not accidentally hit the `PASSWORD` button, as this will lock you out of [The Best Ending All at Once](https://retroachievements.org/achievement/264176). If that happens, I suggest that you complete Area 3 without retrieving the second sacred treasure and proceed
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292660.png"> -->
 
 ## Area 1
 
@@ -157,44 +160,69 @@ _Complete the area and move on to the next._
 
 ## Area 3
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292657.png">
+<details> 
+<summary>Show Map</summary>
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 3.png|alt=Map of Area 3]]
+</details>
 
-<big><pre>
+1. First off, `MOVE` to screen 4 and then back east to screen 3. At this point, no matter whether you go east or west, you will keep alternating between screens 2 and 3, until you get a GAME OVER and the following achievement unlocks:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292656.png">
+
+   <big><pre>
+[Are We Lost? (5)](https://retroachievements.org/achievement/264154)
+_Get the bad ending._
+</pre></big></div>
+
+2. You will respawn in screen 0. Now, `MOVE` to screen 1 and `TAKE` the _Zebra Grass_ in the lower right corner. Then, `MOVE` to screen 6 and `TALK` to the big rabbit. `MOVE` to screen 4 and `TALK` to the baby bunnies, then `MOVE` to screen 5 and `TALK` to the weasel. Finally, `MOVE` to screen 7 and `TAKE` the _Whisker_ from the sleeping seal in the back center of the screen. The following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292657.png">
+
+   <big><pre>
 [You Won't be Needing This (2)](https://retroachievements.org/achievement/264155)
 _Steal a whisker from that poor sleepy seal._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292658.png">
+3. `MOVE` back to screen 5 and `GIVE` the _Whisker_ to the weasel. In return, he will give you the _Carrot_ and the following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292661.png">
 
-<big><pre>
-[Reunite the Bunnies (2)](https://retroachievements.org/achievement/264156)
-_Get the baby bunnies back to their mom._
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292660.png">
-
-<big><pre>
-[Sacred Treasure (5)](https://retroachievements.org/achievement/264158)
-_Climb the mountain and get the second legendary item._
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292661.png">
-
-<big><pre>
+   <big><pre>
 [Collect All Items in Area 3 (3)](https://retroachievements.org/achievement/264159)
 _Gather all the items you can find in Area 3._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292662.png">
+4. `MOVE` to screen 4 and `GIVE` the _Carrot_ to the baby bunnies, then `MOVE` to screen 6. The following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292658.png">
 
-<big><pre>
+   <big><pre>
+[Reunite the Bunnies (2)](https://retroachievements.org/achievement/264156)
+_Get the baby bunnies back to their mom._
+</pre></big></div>
+
+5. ⚠️ **Danger Zone**. You will have to be careful here, or you will lock yourself out of the True Ending. `MOVE` to screen 8 and `KNOCK` on the tree. When the screen starts shaking, as soon as you regain control of the menu, quickly press the `MOVE` button and go west. If you wait for too long, you will be sent directly to <a href="#area-4">Area&nbsp;4</a> without being able to collect the second sacred treasure, which is needed for the True Ending. Should that happen, jump to the <a href="#second-playthrough">Second Playthrough</a> section and follow the instructions to complete the game with the Happy Ending; you can then make another playthrough (which is needed in any case) to get the True Ending.
+
+6. After being saved from the avalanche by the rabbit, you will find yourself in screen 9. `MOVE` back to screen 8 and then `MOVE` north to retrieve the second sacred treasure, thereby unlocking the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292660.png">
+
+   <big><pre>
+[Sacred Treasure (5)](https://retroachievements.org/achievement/264158)
+_Climb the mountain and get the second legendary item._
+</pre></big></div>
+
+7. `MOVE` to screen 10, where the snow from the avalanche will have filled the gap, allowing you to `MOVE` north from there to screen 11, which is the start of <a href="#area-4">Area&nbsp;4</a>. The following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292662.png">
+
+   <big><pre>
 [Complete Area 3 (3)](https://retroachievements.org/achievement/264160)
 _Complete the area and move on to the next._
-</pre></big>
+</pre></big></div>
 
 
 ## Area 4
-    
+
+<details> 
+<summary>Show Map</summary>
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 4.png|alt=Map of Area 4]]
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292663.png">
 
 <big><pre>
@@ -289,8 +317,7 @@ _Get the true ending._
 _Get the best ending in one session, do not enter the password screen or you will be locked out of the achievement._
 </pre></big>
 
-
-### Further Playthroughs
+# Second Playthrough
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292676.png">
 
@@ -299,12 +326,8 @@ _Get the best ending in one session, do not enter the password screen or you wil
 _Marry the princess._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292656.png">
 
-<big><pre>
-[Are We Lost? (5)](https://retroachievements.org/achievement/264154)
-_Get the bad ending._
-</pre></big>
+# Partial Playthroughs
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292659.png">
 
