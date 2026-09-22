@@ -223,40 +223,48 @@ _Complete the area and move on to the next._
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 4.png|alt=Map of Area 4]]
 </details>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292663.png">
+1. `MOVE` to screen 3 and `PUSH` the bird, then `TAKE` the _Feather_ from the nest to unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292663.png">
 
-<big><pre>
+   <big><pre>
 [What a Chicken (2)](https://retroachievements.org/achievement/264161)
 _Be a jerk and chase the hen away._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292664.png">
+2. `MOVE` to screen 4 and `USE` the _Feather_ on the middle rock closest to the sea. This will reveal it is in fact a tortoise and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292664.png">
 
-<big><pre>
+   <big><pre>
 [Peek a Boo (2)](https://retroachievements.org/achievement/264162)
 _Destroy all sense of comfort this tortoise once had._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292665.png">
+4. While still in screen 4, `TAKE` the _Shiny Moss_ from the spot where the tortoise was resting. `MOVE` to screen 1, `TAKE` the _Rope_ hanging on the shed, and `TAKE` the _Corked Jar_ in the lower right corner. `MOVE` to screen 2 and `USE` the _Rope_ on the opening of the well to reach screen 5. `MOVE` north twice to screen 6, then `ENTER` the left cave to reach screen 7. There, `USE` the _Corked Jar_ on any of the three rocks to obtain the _Cork Plug_ and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292666.png">
 
-<big><pre>
-[Finally... (2)](https://retroachievements.org/achievement/264163)
-_Navigate the tunnels._
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292666.png">
-
-<big><pre>
+   <big><pre>
 [Collect All Items in Area 4 (3)](https://retroachievements.org/achievement/264164)
 _Gather all the items you can find in Area 4._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292667.png">
+5. ℹ️ **Note:** In the interest of space, the area map does not show all of the tunnels; if you get lost, just keep moving south until you reach again Screen 5 and restart from there. From screen 7, `MOVE` one step south to the fork in screen 6, but this time `ENTER` the right cave, then `MOVE` one step north to reach another fork. `ENTER` the right cave, leading to a third fork. `ENTER` the left cave, leading to yet another fork. Finally, `ENTER` the right cave to reach screen 8 and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292665.png">
 
-<big><pre>
+   <big><pre>
+[Finally... (2)](https://retroachievements.org/achievement/264163)
+_Navigate the tunnels._
+</pre></big></div>
+
+6. `USE` the _Cork Plug_ on the hole in the ship to complete the area and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292667.png">
+
+   <big><pre>
 [Complete Area 4 (3)](https://retroachievements.org/achievement/264165)
 _Complete the area and move on to the next._
-</pre></big>
+</pre></big></div>
+
+7. ⚠️ **Danger Zone**. After the cutscene, when Cal asks you to run away with her, choose **Fight Groaker** to continue to Area&nbsp;5, otherwise your run will end early.
+   <!--<div>[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/screenshots/Fight Groaker.png|alt=Fight Groaker]]</div>-->
 
 
 ## Area 5
