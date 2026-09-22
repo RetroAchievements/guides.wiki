@@ -1,4 +1,4 @@
-<!-- ![Game poster](https://www.retroworks.es/upload/teodoro_postermini.jpg.sup.jpg) -->
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/banner.png|alt=Banner]]
 
 <table>
 <tr>
@@ -53,111 +53,106 @@ This must be done in a **single session** and without ever touching `PASSWORD` b
 
 ## Area 1
 
-<img width="870" height="1015" alt="Ripple Island - Area 1" src="https://github.com/user-attachments/assets/a705488a-7198-450b-8ed8-aa5ee787ba59" />
+<details> 
+<summary>Show Map</summary>
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 1.png|alt=Map of Area 1]]
+</details>
 
-`MOVE` to screen 1 and `TAKE` the _Strawberry_ from the bush in the lower right corner. `MOVE` to screen 2, `KNOCK` at the door of the house on the left, then `ENTER` it. Look at Big Sis (the girl lying in bed), then `TALK` to Little Sis (the girl who is standing) and `GIVE` her the _Strawberry_. The following achievement will unlock:
+1. `MOVE` to screen 1 and `TAKE` the _Strawberry_ from the bush in the lower right corner. `MOVE` to screen 2, `KNOCK` at the door of the house on the left, then `ENTER` it. Look at Big Sis (the girl lying in bed), then `TALK` to Little Sis (the girl who is standing) and `GIVE` her the _Strawberry_. The following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292645.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292645.png">
-
-<big><pre>
+   <big><pre>
 [Dying Girls Love Strawberries (2)](https://retroachievements.org/achievement/264143)
 _Give a strawberry to the sick girl's sister._
-</pre></big>
+</pre></big></div>
 
-`MOVE` to screen 3, `ENTER` the house (no need to knock!) and `TALK` to the man, who will give you the _Scroll_. `MOVE` to screen 4 and `GIVE` the _Scroll_ to the [...], who will wash it and reveal the _Map_, giving you access to screen 5. `MOVE` there and `TALK` to the girl (Cal) until she joins you, unlocking the following achievement:
+2. `MOVE` to screen 3, `ENTER` the house (no need to knock!) and `TALK` to the man, who will give you the _Scroll_. `MOVE` to screen 4 and `GIVE` the _Scroll_ to the [...], who will wash it and reveal the _Map_, giving you access to screen 5. `MOVE` there and `TALK` to the girl (Cal) until she joins you, unlocking the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292646.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292646.png">
-
-<big><pre>
+   <big><pre>
 [Welcome Aboard (2)](https://retroachievements.org/achievement/264144)
 _Have Cal join the party._
-</pre></big>
+</pre></big></div>
 
-`MOVE` to screen 6 to meet the Stoat, then `MOVE` back south to screen 7. `TALK` to Praire and then `MOVE` to screen 8. `TALK` to Bit the rabbit to gain access to screen 8. `MOVE` there and `TAKE` the _Numbflower_ in the lower left corner. `MOVE` to screen 10 and `TAKE` the _Fruit_ on the right, unlocking the following achievement:
+3. `MOVE` to screen 6 to meet the Stoat, then `MOVE` back south to screen 7. `TALK` to Praire and then `MOVE` to screen 8. `TALK` to Bit the rabbit to gain access to screen 8. `MOVE` there and `TAKE` the _Numbflower_ in the lower left corner. `MOVE` to screen 10 and `TAKE` the _Fruit_ on the right, unlocking the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292648.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292648.png">
-
-<big><pre>
+   <big><pre>
 [Collect All Items in Area 1 (3)](https://retroachievements.org/achievement/264146)
 _Gather all the items you can find in Area 1._
-</pre></big>
+</pre></big></div>
 
-`MOVE` back to screen 6. `GIVE` the _Fruit_ to the Stoat and then `USE` the _Numbflower_ on him. This will unlock the following achievement:
+4. `MOVE` back to screen 6. `GIVE` the _Fruit_ to the Stoat and then `USE` the _Numbflower_ on him. This will unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292647.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292647.png">
-
-<big><pre>
+   <big><pre>
 [I Got a Problem with you or Somethin (2)](https://retroachievements.org/achievement/264145)
 _Crush the stoat once and for all!_
-</pre></big>
+</pre></big></div>
 
-`MOVE` to screen 11, which is now accessible, and from there `MOVE` north towards the castle. This completes Area 1 and unlocks the following achievement:
+5. `MOVE` to screen 11, which is now accessible, and from there `MOVE` north towards the castle. This completes Area 1 and unlocks the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292649.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292649.png">
-
-<big><pre>
+   <big><pre>
 [Complete Area 1 (3)](https://retroachievements.org/achievement/264147)
 _Complete the area and move on to the next._
-</pre></big>
+</pre></big></div>
 
 
 ## Area 2
 
-<img width="1046" height="758" alt="Ripple Island - Area 2" src="https://github.com/user-attachments/assets/6e308b06-5e8b-4441-9c2f-6d71bc487ac8" />
+<details> 
+<summary>Show Map</summary>
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 2.png|alt=Map of Area 2]]
+</details>
 
-`MOVE` to screen 1 and `TAKE` one of the blades of grass on either side of the foxes. The Female Fox will give you the _WhiteFlower_, unlocking the following achievement:
+1. `MOVE` to screen 1 and `TAKE` one of the blades of grass on either side of the foxes. The Female Fox will give you the _WhiteFlower_, unlocking the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292650.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292650.png">
-
-<big><pre>
+   <big><pre>
 [Uh Thanks I Guess (2)](https://retroachievements.org/achievement/264148)
 _Get a flower from the foxes._
-</pre></big>
+</pre></big></div>
 
-`MOVE` to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ that appears. Then `MOVE` to screen 3 and `TALK` to Crell the squirrel. Once he comes down from the tree, `GIVE` him the _Red Fruit_ to obtain the _Walnut_ and unlock the following achievement:
+2. `MOVE` to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ that appears. Then `MOVE` to screen 3 and `TALK` to Crell the squirrel. Once he comes down from the tree, `GIVE` him the _Red Fruit_ to obtain the _Walnut_ and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292651.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292651.png">
-
-<big><pre>
+   <big><pre>
 [Give a Squirrel some Fruit (2)](https://retroachievements.org/achievement/264149)
 _Give the squirrel some food to make him talk._
-</pre></big>
+</pre></big></div>
 
-`MOVE` back to screen 2 and repeat the same procedure as before to obtain another _Red Fruit_. Then `MOVE` to screen 4 and `TAKE` the _Kiwi Fruit_ from the tree (top). `MOVE` to screen 5, `PUSH` on the rightmost tree at the edge of the screen, and `TAKE` the _Acorn_ that falls down. Finally, `MOVE` to screen 6 and, before doing anything else, `TALK` to the owl. Then, `GIVE` him the _Red Fruit_, _Walnut_, _Acorn_, and _Kiwi Fruit_ to learn the location of the wise old man and unlock the following achievement:
+3. `MOVE` back to screen 2 and repeat the same procedure as before to obtain another _Red Fruit_. Then `MOVE` to screen 4 and `TAKE` the _Kiwi Fruit_ from the tree (top). `MOVE` to screen 5, `PUSH` on the rightmost tree at the edge of the screen, and `TAKE` the _Acorn_ that falls down. Finally, `MOVE` to screen 6 and, before doing anything else, `TALK` to the owl. Then, `GIVE` him the _Red Fruit_, _Walnut_, _Acorn_, and _Kiwi Fruit_ to learn the location of the wise old man and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292652.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292652.png">
-
-<big><pre>
+   <big><pre>
 [Feed the Owl (2)](https://retroachievements.org/achievement/264150)
 _Load the owl up with food so he'll spill the beans._
-</pre></big>
+</pre></big></div>
 
-`MOVE` back to screen 2 and repeat once again the procedure to make a _Red Fruit_ appear, but do not take it this time. Instead, `USE` the _WhiteFlower_ on it to obtain the _Red Flower_ and unlock the following achievement:
+4. `MOVE` back to screen 2 and repeat once again the procedure to make a _Red Fruit_ appear, but do not take it this time. Instead, `USE` the _WhiteFlower_ on it to obtain the _Red Flower_ and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292654.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292654.png">
-
-<big><pre>
+   <big><pre>
 [Collect All Items in Area 2 (3)](https://retroachievements.org/achievement/264152)
 _Gather all the items you can find in Area 2._
-</pre></big>
+</pre></big></div>
 
-`MOVE` north to screen 7 and `ENTER` the waterfall, where you will meet the wise old man. `TALK` to him, then `GIVE` him the _Red Flower_ to obtain the password and unlock the following achievement:
+5. `MOVE` north to screen 7 and `ENTER` the waterfall, where you will meet the wise old man. `TALK` to him, then `GIVE` him the _Red Flower_ to obtain the password and unlock the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292653.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292653.png">
-
-<big><pre>
+   <big><pre>
 [JUSTIN BAILEY (2)](https://retroachievements.org/achievement/264151)
 _Retrieve the password from the creepy man in the waterfall._
-</pre></big>
+</pre></big></div>
 
-`MOVE` to screen 8 and `TALK` in order to retrieve the sacred treasure. Then `MOVE` to screen 9 and `KNOCK` on the tree with the hole. The Flying Squirrel will appear and, upon seeing that you are carrying the sacred treasure, will agree to take you to the mountains. This completes Area 2 and unlocks the following achievement:
+6. `MOVE` to screen 8 and `TALK` in order to retrieve the sacred treasure. Then `MOVE` to screen 9 and `KNOCK` on the tree with the hole. The Flying Squirrel will appear and, upon seeing that you are carrying the sacred treasure, will agree to take you to the mountains. This completes Area 2 and unlocks the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292655.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292655.png">
-
-<big><pre>
+   <big><pre>
 [Complete Area 2 (3)](https://retroachievements.org/achievement/264153)
 _Complete the area and move on to the next._
-</pre></big>
+</pre></big></div>
 
 
 ## Area 3
