@@ -34,23 +34,28 @@ TBD
 
 ## Controls
 
-TBD
+| Icon | Action(s) | Further Input(s) |
+| ---- | :-------- | :------------ |
+| <img width="32" height="32" alt="Move" src="https://github.com/user-attachments/assets/f3363f3b-1490-43b7-9b22-d13808506377" /> | `MOVE` | Choose travel direction (North/South/East/West) using D-pad Up/Down/Left/Right |
+| <img width="32" height="32" alt="Look" src="https://github.com/user-attachments/assets/353d614b-a4a4-4b1c-ae7b-6e781f9a4bd0" /> | `LOOK` | Hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Talk" src="https://github.com/user-attachments/assets/33760457-f6e6-46dc-9569-e4d8204632e9" /> | `TALK` | |
+| <img width="32" height="32" alt="Take" src="https://github.com/user-attachments/assets/2a5b0a73-b3f6-4ad0-999b-1e689cb06dea" /> | `TAKE` | Hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Give-Use" src="https://github.com/user-attachments/assets/91b5a8eb-7a31-4847-a86b-9429e497fe51" /> | `GIVE` `USE` | Select item from inventory (D-pad + A), then hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Enter" src="https://github.com/user-attachments/assets/23a5205c-dad0-4fc6-ba8e-187e984bba22" /> | `ENTER` | Hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Pull-Knock" src="https://github.com/user-attachments/assets/c101ab65-3664-4642-bb99-51ffcd09088c" /> | `PUSH` `KNOCK` | Hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Push" src="https://github.com/user-attachments/assets/e0a2fbfe-3af6-4a13-94db-c36682191666" /> | `PULL` | Hover cursor on target using D-pad and press A to confirm |
+| <img width="32" height="32" alt="Password" src="https://github.com/user-attachments/assets/d72ff094-d524-473a-86f9-6eb18d746b6b" /> | `PASSWORD` | Change position with D-pad left/right, cycle letters up/down with A/B, press START to confirm |
 
 
-# Walkthrough
+# Main Playthrough
 
-## Full Playthrough 1
+This must be done in a **single session** and without ever touching `PASSWORD` button. For each area, I provide a full map consisting of **transition** screens (unnumbered) and **key** screens. The latter are where some action must be performed, and they are numbered in the order they are first visited. Screen 0 is the location we start from. We can travel from one screen to the next only if they are connected by an arrow, which indicates the direction of movement (North, South, East, West). Screens with a red border become accessible only after specific actions are performed.
 
-This must be done in a **single session** and without ever touching password button.
-
-
-
-
-### Area 1
+## Area 1
 
 <img width="870" height="1015" alt="Ripple Island - Area 1" src="https://github.com/user-attachments/assets/a705488a-7198-450b-8ed8-aa5ee787ba59" />
 
-We start from screen 0. From there, go to screen 1 and collect the _Strawberries_ from the bush in the lower right corner. Move to screen 2, knock on the door and then enter the house. Look at the girl lying in bed (_Big Sis_), then talk to the girl who is standing (_Little Sis_) and give her the _Strawberries_. The following achievement will unlock:
+`MOVE` to screen 1 and `TAKE` the _Strawberry_ from the bush in the lower right corner. `MOVE` to screen 2, `KNOCK` at the door of the house on the left, then `ENTER` it. Look at Big Sis (the girl lying in bed), then `TALK` to Little Sis (the girl who is standing) and `GIVE` her the _Strawberry_. The following achievement will unlock:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292645.png">
 
@@ -59,7 +64,7 @@ We start from screen 0. From there, go to screen 1 and collect the _Strawberries
 _Give a strawberry to the sick girl's sister._
 </pre></big>
 
-Move to screen 3, enter the house and talk to the man, who will give you the _Scroll_. Go to screen 4 and give the _Scroll_ to the [...], who will wash it and reveal the _Map_, giving you access to screen 5. Go there and talk to the girl (_Cal_) until she says she wants to come with you. The following achievement will unlock:
+`MOVE` to screen 3, `ENTER` the house (no need to knock!) and `TALK` to the man, who will give you the _Scroll_. `MOVE` to screen 4 and `GIVE` the _Scroll_ to the [...], who will wash it and reveal the _Map_, giving you access to screen 5. `MOVE` there and `TALK` to the girl (Cal) until she joins you, unlocking the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292646.png">
 
@@ -68,7 +73,7 @@ Move to screen 3, enter the house and talk to the man, who will give you the _Sc
 _Have Cal join the party._
 </pre></big>
 
-Move to screen 6, then back south to screen 7. Talk to _Praire_ and move to screen 8. Talk to the rabbit (_Bit_) to gain access to screen 8, where you can now collect the _Numbflower_. Now go to screen 10 and collect the _Fruit_ from the bush. This will unlock the following achievement:
+`MOVE` to screen 6 to meet the Stoat, then `MOVE` back south to screen 7. `TALK` to Praire and then `MOVE` to screen 8. `TALK` to Bit the rabbit to gain access to screen 8. `MOVE` there and `TAKE` the _Numbflower_ in the lower left corner. `MOVE` to screen 10 and `TAKE` the _Fruit_ on the right, unlocking the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292648.png">
 
@@ -77,7 +82,7 @@ Move to screen 6, then back south to screen 7. Talk to _Praire_ and move to scre
 _Gather all the items you can find in Area 1._
 </pre></big>
 
-Go back to screen 6. Give the _Fruit_ to the _Stoat_ and then use the _Numbflower_ on him. This will unlock the following achievement:
+`MOVE` back to screen 6. `GIVE` the _Fruit_ to the Stoat and then `USE` the _Numbflower_ on him. This will unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292647.png">
 
@@ -86,7 +91,7 @@ Go back to screen 6. Give the _Fruit_ to the _Stoat_ and then use the _Numbflowe
 _Crush the stoat once and for all!_
 </pre></big>
 
-You now have access to screen 11 from where you can proceed north towards the castle. This completes Area 1 and unlocks the following achievement:
+`MOVE` to screen 11, which is now accessible, and from there `MOVE` north towards the castle. This completes Area 1 and unlocks the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292649.png">
 
@@ -96,11 +101,11 @@ _Complete the area and move on to the next._
 </pre></big>
 
 
-### Area 2
+## Area 2
 
 <img width="1046" height="758" alt="Ripple Island - Area 2" src="https://github.com/user-attachments/assets/6e308b06-5e8b-4441-9c2f-6d71bc487ac8" />
 
-Go to screen 1 and `TAKE` one of the blades of grass on either side of the foxes. The Female Fox will give you the _WhiteFlower_, unocking the following achievement:
+`MOVE` to screen 1 and `TAKE` one of the blades of grass on either side of the foxes. The Female Fox will give you the _WhiteFlower_, unlocking the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292650.png">
 
@@ -109,7 +114,7 @@ Go to screen 1 and `TAKE` one of the blades of grass on either side of the foxes
 _Get a flower from the foxes._
 </pre></big>
 
-Move to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ that appears. Then go to screen 3 and `TALK` to Crell the squirrel. Once he comes down from the tree, `GIVE` him the _Red Fruit_ to obtain the _Walnut_ and unlock the following achievement:
+`MOVE` to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ that appears. Then `MOVE` to screen 3 and `TALK` to Crell the squirrel. Once he comes down from the tree, `GIVE` him the _Red Fruit_ to obtain the _Walnut_ and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292651.png">
 
@@ -118,7 +123,7 @@ Move to screen 2, `LOOK` into the bush on the left, and `TAKE` the _Red Fruit_ t
 _Give the squirrel some food to make him talk._
 </pre></big>
 
-Go back to screen 2 and repeat the same procedure as before to obtain another _Red Fruit_. Then move to screen 4 and `TAKE` the _Kiwi Fruit_ from the tree on top. Move to screen 5, `PUSH` on the rightmost tree at the edge of the screen and `TAKE` the acorn that falls down. Finally, go to screen 6 and, before doing anything else, `TALK` to the owl. Then, `GIVE` him the _Red Fruit_, _Walnut_, _Acorn_, and _Kiwi Fruit_ to learn the location of the wise old man and unlock the following achievement:
+`MOVE` back to screen 2 and repeat the same procedure as before to obtain another _Red Fruit_. Then `MOVE` to screen 4 and `TAKE` the _Kiwi Fruit_ from the tree (top). `MOVE` to screen 5, `PUSH` on the rightmost tree at the edge of the screen, and `TAKE` the _Acorn_ that falls down. Finally, `MOVE` to screen 6 and, before doing anything else, `TALK` to the owl. Then, `GIVE` him the _Red Fruit_, _Walnut_, _Acorn_, and _Kiwi Fruit_ to learn the location of the wise old man and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292652.png">
 
@@ -127,7 +132,7 @@ Go back to screen 2 and repeat the same procedure as before to obtain another _R
 _Load the owl up with food so he'll spill the beans._
 </pre></big>
 
-Go back to screen 2 and repeat once again the procedure to make a _Red Fruit_ appear, but do not take it this time. Instead, `USE` the _WhiteFlower_ on it to obtain the _Red Flower_ and unlock the following achievement:
+`MOVE` back to screen 2 and repeat once again the procedure to make a _Red Fruit_ appear, but do not take it this time. Instead, `USE` the _WhiteFlower_ on it to obtain the _Red Flower_ and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292654.png">
 
@@ -136,7 +141,7 @@ Go back to screen 2 and repeat once again the procedure to make a _Red Fruit_ ap
 _Gather all the items you can find in Area 2._
 </pre></big>
 
-Move north to screen 7 and `ENTER` the waterfall, where you will meet the wise old man. `TALK` to him, then `GIVE` him the _Red Flower_ to obtain the password and unlock the following achievement:
+`MOVE` north to screen 7 and `ENTER` the waterfall, where you will meet the wise old man. `TALK` to him, then `GIVE` him the _Red Flower_ to obtain the password and unlock the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292653.png">
 
@@ -145,7 +150,7 @@ Move north to screen 7 and `ENTER` the waterfall, where you will meet the wise o
 _Retrieve the password from the creepy man in the waterfall._
 </pre></big>
 
-Now go to screen 8 and `TALK` to retrieve the sacred treasure. Then move to screen 9 and `PUSH` on the tree with the hole. The Flying Squirrel will appear and, upon seeing that you are carrying the sacred treasure, will agree to take you to the mountains. This will complete the area and unlock the following achievement:
+`MOVE` to screen 8 and `TALK` in order to retrieve the sacred treasure. Then `MOVE` to screen 9 and `KNOCK` on the tree with the hole. The Flying Squirrel will appear and, upon seeing that you are carrying the sacred treasure, will agree to take you to the mountains. This completes Area 2 and unlocks the following achievement:
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292655.png">
 
@@ -155,7 +160,7 @@ _Complete the area and move on to the next._
 </pre></big>
 
 
-### Area 3
+## Area 3
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292657.png">
 
@@ -193,7 +198,7 @@ _Complete the area and move on to the next._
 </pre></big>
 
 
-### Area 4
+## Area 4
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292663.png">
 
@@ -231,7 +236,7 @@ _Complete the area and move on to the next._
 </pre></big>
 
 
-### Area 5
+## Area 5
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292669.png">
 
@@ -290,7 +295,7 @@ _Get the best ending in one session, do not enter the password screen or you wil
 </pre></big>
 
 
-## Full Playthrough 2
+### Further Playthroughs
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292676.png">
 
@@ -298,9 +303,6 @@ _Get the best ending in one session, do not enter the password screen or you wil
 [Married into Royalty (10)](https://retroachievements.org/achievement/264174)
 _Marry the princess._
 </pre></big>
-
-
-## Partial Playthrough
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292656.png">
 
