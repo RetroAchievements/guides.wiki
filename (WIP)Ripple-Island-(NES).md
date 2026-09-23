@@ -47,7 +47,7 @@ TBD
 | <img width="32" height="32" alt="Password" src="https://github.com/user-attachments/assets/d72ff094-d524-473a-86f9-6eb18d746b6b" /> | `PASSWORD` | Change position with D-pad left/right, cycle letters up/down with A/B, press START to confirm |
 
 
-# Main Playthrough – True Ending
+# Main Playthrough
 
 This must be done in a **single session** and without ever touching `PASSWORD` button. For each area, I provide a full map consisting of **transition** screens (unnumbered) and **key** screens. The latter are where some action must be performed, and they are numbered in the order they are first visited. Screen 0 is the location we start from. We can travel from one screen to the next only if they are connected by an arrow, which indicates the direction of movement (North, South, East, West). Screens with a red border become accessible only after specific actions are performed.
 
@@ -340,81 +340,49 @@ _Get the best ending in one session, do not enter the password screen or you wil
 
 # Second Playthrough
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292676.png">
+The goal of this second full run is to reach the Happy Ending and set up shortcuts for the partial playthroughs needed to mop up the rest of the achievements. Proceed as described below.
 
-<big><pre>
+1. Complete [Area 1](#area-1) and [Area 2](#area-2) in the same way as in the [Main Playthrough](#main-playthrough).
+
+2. Go through [Area 3](#area-3) as in the [Main Playthrough](#main-playthrough), but with two differences:
+   - You can start from Step 2 (no need to get lost in the snow again!)
+   - ⚠️ **Danger Zone**. This is important: before triggering the avalanche in screen 8, select the `PASSWORD` option from the menu and write down the current password, which I will refer to as 📝 **Password-Area3**. Then proceed to complete the area as before, collecting the second piece of the sacred treasure from the mountain.
+
+3. Go through [Area 4](#area-4) as in the [Main Playthrough](#main-playthrough), but when you reach the ship in screen 8, use again the `PASSWORD` option and write down the current password. I will refer to this one as 📝 **Password-Area4**. Then proceed to complete the area as before, choosing to fight Groaker.
+
+4. Complete [Area 5](#area-5) as before (actually, you can avoid picking up the laundry this time!), but when the king asks you to marry the princess, choose **Accept**. This will trigger the Happy Ending and the following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292676.png">
+
+   <big><pre>
 [Married into Royalty (10)](https://retroachievements.org/achievement/264174)
 _Marry the princess._
-</pre></big>
+</pre></big></div>
 
 
 # Partial Playthroughs
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292659.png">
+We will now make a few partial runs to unlock the remaining achievements.
 
-<big><pre>
-[Where did that Snowball come from? (3)](https://retroachievements.org/achievement/264157)
-_Fail to escape the avalanche._
-</pre></big>
+1. Select the `PASSWORD` option and insert the 📝 **Password-Area4** obtained in the [Second Playthrough](#second-playthrough). You will be in screen 8 of [Area 4](#area-4), in front of the broken ship. Complete the area as in the [Main Playthrough](#main-playthrough), but this time accept Cal's offer to run away with her. This will end the game and trigger the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292668.png">
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292668.png">
-
-<big><pre>
+   <big><pre>
 [Happily Ever After (5)](https://retroachievements.org/achievement/264166)
 _Escape from your issues and live the good life._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292674.png">
+2. After a reset, select the `PASSWORD` option and insert the 📝 **Password-Area3** obtained in the [Second Playthrough](#second-playthrough). You will be in screen 8 of [Area 3](#area-3). Here, trigger the avalanche as before, but **do not move** this time. You will complete the area after running away from a snowball, and the following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292659.png">
 
-<big><pre>
+   <big><pre>
+[Where did that Snowball come from? (3)](https://retroachievements.org/achievement/264157)
+_Fail to escape the avalanche._
+</pre></big></div>
+
+3. Complete [Area 4](#area-4) and [Area 5](#area-5) as in the [Main Playthrough](#main-playthrough). But this time, without all pieces of the sacred treasure, you won't be able to restore the princess to her human form and you will be forced to marry her, thereby unlocking the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292674.png">
+
+   <big><pre>
 [When the Princess Remained a Frog (10)](https://retroachievements.org/achievement/264172)
 _Marry the frog princess and live happily ever after?_
-</pre></big>
-
-
-
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
-
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
-
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
-
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
-
-***
-
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-***
-
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-# Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
-
-***
-
-## Step 1: Dummy Step | **Total points: 999**
-
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
-
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
-
-## Step 2: Dummy Step 2 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
-
-## Step 3: Dummy Step 3 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
+</pre></big></div>
