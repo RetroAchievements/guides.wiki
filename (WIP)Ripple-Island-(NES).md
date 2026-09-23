@@ -274,61 +274,69 @@ _Complete the area and move on to the next._
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 5.png|alt=Map of Area 5]]
 </details>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292669.png">
+1. `MOVE` left to screen 1. There, `TAKE` the _Pebble_ on the left and `TAKE` the _Paper&nbsp;Bag_ on the right. Then, `TAKE` the empty can in the middle bottom part of the screen. This is not an inventory item, but it will trigger the appearance of a mouse, who will give you the squid _Tentacle_. Now `MOVE` to screen 2 and `USE` the _Paper&nbsp;Bag_ on the guard to scare him off. The following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292669.png">
 
-<big><pre>
+   <big><pre>
 [Not the most Reliable of Guards (2)](https://retroachievements.org/achievement/264167)
 _Outsmart the guard with your resources._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292670.png">
+2. `MOVE` to screen 3 and `PUSH` the frog on the left pillar to open the gate. It will stay open from now on, so you don't have to do this every time. `MOVE` up all the way to screen 4 and `USE` the _Pebble_ on the back wall on the left edge of the screen. The guard will move away for a bit and you will automatically collect the _Key_. Now, `MOVE` to screen 5 and `GIVE` the _Tentacle_ to the tanuki, who will tell you how to defeat the armadillo upstairs. But we can't do that yet. `MOVE` to screen 7 and `USE` the _Key_ on the lock on the door. `MOVE` up to screen 8 and `TAKE` the bottle of _Alcohol_ from the shelf on the right. `MOVE` back to screen 9 and `GIVE` the _Alcohol to the tanuki to obtain the _Spear_ and unlock the following achievement: 
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292670.png">
 
-<big><pre>
+   <big><pre>
 [Get a Raccoon Drunk (2)](https://retroachievements.org/achievement/264168)
 _Find some liquor and bring it to the tanuki._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292671.png">
+3. `MOVE` to screen 9 to meet the frogs. Now that we are in possession of the _Spear_ we look dangerous enough to be sent straight to jail (screen 10). There, `MOVE` to screen 10 and `PUSH` the man sitting on the floor, who is the brother of the girl we met at the beginning of Area 5. Then, `MOVE` back to screen 9 and `TALK`. The other prisoners will help you escape, triggering the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292671.png">
 
-<big><pre>
+   <big><pre>
 [Prison Break (2)](https://retroachievements.org/achievement/264169)
 _Bust out of the jail and back to freedom._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292672.png">
+4. You will find yourself in screen 6. `MOVE` to screen 12, where two items will have appeared. `TAKE` the _Cloths Pin_ and `TAKE` the _Laundry_. The latter is not needed to complete the game, but it must be collected to unlock the following (missable) achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292673.png">
 
-<big><pre>
-[Watch your Tail (2)](https://retroachievements.org/achievement/264170)
-_Beat the mighty armadillo._
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292673.png">
-
-<big><pre>
+   <big><pre>
 [Collect All Items in Area 5 (5)](https://retroachievements.org/achievement/264171)
 _Gather all the items you can find in Area 5._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292675.png">
+5. `MOVE` to screen 5 and `TALK`, so that the tanuki gives you another _Spear_. Then, `MOVE` to screen 13 and `USE` the _Spear_ on the armadillo to make him curl up. `USE` the _Spear_ on him three more times, until his little tail sticks out. Then, `USE` the _Clothes Pin_ on the armadillo's tail to defeat him and trigger the final sequence of the game, along with the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292672.png">
 
-<big><pre>
+   <big><pre>
+[Watch your Tail (2)](https://retroachievements.org/achievement/264170)
+_Beat the mighty armadillo._
+</pre></big></div>
+
+6. After defeating Groaker, you will meet Princess Nasarell as a frog. Having collected all pieces of the sacred treasure, you will be able to restore her to her human form. This happens automatically and the following achievement will unlock:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292675.png">
+
+   <big><pre>
 [Wow you look Different (2)](https://retroachievements.org/achievement/264173)
 _Restore the princess._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292677.png">
+7. ⚠️ **Danger Zone**. When King Dotella asks you to marry the princess, make sure to select **Refuse**. This will trigger the True Ending of the game and the following achievement:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292677.png">
 
-<big><pre>
+   <big><pre>
 [The Best Ending (10)](https://retroachievements.org/achievement/264175)
 _Get the true ending._
-</pre></big>
+</pre></big></div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292678.png">
+   If your playthrough was done in a single session and without using the password option, the following achievement will unlock as well:
+   <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292678.png">
 
-<big><pre>
+   <big><pre>
 [The Best Ending All at Once (25)](https://retroachievements.org/achievement/264176)
 _Get the best ending in one session, do not enter the password screen or you will be locked out of the achievement._
-</pre></big>
+</pre></big></div>
 
 # Second Playthrough
 
