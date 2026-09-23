@@ -197,7 +197,7 @@ _Gather all the items you can find in Area 3._
 _Get the baby bunnies back to their mom._
 </pre></big></div>
 
-5. ⚠️ **Danger Zone**. You will have to be careful here, or you will lock yourself out of the True Ending. `MOVE` to screen 8 and `KNOCK` on the tree. When the screen starts shaking, as soon as you regain control of the menu, quickly press the `MOVE` button and go west. If you wait for too long, you will be sent directly to <a href="#area-4">Area&nbsp;4</a> without being able to collect the second sacred treasure, which is needed for the True Ending. Should that happen, jump to the <a href="#second-playthrough">Second Playthrough</a> section and follow the instructions to complete the game with the Happy Ending; you can then make another playthrough (which is needed in any case) to get the True Ending.
+5. ⚠️ **Danger Zone**. You must be careful here, or you will have to redo the run. `MOVE` to screen 8 and `KNOCK` on the tree. When the screen starts shaking, as soon as you regain control of the menu, quickly press the `MOVE` button and go west. If you wait for too long, you will be sent directly to <a href="#area-4">Area&nbsp;4</a> without being able to collect the second sacred treasure, which is needed for both the True and the Happy endings.
 
 6. After being saved from the avalanche by the rabbit, you will find yourself in screen 9. `MOVE` back to screen 8 and then `MOVE` north to retrieve the second sacred treasure, thereby unlocking the following achievement:
    <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292660.png">
@@ -207,7 +207,7 @@ _Get the baby bunnies back to their mom._
 _Climb the mountain and get the second legendary item._
 </pre></big></div>
 
-7. `MOVE` to screen 10, where the snow from the avalanche will have filled the gap, allowing you to `MOVE` north from there to screen 11, which is the start of <a href="#area-4">Area&nbsp;4</a>. The following achievement will unlock:
+7. `MOVE` to screen 10, where the snow from the avalanche will have filled the gap, allowing you to `MOVE` further north to screen 11, which is the start of <a href="#area-4">Area&nbsp;4</a>. The following achievement will unlock:
    <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292662.png">
 
    <big><pre>
@@ -268,6 +268,11 @@ _Complete the area and move on to the next._
 
 
 ## Area 5
+
+<details> 
+<summary>Show Map</summary>
+[[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 5.png|alt=Map of Area 5]]
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292669.png">
 
