@@ -30,7 +30,11 @@
 
 # Introduction
 
-TBD
+This is a great point & click adventure with multiple endings. It has a beautiful story about the balance of nature, friendship, and the meaning of love. As _Kyle_, you will go on a quest to defeat _Groaker_, a frog turned evil by his thirst for power, and put an end to the havoc he's been wreaking in Ripple Island. A pretty girl named _Cal_ will soon join your adventure, during which you will also meet (and feed) a lot of quirky animals.
+
+There are a few odd puzzles, and it is not always clear what one is supposed to do, mostly because the game is not dishing out hints when you talk to characters and inspect items. This guide is meant to be an efficient way to master the set, as well as a reference for whoever gets stuck. Two full playthroughs are required, of which one must be done in a single session and without using the password system, plus an additional partial playthrough to tie up some loose ends.
+
+If you find typos, discrepancies, or way to improve this guide, feel free to reach out to @Snorkimon on [RetroAchievements](https://retroachievements.org/user/Snorkimon), on [Discord](https://discord.com/users/1128007975357923459), or here on [GitHub](https://github.com/Snorkimon).
 
 ## Controls
 
@@ -49,15 +53,14 @@ TBD
 
 # Main Playthrough
 
-This must be done in a **single session** and without ever touching `PASSWORD` button. For each area, I provide a full map consisting of **transition** screens (unnumbered) and **key** screens. The latter are where some action must be performed, and they are numbered in the order they are first visited. Screen 0 is the location we start from. We can travel from one screen to the next only if they are connected by an arrow, which indicates the direction of movement (North, South, East, West). Screens with a red border become accessible only after specific actions are performed.
+Do this in a **single session** and without ever touching the `PASSWORD` button.
 
-<!-- Be also careful to not accidentally hit the `PASSWORD` button, as this will lock you out of [The Best Ending All at Once](https://retroachievements.org/achievement/264176). If that happens, I suggest that you complete Area 3 without retrieving the second sacred treasure and proceed
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292660.png"> -->
+For each area, I provide a full map consisting of **transition** screens (unnumbered) and **key** screens. The latter are where some action must be performed, and they are numbered in the order they are first visited. Screen 0 is the location we start from. We can travel from one screen to the next only if they are connected by an arrow, which indicates the direction of movement. Screens with a red border become accessible only after specific actions are performed.
 
 ## Area 1
 
 <details> 
-<summary>Show Map</summary>
+<summary>Show/Hide Map</summary>
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 1.png|alt=Map of Area 1]]
 </details>
 
@@ -105,7 +108,7 @@ _Complete the area and move on to the next._
 ## Area 2
 
 <details> 
-<summary>Show Map</summary>
+<summary>Show/Hide Map</summary>
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 2.png|alt=Map of Area 2]]
 </details>
 
@@ -161,7 +164,7 @@ _Complete the area and move on to the next._
 ## Area 3
 
 <details> 
-<summary>Show Map</summary>
+<summary>Show/Hide Map</summary>
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 3.png|alt=Map of Area 3]]
 </details>
 
@@ -219,7 +222,7 @@ _Complete the area and move on to the next._
 ## Area 4
 
 <details> 
-<summary>Show Map</summary>
+<summary>Show/Hide Map</summary>
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 4.png|alt=Map of Area 4]]
 </details>
 
@@ -270,7 +273,7 @@ _Complete the area and move on to the next._
 ## Area 5
 
 <details> 
-<summary>Show Map</summary>
+<summary>Show/Hide Map</summary>
 [[https://github.com/Snorkimon/WikiMedia/blob/main/Ripple Island (NES)/maps/Area 5.png|alt=Map of Area 5]]
 </details>
 
@@ -340,7 +343,7 @@ _Get the best ending in one session, do not enter the password screen or you wil
 
 # Second Playthrough
 
-The goal of this second full run is to reach the Happy Ending and set up shortcuts for the partial playthroughs needed to mop up the rest of the achievements. Proceed as described below.
+The goal of this second full run is to reach the Happy Ending and set up shortcuts for the partial playthrough needed to mop up the rest of the achievements. Proceed as described below.
 
 1. Complete [Area 1](#area-1) and [Area 2](#area-2) in the same way as in the [Main Playthrough](#main-playthrough).
 
@@ -359,9 +362,9 @@ _Marry the princess._
 </pre></big></div>
 
 
-# Partial Playthroughs
+# Partial Playthrough(s)
 
-We will now make a few partial runs to unlock the remaining achievements.
+We will now make two partial runs to unlock the remaining achievements. One is very short: starting from the end of Area 4, we only need to trigger the ending in which Kyle and Cal run away. The other run is longer, but we only need to fully complete the last two areas, starting from the end of Area 3. So, let's get started.
 
 1. Select the `PASSWORD` option and insert the 📝 **Password-Area4** obtained in the [Second Playthrough](#second-playthrough). You will be in screen 8 of [Area 4](#area-4), in front of the broken ship. Complete the area as in the [Main Playthrough](#main-playthrough), but this time accept Cal's offer to run away with her. This will end the game and trigger the following achievement:
    <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292668.png">
