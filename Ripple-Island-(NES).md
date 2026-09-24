@@ -176,7 +176,7 @@ _Complete the area and move on to the next._
 _Get the bad ending._
 </pre></big></div>
 
-2. You will respawn in screen 0. Now, `MOVE` to screen 1 and `TAKE` the _Zebra Grass_ in the lower right corner. Then, `MOVE` to screen 6 and `TALK` to the big rabbit. `MOVE` to screen 4 and `TALK` to the baby bunnies, then `MOVE` to screen 5 and `TALK` to the weasel. Finally, `MOVE` to screen 7 and `TAKE` the _Whisker_ from the sleeping seal in the back center of the screen. The following achievement will unlock:
+2. You will respawn in screen 0. Now, `MOVE` to screen 1 and `TAKE` the _Zebra Grass_ in the lower right corner. Then, `MOVE` to screen 6 and `TALK` to the big rabbit. `MOVE` to screen 2 (or 3) and `USE` the _Zebra Grass_ anywhere on the ground, so that you won't get lost in the snow this time. `MOVE` to screen 4 and `TALK` to the baby bunnies, then `MOVE` to screen 5 and `TALK` to the weasel. Finally, `MOVE` to screen 7 and `TAKE` the _Whisker_ from the sleeping seal in the back center of the screen. The following achievement will unlock:
    <div><img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292657.png">
 
    <big><pre>
