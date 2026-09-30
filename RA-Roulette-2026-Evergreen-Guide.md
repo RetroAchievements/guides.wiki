@@ -1399,6 +1399,39 @@ Estimated Time: X hours | Difficulty: X/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/113340.png">
+
+<big><pre>
+[Veteran Rescuer](https://retroachievements.org/achievement/579225) from [Croc: Legend of the Gobbos (PS1)](https://retroachievements.org/game/11399)
+_Rescue 72 Gobbos._
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/230566.png">
+
+<big><pre>
+[Bellis Perennis](https://retroachievements.org/achievement/579226) from [Alfred Chicken (PS1)](https://retroachievements.org/game/18812)
+_Find the hidden Watering Can in Level 4._
+</pre></big>
+
+Estimated Time: 30-60 minutes | Difficulty: 4/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/148302.png">
+
+<big><pre>
+[Escape the Hyenas](https://retroachievements.org/achievement/579227) from [The Lion King: Simba's Mighty Adventure (PS1)](https://retroachievements.org/game/16646)
+_Defeat Megatron in the Volcano._
+</pre></big>
+
+Estimated Time: 5-10 minutes | Difficulty: 2/10
+
+---
+
 ## Bonus
 
 ---
