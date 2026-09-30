@@ -210,7 +210,7 @@ Estimated Time: X minutes | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/522831.png">
 
 <big><pre>
-[Aztec Power](https://retroachievements.org/achievement/579134) from [~Hack~ The Legend of Zelda: Time Lost (N64)](https://retroachievements.org/game/30717)
+[Aztec Power](https://retroachievements.org/achievement/579134) from [\~Hack~ The Legend of Zelda: Time Lost (N64)](https://retroachievements.org/game/30717)
 _Complete the Aztec Grotto dungeon_
 </pre></big>
 
@@ -867,7 +867,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646173.png">
 
 <big><pre>
-[So Much to Learn](https://retroachievements.org/achievement/579178) from [~Hack~ Pokémon: Too Many Types (GBA)](https://retroachievements.org/game/25856)
+[So Much to Learn](https://retroachievements.org/achievement/579178) from [\~Hack~ Pokémon: Too Many Types (GBA)](https://retroachievements.org/game/25856)
 _Earn the Stone Badge in Rustboro City_
 </pre></big>
 
@@ -917,7 +917,7 @@ Estimated Time: 15-45 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116431.png">
 
 <big><pre>
-[Misty and the Cascade Badge](https://retroachievements.org/achievement/579182) from [~Hack~ Pokémon WaterBlue Version (GBA)](https://retroachievements.org/game/16195)
+[Misty and the Cascade Badge](https://retroachievements.org/achievement/579182) from [\~Hack~ Pokémon WaterBlue Version (GBA)](https://retroachievements.org/game/16195)
 _Defeat Misty and earn Cascade Badge in Cerulean City Gym_
 </pre></big>
 
@@ -1048,7 +1048,7 @@ Estimated Time: 1-2 hours | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189813.png">
 
 <big><pre>
-[Chatot](https://retroachievements.org/achievement/579193) from [~Subset: Professor Oak Challenge~ Pokémon Platinum Version (DS)](https://retroachievements.org/game/17897)
+[Chatot](https://retroachievements.org/achievement/579193) from [\~Subset: Professor Oak Challenge~ Pokémon Platinum Version (DS)](https://retroachievements.org/game/17897)
 _Catch a Chatot_
 </pre></big>
 
@@ -1246,7 +1246,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482251.png">
 
 <big><pre>
-[Mickey, the Detective](https://retroachievements.org/achievement/579211) from [~Prototype~ Mickey's Playtown Adventure: A Day of Discovery! (SNES)](https://retroachievements.org/game/1028)
+[Mickey, the Detective](https://retroachievements.org/achievement/579211) from [\~Prototype~ Mickey's Playtown Adventure: A Day of Discovery! (SNES)](https://retroachievements.org/game/1028)
 _Successfully find Minnie in a game of hide-and-seek 5 times_
 </pre></big>
 
@@ -1290,7 +1290,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335503.png">
 
 <big><pre>
-[Lightning Cup Master - 50cc](https://retroachievements.org/achievement/579215) from [~Hack~ Mario Kart Zero (DS)](https://retroachievements.org/game/17841)
+[Lightning Cup Master - 50cc](https://retroachievements.org/achievement/579215) from [\~Hack~ Mario Kart Zero (DS)](https://retroachievements.org/game/17841)
 _Finish Lightning Cup on 50cc and Earn at least a 1 Star Ranking_
 </pre></big>
 
