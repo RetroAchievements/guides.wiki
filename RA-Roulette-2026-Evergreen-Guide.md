@@ -821,7 +821,7 @@ Estimated Time: 6-12 hours | Difficulty: 6/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/287582.png">
 
 <big><pre>
-[Let It Rip!](https://retroachievements.org/achievement/579174)
+[Let It Rip!](https://retroachievements.org/achievement/579174) from [Dream Mix TV: World Fighters (PS2)](https://retroachievements.org/game/21399)
 _Complete World Fighters Mode as Tyson_
 </pre></big>
 
@@ -832,7 +832,7 @@ Estimated Time: 15-30 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/269888.png">
 
 <big><pre>
-[Sinister Secrets](https://retroachievements.org/achievement/579175)
+[Sinister Secrets](https://retroachievements.org/achievement/579175) from [Spider-Man: Battle for New York (GBA)](https://retroachievements.org/game/14851)
 _Complete Sinister Secrets_
 </pre></big>
 
@@ -845,7 +845,7 @@ Progression achievement for a pretty simple game. No special strategy here, just
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/135636.png">
 
 <big><pre>
-[Not Quite a Firewall](https://retroachievements.org/achievement/579176)
+[Not Quite a Firewall](https://retroachievements.org/achievement/579176) from [Mega Man ZX (DS)](https://retroachievements.org/game/9818)
 _Defeat Protectos in Area L on Normal difficulty or higher_
 </pre></big>
 
@@ -856,7 +856,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/388056.png">
 
 <big><pre>
-[Liquor Expert](https://retroachievements.org/achievement/579177)
+[Liquor Expert](https://retroachievements.org/achievement/579177) from [Ookami to Koushinryou: Boku to Holo no Ichinen (DS)](https://retroachievements.org/game/17490)
 _Sell 220 liquors to obtain a 5-star Knowledge Rating!_
 </pre></big>
 
@@ -867,7 +867,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/646173.png">
 
 <big><pre>
-[So Much to Learn](https://retroachievements.org/achievement/579178)
+[So Much to Learn](https://retroachievements.org/achievement/579178) from [~Hack~ Pokémon: Too Many Types (GBA)](https://retroachievements.org/game/25856)
 _Earn the Stone Badge in Rustboro City_
 </pre></big>
 
@@ -880,7 +880,7 @@ The stone badge is obtained by beating the first gym leader in the game, so poss
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/601444.png">
 
 <big><pre>
-[I Thought the Battle Was Going to Take Place Far from Here](https://retroachievements.org/achievement/579179)
+[I Thought the Battle Was Going to Take Place Far from Here](https://retroachievements.org/achievement/579179) from [Star Wars - Episode I: Jedi Power Battles (DC)](https://retroachievements.org/game/6419)
 _Complete "Streets of Theed" with any Character_
 </pre></big>
 
@@ -893,7 +893,7 @@ Late game progression cheevo. Game is not too difficult, but the levels can be l
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/114092.png">
 
 <big><pre>
-[Butt Slide](https://retroachievements.org/achievement/579180)
+[Butt Slide](https://retroachievements.org/achievement/579180) from [A Bug's Life (PS1)](https://retroachievements.org/game/11416)
 _Perform a butt slide for at least 10 seconds._
 </pre></big>
 
@@ -906,7 +906,7 @@ This video from [WanderingHeiho](https://retroachievements.org/user/WanderingHei
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/44339.png">
 
 <big><pre>
-[The Plaza Hotel](https://retroachievements.org/achievement/579181)
+[The Plaza Hotel](https://retroachievements.org/achievement/579181) from [Home Alone 2: Lost in New York (NES)](https://retroachievements.org/game/1736)
 _Escape from the Plaza Hotel_
 </pre></big>
 
@@ -917,7 +917,7 @@ Estimated Time: 15-45 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116431.png">
 
 <big><pre>
-[Misty and the Cascade Badge](https://retroachievements.org/achievement/579182)
+[Misty and the Cascade Badge](https://retroachievements.org/achievement/579182) from [~Hack~ Pokémon WaterBlue Version (GBA)](https://retroachievements.org/game/16195)
 _Defeat Misty and earn Cascade Badge in Cerulean City Gym_
 </pre></big>
 
@@ -930,7 +930,7 @@ Early game progression. Hack is extremely in line with base Firered and Leafgree
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/198298.png">
 
 <big><pre>
-[Spicy Junior](https://retroachievements.org/achievement/579183)
+[Spicy Junior](https://retroachievements.org/achievement/579183) from [Mobile Golf (GBC)](https://retroachievements.org/game/17522)
 _Beat the Caribbean Tournament with a score of at least -5_
 </pre></big>
 
@@ -941,7 +941,7 @@ Estimated Time: 1-2 hours | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500006.png">
 
 <big><pre>
-[Only by Putting Aside Vain Desires Is True Peace Possible](https://retroachievements.org/achievement/579184)
+[Only by Putting Aside Vain Desires Is True Peace Possible](https://retroachievements.org/achievement/579184) from [Tactics Ogre: Let Us Cling Together (SAT)](https://retroachievements.org/game/22174)
 _Defeat Sir Bolis at Rhime during chapter 1_
 </pre></big>
 
@@ -952,7 +952,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/402687.png">
 
 <big><pre>
-[Kitchen](https://retroachievements.org/achievement/579185)
+[Kitchen](https://retroachievements.org/achievement/579185) from [Donald's Alphabet Chase (A2)](https://retroachievements.org/game/22160)
 _Find letters H, I, J and K!_
 </pre></big>
 
@@ -970,7 +970,7 @@ Hardest part of this achievement is setting up the emulator. When you got that w
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/623148.png">
 
 <big><pre>
-[Gold Cup](https://retroachievements.org/achievement/579186)
+[Gold Cup](https://retroachievements.org/achievement/579186) from [Excite Truck (Wii)](https://retroachievements.org/game/34578)
 _Finish all races in the Gold Cup with a B grade or higher_
 </pre></big>
 
@@ -981,7 +981,7 @@ Estimated Time: 1-2 hours | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501580.png">
 
 <big><pre>
-[Death From Above](https://retroachievements.org/achievement/579187)
+[Death From Above](https://retroachievements.org/achievement/579187) from [Grand Theft Auto: Chinatown Wars (PSP)](https://retroachievements.org/game/3222)
 _Complete the mission Slaying With Fire._
 </pre></big>
 
@@ -992,7 +992,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/682905.png">
 
 <big><pre>
-[Small Fry](https://retroachievements.org/achievement/579188)
+[Small Fry](https://retroachievements.org/achievement/579188) from [Floppy Fish (WASM4)](https://retroachievements.org/game/27641)
 _Score 25 points in Normal mode_
 </pre></big>
 
@@ -1005,7 +1005,7 @@ Extremely free, just use dodge the rocks and you will be good.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574193.png">
 
 <big><pre>
-[An Artistic Adventure](https://retroachievements.org/achievement/579189)
+[An Artistic Adventure](https://retroachievements.org/achievement/579189) from [The Powerpuff Girls: Paint the Townsville Green (GBC)](https://retroachievements.org/game/4672)
 _Clear Art Museum_
 </pre></big>
 Estimated Time: 15-45 minutes | Difficulty: 3/10
@@ -1015,7 +1015,7 @@ Estimated Time: 15-45 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452817.png">
 
 <big><pre>
-[L Is Real 2401](https://retroachievements.org/achievement/579190)
+[L Is Real 2401](https://retroachievements.org/achievement/579190) from [Mario Golf: Toadstool Tour (GC)](https://retroachievements.org/game/2708)
 _Win the Peach's Invitational for the first time and unlock the Bowser Championship_
 </pre></big>
 
@@ -1026,7 +1026,7 @@ Estimated Time: 3-4 hours | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456029.png">
 
 <big><pre>
-[Surge of Power](https://retroachievements.org/achievement/579191)
+[Surge of Power](https://retroachievements.org/achievement/579191) from [Mega Man Battle Network 6: Cybeast Gregar (GBA)](https://retroachievements.org/game/781)
 _Obtain the Elec Cross_
 </pre></big>
 
@@ -1037,7 +1037,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/308533.png">
 
 <big><pre>
-[Docked Out](https://retroachievements.org/achievement/579192)
+[Docked Out](https://retroachievements.org/achievement/579192) from [LEGO Batman: The Videogame (PS2)](https://retroachievements.org/game/19026)
 _Complete the "Rocking the Docks" level. (No Extras)_
 </pre></big>
 
@@ -1048,7 +1048,7 @@ Estimated Time: 1-2 hours | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189813.png">
 
 <big><pre>
-[Chatot](https://retroachievements.org/achievement/579193)
+[Chatot](https://retroachievements.org/achievement/579193) from [~Subset: Professor Oak Challenge~ Pokémon Platinum Version (DS)](https://retroachievements.org/game/17897)
 _Catch a Chatot_
 </pre></big>
 
@@ -1059,7 +1059,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/627627.png">
 
 <big><pre>
-[A Kitty in Miss Tio's Court](https://retroachievements.org/achievement/579194)
+[A Kitty in Miss Tio's Court](https://retroachievements.org/achievement/579194) from [The Legend of Heroes: Trails from Zero (PSP)](https://retroachievements.org/game/10521)
 _We finished assisting Jona with his hacker troubles and got plenty of information about Revache as compensation. While day two of the festival has ended, the next morning has shown me how my friendships have developed._
 </pre></big>
 
@@ -1070,7 +1070,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/691191.png">
 
 <big><pre>
-[Bowser Jr. - Singles World Open Champion](https://retroachievements.org/achievement/579195)
+[Bowser Jr. - Singles World Open Champion](https://retroachievements.org/achievement/579195) from [New Play Control! Mario Power Tennis (Wii)](https://retroachievements.org/game/34836)
 _As Bowser Jr., win all 3 World Open Singles Tournaments_
 </pre></big>
 
@@ -1081,7 +1081,7 @@ Estimated Time: 1-3 hours | Difficulty: 6/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496150.png">
 
 <big><pre>
-[Canada](https://retroachievements.org/achievement/579196)
+[Canada](https://retroachievements.org/achievement/579196) from [Top Gear 2 (MD)](https://retroachievements.org/game/74)
 _Finish all races in Canada on any difficulty._
 </pre></big>
 
@@ -1092,7 +1092,7 @@ Estimated Time: 1-2 hours | Difficulty: 5/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/227000.png">
 
 <big><pre>
-[Normal 12](https://retroachievements.org/achievement/579197)
+[Normal 12](https://retroachievements.org/achievement/579197) from [Dyna Brothers (MD)](https://retroachievements.org/game/5362)
 _Clear Normal or Hard stage 12._
 </pre></big>
 
@@ -1103,7 +1103,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/693584.png">
 
 <big><pre>
-[Savant Warrior: Kung fu](https://retroachievements.org/achievement/579198)
+[Savant Warrior: Kung fu](https://retroachievements.org/achievement/579198) from [Romancing SaGa 3 (SNES)](https://retroachievements.org/game/3425)
 _Learn 15 different Kung fu techniques_
 </pre></big>
 
@@ -1114,7 +1114,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492460.png">
 
 <big><pre>
-[I Have Special Eyes](https://retroachievements.org/achievement/579199)
+[I Have Special Eyes](https://retroachievements.org/achievement/579199) from [Super Smash Bros. Melee (GC)](https://retroachievements.org/game/9602)
 _View Ganondorf's glowing eyes in the Trophy Gallery_
 </pre></big>
 
@@ -1125,7 +1125,7 @@ Estimated Time: 2-3 hours | Difficulty: 5/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/393322.png">
 
 <big><pre>
-[Dr. Duckyll](https://retroachievements.org/achievement/579200)
+[Dr. Duckyll](https://retroachievements.org/achievement/579200) from [Dark Cloud 2 (PS2)](https://retroachievements.org/game/1308)
 _Add every photo idea obtainable inside Dr. Dell's clinic to your Idea Book 📘, then open it_
 </pre></big>
 
@@ -1136,7 +1136,7 @@ Estimated Time: 1-2 hours | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/618290.png">
 
 <big><pre>
-[Aquatic Beast](https://retroachievements.org/achievement/579201)
+[Aquatic Beast](https://retroachievements.org/achievement/579201) from [Pokémon LeafGreen Version (GBA)](https://retroachievements.org/game/788)
 _Obtain the Gift Lapras in Silph Co._
 </pre></big>
 
@@ -1147,7 +1147,7 @@ Estimated Time: 8-12 hours | Difficulty: 5/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/630761.png">
 
 <big><pre>
-[Don't Stop Defending](https://retroachievements.org/achievement/579202)
+[Don't Stop Defending](https://retroachievements.org/achievement/579202) from [Defender (CV)](https://retroachievements.org/game/14274)
 _Clear Wave 10 with at least 1 resident alive_
 </pre></big>
 
@@ -1158,7 +1158,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/227714.png">
 
 <big><pre>
-[Mofn](https://retroachievements.org/achievement/579203)
+[Mofn](https://retroachievements.org/achievement/579203) from [Mangia' (2600)](https://retroachievements.org/game/18768)
 _Clear Stage 1_
 </pre></big>
 
@@ -1169,7 +1169,7 @@ Estimated Time: 10-15 minutes | Difficulty: 2/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/697036.png">
 
 <big><pre>
-[Crowned Champion: Predator](https://retroachievements.org/achievement/579204)
+[Crowned Champion: Predator](https://retroachievements.org/achievement/579204) from [Monster Jam: Maximum Destruction (PS2)](https://retroachievements.org/game/29299)
 _Unlock the Champion version of "Predator"._
 </pre></big>
 
@@ -1180,7 +1180,7 @@ Estimated Time: 30-60 minutes | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/125712.png">
 
 <big><pre>
-[Swamp Gem](https://retroachievements.org/achievement/579205)
+[Swamp Gem](https://retroachievements.org/achievement/579205) from [Zelda II: The Adventure of Link (NES)](https://retroachievements.org/game/1453)
 _Place the gem in Midoro Palace._
 </pre></big>
 
@@ -1191,7 +1191,7 @@ Estimated Time: 2-3 hours | Difficulty: 6/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544581.png">
 
 <big><pre>
-[Home Battery Charge](https://retroachievements.org/achievement/579206)
+[Home Battery Charge](https://retroachievements.org/achievement/579206) from [Over the Hedge (DS)](https://retroachievements.org/game/27973)
 _Collect the Batteries_
 </pre></big>
 
@@ -1202,7 +1202,7 @@ Estimated Time: 1-2 hours | Difficulty: 4/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105385.png">
 
 <big><pre>
-[Dark Geode](https://retroachievements.org/achievement/579207)
+[Dark Geode](https://retroachievements.org/achievement/579207) from [Sword of Mana (GBA)](https://retroachievements.org/game/4206)
 _Find the Dark Geode_
 </pre></big>
 
@@ -1213,7 +1213,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/530906.png">
 
 <big><pre>
-[Mushroom Cup 100cc Champ](https://retroachievements.org/achievement/579208)
+[Mushroom Cup 100cc Champ](https://retroachievements.org/achievement/579208) from [Mario Kart 64 (N64)](https://retroachievements.org/game/10078)
 _Obtain a gold trophy in Mushroom Cup on 100cc class._
 </pre></big>
 
@@ -1224,7 +1224,7 @@ Estimated Time: 10-15 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185642.png">
 
 <big><pre>
-[Flapping Wings](https://retroachievements.org/achievement/579209)
+[Flapping Wings](https://retroachievements.org/achievement/579209) from [Legend of Mana (PS1)](https://retroachievements.org/game/11288)
 _Break the Windcallers barrier in Norn Peaks._
 </pre></big>
 
@@ -1235,7 +1235,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/687494.png">
 
 <big><pre>
-[Kamikaze Spirit](https://retroachievements.org/achievement/579210)
+[Kamikaze Spirit](https://retroachievements.org/achievement/579210) from [Racing Battle: C1 Grand Prix (PS2)](https://retroachievements.org/game/20779)
 _Field 2: Rank B - Defeated ☆Miracle Divine Wind for the first time._
 </pre></big>
 
@@ -1246,7 +1246,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482251.png">
 
 <big><pre>
-[Mickey, the Detective](https://retroachievements.org/achievement/579211)
+[Mickey, the Detective](https://retroachievements.org/achievement/579211) from [~Prototype~ Mickey's Playtown Adventure: A Day of Discovery! (SNES)](https://retroachievements.org/game/1028)
 _Successfully find Minnie in a game of hide-and-seek 5 times_
 </pre></big>
 
@@ -1257,7 +1257,7 @@ Estimated Time: 1-2 minutes | Difficulty: 1/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/442387.png">
 
 <big><pre>
-[Real Speed](https://retroachievements.org/achievement/579212)
+[Real Speed](https://retroachievements.org/achievement/579212) from [Gurumin: A Monstrous Adventure (PSP)](https://retroachievements.org/game/3549)
 _Return the Toy Car to Chucky_
 </pre></big>
 
@@ -1268,7 +1268,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609869.png">
 
 <big><pre>
-[Fishing Master](https://retroachievements.org/achievement/579213)
+[Fishing Master](https://retroachievements.org/achievement/579213) from [Pokémon Emerald Version (GBA)](https://retroachievements.org/game/668)
 _Receive the Super Rod in Mossdeep City_
 </pre></big>
 
@@ -1279,7 +1279,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/40628.png">
 
 <big><pre>
-[The Heart of Pete's Castle 1](https://retroachievements.org/achievement/579214)
+[The Heart of Pete's Castle 1](https://retroachievements.org/achievement/579214) from [Magical Quest 2 Starring Mickey & Minnie (GBA)](https://retroachievements.org/game/8378)
 _Buy a heart container in either Castle Baron shop_
 </pre></big>
 
@@ -1290,7 +1290,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335503.png">
 
 <big><pre>
-[Lightning Cup Master - 50cc](https://retroachievements.org/achievement/579215)
+[Lightning Cup Master - 50cc](https://retroachievements.org/achievement/579215) from [~Hack~ Mario Kart Zero (DS)](https://retroachievements.org/game/17841)
 _Finish Lightning Cup on 50cc and Earn at least a 1 Star Ranking_
 </pre></big>
 
@@ -1301,7 +1301,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/173984.png">
 
 <big><pre>
-[Meddling Kids](https://retroachievements.org/achievement/579216)
+[Meddling Kids](https://retroachievements.org/achievement/579216) from [Scooby-Doo! Classic Creep Capers (N64)](https://retroachievements.org/game/10646)
 _Complete Episode 4: The Case of the Classic Creeps (don't skip cutscene)_
 </pre></big>
 
@@ -1312,7 +1312,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/200882.png">
 
 <big><pre>
-[Arcade Ririn](https://retroachievements.org/achievement/579217)
+[Arcade Ririn](https://retroachievements.org/achievement/579217) from [Bleach: Dark Souls (DS)](https://retroachievements.org/game/15521)
 _Finish the Arcade Mode with Ririn [Any Mode, Normal or Higher]_
 </pre></big>
 
@@ -1323,7 +1323,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/427106.png">
 
 <big><pre>
-[World Warriors](https://retroachievements.org/achievement/579218)
+[World Warriors](https://retroachievements.org/achievement/579218) from [Capcom vs. SNK: Millennium Fight 2000 Pro (DC)](https://retroachievements.org/game/18598)
 _Finish the game using only E. Honda, Dhalsim and Blanka (default settings)._
 </pre></big>
 
@@ -1334,7 +1334,7 @@ Estimated Time: 10-20 minutes | Difficulty: 3/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375978.png">
 
 <big><pre>
-[Byakuya](https://retroachievements.org/achievement/579219)
+[Byakuya](https://retroachievements.org/achievement/579219) from [Bleach: Blade Battlers (PS2)](https://retroachievements.org/game/5682)
 _Unlock Byakuya_
 </pre></big>
 
@@ -1345,7 +1345,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87140.png">
 
 <big><pre>
-[Trial Run - Random Distance](https://retroachievements.org/achievement/579220)
+[Trial Run - Random Distance](https://retroachievements.org/achievement/579220) from [Human Cannonball (2600)](https://retroachievements.org/game/14426)
 _Get 7 points in Mode 3_
 </pre></big>
 
@@ -1356,7 +1356,7 @@ Estimated Time: 5-10 minutes | Difficulty: 2/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/442565.png">
 
 <big><pre>
-[Prototype Model](https://retroachievements.org/achievement/579221)
+[Prototype Model](https://retroachievements.org/achievement/579221) from [Tales of the Abyss (PS2)](https://retroachievements.org/game/3298)
 _Defeat Kaiser Dist R onboard the Katsbert Ferry._
 </pre></big>
 
