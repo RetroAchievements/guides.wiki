@@ -6,7 +6,8 @@ _Complete the game a total of 30 times in Buddha's Quest [Other jobs can be take
 
 # Prologue
 
-Some data taken from this old GameFAQs-adjacent guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")
+Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")  
+I had some long write-ups on the page for the first achievement up there ^ as well
 
 "I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234
 **Thing #3**: I thought how much exp you had _within a level_ affected whether or not your speed against bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever) . rewrite me . But nope!
@@ -37,8 +38,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 ### **Drops**
 
-_ITEMS_ - Herb, Good Herb
-
+_ITEMS_ - Herb, Good Herb  
 _EQUIPMENT_ - Veneer Shield
 
 ***
@@ -55,8 +55,7 @@ _EQUIPMENT_ - Veneer Shield
 
 ### **Drops**
 
-_ITEMS_ - Herb, Good Herb
-
+_ITEMS_ - Herb, Good Herb  
 _EQUIPMENT_ - Club
 
 ***
@@ -89,8 +88,7 @@ _ITEMS_ - Herb, Antidote Herb, Sleep Scroll
 
 ### **Drops**
 
-_ITEMS_ - Herb, Antidote Herb
-
+_ITEMS_ - Herb, Antidote Herb  
 _EQUIPMENT_ - Veneer Shield
 
 ***
@@ -130,8 +128,7 @@ Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits thoug
 
 ### **Drops**
 
-_ITEMS_ - Herb, Good Herb, Scroll of Attack
-
+_ITEMS_ - Herb, Good Herb, Scroll of Attack  
 _EQUIPMENT_ - Bronze Sword
 
 ***
@@ -148,8 +145,7 @@ _EQUIPMENT_ - Bronze Sword
 
 ### **Drops**
 
-_ITEMS_ - Herb, Fire Scroll
-
+_ITEMS_ - Herb, Fire Scroll  
 _EQUIPMENT_ - Plastic Shield
 
 ***
@@ -183,8 +179,7 @@ Fire scroll item great . At least two great . Not always necessary to use on Gua
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Scroll of Attack
-
+_ITEMS_ - Good Herb, Scroll of Attack  
 _EQUIPMENT_ - Metal Bat
 
 ***
@@ -201,8 +196,7 @@ _EQUIPMENT_ - Metal Bat
 
 ### **Drops**
 
-_ITEMS_ - Good Herb(?), Great Herb, Life Seed, Scroll of Attack(?)
-
+_ITEMS_ - Good Herb(?), Great Herb, Life Seed, Scroll of Attack(?)  
 _EQUIPMENT_ - Bronze Sword
 
 ***
@@ -266,8 +260,7 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, bu
 
 ### **Drops**
 
-_ITEMS_ - Guard Scroll. This is the only enemy that does not drop any sort of Herb
-
+_ITEMS_ - Guard Scroll. This is the only enemy that does not drop any sort of Herb  
 _EQUIPMENT_ - Plastic Shield, Iron Shield
 
 ***
@@ -284,8 +277,7 @@ _EQUIPMENT_ - Plastic Shield, Iron Shield
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Scroll of Attack(?)
-
+_ITEMS_ - Good Herb, Scroll of Attack(?)  
 _EQUIPMENT_ - Metal Bat
 
 ***
@@ -341,8 +333,7 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Scroll of Attack(?)
-
+_ITEMS_ - Good Herb, Scroll of Attack(?)  
 _EQUIPMENT_ - Accurate Sword
 
 ***
@@ -359,8 +350,7 @@ _EQUIPMENT_ - Accurate Sword
 
 ### **Drops**
 
-_ITEMS_ - Good Herb(?), Antidote Herb, Blind Scroll(?), Sleep Scroll
-
+_ITEMS_ - Good Herb(?), Antidote Herb, Blind Scroll(?), Sleep Scroll  
 _EQUIPMENT_ - Antidote Shield
 
 ***
@@ -414,8 +404,7 @@ Ceramic Sword will two-shot Spring
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Hell Fire Scroll
-
+_ITEMS_ - Good Herb, Hell Fire Scroll  
 _EQUIPMENT_ - Magical Shield
 
 ***
@@ -432,8 +421,7 @@ _EQUIPMENT_ - Magical Shield
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Sleep Scroll
-
+_ITEMS_ - Good Herb, Sleep Scroll  
 _EQUIPMENT_ - Anticrime Shield
 
 ***
@@ -450,8 +438,7 @@ _EQUIPMENT_ - Anticrime Shield
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Scroll of Attack(?)
-
+_ITEMS_ - Good Herb, Scroll of Attack(?)  
 _EQUIPMENT_ - Crowbar
 
 ***
@@ -502,8 +489,7 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Hell Fire Scroll
-
+_ITEMS_ - Good Herb, Hell Fire Scroll  
 _EQUIPMENT_ - Dragon Shield
 
 ***
@@ -520,8 +506,7 @@ _EQUIPMENT_ - Dragon Shield
 
 ### **Drops**
 
-_ITEMS_ - Good Herb
-
+_ITEMS_ - Good Herb  
 _EQUIPMENT_ - Iron Shield, Magical Shield
 
 ***
@@ -589,8 +574,7 @@ _ITEMS_ - Great Herb, Guard Scroll, Return Scroll
 
 ### **Drops**
 
-_ITEMS_ - Great Herb, Scroll of Attack
-
+_ITEMS_ - Great Herb, Scroll of Attack  
 _EQUIPMENT_ - Iceman's Sword
 
 ***
@@ -607,8 +591,7 @@ _EQUIPMENT_ - Iceman's Sword
 
 ### **Drops**
 
-_ITEMS_ - Good Herb
-
+_ITEMS_ - Good Herb  
 _EQUIPMENT_ - Stainless Sword
 
 ***
@@ -648,8 +631,7 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
 ### **Drops**
 
-_ITEMS_ - Great Herb, Sleep Scroll
-
+_ITEMS_ - Great Herb, Sleep Scroll  
 _EQUIPMENT_ - Demon Shield
 
 ***
@@ -666,8 +648,7 @@ _EQUIPMENT_ - Demon Shield
 
 ### **Drops**
 
-_ITEMS_ - Great Herb, Blind Scroll
-
+_ITEMS_ - Great Herb, Blind Scroll  
 _EQUIPMENT_ - Demon's Rod
 
 ***
@@ -684,8 +665,7 @@ _EQUIPMENT_ - Demon's Rod
 
 ### **Drops**
 
-_ITEMS_ - Good Herb
-
+_ITEMS_ - Good Herb  
 _EQUIPMENT_ - Stainless Sword
 
 ***
@@ -717,8 +697,7 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 
 ### **Drops**
 
-_ITEMS_ - Great Herb(?), Scroll of Attack
-
+_ITEMS_ - Great Herb(?), Scroll of Attack  
 _EQUIPMENT_ - Buddha Slayer
 
 ***
@@ -735,8 +714,7 @@ _EQUIPMENT_ - Buddha Slayer
 
 ### **Drops**
 
-_ITEMS_ - Great Herb, Hell Fire Scroll
-
+_ITEMS_ - Great Herb, Hell Fire Scroll  
 _EQUIPMENT_ - Dragon Shield
 
 ***
@@ -753,8 +731,7 @@ _EQUIPMENT_ - Dragon Shield
 
 ### **Drops**
 
-_ITEMS_ - Great Herb
-
+_ITEMS_ - Great Herb  
 _EQUIPMENT_ - Buddha Shield
 
 ***
