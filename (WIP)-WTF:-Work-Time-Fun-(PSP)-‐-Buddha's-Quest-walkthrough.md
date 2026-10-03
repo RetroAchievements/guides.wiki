@@ -149,6 +149,7 @@ _EQUIPMENT_ - Bronze Sword
 **EXP** - 126
 
 **Critical** - 11
+* w/ Club or Bronze Sword: can one-shot after level 7 (floor 15)
 
 ~ ~ ~
 
@@ -160,13 +161,11 @@ _EQUIPMENT_ - Plastic Shield
 ***
 ***
 
-If you've killed >1 Gold: Run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an herb + fire scroll loop. Plus once you're at lvl 6 & 42 HP you can safely Good Herb and tank a few fires
+If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an Herb + Fire Scroll loop
 
-(Level ups on 10 & 11 w. gold) otherwise 9 & 10
-
-Run to Gals afterwards. You can one-shot them even with a Club; worth going for a Bronze Sword if not
-
-Fire scroll item great . At least two great . Not always necessary to use on Guard boss in case you happen to find a Scroll of Attack along the way
+Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you from running; both can rarely ambush you.
+Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s.  
+Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way.
 
 </details>
 
