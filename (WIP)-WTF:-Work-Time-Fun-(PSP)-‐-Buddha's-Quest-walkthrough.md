@@ -163,8 +163,8 @@ _EQUIPMENT_ - Plastic Shield
 
 If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an Herb + Fire Scroll loop
 
-Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you from running; both can rarely ambush you.
-Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s.  
+Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you.  
+Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s.    
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way.
 
 </details>
@@ -183,6 +183,8 @@ Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for usi
 **EXP** - 420
 
 **Critical** - 24
+* w/ Bronze Sword: can two-shot after level 9 (floor 23)
+* w/ Metal Bat: will two-shot before level 9 (floor 23)
 
 ~ ~ ~
 
@@ -200,6 +202,9 @@ _EQUIPMENT_ - Metal Bat
 **EXP** - 420
 
 **Critical** - 20
+
+* w/ Bronze Sword: can two-shot after level 9 (floor 23)
+* w/ Metal Bat: will two-shot before level 9 (floor 23)
 
 ~ ~ ~
 
@@ -227,27 +232,29 @@ _ITEMS_ - Good Herb, Blind Scroll, Experience Seed
 ***
 ***
 
-Ruby boss will always be outsped, but future Rubys will outspeed you until floor 28 level up
+Ruby boss will always be outsped, but future Rubys will outspeed you until level 10 (floor 28).
 
-Worth running on floor 21 until you find a rare Buddha (Mt. Poop or Bald CEO). Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; not necessarily worth using all resources healing after Ruby encounters
-
-Mt. Poop much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will even out with the normal exp route at floor 37 (though I had 1 Gold & 1 Barmaid - so 36?). It can be killed with a crit, but otherwise even with a Scroll of Attack you will only ever do 1 damage normally.
-
+With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; it's not necessarily worth using all resources healing during a Ruby, and if you get a Metal Bat from the boss I would not bother Pooping.  
+Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but otherwise even with a Scroll of Attack you will only ever do 1 damage normally.  
 Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares
+* Both drop Ceramic Sword which has the same power as Accurate Sword
 
-- Both drop Ceramic Sword which has the same power as Crowbar iirc . 
+## _Exp Notes_
+If you've killed only Vipers: 2 Barmaids are fine to kill; one will not delay reaching level 9 (floor 23), but one more after floor 23 will delay level 10 to floor 29. The route will even out on floor 32.
 
-If you've killed only Vipers: 2 Barmaids are fine to kill; you'll level up late on 29 instead of 28 (it shouldn't delay the floor 23 level up?), but will even out on floor 32
+****-> Conflicting Evidence Alert <-**** (it's hard to keep track of any of this or remember which one is true. I assume the bottom one)  
+If you've killed any Golds: 1 Barmaid before floor 23 will delay level 9 to floor 24, but will even out at floor 28; 1 Barmaid after level 9 (floor 23) will delay level 10 to floor 29. The route will even out on floor 32.  
+4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28  
 
-If you've killed any Golds: 1 Barmaid before floor 23 will delay a level up to floor 24, but will even out at floor 28; 1 Barmaid after floor the level up on floor 23 will delay a level up to floor 29, but will even out on floor 32
+* A level up on floor 29 will sometimes make the Guard boss outspeed you !!
 
-Experience Seed will allow you to outspeed Ruby sooner after floor 23 level up
+4 Barmaids (regardless of Viper count?) will delay level ups all the way to floor 49 and then I died while testing. In-game
 
-Experience Seed tidbit: will not outspeed a faster enemy if used during a fight with them
+Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23).
+* Seed Trivia: you will not outspeed a faster enemy if you use the Seed during a fight with them
 
-Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, but I would advise keeping one around to fight the Guard Buddha boss - save one Fire Scroll as there's always an off-chance of running into a pewp or use it on the Barmaid 2 boss
+Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if you don't have a weapon / have a Bronze Sword.
 
-4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28
 
 </details>
 
