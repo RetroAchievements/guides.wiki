@@ -1,10 +1,17 @@
+![](https://media.retroachievements.org/Badge/290300.png) [The Brave (25)](https://retroachievements.org/achievement/262234)   
+_Complete the game for the first time ever in Buddha's Quest_
 
-https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")
+![](https://media.retroachievements.org/Badge/290301.png) [Legendary Brave (50)](https://retroachievements.org/achievement/262235)   
+_Complete the game a total of 30 times in Buddha's Quest [Other jobs can be taken in between sessions]_
 
-Continued from here: https://retroachievements.org/achievement/262234
-Thing #3: I thought how much exp you had _within a level_ affected whether or not your speed against bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever) . rewrite me . But nope!
+# Prologue
 
-Thing #4: I thought bosses alternated their speed; i.e. Shaolin slower, (Barmaid never slower so not factored in), Punk faster, Graffiti slower, etc. Nuh uh!
+Most enemy data taken from this old GameFAQs-adjacent guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")
+
+"I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234
+**Thing #3**: I thought how much exp you had _within a level_ affected whether or not your speed against bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever) . rewrite me . But nope!
+
+**Thing #4**: I thought bosses alternated their speed; i.e. Shaolin slower, (Barmaid never slower so not factored in), Punk faster, Graffiti slower, etc. Nuh uh!
 
 
 -- You will get credit for completion if you continue on to a new run after finishing, but you won't keep that credit unless you exit out the minigame entirely lol
@@ -14,8 +21,50 @@ You will see every permutation of failure on your Quest. Getting to the final bo
 On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an ~Expert~, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
 
 
-# FLOORS 1 - 10
+# FLOORS 1 - 9
+## ENEMIES
+1) Stone Buddha
+Found on fights: 1 - 4
+Hit Points: 5
+Experience Points: 5
+Paycheck Value: $0.04
+Attack Strength:  5 (This is how much damage they will do if they crit hit you)
+Comments: If you follow my advice, fight this guy on fight 1, then run away and
+fight Bronze instead for the extra Experience Points.  5 XP might seem like
+nothing, especially when you get to fights with hundreds or thousands of XP on
+the line.  But the game seems to be balanced such that taking the fights with
+the maximum possible XP puts you just ahead on the levels.  Missing 5 XP now,
+once you get to fights in the 50s, with 2,184 XP for each fight, could mean that
+you are 5 XP short of going up a level.  The game really does seem to be
+balanced this way.  I know for certain it is at lower levels.
 
+2) Bronze Buddha
+Found on fights: 2 - 4
+Hit Points: 7
+Experience Points: 10
+Paycheck Value: $0.12
+Attack Strength:  7
+Comments: Only trouble for fight 2, where he will likely be faster than you.
+But it is worth it to struggle through fight 2 rather than take on a Stone.
+
+3) Gold Buddha
+Found on fights: 5 - 9
+Hit Points: 10
+Experience Points: 20
+Paycheck Value: $0.32
+Attack Strength:  11
+Comments: Worth more cash than a Viper, but less XP.  Go with the higher XP and
+run away from these guys instead.
+
+4) Viper Buddha
+Found on fights: 5 - 9
+Hit Points: 8
+Experience Points: 31
+Paycheck Value: $0.20
+Attack Strength:  9
+Comments: Can cause poison, which drains 3 hp from you each round.  Often has an
+antidote herb for you afterwards.  Fight these guys instead of Gold for the
+extra XP.  It'll pay off in the long run.
 As the old guide says, it is better to fight only Bronze buddhas on floors 2 - 4. You _can_ fight a Gold though, as many as you like, as the exp route will level out by floor 15 with no long-lasting effect on level ups further on. 
 1 - 4 Golds: level ups on floor 10 & 11
 5 Golds: level ups on floor 10 & 12
@@ -25,14 +74,14 @@ sleep scroll good for Shaolin boss
 They can take up to 3 hits at level 3 . If you go for 2+ immediately after the Bronzes, you will level up on floor 7 rather than 6 .
 Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits though
 
-FLOORS 11 - 20
+FLOORS 10 - 19
 
 If you've killed >1 Gold: Run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an herb + fire scroll loop. Plus once you're at lvl 6 & 42 HP you can safely Good Herb and tank a few fires
 (Level ups on 10 & 11 w. gold) otherwise 9 & 10
 Run to Gals afterwards. You can one-shot them even with a Club; worth going for a Bronze Sword if not
 Fire scroll item great . At least two great . Not always necessary to use on Guard boss in case you happen to find a Scroll of Attack along the way
 
-# FLOORS 21 - 30
+# FLOORS 20 - 29
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until floor 28 level up
 Worth running on floor 21 until you find a rare Buddha (Mt. Poop or Bald CEO). Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; not necessarily worth using all resources healing after Ruby encounters
@@ -46,7 +95,7 @@ Experience Seed tidbit: will not outspeed a faster enemy if used during a fight 
 Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, but I would advise keeping one around to fight the Guard Buddha boss - save one Fire Scroll as there's always an off-chance of running into a pewp or use it on the Barmaid 2 boss
 4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28
 
-# FLOORS 31 - 40
+# FLOORS 30 - 39
 
 Very rare runs that get a level up on floor 29 can be outsped by Guard boss. y tho
 Practically impossible to run from Micro; they always outspeed you
@@ -55,7 +104,7 @@ Blind scrolls & atk can help a lot on the next 10
 Can two-shot B Buddha 2s w/ metal bat after floor 32 level up
 Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once and got 35 on an early floor)
 
-# FLOORS 41 - 50
+# FLOORS 40 - 49
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
 Outspeed Shaolin & Spring after floor 42
@@ -64,14 +113,14 @@ Bio not worth fighting and strangely hard to run from, though it has low accurac
 Accurate Sword trivializes the next oh 30 floors
 Ceramic Sword will two-shot Spring
 
-# FLOORS 51 - 60
+# FLOORS 50 - 59
 
 Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
 Yakuza have 60 HP. Hell fire scrl does 60 :o
 Yakuza drop sleep. use sleep
 Sapphires will always outspeed you unless you find enough rare buddhas to reach lvl 16
 
-# FLOORS 61 - 70
+# FLOORS 60 - 69
 
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
@@ -79,7 +128,7 @@ worth Sleep ing Punk boss as he can outspeed . Can three shot with Metal Bat
 I facetank Warrior / use atk scroll if no Crowbar
 4 Familys means you level up on floor 72 iirc. 3 = 71, 2 - 70?
 
-# FLOORS 71 - 80
+# FLOORS 70 - 79
 
 Graffiti can outspeed you.... if exp is low??????
 atk scroll on Shaolin 2 only if Crowbar. Metal bat sux
@@ -89,13 +138,13 @@ Scam worth going for as Stainless will two-shot Shaolin 2s after floor 72 level 
 Iceman's sword howeber will save many runs if you're lucky
 Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
-# FLOORS 81 - 90
+# FLOORS 80 - 89
 
 don't bother with Scam
 Nano always outspeeds. great herb before you reach 51 hp
 Gigantic drops sleep andyou need a lot. imo always go for the final hit instead of safety heal (while within safety hp range vs nano ofc)
 
-# FLOORS 91 - 99
+# FLOORS 90 - 99
 
 Holy boss random outspeed lol
 Outspeed Winter at floor 92 level up
@@ -104,7 +153,7 @@ Demon Shield lowers their crit chance ?
 Big Wall can guard but it will not raise his defense as he is slower. aww . safe to Blind them
 outspeed holy at lvl 23
 
-# FINAL BOSS
+# FLOOR 100 - FINAL BOSS
 
 safe to Blind
 Dragon shield will cut remaining spell damage. or just Magical Shield ?
