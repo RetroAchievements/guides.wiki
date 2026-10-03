@@ -439,7 +439,7 @@ _EQUIPMENT_ - Magical Shield
 **EXP** - 2,184
 
 **Critical** - 40 definitely, though I swear I took a 35 before
-* w/ Crowbar: can be two-shot after level 15 (floor 53)?
+* w/ Crowbar/Accurate Sword: can be two-shot after level 15 (floor 53)?
 * takes one Hell Fire Scroll
 
 ~ ~ ~
@@ -530,7 +530,7 @@ _EQUIPMENT_ - Dragon Shield
 **Critical** - 50
 
 * w/ Metal Bat: takes 5 unguarded hits
-* w/ Crowbar: takes 4 unguarded hits
+* w/ Crowbar/Accurate Sword: takes 4 unguarded hits
 * w/ Stainless Sword: takes 3 unguarded hits
 * w/ just about any weapon + Scroll of Attack: takes 2 unguarded hits
 
@@ -607,7 +607,9 @@ _ITEMS_ - Great Herb, Guard Scroll, Return Scroll
 **EXP** - 4,872
 
 **Critical** - 60
-
+* w/ Crowbar / Accurate Sword + Scroll of Attack: will be one-shot
+* w/ Stainless Sword: will be two-shot
+* takes one Hell Fire Scroll
 ~ ~ ~
 
 ### **Drops**
@@ -619,7 +621,7 @@ _EQUIPMENT_ - Iceman's Sword
 
 ### _**Scam Buddha**_
 
-**HP** - 87 - 100
+**HP** - 90~
 
 **EXP** - 5,544 !!
 
@@ -635,19 +637,15 @@ _EQUIPMENT_ - Stainless Sword
 ***
 ***
 
-Graffiti can outspeed you.... if exp is low??????
+Graffiti boss can outspeed you, nonsensically  
+Future ones will always be outsped, and can be run from 94/95 times, but can 2/97 times ambush you. I think it's worth fighting them if you surprise them
 
-atk scroll on Shaolin 2 only if Crowbar. Metal bat sux
+Iceman's Sword is the best weapon in the game and will save many of your runs despite it being one more layer of luck surrounding the Buddha's Quest onion  
+If obtained, it lowers the need for Scrolls of Attack later, especially for the final boss. So if you don't get any, don't worry  
+If it's unable to get, Stainless will help a lot against a few of the remaining hassles. Any sword above that is nice and all but more of a nice bonus
 
-hell fire them!
-
-alway run from Graffiti unless you can ambush it
-
-Scam worth going for as Stainless will two-shot Shaolin 2s after floor 72 level up ? also they have more exp .
-
-Iceman's sword howeber will save many runs if you're lucky
-
-Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
+##_Exp Note(s)_##
+While Scam does give more exp here, I did not actively notice any shift in earlier level ups from fighting them (usually at max 2 fights)
 
 </details>
 
