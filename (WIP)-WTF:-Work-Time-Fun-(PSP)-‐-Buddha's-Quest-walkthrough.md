@@ -37,7 +37,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 _ITEMS_ - Herb, Good Herb
 
-_EQUIPMENT_ - Club, Veneer Shield
+_EQUIPMENT_ - Veneer Shield
 
 ***
 
@@ -53,7 +53,7 @@ _EQUIPMENT_ - Club, Veneer Shield
 
 _ITEMS_ - Herb, Good Herb
 
-_EQUIPMENT_ - Club, Veneer Shield
+_EQUIPMENT_ - Club
 
 ***
 
@@ -669,7 +669,7 @@ _EQUIPMENT_ - Buddha Shield
 
 ### **Drops**
 
-_ITEMS_ - Great Herb, Sleep Scroll
+_ITEMS_ - Great Herb, Sleep Scroll, Experience Seed
 
 ***
 
