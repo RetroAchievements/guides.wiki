@@ -33,6 +33,12 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **Critical** -  5
 
+### **Drops**
+
+_ITEMS_ - Herb, Good Herb
+
+_EQUIPMENT_ - Club, Veneer Shield
+
 ***
 
 ### _**Bronze Buddha**_
@@ -42,6 +48,12 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 **EXP** - 10
 
 **Critical** - 7
+
+### **Drops**
+
+_ITEMS_ - Herb, Good Herb
+
+_EQUIPMENT_ - Club, Veneer Shield
 
 ***
 
@@ -53,15 +65,25 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **Critical** - 11
 
+### **Drops**
+
+_ITEMS_ - Herb, Antidote Herb, Sleep Scroll
+
 ***
 
-**Viper Buddha**
+### _**Viper Buddha**_
 
 **HP** - 8
 
 **EXP** - 31
 
 **Critical** - 9
+
+### **Drops**
+
+_ITEMS_ - Herb, Antidote Herb
+
+_EQUIPMENT_ - Veneer Shield
 
 ***
 
@@ -91,6 +113,12 @@ Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits thoug
 
 **Critical** - 14
 
+### **Drops**
+
+_ITEMS_ - Herb, Good Herb, Scroll of Attack
+
+_EQUIPMENT_ - Bronze Sword
+
 ***
 
 ### _**Gal Buddha**_
@@ -100,6 +128,12 @@ Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits thoug
 **EXP** - 126
 
 **Critical** - 11
+
+### **Drops**
+
+_ITEMS_ - Herb, Fire Scroll
+
+_EQUIPMENT_ - Plastic Shield
 
 ***
 
@@ -125,6 +159,12 @@ Fire scroll item great . At least two great . Not always necessary to use on Gua
 
 **Critical** - 24
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Scroll of Attack
+
+_EQUIPMENT_ - Metal Bat
+
 ***
 
 ### _**Big Hair Buddha**_
@@ -135,6 +175,12 @@ Fire scroll item great . At least two great . Not always necessary to use on Gua
 
 **Critical** - 20
 
+### **Drops**
+
+_ITEMS_ - Good Herb(?), Great Herb, Life Seed, Scroll of Attack(?)
+
+_EQUIPMENT_ - Bronze Sword
+
 ***
 
 ### _**Barmaid Buddha**_
@@ -144,6 +190,10 @@ Fire scroll item great . At least two great . Not always necessary to use on Gua
 **EXP** - 273
 
 **Critical** - 15
+
+### **Drops**
+
+_ITEMS_ - Good Herb, Blind Scroll, Experience Seed
 
 ***
 
@@ -176,6 +226,12 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, bu
 
 **Critical** - 36
 
+### **Drops**
+
+_ITEMS_ - Guard Scroll. This is the only enemy that does not drop any sort of Herb
+
+_EQUIPMENT_ - Plastic Shield, Iron Shield
+
 ***
 
 ### _**B Buddha 2**_
@@ -186,6 +242,12 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, bu
 
 **Critical** - 40
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Scroll of Attack(?)
+
+_EQUIPMENT_ - Metal Bat
+
 ***
 
 ### _**Micro Buddha**_
@@ -195,6 +257,12 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, bu
 **EXP** - 840
 
 **Critical** - 20
+
+### **Drops**
+
+_ITEMS_ - Good Herb, Blind Scroll, Sleep Scroll
+
+_EQUIPMENT_ - Plastic Shield
 
 ***
 
@@ -222,6 +290,12 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 
 **Critical** - 35
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Scroll of Attack(?)
+
+_EQUIPMENT_ - Accurate Sword
+
 ***
 
 ### _**Bio Buddha**_
@@ -232,6 +306,12 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 
 **Critical** - 40
 
+### **Drops**
+
+_ITEMS_ - Good Herb(?), Antidote Herb, Blind Scroll(?), Sleep Scroll
+
+_EQUIPMENT_ - Antidote Shield
+
 ***
 
 ### _**Spring Buddha**_
@@ -241,6 +321,10 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 **EXP** - 1,260
 
 **Critical** - 44
+
+### **Drops**
+
+_ITEMS_ - Good Herb, Sleep Scroll
 
 ***
 
@@ -273,6 +357,12 @@ Ceramic Sword will two-shot Spring
 
 **Critical** - 35
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Hell Fire Scroll
+
+_EQUIPMENT_ - Magical Shield
+
 ***
 
 ### _**Yakuza Buddha**_
@@ -282,6 +372,12 @@ Ceramic Sword will two-shot Spring
 **EXP** - 2,184
 
 **Critical** - 40 definitely, though I swear I took a 35 before
+
+### **Drops**
+
+_ITEMS_ - Good Herb, Sleep Scroll
+
+_EQUIPMENT_ - Anticrime Shield
 
 ***
 
@@ -293,6 +389,12 @@ Ceramic Sword will two-shot Spring
 
 **Critical** - 51
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Scroll of Attack(?)
+
+_EQUIPMENT_ - Crowbar
+
 ***
 
 ### _**Family Buddha**_
@@ -302,6 +404,10 @@ Ceramic Sword will two-shot Spring
 **EXP** - 2,184
 
 **Critical** - 35
+
+### **Drops**
+
+_ITEMS_ - Great Herb, Life Seed
 
 ***
 
@@ -328,6 +434,12 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 **Critical** - 55
 
+### **Drops**
+
+_ITEMS_ - Good Herb, Hell Fire Scroll
+
+_EQUIPMENT_ - Dragon Shield
+
 ***
 
 ### _**Warrior Buddha**_
@@ -338,6 +450,12 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 **Critical** - 50
 
+### **Drops**
+
+_ITEMS_ - Good Herb
+
+_EQUIPMENT_ - Iron Shield, Magical Shield
+
 ***
 
 ### _**Family Buddha**_
@@ -347,6 +465,10 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 **EXP** - 2,184 !!
 
 **Critical** - 35
+
+### **Drops**
+
+_ITEMS_ - Great Herb, Life Seed
 
 ***
 
@@ -373,6 +495,10 @@ I facetank Warrior / use atk scroll if no Crowbar
 
 **Critical** - 70
 
+### **Drops**
+
+_ITEMS_ - Great Herb, Guard Scroll, Return Scroll
+
 ***
 
 ### _**Shaolin Buddha 2**_
@@ -383,6 +509,12 @@ I facetank Warrior / use atk scroll if no Crowbar
 
 **Critical** - 60
 
+### **Drops**
+
+_ITEMS_ - Great Herb, Scroll of Attack
+
+_EQUIPMENT_ - Iceman's Sword
+
 ***
 
 ### _**Scam Buddha**_
@@ -392,6 +524,12 @@ I facetank Warrior / use atk scroll if no Crowbar
 **EXP** - 5,544 !!
 
 **Critical** - 63
+
+### **Drops**
+
+_ITEMS_ - Good Herb
+
+_EQUIPMENT_ - Stainless Sword
 
 ***
 
@@ -420,6 +558,12 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
 **Critical** - 70
 
+### **Drops**
+
+_ITEMS_ - Great Herb, Sleep Scroll
+
+_EQUIPMENT_ - Demon Shield
+
 ***
 
 ### _**Nano Buddha**_
@@ -430,6 +574,12 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
 **Critical** - 50
 
+### **Drops**
+
+_ITEMS_ - Great Herb, Blind Scroll
+
+_EQUIPMENT_ - Demon's Rod
+
 ***
 
 ### _**Scam Buddha**_
@@ -439,6 +589,12 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 **EXP** - 5,544 !!
 
 **Critical** - 63
+
+### **Drops**
+
+_ITEMS_ - Good Herb
+
+_EQUIPMENT_ - Stainless Sword
 
 ***
 
@@ -463,6 +619,12 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 
 **Critical** - 95
 
+### **Drops**
+
+_ITEMS_ - Great Herb(?), Scroll of Attack
+
+_EQUIPMENT_ - Buddha Slayer
+
 ***
 
 ### _**Tuna Head Buddha**_
@@ -472,6 +634,12 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 **EXP** - 7,560
 
 **Critical** - 90
+
+### **Drops**
+
+_ITEMS_ - Great Herb, Hell Fire Scroll
+
+_EQUIPMENT_ - Dragon Shield
 
 ***
 
@@ -483,6 +651,12 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 
 **Critical** - 90
 
+### **Drops**
+
+_ITEMS_ - Great Herb
+
+_EQUIPMENT_ - Buddha Shield
+
 ***
 
 ### _**Winter Buddha**_
@@ -492,6 +666,10 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 **EXP** - 7,560
 
 **Critical** - 80
+
+### **Drops**
+
+_ITEMS_ - Great Herb, Sleep Scroll
 
 ***
 
