@@ -265,22 +265,6 @@ Ceramic Sword will two-shot Spring
 
 # Floors 50 - 59 </summary>
 ## Enemies
-### _**
-
-Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
-Yakuza have 60 HP. Hell fire scrl does 60 :o
-Yakuza drop sleep. use sleep
-Sapphires will always outspeed you unless you find enough rare buddhas to reach lvl 16
-
-</details>
-
-***
-
-<details>
-<summary>
-
-# **Floors 60 - 69** </summary>
-## Enemies
 ### _**Barmaid Buddha 2**_
 
 **HP** - 30
@@ -311,7 +295,7 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 ***
 
-### _**Family Buddha***_
+### _**Family Buddha**_
 
 **HP** - 37 - 47
 
@@ -321,6 +305,22 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 ***
 
+
+Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
+Yakuza have 60 HP. Hell fire scrl does 60 :o
+Yakuza drop sleep. use sleep
+Sapphires will always outspeed you unless you find enough rare buddhas to reach lvl 16
+
+</details>
+
+***
+
+<details>
+<summary>
+
+# **Floors 60 - 69** </summary>
+## Enemies
+### _**
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
 worth Sleep ing Punk boss as he can outspeed . Can three shot with Metal Bat
