@@ -99,9 +99,9 @@ _EQUIPMENT_ - Veneer Shield
 ***
 ***
 
-After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy.
+After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
 
-As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes.
+As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes
 
 ## _Exp Notes_  
 * 1 Gold + 1 Viper before floor 7 - level 4 on floor 6  
@@ -163,9 +163,9 @@ _EQUIPMENT_ - Plastic Shield
 
 If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an Herb + Fire Scroll loop
 
-Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you.  
-Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s.    
-Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way.
+Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you  
+Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s    
+Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
 
 </details>
 
@@ -234,26 +234,26 @@ _ITEMS_ - Good Herb, Blind Scroll, Experience Seed
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until level 10 (floor 28).
 
-With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; it's not necessarily worth using all resources healing during a Ruby, and if you get a Metal Bat from the boss I would not bother Pooping.  
-Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but otherwise even with a Scroll of Attack you will only ever do 1 damage normally.  
+With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; it's not necessarily worth using all resources healing during a Ruby, and if you get a Metal Bat from the boss I would not bother Pooping  
+Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but otherwise even with a Scroll of Attack you will only ever do 1 damage normally  
 Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares
-* Both drop Ceramic Sword which has the same power as Accurate Sword
+* Both drop Ceramic Sword which is the strongest weapon until Accurate / Crowbar
 
 ## _Exp Notes_
-If you've killed only Vipers: 2 Barmaids are fine to kill; one will not delay reaching level 9 (floor 23), but one more after floor 23 will delay level 10 to floor 29. The route will even out on floor 32.
+If you've killed only Vipers: 2 Barmaids are fine to kill; one will not delay reaching level 9 (floor 23), but one more after floor 23 will delay level 10 to floor 29. The route will even out on floor 32
 
 ****-> Conflicting Evidence Alert <-**** (it's hard to keep track of any of this or remember which one is true. I assume the bottom one)  
-If you've killed any Golds: 1 Barmaid before floor 23 will delay level 9 to floor 24, but will even out at floor 28; 1 Barmaid after level 9 (floor 23) will delay level 10 to floor 29. The route will even out on floor 32.  
+If you've killed any Golds: 1 Barmaid before floor 23 will delay level 9 to floor 24, but will even out at floor 28; 1 Barmaid after level 9 (floor 23) will delay level 10 to floor 29. The route will even out on floor 32  
 4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28  
 
 * A level up on floor 29 will sometimes make the Guard boss outspeed you !!
 
 4 Barmaids (regardless of Viper count?) will delay level ups all the way to floor 49 and then I died while testing. In-game
 
-Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23).
+Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23)
 * Seed Trivia: you will not outspeed a faster enemy if you use the Seed during a fight with them
 
-Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if you don't have a weapon / have a Bronze Sword.
+Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if you don't have a weapon / have a Bronze Sword
 
 
 </details>
@@ -323,9 +323,9 @@ _EQUIPMENT_ - Plastic Shield
 ***
 ***
 
-Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low.  
-This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s.  
-Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too.
+Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low  
+This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s  
+Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too
 
 </details>
 
@@ -362,12 +362,13 @@ _EQUIPMENT_ - Accurate Sword
 
 **Critical** - 40
 * w/o a weapon: will take three hits too....
+* w/ Bronze Sword: probably takes three hits
 
 ~ ~ ~
 
 ### **Drops**
 
-_ITEMS_ - Good Herb(?), Antidote Herb, Blind Scroll(?), Sleep Scroll  
+_ITEMS_ - Good Herb(?), Antidote Herb, Blind Scroll, Sleep Scroll  
 _EQUIPMENT_ - Antidote Shield
 
 ***
@@ -381,28 +382,25 @@ _EQUIPMENT_ - Antidote Shield
 **Critical** - 44
 * w/ or w/o a weapon: will take three hits
 * w/ Metal Bat: will take two hits after level 14 (floor 48)
-* w/ Metal Bat & Scroll of Attack: will take one hit
-
+* w/ Metal Bat & Scroll of Attack: will one-shot
+* w/ Ceramic Sword: will two-shot
 ~ ~ ~
 
 ### **Drops**
 
-_ITEMS_ - Good Herb, Sleep Scroll
+_ITEMS_ - Good Herb, Blind Scroll(?), Sleep Scroll
 
 ***
 ***
 
-Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
+Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13. Why is anyone's guess
 
-Outspeed Shaolin & Spring after floor 42
+Bio is not worth fighting and strangely hard to run from, though it has low accuracy and can be two-shot with a Metal Bat. Antidote Shield is nice and all, but soon Barmaid 2 can drop a Magical Shield, and anyway it doesn't even prevent poison !!
 
-Metal Bat: can use Scroll of Attack on Spring (2 turns vs 3)
+Accurate Sword trivializes the next oh 30 floors (and is helpful against Nanos if you can hold onto it that long), but in my experience it has a lower drop rate than the Iceman's later on, and since you'll run into Sapphire soon you might as well commit to purposefully getting a Crowbar instead
 
-Bio not worth fighting and strangely hard to run from, though it has low accuracy and can be two-shot with a Metal Bat. Antidote Shield is nice and all, but soon Barmaid 2 can drop a Magical Shield, and it doesn't even prevent poison !!
-
-Accurate Sword trivializes the next oh 30 floors
-
-Ceramic Sword will two-shot Spring
+## _Exp Note(s)_  
+Shaolin & Spring will outspeed you until level 13 (floor 42). They can be Herb hogs
 
 </details>
 
