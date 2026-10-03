@@ -20,8 +20,10 @@ You will see every permutation of failure on your Quest. Getting to the final bo
 
 On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an ~Expert~, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
 
+<details>
+<summary>
 
-# FLOORS 1 - 9
+# Floors 1 - 9 </summary>
 ## ENEMIES
 1) Stone Buddha
 Found on fights: 1 - 4
@@ -74,14 +76,30 @@ sleep scroll good for Shaolin boss
 They can take up to 3 hits at level 3 . If you go for 2+ immediately after the Bronzes, you will level up on floor 7 rather than 6 .
 Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits though
 
-FLOORS 10 - 19
+</details>
+
+***
+
+<details>
+<summary>
+
+# Floors 10 - 19 </summary>
+
+<br>
 
 If you've killed >1 Gold: Run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an herb + fire scroll loop. Plus once you're at lvl 6 & 42 HP you can safely Good Herb and tank a few fires
 (Level ups on 10 & 11 w. gold) otherwise 9 & 10
 Run to Gals afterwards. You can one-shot them even with a Club; worth going for a Bronze Sword if not
 Fire scroll item great . At least two great . Not always necessary to use on Guard boss in case you happen to find a Scroll of Attack along the way
 
-# FLOORS 20 - 29
+</details>
+
+***
+
+<details>
+<summary>
+
+# Floors 20 - 29 </summary>
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until floor 28 level up
 Worth running on floor 21 until you find a rare Buddha (Mt. Poop or Bald CEO). Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; not necessarily worth using all resources healing after Ruby encounters
@@ -95,7 +113,14 @@ Experience Seed tidbit: will not outspeed a faster enemy if used during a fight 
 Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, but I would advise keeping one around to fight the Guard Buddha boss - save one Fire Scroll as there's always an off-chance of running into a pewp or use it on the Barmaid 2 boss
 4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28
 
-# FLOORS 30 - 39
+</details>
+
+***
+
+<details>
+<summary>
+
+# Floors 30 - 39 </summary>
 
 Very rare runs that get a level up on floor 29 can be outsped by Guard boss. y tho
 Practically impossible to run from Micro; they always outspeed you
@@ -104,7 +129,14 @@ Blind scrolls & atk can help a lot on the next 10
 Can two-shot B Buddha 2s w/ metal bat after floor 32 level up
 Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once and got 35 on an early floor)
 
-# FLOORS 40 - 49
+</details>
+
+***
+
+<details>
+<summary>
+
+# Floors 40 - 49 </summary>
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
 Outspeed Shaolin & Spring after floor 42
@@ -113,14 +145,28 @@ Bio not worth fighting and strangely hard to run from, though it has low accurac
 Accurate Sword trivializes the next oh 30 floors
 Ceramic Sword will two-shot Spring
 
-# FLOORS 50 - 59
+</details>
+
+***
+
+<details>
+<summary>
+
+# Floors 50 - 59 </summary>
 
 Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
 Yakuza have 60 HP. Hell fire scrl does 60 :o
 Yakuza drop sleep. use sleep
 Sapphires will always outspeed you unless you find enough rare buddhas to reach lvl 16
 
-# FLOORS 60 - 69
+</details>
+
+***
+
+<details>
+<summary>
+
+# **Floors 60 - 69** </summary>
 
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
@@ -128,7 +174,14 @@ worth Sleep ing Punk boss as he can outspeed . Can three shot with Metal Bat
 I facetank Warrior / use atk scroll if no Crowbar
 4 Familys means you level up on floor 72 iirc. 3 = 71, 2 - 70?
 
-# FLOORS 70 - 79
+</details>
+
+***
+
+<details>
+<summary>
+
+# **Floors 70 - 79** </summary>
 
 Graffiti can outspeed you.... if exp is low??????
 atk scroll on Shaolin 2 only if Crowbar. Metal bat sux
@@ -138,13 +191,27 @@ Scam worth going for as Stainless will two-shot Shaolin 2s after floor 72 level 
 Iceman's sword howeber will save many runs if you're lucky
 Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
-# FLOORS 80 - 89
+</details>
+
+***
+
+<details>
+<summary>
+
+# **Floors 80 - 89** </summary>
 
 don't bother with Scam
 Nano always outspeeds. great herb before you reach 51 hp
 Gigantic drops sleep andyou need a lot. imo always go for the final hit instead of safety heal (while within safety hp range vs nano ofc)
 
-# FLOORS 90 - 99
+</details>
+
+***
+
+<details>
+<summary>
+
+# **Floors 90 - 99** </summary>
 
 Holy boss random outspeed lol
 Outspeed Winter at floor 92 level up
@@ -153,7 +220,16 @@ Demon Shield lowers their crit chance ?
 Big Wall can guard but it will not raise his defense as he is slower. aww . safe to Blind them
 outspeed holy at lvl 23
 
-# FLOOR 100 - FINAL BOSS
+</details>
+
+***
+
+<details>
+<summary>
+
+
+
+# **Floor 100 - Final Buddha** </summary>
 
 safe to Blind
 Dragon shield will cut remaining spell damage. or just Magical Shield ?
@@ -162,3 +238,5 @@ or Iceman 3 crits and a few more hits
 imo don't fear its crit . but do fear Sleep
 Truly any run can make it - my 26th clear was with an Accurate Sword, a Scroll of Attack, and one(!) Great Herb. She stood around twice
 blizzard spell hits 60
+
+</details>
