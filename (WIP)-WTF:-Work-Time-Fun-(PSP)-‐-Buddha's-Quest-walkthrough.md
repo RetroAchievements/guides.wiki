@@ -6,7 +6,7 @@ _Complete the game a total of 30 times in Buddha's Quest [Other jobs can be take
 
 # Prologue
 
-Most enemy data taken from this old GameFAQs-adjacent guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")
+Some data taken from this old GameFAQs-adjacent guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")
 
 "I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234
 **Thing #3**: I thought how much exp you had _within a level_ affected whether or not your speed against bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever) . rewrite me . But nope!
@@ -31,7 +31,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **EXP** - 5
 
-**Crits For** -  5
+**Critical** -  5
 
 ***
 
@@ -41,7 +41,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **EXP** - 10
 
-**Crits For** - 7
+**Critical** - 7
 
 ***
 
@@ -51,7 +51,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **EXP** - 20
 
-**Crits For** - 11
+**Critical** - 11
 
 ***
 
@@ -61,7 +61,7 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 
 **EXP** - 31
 
-**Crits For** - 9
+**Critical** - 9
 
 ***
 
@@ -82,8 +82,26 @@ Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits thoug
 <summary>
 
 # Floors 10 - 19 </summary>
+## Enemies
+### _**B Buddha**_
 
-<br>
+**HP** -  15
+
+**EXP** - 126
+
+**Critical** - 14
+
+***
+
+### _**Gal Buddha**_
+
+**HP** - 13
+
+**EXP** - 126
+
+**Critical** - 11
+
+***
 
 If you've killed >1 Gold: Run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an herb + fire scroll loop. Plus once you're at lvl 6 & 42 HP you can safely Good Herb and tank a few fires
 (Level ups on 10 & 11 w. gold) otherwise 9 & 10
@@ -98,6 +116,36 @@ Fire scroll item great . At least two great . Not always necessary to use on Gua
 <summary>
 
 # Floors 20 - 29 </summary>
+## Enemies
+### _**Ruby Buddha**_
+
+**HP** - 28
+
+**EXP** - 420
+
+**Critical** - 24
+
+***
+
+### _**Big Hair Buddha**_
+
+**HP** - 28
+
+**EXP** - 420
+
+**Critical** - 20
+
+***
+
+### _**Barmaid Buddha**_
+
+**HP** - 20
+
+**EXP** - 273
+
+**Critical** - 15
+
+***
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until floor 28 level up
 Worth running on floor 21 until you find a rare Buddha (Mt. Poop or Bald CEO). Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; not necessarily worth using all resources healing after Ruby encounters
@@ -119,6 +167,36 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn, bu
 <summary>
 
 # Floors 30 - 39 </summary>
+## Enemies
+### _**Guard Buddha**_
+
+**HP** - 30
+
+**EXP** - 840
+
+**Critical** - 36
+
+***
+
+### _**B Buddha 2**_
+
+**HP** - 34
+
+**EXP** - 840
+
+**Critical** - 40
+
+***
+
+### _**Micro Buddha**_
+
+**HP** - essentially 1
+
+**EXP** - 840
+
+**Critical** - 20
+
+***
 
 Very rare runs that get a level up on floor 29 can be outsped by Guard boss. y tho
 Practically impossible to run from Micro; they always outspeed you
@@ -135,6 +213,8 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 <summary>
 
 # Floors 40 - 49 </summary>
+## Enemies
+### _**
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
 Outspeed Shaolin & Spring after floor 42
@@ -151,6 +231,8 @@ Ceramic Sword will two-shot Spring
 <summary>
 
 # Floors 50 - 59 </summary>
+## Enemies
+### _**
 
 Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
 Yakuza have 60 HP. Hell fire scrl does 60 :o
@@ -165,6 +247,8 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 <summary>
 
 # **Floors 60 - 69** </summary>
+## Enemies
+### _**
 
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
@@ -180,6 +264,8 @@ I facetank Warrior / use atk scroll if no Crowbar
 <summary>
 
 # **Floors 70 - 79** </summary>
+## Enemies
+### _**
 
 Graffiti can outspeed you.... if exp is low??????
 atk scroll on Shaolin 2 only if Crowbar. Metal bat sux
@@ -197,6 +283,8 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 <summary>
 
 # **Floors 80 - 89** </summary>
+## Enemies
+### _**
 
 don't bother with Scam
 Nano always outspeeds. great herb before you reach 51 hp
@@ -210,6 +298,8 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 <summary>
 
 # **Floors 90 - 99** </summary>
+## Enemies
+### _**
 
 Holy boss random outspeed lol
 Outspeed Winter at floor 92 level up
@@ -227,8 +317,14 @@ outspeed holy at lvl 23
 
 
 
-# **Floor 100 - Final Buddha** </summary>
+# **Floor 100** </summary>
+## [You] Buddha
 
+**HP** - 
+
+**EXP** - 
+
+**Critical** - 
 safe to Blind
 Dragon shield will cut remaining spell damage. or just Magical Shield ?
 one atk scroll + x sleep
