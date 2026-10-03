@@ -24,49 +24,47 @@ On every level up you will add 5 to both your total & current HP. If you're low 
 <summary>
 
 # Floors 1 - 9 </summary>
-## ENEMIES
-1) Stone Buddha
-Found on fights: 1 - 4
-Hit Points: 5
-Experience Points: 5
-Paycheck Value: $0.04
-Attack Strength:  5 (This is how much damage they will do if they crit hit you)
-Comments: If you follow my advice, fight this guy on fight 1, then run away and
-fight Bronze instead for the extra Experience Points.  5 XP might seem like
-nothing, especially when you get to fights with hundreds or thousands of XP on
-the line.  But the game seems to be balanced such that taking the fights with
-the maximum possible XP puts you just ahead on the levels.  Missing 5 XP now,
-once you get to fights in the 50s, with 2,184 XP for each fight, could mean that
-you are 5 XP short of going up a level.  The game really does seem to be
-balanced this way.  I know for certain it is at lower levels.
+## Enemies
+### _**Stone Buddha**_
 
-2) Bronze Buddha
-Found on fights: 2 - 4
-Hit Points: 7
-Experience Points: 10
-Paycheck Value: $0.12
-Attack Strength:  7
-Comments: Only trouble for fight 2, where he will likely be faster than you.
-But it is worth it to struggle through fight 2 rather than take on a Stone.
+**HP** - 5
 
-3) Gold Buddha
-Found on fights: 5 - 9
-Hit Points: 10
-Experience Points: 20
-Paycheck Value: $0.32
-Attack Strength:  11
-Comments: Worth more cash than a Viper, but less XP.  Go with the higher XP and
-run away from these guys instead.
+**EXP** - 5
 
-4) Viper Buddha
-Found on fights: 5 - 9
-Hit Points: 8
-Experience Points: 31
-Paycheck Value: $0.20
-Attack Strength:  9
-Comments: Can cause poison, which drains 3 hp from you each round.  Often has an
-antidote herb for you afterwards.  Fight these guys instead of Gold for the
-extra XP.  It'll pay off in the long run.
+**Crits For** -  5
+
+***
+
+### _**Bronze Buddha**_
+
+**HP** - 7
+
+**EXP** - 10
+
+**Crits For** - 7
+
+***
+
+### _**Gold Buddha**_
+
+**HP** - 10
+
+**EXP** - 20
+
+**Crits For** - 11
+
+***
+
+**Viper Buddha**
+
+**HP** - 8
+
+**EXP** - 31
+
+**Crits For** - 9
+
+***
+
 As the old guide says, it is better to fight only Bronze buddhas on floors 2 - 4. You _can_ fight a Gold though, as many as you like, as the exp route will level out by floor 15 with no long-lasting effect on level ups further on. 
 1 - 4 Golds: level ups on floor 10 & 11
 5 Golds: level ups on floor 10 & 12
