@@ -418,6 +418,7 @@ Shaolin & Spring will outspeed you until level 13 (floor 42). They can be Herb h
 **EXP** - 2,184
 
 **Critical** - 35
+*w/ Crowbar/Accurate Sword: will be one-shot after level 15 (floor 53)
 
 ~ ~ ~
 
@@ -435,6 +436,8 @@ _EQUIPMENT_ - Magical Shield
 **EXP** - 2,184
 
 **Critical** - 40 definitely, though I swear I took a 35 before
+* w/ Crowbar: can be two-shot after level 15 (floor 53)?
+* takes one Hell Fire Scroll
 
 ~ ~ ~
 
@@ -452,6 +455,7 @@ _EQUIPMENT_ - Anticrime Shield
 **EXP** - 2,184
 
 **Critical** - 51
+* w/ a Bronze Sword: takes three hits I'm pretty sure. Definitely when unarmed
 
 ~ ~ ~
 
@@ -469,6 +473,7 @@ _EQUIPMENT_ - Crowbar
 **EXP** - 2,184
 
 **Critical** - 35
+* w/ a Bronze Sword: takes three hits I'm pretty sure. Definitely when unarmed
 
 ~ ~ ~
 
@@ -479,14 +484,12 @@ _ITEMS_ - Great Herb, Life Seed
 ***
 ***
 
+Sapphires will always outspeed you unless you find enough rare Buddhas to reach level 16 partway through. Crowbar is high value through to the 80s however - with a Metal Bat, Graffitis & Shaolin 2s will take an extra hit - so you'll have to hope he's nice
 
-Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
+Barmaid 2s can put you to Sleep & Hell Fire you twice if not thrice. You'll either have to hope she won't do that, that you kept a Fire Scroll with you this whole time, or just Sleep her. I would run from her until you get a Crowbar after level 15 (floor 53) or can ambush her; she will not prevent you but can ambush you herself
 
-Yakuza have 60 HP. Hell fire scrl does 60 :o
+Yakuza drop Sleep so you can Sleep them to get another sometimes
 
-Yakuza drop sleep. use sleep
-
-Sapphires will always outspeed you unless you find enough rare buddhas to reach lvl 16
 
 </details>
 
