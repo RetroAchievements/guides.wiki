@@ -1432,6 +1432,39 @@ Estimated Time: 5-10 minutes | Difficulty: 2/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/311160.png">
+
+<big><pre>
+[Pantano](https://retroachievements.org/achievement/579228) from [~Homebrew~ Shaolin Carcará (MD)](https://retroachievements.org/game/21995)
+_Beat stage 2 of classic mode_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458930.png">
+
+<big><pre>
+[A Percent Above the Food Rush](https://retroachievements.org/achievement/579229) from [Kirby Air Ride (GC)](https://retroachievements.org/game/6151)
+_In a single round of City Trial, have one player obtain 5 hot dogs, sushis, Maxim Tomatoes, or energy drinks - Game Tempo set to "Normal" and multiplayer allowed_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139654.png">
+
+<big><pre>
+[The Rocketeer](https://retroachievements.org/achievement/579230) from [Super Bomberman 4 (SNES)](https://retroachievements.org/game/1374)
+_Defeat Jet Bomber in Area 2-7_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
