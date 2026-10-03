@@ -17,9 +17,10 @@ I had some long write-ups on the page for the first achievement up there ^ as we
 
 -- You will get credit for completion if you continue on to a new run after finishing, but you won't keep that credit unless you exit out the minigame entirely lol
 
-You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh". (I believe there is a sort of psychic transmission of your fears being sent to the game in real-time, and it is not the delusion talking).
+You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh"  
+(I believe there is a sort of psychic transmission of your fears being sent to the game in real-time, and it is not the delusion talking)
 
-On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an ~Expert~, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
+On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an ~Expert~, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe on the next floor from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
 
 <details>
 <summary>
@@ -92,9 +93,11 @@ _ITEMS_ - Herb, Antidote Herb
 _EQUIPMENT_ - Veneer Shield
 
 ***
+***
 
-As the old guide says, it is better to fight only Bronze buddhas on floors 2 - 4. You _can_ fight a Gold though, as many as you like, as the exp route will level out by floor 15 with no long-lasting effect on level ups further on. 
+As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. However: if you kill 3 or more Golds, you should not kill a single Barmaid after leveling up on floor 23 or you will delay the next few level ups by a floor until 37.  
 
+_Exp Notes_  
 1 - 4 Golds: level ups on floor 10 & 11
 
 5 Golds: level ups on floor 10 & 12
@@ -148,6 +151,7 @@ _EQUIPMENT_ - Bronze Sword
 _ITEMS_ - Herb, Fire Scroll  
 _EQUIPMENT_ - Plastic Shield
 
+***
 ***
 
 If you've killed >1 Gold: Run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an herb + fire scroll loop. Plus once you're at lvl 6 & 42 HP you can safely Good Herb and tank a few fires
@@ -215,6 +219,7 @@ _EQUIPMENT_ - Bronze Sword
 
 _ITEMS_ - Good Herb, Blind Scroll, Experience Seed
 
+***
 ***
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until floor 28 level up
@@ -299,6 +304,7 @@ _ITEMS_ - Good Herb, Blind Scroll, Sleep Scroll
 _EQUIPMENT_ - Plastic Shield
 
 ***
+***
 
 Very rare runs that get a level up on floor 29 can be outsped by Guard boss. y tho
 
@@ -369,6 +375,7 @@ _EQUIPMENT_ - Antidote Shield
 
 _ITEMS_ - Good Herb, Sleep Scroll
 
+***
 ***
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
@@ -458,6 +465,7 @@ _EQUIPMENT_ - Crowbar
 _ITEMS_ - Great Herb, Life Seed
 
 ***
+***
 
 
 Barmaid 2s can put you to sleep & Hell Fire you twice if not thrice. Will be one-shot after floor 53 level up w/ Crowbar, but not always with Accurate....
@@ -525,6 +533,7 @@ _EQUIPMENT_ - Iron Shield, Magical Shield
 
 _ITEMS_ - Great Herb, Life Seed
 
+***
 ***
 
 Sucks!!!
@@ -594,6 +603,7 @@ _EQUIPMENT_ - Iceman's Sword
 _ITEMS_ - Good Herb  
 _EQUIPMENT_ - Stainless Sword
 
+***
 ***
 
 Graffiti can outspeed you.... if exp is low??????
@@ -668,6 +678,7 @@ _EQUIPMENT_ - Demon's Rod
 _ITEMS_ - Good Herb  
 _EQUIPMENT_ - Stainless Sword
 
+***
 ***
 
 don't bother with Scam
@@ -751,6 +762,7 @@ _EQUIPMENT_ - Buddha Shield
 _ITEMS_ - Great Herb, Sleep Scroll, Experience Seed
 
 ***
+***
 
 Holy boss random outspeed lol
 
@@ -780,6 +792,7 @@ outspeed holy at lvl 23
 
 **Critical** - 120
 
+***
 ***
 
 safe to Blind
