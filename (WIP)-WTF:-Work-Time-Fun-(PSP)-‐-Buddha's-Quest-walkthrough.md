@@ -214,13 +214,46 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 
 # Floors 40 - 49 </summary>
 ## Enemies
-### _**
+### _**Shaolin Buddha**_
+
+**HP** - 32
+
+**EXP** - 1,260
+
+**Critical** - 35
+
+***
+
+### _**Bio Buddha**_
+
+**HP** - 36
+
+**EXP** - 1,260
+
+**Critical** - 40
+
+***
+
+### _**Spring Buddha**_
+
+**HP** - 45
+
+**EXP** - 1,260
+
+**Critical** - 44
+
+***
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13
+
 Outspeed Shaolin & Spring after floor 42
+
 Metal Bat: can use Scroll of Attack on Spring (2 turns vs 3)
+
 Bio not worth fighting and strangely hard to run from, though it has low accuracy and can be two-shot with a Metal Bat. Antidote Shield is nice and all, but soon Barmaid 2 can drop a Magical Shield, and it doesn't even prevent poison !!
+
 Accurate Sword trivializes the next oh 30 floors
+
 Ceramic Sword will two-shot Spring
 
 </details>
