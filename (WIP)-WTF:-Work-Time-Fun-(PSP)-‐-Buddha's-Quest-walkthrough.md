@@ -272,6 +272,8 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if 
 **EXP** - 840
 
 **Critical** - 36
+* w/ Metal Bat: can be three-shot after level 11 (floor 32)
+* w/ Ceramic Sword: will be two-shot
 
 ~ ~ ~
 
@@ -289,7 +291,8 @@ _EQUIPMENT_ - Plastic Shield, Iron Shield
 **EXP** - 840
 
 **Critical** - 40
-
+* w/ Metal Bat: will be two-shot after level 11 (floor 32)
+* w/ Bronze Sword + Scroll of Attack: can one-shot early on
 ~ ~ ~
 
 ### **Drops**
@@ -306,6 +309,8 @@ _EQUIPMENT_ - Metal Bat
 **EXP** - 840
 
 **Critical** - 20
+* can never run away from?
+* will always outspeed you (unless you have perfect exp route + two Poops??)
 
 ~ ~ ~
 
@@ -318,17 +323,9 @@ _EQUIPMENT_ - Plastic Shield
 ***
 ***
 
-Very rare runs that get a level up on floor 29 can be outsped by Guard boss. y tho
-
-Practically impossible to run from Micro; they always outspeed you
-
-Run from Guards, though if you have a Metal Bat you can three-shot them after floor 37 level up
-
-Blind scrolls & atk can help a lot on the next 10
-
-Can two-shot B Buddha 2s w/ metal bat after floor 32 level up
-
-Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once and got 35 on an early floor)
+Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low.  
+This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s.  
+Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too.
 
 </details>
 
@@ -346,6 +343,7 @@ Bronze Sword: will one-shot B Buddha 2 with a Scroll of Attack (I tested once an
 **EXP** - 1,260
 
 **Critical** - 35
+* w/o a weapon: will take three hits....
 
 ~ ~ ~
 
@@ -363,6 +361,7 @@ _EQUIPMENT_ - Accurate Sword
 **EXP** - 1,260
 
 **Critical** - 40
+* w/o a weapon: will take three hits too....
 
 ~ ~ ~
 
@@ -380,6 +379,9 @@ _EQUIPMENT_ - Antidote Shield
 **EXP** - 1,260
 
 **Critical** - 44
+* w/ or w/o a weapon: will take three hits
+* w/ Metal Bat: will take two hits after level 14 (floor 48)
+* w/ Metal Bat & Scroll of Attack: will take one hit
 
 ~ ~ ~
 
