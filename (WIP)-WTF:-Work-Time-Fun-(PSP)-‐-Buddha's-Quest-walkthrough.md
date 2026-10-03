@@ -320,7 +320,36 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 # **Floors 60 - 69** </summary>
 ## Enemies
-### _**
+### _**Punk Buddha**_
+
+**HP** - 64 - 67
+
+**EXP** - 3,528
+
+**Critical** - 55
+
+***
+
+### _**Warrior Buddha**_
+
+**HP** - 70~
+
+**EXP** - 3,528
+
+**Critical** - 50
+
+***
+
+### _**Family Buddha**_
+
+**HP** - 37 - 47
+
+**EXP** - 2,184 !!
+
+**Critical** - 35
+
+***
+
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
 worth Sleep ing Punk boss as he can outspeed . Can three shot with Metal Bat
@@ -336,7 +365,45 @@ I facetank Warrior / use atk scroll if no Crowbar
 
 # **Floors 70 - 79** </summary>
 ## Enemies
-### _**
+### _**Graffiti Buddha**_
+
+**HP** - >112, <129
+
+**EXP** - 4,872
+
+**Critical** - 70
+
+***
+
+### _**Scam Buddha**_
+
+**HP** - 87 - 100
+
+**EXP** - 5,544 !!
+
+**Critical** - 63
+
+***
+
+### _**Shaolin Buddha 2**_
+
+**HP** - 60
+
+**EXP** - 4,872
+
+**Critical** - 60
+
+***
+
+### _**Scam Buddha**_
+
+**HP** - 87 - 100
+
+**EXP** - 5,544 !!
+
+**Critical** - 63
+
+***
 
 Graffiti can outspeed you.... if exp is low??????
 atk scroll on Shaolin 2 only if Crowbar. Metal bat sux
@@ -355,7 +422,35 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 
 # **Floors 80 - 89** </summary>
 ## Enemies
-### _**
+### _**Gigantic Buddha**_
+
+**HP** - 89 - 132
+
+**EXP** - 6,216
+
+**Critical** - 70
+
+***
+
+### _**Scam Buddha**_
+
+**HP** - 90~
+
+**EXP** - 5,544 !!
+
+**Critical** - 63
+
+***
+
+### _**Nano Buddha**_
+
+**HP** - 1 - 25
+
+**EXP** - 6,216
+
+**Critical** - 50
+
+***
 
 don't bother with Scam
 Nano always outspeeds. great herb before you reach 51 hp
@@ -370,7 +465,45 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 
 # **Floors 90 - 99** </summary>
 ## Enemies
-### _**
+### _**Holy Moly Buddha**_
+
+**HP** - 90~
+
+**EXP** - 8,232
+
+**Critical** - 95
+
+***
+
+### _**Tuna Head Buddha**_
+
+**HP** - <98
+
+**EXP** - 7,560
+
+**Critical** - 90
+
+***
+
+### _**Big Wall Buddha**_
+
+**HP** - 137 - 182
+
+**EXP** - 7,560
+
+**Critical** - 90
+
+***
+
+### _**Winter Buddha**_
+
+**HP** - 76~
+
+**EXP** - 7,560
+
+**Critical** - 80
+
+***
 
 Holy boss random outspeed lol
 Outspeed Winter at floor 92 level up
