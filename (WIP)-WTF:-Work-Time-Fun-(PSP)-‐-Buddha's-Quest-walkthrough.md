@@ -69,6 +69,8 @@ _EQUIPMENT_ - Club
 
 **Critical** - 11
 
+* w/ Club: can still take 3 hits before reaching level 4 (floor 6/7)
+
 ~ ~ ~
 
 ### **Drops**
@@ -85,6 +87,8 @@ _ITEMS_ - Herb, Antidote Herb, Sleep Scroll
 
 **Critical** - 9
 
+* w/ Club: can one-shot after level 4 (floor 6)
+
 ~ ~ ~
 
 ### **Drops**
@@ -95,20 +99,22 @@ _EQUIPMENT_ - Veneer Shield
 ***
 ***
 
-As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. However: if you kill 3 or more Golds, you should not kill a single Barmaid after leveling up on floor 23 or you will delay the next few level ups by a floor until 37.  
+After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy.
 
-_Exp Notes_  
-1 - 4 Golds: level ups on floor 10 & 11
+As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes.
 
-5 Golds: level ups on floor 10 & 12
+## _Exp Notes_  
+* 1 Gold + 1 Viper before floor 7 - level 4 on floor 6  
+* 2 Golds before floor 7 - level 4 on floor 7  
+* 1 - 4 Golds - level 5 & 6 on floors 10 & 11  
+* 5 Golds -  level 5 & 6 on floors 10 & 12  
+(All routes will even out by floor 15)
 
-2 Golds before floor 7 = level up on floor 7
+If you kill 3 or more Golds, you should not kill a single Barmaid after reaching level 10 (floor 23) or you will delay the next few level ups by a floor until 37
 
-sleep scroll good for Shaolin boss
+***
 
-They can take up to 3 hits at level 3 . If you go for 2+ immediately after the Bronzes, you will level up on floor 7 rather than 6 .
-
-Golds can drop Sleep scrolls . Even with a Club they can still take 3 hits though
+Sleep scroll good for Shaolin boss
 
 </details>
 
