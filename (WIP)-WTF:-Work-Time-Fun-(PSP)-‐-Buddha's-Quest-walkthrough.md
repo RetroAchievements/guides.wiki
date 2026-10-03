@@ -281,7 +281,45 @@ Sapphires will always outspeed you unless you find enough rare buddhas to reach 
 
 # **Floors 60 - 69** </summary>
 ## Enemies
-### _**
+### _**Barmaid Buddha 2**_
+
+**HP** - 30
+
+**EXP** - 2,184
+
+**Critical** - 35
+
+***
+
+### _**Yakuza Buddha**_
+
+**HP** - 60
+
+**EXP** - 2,184
+
+**Critical** - 40 definitely, though I swear I took a 35 before
+
+***
+
+### _**Sapphire Buddha**_
+
+**HP** - 42~
+
+**EXP** - 2,184
+
+**Critical** - 51
+
+***
+
+### _**Family Buddha***_
+
+**HP** - 37 - 47
+
+**EXP** - 2,184
+
+**Critical** - 35
+
+***
 
 Sucks!!!
 If you have made it this far without a weapon.... I'd just reset man. it happens
