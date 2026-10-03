@@ -375,16 +375,6 @@ I facetank Warrior / use atk scroll if no Crowbar
 
 ***
 
-### _**Scam Buddha**_
-
-**HP** - 87 - 100
-
-**EXP** - 5,544 !!
-
-**Critical** - 63
-
-***
-
 ### _**Shaolin Buddha 2**_
 
 **HP** - 60
