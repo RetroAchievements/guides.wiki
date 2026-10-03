@@ -9,8 +9,8 @@ _Complete the game a total of 30 times in Buddha's Quest [Other jobs can be take
 Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")  
 I had some long write-ups on the page for the first achievement up there ^ as well
 
-"I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234
-**Thing #3**: I thought how much exp you had _within a level_ affected whether or not your speed against bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever) . rewrite me . But nope!
+"I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234  
+**Thing #3**: I thought how much exp you had _within a level_ affected whether or not you would outspeed or be outsped by bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever). But nope!
 
 **Thing #4**: I thought bosses alternated their speed; i.e. Shaolin slower, (Barmaid never slower so not factored in), Punk faster, Graffiti slower, etc. Nuh uh!
 
@@ -99,7 +99,7 @@ _EQUIPMENT_ - Veneer Shield
 ***
 ***
 
-After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
+**Thing #5**: After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
 
 As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes
 
@@ -323,7 +323,10 @@ _EQUIPMENT_ - Plastic Shield
 ***
 ***
 
-Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low  
+Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low
+
+Do note that B Buddha 2 can charge up for as much as 39 damage
+
 This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s  
 Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too
 
@@ -486,10 +489,10 @@ _ITEMS_ - Great Herb, Life Seed
 
 Sapphires will always outspeed you unless you find enough rare Buddhas to reach level 16 partway through. Crowbar is high value through to the 80s however - with a Metal Bat, Graffitis & Shaolin 2s will take an extra hit - so you'll have to hope he's nice
 
-Barmaid 2s can put you to Sleep & Hell Fire you twice if not thrice. You'll either have to hope she won't do that, that you kept a Fire Scroll with you this whole time, or just Sleep her. I would run from her until you get a Crowbar after level 15 (floor 53) or can ambush her; she will not prevent you but can ambush you herself
+Barmaid 2s can put you to Sleep & Hell Fire you twice if not thrice. You'll either have to hope she won't do that, that you kept a Fire Scroll with you this whole time, or just Sleep her. I would run from her until you get a Crowbar after level 15 (floor 53) or can ambush her; she will not prevent you but can ambush you herself  
+Magical Shield will cut her Scrolls in half; the only other enemy this will work on is the final boss, as this only affects Scrolls and not spells
 
-Yakuza drop Sleep so you can Sleep them to get another sometimes
-
+Yakuza drop Sleep so you can Sleep them to get another sometimes. Recall the Yakuza / Scam Exploit from earlier (assuming it's earlier in the guide)
 
 </details>
 
@@ -507,7 +510,8 @@ Yakuza drop Sleep so you can Sleep them to get another sometimes
 **EXP** - 3,528
 
 **Critical** - 55
-
+* w/ Metal Bat: will be three-shot
+* w/ Stainless Sword: can be two-shot
 ~ ~ ~
 
 ### **Drops**
@@ -524,6 +528,11 @@ _EQUIPMENT_ - Dragon Shield
 **EXP** - 3,528
 
 **Critical** - 50
+
+* w/ Metal Bat: takes 5 unguarded hits
+* w/ Crowbar: takes 4 unguarded hits
+* w/ Stainless Sword: takes 3 unguarded hits
+* w/ just about any weapon + Scroll of Attack: takes 2 unguarded hits
 
 ~ ~ ~
 
@@ -551,15 +560,20 @@ _ITEMS_ - Great Herb, Life Seed
 ***
 ***
 
-Sucks!!!
+First big wall (no not the Buddha - he's later! :p ). If you have made it this far without a weapon.... I'd just reset man. it happens
+ 
+Worth Sleeping Punk boss as he can outspeed. Dragon Shield will cut his spells in half (13); will also cut Tuna's & the final boss' spells in half. Note: spells and not Scrolls~
 
-If you have made it this far without a weapon.... I'd just reset man. it happens
+Worth fighting the Tech CEO as he can drop an early Stainless Sword, but soft-requires a Blind or Attack Scroll
 
-worth Sleep ing Punk boss as he can outspeed . Can three shot with Metal Bat
+I grew acclimated to just facetanking Warrior with Crowbar, despite how uncommon it is to run from him and that he will always outspeed you unless you have a mystical early level 18 run. If sub-Crowbar then Scrolls of Attack are wiser, as Shaolin 2s will not be two-shot with a Scroll + Metal Bat  
+Hell Fire Scrolls are a last ditch usage in my mind, since he can guard to cut its damage in half, and they can be used to one-shot Shaolin 2s soon, or at best two-shot Scams
 
-I facetank Warrior / use atk scroll if no Crowbar
-
-4 Familys means you level up on floor 72 iirc. 3 = 71, 2 - 70?
+##_Exp Notes_##  
+Assuming you have had no floor deviations you will hopefully reach level 18 on floor 70, allowing you to outspeed Shaolin 2s safely
+Otherwise, Family's low exp here can push you as far back as floor 72 before leveling up:
+* 3 Family - level 18 on floor 71 (this can potentially be as low as 1 Family if you went the Gold + Barmaid route. How specific however.... I cannot say)
+* 4 Family - level 18 on floor 72 likely regardless
 
 </details>
 
