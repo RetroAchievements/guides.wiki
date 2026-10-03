@@ -414,11 +414,21 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 ## Enemies
 ### _**Gigantic Buddha**_
 
-**HP** - 89 - 132
+**HP** - >97
 
 **EXP** - 6,216
 
 **Critical** - 70
+
+***
+
+### _**Nano Buddha**_
+
+**HP** - essentially 1
+
+**EXP** - 6,216
+
+**Critical** - 50
 
 ***
 
@@ -429,16 +439,6 @@ Accurate Sword: will two-shot Shaolin 2s with Scroll of Attack
 **EXP** - 5,544 !!
 
 **Critical** - 63
-
-***
-
-### _**Nano Buddha**_
-
-**HP** - 1 - 25
-
-**EXP** - 6,216
-
-**Critical** - 50
 
 ***
 
@@ -516,9 +516,12 @@ outspeed holy at lvl 23
 
 **HP** - 
 
-**EXP** - 
+**EXP** - unsure, but I did level up off of her once
 
-**Critical** - 
+**Critical** - 120
+
+***
+
 safe to Blind
 Dragon shield will cut remaining spell damage. or just Magical Shield ?
 one atk scroll + x sleep
