@@ -176,7 +176,8 @@ _EQUIPMENT_ - Plastic Shield
 If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an Herb + Fire Scroll loop
 
 Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you  
-Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s    
+Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s
+
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
 
 ## _Exp Notes_  
@@ -464,7 +465,7 @@ Bio is not worth fighting and strangely hard to run from, though it has low accu
 
 Accurate Sword trivializes the next oh 30 floors (and is helpful against Nanos if you can hold onto it that long), but in my experience it has a lower drop rate than the Iceman's later on, and since you'll run into Sapphire soon you might as well commit to purposefully getting a Crowbar instead
 
-## _Exp Note(s)_  
+## _Exp Notes_  
 Shaolin & Spring will outspeed you until level 13 (floor 42). They can be Herb hogs
 
 *Level 13 on floor 42
@@ -757,7 +758,7 @@ Iceman's Sword is the best weapon in the game and will save many of your runs de
 If obtained, it lowers the need for Scrolls of Attack later, especially for the final boss. So if you don't get any, don't worry  
 If it's unable to get, Stainless will help a lot against a few of the remaining hassles. Any sword above that is nice and all but more of a nice bonus
 
-##_Exp Note(s)_##
+##_Exp Notes_##
 While Scam does give more exp here, I did not actively notice any shift in earlier level ups from fighting them (usually at max 2 fights)
 
 * Level 18 on floor 70 - 72
