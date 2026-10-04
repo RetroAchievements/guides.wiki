@@ -416,8 +416,8 @@ This may be the last set of floors you can get a Blind Scroll, which helps out a
 Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too
 
 ## _Exp Notes_  
-* Level 11 on floor 32/33
-* Level 12 on floor 37/38
+* Level 11 on floor 32
+* Level 12 on floor 37
 
 </details>
 
