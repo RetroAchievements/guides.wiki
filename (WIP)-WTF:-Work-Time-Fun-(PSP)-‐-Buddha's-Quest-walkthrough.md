@@ -180,7 +180,7 @@ Bronze Sword is not worth going for as it will not two-shot anyone early on in t
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
 
 ## _Exp Notes_  
-* Level 6 on floor 11/12
+* Level 6 on floor 11
 * Level 7 on floor 15
 
 </details>
