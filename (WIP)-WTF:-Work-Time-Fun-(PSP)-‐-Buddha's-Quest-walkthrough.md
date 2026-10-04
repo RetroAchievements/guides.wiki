@@ -142,6 +142,8 @@ If you kill 3 or more Golds, you should not kill a single Barmaid after reaching
 **EXP** - 126
 
 **Critical** - 14
+* w/ or w/o weapon: can take two hits after level 6
+* Can charge up for as much as 16 damage
 
 ~ ~ ~
 
@@ -178,6 +180,7 @@ Bronze Sword is not worth going for as it will not two-shot anyone early on in t
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
 
 ## _Exp Notes_  
+* Level 6 on floor 11/12
 * Level 7 on floor 15
 
 </details>
@@ -347,6 +350,9 @@ _EQUIPMENT_ - Plastic Shield, Iron Shield
 **Critical** - 40
 * w/ Metal Bat: will be two-shot after level 11 (floor 32)
 * w/ Bronze Sword + Scroll of Attack: can one-shot early on
+
+* Can charge up for as much as 39 damage
+
 ~ ~ ~
 
 ### **Drops**
@@ -378,8 +384,6 @@ _EQUIPMENT_ - Plastic Shield
 ***
 
 Not much to say about these floors. If you get a Metal Bat I would just fight everyone, unless your Herbs are low
-
-Do note that B Buddha 2 can charge up for as much as 39 damage
 
 This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s  
 Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too
