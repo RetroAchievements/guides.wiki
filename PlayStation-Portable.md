@@ -13,3 +13,4 @@ List of Guides (Alphabetical)
 |Silent Hill: Origins|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Origins)|[3927](https://retroachievements.org/game/3927)
 |SpongeBob's Truth or Square|[Full](SpongeBob's-Truth-or-Square-(PSP))|[18350](https://retroachievements.org/game/18350)|
 |Star Ocean: Second Evolution|[[m]](https://github.com/RetroAchievements/guides/wiki/Star-Ocean:-Second-Evolution-Missable-Achievements-Guide)|[3909](https://retroachievements.org/game/3909)|
+|WTF: Work Time Fun|[Minigame](https://github.com/RetroAchievements/guides/wiki/WTF:-Work-Time-Fun-(PSP)-%E2%80%90-Buddha's-Quest-walkthrough)|[2759](https://retroachievements.org/game/2759)|
