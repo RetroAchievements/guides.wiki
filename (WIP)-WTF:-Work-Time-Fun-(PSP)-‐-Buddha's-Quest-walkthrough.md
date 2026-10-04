@@ -629,7 +629,7 @@ _EQUIPMENT_ - Dragon Shield
 * w/ Metal Bat: takes 5 unguarded hits
 * w/ Crowbar/Accurate Sword: takes 4 unguarded hits
 * w/ Stainless Sword: takes 3 unguarded hits
-* w/ just about any weapon + Scroll of Attack: takes 2 unguarded hits
+* w/ I assume Metal Bat at least + Scroll of Attack: takes 2 unguarded hits
 
 ~ ~ ~
 
@@ -681,7 +681,7 @@ _EQUIPMENT_ - Stainless Sword
 
 **EXP** - 18,648
 
-**Critical** - 60  
+**Critical** - unsure  
 * Fire Scroll enough? Hell Fire definitely
 
 ~ ~ ~
