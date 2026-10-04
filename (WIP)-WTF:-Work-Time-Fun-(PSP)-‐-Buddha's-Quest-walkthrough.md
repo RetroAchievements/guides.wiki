@@ -79,7 +79,7 @@ _EQUIPMENT_ - Club
 
 **Critical** - 11
 
-* w/ Club: can still take 3 hits before reaching level 4 (floor 6/7)
+* w/ Club: can still take 3 hits before reaching level 4 (floor 6)
 
 ~ ~ ~
 
@@ -97,7 +97,7 @@ _ITEMS_ - Herb, Antidote Herb, Sleep Scroll
 
 **Critical** - 9
 
-* w/ Club: can one-shot after level 4 (floor 6)
+* w/ or w/o Club: can one-shot after level 4 (floor 6)
 
 ~ ~ ~
 
