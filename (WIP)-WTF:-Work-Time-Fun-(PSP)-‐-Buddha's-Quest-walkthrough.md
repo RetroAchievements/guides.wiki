@@ -585,7 +585,7 @@ Sapphires will always outspeed you unless you find enough rare Buddhas to reach 
 Barmaid 2s can put you to Sleep & Hell Fire you twice if not thrice. You'll either have to hope she won't do that, that you kept a Fire Scroll with you this whole time, or just Sleep her. I would run from her until you get a Crowbar after level 15 (floor 53) or can ambush her; she will not prevent you but can ambush you herself  
 Magical Shield will cut her Scrolls in half; the only other enemy this will work on is the final boss, as this only affects Scrolls and not spells
 
-Yakuza drop Sleep so you can Sleep them to get another sometimes. Recall the Yakuza / Scam Exploit from earlier (assuming it's earlier in the guide)
+Yakuza drop Sleep so you can Sleep them to get another sometimes. Recall the Yakuza / Scam steal exploit from earlier
 
 ## _Exp Notes_  
 * Level 14 on floor 53
