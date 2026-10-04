@@ -327,9 +327,9 @@ Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if 
 ## _Exp Notes_
 If you've killed only Vipers: 2 Barmaids are fine to kill; one will not delay reaching level 9 (floor 23), but one more after floor 23 will delay level 10 to floor 29. The route will even out on floor 32
 
-****-> Conflicting Evidence Alert <-**** (it's hard to keep track of any of this or remember which one is true. I assume the bottom one)  
+****-> Conflicting Evidence Alert <-**** (it's hard to keep track of any of this or remember which one is true. I assume the bottom one is correct)  
 If you've killed any Golds: 1 Barmaid before floor 23 will delay level 9 to floor 24, but will even out at floor 28; 1 Barmaid after level 9 (floor 23) will delay level 10 to floor 29. The route will even out on floor 32  
-4 Golds + 1 Barmaid after floor 23 level up = normal level up at 28  
+4 Golds + 1 Barmaid after reaching level 9 (floor 23): normal level up at 28  
 
 * A level up on floor 29 will sometimes make the Guard boss outspeed you !!
 
@@ -488,7 +488,7 @@ _ITEMS_ - Good Herb, Blind Scroll(?), Sleep Scroll
 
 Shaolin boss sometimes outspeeds, even on a magical run that gets here at level 13. Why is anyone's guess
 
-Bio is not worth fighting and strangely hard to run from, though it has low accuracy and can be two-shot with a Metal Bat. Antidote Shield is nice and all, but soon Barmaid 2 can drop a Magical Shield, and anyway it doesn't even prevent poison !!
+Bio is not worth fighting and strangely hard to run from, though it has low accuracy and can be two-shot with a Metal Bat. Antidote Shield is nice and all, but soon Barmaid 2 can drop a Magical Shield, and anyway it doesn't even prevent poison -_- (BuddhaFace no space)
 
 Accurate Sword trivializes the next oh 30 floors (and is helpful against Nanos if you can hold onto it that long), but in my experience it has a lower drop rate than the Iceman's later on, and since you'll run into Sapphire soon you might as well commit to purposefully getting a Crowbar instead
 
