@@ -101,21 +101,21 @@ _EQUIPMENT_ - Veneer Shield
 
 **Thing #5**: After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
 
+Sleep Scroll can help against many things early on: Bald CEO, the occasionally faster Shaolin boss, even the rare Herbless B Buddha
+
 As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes
 
 ## _Exp Notes_  
-* 1 Gold + 1 Viper before floor 7 - level 4 on floor 6  
+* 2 Vipers, or 1 Gold + 1 Viper before floor 7 - level 4 on floor 6  
 * 2 Golds before floor 7 - level 4 on floor 7  
+* Vipers only - level 5 on floor 9  
 * 1 - 4 Golds - level 5 & 6 on floors 10 & 11  
 * 5 Golds -  level 5 & 6 on floors 10 & 12  
 (All routes will even out by floor 15)
 
 If you kill 3 or more Golds, you should not kill a single Barmaid after reaching level 10 (floor 23) or you will delay the next few level ups by a floor until 37
 
-***
-
-Sleep scroll good for Shaolin boss
-
+**Exp Notes Note:** There are a few certain spots where being a higher level will let you outspeed those floors' enemies when you really want to; those being the levels listed with more than one floor listed. Otherwise it's a lot of cross-referencing numbers where I got a rare Buddha or two that pushes the floors back.... they're more in depth in the The Brave achievement page
 </details>
 
 ***
@@ -166,6 +166,9 @@ If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club
 Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you  
 Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s    
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
+
+## _Exp Notes_  
+* Level 7 on floor 15
 
 </details>
 
@@ -239,6 +242,11 @@ Mt. Poop is much more valuable & easier to deal with than Bald CEO - running fro
 Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares
 * Both drop Ceramic Sword which is the strongest weapon until Accurate / Crowbar
 
+Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23)
+* Seed Trivia: you will not outspeed a faster enemy if you use the Seed during a fight with them
+
+Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if you don't have a weapon / have a Bronze Sword
+
 ## _Exp Notes_
 If you've killed only Vipers: 2 Barmaids are fine to kill; one will not delay reaching level 9 (floor 23), but one more after floor 23 will delay level 10 to floor 29. The route will even out on floor 32
 
@@ -250,11 +258,10 @@ If you've killed any Golds: 1 Barmaid before floor 23 will delay level 9 to floo
 
 4 Barmaids (regardless of Viper count?) will delay level ups all the way to floor 49 and then I died while testing. In-game
 
-Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23)
-* Seed Trivia: you will not outspeed a faster enemy if you use the Seed during a fight with them
-
-Scrolls of Attack are fine to use to kill Rubys & Big Hairs in one less turn if you don't have a weapon / have a Bronze Sword
-
+tl;dr  
+* Level 8 on floor 20  
+* Level 9 on floor 23/24  
+* Level 10 on floor 28/29
 
 </details>
 
@@ -330,6 +337,10 @@ Do note that B Buddha 2 can charge up for as much as 39 damage
 This may be the last set of floors you can get a Blind Scroll, which helps out a lot on the Graffiti boss; excess are safe to use during the 40s  
 Same with Attack Scrolls - they can save you a turn on Spring fights if you have a Metal Bat, though they are helpful against Warriors too
 
+## _Exp Notes_  
+* Level 11 on floor 32/33
+* Level 12 on floor 37/38
+
 </details>
 
 ***
@@ -404,6 +415,9 @@ Accurate Sword trivializes the next oh 30 floors (and is helpful against Nanos i
 
 ## _Exp Note(s)_  
 Shaolin & Spring will outspeed you until level 13 (floor 42). They can be Herb hogs
+
+*Level 13 on floor 42
+*Level 14 on floor 48
 
 </details>
 
@@ -494,6 +508,9 @@ Magical Shield will cut her Scrolls in half; the only other enemy this will work
 
 Yakuza drop Sleep so you can Sleep them to get another sometimes. Recall the Yakuza / Scam Exploit from earlier (assuming it's earlier in the guide)
 
+## _Exp Notes_  
+* Level 14 on floor 53
+* Level 15 on floor 59
 </details>
 
 ***
@@ -570,10 +587,12 @@ I grew acclimated to just facetanking Warrior with Crowbar, despite how uncommon
 Hell Fire Scrolls are a last ditch usage in my mind, since he can guard to cut its damage in half, and they can be used to one-shot Shaolin 2s soon, or at best two-shot Scams
 
 ##_Exp Notes_##  
-Assuming you have had no floor deviations you will hopefully reach level 18 on floor 70, allowing you to outspeed Shaolin 2s safely
-Otherwise, Family's low exp here can push you as far back as floor 72 before leveling up:
-* 3 Family - level 18 on floor 71 (this can potentially be as low as 1 Family if you went the Gold + Barmaid route. How specific however.... I cannot say)
+Assuming you have had no floor deviations you will hopefully reach level 18 on floor 70, allowing you to outspeed Shaolin 2s safely  
+Otherwise, Family's low exp here can push you as far back as floor 72 before leveling up:  
+* 3 Family - level 18 on floor 71 (this can potentially be as low as 1 Family if you went the Gold + Barmaid route. How specific however.... I cannot say)  
 * 4 Family - level 18 on floor 72 likely regardless
+
+* Level 17 on floor 65
 
 </details>
 
@@ -651,6 +670,9 @@ If it's unable to get, Stainless will help a lot against a few of the remaining 
 ##_Exp Note(s)_##
 While Scam does give more exp here, I did not actively notice any shift in earlier level ups from fighting them (usually at max 2 fights)
 
+* Level 18 on floor 70 - 72
+* Level 19 on floor 75
+
 </details>
 
 ***
@@ -722,6 +744,9 @@ Nano has Micro's qualities: always outspeeds, can't run from I'm pretty sure. Re
 Blind Scrolls can secretly be very helpful for the final 10 floors: Big Wall hates them, Holy Moly can be largely prevented, and it can be pivotal for the final boss
 Also at this point, Gigantic, Holy Moly, and Tuna all have too few HP to warrant using a Scroll of Attack on them vs. just attacking them three times with a Stainless. Save one for the final boss, who you should absolutely be sure to heal up before
 
+## _Exp Notes_  
+* Level 20 on floor 81
+* Level 21 on floor 87
 </details>
 
 ***
@@ -813,6 +838,9 @@ Tuna can use a blizzard spell for 45 damage. Fish is meat is murder
 
 You just have to play as if nothing will crit you now. It's pretty much the only way through here. I Believe in You
 
+## _Exp Notes_  
+* Level 22 on floor 92
+* Level 23 on floor 97
 </details>
 
 ***
