@@ -7,20 +7,30 @@ _Complete the game a total of 30 times in Buddha's Quest [Other jobs can be take
 # Prologue
 
 Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.neoseeker.com/wtf/faqs/163753-a.html (ctrl + F "BUDA")  
-I had some long write-ups on the page for the first achievement up there ^ as well
 
-"I thought I had made sense of this" tangent continued from here: https://retroachievements.org/achievement/262234  
+***
+
+You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh"  
+(I started to believe there is a sort of psychic transmission of your fears being sent to the game in real-time. I may have been 20 completions deep by this point)
+
+On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an Expert, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe on the next floor from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
+
+I excluded how much $ enemies are worth because it's ultimately pointless. I (and the neoseeker guide) had to assume HP values for a lot of the enemies, and I don't remember every drop from every enemy exactly. There's a lot to be found in the game's memory should one know how to do that (I don't)
+
+If you're going for >1 completion I highly recommend fast-forwarding, muting, turning your head a lot, some sort of flash filter if those exist, and maintaining your physical & mental health through the most luck-filled game of chance I think has ever been created. It helps to not have a Wii classic controller that double-taps an input every once in a while; the S key on your keyboard will advance a menu if you need to know.
+
+***
+
+**Loss of Progress Warning**  
+You will get credit for a completion if you continue on to a new run after finishing, and even quitting a future run & seeing the paycheck, but you won't keep that progress unless you exit out of the minigame entirely as the game only autosaves at _that_ point and not at the paycheck. Someone I know had to complete this game 31 times lol (me)
+
+***
+
+"I thought I had made sense of this Thing" tangent (continued from here: https://retroachievements.org/achievement/262234 - I wrote up a lot more write-ups on this page if you need even more Buddha minutia)
+
 **Thing #3**: I thought how much exp you had _within a level_ affected whether or not you would outspeed or be outsped by bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever). But nope!
 
 **Thing #4**: I thought bosses alternated their speed; i.e. Shaolin slower, (Barmaid never slower so not factored in), Punk faster, Graffiti slower, etc. Nuh uh!
-
-
--- You will get credit for completion if you continue on to a new run after finishing, but you won't keep that credit unless you exit out the minigame entirely lol
-
-You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh"  
-(I believe there is a sort of psychic transmission of your fears being sent to the game in real-time, and it is not the delusion talking)
-
-On every level up you will add 5 to both your total & current HP. If you're low on resources, or are an ~Expert~, it is wise to time your level ups so your health rolls over the highest critical hit range of those floors' enemies, whether they are faster or not; i.e. a level up on the floor 20 Ruby boss while at 20 or more HP will keep you safe on the next floor from a potential (now faster than you) Ruby 24 damage crit, barring being ambushed of course.
 
 <details>
 <summary>
@@ -99,9 +109,9 @@ _EQUIPMENT_ - Veneer Shield
 ***
 ***
 
-**Thing #5**: After your first attempt, the first Stone will outspeed you for some unknown reason; the game secretly shuffles your speed stat maybe? This effect goes away if you die in the 30s or 40s and start yet another run (based on one single outcome I only noticed on my last completion). I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you, regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
+**Thing #5**: I had the thought that you will always be outsped by the Shaolin boss if the first Stone outspeeds you (which happens on a second concurrent attempt without leaving the minigame, for some reason), regardless of how far you get ahead in the exp route, but it was not the case the one time after I thought of it; I would still assume Shaolin will outspeed you on such runs, as I think there is some credence to outspeeding him on runs where you outspeed the first guy
 
-Sleep Scroll can help against many things early on: Bald CEO, the occasionally faster Shaolin boss, even the rare Herbless B Buddha
+Sleep Scroll can help against many things early on: Bald CEO, the occasionally faster Shaolin boss, even the rare Herb-less B Buddha
 
 As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes
 
@@ -232,6 +242,43 @@ _EQUIPMENT_ - Bronze Sword
 
 _ITEMS_ - Good Herb, Blind Scroll, Experience Seed
 
+***
+***
+
+## Rare Buddhas (only on floors 21, 31, 41, and 51)  
+### _**Mt. Poop Buddha**_
+
+**HP** - 4
+
+**EXP** - 6,300
+
+**Critical** - unsure
+* ^ Fire Scroll me ^
+
+~ ~ ~
+
+### **Drops**
+
+_ITEMS_ - Great Herb  
+_EQUIPMENT_ - Ceramic Sword
+
+***
+
+### _**Bald CEO Buddha**_
+
+**HP** - ~100
+
+**EXP** - 924
+
+**Critical** - 30
+* Takes way too many hits and is not worth it other than for super rare Scroll (which sucks)
+
+~ ~ ~
+
+### **Drops**
+
+_ITEMS_ - Great Herb(?), Double-Up Scroll  
+_EQUIPMENT_ - Ceramic Sword  
 ***
 ***
 
@@ -577,11 +624,50 @@ _ITEMS_ - Great Herb, Life Seed
 ***
 ***
 
+## Rare Buddhas (only on floors 61, 71, 81, and 91[?])  
+### _**Tech CEO Buddha**_
+
+**HP** - 165 - 204; I'd guess around 180
+
+**EXP** - 5,544
+
+**Critical** - 60  
+* w/ basically any weapon: something like 8+ hits
+
+~ ~ ~
+
+### **Drops**
+
+_ITEMS_ - Great Herb(?), Double-Up Scroll  
+_EQUIPMENT_ - Stainless Sword
+
+***
+### _**Compost Buddha**_
+
+**HP** - I'd assume 4 like his younger brother
+
+**EXP** - 18,648
+
+**Critical** - 60  
+* Fire Scroll enough? Hell Fire definitely
+
+~ ~ ~
+
+### **Drops**
+
+_ITEMS_ - Great Herb(?), Blessing Shield  
+_EQUIPMENT_ - Stainless Sword
+
+***
+***
+
 First big wall (no not the Buddha - he's later! :p ). If you have made it this far without a weapon.... I'd just reset man. it happens
  
 Worth Sleeping Punk boss as he can outspeed. Dragon Shield will cut his spells in half (13); will also cut Tuna's & the final boss' spells in half. Note: spells and not Scrolls~
 
 Worth fighting the Tech CEO as he can drop an early Stainless Sword, but soft-requires a Blind or Attack Scroll
+
+Compost Buddha can drop a Blessing Shield which will heal you 5 HP points every action, even running away, and I think it may share the Demon Shield's defense value. Perhaps the most helpful item one can get, but requires a Fire Scroll from a long time ago, and, as always, nothing is guaranteed in Buddha's Quest
 
 I grew acclimated to just facetanking Warrior with Crowbar, despite how uncommon it is to run from him and that he will always outspeed you unless you have a mystical early level 18 run. If sub-Crowbar then Scrolls of Attack are wiser, as Shaolin 2s will not be two-shot with a Scroll + Metal Bat  
 Hell Fire Scrolls are a last ditch usage in my mind, since he can guard to cut its damage in half, and they can be used to one-shot Shaolin 2s soon, or at best two-shot Scams
@@ -735,7 +821,7 @@ _EQUIPMENT_ - Stainless Sword
 ***
 
 Gigantic drops Sleep Scrolls and you could really use them soon. He can randomly outspeed you as well~ I would always go for the final hit instead of the safety heal, within reason ofc. He will always tank an Iceman crit (96 damage at level 21?)  
-This is purely anecdotal but I feel the Demon Shield lowers the enemies' crit chance. I had at least two runs through the ending without being crit, but then again I had several Shieldless runs do the same. Process it
+This is purely anecdotal but I feel the Demon Shield lowers the enemies' crit chance. I had at least two runs through the ending without being crit, but then again I had several Shield-less runs do the same. Process it
 
 Scam is not worth fighting at this point, and there is no way to outspeed him or the Yakuza from earlier, nor Yakuza's dog(?)
 
