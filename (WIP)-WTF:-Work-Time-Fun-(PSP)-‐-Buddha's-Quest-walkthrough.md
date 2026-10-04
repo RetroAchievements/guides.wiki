@@ -773,7 +773,8 @@ _EQUIPMENT_ - Dragon Shield
 
 **Critical** - 90
 * w/ Stainless Sword: should take 4 hits
-* w/ Stainless Sword + Scroll of Attack: should take 2 hits
+* w/ Stainless Sword + Scroll of Attack: should take 3 hits
+* w/ Demon's Rod / Buddha Slayer + Scroll of Attack: 2?
 ~ ~ ~
 
 ### **Drops**
@@ -806,7 +807,7 @@ You will outspeed them pretty late at level 23 (floor 97~). A Winter's Experienc
 
 Winter will be outsped at level 22 (floor 92). Don't underestimate even him
 
-Big Wall can guard but it will not raise his defense as he is slower. aww
+Big Wall is the best receiver of extra Scrolls. He can guard but it will not raise his defense as he is slower. aww
 
 Tuna can use a blizzard spell for 45 damage. Fish is meat is murder
 
@@ -824,25 +825,22 @@ You just have to play as if nothing will crit you now. It's pretty much the only
 
 **HP** - >324
 
-**EXP** - unsure, but I did level up off of her once
+**EXP** - unlisted, but I did level up off of her once
 
 **Critical** - 120
-
+* w/ Crowbar / Accurate Sword + Scroll of Attack: 6 hits
+* w/ Stainless Sword / Demon's Rod + Scroll of Attack: 5 hits
+* w/ Buddha Slayer + Scroll of Attack: 4 hits
+* w/ Iceman's Sword: 3 crits + 2 (or 3?) small hits
 ***
 ***
 
-safe to Blind
+Scrolls. Blind helps, Sleep is good, Attack is required
 
-Dragon shield will cut remaining spell damage. or just Magical Shield ?
+Dragon Shield will halve her 60 damage blizzard
 
-one atk scroll + x sleep
-
-or Iceman 3 crits and a few more hits
-
-imo don't fear its crit . but do fear Sleep
+Stay resolute. Do not fear its crit. but do fear Sleep
 
 Truly any run can make it - my 26th clear was with an Accurate Sword, a Scroll of Attack, and one(!) Great Herb. She stood around twice
-
-blizzard spell hits 60
 
 </details>
