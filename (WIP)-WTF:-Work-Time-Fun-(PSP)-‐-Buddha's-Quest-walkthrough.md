@@ -495,7 +495,7 @@ Accurate Sword trivializes the next oh 30 floors (and is helpful against Nanos i
 ## _Exp Notes_  
 Shaolin & Spring will outspeed you until level 13 (floor 42). They can be Herb hogs
 
-*Level 13 on floor 42
+*Level 13 on floor 42  
 *Level 14 on floor 48
 
 </details>
