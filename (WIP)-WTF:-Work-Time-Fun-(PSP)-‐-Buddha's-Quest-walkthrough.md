@@ -35,6 +35,31 @@ You will get credit for a completion if you continue on to a new run after finis
 <details>
 <summary>
 
+## Yakuza / Scam Buddha steal exploit </summary>  
+(Previously detailed on the The Brave achievement page, and actually documented previouslyer on the GameFAQs board if you check the Wayback Machine)
+
+First, you must have an unequipped sword or shield in your inventory with usable items (Scrolls, Herbs, Seeds) ahead of it. During an encounter with a Yakuza or Scam Buddha, when you use one of those items on the same turn that they happen to steal that unequipped item your inventory will update before your item use, which means you'll end up "consuming" the item that was directly under the item you picked. You still get the effects of the item you picked, and you keep the item you went to use but did not actually consume. If the "consumed" item was another item, that item will be gone, but if it was a currently equipped sword or shield, you will keep the stats of that sword or shield despite it now being removed from your inventory. For example,
+1. * Use a Good Herb that is directly above your equipped Metal Bat
+2. * Yakuza steals a Bronze Sword earlier in your inventory
+3. * You will "consume" the Metal Bat while keeping the Good Herb untouched
+4. * You will still do Metal Bat damage while not actually having one in your inventory anymore  
+(The textbox will say you used the item you end up losing, or in the case of you using the last item in the inventory, "playername used the (null)!".
+With the (null)'d item, you can't select the last item slot at all until you get a new item, but nothing special seems to happen with that item afterwards. So no infinite herb glitch at this moment)
+
+You can free up a space in your inventory this way and fill it up with no side effects. Once you equip a new sword or shield things will return to normal; there's no secret weapon-stacking move at least for now
+
+Most importantly.... it does mean the Drop All Brave title is technically possible....  
+[As shown here!](https://youtu.be/nTVZwW8YgWo)  
+I had an Iceman's Sword stolen in the 70s earlier in the run and discarded all other equipment; this title will not unlock if there is any piece of equipment in your inventory, equipped or not - usable items only.  
+(Cheebala is a nickname I give my dog Archie ♥)
+
+</details>
+
+***
+
+<details>
+<summary>
+
 # Floors 1 - 9 </summary>
 ## Enemies
 ### _**Stone Buddha**_
