@@ -38,6 +38,8 @@ You will get credit for a completion if you continue on to a new run after finis
 ## Yakuza / Scam Buddha steal exploit </summary>  
 (Previously detailed on the The Brave achievement page, and actually documented previouslyer on the GameFAQs board if you check the Wayback Machine)
 
+[Demonstration](https://youtu.be/2UbiDOznHS8)
+
 First, you must have an unequipped sword or shield in your inventory with usable items (Scrolls, Herbs, Seeds) ahead of it. During an encounter with a Yakuza or Scam Buddha, when you use one of those items on the same turn that they happen to steal that unequipped item your inventory will update before your item use, which means you'll end up "consuming" the item that was directly under the item you picked. You still get the effects of the item you picked, and you keep the item you went to use but did not actually consume. If the "consumed" item was another item, that item will be gone, but if it was a currently equipped sword or shield, you will keep the stats of that sword or shield despite it now being removed from your inventory. For example,
 1. * Use a Good Herb that is directly above your equipped Metal Bat
 2. * Yakuza steals a Bronze Sword earlier in your inventory
@@ -315,7 +317,7 @@ _EQUIPMENT_ - Ceramic Sword
 Ruby boss will always be outsped, but future Rubys will outspeed you until level 10 (floor 28).
 
 With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; it's not necessarily worth using all resources healing during a Ruby, and if you get a Metal Bat from the boss I would not bother Pooping  
-Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but otherwise even with a Scroll of Attack you will only ever do 1 damage normally  
+Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but regardless of weapon and even with a Scroll of Attack you will only ever do 1 damage normally  
 Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares
 * Both drop Ceramic Sword which is the strongest weapon until Accurate / Crowbar
 
@@ -677,7 +679,7 @@ _EQUIPMENT_ - Stainless Sword
 ***
 ### _**Compost Buddha**_
 
-**HP** - I'd assume 4 like his younger brother
+**HP** - 4
 
 **EXP** - 18,648
 
