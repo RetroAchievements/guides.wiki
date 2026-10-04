@@ -10,6 +10,8 @@ Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.n
 
 ***
 
+[Here's a full run I did back in March](https://youtu.be/4749BK6V5wA) before I had committed to some of the ideas below (I played the 20s less safely, had no Blind Scroll for Graffiti boss and actively fought other Graffitis, had no Sleep Scroll for the final boss). Just goes to show that anything can happen. Flashing lights warning of course
+
 You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh"  
 (I started to believe there is a sort of psychic transmission of your fears being sent to the game in real-time. I may have been 20 completions deep by this point)
 
@@ -267,7 +269,7 @@ _EQUIPMENT_ - Bronze Sword
 **EXP** - 273
 
 **Critical** - 15
-
+* w/ Ceramic Sword: will(?) be one-shot
 ~ ~ ~
 
 ### **Drops**
