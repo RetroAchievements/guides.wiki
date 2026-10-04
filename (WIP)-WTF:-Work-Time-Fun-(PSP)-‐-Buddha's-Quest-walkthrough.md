@@ -608,6 +608,7 @@ Yakuza drop Sleep so you can Sleep them to get another sometimes. Recall the Yak
 **Critical** - 55
 * w/ Metal Bat: will be three-shot
 * w/ Stainless Sword: can be two-shot
+
 ~ ~ ~
 
 ### **Drops**
