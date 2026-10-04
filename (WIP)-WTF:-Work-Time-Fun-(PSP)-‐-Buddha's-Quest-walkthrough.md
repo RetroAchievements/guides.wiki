@@ -476,6 +476,7 @@ _EQUIPMENT_ - Antidote Shield
 * w/ Metal Bat: will take two hits after level 14 (floor 48)
 * w/ Metal Bat & Scroll of Attack: will one-shot
 * w/ Ceramic Sword: will two-shot
+
 ~ ~ ~
 
 ### **Drops**
