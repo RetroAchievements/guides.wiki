@@ -1000,5 +1000,6 @@ Stay resolute. Do not fear its crit. but do fear Sleep
 
 Truly any run can make it - my 26th clear was with an Accurate Sword, a Scroll of Attack, and one(!) Great Herb. She stood around twice
 
-<img src= "https://imgur.com/lkTwm0b">
+<img width="1647" height="377" alt="f eat" src="https://github.com/user-attachments/assets/4c8eecf5-3000-4129-90dc-7f3da9b498c5" />
+
 </details>
