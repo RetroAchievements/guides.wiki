@@ -93,7 +93,7 @@ _EQUIPMENT_ - Veneer Shield
 
 ### **Drops**
 
-_ITEMS_ - Herb, Good Herb  
+_ITEMS_ - Herb, Good Herb(? yep he's already forgotten)  
 _EQUIPMENT_ - Club
 
 ***
