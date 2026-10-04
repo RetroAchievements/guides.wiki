@@ -1,7 +1,7 @@
 # 1) Introduction
 
 **The Nekomura no Hitobito: Pug Daikan no Akugyou Zanmai** is the 116th game in the Simple 2000 series. As a Japan-only budget title, information online is minimal - the best thing that's been found is a Japanese page archived by the Wayback Machine: https://web.archive.org/web/20231002203519/http://gamepukka.com/g054_nekomura.html. <br>
-As this may not be a permanent source, I've reproduced its contents here, along with notes of my own.
+As this may not be a permanent source, I've reproduced its contents here, modified with notes of my own.
 
 This guide was pieced together by [rozhestvensky](https://retroachievements.org/user/rozhestvensky) - feel free to PM with any questions.
 
@@ -9,7 +9,7 @@ This guide was pieced together by [rozhestvensky](https://retroachievements.org/
 
 # 2) Menus and Translations
 
-The gameplay is not super-deep, so you don't need to understand Japanese to make your way through it. Here are some basic menu translations.
+The gameplay is not super deep, so you don't need to understand Japanese to make your way through it. Here are some basic menu translations.
 
 When you start the game, the title screen offers you some standard options:<br>
 ![Title Screen](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/title%20screen.png?raw=true)
@@ -94,7 +94,7 @@ _Earn 100 titles in Hero 30 mode_
 
 # 5) Cat-alog Completion
 
-When your cats defeat an enemy, it will receive an entry in the **Enemy Cat-alog**. Its name will show above its picture/animation on the left; the right page will show how many times you've beaten this enemy, what Materials it can drop upon defeat, and some flavor text at the bottom. The "Levels" column tells you where you can find this enemy - you probably won't need to track many down to complete this Cat-alog, but you may need to grind out a few Material drops for synthesizing things for other Cat-alogs.
+When your cats defeat an enemy, it will receive an entry in the **Enemy Cat-alog**. Its name will show above its picture/animation on the left; the right page will show how many times you've beaten this enemy, what Materials it can drop upon defeat, and some flavor text at the bottom. The "Levels" column tells you where you can find this enemy - you probably won't need to track many down to complete this Cat-alog, but you may need to grind out a few Material drops to synthesize things for other Cat-alogs.
 | Page | Row | Name | Drops | Levels |
 | :-:  | :-: | :--  | :--   | :--    |
 | 1 | 1 | Red Demon | Excellent Chinese Cabbage<br>Spider Web<br>Some Kind of Fur | PP, TM, FC, EV | 
@@ -133,7 +133,7 @@ _Record every enemy in the Enemy Cat-alog_
 </pre></big><br><br>
 
 
-The **Material Cat-alog** is populated when your cats carry an object out of the level. Each entry shows the material's name and picture on the left page, while the right page shows how many of this material you've collected, what elements it provides for synthesis, plus some flavor text in the box at the bottom. As before, "Levels" indicates where this object can be found (not including as drops from an enemy), and "Cats" indicates how many cats you'll need to carry it away.
+The **Material Cat-alog** is populated when your cats carry an object out of the level. Each entry shows the material's name and picture on the left page, while the right page shows how many of this material you've collected, what elements it provides for synthesis, plus some flavor text in the box at the bottom. As before, "Levels" indicates where this object can be found (not including enemy drops), and "Cats" indicates how many cats you'll need to carry it away.
 | Page | Row | Name | Elements | Levels | Cats | 
 | :-:  | :-: | :--  | :--      | :--    | :--  |
 | 1 | 1 | Rag Doll | 1x Memory | TM, VotWH | 20 | 
@@ -227,24 +227,24 @@ When a material is collected from a level, it's automatically converted to its c
 | 1-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/115adcfc-363d-4c54-a26d-3709d0951170" /> | Iron | 
 | 1-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/9461aad8-dcb9-4191-8277-ec67504d97be" /> | Fur | 
 | 2-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/5e4f9c8d-d58b-47c3-8373-a78325f4dff7" /> | Glass | 
-| 2-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/ed472fd9-1dd8-4908-b6d9-319638e16bd7" /> | Plastic | Grab Kiddie Pools while gathering Erekuris | 
+| 2-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/ed472fd9-1dd8-4908-b6d9-319638e16bd7" /> | Plastic | Grab Kiddie Pools while gathering Erekiterus | 
 | 2-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/6b3afd81-45fa-41c5-8a55-c51cb2180991" /> | Soil | Oiwa near lower-right exit of Twilight Mountain | 
 | 2-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4c09cc73-e485-43df-865d-2ab462cc35ef" /> | Flowers | 
-| 2-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/2baf1253-19c4-4bf3-ac32-1bb36611ae41" /> | Water | Grab Kiddie Pools while gathering Erekuris | 
+| 2-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/2baf1253-19c4-4bf3-ac32-1bb36611ae41" /> | Water | Grab Kiddie Pools while gathering Erekiterus | 
 | 3-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4b796141-a652-4e47-bbe5-87c4a4e1fd99" /> | Fire | Goma near Fishy Castle entrance | 
 | 3-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/36fb1de0-3ea3-4b84-a772-fe421259dde7" /> | Ice | Snowman near Everfrost Village entrance | 
-| 3-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/b65a1826-a0dc-4637-9bd1-d3486306f11f" /> | Electricity | Not quick - Erekuris in Fishy Castle | 
+| 3-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/b65a1826-a0dc-4637-9bd1-d3486306f11f" /> | Electricity | Not quick - Erekiterus in the lower-left of Fishy Castle | 
 | 3-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/f912721b-0d9a-4fde-989c-bc9de7935b5c" /> | Rice | 
 | 3-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4cb04390-045c-43ed-b8dc-0d82fd00b25d" /> | Vegetables | 
 | 4-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4f69c39d-3ead-4702-9334-18f92b09936e" /> | Fish | Raised walkway across from Fishy Castle entrance | 
-| 4-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/0c61d61d-6be1-448a-aab1-9b478fea6ee8" /> | Meat | Defeat enemies while gathering Erekuris | 
+| 4-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/0c61d61d-6be1-448a-aab1-9b478fea6ee8" /> | Meat | Defeat enemies while gathering Erekiterus | 
 | 4-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/69cb3db5-8816-49ba-9981-a3b648823a20" /> | Egg | 
 | 4-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/aaa2e13c-0b90-45b1-ae82-ef0356e3fe4f" /> | Seasoning | 
 | 4-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/ad3059c6-3b56-479a-a0ea-890f00bb00c8" /> | Powder | Pine Flower in Peaceful Prairie near the locked door | 
 | 5-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/d76a6e38-fc75-4b87-8dce-5d4facfd36d6" /> | Nail | 
 | 5-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/77ca601d-1dfa-4f0f-97e7-8a64610b694b" /> | Thread | 
 | 5-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/dad9e41e-8feb-4e57-8864-a0dd9866bb81" /> | Gear | 
-| 5-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/69c897a7-d47b-4cf3-9eee-91593f524f12" /> | Square Mold | Get some from Erekuris, then TODO! | 
+| 5-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/69c897a7-d47b-4cf3-9eee-91593f524f12" /> | Square Mold | Get some from Erekiterus, then TODO! | 
 | 5-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/fd4ce3a1-5c0a-4f37-bc01-edfaf556cec3" /> | Circle Mold | Snowman near Everfrost Village entrance | 
 | 6-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/d672313b-96ab-4463-9232-5fdf911b70b5" /> | Triangle Mold | Fight the Small Monkey for Igaguri drops near the Twilight Mountain entrance | 
 | 6-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/c2658767-e2ca-4112-9f1c-b436e8dcc6d2" /> | Black Color | 
