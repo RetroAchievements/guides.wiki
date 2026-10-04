@@ -37,7 +37,8 @@ The **Synthesis** menu lets you combine raw materials into food or furniture:<br
 ![Synthesis](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003191827.png?raw=true)
 
 Food can be carried into levels and consumed with R1, but otherwise these are only useful for filling up the Cat-alogs. Pressing Triangle will open up a "cheat sheet", showing you the exact combinations required to create each item. It starts out completely empty, but if you collect all of the scrolls in each level, the whole thing will be filled out for you:<br>
-![Empty Cheat Sheet](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003195414.png?raw=true)![Filled Cheat Sheet](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003195514.png?raw=true)
+![Empty Cheat Sheet](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003195414.png?raw=true)![Filled Cheat Sheet](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003195514.png?raw=true)<br>
+Once you have a recipe on the cheat sheet, just press Circle to auto-add its ingredients, then Start to synthesize the item.
 
 The **Cat-alog** menu shows the five different lists you'll need to fill out for achievements:<br>
 ![Cat-alogs](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/Simple%202000%20Series%20Vol.%20116%20-%20The%20Neko-Mura%20no%20Ninnin%20-%20Pagu%20Daikan%20no%20Akugyou%20Sanmai_SLPS-20493_20261003191846.png?raw=true)
@@ -96,33 +97,33 @@ _Earn 100 titles in Hero 30 mode_
 When your cats defeat an enemy, it will receive an entry in the **Enemy Cat-alog**. Its name will show above its picture/animation on the left; the right page will show how many times you've beaten this enemy, what Materials it can drop upon defeat, and some flavor text at the bottom. The "Levels" column tells you where you can find this enemy - you probably won't need to track many down to complete this Cat-alog, but you may need to grind out a few Material drops for synthesizing things for other Cat-alogs.
 | Page | Row | Name | Drops | Levels |
 | :-:  | :-: | :--  | :--   | :--    |
-| 1 | 1 | Red Demon | 
-| 1 | 2 | Blue Demon | 
-| 1 | 3 | Black Demon | 
-| 1 | 4 | Picohan Red Demon | 
-| 1 | 5 | Pico Hammer Blue Demon | 
-| 1 | 6 | Pico Hammer Black Demon | 
-| 1 | 7 | Ghost Fox | 
-| 2 | 1 | Red Fox | 
-| 2 | 2 | Demon Fox | 
-| 2 | 3 | Chagama Tanuki | 
-| 2 | 4 | Green Tanuki | 
-| 2 | 5 | Golden Tanuki | 
-| 2 | 6 | Little Monkey | 
-| 2 | 7 | Boss Monkey | 
-| 3 | 1 | Great Monkey | 
-| 3 | 2 | Half-Murloc |
-| 3 | 3 | Half-Murloc Guard | 
-| 3 | 4 | Elite Half-Murloc |
-| 3 | 5 | Snow Child |
-| 3 | 6 | Snow Girl | 
-| 3 | 7 | Ghost | 
-| 4 | 1 | Fireball Ghost | 
-| 4 | 2 | Ghost King | 
-| 4 | 3 | Boss Demon | 
-| 4 | 4 | Great Yokai | 
-| 4 | 5 | Squid Meka | 
-| 4 | 6 | Pug Magistrate | 
+| 1 | 1 | Red Demon | Excellent Chinese Cabbage<br>Spider Web<br>Some Kind of Fur | PP, TM, FC, EV | 
+| 1 | 2 | Blue Demon | Excellent Chinese Cabbage<br>Spider Web<br>Fluffy Fur | PP, TM, FC, EV | 
+| 1 | 3 | Black Demon | Excellent Chinese Cabbage<br>Kiddie Pool<br>Super Fur | all levels | 
+| 1 | 4 | Picohan Red Demon | Excellent Chinese Cabbage<br>Spider Web | PP | 
+| 1 | 5 | Pico Hammer Blue Demon | Excellent Chinese Cabbage<br>Spider Web | PP, FC | 
+| 1 | 6 | Pico Hammer Black Demon | Excellent Chinese Cabbage<br>Chibi Toys | PP, EV, VotWH | 
+| 1 | 7 | Ghost Fox | Persimmon<br>Twig | PP, FC, EV, VotWH | 
+| 2 | 1 | Red Fox | Karami Grass<br>Kanmi Grass<br>Pine Grass | PP, TM, FC, EV | 
+| 2 | 2 | Demon Fox | Rice Bale<br>Square Radish<br>High-quality Loin | TM, FC, VotWH | 
+| 2 | 3 | Chagama Tanuki | Golden Rice Ear<br>Rice Bale | PP, TM, FC | 
+| 2 | 4 | Green Tanuki | Golden Rice Ear<br>Rice Bale | PP, TM, FC, EV | 
+| 2 | 5 | Golden Tanuki | Golden Rice Ear<br>Rice Bale | all levels | 
+| 2 | 6 | Little Monkey | Persimmon<br>Igaguri<br>Campfire | TM | 
+| 2 | 7 | Boss Monkey | Persimmon<br>Igaguri<br>Campfire | TM | 
+| 3 | 1 | Great Monkey | Persimmon<br>Igaguri<br>Cannon | TM | 
+| 3 | 2 | Half-Murloc | Loin<br>Top Loin<br>Moisture Rock | FC | 
+| 3 | 3 | Half-Murloc Guard | Loin<br>Top Loin<br>Moisture Rock | FC | 
+| 3 | 4 | Elite Half-Murloc | Top Loin<br>High-quality Loin<br>Moisture Rock | FC | 
+| 3 | 5 | Snow Child | Snowman | EV | 
+| 3 | 6 | Snow Girl | Snowman<br>Rag Doll | EV | 
+| 3 | 7 | Ghost | Twig<br>Campfire<br>Love Letter | VotWH | 
+| 4 | 1 | Fireball Ghost | Twig<br>Campfire<br>Beetle | VotWH | 
+| 4 | 2 | Ghost King | Twig<br>Campfire<br>Deer Scare | VotWH | 
+| 4 | 3 | Boss Demon | - | TM, EV | 
+| 4 | 4 | Great Yokai | - | VotWH | 
+| 4 | 5 | Squid Meka | - | FC | 
+| 4 | 6 | Pug Magistrate | - | Magistrate's house |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292602.png">
 
@@ -261,38 +262,38 @@ When a material is collected from a level, it's automatically converted to its c
 The **Food Cat-alog** will fill out as you synthesize edible items. All of the combinations will be revealed as you collect the secret scrolls across the levels, so no guessing should be required. You will likely need to revisit levels to collect more materials for their elements, however. A list of all elements and their amounts required for synthesis is below the Cat-alog list.
 | Page | Row | Name | Elements | 
 | :-:  | :-: | :--  | :--      |
-| 1 | 1 |
-| 1 | 2 |
-| 1 | 3 |
-| 1 | 4 |
-| 1 | 5 |
-| 1 | 6 |
-| 1 | 7 |
-| 2 | 1 |
-| 2 | 2 |
-| 2 | 3 |
-| 2 | 4 |
-| 2 | 5 |
-| 2 | 6 |
-| 2 | 7 |
-| 3 | 1 |
-| 3 | 2 |
-| 3 | 3 |
-| 3 | 4 |
-| 3 | 5 |
-| 3 | 6 |
-| 3 | 7 |
-| 4 | 1 |
-| 4 | 2 |
-| 4 | 3 |
-| 4 | 4 |
-| 4 | 5 |
-| 4 | 6 |
-| 4 | 7 |
-| 5 | 1 |
-| 5 | 2 |
-| 5 | 3 |
-| 5 | 4 |
+| 1 | 1 | Onigiri | 1x Rice<br>1x Triangle Mold | 
+| 1 | 2 | Mochi | 1x Rice<br>1x Square Mold<br>1x White Color<br>1x Soft | 
+| 1 | 3 | Sake | 1x Rice<br>1x Strong | 
+| 1 | 4 | Tofu | 1x Vegetables<br>1x Square Mold<br>1x White Color | 
+| 1 | 5 | Sencha | 1x Water<br>1x Vegetables | 
+| 1 | 6 | Tororo Soup | 1x Vegetables<br>1x White Color | 
+| 1 | 7 | Kashiwamochi | 1x Rice<br>1x Vegetables<br>1x White Color<br>1x Soft | 
+| 2 | 1 | Fugusashi | 4x Fish | 
+| 2 | 2 | Sea Bream Rice | 1x Rice<br>1x Fish | 
+| 2 | 3 | Sushi | 1x Wood<br>1x Rice<br>1x Fish | 
+| 2 | 4 | Konpeito | 1x Seasoning<br>1x Circle Mold<br>1x Triangle Mold | 
+| 2 | 5 | Dengaku | 1x Wood<br>1x Vegetables | 
+| 2 | 6 | Tokoroten | 1x Vegetables<br>1x Thread | 
+| 2 | 7 | Salt-grilled Swordfish | 1x Fire<br>2x Fish | 
+| 3 | 1 | Assorted Hairy Crab | 1x Fur<br>1x Fish | 
+| 3 | 2 | Shaved Ice | 1x Ice<br>1x Triangle Mold<br>1x Red Color | 
+| 3 | 3 | Sesame Rice Ball | 1x Rice<br>1x Seasoning<br>1x Triangle Mold | 
+| 3 | 4 | Grilled Eel | 1x Fire<br>1x Fish<br>1x Seasoning | 
+| 3 | 5 | Shishinabe | 1x Fire<br>1x Seasoning<br>1x Meat | 
+| 3 | 6 | Tamagoyaki | 1x Egg<br>1x Seasoning | 
+| 3 | 7 | Yakiimo | 1x Fire<br>1x Vegetables | 
+| 4 | 1 | Shiratama | 1x Powder<br>1x White Color<br>1x Soft | 
+| 4 | 2 | Udon | 1x Powder<br>1x Thread<br>1x Strong | 
+| 4 | 3 | Zaru Soba | 1x Powder<br>1x Thread | 
+| 4 | 4 | Dumpling | 1x Seasoning<br>1x Powder<br>1x Soft | 
+| 4 | 5 | Yakiniku | 1x Fire<br>1x Meat | 
+| 4 | 6 | Boiled Eggs | 1x Water<br>1x Egg<br>1x Circle Mold | 
+| 4 | 7 | Tsukimi Udon | 1x Egg<br>1x Powder<br>1x Thread<br>1x Strong | 
+| 5 | 1 | Manju | 1x Rice<br>1x Egg<br>1x Powder | 
+| 5 | 2 | Horsetail Tempura | 1x Flowers<br>1x Powder | 
+| 5 | 3 | Shrimp Tempura | 1x Fish<br>1x Egg<br>1x Powder | 
+| 5 | 4 | Umeboshi | 1x Red Color<br>1x Memory | 
 
 | Element | Name | # for Food Cat-alog |
 | :-:     | :--  | :-:                 |
