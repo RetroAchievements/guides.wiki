@@ -688,8 +688,8 @@ _EQUIPMENT_ - Stainless Sword
 
 ### **Drops**
 
-_ITEMS_ - Great Herb(?), Blessing Shield  
-_EQUIPMENT_ - Stainless Sword
+_ITEMS_ - Great Herb(?)  
+_EQUIPMENT_ - Blessing Shield
 
 ***
 ***
