@@ -209,6 +209,8 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 #### Wildernest ####
 
+<img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> [Happy Flower <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Badges_padTop/HappyFlower.png" height="25px">] On the balcony of the rightmost house in the west half.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch3-4 - Wildernest 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-4 - Wildernest 2.png"></a><br />
+
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Inside Sunbrero's house in the east half of Wildernest.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch3-4 - Wildernest 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-4 - Wildernest 1.png"></a><br />
 
 
