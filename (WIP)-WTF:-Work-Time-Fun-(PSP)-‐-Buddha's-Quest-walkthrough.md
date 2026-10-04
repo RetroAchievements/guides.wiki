@@ -43,8 +43,8 @@ First, you must have an unequipped sword or shield in your inventory with usable
 2. * Yakuza steals a Bronze Sword earlier in your inventory
 3. * You will "consume" the Metal Bat while keeping the Good Herb untouched
 4. * You will still do Metal Bat damage while not actually having one in your inventory anymore  
-(The textbox will say you used the item you end up losing, or in the case of you using the last item in the inventory, "playername used the (null)!".
-With the (null)'d item, you can't select the last item slot at all until you get a new item, but nothing special seems to happen with that item afterwards. So no infinite herb glitch at this moment)
+* The textbox will say you used the item you end up losing, or in the case of you using the last item in the inventory, "playername used the (null)!".
+With the (null)'d item, you can't select the last item slot at all until you get a new item, but nothing special seems to happen with that item afterwards. So no infinite herb glitch at this moment
 
 You can free up a space in your inventory this way and fill it up with no side effects. Once you equip a new sword or shield things will return to normal; there's no secret weapon-stacking move at least for now
 
@@ -200,7 +200,8 @@ _EQUIPMENT_ - Plastic Shield
 
 If you've killed >1 Gold: I would run from a floor 12 Gal unless you have a Club to two-shot them, as you might get stuck in an Herb + Fire Scroll loop
 
-Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you  
+Once you're at level 6 & 42 HP you can safely Good Herb and tank a few Fires. At 20 HP & under I would run from Gals to more safely heal during B Buddhas - or even tank a hit from him and heal up afterwards - as you may keep more Herbs that way (rember the loop). You should never fail to run from a Gal, but B Buddha can prevent you; both can rarely ambush you
+
 Bronze Sword is not worth going for as it will not two-shot anyone early on in the 20s
 
 Fire Scrolls are high value; if you're low on Herbs I wouldn't fault you for using it on even the Ruby boss. They are not always necessary to use on the Guard boss in case you find a Scroll of Attack along the way
