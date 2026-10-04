@@ -591,7 +591,10 @@ Otherwise, Family's low exp here can push you as far back as floor 72 before lev
 **EXP** - 4,872
 
 **Critical** - 70
-
+* w/ Metal Bat: takes 5 hits
+* w/ Crowbar: takes 4 hits
+* w/ Stainless Sword: takes 3 hits
+* w/ Crowbar at least? + Scroll of Attack: takes 2 hits
 ~ ~ ~
 
 ### **Drops**
@@ -626,7 +629,8 @@ _EQUIPMENT_ - Iceman's Sword
 **EXP** - 5,544 !!
 
 **Critical** - 63
-
+* w/ Iceman's Sword (without crits): takes three hits
+* w/ whatever can do 30 damage + 1 Hell Fire Scroll: he dead
 ~ ~ ~
 
 ### **Drops**
@@ -640,7 +644,7 @@ _EQUIPMENT_ - Stainless Sword
 Graffiti boss can outspeed you, nonsensically  
 Future ones will always be outsped, and can be run from 94/95 times, but can 2/97 times ambush you. I think it's worth fighting them if you surprise them
 
-Iceman's Sword is the best weapon in the game and will save many of your runs despite it being one more layer of luck surrounding the Buddha's Quest onion  
+Iceman's Sword is the best weapon in the game and will save many of your runs despite it being one more layer of luck surrounding the Buddha's Quest onion. It has the Shaolins' crit rate, though its normal hits are a little less than Stainless (e.g. 28ish vs. mid-30s against Holy Moly Buddhas). Very high value
 If obtained, it lowers the need for Scrolls of Attack later, especially for the final boss. So if you don't get any, don't worry  
 If it's unable to get, Stainless will help a lot against a few of the remaining hassles. Any sword above that is nice and all but more of a nice bonus
 
@@ -663,7 +667,7 @@ While Scam does give more exp here, I did not actively notice any shift in earli
 **EXP** - 6,216
 
 **Critical** - 70
-
+* w/ Iceman's Sword (without crits): takes 3 hits; might work with Crowbar?
 ~ ~ ~
 
 ### **Drops**
@@ -697,7 +701,7 @@ _EQUIPMENT_ - Demon's Rod
 **EXP** - 5,544 !!
 
 **Critical** - 63
-
+* w/ Demon's Rod?: takes three hits
 ~ ~ ~
 
 ### **Drops**
@@ -708,11 +712,15 @@ _EQUIPMENT_ - Stainless Sword
 ***
 ***
 
-don't bother with Scam
+Gigantic drops Sleep Scrolls and you could really use them soon. He can randomly outspeed you as well~ I would always go for the final hit instead of the safety heal, within reason ofc. He will always tank an Iceman crit (96 damage at level 21?)  
+This is purely anecdotal but I feel the Demon Shield lowers the enemies' crit chance. I had at least two runs through the ending without being crit, but then again I had several Shieldless runs do the same. Process it
 
-Nano always outspeeds. great herb before you reach 51 hp
+Scam is not worth fighting at this point, and there is no way to outspeed him or the Yakuza from earlier, nor Yakuza's dog(?)
 
-Gigantic drops sleep andyou need a lot. imo always go for the final hit instead of safety heal (while within safety hp range vs nano ofc)
+Nano has Micro's qualities: always outspeeds, can't run from I'm pretty sure. Remember to heal past Gigantic's 70
+
+Blind Scrolls can secretly be very helpful for the final 10 floors: Big Wall hates them, Holy Moly can be largely prevented, and it can be pivotal for the final boss
+Also at this point, Gigantic, Holy Moly, and Tuna all have too few HP to warrant using a Scroll of Attack on them vs. just attacking them three times with a Stainless. Save one for the final boss, who you should absolutely be sure to heal up before
 
 </details>
 
@@ -730,7 +738,7 @@ Gigantic drops sleep andyou need a lot. imo always go for the final hit instead 
 **EXP** - 8,232
 
 **Critical** - 95
-
+* w/ Stainless Sword: takes 3 hits
 ~ ~ ~
 
 ### **Drops**
@@ -747,7 +755,7 @@ _EQUIPMENT_ - Buddha Slayer
 **EXP** - 7,560
 
 **Critical** - 90
-
+* w/ Stainless Sword: takes 3 hits; might work with Crowbar?
 ~ ~ ~
 
 ### **Drops**
@@ -759,12 +767,13 @@ _EQUIPMENT_ - Dragon Shield
 
 ### _**Big Wall Buddha**_
 
-**HP** - 137 - 182
+**HP** - 160~
 
 **EXP** - 7,560
 
 **Critical** - 90
-
+* w/ Stainless Sword: should take 4 hits
+* w/ Stainless Sword + Scroll of Attack: should take 2 hits
 ~ ~ ~
 
 ### **Drops**
@@ -781,7 +790,8 @@ _EQUIPMENT_ - Buddha Shield
 **EXP** - 7,560
 
 **Critical** - 80
-
+* w/ Iceman's Sword: takes 3 hits....
+* w/ Stainless Sword: should take 2 hits
 ~ ~ ~
 
 ### **Drops**
@@ -791,17 +801,16 @@ _ITEMS_ - Great Herb, Sleep Scroll, Experience Seed
 ***
 ***
 
-Holy boss random outspeed lol
+One final random speed boss lol . Sleep Scroll is always a good idea, though you may have to resort to the Iceman crit. You just have to hope he won't show up immediately afterwards if you're at 95 HP or less. He sucks  
+You will outspeed them pretty late at level 23 (floor 97~). A Winter's Experience Seed after level 22 can make all the difference
 
-Outspeed Winter at floor 92 level up
+Winter will be outsped at level 22 (floor 92). Don't underestimate even him
 
-You have to play as if they will not crit. It's the only way.
+Big Wall can guard but it will not raise his defense as he is slower. aww
 
-Demon Shield lowers their crit chance ?
+Tuna can use a blizzard spell for 45 damage. Fish is meat is murder
 
-Big Wall can guard but it will not raise his defense as he is slower. aww . safe to Blind them
-
-outspeed holy at lvl 23
+You just have to play as if nothing will crit you now. It's pretty much the only way through here. I Believe in You
 
 </details>
 
