@@ -886,6 +886,7 @@ _EQUIPMENT_ - Dragon Shield
 * w/ Stainless Sword: should take 4 hits
 * w/ Stainless Sword + Scroll of Attack: should take 3 hits
 * w/ Demon's Rod / Buddha Slayer + Scroll of Attack: 2?
+
 ~ ~ ~
 
 ### **Drops**
@@ -904,6 +905,7 @@ _EQUIPMENT_ - Buddha Shield
 **Critical** - 80
 * w/ Iceman's Sword: takes 3 hits....
 * w/ Stainless Sword: should take 2 hits
+
 ~ ~ ~
 
 ### **Drops**
