@@ -705,7 +705,7 @@ Compost Buddha can drop a Blessing Shield which will heal you 5 HP points every 
 I grew acclimated to just facetanking Warrior with Crowbar, despite how uncommon it is to run from him and that he will always outspeed you unless you have a mystical early level 18 run. If sub-Crowbar then Scrolls of Attack are wiser, as Shaolin 2s will not be two-shot with a Scroll + Metal Bat  
 Hell Fire Scrolls are a last ditch usage in my mind, since he can guard to cut its damage in half, and they can be used to one-shot Shaolin 2s soon, or at best two-shot Scams
 
-##_Exp Notes_##  
+## _Exp Notes_ ##  
 Assuming you have had no floor deviations you will hopefully reach level 18 on floor 70, allowing you to outspeed Shaolin 2s safely  
 Otherwise, Family's low exp here can push you as far back as floor 72 before leveling up:  
 * 3 Family - level 18 on floor 71 (this can potentially be as low as 1 Family if you went the Gold + Barmaid route. How specific however.... I cannot say)  
@@ -733,6 +733,7 @@ Otherwise, Family's low exp here can push you as far back as floor 72 before lev
 * w/ Crowbar: takes 4 hits
 * w/ Stainless Sword: takes 3 hits
 * w/ Crowbar at least? + Scroll of Attack: takes 2 hits
+
 ~ ~ ~
 
 ### **Drops**
@@ -751,6 +752,7 @@ _ITEMS_ - Great Herb, Guard Scroll, Return Scroll
 * w/ Crowbar / Accurate Sword + Scroll of Attack: will be one-shot
 * w/ Stainless Sword: will be two-shot
 * takes one Hell Fire Scroll
+
 ~ ~ ~
 
 ### **Drops**
@@ -769,6 +771,7 @@ _EQUIPMENT_ - Iceman's Sword
 **Critical** - 63
 * w/ Iceman's Sword (without crits): takes three hits
 * w/ whatever can do 30 damage + 1 Hell Fire Scroll: he dead
+
 ~ ~ ~
 
 ### **Drops**
@@ -782,11 +785,11 @@ _EQUIPMENT_ - Stainless Sword
 Graffiti boss can outspeed you, nonsensically  
 Future ones will always be outsped, and can be run from 94/95 times, but can 2/97 times ambush you. I think it's worth fighting them if you surprise them
 
-Iceman's Sword is the best weapon in the game and will save many of your runs despite it being one more layer of luck surrounding the Buddha's Quest onion. It has the Shaolins' crit rate, though its normal hits are a little less than Stainless (e.g. 28ish vs. mid-30s against Holy Moly Buddhas). Very high value
+Iceman's Sword is secretly the best weapon in the game and will save many of your runs, or perhaps doom them to yet another dice roll gone awry. It has the Shaolins' crit rate, though its normal hits are a little less than Stainless (e.g. 28ish vs. mid-30s against Holy Moly Buddhas). Very high value  
 If obtained, it lowers the need for Scrolls of Attack later, especially for the final boss. So if you don't get any, don't worry  
 If it's unable to get, Stainless will help a lot against a few of the remaining hassles. Any sword above that is nice and all but more of a nice bonus
 
-##_Exp Notes_##
+## _Exp Notes_ ##  
 While Scam does give more exp here, I did not actively notice any shift in earlier level ups from fighting them (usually at max 2 fights)
 
 * Level 18 on floor 70 - 72
@@ -809,6 +812,7 @@ While Scam does give more exp here, I did not actively notice any shift in earli
 
 **Critical** - 70
 * w/ Iceman's Sword (without crits): takes 3 hits; might work with Crowbar?
+
 ~ ~ ~
 
 ### **Drops**
@@ -843,6 +847,7 @@ _EQUIPMENT_ - Demon's Rod
 
 **Critical** - 63
 * w/ Demon's Rod?: takes three hits
+
 ~ ~ ~
 
 ### **Drops**
@@ -853,14 +858,15 @@ _EQUIPMENT_ - Stainless Sword
 ***
 ***
 
-Gigantic drops Sleep Scrolls and you could really use them soon. He can randomly outspeed you as well~ I would always go for the final hit instead of the safety heal, within reason ofc. He will always tank an Iceman crit (96 damage at level 21?)  
-This is purely anecdotal but I feel the Demon Shield lowers the enemies' crit chance. I had at least two runs through the ending without being crit, but then again I had several Shield-less runs do the same. Process it
+Gigantic drops Sleep Scrolls and you could really use them soon. He can randomly outspeed you as well~  
+I would always go for the final hit instead of the safety heal, within reason ofc. He will always tank an Iceman crit (96 damage at level 21?)  
+This is purely anecdotal but I feel the Demon Shield lowers the enemies' crit chance. I had at least two runs through the ending without being crit, but then again I had several Shield-less runs do the same. See how much this game makes one doubt himself?
 
 Scam is not worth fighting at this point, and there is no way to outspeed him or the Yakuza from earlier, nor Yakuza's dog(?)
 
 Nano has Micro's qualities: always outspeeds, can't run from I'm pretty sure. Remember to heal past Gigantic's 70
 
-Blind Scrolls can secretly be very helpful for the final 10 floors: Big Wall hates them, Holy Moly can be largely prevented, and it can be pivotal for the final boss
+Blind Scrolls can secretly be very helpful for the final 10 floors: Big Wall hates them, Holy Moly can be largely prevented, and it can be pivotal for the final boss  
 Also at this point, Gigantic, Holy Moly, and Tuna all have too few HP to warrant using a Scroll of Attack on them vs. just attacking them three times with a Stainless. Save one for the final boss, who you should absolutely be sure to heal up before
 
 ## _Exp Notes_  
@@ -883,6 +889,7 @@ Also at this point, Gigantic, Holy Moly, and Tuna all have too few HP to warrant
 
 **Critical** - 95
 * w/ Stainless Sword: takes 3 hits
+
 ~ ~ ~
 
 ### **Drops**
@@ -900,6 +907,7 @@ _EQUIPMENT_ - Buddha Slayer
 
 **Critical** - 90
 * w/ Stainless Sword: takes 3 hits; might work with Crowbar?
+
 ~ ~ ~
 
 ### **Drops**
@@ -957,7 +965,7 @@ Big Wall is the best receiver of extra Scrolls. He can guard but it will not rai
 
 Tuna can use a blizzard spell for 45 damage. Fish is meat is murder
 
-You just have to play as if nothing will crit you now. It's pretty much the only way through here. I Believe in You
+You just have to play as if nothing will crit you now. It's pretty much the only way through here. I Believe In You
 
 ## _Exp Notes_  
 * Level 22 on floor 92
@@ -992,4 +1000,5 @@ Stay resolute. Do not fear its crit. but do fear Sleep
 
 Truly any run can make it - my 26th clear was with an Accurate Sword, a Scroll of Attack, and one(!) Great Herb. She stood around twice
 
+<img src= "https://imgur.com/lkTwm0b">
 </details>
