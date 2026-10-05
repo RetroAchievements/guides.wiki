@@ -20,8 +20,7 @@ If you select "Settings", you'll be able to adjust a few things:<br>
 Choosing the "New Game" option will prompt you to select a difficulty level. I guess the "and" in the middle implies a normal/average/regular difficulty - maybe that's too literal a translation on my part.<br>
 ![Difficulty](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/difficulty.png?raw=true)
 > [!NOTE]
-> There is an achievement for completing the game on the hardest difficulty, but everything else can be done on Easy mode.
-> TODO! Is the game actually hard enough to be worth playing through twice, or should one just blast through on Hard from the very beginning?
+> All but one achievement can be completed on the easiest difficulty. The hardest difficulty is not that much harder than the others, so I would suggest playing on Hard from the get-go rather than doing two separate playthroughs.
 
 When you start the game, you'll be inside your character's home, the "Cat House". This is the game's main menu - you'll do everything here except select a level to play.<br>
 ![Cat House](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/cat%20house.png?raw=true)
@@ -98,21 +97,257 @@ Other icons include:
 - $${\color{lightgreen}Light Green}$$ Your Cats - Sometimes, your cats will get stuck behind obstacles. Look for light green dots to figure out where they went.
 - $${\color{brown}Brown}$$ Rice Crackers - These are the barriers which can only be knocked down by the Miner ability. The number next these lines shows how many cats are needed to destroy the cracker.
 - $${\color{orange}Orange}$$ Flame Walls - These are barriers which can only be passed if you have the Firefighter ability.
-- $${\color{green}Green}$$ Key Doors - These doors can only be opened if your cats are nearby while carrying that level's key. The key is also on the map as a green dot, along with the number of cats required to lift it.
-- $${\color{pink}Pink}$$ High Barriers - If a wall can only be jumped over with the Acrobat ability, it's marked in pink. Other walls and ledges may be low enough even if not marked, and these can serve as shortcuts once you've unlocked this ability later.
+- $${\color{green}Green}$$ Key Doors - These doors can only be opened if your cats are nearby while carrying that level's key. The key is also on the map as a green dot, along with the number of cats required to lift it. Once a key door is unlocked, it will remain so on future level playthroughs.
+- $${\color{pink}Pink}$$ High Barriers - If a wall can only be jumped over with the Acrobat ability, it's marked in pink. Other walls and ledges may be low enough for an Acrobat even if not marked, and these can serve as shortcuts once you've unlocked this ability later.
 - Areas filled in with blue are rivers/lakes/etc, which can only be traversed by cats with the Fisherman ability.
 
 ## Peaceful Prairie
 
-- The Fisherman's Tips material is along the riverside near the star icon. You only need two cats to carry it, but you'll need to use six cats to lift and move the sleeping First-Year Netaro out of the way.
-- 
+![Peaceful Prairie Map](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/level1.png?raw=true)
 
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265861.png">
+- The Hikyaku Tips material is along the riverside near the star icon - this will unlock the Courier Cat. You only need two cats to carry it, but you'll need to use six cats to lift and move the sleeping First-Year Netaro out of the way.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292583.png">
 
 <big><pre>
-[True Title Hero (50)](https://retroachievements.org/achievement/239166)
-_Earn 100 titles in Hero 30 mode_
+[Zoomies (2)](https://retroachievements.org/achievement/264670)
+_Unlock the Courier Cat_
+</pre></big>
+- The Fisherman's Tips material is in the alcove at the upper-left of the central area. You'll have to pass through a rotating spike trap to reach it.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292584.png">
+
+<big><pre>
+[Water Willing (3)](https://retroachievements.org/achievement/264671)
+_Unlock the Fisherman Cat_
+</pre></big>
+- With a party full of Fisherman Cats, you can reach the orange star icon. Leap into the boat and approach the peach to begin a minigame / boss battle. The peach will slide around the boat and potentially fall into the water, so you need to defeat the enemies quickly then run to the side of the boat opposite the peach to counterbalance it. This may take a couple of tries if you get unlucky with enemy placements.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292570.png">
+
+<big><pre>
+[Momotarou (5)](https://retroachievements.org/achievement/264657)
+_Collect the giant peach from Peaceful Prairie_
+</pre></big>
+- Once successful, you'll automatically leave the level to meet with the Magistrate. Enter his house again afterwards and he will direct you to visit Twilight Mountain.
+- With Firefighter Cats, you can pass through the wall of flame and reach the Peaceful Key. Don't worry about invalidating the "Around the Fire and Flames" achievement - this key will always be right here every time you restart this level.
+- If you're having trouble with the gate in the upper-leftmost area, look for a small switch just a short drop to the left of the gate. Be sure to have at least two formations so you can leave someone to hold the switch down.
+- The Swordsman's Knowledge is on a small island with a conveyor belt impeding access. I think the designers meant for you to use Courier Cats to get past these, but you can get by with any cats if you just keep running against it.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292586.png">
+
+<big><pre>
+[Samurai Pizza Cats (5)](https://retroachievements.org/achievement/264673)
+_Unlock the Swordsman Cat_
+</pre></big>
+- Once you have the Acrobat Cat, you can jump up and grab the Peaceful Key without needing to pass through the wall of flame.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292577.png">
+
+<big><pre>
+[Around the Fire and Flames (3)](https://retroachievements.org/achievement/264664)
+_Pick up the Peaceful key without using any fire-proof cats_
+</pre></big>
+- You can also use Acrobat Cats to rescue the cat at the top-middle of the map. The other pink platform is in the far upper-right of the map, beyond the path that goes under the waterfall. This is a little janky - when the platform is raised, you can just barely get your character up there, but other Acrobat Cats can't quite reach. If you stand on the platform and keep jumping, however, you can get your cats to glitch through to join you on top.
+- With 26 Scarecrows, you can both pass through the flame wall and knock down the rice cracker beyond it. This will lead you to the final cat type.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292591.png">
+
+<big><pre>
+[Futaba Riho De~su (10)](https://retroachievements.org/achievement/264678)
+_Unlock Riho Futaba_
+</pre></big>
+
+- Once you have 29 cats, you'll be able to grab the final one in the bottom-left area, which should unlock a couple of things for you:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292592.png">
+
+<big><pre>
+[Peaceful Procurement (10)](https://retroachievements.org/achievement/264679)
+_Collect all cats, scrolls, and masteries from Peaceful Prairie_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292597.png">
+
+<big><pre>
+[A Clowder of Cats (25)](https://retroachievements.org/achievement/264684)
+_Rescue all the cats_
+</pre></big><br><br>
+
+## Twilight Mountain
+
+![Twilight Mountain Map](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/level2.png?raw=true)
+
+- Once you have 10 cats, you can carry the key at the bottom of the map over to the locked door to the right. Continue further to the right and drop down to collect the Miner's Code of Conduct.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292587.png">
+
+<big><pre>
+[Can't Lock This Cat Out (5)](https://retroachievements.org/achievement/264674)
+_Unlock the Miner Cat_
+</pre></big>
+- When you have 12 cats, use the "scale" to activate the elevator platforms to get up to the next level of the mountain. Then you can cross the long bridge to the top-left area and collect the Firefighting Tips material.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292585.png">
+
+<big><pre>
+[Fireproof Fur (5)](https://retroachievements.org/achievement/264672)
+_Unlock the Firefighter Cat_
+</pre></big>
+- Take a left after the now-unlocked key door to find more elevator platforms. Keep scaling the mountain until you come across a cannon, then use 10 cats to carry it up the winding mountain path. At the top, you'll find a Boss Demon in the clearing. Use the cannon to knock it into the pit at the side of the area - just position yourself so that the cats are aiming at the Boss Demon, then hit Triangle to make them fire a round. Once it's defeated, the gate will open to your next objective.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292571.png">
+
+<big><pre>
+[Shita-Kiri Suzume (5)](https://retroachievements.org/achievement/264658)
+_Collect the sparrow basket from Twilight Mountain_
+</pre></big>
+- The Magistrate will unlock Fishy Castle next.
+- You'll need 25 cats to grab the last major object here. Use Acrobat Cats to reach its area in the lower-right, but before grabbing it, jump across the mushrooms along the back wall for an achievement.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292578.png">
+
+<big><pre>
+[Cat Mario (5)](https://retroachievements.org/achievement/264665)
+_In the area near the Scarecrow Mastery, reach the highest mushroom_
+</pre></big>
+- Now you can collect the Scarecrow Etiquette and exit the level.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292590.png">
+
+<big><pre>
+[...These Are Still Cats, Right? (10)](https://retroachievements.org/achievement/264677)
+_Unlock the Scarecrow_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292593.png">
+
+<big><pre>
+[Twilight Treasures (10)](https://retroachievements.org/achievement/264680)
+_Collect all cats, scrolls, and masteries from Twilight Mountain_
+</pre></big><br><br>
+
+## Fishy Castle
+
+![Fishy Castle Map](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/level3.1.png?raw=true)
+
+- The area beyond the 5-cat cracker is your introduction to weighted platform puzzles. Platforms of the same color act as a scale - the heavier one goes down and the lighter one goes up. You'll need to use your formations to raise up your character and enough cats to carry whatever is waiting at the top.
+- The area beyond the 15-cat cracker contains three Squid Mekas, a boss encounter. This is easier if you break the cracker on one playthrough, then revisit the level with Swordsman Cats to do battle. You'll find your objective behind the doors they were guarding.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292572.png">
+
+<big><pre>
+[Urashima Tarou (5)](https://retroachievements.org/achievement/264659)
+_Collect the Tamatebako from Fishy Castle_
+</pre></big>
+- The Magistrate will then send you to Everfrost Village.
+- Bring Fisherman Cats to explore the upper-right area. Leave a couple to stand on the floor switch at "g", which opens the gate at "G". When you press button "b", it permanently activates the "ramp" shortcut nearby.
+- For the wild floating platform area in the center of this map, use the Snake formation to have your cats follow your path.
+- The "S" marks the location of a curvy floor switch. Get 12 cats to stand on it in order to open the door in the room across the way. Using either this shortcut or the ramp, you will be able to reach the Laborer's Knowledge material.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292588.png">
+
+<big><pre>
+[Kittens With Mittens (5)](https://retroachievements.org/achievement/264675)
+_Unlock the Laborer Cat_
+</pre></big>
+- Keys and their doors work differently in this level. There are multiple keys, each needing 5 cats, but they can only be handled by Laborers. Key doors may need 2, 3, or 5 keys to be held nearby to open up - those requirements are noted like "(#)". Keys can be used to open multiple doors, but they'll disappear if dropped, so defeat any enemies in your path before grabbing the keys you'll need.
+- You'll need 25 cats to gather everything here. Once you've done so, you'll unlock this achievement:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292594.png">
+
+<big><pre>
+[Castle Collecting (10)](https://retroachievements.org/achievement/264681)
+_Collect all cats, scrolls, and masteries from Fishy Castle_
+</pre></big>
+- There's one additional challenge here. Enter the level with at least 13 Firefighter Cats (or Scarecrows) and at least 5 Fisherman Cats. You can unlock the following achievement by exiting the level with a Goma (the big fire pits near the entrance) and a Moisture Rock (the rocks with water flowing out, found in the bottom-leftmost room).
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292579.png">
+
+<big><pre>
+[Element Collector (5)](https://retroachievements.org/achievement/264666)
+_Without using Laborer cats, collect two different elemental items requiring special handling from the same visit to Fishy Castle_
+</pre></big><br><br>
+
+## Everfrost Village
+
+![Everfrost Village Map](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/level4.png?raw=true)
+
+- Start by bringing Miner Cats so you can make your way to the village area in the far upper-right. You'll find The Principles of an Acrobat, which will open up a ton of new areas across all levels.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292589.png">
+
+<big><pre>
+[Cats In High Places (5)](https://retroachievements.org/achievement/264676)
+_Unlock the Acrobat Cat_
+</pre></big>
+- With Acrobat Cats, take the path south of the entrance (avoid the rolling Daruma balls). Hitting the button at "b" will permanently lower the bridge at "B".
+- Acrobat Cats will also let you reach the objective in the top-left corner. You'll need to fight two Demon Bosses this time, but it's easy to maintain enough space such that you can beat one before the other notices you. As before, pick up a cannon and press Triangle to shoot a Demon Boss until it falls into a pit. Then you can grab their treasure.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292573.png">
+
+<big><pre>
+[Tsuru no Ongaeshi (10)](https://retroachievements.org/achievement/264660)
+_Collect the crane cloth from Everfrost Village_
+</pre></big>
+- The Magistrate will unlock the Village of the Witching Hour now.
+- Continue to explore the level for more cats and scrolls. As usual, bring Acrobat Cats so you can explore it fully. Fight as many enemies as possible for their edible drops, and snack on items lying around. If you eat 30 things, you'll unlock this:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292580.png">
+
+<big><pre>
+[Preparing for Hibernation (10)](https://retroachievements.org/achievement/264667)
+_Eat 30 items from Everfrost Village (not crafted foods!)_
+</pre></big>
+- And, as usual, an achievement for finding everything important:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292595.png">
+
+<big><pre>
+[Everfrost Extrication (10)](https://retroachievements.org/achievement/264682)
+_Collect all cats, scrolls, and masteries from Everfrost Village_
+</pre></big><br><br>
+
+## Village of the Witching Hour
+
+![Village of the Witching Hour Map](https://github.com/roshrekvensky/raguideassets/blob/main/simple116/level5.png?raw=true)
+
+- This level is a pain - you'll need to carefully jump across a bunch of tree roots to start, and your cats will frequently die even while in Snake mode. Then the Fireball Ghosts and fire traps will thin your numbers even further. If you haven't unlocked the special multi-ability characters yet, you might want to do that first.
+- The Acrobat ability makes the jumping parts easier, but having Miner and Swordsman abilities makes the later parts and boss battle much easier. Try using the Scarecrow if you can. You'll need at least Miner to make it to the objective.
+- As you move from points "a" to "f", you'll mostly want to be in Snake mode (especially when making jumps). Don't get too far ahead of your cats - when you reach each letter, run around in a circle until everyone catches up (even if that means taking a hit from an enemy). Going too fast or telling your cats to attack something can mess up their pathing, leading to massive deaths. If you lose a bunch of cats, it's quicker to jump into the void yourself and restart the stage, rather than visiting previous levels to find golden cat statues.
+- After the 20-cat cracker, use the rock at "f" to jump to the lower ledge. The switch at "S" lowers the nearby bridge, linking you to the bottom area.
+- After that, the path to the objective is straightforward. Beat all of the enemies at the bottom of the hill (past the key door) to get their food drops. If your health is full, bring the food with you and drop it just inside the gate at the hilltop. Approach the shrine, have your cats attack the Great Yokai, then retreat back to the food and eat it when your team takes damage. If you have found most of the cats and have the Swordsman ability, you should be fine here.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292574.png">
+
+<big><pre>
+[Ushi no Toki Mairi (10)](https://retroachievements.org/achievement/264661)
+_Collect the prison key from the Village of the Witching Hour_
+</pre></big>
+- You will go immediately to the Magistrate's house again for the final battle (see below). There are still a couple of things to do here when you return (just load your postgame save).
+- The bottom-left area (across the bridge) is sectioned off with straw barriers. You'll need to bait a Fireball Ghost into burning these down for you.
+- There are exactly two Yellow Star pickups in this level, marked "Y" on the map. One is in the bottom-right area behind the sleeping Third-Year Netaro, and you'll need 23 cats to move him. The other is on the ledge above the Great Yokai's shrine - use the Acrobat ability to climb up some rocks sticking out of the cliff. Bringing both of these items to an exit unlocks this achievement:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292581.png">
+
+<big><pre>
+[Star Seeker (10)](https://retroachievements.org/achievement/264668)
+_Collect two yellow stars from the same visit to Village of the Witching Hour_
+</pre></big>
+- The scroll is annoying to collect. You'll need to approach it from the bottom side and use the Acrobat ability to jump across the rocks that jut out from the cliff. At least 20 cats need to successfully follow you in Snake form. The problem is that there's a Demon Fox on the way, and it will knock your cats into the abyss. I eventually got around this by having all my cats wait at the bottom of the hill, then jump across myself and get the Demon Fox to walk off the edge. Then I continued towards the top of the map and used the tree roots to loop all the way back around. Finally, I took control of my cats again and had them Snake after me to reach the scroll. Just drop down and walk out the nearby exit at that point.
+- With all that done, you'll unlock:
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292596.png">
+
+<big><pre>
+[Witchy Wonders (10)](https://retroachievements.org/achievement/264683)
+_Collect all cats, scrolls, and masteries from Village of the Witching Hour_
+</pre></big><br><br>
+
+## The Final Battle
+
+Turns out the Magistrate was the villain all along! You'll start battle with him immediately, using the same cats you had after the Great Yokai battle. This isn't a tough fight, though - just run over to the Magistrate and order your cats to attack him. Ignore any other demons he summons, and hope that your cats can catch him as he runs around the room. Once you deplete his health, the game is won. You'll watch the credits, then get a prompt to save your game (do so).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292575.png">
+
+<big><pre>
+[Reunited At Last (10)](https://retroachievements.org/achievement/264662)
+_Rescue the cat princess and complete the game!_
+</pre></big><br>
+
+If you played on the hardest difficulty, you'll get this, too:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292576.png">
+
+<big><pre>
+[End of Another Tail (25)](https://retroachievements.org/achievement/264663)
+_Complete the game on hard difficulty_
+</pre></big><br>
+
+You can replay the Magistrate fight (and see the credits roll again) by revisiting his house from your postgame save. You can get another achievement for beating him within 18 seconds, which was no problem on Easy mode with 30 cats. On Hard, it may be more difficult - if Swordsman Cats/Scarecrows can't get it done, try using Courier Cats/Futaba Rihos so that they can reach the Magistrate more quickly.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/292582.png">
+
+<big><pre>
+[Pug Punisher (10)](https://retroachievements.org/achievement/264669)
+_Defeat the pug magistrate within 18 seconds_
 </pre></big><br><br>
 
 # 5) Cat-alog Completion
@@ -242,10 +477,10 @@ _Complete the Materials Cat-alog_
 
 
 When a material is collected from a level, it's automatically converted to its constituent elements at the level's end. There is no Cat-alog for elements, but here's the full list from the Synthesis page:
-| Column-Row | Icon | Name | Quick Way to Collect | 
+| Column-Row | Icon | Name | Best Way to Collect | 
 | :-:        | :-:  | :--  | :--                  | 
 | 1-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/ff782c2c-46b0-4142-b828-fb31bb107c9c" /> | Wood | Goma near Fishy Castle entrance | 
-| 1-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20c32fc7-0e32-4cfb-ac61-08bc337d9366" /> | Paper | Not quick - Love Letters in Everfrost Village. The one on the pillar (with the green weight panels) near the bottom-middle exit portal is fairly quick | 
+| 1-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20c32fc7-0e32-4cfb-ac61-08bc337d9366" /> | Paper | Love Letters in Everfrost Village. The one on the pillar (with the green weight panels) near the bottom-middle exit portal is fairly quick | 
 | 1-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/77e6a368-4454-4d86-a095-2d41b8575299" /> | Cloth | 
 | 1-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/115adcfc-363d-4c54-a26d-3709d0951170" /> | Iron | Broken Machine in a room on the middle-left side of Fishy Castle (adjacent to the exit portal at the end of the long hallway) | 
 | 1-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/9461aad8-dcb9-4191-8277-ec67504d97be" /> | Fur | 
@@ -256,7 +491,7 @@ When a material is collected from a level, it's automatically converted to its c
 | 2-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/2baf1253-19c4-4bf3-ac32-1bb36611ae41" /> | Water | Grab Kiddie Pools while gathering Erekiterus | 
 | 3-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4b796141-a652-4e47-bbe5-87c4a4e1fd99" /> | Fire | Goma near Fishy Castle entrance | 
 | 3-2 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/36fb1de0-3ea3-4b84-a772-fe421259dde7" /> | Ice | Snowman near Everfrost Village entrance | 
-| 3-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/b65a1826-a0dc-4637-9bd1-d3486306f11f" /> | Electricity | Not quick - Erekiterus in the lower-left of Fishy Castle | 
+| 3-3 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/b65a1826-a0dc-4637-9bd1-d3486306f11f" /> | Electricity | Erekiterus in the lower-left of Fishy Castle | 
 | 3-4 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/f912721b-0d9a-4fde-989c-bc9de7935b5c" /> | Rice | 
 | 3-5 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4cb04390-045c-43ed-b8dc-0d82fd00b25d" /> | Vegetables | 
 | 4-1 | <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4f69c39d-3ead-4702-9334-18f92b09936e" /> | Fish | Raised walkway across from Fishy Castle entrance | 
