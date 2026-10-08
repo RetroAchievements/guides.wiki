@@ -10,6 +10,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
+|Alone in the Dark: The New Nightmare|[WIP](https://github.com/RetroAchievements/guides/wiki/Alone-in-the-Dark:-The-New-Nightmare-(WIP))|[2582](https://retroachievements.org/game/2582)
 |\~Homebrew~ Hime's Quest|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)|
 |Barbie: Magic Genie Adventure|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)Barbie:-Magic-Genie-Adventure-(Game-Boy-Color))|[2130](https://retroachievements.org/game/2130)
 
