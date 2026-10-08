@@ -236,7 +236,7 @@ _Defeat Fyrus without taking damage and only firing 3 arrows_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476186.png"> 
 
 <big><pre>
-[Weight Duel (25)](https://retroachievements.org/achievement/411197)
+[Now Weight Just a Minute (25)](https://retroachievements.org/achievement/411197)
 _Defeat Fyrus without taking damage, equipping the Iron Boots before
 the fight starts and without taking it off_
 </pre></big>
@@ -295,7 +295,7 @@ This one took me a couple of resets but it's easier than it seems since, as said
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476187.png"> 
 
 <big><pre>
-[Adrenaline (25)](https://retroachievements.org/achievement/411421)
+[Violators Will Be Toad (25)](https://retroachievements.org/achievement/411421)
 _Defeat the Deku Toad without taking damage and without using bombs_
 </pre></big>
 
@@ -319,7 +319,7 @@ Right after you start the Morpheel boss fight (Can be done in phase 1), just try
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476189.png"> 
 
 <big><pre>
-[Where Do You Think You're Going? (10)](https://retroachievements.org/achievement/411771)
+[Hear That, Princess? Those Are the Shrieking Eels! (10)](https://retroachievements.org/achievement/411771)
 _Defeat Morpheel without taking damage_
 </pre></big>
 
