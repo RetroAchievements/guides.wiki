@@ -1413,3 +1413,5 @@ Set a **new record** on each listed course in **F-1 Test Mode**. Any America cou
 | [F-1: Unmatched - Portugal](https://retroachievements.org/achievement/423854) | 3 | Portugal |
 | [F-1: Unmatched - Spain](https://retroachievements.org/achievement/423855) | 3 | Either Spain course |
 | [F-1: Unmatched - W-Germany](https://retroachievements.org/achievement/423856) | 3 | W-Germany |
+
+*Guide written by [Psyrek](https://retroachievements.org/user/Psyrek).*
