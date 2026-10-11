@@ -493,7 +493,7 @@ This item can be *very* annoying to get because the rogues will stop spawning on
 ***Zhang Fei - Viper Blade***
 * **Stats:** Light, Power+39, Fill+16, Horse+16, Def+15, Atk+19, Musou+17
 * **Stage:** Battle of Chang Ban (Liu Bei’s Forces)
-* **Conditions:** Defeat Xiahou Dun, Li Dian, Yu Jin, and Xiahou En. Don’t let them or any other sub-officers get past the bridge.<br>
+* **Conditions:** Defeat Xiahou Dun, Wen Pin and Xiahou En. Don’t let them or any other sub-officers get past the bridge.<br>
 
 **Notes:** Letting the enemy soldiers past the bridge is fine. Just go west up the road and take out any sub-officers you see along the way. Make sure you take out Xiahou En way in the back; he’s Yu Jin’s sub-officer and will flee if he’s killed.
 
@@ -595,7 +595,7 @@ Once the weapon spawns, I then recommend you go and do the wood oxen objective a
 
 **Notes:** Sub-officers do not count, you only need to kill the main officers. 
 
-Xun You is the final officer and he will spawn in the northeastern corner of the stage after Cao Cao has waited at the northern checkpoint for long enough. If you’ve taken out all the other officers and captured the checkpoints, your allies will be able to hold back Cao Cao to the point where you can kill Xun You, pick up the weapon, and then finish off Cao Cao before he escapes.
+Xun Yu is the final officer and he will spawn in the northeastern corner of the stage after Cao Cao has waited at the northern checkpoint for long enough. If you’ve taken out all the other officers and captured the checkpoints, your allies will be able to hold back Cao Cao to the point where you can kill Xun You, pick up the weapon, and then finish off Cao Cao before he escapes.
 
 —
 
@@ -629,7 +629,7 @@ Xun You is the final officer and he will spawn in the northeastern corner of the
 * **Stage:** Battle of Wan Castle
 * **Conditions:** Don’t let any Task Leaders get past the checkpoint.<br>
 
-**Notes:** Use your interim save for when this section begins so that you can restart if you fail. This weapon is very annoying because Task Leaders can slip past you from a small opening to the east, and Dian Wei himself is a very slow character with not much range. Just stick close to the checkpoint and use the zoomed in minimap so you can see where the groups of enemies are going, and use a horse to move around.
+**Notes:** Use your interim save for when this section begins so that you can restart if you fail. This weapon is very annoying because Task Leaders can slip past you from a small opening to the east, and Dian Wei himself is a very slow character with not much range. There's a bug if you kill them around their spawnpoints and Cao Cao will escape before you get the "A valuable item has been discovered!" message, so just stick close to the checkpoint and use the zoomed in minimap so you can see where the groups of enemies are going, and use a horse to move around.
 
 —
 
@@ -647,7 +647,7 @@ Xun You is the final officer and he will spawn in the northeastern corner of the
 ***Cao Cao - Wrath of Heaven***
 * **Stats:** Medium, Power+34, Charge+17, Horse+17, Bow+15, Atk+17, Life+17
 * **Stage:** Battle of Xia Pi (Allied Forces)
-* **Conditions:** Defeat Gao Shun before he reinforces the dam.<br>
+* **Conditions:** Defeat Zhang Liao and then Gao Shun before he reinforces the dam.<br>
 
 **Notes:** Use Red Hare to make a beeline towards the north of the stage where Gao Shun is. You have a few minutes to kill him before the dam is reinforced.
 
