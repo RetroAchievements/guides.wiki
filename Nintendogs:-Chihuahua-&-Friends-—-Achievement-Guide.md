@@ -75,10 +75,10 @@ Adopt a pup from the German Shepherd Dog breed.
 
 ---
 
-### A Pinscher Friend
+### A Pinscher Friend 
 **Points:** 2
 
-Adopt a pup from the Pinscher breed.
+Adopt a pup from the Pinscher breed. 
 
 **How to unlock:** Visit the Kennel and adopt a Pinscher puppy.
 
@@ -1146,7 +1146,7 @@ Collect all Sports items.
 - ? Block
 - Bark Ball
 - Blue Camo Disc
-- Blue Flying Disc
+- Blue Flying Disc (Can be Bought)
 - Blue Rubber Bone
 - Broken Clock
 - Dice Cushion
@@ -1154,7 +1154,7 @@ Collect all Sports items.
 - Khaki Camo Disc
 - Pink Aerodisc
 - Pizza Disc
-- Red Flying Disc
+- Red Flying Disc (Can be Bought)
 - Rubber Mushroom
 - Soccer Ball
 - Tennis Ball
@@ -1194,7 +1194,7 @@ Collect all Accessories.
 ### Headgear
 - Beret
 - Blue Polka-Dot Ribbon
-- Red Ribbon
+- Red Ribbon (Can be Bought)
 - Checked Ribbon
 - Crown
 - Fireman's Hat
@@ -1220,7 +1220,7 @@ Collect all Accessories.
 - Ten-Gallon Hat
 - Tricolor Ribbon
 - Viking Hat
-- Yellow Cap 
+- Yellow Cap (Can be Bought)
 - Yellow Ribbon Stripped Ribbon 
 
 ### Eyewear  
@@ -1233,7 +1233,7 @@ Collect all Accessories.
 - Pair of Star Sunglasses
 
 ### Collars
-- Black Leather Collar
+- Black Leather Collar (Can be Bought)
 - Blue Leather Collar
 - Camo Collar
 - Dot Collar
@@ -1247,7 +1247,7 @@ Collect all Accessories.
 - Pumpkin Leather Collar
 - Purple Leather Collar 
 - Rainbow Collar
-- Red Leather Collar
+- Red Leather Collar (Can be Bought)
 - Rhinestone Collar
 - Spiked Collar
 - Woven Collar
@@ -1301,16 +1301,16 @@ Collect all Care items.
 
 **How to unlock:** Obtain every item belonging to the Care category. Check this list to identify which items you still need:
 - Dog Biscuit
-- Dry Food
+- Dry Food (Can be Bought)
 - Jerky Treat
-- Long-Hair Shampoo
+- Long-Hair Shampoo (Can be Bought)
 - Milk Formula
 - Natural Dog Food Bag
-- Rubber Brush
-- Short-Hair Shampoo
+- Rubber Brush (Can be Bought)
+- Short-Hair Shampoo (Can be Bought)
 - Water Bottle
 - Wet Food
-- Wire Brush
+- Wire Brush (Can be Bought)
 ---
 
 ### A Miscellaneous Collection
