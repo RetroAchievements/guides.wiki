@@ -1,3 +1,5 @@
+# Guide is done, but Imgur is down at the moment. Waiting for it to go back up so I can fill in missing images.
+
 <p align="center">
 <img src="https://i.imgur.com/xlE2WN0.jpeg" width="720">
 </p>
@@ -8,11 +10,23 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|/10|
-|Approximate time to master|2-3 hours.|
-|Minimum numbers of playthroughs needed||
-|Number of missable achievements||
+|Set Difficulty|2/10|
+|Approximate time to master|3-5 hours.|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|9. Only "...In the Dark" is truly missable, as everything else can be revisited up at the end of the game.|
 |Does difficulty affect achievements?|No difficulty options.|
+
+&nbsp;
+
+# Using This Guide
+* This guide is strictly a walkthrough for the achievements. It makes no effort to guide you through the game or offer help, and assumes you have the ability to explore and play the game on your own. I try to avoid spoilers as much as possible.
+* The game is very linear, but if you do get stuck somewhere, this [walkthrough](https://gamefaqs.gamespot.com/gbc/375070-alone-in-the-dark-the-new-nightmare/faqs/23795) by Minesweeper_ should be enough to get you through.
+
+I will offer a few tips to make your life easier, though.
+* Save often! You can save anywhere and doing so will allow you to retry encounters if they went poorly, or save you from being set back far in case die.
+* If it's safe to do so, try to collect ammo drops during enemy encounters. There's a good amount to get you through the game, but since we need to trigger every fight possible, you'll want to stock up where you can.
+* Save your crossbow bolts for the boss.
+
 
 ***
 
@@ -109,7 +123,7 @@ _Some doors are not meant to be opened..._
 
 `MISSABLE`
 
-As soon as you enter the mansion, walk right to transition screens. You should notice a staircase on the left side of the screen. Head towards it, then go up. Walk forward towards the large wardrobe, then hook left. On the next screen, an encounter will trigger automatically. Once you're done with it, interact with the set of double doors.
+As soon as you enter the mansion, walk right to transition screens. You should notice a staircase on the left side of the screen. Head towards it, then go up. Walk forward towards the large wardrobe, then hook left. On the next screen, an encounter will trigger automatically. Once you're done with it, interact with the set of double doors. This is the earliest you can unlock this achievement, but I assume any door that can't be opened will count.
 
 <img src="https://i.imgur.com/mClEgYz.png" width="480">
 
@@ -355,7 +369,7 @@ Return to where the shotgun cartridges were and go towards the illuminated part 
 </details>
     
 ***
-   
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704767.png">
 
 <big><pre>
@@ -363,7 +377,12 @@ Return to where the shotgun cartridges were and go towards the illuminated part 
 _Fend off Morton's ambush in the moors_
 </pre></big>
 
-    
+`STORY RELATED`
+
+This will unlock after defeating Morton for the 1st time. The best way to handle this fight is to wait for him to teleport and gauge his distance. If you have space, get 1 or 2 shots in, then bait out his swing. If he's close, just bait the swing and wait for another opening.
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704768.png">
 
 <big><pre>
@@ -371,7 +390,12 @@ _Fend off Morton's ambush in the moors_
 _You had a thin key and had to try_
 </pre></big>
 
-    
+`MISSABLE`
+
+After the 1st Morton fight, continue through the linear path until you reach a stone building with a locked door and thorny vines on its right side. The path will split here, so go left two screens to find the key on the floor. Head back to the locked door, equip the key, then interact with the door.
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704769.png">
 
 <big><pre>
@@ -379,7 +403,14 @@ _You had a thin key and had to try_
 _Find the crossbow_
 </pre></big>
 
-    
+`MISSABLE`
+
+While making your way through the fort and inner lab, you'll come to a locked door that requires the Skeleton Key to unlock. The crossbow is laying on the floor just besides this door. It's the black outline I'm standing next to in the picture below.
+
+<img src="https://i.imgur.com/ZiMasjr.png" width="480">
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704770.png">
 
 <big><pre>
@@ -387,6 +418,153 @@ _Find the crossbow_
 _Pick up every consumable and fend off every monster in the moors, fort and lab_
 </pre></big>
 
+`MISSABLE`
+
+This section of the game contains 4 encounters and 5 consumable items.
+
+<details>
+  <summary>Items & Encounters List</summary>
+
+**(1/9) Clip of Revolver Bullets**
+
+After exiting the sewers, go up a small set of stairs to find this item. Pretty much impossible to miss.
+
+<img src="https://i.imgur.com/ZiMasjr.png" width="480">
+
+&nbsp;
+
+**(2/9) Enemy Encounter + (3/9) Blue Flask**
+
+From the previous item, walk under the stone archway just ahead of you, then to the bottom of the next screen. Once you transition, the fight will trigger automatically, and the item will be just a few steps away.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(4/9) Enemy Encounter + (5/9) Clip of Revolver Bullets**
+
+After the Morton fight, continue through the linear path until you reach a stone building with a locked door and thorny vines on its right side. The path will split here, so go left first to find these two on the next screen over.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(6/9) Enemy Encounter**
+
+Now head back to the thorny vines and climb up them. At the top, continue through the linear path until you reach a screen with a long staircase. The fight will trigger automatically.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(7/9) Blue Flask**
+
+Continue through the linear path until you pass through another stone archway. The item is just inside. 
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(8/9) Enemy Encounter**
+From the previous item, go forward one screen. 
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(9/9) Set of Crossbow Bolts**
+From the previous fight, walk forward one screen and go through the wooden door ahead. Pass through the next 5 screens to find yourself in a long room full of cages. Hug the right side, then follow the linear path to the item.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+</details>
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704772.png">
+
+<big><pre>
+[Even More Evil Loot (10)](https://retroachievements.org/achievement/620319)
+_Pick up every consumable and fend off every monster in the caves and the ruins_
+</pre></big>
+
+`MISSABLE`
+
+This final area has 8 encounters and 3 items. This is probably the easiest collection achievement, though, as the caves are very linear.
+
+<details>
+  <summary>Items & Encounters List</summary>
+
+**(1/11) Enemy Encounter**
+After disabling the electric grid in the lab, pass through the now accessible door and across the bridge. Walk to the bottom of this screen, and the encounter will trigger on the next.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(2/11) Enemy Encounter**
+From the previous fight, continue through the linear path until you come to a well lit area with a key item sparkling in it. The fight will trigger automatically.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(3/11) Enemy Encounter**
+From the previous fight, continue through the area for quite a while until you enter a room with a green flame looking sprite. The fight will trigger here.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(4/11) Enemy Encounter + (5/11) Orange Flask**
+These two can be found immediately after escaping the tunnel maze with the help of the gem you collect.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(6/11) Enemy Encounter**
+From the previous encounter, continue forward 3 screens to trigger this fight.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(7/11) Blue Flask**
+Almost immediately after the previous fight you'll climb down a rope and spot this item. Pretty much impossible to miss.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(8/11) Enemy Encounter**
+From the previous item, go right and this will trigger in the next room.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(9/11) Enemy Encounter**
+From the previous encounter, enter the next room and you'll find yourself in a large cavern with a table(?) in the center. Start by heading to the bottom left of this screen to trigger this fight in the next room.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+&nbsp;
+
+**(10/11) Blue Flask**
+Head back to the large room and go to the top of the screen this time to find the item in the next room.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+
+
+&nbsp;
+
+**(11/11) Enemy Encounter**
+Finally, head back to the large room and go to the right side of the table now to trigger this encounter.
+
+<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704771.png">
 
@@ -395,15 +573,12 @@ _Pick up every consumable and fend off every monster in the moors, fort and lab_
 _Retrieve the ugly statue_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704772.png">
+`STORY RELATED`
 
-<big><pre>
-[Even More Evil Loot (10)](https://retroachievements.org/achievement/620319)
-_Pick up every consumable and fend off every monster in the caves and the ruins_
-</pre></big>
+This will unlock after destroying the force field and collecting the statue in the caves.
 
-    
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704773.png">
 
 <big><pre>
@@ -411,6 +586,11 @@ _Pick up every consumable and fend off every monster in the caves and the ruins_
 _Defeat Morton once and for all_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after killing Morton. I recommend having 10+ crossbow bolts stocked for this fight. It takes exactly 10 to kill him, but having extra will be useful in case you miss any shots.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/704774.png">
 
@@ -419,5 +599,6 @@ _Defeat Morton once and for all_
 _Escape the island_
 </pre></big>
 
-    
+`STORY RELATED`
 
+This will unlock after returning to Aline and escaping the island.
