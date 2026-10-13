@@ -75,6 +75,14 @@ I've written this guide with a combination of memory, research, and testing, but
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
+## Subsets
+
+There is one available subset for this game: the [Pre-Hooktail Pit of 100 Trials](https://retroachievements.org/game/4000?set=45061). This involves defeating the entire Pit of 100 Trials (a challenge run filled with the most difficult enemies in the game) before clearing Chapter 1. This can be quite the challenge, but it is doable with planning and good strategy! If you're interested in a guide, here is a [comprehensive tutorial video](https://www.youtube.com/watch?v=e7eWzPeZzIk) from Kappy and Koopatrol that may be helpful!
+
+The Pre-Hooktail Pit subset is a Bonus subset, meaning that you can earn its achievements while playing on the normal version of the game.
+
+
+
 ## Style Notes
 
 * I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
@@ -1457,7 +1465,7 @@ Once you're prepared and healed, go down the pipe to challenge Bonetail. The fig
 
 Once you've defeated Bonetail, make sure to open the chest he gives you. The Badge you get is pretty underwhelming, but it is unique, so pick it up unless you loved the Pit so much you want to go through it again!
 
-Congratulations! You've conquered the hardest challenge in Paper Mario: the Thousand-Year Door, with a pretty significant restriction on top! If you're still not satisfied, feel free to check out the legendary Pre-Hooktail Pit challenge (or the ludicrous Prologue Pit), which would honestly make a pretty cool subset.
+Congratulations! You've conquered the hardest challenge in Paper Mario: the Thousand-Year Door, with a pretty significant restriction on top! If you're still not satisfied, feel free to check out the legendary Pre-Hooktail Pit challenge, which [has also been released as a subset for the game](https://retroachievements.org/game/4000?set=45061)!.
 
 (Thanks to Leviathan01, Zomoroko, Xelrog, TrashCity, and PaddyShade for their contributions in the comments! And my sincere thanks to jaqqqln, BlitzsBeast, weeps, and firkinblin for their warnings in the comments - I've tried to make sure that anyone reading my guide doesn't lose hours of progress like they unfortunately did.)
 
