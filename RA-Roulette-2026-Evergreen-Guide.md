@@ -1483,7 +1483,9 @@ Estimated Time: X hours | Difficulty: X/10
 _Complete Emerald Hill Zone. Using Tails deactivates all achievements and leaderboards!_
 </pre></big>
 
-Estimated Time: X minutes | Difficulty: X/10
+Estimated Time: ~5 minutes | Difficulty: 2/10
+
+Super early cheevo for this hack. First off, you want to go to options screen in the main menu (3 choice down) and make sure you have Amy alone for the first setting, that way Tails is deactivated and does not mess up the achievement. Other than that, the achievement is just for beating the first two levels of the game, which is extremely easy even for if you are not familiar with Sonic 2.
 
 ---
 
