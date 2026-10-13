@@ -1496,7 +1496,95 @@ Super early cheevo for this hack. First off, you want to go to options screen in
 _Get the golden apple in Hot Daisy_
 </pre></big>
 
-Estimated Time: X minutes | Difficulty: X/10
+Estimated Time: 30-60 minutes | Difficulty: 4/10
+
+Pretty fun one to go for if you enjoy Zelda games. The achievement is relatively early on and does not require too much effort. For the Golden Apple location in Hot Daisy, you should go across the first bridge in the level and when you're over the plank is 7th to the right of the end of the bridge, jump to have a rope appear, where the apple will be at the bottom.
+
+[Chizuru94](https://retroachievements.org/user/Chizuru94) provided a step by step guide for this achievement: 
+
+1. After the start in your house, go to the king at the top middle of the village and talk to him.
+
+2. Following that, go out of the village through the left, over a bridge, and, after passing a field, just go west.
+
+3. Go to the training course location at the top of the world map (the furthest you can access at the moment).
+
+4. Take the middle path above the 2 NPC's and make your way to 2 red switches.
+
+Hit the right one only and from the right side, collect the coins, leave the area, and get more until you've got 20.
+
+5. Learn Sword Throw from the guy in the house in the training area.
+
+6. SAVE in the (Start) menu!
+
+7. Go back to the world map and then to the the fields on the left.
+
+8. Go up on this map until you find a big wall with vines. Pass it and just go left.
+Find 2 X thingies and throw the sword against them to create a waterfall with the resulting flooding.
+
+9. Go down the waterfall into the house to find a wolf - our first boss.
+
+10. Beat him with 4 sword throws (wait for the stuff around him to get wider to reach him, or for it to disappear, and hit him quickly).
+
+His health bar and remaining health is reflected by the green apples on the left, below your red apple health bar.
+
+11. Hit the X thing nearby again (might need Sword Throw again) and create another waterfall (shortcut), then leave the area again to the world map.
+
+12. SAVE in the menu!
+
+13. Go back into the village from the beginning and then to the field on the left of it with the tent, and talk to the fortune teller there (not to confuse the tent with the mermaid one where the NPC wanders into).
+
+14. Afterwards, talk to the flower in front of the tent and, after that, go back into the village and find the house on the far right with the dog and talk to it.
+
+15. Done with that, go back to the field area on the left of the world map and climb up to the top of the mountain (beware of the flying enemies), and go into the cave on the right.
+
+16. Talk to the hare you'll find and learn Jump with his help (only possible if you recruited your dog beforehand).
+
+17. SAVE in the menu!
+
+18. Go to Anemone Beach on the leftmost side of the map, and there, go up a bit to reach the tiny stairs in the right half of the map (careful with the starfish).
+
+19. Up there, use the Jump ability from the hare to jump over the gaps to the upper parts of the map and hit the red switch on the left.
+
+20. Go down the tiny stairs there and find another red switch nearby, and hit it as well.
+
+21. Go back the way you came to the gaping holes, and go up near the new sandpath thing and greet a possibly familiar face (so unexpected!).
+
+22. Follow the path, jump over the spikes in your way, and enter a settlement through the path at the top of the screen. Save again here if you want to :)
+
+23. Go to the hut on the left side of the settlement and jump 3 times on the green carpet in front of it for it to open its door, then talk to the blue elephant inside.
+
+24. Pick up the item on the right to learn the throwing ability, and leave the hut again to make your way to the path at the top of the settlement.
+
+25. We enter a windy area with snails now. Throw the obstacle in our way and proceed through the area until we hit all the available switches (those that turn grey when hit) AND (IMPORTANT!) jump on ALL the red blocks/platforms we could find (they make the blue blocks disappear and open more of our path due to that, naturally).
+
+26. After doing so (hitting all the switches and jumping on all the red thingies), go back to the left of the area with the spikes and small gap, and wait for the wind to blow to the left to use it to jump over the gap to the left-side platform.
+
+27. Beware of red monsters shooting red stuff out of the water, and try not to fall into the water by standing near the walls nearby, depending on how the wind blows.
+
+28. Go to the end of the path until you reach a red block (if you still see blue ones, you missed switches to jump on somewhere), and jump on it to make small islands appear to progress further.
+
+29. Proceed upwards and ignore the bridge on the left - unless you want to do the puzzle to pick up the salty apple for a health upgrade (keep your health high, BTW, so you don't die to monsters and have to redo it all, IIRC).
+
+30. There, past the bridge and on your way up, follow the path until you reach an area with two ledges and a throwable (thing) — we need to take the upper way to proceed to the boss, unless we want to get the next money bag on the left.
+
+31. Pick up the throwable and throw it into the water to jump on it and get onto the other platforms (you need to throw it mid-air to throw it further). If you miss the throw like me, just go to the right and back, and it should have respawned.
+
+32. You can now jump over to and onto a yellow creature and up to more land.
+Cut the grass to refill your health and beat the octopus boss (has 2 phases and needs 4 hits in each).
+
+33. Don't touch the spiky things at the bottom or on the left and right of the screen, nor the boss, or fall into the water, naturally. Try to throw your swords diagonally to hit it better, if possible.
+
+34. After that is done and the penguin saved, go down from the boss area to magically be back in the animal settlement!
+
+35. SAVE in the menu!!!
+
+36. Our next and last destination for the RA Roulette cheevo is the volcano further up on the world map, now that we also have the penguin.
+
+37. Equip Chilly/the penguin in the menu (so that he is displayed below our dog) and make your way to the first bridge.
+
+38. Standing on planks for too long will make them collapse, but a few near the end will remain intact at all times.
+
+39. We need to find a hidden rope down the 7th plank from the right to reach the apple below that we need for the cheevo — just jump once on the 7th plank to reveal the rope and collect the apple you came for (regarding RA Roulette).
 
 ---
 
