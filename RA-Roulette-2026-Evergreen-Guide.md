@@ -1435,7 +1435,7 @@ Estimated Time: 5-10 minutes | Difficulty: 2/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/311160.png">
 
 <big><pre>
-[Pantano](https://retroachievements.org/achievement/579228) from [~Homebrew~ Shaolin Carcará (MD)](https://retroachievements.org/game/21995)
+[Pantano](https://retroachievements.org/achievement/579228) from [\~Homebrew~ Shaolin Carcará (MD)](https://retroachievements.org/game/21995)
 _Beat stage 2 of classic mode_
 </pre></big>
 
@@ -1479,7 +1479,7 @@ Estimated Time: X hours | Difficulty: X/10
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/343998.png">
 
 <big><pre>
-[What a Beautiful Island! ](https://retroachievements.org/achievement/579232)from [~Hack~ Amy Rose in Sonic the Hedgehog 2 (MD)](https://retroachievements.org/game/9043)
+[What a Beautiful Island! ](https://retroachievements.org/achievement/579232)from [\~Hack~ Amy Rose in Sonic the Hedgehog 2 (MD)](https://retroachievements.org/game/9043)
 _Complete Emerald Hill Zone. Using Tails deactivates all achievements and leaderboards!_
 </pre></big>
 
