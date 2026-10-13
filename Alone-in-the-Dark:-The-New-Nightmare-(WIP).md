@@ -13,7 +13,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 |Set Difficulty|2/10|
 |Approximate time to master|3-5 hours.|
 |Minimum numbers of playthroughs needed|1|
-|Number of missable achievements|9. Only "...In the Dark" is truly missable, as everything else can be revisited up at the end of the game.|
+|Number of missable achievements|9. "...In the Dark" is the only truly missable one, as everything else can be revisited at the end of the game.|
 |Does difficulty affect achievements?|No difficulty options.|
 
 &nbsp;
