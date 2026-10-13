@@ -23,7 +23,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 * The game is very linear, but if you do get stuck somewhere, this [walkthrough](https://gamefaqs.gamespot.com/gbc/375070-alone-in-the-dark-the-new-nightmare/faqs/23795) by Minesweeper_ should be enough to get you through.
 
 I will offer a few tips to make your life easier, though.
-* Save often! You can save anywhere and doing so will allow you to retry encounters if they went poorly, or save you from being set back far in case die.
+* Save often! You can save anywhere and doing so will allow you to retry encounters if they went poorly, or save you from being set back too far in case die.
 * If it's safe to do so, try to collect ammo drops during enemy encounters. There's a good amount to get you through the game, but since we need to trigger every fight possible, you'll want to stock up where you can.
 * Save your crossbow bolts for the boss.
 
