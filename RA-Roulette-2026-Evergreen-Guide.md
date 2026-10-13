@@ -1465,6 +1465,39 @@ Estimated Time: X minutes | Difficulty: X/10
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/250937.png">
+
+<big><pre>
+[I Wanna Rock and Road All Night ](https://retroachievements.org/achievement/579231)from [Ty the Tasmanian Tiger 2: Bush Rescue (PS2)](https://retroachievements.org/game/19844)
+_Complete the Chapter 4 Mission: Rocky Road_
+</pre></big>
+
+Estimated Time: X hours | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/343998.png">
+
+<big><pre>
+[What a Beautiful Island! ](https://retroachievements.org/achievement/579232)from [~Hack~ Amy Rose in Sonic the Hedgehog 2 (MD)](https://retroachievements.org/game/9043)
+_Complete Emerald Hill Zone. Using Tails deactivates all achievements and leaderboards!_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/28802.png">
+
+<big><pre>
+[A Grilled Apple ](https://retroachievements.org/achievement/579233)from [Crusader of Centy (MD)](https://retroachievements.org/game/1438)
+_Get the golden apple in Hot Daisy_
+</pre></big>
+
+Estimated Time: X minutes | Difficulty: X/10
+
+---
+
 ## Bonus
 
 ---
