@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Alone in the Dark: The New Nightmare|[Full](https://github.com/RetroAchievements/guides/wiki/Alone-in-the-Dark:-The-New-Nightmare-(WIP))|[2582](https://retroachievements.org/game/2582)
 |Bomberman Quest|[Full](Bomberman-Quest-(Game-Boy-Color))|[5108](https://retroachievements.org/game/5108)
 |Catz: Your Virtual Petz Palz|[Catz](Catz-Your-Virtual-Petz-Palz-(Game-Boy-Color))|[18593](https://retroachievements.org/game/18593)
 |Dogz: Your Virtual Petz Palz|[Dogz](Dogz-Your-Virtual-Petz-Palz-(Game-Boy-Color))|[4982](https://retroachievements.org/game/4982)
