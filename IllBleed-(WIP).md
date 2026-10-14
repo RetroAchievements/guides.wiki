@@ -1,5 +1,5 @@
 <p align="center">
-<img src="FILLIN.jpeg" width="720">
+<img src="https://i.imgur.com/Uf8jxDG.png" width="720">
 </p>
 
 Guide by [ImStef](https://retroachievements.org/user/ImStef)
@@ -18,6 +18,8 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 > [!WARNING]
 > This guide is extremely exhaustive, covering anything and everything you could possibly want/need to know about IllBleed. Due to the nature of how I wrote this guide, it will contain many, many spoilers. If you wish to avoid that or enjoy the game at your own pace, feel free to do a blind playthrough without using this guide. Do note, however, that IllBleed has a lot of mechanics that are really not explained to the player, but expected for you to learn through trial & error. If this is your first time playing, or you're coming back after a long period and don't really remember the game, I highly recommend at least reading the **Game Basics** section below.
+
+&nbsp;
 
 # Roadmap
 
@@ -55,7 +57,7 @@ By this point, the True Ending should be one of, if not the only achievement lef
 
 ### Stats
 
-<img src="STATS.jpeg" width="720">
+<img src="https://i.imgur.com/DwXzftc.png" width="720">
 
 > [!NOTE]
 > IllBleed's HUD can look very confusing at first, and it's never really explained how to properly use it. I'll briefly go over it, but I also break down every single trap and item location in this guide, so if you wanted to make your life easy you really don't need to worry too much about it.
@@ -72,207 +74,750 @@ By this point, the True Ending should be one of, if not the only achievement lef
 
 &nbsp;
 
-### Characters & Stats
-
-FILL IN LATER.
-
-&nbsp;
-
 # Walkthrough
 
-### Cemetery + Tutorial
+FILL IN CEMETERY
 
-> [!NOTE]
-> At the start of the game, you'll find yourself in the Cemetery. This is essentially your hub area, and there's a few things we should do here before we get into the actual levels. I will have the detailed walkthrough for each area tucked away in these dropdowns to keep the guide neat and as condensed as possible.
+***
 
-<details>
-  <summary>Cemetery Walkthrough</summary>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318094.png">
 
-* Start by immediately heading left to find yourself looking at the ER building. Head around it to the right and through the tunnel to find the sort of hidden tutorial area. Feel free to follow the tutorial signs as you go.
-* After reading sign 2, turn around and locate the middle gravestone in the 2nd row. Notice how all 4 of your senses are flaring up? That means the Horror Monitor is located here. Interact with the tombstone to collect it. Normally, locating the Horror Monitor would be an important thing to focus on, but I'll be listing all of its locations throughout the guide, so you don't need to worry.
+<big><pre>
+[The Story of Jimmy and Co. (10)](https://retroachievements.org/achievement/286878)
+_Learn everything about the Banbollow's Family in 'The Homerun of Death'_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+`MISSABLE` `COLLECTIBLE`
 
-&nbsp;
+As far as I'm aware, this is only possible on route B of The Homerun of Death. The easiest way to tell if you're on route B is to enter the 1st hallway of the inn and check if you have the flaming door trap active (it's the 1st door on the left side of the hallway). This trap is only active on route B. Once you're sure you're on it, you have to collect 7 documents scattered throughout the level.
 
-* Continue to go around the area reading the tutorial signs if you need to. Once you reach sign 5, face away from it, then look at the tombstones to your left. Open your Horror Monitor and look at the middle stone of the 1st row. Scan the item when your monitor zooms in to reveal an **Injection**.
+* Newspaper 1 & 2 can be found on the reception desk in the lobby near the start of the level. One will be on the left side of the telephone trap, and one will be on the right.
+* Newspaper 3 will be in the dining room (the area immediately after the kitchen) on the counter where the cash register is.
+* Diary 1 will be in Banballow's office on his desk. This is the room just before you collect Jimmy's Trophy.
+* Diary 2 is in the room where you collect Jimmy's Trophy, on the bed.
+* Newspaper 4 is on the middle of the bedroom floor that contains 2 corpses near a TV.
+* The finally diary is on a trophy cabinet in the batting room where you fight Banballow for the first time.
 
-<img src="STATS.jpeg" width="720">
+***
 
-&nbsp;
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318081.png">
 
-* In that same plot of tombstones, scan behind the middle stone of the back row to find an **Iron Heart**. This item won't show up on your senses.
+<big><pre>
+[Through the Fire and Flames (10)](https://retroachievements.org/achievement/286865)
+_In 'The Homerun of Death' get through the basement without taking a hit_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+`MISSABLE`
 
-&nbsp;
+This can be a little tricky at first, but once you understand where Banballow can spawn and how he operates, it's really not terrible. First and foremost, I recommend making a backup save after you escape the Banballow fight in the batting room. This will allow you to go through the basement learning what turns to take, and where Banballow's dedicated spawn areas are. It might seem like he can teleport, but he's just jumping to a different spawn point that you're running to. The idea is to trigger a spawn, then feather your movement and loop a wall as he trails behind you to keep him from despawning until you can safely run past his next spawn zone. I have a video linked below showing my route and strategy.
 
-* Lastly, look at the plot of tombstones opposite these. Scan the middle one in the middle row to reveal a **Hassy**.
+INSERT VIDEO LINK
 
-<img src="STATS.jpeg" width="720">
+***
 
-&nbsp;
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314901.png">
 
-* Exit back to where we started the game and go up the stairs opposite the ER this time. Enter Blood Mary's Drug Store and buy 2 Hassy's, 3 Deep Breaths, and 3 Bandages. I'll be covering every trap and item location within the levels, but these are just in case you make a mistake or something unexpected happens. Also use the Injection we found earlier to recover the Adrenalin you spent scanning the items.
-* Next, head across from Bloody Mary's into Dummyman's. Interact with the camera and make a backup save. Get in the habit of keeping a backup save before each level, as you can't replay them after you beat them. If anything goes wrong, or you miss an achievement, you'll want to have these!
-* It's finally time to start our first level. Head back to the center area and take the middle path this time to the Cinema Zone and enter The Homerun of Death.
-</details>
+<big><pre>
+[Knight in Shining Armor (5)](https://retroachievements.org/achievement/284123)
+_Save Kevin_
+</pre></big>
 
-# The Homerun of Death
+`MISSABLE`
 
-> [!NOTE]
-> Now is a good time to talk about level seeds. Certain levels have seeded routes (A, B, C) that dictate where and what traps and items spawn. Identifying what seed your on as soon as possible will be really important in earning your max reward achievements and playing through the level(s) effectively. I'll be fully detailing every single trap, item, and enemy encounter for each level as we go, so you don't need to worry too much about that.
+After defeating Banballow you'll spot Kevin's body on the floor ahead. Interact with him to trigger a cutscene and rescue him officially.
 
-<details>
-  <summary>Homerun - Outside + Lobby</summary>
+***
 
-* The outer area of this level isn't dictated by your seed, as far as I'm aware, but there are a few randomly rotating traps to be aware of.
-* Traps (3) - wooden barricade + left & right graffiti. The wooden barricade trap is unavoidable and serves as a poorly designed trap tutorial, I guess. Go through it while avoiding the graffiti traps for now, as we can't scan them.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318080.png">
 
-<img src="STATS.jpeg" width="720">
+<big><pre>
+[Wrong Way Buddy (10)](https://retroachievements.org/achievement/286864)
+_In 'The Homerun of Death' get to the goal while the big Monster is still active_
+</pre></big>
 
-&nbsp;
+`MISSABLE`
 
-* Horror Monitor - After passing the previous trap, immediately head right past the picnic tables. Jump over the nearby fence and approach the lone tree in the corner to find your monitor. If you want to, you can head back and scan those 2 graffiti traps now.
+During the final sequence where you have to platform across the lake as big Banballow attacks you, you'll come to a split in the platforms. Normally, you're supposed to hook right and head towards the Control Room. For this achievement, you're instead going to continue following the platforms that go off towards the bottom of the screen. The achievement will unlock once you pass through the first set of gates. I have a video below in case my description didn't make sense.
 
-<img src="STATS.jpeg" width="720">
+FILL IN VIDEO
 
-&nbsp;
+***
 
-* Trap - In the center of the courtyard are two rows of shallow water. The 3 on the right side can sometimes be trapped. It's really not worth scanning or going towards these, though, as it's just a waste of Adrenalin.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/316947.png">
 
-<img src="STATS.jpeg" width="720">
+<big><pre>
+[The Homerun of Death (5)](https://retroachievements.org/achievement/285980)
+_Finish Stage 1_
+</pre></big>
 
-&nbsp;
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314895.png">
 
-* Item - The bloody water opposite those 3 will have a **Hassy**.
+<big><pre>
+[Jimmy ... My Son (10)](https://retroachievements.org/achievement/284117)
+_Win the 50.000 Dollars Total Prize in Stage 1_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+`STORY RELATED` `MISSABLE`
 
-&nbsp;
+Each stage in the game has a list of health/trap requirements you need to meet in order to earn the maximum cash reward. The requirements for The Homerun of Death are:
+* Clear time: 50 minutes or less
+* Traps cleared: 25 or more
+* Heart rate: 120 or less
+* Health: 150 or higher
+* Adrenalin: 200 or higher
+* Bleeding: 20 cc/min or less
 
-* Item + Trap - Past the pools of water will be a set of crosses. The bloody one can sometimes be trapped. The cross to its left will have **Bandages**.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Item - The well to the right of the crosses will have a **Deep Breath**.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Item - The patch of dirt between the well and the porch will have a **Nitroglycerin**.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap - The floorboards in front of the doors to the inn will always be trapped.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap - The bloody window to the left of the main doors can sometimes be trapped. It's not worth scanning or even walking over here.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap + Item - Inside the inn now, locate the tables to your immediate right. The left-most one can sometimes be trapped. The middle one will have a **SALAD**.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap (2) - The painting in the center of the lobby will always be trapped. One of the candles on either side of it can also be trapped.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap (2) + Item (3) - Looking at the reception desk now, the telephone will always be trapped. On the counter are also two documents, **Newspaper Clipping 1** and **Newspaper Clipping 2**. These are both required for an achievement. Behind the counter are 4 filing cabinets. The left-most one tucked int he corner will have a **Gauze Wrap**. The cabinet to its direct right can sometimes be trapped.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* With the lobby done, we can now figure out what seed we're on. In the next hallway will be 2 traps that we're looking for.
-* Trap - the first wall light on the right side of the door. If this is trapped and your sight sense is going off, you're on seed A. If there's no sight sense, don't bother scanning it.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* Trap - If it's not the light, we want to check the left side door immediately past that light. If it's trapped, you're on seed B. Alternatively, you can just scan the right side door just past the wall light. If the smell sense stays active after you collect it, you're on B. If the smell sense turns off, you're on C.
-
-<img src="STATS.jpeg" width="720">
-
-&nbsp;
-
-* If neither the wall light or the left side door are trapped, you're on seed C.
-* Trap - the right side door just past the seed A wall light will always be trapped regardless of seed.
-</details>
+You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that.
 
 <details>
-  <summary>Homerun - Seed A</summary>
+  <summary>The Homerun of Death Routes</summary>
 
+### Outside
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: Broken fence (unavoidable/unscannable)|||
+|HORROR MONITOR: lone tree to the far right corner of the inn.||||
+|ITEM: Hassy in bloody pool (avoid all the others!)||||
+|ITEM: Bandages on left-most cross (scan the bloody one. It's not always trapped, but it's better to waste the Adrenalin over health)||||
+|ITEM: Deep Breath in well to the right of the crosses||||
+|ITEM: Nitroglycerin in the dirt patch between the well and the porch||||
+|TRAP (2): left & right wall graffiti at spawn||||
+|TRAP: floor in front of front door to the inn||||
+
+### Lobby
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP + ITEM: tables to the right side of the lobby. Left-most table is trapped. Middle table has Salad|||
+|TRAP: Reception telephone|||
+|COLLECTIBLE (2): Newspaper 1 & 2 on reception desk||||
+|TRAP: large center painting (avoid the candles on either side of it!)||||
+
+### Hallway 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: 1st wall light on right side (sight sense)|TRAP: 1st door on right side|TRAP: 1st door on right side|
+||TRAP: last door on right side before bend|TRAP: 1st door on left side (smell sense)|TRAP: left-side wall light immediately after previous door|
+||TRAP: left-side wall light after bend|TRAP: 2nd door on left side||
+|||TRAP: right-side wall light after bend||
+### Laundry
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: middle lockers|TRAP: left-most lockers|TRAP: middle lockers||
+||ITEM: Bandage in right lockers|ITEM: Bandage in right-most lockers|ITEM: Bandage in left-most lockers|
+||ITEM: Calculator in lockers to direct right of the entry door|ITEM: Calculator in lockers to direct right of the entry door|ITEM: Calculator in lockers to direct right of the entry door|
+||TRAP: 2nd broken mirror on left side of sink room|TRAP: fire alarm on left side of sink room|TRAP (2): 1st broken mirror on left side of sink room, and fire alarm right next to it|
+||TRAP: 2nd bloody sink from the left on right side of sink room|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|
+||TRAP: dead guy on right side of shower room|TRAP: dead guy on right side of shower room|TRAP: dead guy on right side of shower room|
+||TRAP: last shower on left side of shower room|TRAP: shower 2 to the left of dead guy|TRAP: 3rd shower from the right in center of shower room|
+|||TRAP: broken mirror immediately after bend in shower room||
+
+### Courtyard
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: hay bale just past 1st tree on right side|ITEM: Item Sensor on 2nd tree right side (jump up to reach it)|ITEM: Item Sensor on 2nd tree right side (jump up to reach it)|
+||ITEM: Item Sensor on 2nd tree right side (jump up to reach it)|ITEM: Iron Heart on tree in center of courtyard|ITEM: Iron Heart on tree in center of courtyard|
+||ITEM: Iron Heart on tree in center of courtyard|WEAPON: Homerun Bat in the courtyard fountain|WEAPON: Homerun Bat in the courtyard fountain|
+||WEAPON: Homerun Bat in the courtyard fountain|TRAP: hay bale on far left side of courtyard (right of the fountain if you're facing it)|TRAP: hay bale on far left side of courtyard (right of the fountain if you're facing it)|
+
+### Dummyman Photo Booth 1 (EST: 5-8 min.)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (2): Nitroglycerin & Steak Dinner in lockers to the left of the photo booth||||
+
+### Hallway 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ENEMY: 1st door on the right side. Hug the left wall as you go up the hall to avoid them.||||
+|ITEM: Ampoule in 3rd door on the right side||||
+|ITEM: Relaxation CD in 1st door on the left side after the bend.||||
+|ENEMY: 2nd door on the right side after the bend. Hug the left wall as you go up the hall to avoid them.||||
+|ITEM: Injection in last door on right side before next bend.||||
+
+### Kitchen
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: Pool of blood in front of middle island|TRAP: Pool of blood in front of middle island|TRAP: Pool of blood in front of middle island|
+||TRAP (2): left-side oven & left ventilation shaft|TRAP (2): left-side oven & far ventilation shaft|TRAP (2): left-side oven & far ventilation shaft|
+||ITEM: Steak Dinner in plates on middle island|ITEM: Steak Dinner in plates on middle island|ITEM: Steak Dinner in plates on middle island|
+||ITEM: Salad in left pantry on the right side of the room|ITEM: Salad in left pantry on the right side of the room|ITEM: Salad in left pantry on the right side of the room|
+||TRAP: exit door|TRAP: exit door|TRAP: exit door|
+
+### Dining Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Hassy in the 1st booth on your right as you enter|ITEM: Hassy in the 1st booth on your right as you enter|ITEM: Hassy in the 1st booth on your right as you enter|
+||TRAP: Ceiling fan|TRAP: Ceiling fan|TRAP: Ceiling fan|
+||ENEMY: Toppled tables in center of the room. Unavoidable|KEY ITEM: Testimonial hanging on the left-side wall|ENEMY: Toppled tables in center of the room. Unavoidable|
+||KEY ITEM: Testimonial hanging on the left-side wall|TRAP: Kitchen window|KEY ITEM: Testimonial hanging on the left-side wall|
+||TRAP: Kitchen window|COLLECTIBLE: Newspaper on register counter|TRAP: Kitchen window|
+||COLLECTIBLE: Newspaper on register counter||COLLECTIBLE: Newspaper on register counter|
+
+### Hallway 3
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: Coagulant in first door on your right||||
+||||TRAP: debris on left side at end of hallway. Scan from a safe distance, it does a LOT of damage|
+
+### Bedroom 1 (TV only trapped on A. C?)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: beer bottles to your left as you enter|TRAP: beer bottles to your left as you enter|TRAP: beer bottles to your left as you enter|
+||TRAP + ITEM: The right bed (bloody one) is trapped. Left bed has an Injection|TRAP + ITEM: The right bed (bloody one) is trapped. Left bed has an Injection|ITEM: left bed has an Injection|
+||ITEM: Gauze Wrap in left-most bathroom sink|ITEM: Gauze Wrap in left-most bathroom sink|ITEM: Gauze Wrap in left-most bathroom sink|
+||TRAP + ITEM: The right-side toilet is trapped. Scan this first. Caution Bomb in right-most bathroom sink|TRAP + ITEM: The right-side toilet is trapped. Scan this first. Caution Bomb in right-most bathroom sink|TRAP + ITEM: The right-side toilet is trapped. Scan this first. Caution Bomb in right-most bathroom sink|
+||TRAP: TV to the left of hole in bedroom wall|ENEMY: In bathroom of the next room over. Hug the left side to avoid it|ENEMY: In bathroom of the next room over. Hug the left side to avoid it|
+||ENEMY: In bathroom of the next room over. Hug the left side to avoid it|||
+
+# Hallway 4
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Deep Breaths in first door on your right|ITEM: Deep Breaths in first door on your right|ITEM: Deep Breaths in first door on your right|
+||TRAP: Corpse in the middle of the hall|TRAP: Corpse in the middle of the hall|TRAP: Corpse in the middle of the hall|
+||TRAP: 2nd door after the corpse|ITEM: Hassy in debris on right side at end of hall|TRAP: 2nd door after the corpse|
+||||ITEM: Hassy in debris on right side at end of hall|
+
+### Office
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||COLLECTIBLE: Diary on desk as you enter|COLLECTIBLE: Diary on desk as you enter|COLLECTIBLE: Diary on desk as you enter|
+||TRAP (2): TV + glass doors at far end of the room|ITEM: Deep Breaths on table near couches|TRAP: glass doors at far end of the room|
+||ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|TRAP: glass doors at far end of the room|ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|
+||ITEM : Hassy in fridge to your left as you enter the bedroom|ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|ITEM : Hassy in fridge to your left as you enter the bedroom|
+||KEY ITEM : Jimmy's Trophy to the right of the fridge|ITEM : Hassy in fridge to your left as you enter the bedroom|KEY ITEM : Jimmy's Trophy to the right of the fridge|
+||COLLECTIBLE: Diary on bed|KEY ITEM : Jimmy's Trophy to the right of the fridge|COLLECTIBLE: Diary on bed|
+||ENEMY: blood stain in front of glass doors. Unavoidable|COLLECTIBLE: Diary on bed|ENEMY: blood stain in front of glass doors. Unavoidable|
+||ITEM : Gauze Wrap behind crates in creepy lower room|ENEMY: blood stain in front of glass doors. Unavoidable|ITEM : Gauze Wrap behind crates in creepy lower room|
+||ITEM : Deep Breaths to your in debris to your left at top of the next staircase|ITEM : Gauze Wrap behind crates in creepy lower room|TRAP: debris straight ahead of you as you climb the stairs. Scan it from the stairs|
+|||ITEM : Deep Breaths to your in debris to your left at top of the next staircase|ITEM : Deep Breaths to your in debris to your left at top of the next staircase|
+
+### Bedroom 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ENEMY + ITEM: in the bathroom door. Unavoidable. Hassy in bathroom sink to your left as you enter|COLLECTIBLE: Newspaper in middle of the floor|TRAP: TV|
+|||ITEM: Hassy on bed|ENEMY + ITEM: in the bathroom door. Unavoidable. Hassy in bathroom sink to your left as you enter|
+|||TRAP (2): TV + bloody mirror||
+|||ENEMY + ITEM: in the bathroom door. Unavoidable. Hassy in bathroom sink to your left as you enter||
+
+### Hallway 5
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: debris to your immediate left as you exit bedroom. Scan this from the bathroom! It does a LOT of damage|ITEM: Nitroglycerin in debris at opposite end of the hall|ITEM: Nitroglycerin in debris at opposite end of the hall|
+||ITEM: Nitroglycerin in debris at opposite end of the hall|||
+
+
+### Bedroom 3
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Erole Magazine on bed|ITEM: Erole Magazine on bed|ITEM: Erole Magazine on bed|
+||ITEM: Relaxation CD in closet|ITEM: Relaxation CD in closet|ITEM: Relaxation CD in closet|
+||TRAP: bloody mirror near bed|ITEM: gauze Wrap in bath tub|TRAP: bloody mirror near bed|
+||TRAP + ITEM: toilet in bathroom is trapped. Scan it from the bedroom. Gauze Wrap in bath tub|ENEMY: on chair to your immediate right in adjoining room. Hug left side to avoid|ITEM: gauze Wrap in bath tub|
+||ENEMY: on chair to your immediate right in adjoining room. Hug left side to avoid|ITEM: Nitroglycerin in desk of adjoining room|TRAP + ITEM: TV in adjoining room is trapped. Nitroglycerin in desk|
+||ITEM (2): Ampoule in bathroom sink, Artificial Brain in tub|TRAP + ITEM (2): toilet in adjoining room. Scan from the bedroom. Artificial Brain and Ampoule in tub and sink|ENEMY: on chair to your immediate right in adjoining room. Hug left side to avoid|
+||||ITEM (2): Artificial Brain and Ampoule in bathroom tub and sink|
+
+### Hallway 6
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Biobody in debris to your right as you exit bedroom|ITEM: Biobody in debris to your right as you exit bedroom|ITEM: Biobody in debris to your right as you exit bedroom|
+||ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|
+||ENEMY: ceiling light before the bend. Unavoidable|ENEMY: ceiling light before the bend. Unavoidable|TRAP: 3rd door on left side|
+||TRAP: last door on the left before the bend|TRAP: right-side wall light immediately after enemy encounter|TRAP: 4th door on right side (immediately after previous trap)|
+||TRAP: last door on the left before the bend|TRAP: last door on the left before the bend|ENEMY: ceiling light before the bend. Unavoidable|
+
+### Dummyman Photo Booth 2 (EST: 15-18 min.)
+
+### Batting Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|COLLECTIBLE: Diary on the far left trophy cabinet||||
+
+### Maze
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (2): Inside maze bathroom. Speed Ladder in 2nd toilet on right side. Artificial Plasma in 5th toilet from the end on left side||||
+|ITEM (2): Amazon + Protector on metal shelf immediately after rescuing Kevin||||
+
+### Control Room
+
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (2): ID Card next to Jackson's body and a Salad on the break room table||||
 </details>
 
+Some tips for the boss fights:
 
-<details>
-  <summary>Homerun - Seed B</summary>
+* The 1st "fight" against Banballow simply requires you to lure him away from the escape zone and, well, escape. The easiest way to do this is to lure him to the far left corner of the arena, then run back and spam the escape button. You can typically get 3-4 jumps in before he's made his way back to you. His left shoulder is kind of a blind spot and can be easily ran past without taking damage.
+* The 2nd fight against Banballow is just as easy. Utilize the blind spot on his left arm and run past him to trigger him to blast his flamethrower. As he does, get 3 or so hits into his back. Rinse and repeat.
+* The final encounter against the giant Banballow is also not as bad as it might seem. The annoying part here is that you need to platform across the wooden platforms in a game that really wasn't designed for it, and being in the water slows you down. The best thing to do is take this section slow. Platform when it's safe, and if you see Banballow readying an attack, just hang around for a moment and get ready to dodge. The i-frames in the dodge are pretty generous, so you really don't need to worry too much about the timing.
 
-</details>
+***
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314896.png">
+
+<big><pre>
+[I Never Forget You ... Rachel ... (10)](https://retroachievements.org/achievement/284118)
+_Win the 80.000 Dollars Total Prize in Stage 2_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314897.png">
+
+<big><pre>
+[Cut in Pieces ... It's Still Warm (10)](https://retroachievements.org/achievement/284119)
+_Win the 120.000 Dollars Total Prize in Stage 3_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314898.png">
+
+<big><pre>
+[Go To No. 1! (10)](https://retroachievements.org/achievement/284120)
+_Don't lose any of your Total Prize at the end of Stage 4_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314899.png">
+
+<big><pre>
+[Destroy ... One by One (10)](https://retroachievements.org/achievement/284121)
+_Win the 50.000 Dollars Total Prize in Stage 5_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314900.png">
+
+<big><pre>
+[Cork Goes To Hell (10)](https://retroachievements.org/achievement/284122)
+_Win the 300.000 Dollars Total Prize in Stage 6_
+</pre></big>
+
+    
 
 
-<details>
-  <summary>Homerun - Seed C</summary>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314902.png">
 
-* Trap - Just past the 1st door on the left side of the hall (seed B trap) is a wall light that will be trapped.
+<big><pre>
+[Ladykiller (10)](https://retroachievements.org/achievement/284124)
+_Max Upgrade Kevin_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314903.png">
 
-&nbsp;
+<big><pre>
+[Distress Call (5)](https://retroachievements.org/achievement/284125)
+_Save Michel_
+</pre></big>
 
-* Enemy Encounter - Be very careful at the end of the hallway. It's best to just go through the open door, as right around the bend will be a fight against a Meat Man.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314904.png">
 
-<img src="STATS.jpeg" width="720">
+<big><pre>
+[Psychic Queen (10)](https://retroachievements.org/achievement/284126)
+_Max Upgrade Michel_
+</pre></big>
 
-&nbsp;
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314905.png">
 
-* Trap + Item (2) - As soon as you enter the laundry room, you can scan the lockers. The middle one straight ahead of the door is trapped. The locker directly to its left will have a **Bandage**. The corner locker tucked to the right of the door (left if you're facing back into the hallway) will have a **Caculator**.
+<big><pre>
+[Brawn over Brain (5)](https://retroachievements.org/achievement/284127)
+_Save Randy with his brain_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314906.png">
 
-&nbsp;
+<big><pre>
+[Brains?? (5)](https://retroachievements.org/achievement/284128)
+_Save Randy without his brain_
+</pre></big>
 
-* Trap (2) - Starting on the left just past the lockers, the first bloody mirror and fire alarm will be trapped.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314907.png">
 
-<img src="STATS.jpeg" width="720">
+<big><pre>
+[Chivalry (10)](https://retroachievements.org/achievement/284129)
+_Max Upgrade Randy_
+</pre></big>
 
-&nbsp;
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
 
-* Trap + Item - On the opposite side, the left-most sink will have a **Hassy**. The one directly to its right is trapped.
+<big><pre>
+[Ethical Journalism (5)](https://retroachievements.org/achievement/284130)
+_Save Jorg_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314909.png">
 
-&nbsp;
+<big><pre>
+[Hard News (10)](https://retroachievements.org/achievement/284131)
+_Max Upgrade Jorg_
+</pre></big>
 
-* Trap - Now in the shower room, the dead guy on the right is trapped.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314910.png">
 
-<img src="STATS.jpeg" width="720">
+<big><pre>
+[Fearless (10)](https://retroachievements.org/achievement/284132)
+_Max Upgrade Eriko_
+</pre></big>
 
-&nbsp;
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314911.png">
 
-* Trap - Immediately past that, the 3rd shower head from the right is trapped.
+<big><pre>
+[Murder Mistery (5)](https://retroachievements.org/achievement/284133)
+_Guess Who is the correct Killer and get the Bonus Prize in Stage 5_
+</pre></big>
 
-<img src="STATS.jpeg" width="720">
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314912.png">
 
-&nbsp;
+<big><pre>
+[Reminiscence (10)](https://retroachievements.org/achievement/284134)
+_Finish the game with the Bad Ending_
+</pre></big>
 
-* Item - Now outside, the tree at the end of the right-side planter will have an **Item Sensor**. You have to jump up to reach it.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314913.png">
 
-</details>
+<big><pre>
+[Back To Back (10)](https://retroachievements.org/achievement/284135)
+_Finish the game with the Good Ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314914.png">
+
+<big><pre>
+[I'll Bleed For You (25)](https://retroachievements.org/achievement/284136)
+_Get the True Ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314915.png">
+
+<big><pre>
+[Endless Joy (5)](https://retroachievements.org/achievement/284137)
+_Beat the 1st place highscore in the Bonus Minigame_
+</pre></big>
+
+    
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/316948.png">
+
+<big><pre>
+[Toy Hunter (5)](https://retroachievements.org/achievement/285981)
+_Finish Stage 6_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317026.png">
+
+<big><pre>
+[Woodpuppets (5)](https://retroachievements.org/achievement/286055)
+_Finish Stage 3_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317027.png">
+
+<big><pre>
+[Killerman (5)](https://retroachievements.org/achievement/286061)
+_Finish Stage 5 as Eriko_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317028.png">
+
+<big><pre>
+[Detective Kevin (5)](https://retroachievements.org/achievement/286062)
+_Finish Stage 5 as Kevin_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317029.png">
+
+<big><pre>
+[Consultant Michel (5)](https://retroachievements.org/achievement/286063)
+_Finish Stage 5 as Michel_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317030.png">
+
+<big><pre>
+[Constable Randy (5)](https://retroachievements.org/achievement/286064)
+_Finish Stage 5 as Randy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317031.png">
+
+<big><pre>
+[Ugaaa?? (5)](https://retroachievements.org/achievement/286065)
+_Finish Stage 5 as Brainless Randy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318077.png">
+
+<big><pre>
+[Oh No! OHNOMAN (5)](https://retroachievements.org/achievement/286861)
+_Defeat Oh No Man_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318078.png">
+
+<big><pre>
+[FEAR SPIDER (5)](https://retroachievements.org/achievement/286862)
+_Defeat Donald Cashman_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318079.png">
+
+<big><pre>
+[Keep Your Way Deep Your Body .. (5)](https://retroachievements.org/achievement/286863)
+_Defeat the Bullstinger_
+</pre></big>
+
+    
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318082.png">
+
+<big><pre>
+[Monkey Rampage (10)](https://retroachievements.org/achievement/286866)
+_In 'The Revenge of Queen Worm' save Michel without having the Flame Thrower_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318083.png">
+
+<big><pre>
+[Worm Syndrom (10)](https://retroachievements.org/achievement/286867)
+_In 'The Revenge of Queen Worm' make your way to the Gas Station without getting into a fight with the Worm_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318084.png">
+
+<big><pre>
+[You ain't getting the golden Chainsaw (10)](https://retroachievements.org/achievement/286868)
+_In 'Woodpuppets' get through the Hunting Area without getting into more than 3 fights with a lumberjack_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318085.png">
+
+<big><pre>
+[The Great Deku Trees not so great Rival (10)](https://retroachievements.org/achievement/286869)
+_In 'Woodpuppets' defeat the Old Tree without getting hit more than twice_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318086.png">
+
+<big><pre>
+[A Cake for a Cake with a side of Sweets (3)](https://retroachievements.org/achievement/286870)
+_In 'Killer Department Store' give the Hell Cake a Sweet Strawberry and a Baked Cake_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318087.png">
+
+<big><pre>
+[A Ton of Sacre-Bleu Beef (25)](https://retroachievements.org/achievement/286871)
+_In 'Killer Department Store' go into the Butcher room with a full meat inventory and beat everyone up_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318088.png">
+
+<big><pre>
+[A bit of testing can't hurt nobody (2)](https://retroachievements.org/achievement/286872)
+_In 'Killer Department Store' let yourself get hit by Dollantula once you're in control and survive the attack_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318089.png">
+
+<big><pre>
+[The Screams and Scares of a few Ill Bleeders (3)](https://retroachievements.org/achievement/286873)
+_In 'Killerman' watch 3 people get brutally murdered_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318090.png">
+
+<big><pre>
+[Does it matter if it's one more dead body? (10)](https://retroachievements.org/achievement/286874)
+_In 'Killerman' find Jorg in less than 6 minutes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318091.png">
+
+<big><pre>
+[YOU'RE TOO SLOW! (10)](https://retroachievements.org/achievement/286875)
+_In 'Toy Hunter: Cork goes to Hell' defeat Zodick the Hellhog without getting hit_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318092.png">
+
+<big><pre>
+[The Things you do for Love (5)](https://retroachievements.org/achievement/286876)
+_In 'Toy Hunter: Cork goes to Hell' watch ever Story cutscene_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318093.png">
+
+<big><pre>
+[What are you doing with my money!! (25)](https://retroachievements.org/achievement/286877)
+_Finish Stage 4 without losing any money_
+</pre></big>
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318095.png">
+
+<big><pre>
+[The Story of Rachel and Co. (10)](https://retroachievements.org/achievement/286879)
+_Learn everything about the Worms and their father in 'The Revenge of Queen Worm'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318096.png">
+
+<big><pre>
+[The Story of Maclaclhan and Co. (2)](https://retroachievements.org/achievement/286880)
+_Learn everything about the Lumberjacks and their little game in 'Woodpuppets'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318097.png">
+
+<big><pre>
+[The Story of Cashman and Co. (10)](https://retroachievements.org/achievement/286881)
+_Learn everything about Cashman and the secrets of the Store in 'Killer Department Store'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318098.png">
+
+<big><pre>
+[The Revenge of Queen Worm (5)](https://retroachievements.org/achievement/286882)
+_Finish Stage 2 as Eriko_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318099.png">
+
+<big><pre>
+[Worm Wrangler (5)](https://retroachievements.org/achievement/286883)
+_Finish Stage 2 as Kevin_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318100.png">
+
+<big><pre>
+[Killer Department Store (5)](https://retroachievements.org/achievement/286884)
+_Finish Stage 4 as Eriko_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318101.png">
+
+<big><pre>
+[Shopping Spree (5)](https://retroachievements.org/achievement/286885)
+_Finish Stage 4 as Kevin_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318102.png">
+
+<big><pre>
+[Buyers Broke (5)](https://retroachievements.org/achievement/286886)
+_Finish Stage 4 as Michel_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318103.png">
+
+<big><pre>
+[Seller Scam (5)](https://retroachievements.org/achievement/286887)
+_Finish Stage 4 as Randy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318104.png">
+
+<big><pre>
+[Hawoo?? (5)](https://retroachievements.org/achievement/286888)
+_Finish Stage 4 as Brainless Randy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318105.png">
+
+<big><pre>
+[Restricted Fun (10)](https://retroachievements.org/achievement/286889)
+_Get a Score of 500 without doing more than 10 jumps_
+</pre></big>
+
+    
+
