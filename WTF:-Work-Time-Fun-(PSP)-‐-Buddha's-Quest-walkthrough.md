@@ -10,7 +10,9 @@ Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.n
 
 ***
 
-[Here's a full run I did back in March](https://youtu.be/4749BK6V5wA) before I had committed to some of the ideas below (I played the 20s less safely, had no Blind Scroll for Graffiti boss and actively fought other Graffitis, had no Sleep Scroll for the final boss). Just goes to show that anything can happen. Flashing lights warning of course
+[Here's a full run I did back in March](https://youtu.be/4749BK6V5wA) before I had committed to some of the ideas below (I played the 20s less safely, had no Blind Scroll for Graffiti boss and actively fought other Graffitis, had no Sleep Scroll for the final boss). Just goes to show that anything can happen. _**Flashing Lights Warning**_ of course
+
+***
 
 You will see every permutation of failure on your Quest. Getting to the final boss can be a several hour endeavor even once you know what to expect, and she can simply put you to sleep & crit you for 120. If there is an exact sequence of moves that you hope the enemies will not do, they will do them; "I'll beat this guy and just heal at the start of next combat - the only way I can lose here is if a Bio Buddha ambushes and crits me. oh"  
 (I started to believe there is a sort of psychic transmission of your fears being sent to the game in real-time. I may have been 20 completions deep by this point)
@@ -145,11 +147,11 @@ Sleep Scroll can help against many things early on: Bald CEO, the occasionally f
 As the neoseeker guide says, it is better to fight only Bronzes on floors 2 - 4, and you will level up early on floor 9 by only fighting Vipers. You _can_ fight Golds though, as many as you like, as the exp route will level out by floor 15. There are a lot of detours that level ups can take however; for more details, please refer to the Exp Notes
 
 ## _Exp Notes_  
-* 2 Vipers, or 1 Gold + 1 Viper before floor 7 - level 4 on floor 6  
-* 2 Golds before floor 7 - level 4 on floor 7  
-* Vipers only - level 5 on floor 9  
-* 1 - 4 Golds - level 5 & 6 on floors 10 & 11  
-* 5 Golds -  level 5 & 6 on floors 10 & 12  
+* _2 Vipers, or 1 Gold + 1 Viper before floor 7_ - level 4 on floor 6  
+* _2 Golds before floor 7_ - level 4 on floor 7  
+* _Vipers only_ - level 5 on floor 9  
+* _1 - 4 Golds_ - level 5 & 6 on floors 10 & 11  
+* _5 Golds_ -  level 5 & 6 on floors 10 & 12  
 (All routes will even out by floor 15)
 
 If you kill 3 or more Golds, you should not kill a single Barmaid after reaching level 10 (floor 23) or you will delay the next few level ups by a floor until 37
@@ -270,6 +272,7 @@ _EQUIPMENT_ - Bronze Sword
 
 **Critical** - 15
 * w/ Ceramic Sword: will(?) be one-shot
+
 ~ ~ ~
 
 ### **Drops**
@@ -311,16 +314,16 @@ _EQUIPMENT_ - Ceramic Sword
 
 ### **Drops**
 
-_ITEMS_ - Great Herb(?), Double-Up Scroll  
+_ITEMS_ - Great Herb(?), Double-Up Scroll (sucks)  
 _EQUIPMENT_ - Ceramic Sword  
 ***
 ***
 
 Ruby boss will always be outsped, but future Rubys will outspeed you until level 10 (floor 28).
 
-With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; it's not necessarily worth using all resources healing during a Ruby, and if you get a Metal Bat from the boss I would not bother Pooping  
-Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but regardless of weapon and even with a Scroll of Attack you will only ever do 1 damage normally  
-Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares
+With a Fire Scroll it's worth running on floor 21 until you find Mt. Poop. Anyone can ambush you like always, but only Ruby can sometimes prevent you from running; however it's not necessarily worth using all resources healing during a Ruby to keep running, and if you get a Metal Bat from the boss I would not bother Pooping.  
+Mt. Poop is much more valuable & easier to deal with than Bald CEO - running from you aside - as you will gain 3 level ups; you will coalesce with the normal exp route at floor 37 (depending on Golds or Barmaids?). It can be killed with a crit, but regardless of weapon and even with a Scroll of Attack you will only ever do 1 damage normally.  
+Bald CEO at this point requires a Scroll of Attack & several Herbs, and will only accelerate the next two level ups by a floor or two. It can drop a Double-Up Scroll which will double your earnings on that floor when used, but who cares. (Scroll Trivia: I had the courage to save one until the final boss for a beefy $40; see: my epic $103 leaderboard run)
 * Both drop Ceramic Sword which is the strongest weapon until Accurate / Crowbar
 
 Experience Seed will allow you to outspeed Ruby sooner after level 9 (floor 23)
