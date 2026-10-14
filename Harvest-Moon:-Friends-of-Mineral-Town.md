@@ -263,6 +263,7 @@ To marry the Goddess, you'll need to do the following:
 
 The most time-consuming part is to be on *year 5* and beyond, and get permission to marry her on the confessional. 
 - To do so, skip to year 5, go to the church on Mondays and Wednesday, around 1pm, and save in front of the confessional. Now you gotta try to get the option to confess to marry her, **AND** need to have approval for doing so. If you didn’t get the option, or have not been approved to marry her, reload your save until it happens. Be warned, this is **VERY GRINDY AND REPETITIVE**.
+- If you tell the Goddess that you like somebody else, you **will be locked out of being able to marry her**.
 
 ## Rivals 
 Rivals have events that are tied to their marriage with the girls, be sure to check it out.
