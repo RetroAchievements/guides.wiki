@@ -1,5 +1,3 @@
-# Guide is done, but Imgur is down at the moment. Waiting for it to go back up so I can fill in missing images.
-
 <p align="center">
 <img src="https://i.imgur.com/xlE2WN0.jpeg" width="720">
 </p>
@@ -407,7 +405,7 @@ _Find the crossbow_
 
 While making your way through the fort and inner lab, you'll come to a locked door that requires the Skeleton Key to unlock. The crossbow is laying on the floor just besides this door. It's the black outline I'm standing next to in the picture below.
 
-<img src="https://i.imgur.com/ZiMasjr.png" width="480">
+<img src="https://i.imgur.com/1mhnKry.png" width="480">
 
 ***
 
@@ -445,7 +443,7 @@ From the previous item, walk under the stone archway just ahead of you, then to 
 
 After the Morton fight, continue through the linear path until you reach a stone building with a locked door and thorny vines on its right side. The path will split here, so go left first to find these two on the next screen over.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/yPKlK3O.png" width="480">
 
 &nbsp;
 
@@ -453,7 +451,7 @@ After the Morton fight, continue through the linear path until you reach a stone
 
 Now head back to the thorny vines and climb up them. At the top, continue through the linear path until you reach a screen with a long staircase. The fight will trigger automatically.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/DSvhoZM.png" width="480">
 
 &nbsp;
 
@@ -461,21 +459,21 @@ Now head back to the thorny vines and climb up them. At the top, continue throug
 
 Continue through the linear path until you pass through another stone archway. The item is just inside. 
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/m2FMeRe.png" width="480">
 
 &nbsp;
 
 **(8/9) Enemy Encounter**
 From the previous item, go forward one screen. 
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/v20OgS9.png" width="480">
 
 &nbsp;
 
 **(9/9) Set of Crossbow Bolts**
 From the previous fight, walk forward one screen and go through the wooden door ahead. Pass through the next 5 screens to find yourself in a long room full of cages. Hug the right side, then follow the linear path to the item.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/CxoZVHV.png" width="480">
 </details>
 
 ***
@@ -497,63 +495,63 @@ This final area has 8 encounters and 3 items. This is probably the easiest colle
 **(1/11) Enemy Encounter**
 After disabling the electric grid in the lab, pass through the now accessible door and across the bridge. Walk to the bottom of this screen, and the encounter will trigger on the next.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/qg2BDOJ.png" width="480">
 
 &nbsp;
 
 **(2/11) Enemy Encounter**
 From the previous fight, continue through the linear path until you come to a well lit area with a key item sparkling in it. The fight will trigger automatically.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/5a7AwlB.png" width="480">
 
 &nbsp;
 
 **(3/11) Enemy Encounter**
 From the previous fight, continue through the area for quite a while until you enter a room with a green flame looking sprite. The fight will trigger here.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/x4JoGjA.png" width="480">
 
 &nbsp;
 
 **(4/11) Enemy Encounter + (5/11) Orange Flask**
 These two can be found immediately after escaping the tunnel maze with the help of the gem you collect.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/kafRLsc.png" width="480">
 
 &nbsp;
 
 **(6/11) Enemy Encounter**
 From the previous encounter, continue forward 3 screens to trigger this fight.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/vB4Kk4q.png" width="480">
 
 &nbsp;
 
 **(7/11) Blue Flask**
 Almost immediately after the previous fight you'll climb down a rope and spot this item. Pretty much impossible to miss.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/q1rF5aO.png" width="480">
 
 &nbsp;
 
 **(8/11) Enemy Encounter**
 From the previous item, go right and this will trigger in the next room.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/j7biC08.png" width="480">
 
 &nbsp;
 
 **(9/11) Enemy Encounter**
 From the previous encounter, enter the next room and you'll find yourself in a large cavern with a table(?) in the center. Start by heading to the bottom left of this screen to trigger this fight in the next room.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/g5DOmrs.png" width="480">
 
 &nbsp;
 
 **(10/11) Blue Flask**
 Head back to the large room and go to the top of the screen this time to find the item in the next room.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/lTOcFxL.png" width="480">
 
 
 &nbsp;
@@ -561,7 +559,7 @@ Head back to the large room and go to the top of the screen this time to find th
 **(11/11) Enemy Encounter**
 Finally, head back to the large room and go to the right side of the table now to trigger this encounter.
 
-<img src="https://i.imgur.com/HtyUKDJ.png" width="480">
+<img src="https://i.imgur.com/vvOULGk.png" width="480">
 </details>
 
 ***
