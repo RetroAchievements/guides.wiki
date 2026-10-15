@@ -419,6 +419,8 @@ This achievement can be a little annoying, but worm spawns aren't random, so you
 * Follow the road the only way you can go until you cross over a small patch of concrete. Hug the left wall and two worms will spawn; one in front, and one behind. Wait half a second, then do a little u-turn juke and hug the right wall, passing the worm in front of you.
 * The achievement will unlock in the next zone.
 
+[Video Link](https://youtu.be/VyDznjsC9zs)
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318082.png">
