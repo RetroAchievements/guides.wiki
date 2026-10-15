@@ -1906,7 +1906,7 @@ Very easily achieved by choosing a 1-star difficulty stage and a completely bust
 ***Wood Chipper***
 * As Guan Yu, while opposing Cao Cao, receive praise for cutting through his troops as though they were fodder on Chaos.<br>
 
-**Notes:** To do this you have to pick any stage where Cao Cao is the enemy commander, get 200 KOs, and then approach him. Make sure your side is at advantage and you aren't alone when meeting him, otherwise you will most likely get voice line about how bold you are for approaching him alone.
+**Notes:** To do this you have to pick any stage where Cao Cao is the enemy commander, get 200 KOs, and then approach him. Make sure your side is at advantage and you aren't alone when meeting him, otherwise you will most likely get a voice line about how bold you are for approaching him alone.
 
 The special dialogue he has for this seems to trigger randomly and won’t even trigger at all in some stages. I personally got this achievement in **Battle of Tong Gate (Allied Forces)**, a 2-star difficulty stage. Others have reported it happening in **Chang Ban** and **Chi Bi**.
 
