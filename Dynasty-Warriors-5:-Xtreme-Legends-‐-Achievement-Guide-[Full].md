@@ -34,7 +34,7 @@ II: [4th Weapons](#4thWeapons)<br>
 III: [Challenge Mode](#ChallengeMode)<br>
 IV: [Xtreme Mode](#XtremeMode)<br>
 V: [Destiny Mode](#DestinyMode)<br>
-VI: [Chaos Difficulty](#ChaosDifficulty)<br>
+VI: [Mission Objectives](#ChaosDifficulty)<br>
 VII: [Miscellaneous Achievements](#Misc)<br>
 
 ***
@@ -116,7 +116,7 @@ Be aware that you are **NOT** automatically given the item upon fulfilling the c
 
 ———<br>
 
-<img width="64" height="64" alt="Red Hare Harness" src="https://github.com/user-attachments/assets/a58eaf3e-1dc9-40ab-bc78-c04ff0372c26" /><br>
+<img width="64" height="64" alt="Red Hare Harness" src="https://media.retroachievements.org/Badge/427272.png" /><br>
 _**Red Hare Harness**_
 * **Effect:** Start the stage mounted on Red Hare; the fastest mount in the game
 * **Stage:** Battle of Chang Shan (Yuan Shao’s Forces)
@@ -126,7 +126,7 @@ _**Red Hare Harness**_
 
 ———<br>
 
-<img width="64" height="64" alt="Hex Mark Harness" src="https://github.com/user-attachments/assets/aec2233c-ae20-44d1-af05-a838b717c98c" /><br>
+<img width="64" height="64" alt="Hex Mark Harness" src="https://media.retroachievements.org/Badge/427273.png" /><br>
 ***Hex Mark Harness***
 * **Effect:** Start the stage mounted on Hex Mark; increases the Luck stat
 * **Stage:** Battle of Cheng Du (Liu Bei’s Forces)
@@ -136,7 +136,7 @@ _**Red Hare Harness**_
 
 —
 
-<img width="64" height="64" alt="Storm Harness" src="https://github.com/user-attachments/assets/4afe20cb-6fc1-4d72-b088-6b7dd855554f" /><br>
+<img width="64" height="64" alt="Storm Harness" src="https://media.retroachievements.org/Badge/427274.png" /><br>
 ***Storm Harness***
 * **Effect:** Start the stage mounted on Storm Runner; grants a 1.5x multiplier to points earned at the end of a stage
 * **Stage:** Battle of Guan Du (Cao Cao’s Forces)
@@ -1318,7 +1318,9 @@ I recommend picking a unit commander that has a chance to give you Leader skills
 
 **Notes:** This requires you to defect twice. You have a chance of triggering a defection event by performing well in stages, and the unit commander you can defect to will be based on certain actions you took during that stage, ie. killing a lot of soldiers or burning a lot of bases. You cannot defect back to a previous kingdom that you betrayed.
 
-<h2 id=ChaosDifficulty>VI: Chaos Difficulty</h2>
+<h2 id=ChaosDifficulty>VI: Mission Objectives</h2>
+
+_Note: The following tips and also notes for the objectives were written before the difficulty requirements were lowered, but this is still good info for the XL-Stages that still have to be done on Chaos. _
 
 We have arrived at the ultimate challenge and what you did all that stat, 4th weapon, and item grinding for. Chaos throws much denser swarms of stronger and tankier enemies your way and makes them attack ruthlessly, enemy commanders are turbocharged to withstand as many hits as possible, and on top of all of that your methods for healing during the stage are limited. Supply bases and enemies will no longer drop health, and you will only rarely get drops of 50 HP from pots near checkpoints.
 
@@ -1376,7 +1378,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Xi Liang - Zhang Jiao - summon rolling column and phantom army" src="https://github.com/user-attachments/assets/88a00967-a20e-48ae-8019-d88a5706b1ae" /><br>
 ***Conjuror***
-* As Zhang Jiao with the Yellow Turbans, summon a rolling stone column and phantom army during the Battle of Xi Liang on Chaos.<br>
+* As Zhang Jiao with the Yellow Turbans, summon a rolling stone column and phantom army during the Battle of Xi Liang on Normal or harder difficulty.<br>
 
 **Notes:** Capture the neutral base close to you and then rescue Zhang Liang by defeating Li Ru. He will run to the base and summon the stone column. Rescue him again by defeating Ma Chao when he spawns, and then capture or run into the northwestern attack base once Zhang Jiao says “The Heavens are with us” to summon the phantom army.
 
@@ -1384,7 +1386,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Xi Liang - Dong Zhuo - stops boulders, column, phantom army" src="https://github.com/user-attachments/assets/aad68ce7-9716-419a-aab4-2b54e94e2f55" /><br>
 ***Unconjuror***
-* As Dong Zhuo with Dong Zhuo’s forces, dispel the boulder attack, rolling column, and phantom army in the Battle of Xi Liang on Chaos.<br>
+* As Dong Zhuo with Dong Zhou's forces, dispel the boulder attack, rolling column and phantom army during the Battle of Xi Liang on Normal or harder difficulty.<br>
 
 **Notes:** Defeat Cheng Yuanzhi, Zhang Liang, and Zhang Bao.
 
@@ -1392,7 +1394,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Ji Province - Zhao Yun - stop the tornadoes" src="https://github.com/user-attachments/assets/f1029e71-f3aa-425d-a656-7166d6fda641" /><br>
 ***Broke Wind***
-* As Zhao Yun with Yuan Shao’s forces, dispel the tornadoes during the Battle of Ji Province on Chaos.<br>
+* As Zhao Yun with Yuan Shao's forces, dispel the tornadoes during the Battle of Ji Province on Normal or harder difficulty.<br>
 
 **Notes:** Defeat Pei Yuanshao once Zhang Jiao summons the tornadoes. 
 
@@ -1400,7 +1402,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Ji Province - Zhang Jiao - max strengthen tornado" src="https://github.com/user-attachments/assets/b7fb671b-1d96-483e-9943-86240e7ec5fa" /><br>
 ***F5***
-* As Zhang Jiao with the Yellow Turbans, summon and fully strengthen a tornado, then march on Yuan Shao during the Battle of Ji Province on Chaos.<br>
+* As Zhang Jiao with the Yellow Turbans, summon and fully strengthen a tornado, then march on Yuan Shao during the Battle of Ji Province on Normal or harder difficulty.<br>
 
 **Notes:** Capture the altar in the center of the stage by killing the Defense Captain, and then stay on it so that Zhang Jiao summons the tornado. Zhang Bao and Zhang Liang will then eventually head towards the altar to strengthen them. Make sure you protect them and the altar by defeating the officers surrounding them.
 
@@ -1408,7 +1410,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Liang Province - Pang De refuses to defect" src="https://github.com/user-attachments/assets/b6683ced-0ba7-4722-9fd3-87b29fce3323" /><br>
 ***Loyalty***
-* As Pang De with Allied forces, refuse Hua Xiong’s proposal to defect during the Battle of Liang Province on Chaos.<br>
+* As Pang De with the Allied forces, refuse Hua Xiong's proposal to defect during the Battle of Liang Province on Normal or harder difficulty.<br>
 
 **Notes:** Get 300 KOs, and then approach Hua Xiong who’s in front of the southeastern enemy camp. A cutscene will play afterwards. **Make sure you let all of the post-cutscene dialogue play**, since you won’t get the achievement if you kill him while it’s still playing.
 
@@ -1416,7 +1418,7 @@ However, first I will provide some general tips on how to survive this difficult
 
 <img width="64" height="64" alt="Battle for Nan Zhong - Zhang Jiao converts all villages" src="https://github.com/user-attachments/assets/47515385-458f-46ee-b780-814f9a69c7c7" /><br>
 ***Spread the Good Word***
-* As Zhang Jiao with the Yellow Turbans, convert all three villages during the Battle of Nan Zhong on Chaos.<br>
+* As Zhang Jiao with the Yellow Turbans, convert all three villages during the Battle of Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** Unfortunately this is another long and difficult Zhang Jiao stage. Now that the groans are out of the way, you need to defeat King Duosi, King Mulu, and Wu Tugu. King Duosi is in the swamp right in front of where you spawn and is annoying because of the poison effect. Just head for one of the inner islands and try to stay on it.
 
@@ -1428,7 +1430,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Yellow Turban Rebellion - Dian Wei rescues Cao Cao" src="https://github.com/user-attachments/assets/6f2ece9c-249d-45dc-a023-93fa106ff448" /><br>
 ***Defender of Chaos***
-* As Dian Wei with Han forces, rescue Cao Cao during the Yellow Turban Rebellion on Chaos.<br>
+* As Dian Wei with the Han forces, rescue Cao Cao during the Yellow Turban Rebellion on Normal or harder difficulty.<br>
 
 **Notes:** Just approach Cao Cao when the info bar says he’s in trouble.
 
@@ -1436,7 +1438,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Yellow Turban Rebellion - Han forces stop all 4 magic spells" src="https://github.com/user-attachments/assets/9fc85f43-cced-4bc0-bc39-11a2ba795c23" /><br>
 ***Spell Breaker***
-* As any character with Han forces, dispel the boulder attack, tornado, brainwashing spell, and phantom army during the Yellow Turban Rebellion on Chaos.<br>
+* As the Han forces, dispel the boulder attack, tornado, brainwashing spell and phantom army during the Yellow Turban Rebellion on Normal or harder difficulty.<br>
 
 **Notes:** Defeat Zhang Liang, Zhang Bao, and Zhang Mancheng to dispel their magic, and then destroy the braziers in the enemy camp to dispel the phantoms. Note that you have to wait until Sun Jian’s unit is brainwashed before defeating Zhang Mancheng in order to make it count.
 
@@ -1444,7 +1446,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Si Shui Gate - Xiao Qiao secure supply line" src="https://github.com/user-attachments/assets/4dddcb39-8c47-4dbc-a842-4a3ecb4da1a9" /><br>
 ***Vital Link***
-* As Xiaoqiao with Allied forces, secure the supply line during the Battle of Si Shui Gate on Chaos.<br>
+* As Xiao Qiao with the Allied forces, secure the supply line during the Battle of Si Shui Gate on Normal or harder difficulty.<br>
 
 **Notes:** Capture the defense base in the northeastern part of the stage.
 
@@ -1452,7 +1454,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Hu Lao Gate - Multiple get rescued from Lu Bu" src="https://github.com/user-attachments/assets/872058b0-4814-490a-b219-30ebb3641c4f" /><br>
 ***Exit Stage Left***
-* As either Liu Bei, Zhang Fei, Zhao Yun, Dian Wei, or Xu Zhu with Allied forces, be saved from Lu Bu by a close comrade during the Battle of Hu Lao Gate on Chaos.<br>
+* As either Liu Bei, Zhang Fei, Zhao Yun, Dian Wei or Xu Zhu with the Allied forces, be saved from Lu Bu by a close comrade during the Battle of Hu Lao Gate on Normal or harder difficulty.<br>
 
 **Notes:** Make Lu Bu spawn by killing Hu Lao’s Gate Captain or waiting a little while, and then approach Lu Bu to make his boss cutscene play. You’ll trigger another cutscene once you’ve hung around Lu Bu for a little bit. **You do not need to fight him.**
 
@@ -1460,7 +1462,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Chang Shan - Lu Bu regains Yuan Shao's trust" src="https://github.com/user-attachments/assets/5785ad6c-62aa-43de-8f88-d36acd09e7a5" /><br>
 ***Fooled ‘Em***
-* As Lu Bu with Yuan Shao’s forces, regain Yuan Shao’s trust during the Battle of Chang Shan on Chaos.<br>
+* As Lu Bu with Yuan Shao's forces, regain Yuan Shao's trust during the Battle of Chang Shan on Normal or harder difficulty.<br>
 
 **Notes:** Kill Zhang Yan once you get ambushed and Yuan Shao refuses to send you reinforcements. Do **not** go down the eastern path towards the three lines of officers, or you’ll fail to regain his trust.
 
@@ -1468,7 +1470,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Jing Province - Sun Jian evades ambush and defeats Huang Zu" src="https://github.com/user-attachments/assets/83352951-d8bd-4d97-ad8f-5bcaf3c8086a" /><br>
 ***Played Into His Hands***
-* As Sun Jian with Sun Jian’s forces, evade Huang Zu’s ambush and then defeat him during the Battle of Jing Province on Chaos.<br>
+* As Sun Jian with Sun Jian's forces, evade Huang Zu's ambush then defeat him during the Battle of Jing Province on Normal or harder difficulty.<br>
 
 **Notes:** Go forward and approach Huang Zu, and then just keep following him to the western castle gates. You’ll get an alternative cutscene where Sun Jian anticipates and thwarts the ambush. Defeat him afterwards.
 
@@ -1476,7 +1478,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Territories - Da Qiao impresses Sun Ce (get 200 KOs)" src="https://github.com/user-attachments/assets/9844df1e-4ba5-412d-b4a5-ec54185f1031" /><br>
 ***Deadly Flower***
-* As Daqiao with Sun Ce’s forces, impress Sun Ce with your strength during the Battle of the Wu Territory on Chaos.<br>
+* As Da Qiao with Sun Ce's forces, impress Sun Ce with your strength during the Battle of the Wu Territory on Normal or harder difficulty.<br>
 
 **Notes:** Get 200 KOs and then a cutscene will play. You’ll unlock the achievement afterwards.
 
@@ -1484,7 +1486,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Xia Pi - Xiahou Dun gets shot in eye" src="https://github.com/user-attachments/assets/79cb9611-c44b-4dc7-ba71-fbdec5c3bebe" /><br>
 ***Tis But a Flesh Wound***
-* As Xiahou Dun with Cao Cao’s forces, take an arrow to the eye during the Battle of Xia Pi on Chaos.<br>
+* As Xiahou Dun with Cao Cao's forces, take an arrow to the eye during the Battle of Xia Pi on Normal or harder difficulty.<br>
 
 **Notes:** You must approach Cao Xing. He’s Zhang Liao’s sub-officer and is standing in front of the northeastern bridge leading to the floodgates.
 
@@ -1492,7 +1494,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Guan Du - Guan Yu defeats Yan Liang" src="https://github.com/user-attachments/assets/d7ee6a4c-ece1-4c4d-9a73-7c49f357b989" /><br>
 ***Some Things Never Change***
-* As Guan Yu with Cao Cao’s forces, defeat Yan Liang during the Battle of Guan Du on Chaos.<br>
+* As Guan Yu with Cao Cao's forces, defeat Yan Liang during the Battle of Guan Du on Normal or harder difficulty.<br>
 
 **Notes:** Self-explanatory.
 
@@ -1500,7 +1502,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Guan Du - Cao Pi destroy Wu Chao supplies" src="https://github.com/user-attachments/assets/15423c56-f9ce-47c5-9212-3ccdd7f4472e" /><br>
 **Burn It Down**
-* As Cao Pi with Cao Cao’s forces, get Zhang He to defect during the Battle of Guan Du on Chaos.<br>
+* As Cao Pi with Cao Cao's forces, get Zhang He to defect during the Battle of Guan Du on Normal or harder difficulty.<br>
 
 **Notes:** Keep fighting until Yuan Shao orders Wu Chao to be opened, and then go to the center of the stage and kill the officer within it to set it on fire. Zhang He will defect soon after. Just make sure you don’t accidentally kill him before then.
 
@@ -1508,7 +1510,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Guan Du - Zuo Ci informs Guan Yu of Liu Bei's presence" src="https://github.com/user-attachments/assets/7eb6cd98-89ff-4809-a9a1-290b4c491e92" /><br>
 ***Mysterious Message***
-* As Zuo Ci with Yuan Shao’s forces, inform Guan Yu of Liu Bei’s presence during the Battle of Guan Du on Chaos.<br>
+* As Zuo Ci with Yuan Shao's forces, inform Guan Yu of Liu Bei's presence during the Battle of Guan Du on Normal or harder difficulty.<br>
 
 **Notes:** Just approach Guan Yu. It’s best to do this first so you can save Yan Liang and Wen Chou.
 
@@ -1516,7 +1518,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Guan Yu's escape as Cao Cao side, destroy carriage first" src="https://github.com/user-attachments/assets/507b0461-c6fd-4a4f-8381-8fad549085df" /><br>
 ***U Mad Bro?***
-* As Xiahou Dun with Cao Cao’s forces, destroy the carriage, enraging Guan Yu and then complete Guan Yu’s Escape on Chaos.<br>
+* As Xiahou Dun with Cao Cao's forces, destroy the carriage, enraging Guan Yu and complete Guan Yu's Escape on Normal or harder difficulty.<br>
 
 **Notes:** Self-explanatory, but be careful because Guan Yu will become enraged. It’s best to clear out all the other officers in the stage first and then destroy the carriage when he’s at very low health so that you’ll have an easier time.
 
@@ -1524,7 +1526,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Xia Kou - Gan Ning successfully completes the fleet attack" src="https://github.com/user-attachments/assets/50352994-b559-458e-bf17-328741a6b3a9" /><br>
 ***Seafarer***
-* As Gan Ning with Huang Zu’s forces, successfully land the fleet attack at Sun Quan’s camp during the Battle of Xia Kou on Chaos.<br>
+* As Gan Ning with Huang Zu's forces, successfully land the fleet attack at Sun Quan's camp during the Battle of Xia Kou on Normal or harder difficulty.<br>
 
 **Notes:** There are several conditions to make the fleet attack happen: Cai Mao must be alive, you must defeat all of the enemy units excluding Zhou Yu and Sun Quan, and a set amount of time must have passed. You’ll get the achievement once the fleet docks at Sun Quan’s camp.
 
@@ -1532,7 +1534,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Chang Ban - Zhao Yun - inform Liu Bei his child is safe" src="https://github.com/user-attachments/assets/f06c30d3-42ed-4c01-97c5-aefe0ece6943" /><br>
 ***Bearer of Good News***
-* As Zhao Yun with Liu Bei’s forces, inform Liu Bei that his child has been saved during the Battle of Chang Ban on Chaos.<br>
+* As Zhao Yun with Liu Bei's forces, inform Liu Bei that his child has been saved during the Battle of Chang Ban on Normal or harder difficulty.<br>
 
 **Notes:** You spawn at the northwestern corner of the stage. Just ride up to Liu Bei and you’ll get the achievement after a short dialogue.
 
@@ -1540,7 +1542,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Chang Ban - Zhuge Liang fire attack" src="https://github.com/user-attachments/assets/1824481c-5330-4602-9caa-228cbe00028c" /><br>
 ***All Else Failed***
-* As Zhuge Liang with Liu Bei’s forces, launch the fire attack during the Battle of Chang Ban on Chaos.<br>
+* As Zhuge Liang with Liu Bei's forces, launch the fire attack during the Battle of Chang Ban on Normal or harder difficulty.<br>
 
 **Notes:** Immediately go and capture the northernmost neutral base before the enemy gets to it first, or the fire attack will be cancelled. Defeat Zhu Ling, Li Dian, and Yu Jin as they approach so that the Task Leaders are safe.
 
@@ -1548,23 +1550,23 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Chang Ban - Zhuge Liang Ambush" src="https://github.com/user-attachments/assets/e3b0fee7-9f35-410d-81db-7bcc7f3ed247" /><br>
 ***Never Too Late***
-* As Zhuge Liang with Liu Bei’s forces, deploy two ambush units during the Battle of Chang Ban on Chaos.<br>
+* As Zhuge Liang with Liu Bei's forces, deploy two ambush units during the Battle of Chang Ban on Normal or harder difficulty.<br>
 
 **Notes:** Approach Liu Bei once he halts his advance in the southwestern corner of the stage, and then the ambush units will spawn after the cutscene. Make sure to do this before Liu Qi spawns.
 
 —
 
 <img width="64" height="64" alt="Chang Ban - Capture Zhao Yun" src="https://github.com/user-attachments/assets/ccc3a69d-98e5-4133-87a3-d894463285ca" /><br>
-***Interceptor***
-* As Zhang Liao, Xu Huang, or Xiahou Dun with Cao Cao’s forces, capture Zhao Yun during the Battle of Chang Ban on Chaos.<br>
+***Interception***
+* As Zhang Liao, Xu Huang or Xiahou Dun on Cao Cao's forces, capture Zhao Yun during the Battle of Chang Ban on Normal or harder difficulty.<br>
 
-**Notes:** Zhao Yun spawns in the northwestern corner of the stage. Defeat him before he reaches Liu Bei.
+**Notes:** Zhao Yun spawns in the northwestern corner of the stage. Defeat him before he reaches Liu Bei. It seems like this is not doable in Musou Mode, so make sure you are in Free Mode when attempting this.
 
 —
 
 <img width="64" height="64" alt="Tong Gate - Ma Chao or Pang De spoils Cao Cao's river crossing plan" src="https://github.com/user-attachments/assets/626d7eac-c5a6-4b21-bf06-4a97cd3fd9f5" /><br>
 ***Headed Off***
-* As Ma Chao or Pang De with the Allied forces, foil Cao Cao’s plans to cross the river during the Battle of Tong Gate on Chaos.<br>
+* As Ma Chao or Pang De with the Allied forces, foil Cao Cao's plans to cross the river during the Battle of Tong Gate on Normal or harder difficulty.<br>
 
 **Notes:** This one is very obscure; it’s not about knocking Cao Cao off his horse. Before Cao Cao sets off on his own, you have to make him abandon the river plan entirely by heading out of Tong Gate’s north entrance and then crossing the bridge. Cao Cao will see you and then panic and hole himself up in the enemy camp for the rest of the stage.
 
@@ -1572,7 +1574,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Tong Gate - Ma Chao defeats Xu Zhu" src="https://github.com/user-attachments/assets/868dba9d-83fe-4659-b27b-6c6cd904c427" /><br>
 ***Sticks and Stones***
-* As Ma Chao with the Allied Forces, defeat Xu Zhu during the Battle of Tong Gate on Chaos.<br>
+* As Ma Chao with the Allied forces, defeat Xu Zhu during the Battle of Tong Gate on Normal or harder difficulty.<br>
 
 **Notes:** Self-explanatory. Xu Zhu is enraged, so be careful.
 
@@ -1580,7 +1582,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Tong Gate - Ma Chao or Pang De defeats traitor Han Sui" src="https://github.com/user-attachments/assets/ae3e5eb5-62d8-4135-b600-7201edfef3a6" /><br>
 ***Payback***
-* As Ma Chao or Pang De with the Allied Forces, make Han Sui pay for his treachery during the Battle of Tong Gate on Chaos.<br>
+* As Ma Chao or Pang De with the Allied forces, make Han Sui pay for his treachery during the Battle of Tong Gate on Normal or harder difficulty.<br>
 
 **Notes:** You have to let Cao Cao cross the river and wait until he’s approaching the northwestern side of the stage. Jia Xu will start talking about a plan to make Cao Cao and Han Sui reconcile. Once Cao Cao and Han Sui start having dialogue with each other and a cutscene plays of them hanging out, approach Han Sui and another cutscene will play. Kill him once he defects.
 
@@ -1588,7 +1590,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Invasion of Nan Zhong - Sun Shang Xiang,Lu Meng,Lu Xun,Zhou Tai save the bridge" src="https://github.com/user-attachments/assets/39685524-481b-4fb8-8d47-1683bb03642b" /><br>
 ***Key Crossing***
-* As Sun Shangxiang, Lu Meng, Lu Xun, or Zhou Tai with Wu forces, thwart the Nanman bridge sabotage during the Invasion of Nan Zhong on Chaos.<br>
+* As Sun Shang Xiang, Lu Meng, Lu Xun or Zhou Tai with Wu forces, thwart the Nanman bridge sabotage during the Invasion of Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** Head past the southeastern attack base and Meng Huo will launch beast units onto the camp, and a Task Leader will appear at the central bridge right after. You have a few minutes to kill the Task Leader and save the bridge.
 
@@ -1596,7 +1598,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Invasion of Nan Zhong - Sun Shang Xiang or Lu Xun rescue Sun Quan" src="https://github.com/user-attachments/assets/770c0248-acf7-4d75-9159-c3c04bebcece" /><br>
 ***In the Nick of TIme***
-* As Sun Shangxiang or Lu Xun with Wu forces, rescue Sun Quan after he is ambushed during the Invasion of Nan Zhong on Chaos.<br>
+* As Sun Shang Xiang or Lu Xun with Wu forces, rescue Sun Quan after he is ambushed during the Invasion of Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** This time you have to ignore the Task Leader and let the bridge get destroyed, and then approach Sun Quan afterwards. You can just simply go to your camp and stay there killing the enemies until then.
 
@@ -1604,7 +1606,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Mt  Ding Jun - Xu Zhu defeats Zuo Ci" src="https://github.com/user-attachments/assets/82b02ee9-4c1e-4e1a-9fe6-768035d6646d" /><br>
 ***Mystery Mountaineer***
-* As Xu Zhu with Wei forces, meet and defeat Zuo Ci during the Battle of Mt. Ding Jun on Chaos.<br>
+* As Xu Zhu with Wei forces, meet and defeat Zuo Ci during the Battle of Mt. Ding Jun on Normal or harder difficulty.<br>
 
 **Notes:** Self-explanatory. Zuo Ci will ignore you and eventually leave the stage on his own, so you will actively have to track him down and defeat him.
 
@@ -1612,7 +1614,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Conquest of Nan Zhong - Zhuge Liang, Diao Chan, Huang Zhong, Wei Yan, Yue Ying discover all 3 shortcuts" src="https://github.com/user-attachments/assets/5048149b-7f96-4b1a-87e8-5d2dc9821ac7" /><br>
 ***Legend of the Hidden Temples***
-* As Zhuge Liang, Diaochan, Huang Zhong, Wei Yan, or Yueying with Shu forces, find all three shortcuts during the Conquest of Nan Zhong on Chaos.<br>
+* As Zhuge Liang, Diao Chan, Huang Zhong, Wei Yan or Yue Ying with Shu forces, find all three shortcuts during the Conquest of Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** On the Shu side of the stage, these paths will be invisible on the minimap until you find and walk over them. There’s one connecting the entire south side of the stage to the poison swamp, one connecting the center-east to the center-north, and one connecting the armor troop area to the center-north. Refer to the Nanman side of the stage if you have trouble locating them, since they will be automatically registered on the minimap there.
 
@@ -1620,7 +1622,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Tian Shui - Wei Yan defeats Jiang Wei" src="https://github.com/user-attachments/assets/8a870b0c-5d11-44b7-8b5b-cffeb9524632" /><br>
 ***Savagery***
-* As Wei Yan with Shu forces, defeat Jiang Wei during the Battle of Tian Shui on Chaos.<br>
+* As Wei Yan with Shu forces, defeat Jiang Wei before reinforcements arrive during the Battle of Tian Shui on Normal or harder difficulty.<br>
 
 **Notes:** Note that this doesn’t count if you capture both of the castles and make Jiang Wei pull back. You have to ignore Zhuge Liang’s plan and defeat him as soon as the stage starts. Fun fact: this is where the glitched ‘Dummy’ dialogue comes from!
 
@@ -1628,7 +1630,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Chen Can - Cao Ren destroys siege ramp" src="https://github.com/user-attachments/assets/5cf5192e-e7e2-43c4-b0d4-9e82e0bfb9b8" /><br>
 ***Siege Breaker***
-* As Cao Ren with Wei forces, destroy an advancing siege ramp during the Battle of Chen Cang on Chaos.<br>
+* As Cao Ren with the Wei forces, destroy an advancing siege ramp during the Battle of Chen Cang on Normal or harder difficulty.<br>
 
 **Notes:** Just ride down to the area below the castle and destroy one of the ramps.
 
@@ -1636,15 +1638,23 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="He Fei Castle - Cao Pi, Zhen Ji, Sima Yi, Xu Zhu destroy 2 siege rams" src="https://github.com/user-attachments/assets/e795d70b-b229-46af-a189-7cdb51a5f2fb" /><br>
 ***Flat Tires***
-* As Cao Pi, Zhenji, Sima Yi, or Xu Zhu with Wei forces, destroy both rams during the Battle of He Fei Castle on Chaos.<br>
+* As Cao Pi, Zhen Ji, Sima Yi or Xu Zhu with Wei forces, destroy both rams during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
 **Notes:** The first ram is present upon starting the stage, and the second ram will only spawn once the Wu fleet arrives and the first ram is destroyed. They will head towards the inner gate on the south side of the castle.
 
 —
 
+<img width="64" height="64" alt="He Fei Castle - Rockslide Event" src="https://images-ext-1.discordapp.net/external/nbAlcmnP1PcxiAIf_ElJG-HW4bah_oYmjlm3Z3T8Vsk/https/media.retroachievements.org/Badge/428691.png?format=webp&quality=lossless" /><br>
+***Open Sesame***
+* As Cao Pi or Zhen Ji with Wei forces, witness a rockslide reveal a path during the Battle of He Fei Castle on Normal or harder difficulty.<br>
+
+**Notes:** Do not push way too much, just push up to Tashi Ci and when the east reinforcement arrives per ship take care of them. Sun Shao should appear in the top left in the meanwhile, go back to the innermost part where he is, and a cutscene should play afterwards instead of heading to Sun Shao go to the area he came from. Another ambush unit with Zhu Ran will appear, defeat him and another short cutscene with the rockslide will play.
+
+—
+
 <img width="64" height="64" alt="He Fei Castle - Xu Zhu defeats Zuo Ci" src="https://github.com/user-attachments/assets/522acbfc-ad7b-4424-9963-86e0893ba5ce" /><br>
 ***Mysterious Sieger***
-* As Xu Zhu with Wei forces, confront and defeat Zuo Ci during the Battle of He Fei Castle on Chaos.<br>
+* As Xu Zhu with Wei forces, confront and defeat Zuo Ci during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
 **Notes:** Zuo Ci will spawn a couple of minutes into the stage near your spawn location, and will begin chasing you down to attack you. It’s **highly recommended** you stay near the allied units so that you’re not potentially stranded with him and another officer, since unfortunately Xu Zhu’s slow speed and long windups make him a *very* bad matchup against even generic officers on Chaos, let alone Zuo Ci.
 
@@ -1652,7 +1662,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="He Fei Castle - Sun Quan, Lu Xun, Taishi Ci breach the castle walls with the rams" src="https://github.com/user-attachments/assets/ccdb9b0f-7738-414c-94d8-91422a7eda1b" /><br>
 ***Breach the Gates***
-* As Sun Quan, Lu Xun, or Taishi Ci with Wu forces, destroy the castle gates with the rams during the Battle of He Fei Castle on Chaos.<br>
+* As Sun Quan, Lu Xun or Taishi Ci with Wu forces, destroy the castle gates with the rams during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
 **Notes:** The catapults will destroy the ram on the first attempt, so you have to infiltrate the castle and kill both of the Defense Captains on the walls. Be careful when attacking the one on the western wall, since you can knock him off into the lower area to the south and lose sight of him entirely. Also make sure Xu Huang is dead so that he doesn’t keep destroying the rams afterwards.
 
@@ -1660,7 +1670,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="He Fei Castle - Lu Xun defeats Zhen Ji" src="https://github.com/user-attachments/assets/8c7ebc2b-7bd3-4383-b92d-6e0a1996bf50" /><br>
 ***The Queen is Dead***
-* As Lu Xun with Wu forces, defeat Zhenji during the Battle of He Fei Castle on Chaos.<br>
+* As Lu Xun with Wu forces, defeat Zhen Ji during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
 **Notes:** Zhenji is Cao Pi’s sub-officer in this stage. Once you approach Xu Zhu, Zhenji will create a path around the castle with a rockslide and begin charging towards Sun Quan. Make sure you catch and take her out **immediately** since she will have maxed out morale and will be enraged. 
 
@@ -1668,7 +1678,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Bai Di Castle - Ma Chao rescues peasant militia" src="https://github.com/user-attachments/assets/e960660c-3a7f-4e1e-9903-838b30d2b39d" /><br>
 ***Hero of the People***
-* As Ma Chao with Shu forces, rescue the peasant militia during the Battle of Bai Di Castle on Chaos.<br>
+* As Ma Chao with Shu forces, rescue the peasant militia during the Battle of Bai Di Castle on Normal or harder difficulty.<br>
 
 **Notes:** A peasant militia will spawn in the village on the southwestern part of the stage a couple of minutes in. Make sure you wait until the info bar states that Ma Chao is heading to rescue the peasant militia before you go to them, otherwise the rescue will not trigger.
 
@@ -1676,7 +1686,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Bai Di Castle - Sun Quan, Lu Xun, Huang Gai, Zhou Tai stop rockslide" src="https://github.com/user-attachments/assets/5e5fae85-7b92-430e-a021-130792071a9d" /><br>
 ***Aggro Crag***
-* As Sun Quan, Lu Xun, Huang Gai, or Zhou Tai with Wu forces, stop the rockslide during the Battle of Bai Di Castle on Chaos.<br>
+* As Sun Quan, Lu Xun, Huang Gai or Zhou Tai with Wu forces, stop the rockslide during the Battle of Bai Di Castle on Normal or harder difficulty.<br>
 
 **Notes:** The rockslide will happen either once you or your allies approach Huang Zhong from the north, or when he goads Huang Gai into attacking him. Kill him to stop the rockslide.
 
@@ -1684,7 +1694,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Bai Di Castle - Zhou Tai rescues Sun Quan" src="https://github.com/user-attachments/assets/405743d6-f14c-420f-80ef-ddf3baa1e78c" /><br>
 ***Rising Sun***
-* As Zhou Tai with Wu forces, rendezvous with Sun Quan after Ma Chao’s ambush during the Battle of Bai Di Castle on Chaos.<br>
+* As Zhou Tai with Wu forces, rendezvous with Sun Quan after Ma Chao's ambush during the Battle of Bai Di Castle on Normal or harder difficulty.<br>
 
 **Notes:** You do not need to kill Ma Chao once he spawns. Just approach Sun Quan when it happens and you’ll get a cutscene.
 
@@ -1692,7 +1702,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Bai Di Castle - Sun Quan, Lu Xun, Huang Gai, Zhou Tai clear maze" src="https://github.com/user-attachments/assets/2061c10e-a3b6-4b28-b853-1bf8cdc9ac46" /><br>
 ***Brainiac***
-* As Sun Quan, Lu Xun, Huang Gai, or Zhou Tai with Wu forces, clear the Stone Sentinel Maze during the Battle of Bai Di Castle on Chaos.<br>
+* As Sun Quan, Lu Xun, Huang Gai or Zhou Tai with Wu forces, clear the Stone Sentinel maze during the Battle of Bai Di Castle on Normal or harder difficulty.<br>
 
 **Notes:** You have to go to the center of the maze, destroy the statue there, and then kill all of the tanky Shu soldiers that spawn.
 
@@ -1700,7 +1710,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Zhang Plains - Sima Yi or Cao Ren set up catapults" src="https://github.com/user-attachments/assets/4a962f7d-6524-4587-80e8-37bce47fe287" /><br>
 ***Not a Trebuchet***
-* As Sima Yi or Cao Ren with Wei forces, deploy the catapults during the Battle of Wu Zhang Plains on Chaos.<br>
+* As Sima Yi or Cao Ren with Wei forces, deploy the catapults during the Battle of Wu Zhang Plains on Normal or harder difficulty.<br>
 
 **Notes:** Zhong Hui will spawn to the west of your camp after Deng Ai arrives, and then Zhuge Liang will set an ambush unit upon him. You have to kill the ambush unit’s officer so that Zhong Hui will run into the camp, and then the catapults will be set up soon after.
 
@@ -1708,7 +1718,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Zhang Plains - Sima Yi or Cao Ren cuts off supply line" src="https://github.com/user-attachments/assets/7ca4db51-c6d4-4631-9710-2439382a5202" /><br>
 ***Cold Turkey***
-* As Sima Yi or Cao Ren with Wei forces, cut off the Shu supply line during the Battle of Wu Zhang Plains on Chaos.<br>
+* As Sima Yi or Cao Ren with Wei forces, cut off the Shu supply line during the Battle of Wu Zhang Plains on Normal or harder difficulty.<br>
 
 **Notes:** The checkpoint at the far center-east of the stage has a Defense Captain in front of it. Kill him to cut off the wood oxen.
 
@@ -1716,7 +1726,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Zhang Plains - Cao Cao defeats Zuo Ci" src="https://github.com/user-attachments/assets/dd1a6cdf-5e49-4c34-962f-c13541cd5949" /><br>
 ***Rise From Your Grave***
-* As Cao Cao with Wei forces, meet and defeat Zuo Ci during the Battle of Wu Zhang Plains on Chaos.<br>
+* As Cao Cao with Wei forces, meet and defeat Zuo Ci during the Battle of Wu Zhang Plains on Normal or harder difficulty.<br>
 
 **Notes:** Zuo Ci appears almost as soon as you start the stage. If you’re doing this on Musou Mode, it’s recommended that you take out the ambush unit and Wang Ping first to ensure that Zhong Hui sets up the catapults.
 
@@ -1724,7 +1734,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Zhang Plains - Yue Ying bring wood oxen to frontlines" src="https://github.com/user-attachments/assets/fbea7c86-ea8b-44f7-addb-97da00216d99" /><br>
 ***Bovine Bravery***
-* As Yueying with Shu forces, deliver the wood oxen to the frontlines during the Battle of Wu Zhang Plains on Chaos.<br>
+* As Yue Ying with Shu forces, deliver the wood oxen to the frontlines during the Battle of Wu Zhang Plains on Normal or harder difficulty.<br>
 
 **Notes:** Start by taking out the officers, soldiers, and guard checkpoint in the center-west, and also clear out the center-southwest of the stage where the oxen will spawn. Then go back to where you spawned and kill Guo Huai to summon the oxen. You’ll get the achievement once one of the oxen makes it to the frontlines. Note that you can fail this objective if too many of them are destroyed.
 
@@ -1732,7 +1742,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Wu Zhang Plains - Zhuge Liang, Jiang Wei, Yue Ying or Wei Yan stop rockslide" src="https://github.com/user-attachments/assets/14518b8d-fa9a-4b9e-b61f-823269b978cb" /><br>
 ***Mega Crag***
-* As Zhuge Liang, Jiang Wei, Yueying, or Wei Yan with Shu forces, stop the rockslide during the Battle of Wu Zhang Plains on Chaos.<br>
+* As Zhuge Liang, Jiang Wei, Yue Ying or Wei Yan with Shu forces, stop the rockslide during the Battle of Wu Zhang Plains on Normal or harder difficulty.<br>
 
 **Notes:** Approach the southern slope leading to the northwestern corner of the stage to spawn the rockslide, and then kill Xiahou Ba to stop it.
 
@@ -1744,7 +1754,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Struggle for the Book - Zhang Jiao, Pang Tong, Zuo Ci be first to enter castle (XL only)" src="https://github.com/user-attachments/assets/ae2e33c4-da46-4266-8bb1-c2fb1e130429" /><br>
 ***Well Read***
-* As Zhang Jiao, Pang Tong or Zuo Ci, be the first to enter the castle during the Struggle for the Book on Chaos.<br>
+* As Zhang Jiao, Pang Tong or Zuo Ci, be the first to enter the castle on Normal or harder difficulty.<br>
 
 **Notes:** You must eliminate all of the enemies on your pathway up to the castle in order to impress Master Lao, and then you must defeat the Master Lao phantom at the castle gate in order to enter. **You have a limited time to do this before the other two characters get to the castle first.**
 
@@ -1752,7 +1762,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Rescue at Lou Sang Village - Guan Yu or Zhang Fei, meet each other (XL only)" src="https://github.com/user-attachments/assets/c6495b98-55da-48d5-add9-cdab1e3ad272" /><br>
 ***Brothers at First Sight***
-* As Guan Yu or Zhang Fei, enlist the aid of a worthy comrade during the Rescue of Lou Sang Village on Chaos.<br>
+* As Guan Yu or Zhang Fei, enlist the aid of a worthy comrade at the Rescue at Lou Sang Village on Normal or harder difficulty.<br>
 
 **Notes:** If playing as Guan Yu, approach Zhang Fei. If playing as Zhang Fei, approach Guan Yu. You’ll get the achievement after the cutscene.
 
@@ -1760,7 +1770,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Ou Xing's Rebellion - Huang Gai, infiltrate the fort and open the gates (XL only)" src="https://github.com/user-attachments/assets/9e02d714-ab3c-4067-abe4-48f9df38a2ab" /><br>
 ***Explosive Entrance***
-* As Huang Gai, infiltrate the castle and open both gates during Ou Xing’s Rebellion on Chaos.<br>
+* As Huang Gai, infiltrate the castle and open both gates during Ou Xin's Rebellion on Normal or harder difficulty.<br>
 
 **Notes:** As Huang Gai you’ll spawn in the southeastern corner of the stage. Go towards the castle on the west path and either snipe or ride past the infantry guards. Once inside the castle, kill the western and eastern Gate Captains.
 
@@ -1768,7 +1778,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="Imperial Rescue - Dian Wei or Xu Zhu, go hyper mode when meeting Lu Bu (XL only)" src="https://github.com/user-attachments/assets/8e2cc09e-f2de-4b13-95e0-df3ccaddfe98" /><br>
 ***Time to Rage***
-* As Dian Wei or Xu Zhu, vow to protect your comrade from Lu Bu during the Imperial Rescue on Chaos.<br>
+* As Dian Wei or Xu Zhu, vow to protect your comrade from Lu Bu during the Imperial Rescue on Normal or harder difficulty.<br>
 
 Notes: To get this cutscene, you have to approach and trigger Lu Bu’s boss cutscene while also being close to Xu Zhu or Dian Wei at the same time, depending on who you’re playing as. Cao Cao will send the one you’re not playing as directly to him when he spawns, so just follow him there.
 
@@ -1776,7 +1786,7 @@ Notes: To get this cutscene, you have to approach and trigger Lu Bu’s boss cut
 
 <img width="64" height="64" alt="Jia Meng Gate - Zhang Fei, Zhuge Liang, Wei Yan - make Ma Chao defect (XL only)" src="https://github.com/user-attachments/assets/6d0151ad-0aad-4c42-8301-194943564147" /><br>
 ***Greener Pastures***
-* As Zhang Fei, Zhuge Liang or Wei Yan, get Ma Chao to defect during the Battle of Jia Meng Gate on Chaos.<br>
+* As Zhang Fei, Zhuge Liang or Wei Yan, get Ma Chao to defect at the Battle of Jia Meng Gate on Normal or harder difficulty.<br>
 
 **Notes:** Start by killing the two Guard Captains in the southeastern part of the stage before the reinforcements arrive to decrease Zhang Lu’s trust in Ma Chao, and then defeat Ma Dai who is nearby to reduce it further. Once Zhuge Liang remarks on the frail bond between Zhang Lu and Ma Chao, go and defeat Ma Chao to make him flee. Defeat him again once he reappears to make him defect.
 
@@ -1784,7 +1794,7 @@ Notes: To get this cutscene, you have to approach and trigger Lu Bu’s boss cut
 
 <img width="64" height="64" alt="Jia Meng Gate - Zhang Fei, Zhuge Liang, Wei Yan - stop rock slide (XL only)" src="https://github.com/user-attachments/assets/822756ad-1767-4ab2-b149-c26133120551" /><br>
 ***Super Aggro Crag***
-* As Zhang Fei, Zhuge Liang or Wei Yan, stop the rockslide during the Battle of Jia Meng Gate on Chaos.<br>
+* As Zhang Fei, Zhuge Liang or Wei Yan, stop the rockslide during the Battle of Jia Meng Gate on Normal or harder difficulty.<br>
 
 **Notes:** Zhang Wei will trigger the rockslide once you go up the eastern path from your camp. Defeat him to stop it.
 
@@ -1792,7 +1802,7 @@ Notes: To get this cutscene, you have to approach and trigger Lu Bu’s boss cut
 
 <img width="64" height="64" alt="Ru Xu Kou - Gan Ning docks both Wu ships (XL only)" src="https://github.com/user-attachments/assets/cc083c5f-08a3-4533-a9af-589be65c5441" /><br>
 ***Dockhand***
-* As Gan Ning, successfully dock both Wu ships during the Battle of Ru Xu Kou on Chaos.<br>
+* As Gan Ning, successfully dock both Wu ships during the Battle of Ru Xu Kou on Normal or harder difficulty.<br>
 
 **Notes:** To dock the first ship you must kill all of Cao Ren’s sub-officers in the center of the stage, and then the ship will spawn on the west side shortly afterwards.
 
@@ -1802,7 +1812,7 @@ To dock the second ship you must take the first ship’s shortcut to the west si
 
 <img width="64" height="64" alt="Han Shui - Huang Zhong - succeed ambushing Wei main camp (XL only)" src="https://github.com/user-attachments/assets/7c6f9e9c-b1ff-40ae-93ad-b7449141a92f" /><br>
 ***Sniper***
-* As Huang Zhong, conduct a successful ambush of Wei’s main camp during the Battle of Han Shui on Chaos.<br>
+* As Huang Zhong, conduct a successful ambush of Wei's main camp during the Battle of Han Shui on Normal or harder difficulty.<br>
 
 **Notes:** You will spawn on the northwestern corner of the stage. You have to proceed to the bridge on the west side of the enemy camp, taking out all the Defense Captains without letting them see you by shooting them from a distance with your first person bow attack. Break the crates along the road to restock on ammo. You will fail the ambush if you get too close to an enemy or if you get spotted twice in a short time.
 
@@ -1814,7 +1824,7 @@ It’s **highly recommended** you equip a maxed out Huang’s Bow, and also Ice 
 
 <img width="64" height="64" alt="Shi_Ting_-_Lu_Xun_destroy_3_bridges_XL_only" src="https://github.com/user-attachments/assets/b415e259-eda6-44e9-9dcd-9bef724d510e" /><br>
 ***Master Saboteur***
-* As Lu Xun, destroy three bridges to completely thwart Wei’s strategy during the Battle of Shi Ting on Chaos.<br>
+* As Lu Xun, destroy three bridges to completely thwart Wei's strategy during the Battle of Shi Ting on Normal or harder difficulty.<br>
 
 **Notes:** **Do not approach the enemy camp or the open area where Cao Xiu is.**
 
@@ -1828,7 +1838,7 @@ Sima Yi will then begin his plan to summon enemy reinforcements from your camp. 
 
 <img width="64" height="64" alt="Shi_Ting_-_Lu_Xun_find_traitor_XL_only" src="https://github.com/user-attachments/assets/d2c81599-b903-4a5b-a33c-0b44e1260973" /><br>
 ***Sniffed Out the Rat***
-* As Lu Xun, find the traitor during the Battle of Shi Ting on Chaos.<br>
+* As Lu Xun, find the traitor during the Battle of Shi Ting on Normal or harder difficulty.<br>
 
 **Notes:** A Task Leader will spawn in your main camp and begin heading north once you capture one of the enemy bases. Approach and kill him.
 
@@ -1836,7 +1846,7 @@ Sima Yi will then begin his plan to summon enemy reinforcements from your camp. 
 
 <img width="64" height="64" alt="Shi_Ting_-_Lu_Xun_fire_attack_XL_only" src="https://github.com/user-attachments/assets/a56d9a4e-32f6-45af-9bcd-af2771f818e6" /><br>
 ***Burn It All Down***
-* As Lu Xun, execute the fire attack during the Battle of Shi Ting on Chaos.<br>
+* As Lu Xun, succeed with a fire attack during the Battle of Shi Ting on Normal or harder difficulty.<br>
 
 **Notes:** You have to do the stage up to where the three bridges are destroyed. Sima Yi will call in Cao Zhen to ambush you from your camp. Once that happens and Lu Xun comments about readying a fire attack, retreat to the narrow path leading to the camp from the west and let the soldiers approach you, and the cutscene should trigger. 
 
@@ -1846,7 +1856,7 @@ Note that Cao Zhen needs to be alive, otherwise it will not trigger. It can also
 
 <img width="64" height="64" alt="Mt  Qi - Zhuge Liang successful ambush (XL only)" src="https://github.com/user-attachments/assets/b0fc9a76-1359-4c03-956e-7c39e71d3aa8" /><br>
 ***Crouching Tiger, Hidden Dragon***
-* As Zhuge Liang, execute a successful ambush against the Wei forces during the Battle of Mt. Qi on Chaos.<br>
+* As Zhuge Liang, execute a successful ambush against Wei forces during the Battle of Mt. Qi on Normal or harder difficulty.<br>
 
 **Notes:** Once you lure all three officers into position during the fake retreat and go to your main camp, all of your forces will leave the stage. Zhang He will then send Task Leaders to your camp in order to patrol around and suss out your plan. You have to hide from the Task Leaders for a set amount of time and without leaving the camp. If they see you, the plan will fail.
 
@@ -1856,7 +1866,7 @@ This achievement can potentially be very frustrating since Dynasty Warriors isn�
 
 <img width="64" height="64" alt="Showdown at Nan Zhong - Meng Huo or Zhu Rong cut off Wei reinforcements (XL only)" src="https://github.com/user-attachments/assets/504b3f9b-4133-48cf-9ee7-266aad5d0825" /><br>
 ***Cut to the Chase***
-* As Meng Huo or Zhurong, cut off the Wei reinforcement path during the Showdown at Nan Zhong on Chaos.<br>
+* As Meng Huo or Zhu Rong, cut off the Wei reinforcement path during the Showdown at Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** Sometime during the stage, a soldier will report that Wei reinforcements are gathering from the east. Capture the southeastern checkpoint to cut them off.
 
@@ -1864,7 +1874,7 @@ This achievement can potentially be very frustrating since Dynasty Warriors isn�
 
 <img width="64" height="64" alt="Showdown at Nan Zhong - Meng Huo or Zhu Rong elephants destroy fence (XL only)" src="https://github.com/user-attachments/assets/35e2a393-a335-47e7-9cda-5bfbf96c4572" /><br>
 ***Pachyderm Power***
-* As Meng Huo or Zhurong, witness King Mulu destroy the perimeter fences during the Showdown at Nan Zhong on Chaos.<br>
+* As Meng Huo or Zhu Rong, witness King Mulu destroy the perimeter fences during the Showdown at Nan Zhong on Normal or harder difficulty.<br>
 
 **Notes:** After you capture the central area, you then have to either save both of your flank units from Wei’s ambush units **OR** ignore them entirely, and eventually Meng Huo will order King Mulu to break down the fences. If you only save one flank unit, Cao Zhen will arrive as Wei reinforcements and break down the fences with a ram instead.
 
@@ -1896,7 +1906,7 @@ Very easily achieved by choosing a 1-star difficulty stage and a completely bust
 ***Wood Chipper***
 * As Guan Yu, while opposing Cao Cao, receive praise for cutting through his troops as though they were fodder on Chaos.<br>
 
-**Notes:** To do this you have to pick any stage where Cao Cao is the enemy commander, get 500 KOs, and then approach him. 
+**Notes:** To do this you have to pick any stage where Cao Cao is the enemy commander, get 200 KOs, and then approach him. Make sure your side is at advantage and you aren't alone when meeting him, otherwise you will most likely get voice line about how bold you are for approaching him alone.
 
 The special dialogue he has for this seems to trigger randomly and won’t even trigger at all in some stages. I personally got this achievement in **Battle of Tong Gate (Allied Forces)**, a 2-star difficulty stage. Others have reported it happening in **Chang Ban** and **Chi Bi**.
 
