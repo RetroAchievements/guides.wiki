@@ -1648,7 +1648,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 ***Open Sesame***
 * As Cao Pi or Zhen Ji with Wei forces, witness a rockslide reveal a path during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
-**Notes:** Do not push way too much, just push up to Tashi Ci and when the east reinforcement arrives per ship take care of them. Sun Shao should appear in the top left in the meanwhile, go back to the innermost part where he is, and a cutscene should play afterwards instead of heading to Sun Shao go to the area he came from. Another ambush unit with Zhu Ran will appear, defeat him and another short cutscene with the rockslide will play.
+**Notes:** Do not push too much, just up to Tashi Ci on the right side, and when the eastern reinforcement arrives per ship take care of them. Sun Shao should appear in the top left in the meanwhile, go back to the innermost part of the castle where he is, and a cutscene should play afterwards. instead of heading to Sun Shao now go to the area he came from, another ambush unit with Zhu Ran will appear, defeat him and a short cutscene with the rockslide will play.
 
 —
 
