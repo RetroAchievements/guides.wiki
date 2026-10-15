@@ -63,14 +63,14 @@ By this point, the True Ending should be one of, if not the only achievement lef
 > IllBleed's HUD can look very confusing at first, and it's never really explained how to properly use it. I'll briefly go over it, but I also break down every single trap and item location in this guide, so if you wanted to make your life easy you really don't need to worry too much about it.
 
 1. Just an icon of a face. That's it. Enjoy it.
-2. SIGHT - Alerts you to traps and hazards that you can visually see, as well as items in your line of sight (LoS). If you see the little EKG meter going crazy, it means one of these is nearby. That fact will remain consistent for the rest of the senses.
-3. HEARING - Alerts you to nearby monsters, or audible traps and scares.
-4. SMELL - Alerts you to traps that can be smelled nearby.
+2. SIGHT - Alerts you to certain items in your line of sight (LoS), or specific kinds of traps. If you see the little EKG meter going crazy, it means one of these is nearby. That fact will remain consistent for the rest of the senses.
+3. HEARING - Alerts you to nearby monsters, or specific traps.
+4. SMELL - Alerts you to specific traps.
 5. SIXTH SENSE - Alerts you to nearby items or enemy encounters.
-6. ADRENALIN - Adrenalin is one of your health values in this game. If it drains to 0, you die. Pulling out your Horror Monitor or marking things in the environment will drain your Adrenalin. Correctly identifying shocks and interacting with them will refund the Adrenalin used + extra, so it's good habit to mark traps as you go. You'll need to mark certain amounts for the max reward money achievements, anyway. You can also refill it by defeating enemies, or using specific recovery items.
-7. PULSE - Another health value. Again, at 0 it kills you. If your pulse gets too high, you'll start to faint. Your Pulse can lower either by bleeding (we don't want this), or using certain recovery items.
-8. HEALTH - That's right, IllBleed has 3 separate health bars that can kill you. This one is just your basic health that depletes by taking physical damage. At 0 you can probably guess what happens. The only way to recover health is to use certain recovery items.
-9. BLEED - It's not visible in this screenshot, but Bleed is yet another meter you need to manage or else you'll die. The bleed bar only appears, well, when you're bleeding. You can bleed by taking damage and it will continue to fill if you keep taking damage. Once the bar passes the 1/5th mark, it can also fill simply by running. You can treat it by either standing still/walking, or using certain recovery items. It's worth mentioning that if your Pulse is low, the Bleed bar can kill you without filling completely.
+6. ADRENALINE - Adrenaline is the currency you use to scan traps in the game. If your Adrenaline is too low, you won't be able to scan anything and can potentially take a lot of damage in the process. Pulling out your Horror Monitor or marking things in the environment will drain your Adrenaline. Correctly identifying shocks and interacting with them will refund the Adrenaline used + extra sometimes, so it's good habit to mark traps as you go. You'll need to mark certain amounts for the max reward money achievements, anyway. You can also refill it by defeating enemies, or using specific recovery items.
+7. PULSE - Pulse is one of your health values. It goes up from certain traps or unscanned enemy encounters triggering. At 0 it kills you. If your pulse gets too high, you'll start to faint. Your Pulse can lower either by bleeding (we don't want this), or using certain recovery items.
+8. HEALTH - This one is just your basic health that depletes by taking physical damage. At 0 you can probably guess what happens. The only way to recover health is to use certain recovery items.
+9. BLEED - It's not visible in this screenshot, but Bleed is yet another meter you need to manage or else you'll die. The bleed bar only appears, well, when you're bleeding. You can bleed by taking damage and it will continue to fill if you keep taking damage. Once the bar passes a certain mark, it can also fill simply by running. You can treat it by either standing still/walking, or using certain recovery items. It's worth mentioning that if your Pulse is low, the Bleed bar can kill you without filling completely.
 
 &nbsp;
 
