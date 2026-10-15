@@ -124,7 +124,7 @@ _Save Kevin_
 
 `MISSABLE`
 
-In order to save Kevin, you need to defeat Banballow with 50 minutes or less on the level timer, otherwise you'll need to reload an earlier save. After the fight, you'll spot Kevin's body on the floor ahead. Walk up to him to trigger a cutscene and rescue him officially.
+In order to save Kevin, you need to complete the maze in 20 minutes or less, and defeat Banballow with 50 minutes or less on the level timer, otherwise you'll need to reload an earlier save. After the fight, you'll spot Kevin's body on the floor ahead. Walk up to him to trigger a cutscene and rescue him officially.
 
 ***
 
