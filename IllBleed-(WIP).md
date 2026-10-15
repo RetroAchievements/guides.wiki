@@ -111,7 +111,7 @@ _In 'The Homerun of Death' get through the basement without taking a hit_
 
 This can be a little tricky at first, but once you understand where Banballow can spawn and how he operates, it's really not terrible. First and foremost, I recommend making a backup save after you escape the Banballow fight in the batting room. This will allow you to go through the basement learning what turns to take, and where Banballow's dedicated spawn areas are. It might seem like he can teleport, but he's just jumping to a different spawn point that you're running to. The idea is to trigger a spawn, then feather your movement and loop a wall as he trails behind you to keep him from despawning until you can safely run past his next spawn zone. I have a video linked below showing my route and strategy.
 
-INSERT VIDEO LINK
+[Video Link](https://youtu.be/FtsXFmOb8UQ)
 
 ***
 
@@ -124,7 +124,7 @@ _Save Kevin_
 
 `MISSABLE`
 
-After defeating Banballow you'll spot Kevin's body on the floor ahead. Interact with him to trigger a cutscene and rescue him officially.
+In order to save Kevin, you need to defeat Banballow with 50 minutes or less on the level timer. Afterwards, you'll spot Kevin's body on the floor ahead. Walk up to him to trigger a cutscene and rescue him officially.
 
 ***
 
@@ -139,7 +139,7 @@ _In 'The Homerun of Death' get to the goal while the big Monster is still active
 
 During the final sequence where you have to platform across the lake as big Banballow attacks you, you'll come to a split in the platforms. Normally, you're supposed to hook right and head towards the Control Room. For this achievement, you're instead going to continue following the platforms that go off towards the bottom of the screen. The achievement will unlock once you pass through the first set of gates. I have a video below in case my description didn't make sense.
 
-FILL IN VIDEO
+[Video Link](https://youtu.be/dFwSTCLaU54)
 
 ***
 
@@ -167,7 +167,9 @@ Each stage in the game has a list of health/trap requirements you need to meet i
 * Adrenalin: 200 or higher
 * Bleeding: 20 cc/min or less
 
-You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that.
+You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that. Before starting this level, I recommend going to Bloody Mary's and buying 3 Hassy, 3 Bandages, and 3 Deep Breaths. Combined with all the items we can find in the level, that should be more than enough to sustain you.
+
+***
 
 <details>
   <summary>The Homerun of Death Routes</summary>
@@ -385,6 +387,8 @@ You can check your current values in the start menu. The nice thing about this i
 |ITEM (2): ID Card next to Jackson's body and a Salad on the break room table||||
 </details>
 
+***
+
 Some tips for the boss fights:
 
 * The 1st "fight" against Banballow simply requires you to lure him away from the escape zone and, well, escape. The easiest way to do this is to lure him to the far left corner of the arena, then run back and spam the escape button. You can typically get 3-4 jumps in before he's made his way back to you. His left shoulder is kind of a blind spot and can be easily ran past without taking damage.
@@ -393,7 +397,85 @@ Some tips for the boss fights:
 
 ***
 
-    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318083.png">
+
+<big><pre>
+[Worm Syndrom (10)](https://retroachievements.org/achievement/286867)
+_In 'The Revenge of Queen Worm' make your way to the Gas Station without getting into a fight with the Worm_
+</pre></big>
+
+`MISSABLE`
+
+This achievement can be a little annoying, but worm spawns aren't random, so you can quickly get a consistent route going. The biggest things to note are that worm hitboxes are much larger than you'd think, and this has to be done **SINGLE SESSION**. That means you can't use the Dummyman photo booth halfway through the area to save/load. I'll list out the route that worked for me, as well as provide a video below. If you're still struggling, there's a small exploit you can use. Opening the map pauses enemy movement for about a second. You can run through this area opening your map every 2-ish seconds when there's a worm to hopefully keep them locked somewhere that's easier to dodge.
+
+* As soon as you enter the area where the worms start spawning, run straight, take your 1st left and immediately turn right. As soon as you do, cut across to the left side of the road and immediately hug the left wall to skip the monkey fight.
+* Cut across the large lot by going straight and slightly left. A worm will spawn behind you, but it should never catch up.
+* The path will take a small zig-zag and then branch. Skip the path on your right and watch out for the worm that spawns. Hug the left side of the street and then juke right. use the right branch to give yourself extra space if you need.
+* Follow the road straight until you hook around a bend. Run straight, then take the 2nd left (you should see the Dummyman booth just before you go left).
+* As soon as you turn left, hug the right wall as a worm may be spawned in and waiting for you.
+* Run to the end of this road continuously hugging the right side until you come to the T-junction. Hug the billboards straight ahead and go left.
+* Hug this wall until you turn right, then keep hugging right to skip the 2nd monkey fight.
+* The final worm you need to dodge is shortly after the sign that reads "Attention to the back".
+* Follow the road the only way you can go until you cross over a small patch of concrete. Hug the left wall and two worms will spawn; one in front, and one behind. Wait half a second, then do a little u-turn juke and hug the right wall, passing the worm in front of you.
+* The achievement will unlock in the next zone.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318082.png">
+
+<big><pre>
+[Monkey Rampage (10)](https://retroachievements.org/achievement/286866)
+_In 'The Revenge of Queen Worm' save Michel without having the Flame Thrower_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314903.png">
+
+<big><pre>
+[Distress Call (5)](https://retroachievements.org/achievement/284125)
+_Save Michel_
+</pre></big>
+
+`MISSABLE`
+
+As soon as you escape the large maze-like section with all the worms at the start of the level, you'll be near the goal. Head inside and kill the 3 Monkillers using only the Steel Pipe you hopefully collected earlier.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318095.png">
+
+<big><pre>
+[The Story of Rachel and Co. (10)](https://retroachievements.org/achievement/286879)
+_Learn everything about the Worms and their father in 'The Revenge of Queen Worm'_
+</pre></big>
+
+`MISSABLE` `COLLECTIBLE`
+
+Just like Homerun of Death, this level has its own set of 7 documents to collect. Their locations are as follows:
+
+* As soon as you load into the level, head left and you'll immediately spot a car with a corpse near it. Search the corpse for Newspaper 1.
+* Halfway through the worm maze you'll be on a long straight road with an equally long strip of dirt to your left. Towards the end will be a dumpster and a car. Search the dumpster for Diary 1.
+* Immediately after the previous document, follow the road around a bend and take the 1st left. Straight ahead will be another dumpster with Diary 2 inside.
+* Inside the gas station, search under the large painting of Dave to find Dave's Note.
+* In the area with the water tower, there will be a dying guy on the road that will trigger a cutscene if you get near him. Search his body for Newspaper 3.
+* Immediately after, go behind the water tower and search the skeleton for Dave's Memo.
+* Finally, just up the road from the skeleton will be Dave's farmhouse. Go inside and search the table to your immediate right as you enter for Diary 3.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318098.png">
+
+<big><pre>
+[The Revenge of Queen Worm (5)](https://retroachievements.org/achievement/286882)
+_Finish Stage 2 as Eriko_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318099.png">
+
+<big><pre>
+[Worm Wrangler (5)](https://retroachievements.org/achievement/286883)
+_Finish Stage 2 as Kevin_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314896.png">
 
 <big><pre>
@@ -401,6 +483,89 @@ Some tips for the boss fights:
 _Win the 80.000 Dollars Total Prize in Stage 2_
 </pre></big>
 
+`STORY RELATED` `MISSABLE`
+
+* Clear time: 30 minutes or less
+* Traps cleared: NA
+* Heart rate: 70 or less
+* Health: 130 or higher
+* Adrenalin: 200 or higher
+* Bleeding: 30 cc/min or less
+
+Before starting the level, I recommend buying 3 Hassy, 5 Deep Breaths, and 3 Bandages. If all goes well, this is a little overkill, but it's also very easy to run into worms accidentally in this level and they drive your heart rate up very high, so rather safe than sorry. There's also not many tips I can give for this one, as the level is very short and Rachel is honestly pretty easy as far as bosses go. Simply run around the arena and flame her when you have an opening.
+
+***
+
+<details>
+  <summary>Revenge of the Queen Worm Route</summary>
+
+### Street 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: As soon as you start, run left and check the back driver-side wheel of the car for an Artificial Brain|||
+|COLLECTIBLE: Newspaper 1 is on the corpse near the previous car|||
+|HORROR MONITOR: At the vending machines just past the car|||
+|ITEM: Item Sensor on corpse just before road blockade. This will be very helpful for the next area|||
+
+### Street 2 (Use the Item Sensor for this room)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|WEAPON: From the start of the room, run forward, take your first right, then left. Search the dumpster for a Steel Pipe|||
+|ITEM: Facing the previous dumpster, 180 and run until the path splits. Go right, left, straight, right for an Artificial Plasma|||
+|ITEM: Head back the way you just came and take your first right. Search the dumpster for a Steak Dinner|||
+|Maybe guaranteed enemy spawn? (monkeys) double check|||
+|ITEM: Once you reach the large dirt plot with a lot of billboards, go right and search the dumpster at the end of the road for Speed Ladder|||
+|ITEM: Take the only other path at the dirt plot, then take the 1st right you can. Search the dumpster for a Bandage|||
+|COLLECTIBLE: Take the only other path you can. Once you're on a road with a large dirt plot to your left, keep going forward and you'll see a dumpster to the left. Search it for Diary 1|||
+|COLLECTIBLE: Go past the nearby truck and follow the road. Take the 1st left you can and search the dumpster you spot almost immediately for Diary 2|||
+|From the previous dumpster head right, then turn left, right, right, left. Search the dumpster for Anti-Shock Brace|||
+|ITEM (3): Facing the previous dumpster, head left. Take the 1st right you can and go straight until you hit a corner. Turn left, then go straight util you spot 3 dumpsters. Search them for Nitroglycerin, Artificial Brain, and Amazon|||
+
+### Street 3
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: After the cutscene with the dying guy on the floor, pass under the sign that says "Welcome to Drivetheater" but **DO NOT** touch the dirt. Instead, jump on to the car on the left, then on to the concrete. Grab the Baby Bottle from between the two billboards|||
+
+### Gas Station
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (4): Nitroglycerin on backside of 1st row of shelves. Iron Heart on front of 2nd row of shelves. 2x Hassy on back wall|||
+|COLLECTIBLE: Dave's Note under the painting of him|||
+|KEY ITEM: Rusty Key in green box right of the painting|||
+
+### Back Lot
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|COLLECTIBLE: Follow the road until you spot a water tower ahead. Turn right to trigger a cutscene with a dying guy, then loot his body for Newspaper 3|||
+|COLLECTIBLE: Skeleton hanging on the back of the water tower has Dave's Memo|||
+|WEAPON: Flamethrower under billboard left of farm house|||
+|COLLECTIBLE: Diary 3 on table to your right as soon as you enter farm house|||
+|ITEM + KEY ITEM: Biobody and wrench on shelves left of photos|||
+
+### Rachel's Arena
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: After defeating Rachel, grab one of the fuel cans|||
+</details>
+
+***
+
+Full Route Video
+Fast Route Video
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314897.png">
 
@@ -445,12 +610,7 @@ _Max Upgrade Kevin_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314903.png">
 
-<big><pre>
-[Distress Call (5)](https://retroachievements.org/achievement/284125)
-_Save Michel_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314904.png">
@@ -635,20 +795,10 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318082.png">
 
-<big><pre>
-[Monkey Rampage (10)](https://retroachievements.org/achievement/286866)
-_In 'The Revenge of Queen Worm' save Michel without having the Flame Thrower_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318083.png">
 
-<big><pre>
-[Worm Syndrom (10)](https://retroachievements.org/achievement/286867)
-_In 'The Revenge of Queen Worm' make your way to the Gas Station without getting into a fight with the Worm_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318084.png">
@@ -732,12 +882,7 @@ _Finish Stage 4 without losing any money_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318095.png">
 
-<big><pre>
-[The Story of Rachel and Co. (10)](https://retroachievements.org/achievement/286879)
-_Learn everything about the Worms and their father in 'The Revenge of Queen Worm'_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318096.png">
@@ -756,20 +901,7 @@ _Learn everything about Cashman and the secrets of the Store in 'Killer Departme
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318098.png">
 
-<big><pre>
-[The Revenge of Queen Worm (5)](https://retroachievements.org/achievement/286882)
-_Finish Stage 2 as Eriko_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318099.png">
-
-<big><pre>
-[Worm Wrangler (5)](https://retroachievements.org/achievement/286883)
-_Finish Stage 2 as Kevin_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318100.png">
