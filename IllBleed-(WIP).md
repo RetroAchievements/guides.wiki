@@ -124,7 +124,7 @@ _Save Kevin_
 
 `MISSABLE`
 
-In order to save Kevin, you need to defeat Banballow with 50 minutes or less on the level timer. Afterwards, you'll spot Kevin's body on the floor ahead. Walk up to him to trigger a cutscene and rescue him officially.
+In order to save Kevin, you need to defeat Banballow with 50 minutes or less on the level timer, otherwise you'll need to reload an earlier save. After the fight, you'll spot Kevin's body on the floor ahead. Walk up to him to trigger a cutscene and rescue him officially.
 
 ***
 
@@ -439,7 +439,7 @@ _Save Michel_
 
 `MISSABLE`
 
-As soon as you escape the large maze-like section with all the worms at the start of the level, you'll be near the goal. Head inside and kill the 3 Monkillers using only the Steel Pipe you hopefully collected earlier.
+As soon as you escape the large maze-like section with all the worms at the start of the level, you'll be near the goal. Head inside and kill the 3 Monkillers using only the Steel Pipe you hopefully collected earlier. It's worth mentioning that you need to complete this fight before you fuel the car. Doing so will lock you out of saving Michel unless you reload an earlier save.
 
 ***
 
