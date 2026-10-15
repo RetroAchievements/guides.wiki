@@ -79,6 +79,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Dreamcast
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
+|IllBleed|[WIP](https://github.com/RetroAchievements/guides/wiki/IllBleed-(WIP))|[7118](https://retroachievements.org/game/7118)
 
 
 ## NEC
