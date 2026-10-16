@@ -53,12 +53,12 @@ This is a guide that is primarily focused on collectables & items and will not h
   <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.6 <a href="#chapter-6">Chapter 6</a></summary><br>
     <table>
       <tr><td>1.6.1 <a href="#myshroomia---center">Myshroomia - Center</a></td></tr>
-      <tr><td>1.6.1 <a href="#myshroomia---east-of-lake">Myshroomia - East of Lake</a></td></tr>
-      <tr><td>1.6.1 <a href="#myshroomia---shrunk-down">Myshroomia - Shrunk Down</a></td></tr>
-      <tr><td>1.6.1 <a href="#phantos-playhouse">Phanto's Playhouse</a></td></tr>
-      <tr><td>1.6.1 <a href="#myshroomia---north-of-lake">Myshroomia - North of Lake</a></td></tr>
-      <tr><td>1.6.1 <a href="#past-myshroomia">Past Myshroomia</a></td></tr>
-      <tr><td>1.6.1 <a href="#ultra-boots-backtracking">Ultra Boots Backtracking</a></td></tr>
+      <tr><td>1.6.2 <a href="#myshroomia---east-of-lake">Myshroomia - East of Lake</a></td></tr>
+      <tr><td>1.6.3 <a href="#myshroomia---shrunk-down">Myshroomia - Shrunk Down</a></td></tr>
+      <tr><td>1.6.4 <a href="#phantos-playhouse">Phanto's Playhouse</a></td></tr>
+      <tr><td>1.6.5 <a href="#myshroomia---north-of-lake">Myshroomia - North of Lake</a></td></tr>
+      <tr><td>1.6.6 <a href="#past-myshroomia">Past Myshroomia</a></td></tr>
+      <tr><td>1.6.7 <a href="#ultra-boots-backtracking">Ultra Boots Backtracking</a></td></tr>
     </table></details></td></tr>
   <tr><td><details><summary>2 <a href="#list-of-recipes">List of Recipes</a></summary><br>
     <table>
