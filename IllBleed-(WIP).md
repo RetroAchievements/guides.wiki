@@ -9,7 +9,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 |   |   |
 |:--|:--|
 |Set Difficulty|/10|
-|Approximate time to master| hours.|
+|Approximate time to master|20-30 hours.|
 |Minimum numbers of playthroughs needed|3(?)|
 |Number of missable achievements||
 |Does difficulty affect achievements?|No difficulty options.|
@@ -23,14 +23,18 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 # Roadmap
 
-### Step 1: Locking In Your 1st Ending
-Due to how complex, reload heavy, and random IllBleed can be, I recommend simply enjoying your 1st playthrough. Having your face glued to a guide for your 1st run could really hamper the experience, and IllBleed is absolutely an experience. During this step, feel free to aim for any achievements you'd like to aim for, but a lot of them will be unlocked and cleaned up in our Good Ending run.
+### Step 1A: Locking In Your 1st Ending
+IllBleed contains 3 endings. 2 are possible on your first playthrough of the game, and the last is only possible on your 2nd runthrough. With that in mind, there's two ways you could go about this step. If you're looking to enjoy the game and not worry about how long it takes to Master, I suggest you avoid reading any more of this guide from here on out until you've finished your first run, then read step 1B of the roadmap.
 
-### Step 2: 2nd Ending (Good Ending)
-With 1 playthrough under your belt you should now have a good grasp on how this game plays and what to expect. For this playthrough, I recommend going for the Good Ending and knocking out all of your high score achievements along the way. We'll also be utilizing a lot of back-up saves during this playthrough to knock out the "complete X level with Y character" achievements.
+(POSSIBLE SPOILERS OR UNWANTED INFO FROM HERE ON OUT)
 
-### Step 3: True Ending
-By this point, the True Ending should be one of, if not the only achievement left. This playthrough should be quick and easy, though, as we don't need to worry about anything but meeting the True Ending requirement.
+Alternatively, if you want to finish it in as few playthroughs as possible, we're going to need to utilize our save files often. Every stage from stage 2 onward has an achievement for completing it with every character you could have unlocked at that point. The first issue here is that you can only complete levels once. You cannot replay them. The other issue is that one of these characters actually has two variants depending on how you rescue them, and you rescue them roughly halfway through the game. I recommend keeping a main save file for progression purposes, a back up save before entering each stage in case you need to restart the level for any reason or want to try for some of the misc. achievements, and a permanent back up save in a different disk before you start Stage 3: Woodpuppets, which we'll reload after locking in our first ending. 
+
+### Step 1B: Getting Your 2nd Ending (Optional)
+With our 1st ending out of the way, we have two paths we can take. The 3-4 playthrough route, or the 2.5 playthrough route. If you made a save before Stage 3, now is when you'll reload it and rescue whichever version of Randy you didn't on your 1st run, unlock his level completion achievements, and choose a different final boss from the 3 options. If you decided to play blind and didn't maintain back up saves, you'll have to do another complete run for Randy's achievements. I also recommend using this step and the next to clean up any misc. level achievements as you'll have a better understanding on where to maintain back up saves if you aren't following this guide to the letter.
+
+### Step 2: True Ending
+By this point, the True Ending should be one of, if not the only achievement left. This playthrough should be quick and easy, though, as we don't need to worry about anything but meeting the True Ending requirement, which will be detailed in the respective section, as I mentioned.
 
 &nbsp;
 
@@ -60,7 +64,7 @@ By this point, the True Ending should be one of, if not the only achievement lef
 <img src="https://i.imgur.com/DwXzftc.png" width="720">
 
 > [!NOTE]
-> IllBleed's HUD can look very confusing at first, and it's never really explained how to properly use it. I'll briefly go over it, but I also break down every single trap and item location in this guide, so if you wanted to make your life easy you really don't need to worry too much about it.
+> IllBleed's HUD can look very confusing at first, and the very basic tutorial is kind of tucked away. I wouldn't be surprised if you didn't find it. I'll briefly go over it, but I also break down every single trap and item location in this guide, so if you wanted to make your life easy you really don't need to worry too much about this outside of the basics.
 
 1. Just an icon of a face. That's it. Enjoy it.
 2. SIGHT - Alerts you to certain items in your line of sight (LoS), or specific kinds of traps. If you see the little EKG meter going crazy, it means one of these is nearby. That fact will remain consistent for the rest of the senses.
@@ -168,6 +172,21 @@ Each stage in the game has a list of health/trap requirements you need to meet i
 * Bleeding: 20 cc/min or less
 
 You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that. Before starting this level, I recommend going to Bloody Mary's and buying 3 Hassy, 3 Bandages, and 3 Deep Breaths. Combined with all the items we can find in the level, that should be more than enough to sustain you.
+
+***
+
+<details>
+  <summary>Quickly Identifying Your Route</summary>
+You can easily determine your route for this level in the first hallway of the hotel.
+
+* After passing the reception desk, enter the hallway and hug the right wall. Stop a few feet away from the lightbulb as it could be trapped.
+&nbsp;
+* If your SIGHT sensor is going off, the light is trapped and you're on ROUTE A.
+&nbsp;
+* If your SMELL sensor is going off, tag the door just past the light and trigger the trap. If your SMELL sensor deactivates during the Adrenaline recovery animation, you're on ROUTE C.
+&nbsp;
+* If the SMELL sensor is still active during the animation, the 1st door on the left side of the hall is trapped and you're on ROUTE B.
+</details>
 
 ***
 
