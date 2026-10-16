@@ -23,35 +23,35 @@
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
 ||TRAP: 2nd set of chainsaws on left side|TRAP: Front saw blade on right side|TRAP: 1st set of chainsaws on left side (SIGHT sense as you enter)|
-||TRAP: Furthest saw blade right side|TRAP: Final chainsaw set left side|TRAP: Furthest saw blade right side|
+||TRAP: Furthest saw blade right side|TRAP: Final chainsaw left side|TRAP: Furthest saw blade right side|
 ||TRAP: Photo above the end of chainsaw case|TRAP: Photo above chainsaw case at top of stairs|TRAP: Photo above chainsaw case at top of stairs|
-||ITEM: Artificial Plasma in sign before double doors upstairs||ITEM: Artificial Plasma in sign before double doors upstairs|
+||ITEM: Artificial Plasma in sign before double doors upstairs|ITEM: Artificial Plasma in sign before double doors upstairs|ITEM: Artificial Plasma in sign before double doors upstairs|
 ||WEAPON: Interact with lumberjack past doors for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|
-||COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack||COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|
-||ITEM: Salad on boxes past next set of doors||ITEM: Salad on boxes past next set of doors|
+||KEY ITEM: Memo (Wood) on wax figure opposite lumberjack|COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|
+||ITEM: Salad on boxes past next set of doors|ITEM: Salad on boxes past next set of doors|ITEM: Salad on boxes past next set of doors|
 
 ### Lumber Mill 1
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||ITEM: Calculator on crates before left bend (has saw blade on top)||ITEM: Calculator on crates before left bend (has saw blade on top)|
-||TRAP (2): Crates immediately after turning left and blood to their left||TRAP: Blood puddle after turning left|
-||TRAP: Holes in right side of wall with light coming through||TRAP: Holes in ceiling|
-||TRAP: Middle of window past next blood puddle||TRAP: Holes in wall across from 1st window. Hug left! Very easy to accidentally trigger|
-||TRAP: Holes in ceiling||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|
-||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|||
-||TRAP (2): Last window on left side + Left side of window end of hall||TRAP (4): Last window left side, crates directly next to it, left and middle of last window end of hall|
-||ITEM: ER Discount Ticket on logs as soon as you turn right||ITEM: ER Discount Ticket on logs as soon as you turn right|
-||ITEM: Injection on crate just past logs||ITEM: Injection on crate just past logs|
+||ITEM: Calculator on crates before left bend (has saw blade on top)|ITEM: Calculator on crates before left bend (has saw blade on top)|ITEM: Calculator on crates before left bend (has saw blade on top)|
+||TRAP (2): Crates immediately after turning left and blood to their left|TRAP (2): left and center of 1st window|TRAP: Blood puddle after turning left|
+||TRAP: Holes in right side of wall with light coming through|TRAP (2): holes in ceiling + 2nd set of holes in wall on right side|TRAP: Holes in ceiling|
+||TRAP: Middle of window past next blood puddle|ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|TRAP: Holes in wall across from 1st window. Hug left! Very easy to accidentally trigger|
+||TRAP: Holes in ceiling|Trap (2): last window left side + blood puddle in front of it|ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|
+||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|ITEM: ER Discount Ticket on logs as soon as you turn right|TRAP (4): Last window left side, crates directly next to it, left and middle of last window end of hall|
+||TRAP (2): Last window on left side + Left side of window end of hall|ITEM: Injection on crate just past logs|ITEM: ER Discount Ticket on logs as soon as you turn right|
+||ITEM: ER Discount Ticket on logs as soon as you turn right|TRAP: crates just past previous item as you turn left|ITEM: Injection on crate just past logs|
+||ITEM: Injection on crate just past logs|||
 
 ### Storage 1
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||ENEMY: Crates straight ahead. Hug left to avoid||ENEMY: Crates straight ahead. Hug left to avoid|
-||TRAP: 3rd window on left||TRAP: 2nd window immediately past crate|
+||ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|
+||TRAP: 3rd window on left|TRAP: 3rd window on left|TRAP: 2nd window immediately past crate|
 
 ### Dummyman Photo Booth 1 (EST: 3-4 min.)
 
@@ -60,5 +60,63 @@
 |All Routes|A|B|C|
 |ITEM: Artificial Brain on box straight ahead as you enter||||
 |ITEM: Artificial Plasma on box before exit door||||
+
+### Meat Freezer
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: after hooking around the bend, scan the part of the floor with no blood on it||||
+|KEY ITEM + ENEMY: Interact with the lumberjack for Piece of Wood, then try to leave the room. Fight is unavoidable||||
+
+
+### Conveyor Room 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: floor in front of the metal grate the moment you enter||||
+
+### Conveyor Room 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): 2nd metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood||
+||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it||
+
+### Conveyor Room 3
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: 2nd warning light above conveyor|TRAP: warning light directly above where the belt curves||
+
+### Conveyor Room 4
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: gas pipe on right side as you enter|TRAP (2): Floor of the conveyor belt right where it curves for the first time + the gas pipe directly ahead||
+||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 2nd curve||
+|||Trap: gas pipe on the right immediately after the zigzag in the belt||
+
+### Conveyor Room 5 / Booths
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|COLLECTIBLE: Hunting Manual 1 on left booth (the empty one)||||
+|COLLECTIBLE: Hunting Manual 2 on right booth after cutscene||||
+|ITEM: turn right on the conveyor after the booths and search the crate for Gaboie||||
+
+### Hunting Ground
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: Wudolla on purple glowing branch right of where Randy puppet cutscene starts||||
+|ITEM: Relaxation CD on crates top-left of room immediately after upper catwalk||||
+|ITEM: Steak Dinner on crate in middle of room. Directly across from save booth||||
 
 </details>
