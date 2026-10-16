@@ -1,63 +1,64 @@
 <details>
-  <summary>Revenge of the Queen Worm Route</summary>
+  <summary>Woodpuppets Routes</summary>
 
-### Street 1
-
-|   |   |   |   |
-|:--|:--|:--|:--|
-|All Routes|A|B|C|
-|ITEM: As soon as you start, run left and check the back driver-side wheel of the car for an Artificial Brain|||
-|COLLECTIBLE: Newspaper 1 is on the corpse near the previous car|||
-|HORROR MONITOR: At the vending machines just past the car|||
-|ITEM: Item Sensor on corpse just before road blockade. This will be very helpful for the next area|||
-
-### Street 2 (Use the Item Sensor for this room)
+### Outside
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|WEAPON: From the start of the room, run forward, take your first right, then left. Search the dumpster for a Steel Pipe|||
-|ITEM: Facing the previous dumpster, 180 and run until the path splits. Go right, left, straight, right for an Artificial Plasma|||
-|ITEM: Head back the way you just came and take your first right. Search the dumpster for a Steak Dinner|||
-|Maybe guaranteed enemy spawn? (monkeys) double check|||
-|ITEM: Once you reach the large dirt plot with a lot of billboards, go right and search the dumpster at the end of the road for Speed Ladder|||
-|ITEM: Take the only other path at the dirt plot, then take the 1st right you can. Search the dumpster for a Bandage|||
-|COLLECTIBLE: Take the only other path you can. Once you're on a road with a large dirt plot to your left, keep going forward and you'll see a dumpster to the left. Search it for Diary 1|||
-|COLLECTIBLE: Go past the nearby truck and follow the road. Take the 1st left you can and search the dumpster you spot almost immediately for Diary 2|||
-|From the previous dumpster head right, then turn left, right, right, left. Search the dumpster for Anti-Shock Brace|||
-|ITEM (3): Facing the previous dumpster, head left. Take the 1st right you can and go straight until you hit a corner. Turn left, then go straight util you spot 3 dumpsters. Search them for Nitroglycerin, Artificial Brain, and Amazon|||
+|HORROR MONITOR: As soon as you load in, turn left and look behind the guard booth. It'll be right in front of the door to the booth|||
+|TRAP: Truck directly across from guard booth|||
+|ITEM: The sign behind the drivers side of the truck has an Iron Heart|||
+|ENEMY: In the sawdust pile past the truck. Stick right to avoid|||
+|TRAP: Logs left of flames|||
+|ITEM: Right of the sawdust pile from the cutscene is a sign that says "Worker Collection". Inspect the right side of the shed behind it for Hassy|||
+|ENEMY: Shed just past previously mentioned sign. Stay to the left to avoid|||
+|ITEM: Directly across from previously mentioned sign is a container. Go behind it and search wooden barricade for Deep Breaths|||
+|ITEM: Gauze Wrap behind sign directly across from previous sawdust pile|||
 
-### Street 3
 
-|   |   |   |   |
-|:--|:--|:--|:--|
-|All Routes|A|B|C|
-|KEY ITEM: After the cutscene with the dying guy on the floor, pass under the sign that says "Welcome to Drivetheater" but **DO NOT** touch the dirt. Instead, jump on to the car on the left, then on to the concrete. Grab the Baby Bottle from between the two billboards|||
-
-### Gas Station
+### Lobby
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|ITEM (4): Nitroglycerin on backside of 1st row of shelves. Iron Heart on front of 2nd row of shelves. 2x Hassy on back wall|||
-|COLLECTIBLE: Dave's Note under the painting of him|||
-|KEY ITEM: Rusty Key in green box right of the painting|||
+||TRAP: 2nd set of chainsaws on left side|TRAP: Front saw blade on right side|TRAP: 1st set of chainsaws on left side (SIGHT sense as you enter)|
+||TRAP: Furthest saw blade right side|TRAP: Final chainsaw set left side|TRAP: Furthest saw blade right side|
+||TRAP: Photo above the end of chainsaw case|TRAP: Photo above chainsaw case at top of stairs|TRAP: Photo above chainsaw case at top of stairs|
+||ITEM: Artificial Plasma in sign before double doors upstairs||ITEM: Artificial Plasma in sign before double doors upstairs|
+||WEAPON: Interact with lumberjack past doors for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|
+||COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack||COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|
+||ITEM: Salad on boxes past next set of doors||ITEM: Salad on boxes past next set of doors|
 
-### Back Lot
-
-|   |   |   |   |
-|:--|:--|:--|:--|
-|All Routes|A|B|C|
-|COLLECTIBLE: Follow the road until you spot a water tower ahead. Turn right to trigger a cutscene with a dying guy, then loot his body for Newspaper 3|||
-|COLLECTIBLE: Skeleton hanging on the back of the water tower has Dave's Memo|||
-|WEAPON: Flamethrower under billboard left of farm house|||
-|COLLECTIBLE: Diary 3 on table to your right as soon as you enter farm house|||
-|ITEM + KEY ITEM: Biobody and wrench on shelves left of photos|||
-
-### Rachel's Arena
+### Lumber Mill 1
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|KEY ITEM: After defeating Rachel, grab one of the fuel cans|||
+||ITEM: Calculator on crates before left bend (has saw blade on top)||ITEM: Calculator on crates before left bend (has saw blade on top)|
+||TRAP (2): Crates immediately after turning left and blood to their left||TRAP: Blood puddle after turning left|
+||TRAP: Holes in right side of wall with light coming through||TRAP: Holes in ceiling|
+||TRAP: Middle of window past next blood puddle||TRAP: Holes in wall across from 1st window. Hug left! Very easy to accidentally trigger|
+||TRAP: Holes in ceiling||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|
+||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|||
+||TRAP (2): Last window on left side + Left side of window end of hall||TRAP (4): Last window left side, crates directly next to it, left and middle of last window end of hall|
+||ITEM: ER Discount Ticket on logs as soon as you turn right||ITEM: ER Discount Ticket on logs as soon as you turn right|
+||ITEM: Injection on crate just past logs||ITEM: Injection on crate just past logs|
+
+### Storage 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ENEMY: Crates straight ahead. Hug left to avoid||ENEMY: Crates straight ahead. Hug left to avoid|
+||TRAP: 3rd window on left||TRAP: 2nd window immediately past crate|
+
+### Dummyman Photo Booth 1 (EST: 3-4 min.)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Artificial Brain on box straight ahead as you enter||ITEM: Artificial Brain on box straight ahead as you enter|
+||ITEM: Artificial Plasma on box before exit door||ITEM: Artificial Plasma on box before exit door|
+
 </details>
