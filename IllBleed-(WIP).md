@@ -28,7 +28,7 @@ IllBleed contains 3 endings. 2 are possible on your first playthrough of the gam
 
 (POSSIBLE SPOILERS OR UNWANTED INFO FROM HERE ON OUT)
 
-Alternatively, if you want to finish it in as few playthroughs as possible, we're going to need to utilize our save files often. Every stage from stage 2 onward has an achievement for completing it with every character you could have unlocked at that point. The first issue here is that you can only complete levels once. You cannot replay them. The other issue is that one of these characters actually has two variants depending on how you rescue them, and you rescue them roughly halfway through the game. I recommend keeping a main save file for progression purposes, a back up save before entering each stage in case you need to restart the level for any reason or want to try for some of the misc. achievements, and a permanent back up save in a different disk before you start Stage 3: Woodpuppets, which we'll reload after locking in our first ending. 
+Alternatively, if you want to finish it in as few playthroughs as possible, we're going to need to utilize our save files often. Every stage from stage 2 onward has an achievement for completing it with every character you could have unlocked at that point. The first issue here is that you can only complete levels once. You cannot replay them. The other issue is that one of these characters actually has two variants depending on how you rescue them, and you rescue them roughly halfway through the game. I recommend keeping a main save file for progression purposes, a back up save before entering each stage in case you need to restart the level for any reason or want to try for some of the misc. achievements, and a permanent back up save in a different port before you start Stage 3: Woodpuppets, which we'll reload after locking in our first ending. 
 
 ### Step 1B: Getting Your 2nd Ending (Optional)
 With our 1st ending out of the way, we have two paths we can take. The 3-4 playthrough route, or the 2.5 playthrough route. If you made a save before Stage 3, now is when you'll reload it and rescue whichever version of Randy you didn't on your 1st run, unlock his level completion achievements, and choose a different final boss from the 3 options. If you decided to play blind and didn't maintain back up saves, you'll have to do another complete run for Randy's achievements. I also recommend using this step and the next to clean up any misc. level achievements as you'll have a better understanding on where to maintain back up saves if you aren't following this guide to the letter.
@@ -163,6 +163,10 @@ _Win the 50.000 Dollars Total Prize in Stage 1_
 
 `STORY RELATED` `MISSABLE`
 
+Before starting the stage I recommend going to Bloody Mary's and buying 3 Hassy, 3 Bandages, and 3 Deep Breaths. Combined with all the items we can find in the level, that should be more than enough to sustain you.
+
+***
+
 Each stage in the game has a list of health/trap requirements you need to meet in order to earn the maximum cash reward. The requirements for The Homerun of Death are:
 * Clear time: 50 minutes or less
 * Traps cleared: 25 or more
@@ -171,7 +175,13 @@ Each stage in the game has a list of health/trap requirements you need to meet i
 * Adrenalin: 200 or higher
 * Bleeding: 20 cc/min or less
 
-You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that. Before starting this level, I recommend going to Bloody Mary's and buying 3 Hassy, 3 Bandages, and 3 Deep Breaths. Combined with all the items we can find in the level, that should be more than enough to sustain you.
+You can check your current values in the start menu. The nice thing about this is you only need to meet these values when you finish the level. You can go above/below them any time prior, so all you need to do is get through the level, then use your items (which don't even carry over anyway) to heal yourself before ending the level. If you want a list of all traps and items per route, use the drop down below to make your life easier. I'll also provide a video link to each route if you prefer that.
+
+Some tips for the boss fights:
+
+* The 1st "fight" against Banballow simply requires you to lure him away from the escape zone and, well, escape. The easiest way to do this is to lure him to the far left corner of the arena, then run back and spam the escape button. You can typically get 3-4 jumps in before he's made his way back to you. His left shoulder is kind of a blind spot and can be easily ran past without taking damage.
+* The 2nd fight against Banballow is just as easy. Utilize the blind spot on his left arm and run past him to trigger him to blast his flamethrower. As he does, get 3 or so hits into his back. Rinse and repeat.
+* The final encounter against the giant Banballow is also not as bad as it might seem. The annoying part here is that you need to platform across the wooden platforms in a game that really wasn't designed for it, and being in the water slows you down. The best thing to do is take this section slow. Platform when it's safe, and if you see Banballow readying an attack, just hang around for a moment and get ready to dodge. The i-frames in the dodge are pretty generous, so you really don't need to worry too much about the timing.
 
 ***
 
@@ -408,13 +418,9 @@ You can easily determine your route for this level in the first hallway of the h
 
 ***
 
-Some tips for the boss fights:
-
-* The 1st "fight" against Banballow simply requires you to lure him away from the escape zone and, well, escape. The easiest way to do this is to lure him to the far left corner of the arena, then run back and spam the escape button. You can typically get 3-4 jumps in before he's made his way back to you. His left shoulder is kind of a blind spot and can be easily ran past without taking damage.
-* The 2nd fight against Banballow is just as easy. Utilize the blind spot on his left arm and run past him to trigger him to blast his flamethrower. As he does, get 3 or so hits into his back. Rinse and repeat.
-* The final encounter against the giant Banballow is also not as bad as it might seem. The annoying part here is that you need to platform across the wooden platforms in a game that really wasn't designed for it, and being in the water slows you down. The best thing to do is take this section slow. Platform when it's safe, and if you see Banballow readying an attack, just hang around for a moment and get ready to dodge. The i-frames in the dodge are pretty generous, so you really don't need to worry too much about the timing.
-
-***
+Route A Video
+Route B Video
+Route C Video
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318083.png">
 
@@ -506,6 +512,10 @@ _Win the 80.000 Dollars Total Prize in Stage 2_
 
 `STORY RELATED` `MISSABLE`
 
+Before starting the level, I recommend buying 3 Hassy, 5 Deep Breaths, and 3 Bandages. If all goes well, this is a little overkill, but it's also very easy to run into worms accidentally in this level and they drive your heart rate up very high, so rather safe than sorry.
+
+***
+
 * Clear time: 30 minutes or less
 * Traps cleared: NA
 * Heart rate: 70 or less
@@ -513,7 +523,8 @@ _Win the 80.000 Dollars Total Prize in Stage 2_
 * Adrenalin: 200 or higher
 * Bleeding: 30 cc/min or less
 
-Before starting the level, I recommend buying 3 Hassy, 5 Deep Breaths, and 3 Bandages. If all goes well, this is a little overkill, but it's also very easy to run into worms accidentally in this level and they drive your heart rate up very high, so rather safe than sorry. There's also not many tips I can give for this one, as the level is very short and Rachel is honestly pretty easy as far as bosses go. Simply run around the arena and flame her when you have an opening.
+
+There's not many tips I can give for this one, as the level is very short and Rachel is honestly pretty easy as far as bosses go. Simply run around the arena and flame her when you have an opening.
 
 ***
 
