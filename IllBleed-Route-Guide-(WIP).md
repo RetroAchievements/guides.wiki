@@ -58,7 +58,7 @@
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||ITEM: Artificial Brain on box straight ahead as you enter||ITEM: Artificial Brain on box straight ahead as you enter|
-||ITEM: Artificial Plasma on box before exit door||ITEM: Artificial Plasma on box before exit door|
+|ITEM: Artificial Brain on box straight ahead as you enter||||
+|ITEM: Artificial Plasma on box before exit door||||
 
 </details>
