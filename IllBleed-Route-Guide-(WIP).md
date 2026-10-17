@@ -82,24 +82,25 @@
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): 2nd metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood||
-||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it||
+||TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): 2nd metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|
+||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY: The doorway to the left of the stairs. Scan it from a distance!|
+||||ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain|
 
 ### Conveyor Room 3
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||TRAP: 2nd warning light above conveyor|TRAP: warning light directly above where the belt curves||
+||TRAP: 2nd warning light above conveyor|TRAP: warning light directly above where the belt curves|TRAP: 3rd warning light above conveyor|
 
 ### Conveyor Room 4
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||TRAP: gas pipe on right side as you enter|TRAP (2): Floor of the conveyor belt right where it curves for the first time + the gas pipe directly ahead||
-||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 2nd curve||
-|||Trap: gas pipe on the right immediately after the zigzag in the belt||
+||TRAP: gas pipe on right side as you enter|TRAP (2): Floor of the conveyor belt where it curves for the 3rd time + the gas pipe directly next to it|TRAP: Gas pipe where the belt curves for the 1st time|
+||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 3rd curve|TRAP: floor of conveyor right where 2nd curve is|
+|||Trap: gas pipe on the right immediately after the zigzag in the belt|TRAP: 1st gas pipe on left immediately after 2nd curve|
 
 ### Conveyor Room 5 / Booths
 
@@ -118,5 +119,18 @@
 |KEY ITEM: Wudolla on purple glowing branch right of where Randy puppet cutscene starts||||
 |ITEM: Relaxation CD on crates top-left of room immediately after upper catwalk||||
 |ITEM: Steak Dinner on crate in middle of room. Directly across from save booth||||
+|ITEM: After entering the wooded area, you'll spot a sign. Go right to where you can rescue Randy. After the cutscene, search the top-right gurney for Biobody||||
+
+### Locker Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Unavoidable|
+||ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|
+||TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|
+||ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY: 2nd open locker on right immediately after floor trap|
+||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: After previous encounter, enter next corridor and turn right. Search 4th locker for Scapegoat Mary|
+||||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|
 
 </details>
