@@ -418,9 +418,9 @@ You can easily determine your route for this level in the first hallway of the h
 
 ***
 
-Route A Video
-Route B Video
-Route C Video
+[Route A Video](https://youtu.be/qst4rtlAIAA) | [Route B Video](https://youtu.be/Vcoa2se_Lns) | [Route C Video](https://youtu.be/vOCgvFyUUtY)
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318083.png">
 
@@ -594,17 +594,249 @@ There's not many tips I can give for this one, as the level is very short and Ra
 
 ***
 
-Full Route Video
-Fast Route Video
+[Full Route Video](https://youtu.be/E3i7eOqf3Bw) | [Quick Route Video](https://youtu.be/3WLG71uVcuU)
 
 ***
-    
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318096.png">
+
+<big><pre>
+[The Story of Maclaclhan and Co. (2)](https://retroachievements.org/achievement/286880)
+_Learn everything about the Lumberjacks and their little game in 'Woodpuppets'_
+</pre></big>
+
+`MISSABLE` `COLLECTIBLE`
+
+This can be earned on any of the 3 routes for this level. Thankfully, Woodpuppets only has 2 notes and they're both in the room before the Hunting Grounds, where a cutscene of a line of lumberjacks going in plays. Interact with the left booth and the right one to find both notes.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318084.png">
+
+<big><pre>
+[You ain't getting the golden Chainsaw (10)](https://retroachievements.org/achievement/286868)
+_In 'Woodpuppets' get through the Hunting Area without getting into more than 3 fights with a lumberjack_
+</pre></big>
+
+`MISSABLE`
+
+Unlike the worm achievement from level 2, you can save and load halfway through the Hunting Ground. This one can be a little trickier than the worm achievement if you're trying to do it without the map exploit, and I'm not entirely sure it's possible without it. There's a large degree of RNG in whether a Lumberjack will spawn in his designated spot or not. Much like the worms and Banballow, their spawns aren't random. What I think causes issues is their speed. If one is spawned in and actively pursuing you, one ahead of you likely won't spawn. If the one behind despawns, the one ahead may spawn. I tried playing around with routes and pathing, but really couldn't get anything consistent. My minimum encounters going through this area always seemed to be a bare minimum of 4. 2 in the lower factory section, and 2 in the upper wooded section.
+
+Thankfully the map exploit is very easy! Opening up and closing your map will pause enemy movement for about 2 seconds. If a Lumberjack gets to close to you, simply open your map, walk about 5 steps, open your map, rinse and repeat until you have distance. Then repeat those steps where necessary.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318085.png">
+
+<big><pre>
+[The Great Deku Trees not so great Rival (10)](https://retroachievements.org/achievement/286869)
+_In 'Woodpuppets' defeat the Old Tree without getting hit more than twice_
+</pre></big>
+
+`MISSABLE`
+
+This achievement can be kind of annoying for a few reasons. First and foremost, the last save spot from here is halfway through the Hunting Ground, so if you mess up you have a bit of a run back just to try this again. The other reason is even if you time your dodge well, sometimes the tree's attacks can clip you anyway because they were feeling quirky or something. 
+
+The strat I used for this is to immediately run and press yourself into his left side (right side of the screen) and keep running until he goes for his first attack and dodge it. If it's either of his swipe attacks, I would get 2 swings in. If it was his vomit attack, i would get 1 swing in. Any more and he would always clip me. Repeat until he dies.
+
+No damage Video
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317026.png">
+
+<big><pre>
+[Woodpuppets (5)](https://retroachievements.org/achievement/286055)
+_Finish Stage 3_
+</pre></big>
+  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314897.png">
 
 <big><pre>
 [Cut in Pieces ... It's Still Warm (10)](https://retroachievements.org/achievement/284119)
 _Win the 120.000 Dollars Total Prize in Stage 3_
 </pre></big>
+
+`STORY RELATED` `MISSABLE`
+
+Before starting the level, I recommend buying 3 Salads, 3 Relaxation CDs, and 5 Gauze. Again, a little overkill, but this level is very combat heavy, plus by this point we'll start having so much money that we can splurge for safety.
+
+***
+
+* Clear time: 50 minutes or less
+* Traps cleared: 18 or more
+* Heart rate: 70 or less
+* Health: 130 or higher
+* Adrenalin: 400 or higher
+* Bleeding: 15 cc/min or less
+
+Some tips for this level:
+* This level has quite a lot of forced combat. Be sure to bring a good amount of recovery items.
+* When in combat as the puppet, double tapping the attack button will make you do this sliding kick animation. I found this attack to be very effective.
+* When going through the Hunting Grounds, you can open and close your map to freeze Lumberjacks in place for about 2 seconds.
+* Refer to the achievement above on how to effectively fight the tree.
+
+***
+
+<details>
+  <summary>Quickly Identifying Your Route</summary>
+You can easily determine your route for this level in the lobby of the sawmill.
+
+* As soon as you enter, turn left and walk forward a few steps. If your SIGHT sensor immediately goes off, you're on Route C.
+&nbsp;
+* If it doesn't, I recommend just scanning everything in this room. You'll profit the Adrenaline back.
+&nbsp;
+* If the 2nd set of chainsaws on the left, and the furthest saw blade on the right trigger you're on Route A.
+&nbsp;
+* If the front saw blade on the right, and the very last chainsaw on the left triggers you're on Route B.
+</details>
+
+***
+
+<details>
+  <summary>Woodpuppets Routes</summary>
+
+### Outside
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|HORROR MONITOR: As soon as you load in, turn left and look behind the guard booth. It'll be right in front of the door to the booth|||
+|TRAP: Truck directly across from guard booth|||
+|ITEM: The sign behind the drivers side of the truck has an Iron Heart|||
+|ENEMY: In the sawdust pile past the truck. Stick right to avoid|||
+|TRAP: Logs left of flames|||
+|ITEM: Right of the sawdust pile from the cutscene is a sign that says "Worker Collection". Inspect the right side of the shed behind it for Hassy|||
+|ENEMY: Shed just past previously mentioned sign. Stay to the left to avoid|||
+|ITEM: Directly across from previously mentioned sign is a container. Go behind it and search wooden barricade for Deep Breaths|||
+|ITEM: Gauze Wrap behind sign directly across from previous sawdust pile|||
+
+
+### Lobby
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: 2nd set of chainsaws on left side|TRAP: Front saw blade on right side|TRAP: 1st set of chainsaws on left side (SIGHT sense as you enter)|
+||TRAP: Furthest saw blade right side|TRAP: Final chainsaw left side|TRAP: Furthest saw blade right side|
+||TRAP: Photo above the end of chainsaw case|TRAP: Photo above chainsaw case at top of stairs|TRAP: Photo above chainsaw case at top of stairs|
+||ITEM: Artificial Plasma in sign before double doors upstairs|ITEM: Artificial Plasma in sign before double doors upstairs|ITEM: Artificial Plasma in sign before double doors upstairs|
+||WEAPON: Interact with lumberjack past doors for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|WEAPON: Head upstairs and interact with lumberjack for the Axe|
+||KEY ITEM: Memo (Wood) on wax figure opposite lumberjack|COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|COLLECTIBLE: Memo (Wood) on wax figure opposite lumberjack|
+||ITEM: Salad on boxes past next set of doors|ITEM: Salad on boxes past next set of doors|ITEM: Salad on boxes past next set of doors|
+
+### Lumber Mill 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM: Calculator on crates before left bend (has saw blade on top)|ITEM: Calculator on crates before left bend (has saw blade on top)|ITEM: Calculator on crates before left bend (has saw blade on top)|
+||TRAP (2): Crates immediately after turning left and blood to their left|TRAP (2): left and center of 1st window|TRAP: Blood puddle after turning left|
+||TRAP: Holes in right side of wall with light coming through|TRAP (2): holes in ceiling + 2nd set of holes in wall on right side|TRAP: Holes in ceiling|
+||TRAP: Middle of window past next blood puddle|ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|TRAP: Holes in wall across from 1st window. Hug left! Very easy to accidentally trigger|
+||TRAP: Holes in ceiling|Trap (2): last window left side + blood puddle in front of it|ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|
+||ITEM: Gauze Wrap on crates right side (the one with the saw blade on it)|ITEM: ER Discount Ticket on logs as soon as you turn right|TRAP (4): Last window left side, crates directly next to it, left and middle of last window end of hall|
+||TRAP (2): Last window on left side + Left side of window end of hall|ITEM: Injection on crate just past logs|ITEM: ER Discount Ticket on logs as soon as you turn right|
+||ITEM: ER Discount Ticket on logs as soon as you turn right|TRAP: crates just past previous item as you turn left|ITEM: Injection on crate just past logs|
+||ITEM: Injection on crate just past logs|||
+
+### Storage 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|
+||TRAP: 3rd window on left|TRAP: 3rd window on left|TRAP: 2nd window immediately past crate|
+
+### Dummyman Photo Booth 1 (EST: 3-4 min.)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: Artificial Brain on box straight ahead as you enter||||
+|ITEM: Artificial Plasma on box before exit door||||
+
+### Meat Freezer
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: after hooking around the bend, scan the part of the floor with no blood on it||||
+|KEY ITEM + ENEMY: Interact with the lumberjack for Piece of Wood, then try to leave the room. Fight is unavoidable||||
+
+
+### Conveyor Room 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: floor in front of the metal grate the moment you enter||||
+
+### Conveyor Room 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): 2nd metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|
+||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY: The doorway to the left of the stairs. Scan it from a distance!|
+||||ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain|
+
+### Conveyor Room 3
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: 2nd warning light above conveyor|TRAP: warning light directly above where the belt curves|TRAP: 3rd warning light above conveyor|
+
+### Conveyor Room 4
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: gas pipe on right side as you enter|TRAP (2): Floor of the conveyor belt where it curves for the 3rd time + the gas pipe directly next to it|TRAP: Gas pipe where the belt curves for the 1st time|
+||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 3rd curve|TRAP: floor of conveyor right where 2nd curve is|
+|||Trap: gas pipe on the right immediately after the zigzag in the belt|TRAP: 1st gas pipe on left immediately after 2nd curve|
+
+### Conveyor Room 5 / Booths
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|COLLECTIBLE: Hunting Manual 1 on left booth (the empty one)||||
+|COLLECTIBLE: Hunting Manual 2 on right booth after cutscene||||
+|ITEM: turn right on the conveyor after the booths and search the crate for Gaboie||||
+
+### Hunting Ground
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: Wudolla on purple glowing branch right of where Randy puppet cutscene starts||||
+|ITEM: Relaxation CD on crates top-left of room immediately after upper catwalk||||
+|ITEM: Steak Dinner on crate in middle of room. Directly across from save booth||||
+|ITEM: After entering the wooded area, you'll spot a sign. Go right to where you can rescue Randy. After the cutscene, search the top-right gurney for Biobody||||
+
+### Locker Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Unavoidable|
+||ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|
+||TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|
+||ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY: 2nd open locker on right immediately after floor trap|
+||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: After previous encounter, enter next corridor and turn right. Search 4th locker for Scapegoat Mary|
+||||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|
+
+</details>
+
+***
+
+Route A | Route B | Route C
+
+***
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314898.png">
@@ -752,12 +984,7 @@ _Finish Stage 6_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317026.png">
 
-<big><pre>
-[Woodpuppets (5)](https://retroachievements.org/achievement/286055)
-_Finish Stage 3_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317027.png">
@@ -833,20 +1060,10 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318084.png">
 
-<big><pre>
-[You ain't getting the golden Chainsaw (10)](https://retroachievements.org/achievement/286868)
-_In 'Woodpuppets' get through the Hunting Area without getting into more than 3 fights with a lumberjack_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318085.png">
 
-<big><pre>
-[The Great Deku Trees not so great Rival (10)](https://retroachievements.org/achievement/286869)
-_In 'Woodpuppets' defeat the Old Tree without getting hit more than twice_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318086.png">
@@ -917,12 +1134,7 @@ _Finish Stage 4 without losing any money_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318096.png">
 
-<big><pre>
-[The Story of Maclaclhan and Co. (2)](https://retroachievements.org/achievement/286880)
-_Learn everything about the Lumberjacks and their little game in 'Woodpuppets'_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318097.png">
