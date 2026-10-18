@@ -873,6 +873,19 @@ _In 'Killer Department Store' give the Hell Cake a Sweet Strawberry and a Baked 
 
 ***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318087.png">
+
+<big><pre>
+[A Ton of Sacre-Bleu Beef (25)](https://retroachievements.org/achievement/286871)
+_In 'Killer Department Store' go into the Butcher room with a full meat inventory and beat everyone up_
+</pre></big>
+
+`MISSABLE`
+
+After the first Dummyman photo booth of the level, you'll enter a grocery store. Along the freezers here will be one stocked wit chicken, one with pork, and one with beef. Collect 5 of each as you're passing through. At the end of this section will be 2 hanging cockroaches that you can feed 3 pieces of meat total to to make them disappear, or just decline and take a small amount of damage. If you do feed them, make sure to restock whatever meat you used! Now, enter the restaurant at the end of the room and a small cutscene will play out, pitting you against all of the meat in your inventory. This fight can easily kill you if you're not careful, so just take it slow and steady. Circle the large group of enemies to gather them up and take a swing or 2 before regathering them. Once you win, the achievement will unlock.
+
+***
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
 
@@ -1102,12 +1115,7 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318087.png">
 
-<big><pre>
-[A Ton of Sacre-Bleu Beef (25)](https://retroachievements.org/achievement/286871)
-_In 'Killer Department Store' go into the Butcher room with a full meat inventory and beat everyone up_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318088.png">
