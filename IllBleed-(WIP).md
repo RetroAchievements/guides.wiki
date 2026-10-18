@@ -611,6 +611,28 @@ This can be earned on any of the 3 routes for this level. Thankfully, Woodpuppet
 
 ***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314905.png">
+
+<big><pre>
+[Brawn over Brain (5)](https://retroachievements.org/achievement/284127)
+_Save Randy with his brain_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314906.png">
+
+<big><pre>
+[Brains?? (5)](https://retroachievements.org/achievement/284128)
+_Save Randy without his brain_
+</pre></big>
+
+`MISSABLE`
+
+About halfway through the level you'll enter a room with a couple of dead bodies hanging from various branches. You'll get a series of back to back cutscenes in this room as well. Further into this room is a staircase and a small storage room with 3 crates on the left side and a bunch of puppets stacked in the back. Randy's Brain can be found in the center crate of this room. Depending on which version of Randy you're looking to save will obviously determine whether you collect his brain or not. 
+
+Once you've either collected it or not, continue through the level until you're making your way through the Hunting Grounds where a bunch of Lumberjacks are trying to catch you. Near the end of the wooded section of this area will be a large white sign that says "First Aid ->". Head right from that sign and further into the next room you'll get into a fight with 2 dummies. Once you've defeated them, walk up to the puppet on the gurney to save Randy officially. 
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318084.png">
 
 <big><pre>
@@ -639,7 +661,7 @@ This achievement can be kind of annoying for a few reasons. First and foremost, 
 
 The strat I used for this is to immediately run and press yourself into his left side (right side of the screen) and keep running until he goes for his first attack and dodge it. If it's either of his swipe attacks, I would get 2 swings in. If it was his vomit attack, i would get 1 swing in. Any more and he would always clip me. Repeat until he dies.
 
-No damage Video
+[No damage Video](https://youtu.be/wKtcd8tHOvk)
 
 ***
 
@@ -832,9 +854,84 @@ You can easily determine your route for this level in the lobby of the sawmill.
 
 ***
 
-Route A | Route B | Route C
+[Route A](https://youtu.be/YdkLyImLaUI) | [Route B](https://youtu.be/KY-1PTxaApU) | [Route C](https://youtu.be/84bYi_UUC8o)
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318086.png">
+
+<big><pre>
+[A Cake for a Cake with a side of Sweets (3)](https://retroachievements.org/achievement/286870)
+_In 'Killer Department Store' give the Hell Cake a Sweet Strawberry and a Baked Cake_
+</pre></big>
+
+`MISSABLE`
+
+* At the start of the Killer Department store you'll be passing through a large candy store. Once you reach a staircase on your right, head up it. You can easily circumvent almost every trap in this room by just following the right wall. Once you approach the oven on the same wall that has crossed swords on it, scan it 3 times. 2 of those are traps and the other is the Baked Cake. Collect it.
+* Head back downstairs and into the food court where you'll likely notice a monstrous cake standing on a stage. Facing the stage, head left and into the ice cream section. At the end of this section is the Sweet Strawberry and a forced enemy encounter as you go to collect it.
+* With both items collected, return to the monstrous cake on stage and give it both items. If you hand it the Severed Head before giving it these 2 items, you'll need to reload a previous save.
+
+***
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
+
+<big><pre>
+[Ethical Journalism (5)](https://retroachievements.org/achievement/284130)
+_Save Jorg_
+</pre></big>
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314910.png">
+
+<big><pre>
+[Fearless (10)](https://retroachievements.org/achievement/284132)
+_Max Upgrade Eriko_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314902.png">
+
+<big><pre>
+[Ladykiller (10)](https://retroachievements.org/achievement/284124)
+_Max Upgrade Kevin_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314904.png">
+
+<big><pre>
+[Psychic Queen (10)](https://retroachievements.org/achievement/284126)
+_Max Upgrade Michel_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314907.png">
+
+<big><pre>
+[Chivalry (10)](https://retroachievements.org/achievement/284129)
+_Max Upgrade Randy_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314909.png">
+
+<big><pre>
+[Hard News (10)](https://retroachievements.org/achievement/284131)
+_Max Upgrade Jorg_
+</pre></big>
+
+***
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|Character|Items|Price|
+|Eriko|5x Biobody, 4x Artificial Brain, 9x Artificial Plasma|$490,000|
+|Kevin|4x Iron Heart, 4x Biobody, 4x Artificial Brain, 9x Artificial Plasma|$580,000|
+|Michel|3x Iron Heart, 6x Biobody, 2x Artificial Brain, 9x Artificial Plasma|$530,000|
+|Randy|6x Iron Heart, 1x Biobody, 7x Artificial Brain, 9x Artificial Plasma|$670,000|
+|Jorg|||
+
+    
+
+
 
 
 
@@ -866,71 +963,7 @@ _Win the 300.000 Dollars Total Prize in Stage 6_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314902.png">
 
-<big><pre>
-[Ladykiller (10)](https://retroachievements.org/achievement/284124)
-_Max Upgrade Kevin_
-</pre></big>
-
-    
-
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314904.png">
-
-<big><pre>
-[Psychic Queen (10)](https://retroachievements.org/achievement/284126)
-_Max Upgrade Michel_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314905.png">
-
-<big><pre>
-[Brawn over Brain (5)](https://retroachievements.org/achievement/284127)
-_Save Randy with his brain_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314906.png">
-
-<big><pre>
-[Brains?? (5)](https://retroachievements.org/achievement/284128)
-_Save Randy without his brain_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314907.png">
-
-<big><pre>
-[Chivalry (10)](https://retroachievements.org/achievement/284129)
-_Max Upgrade Randy_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
-
-<big><pre>
-[Ethical Journalism (5)](https://retroachievements.org/achievement/284130)
-_Save Jorg_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314909.png">
-
-<big><pre>
-[Hard News (10)](https://retroachievements.org/achievement/284131)
-_Max Upgrade Jorg_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314910.png">
-
-<big><pre>
-[Fearless (10)](https://retroachievements.org/achievement/284132)
-_Max Upgrade Eriko_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314911.png">
@@ -1066,12 +1099,7 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318086.png">
 
-<big><pre>
-[A Cake for a Cake with a side of Sweets (3)](https://retroachievements.org/achievement/286870)
-_In 'Killer Department Store' give the Hell Cake a Sweet Strawberry and a Baked Cake_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318087.png">
