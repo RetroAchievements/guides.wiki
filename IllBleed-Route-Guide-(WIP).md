@@ -58,6 +58,17 @@
 |KEY ITEM: Return to Hell Cake and give him the Strawberry, Cake, and Severed Head. Jump on stage and collect him||||
 |ITEM: Hassy on right side table just past first two tables||||
 
+### Grocery Store
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: Near the end of the left row of freezers will be frozen chickens. Collect 5 if going for the achievement, collect 0 if not||||
+|TRAP + KEY ITEM: The 1st piece of meat on the floor is trapped. Directly in front of it is Pork. Collect 5 if going for the achievement, collect 0 if not||||
+|TRAP: The small bloody giblets on the floor immediately after the Pork||||
+|TRAP + KEY ITEM: The pile of bones around the next corner is trapped. Directly to its right is Beef. Collect 5 if going for the achievement, collect 1 if not||||
+|ENEMY: The 2 giant cockroaches can be fed meat to make them leave. The number they want is random, so I recommend declining and taking the small bit of damage||||
+
 
 
 </details>
