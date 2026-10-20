@@ -871,6 +871,8 @@ _In 'Killer Department Store' give the Hell Cake a Sweet Strawberry and a Baked 
 * Head back downstairs and into the food court where you'll likely notice a monstrous cake standing on a stage. Facing the stage, head left and into the ice cream section. At the end of this section is the Sweet Strawberry and a forced enemy encounter as you go to collect it.
 * With both items collected, return to the monstrous cake on stage and give it both items. If you hand it the Severed Head before giving it these 2 items, you'll need to reload a previous save.
 
+Note that feeding these items to Hell Cake will damage you each time.
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318087.png">
