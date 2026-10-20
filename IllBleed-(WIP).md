@@ -93,7 +93,7 @@ _Learn everything about the Banbollow's Family in 'The Homerun of Death'_
 
 `MISSABLE` `COLLECTIBLE`
 
-As far as I'm aware, this is only possible on route B of The Homerun of Death. The easiest way to tell if you're on route B is to enter the 1st hallway of the inn and check if you have the flaming door trap active (it's the 1st door on the left side of the hallway). This trap is only active on route B. Once you're sure you're on it, you have to collect 7 documents scattered throughout the level.
+This is only possible on route B of The Homerun of Death. The easiest way to tell if you're on route B is to enter the 1st hallway of the inn and check if you have the flaming door trap active (it's the 1st door on the left side of the hallway). This trap is only active on route B. Once you're sure you're on it, you have to collect 7 documents scattered throughout the level.
 
 * Newspaper 1 & 2 can be found on the reception desk in the lobby near the start of the level. One will be on the left side of the telephone trap, and one will be on the right.
 * Newspaper 3 will be in the dining room (the area immediately after the kitchen) on the counter where the cash register is.
@@ -854,7 +854,7 @@ You can easily determine your route for this level in the lobby of the sawmill.
 
 ***
 
-[Route A](https://youtu.be/YdkLyImLaUI) | [Route B](https://youtu.be/KY-1PTxaApU) | [Route C](https://youtu.be/84bYi_UUC8o)
+[Route A Video](https://youtu.be/YdkLyImLaUI) | [Route B Video](https://youtu.be/KY-1PTxaApU) | [Route C Video](https://youtu.be/84bYi_UUC8o)
 
 ***
 
@@ -885,6 +885,300 @@ _In 'Killer Department Store' go into the Butcher room with a full meat inventor
 After the first Dummyman photo booth of the level, you'll enter a grocery store. Along the freezers here will be one stocked wit chicken, one with pork, and one with beef. Collect 5 of each as you're passing through. At the end of this section will be 2 hanging cockroaches that you can feed 3 pieces of meat total to to make them disappear, or just decline and take a small amount of damage. If you do feed them, make sure to restock whatever meat you used! Now, enter the restaurant at the end of the room and a small cutscene will play out, pitting you against all of the meat in your inventory. This fight can easily kill you if you're not careful, so just take it slow and steady. Circle the large group of enemies to gather them up and take a swing or 2 before regathering them. Once you win, the achievement will unlock.
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318097.png">
+
+<big><pre>
+[The Story of Cashman and Co. (10)](https://retroachievements.org/achievement/286881)
+_Learn everything about Cashman and the secrets of the Store in 'Killer Department Store'_
+</pre></big>
+
+`MISSABLE` `COLLECTIBLE`
+
+There are 5 notes to collect in this level, and all of them can be found regardless of what route you're on.
+
+* The first 3 notes can be found as soon as you start the level. When you do, turn left and enter the office you collect the Horror Monitor from. As soon as you enter, turn left and search the leather couch for Green Flyer. Next, search the trashcan for Secret Note. Finally, scan the corpse in the room, then search his body for Suicide Note.
+* The last 2 can be found after the trio worm fight. Facing the elevator you need to ride, turn left and head behind the poles to find a path to another office. Once inside, turn left and mash your interact button as you walk along the carpet's edge to find Blue Memo. At the back of the room is a table and chair. Search between them for Red Memo.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318088.png">
+
+<big><pre>
+[A bit of testing can't hurt nobody (2)](https://retroachievements.org/achievement/286872)
+_In 'Killer Department Store' let yourself get hit by Dollantula once you're in control and survive the attack_
+</pre></big>
+
+`MISSABLE`
+
+After collecting the Remote from the operator's room and re-entering the boss fight, control the Dollantula to walk up to you, then press the jump button. Once it lands on you, the achievement will unlock.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318093.png">
+
+<big><pre>
+[What are you doing with my money!! (25)](https://retroachievements.org/achievement/286877)
+_Finish Stage 4 without losing any money_
+</pre></big>
+
+`MISSABLE`
+
+The major gimmick of level 4 is that you're given your reward money upfront, but a lot of traps within the level will drain money from you. You essentially need to get through the entire level without setting off a single trap, as almost all of them will take money. I highly recommend following the route guide or one of my videos below to make your life much easier, as this level is filled with traps.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318100.png">
+
+<big><pre>
+[Killer Department Store (5)](https://retroachievements.org/achievement/286884)
+_Finish Stage 4 as Eriko_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318101.png">
+
+<big><pre>
+[Shopping Spree (5)](https://retroachievements.org/achievement/286885)
+_Finish Stage 4 as Kevin_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318102.png">
+
+<big><pre>
+[Buyers Broke (5)](https://retroachievements.org/achievement/286886)
+_Finish Stage 4 as Michel_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318103.png">
+
+<big><pre>
+[Seller Scam (5)](https://retroachievements.org/achievement/286887)
+_Finish Stage 4 as Randy_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318104.png">
+
+<big><pre>
+[Hawoo?? (5)](https://retroachievements.org/achievement/286888)
+_Finish Stage 4 as Brainless Randy_
+</pre></big>
+
+`STORY RELATED` `MISSABLE`
+
+This is, in my opinion, the hardest level in the game and also sports the hardest fight(s) in the game. Before starting the level, I recommend buying 3 Hassy, 5 Salads, 5 Relaxation CDs, 3 Bandages, and 5 Gauze. Maybe even 3 or so Adrenaline restoring items if you're not confident in your trap scanning. This might sound like a lot, but this level is filled with traps and difficult forced encounters, as well as some wacky achievements.
+
+***
+
+* Clear time: 1 hour 15 minutes or less
+* Traps cleared: 28 or more
+* Heart rate: 80 or less
+* Health: 150 or higher
+* Adrenalin: 250 or higher
+* Bleeding: 40 cc/min or less
+
+Some tips for this level:
+* This level has quite a lot of forced combat, and some very difficult fights. Be sure to bring a good amount of recovery items.
+* The map trick can be used to freeze Mary during her maze.
+* The item Mary hides in is tied to the route you're on. On route A she hides in the keyboard. On route B she hides in the fridge. And on route C she hides in the glasses.
+* I recommend spamming the jump button during jump rope. The game sometimes likes to pretend you didn't press it if you just single press it.
+* Speaking of jump rope, don't get fooled. Jumps 1-9 will increase in swing speed, but the final jump will be as slow as jump 1.
+
+***
+
+<details>
+  <summary>Quickly Identifying Your Route</summary>
+* After grabbing your Horror Monitor, you'll need to collect the Severed Head item nearby. Approach the left side silver cart. If your SIGHT sensor goes off, you're on route B.
+&nbsp;
+* If it doesn't, we need to go down the first aisle in the candy store until you reach the stalls that say "HELL CANDY". Scan the spot where the two clown faces meet, and the spot directly right of that, then trigger the trap.
+&nbsp;
+* If the clown faces trigger, you're on route A
+&nbsp;
+* If the tongue one triggers, you're on route C.
+</details>
+
+***
+
+<details>
+  <summary>Killer Department Store Routes</summary>
+
+### Vestibule
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|COLLECTIBLE: As soon as you start the level, enter the door on your left. In this next room, immediately search the leather couch to your left for Green Flyer||||
+|ITEM: Caution bomb on table in between couches||||
+|COLLECTIBLE: Trash right side of large safe has Secret Note||||
+|HORROR MONITOR: Gray shelves across from corpse, left of large safe||||
+|TRAP + COLLECTIBLE: Corpse behind desk. After you scan it, search the body for Suicide Note||||
+|TRAP: Exit the office and scan left side silver cart only if SIGHT sensor goes off near it||||
+|KEY ITEM: Severed Head right of previous trap||||
+
+### Candy Store
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: Large popcorn bucket left side as you enter|TRAP: Large popcorn bucket left side as you enter|TRAP: Large popcorn bucket left side as you enter|
+||TRAP: Center of candy stalls straight ahead from previous trap (where the 2 clown faces meet)|TRAP: Right section of candy stalls straight ahead from previous trap|TRAP: Right section of candy stalls straight ahead from previous trap|
+||TRAP: Large lollipops on left side from previous trap|TRAP: Large lollipops on right side|Large blue candy left side|
+||TRAP: Large yellow candy left side|TRAP: Large blue candy|TRAP: Pink candy right of giant arm|
+||TRAP: Pink candy right of giant arm|TRAP: Large arm just past large yellow candy|ENEMY: left side candy stall just before a large orange gumdrop. Hug right side to avoid|
+||TRAP: Candy pile right side just past previous trap. It's easier to just scan both spots here|TRAP: Candy stall where 2nd large arm is. It's easier to scan both things here|TRAP (2): Yellow goop on floor + purple goop on ceiling|
+||ENEMY: Turning left from previous trap, enemy in left side stall. Hug right to avoid|ENEMY: Turning left from previous trap, enemy in left side stall. Hug right to avoid|TRAP: Red goop on left wall immediately after last trap|
+||TRAP (2): Both large pink gumdrops past enemy encounter|TRAP (2): Pink gumdrop on floor + purple goop directly above it|TRAP (2): Large green can right side + shelf with yellow cans left side|
+||TRAP: Yellow goop on ceiling|TRAP: Purple goop on floor right after pink gumdrop|TRAP: Large brown can just past stairs|
+||TRAP: Red goop on floor|TRAP: Yellow goop right side, between 2 pink gumdrops|TRAP: 1st hamburger on counter past large green can, Stay left to not accidentally trigger|
+||TRAP: Large brown can|TRAP (2): Large green can right side + shelves with green cans directly across from it|ITEM + TRAP: Calculator in register directly after hamburger. Hotdog cart just past that is trapped|
+||TRAP: Shelf across from large green can with smaller yellow cans on it|TRAP: Large brown can past stairs|TRAP: 1st sign with lips as you enter the ice cream section|
+||TRAP: Large green can past stairs|TRAP: 1st hamburger on counter past large green can, Stay left to not accidentally trigger|TRAP: Blue ice cream immediately after yellow pile on floor|
+||TRAP: 1st hamburger on counter past large green can, Stay left to not accidentally trigger|ITEM + TRAP: Calculator in register directly after hamburger. Hotdog cart just past that is trapped|ENEMY + KEY ITEM: Sweet Strawberry at end of ice cream section. Enemy will trigger as you go to grab it. You may want to grab the Cleaver first|
+||ITEM + TRAP: Calculator in register directly after hamburger. Hotdog cart just past that is trapped|TRAP (2): 1st sign with lips as you enter the ice cream section + yellow ice cream directly below it||
+||TRAP (2): Yellow ice cream as soon as you enter ice cream area + sign with lips above yellow pile|ENEMY + KEY ITEM: Sweet Strawberry at end of ice cream section. Enemy will trigger as you go to grab it. You may want to grab the Cleaver first||
+||ENEMY + KEY ITEM: Sweet Strawberry at end of ice cream section. Enemy will trigger as you go to grab it. You may want to grab the Cleaver first|||
+
+### Bakery
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP + WEAPON: The 2nd stall on the left wall as you enter is trapped. 3rd stall has the Cleaver|WEAPON + TRAP: The 3rd stall on the left wall as you enter has the Cleaver. 4th stall is trapped|TRAP + WEAPON: The 2nd stall on the left wall as you enter is trapped. 3rd stall has the Cleaver|
+||TRAP + ENEMY: 2nd stall on next wall with animal shaped bread is trapped. The very next stall has an avoidable enemy|TRAP (2): The 1st stall on the next wall with bread loaves + 2nd stall with animal shaped bread|TRAP (2) + ENEMY: 2nd stall on next wall with animal shaped bread is trapped. The very next stall has an avoidable enemy. 3rd stall with bread loaves is trapped|
+||TRAP: Crossed swords right of the oven|ENEMY: The immediate next stall on the same wall has an enemy. Easily avoidable|TRAP (2) + KEY ITEM: The oven past the swords has 2 traps and the Baked Cake. Just scan it 3 times|
+||TRAP (3) + KEY ITEM: Scan the oven 3 times + the small wooden doors above it. 3 are traps and the last is the Baked Cake|TRAP (2) + KEY ITEM: The oven past the crossed swords has 2 traps and the Baked Cake. Just scan it 3 times|TRAP: Crossed swords on the wall left of the oven|
+||TRAP: Stall with bread loaves left of oven|TRAP: Crossed swords on the wall left of the oven||
+
+### Food Court
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: Return to Hell Cake and give him the Strawberry, Cake, and Severed Head. Jump on stage and collect him||||
+|ITEM: Hassy on right side table just past first two tables||||
+
+### Grocery Store 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||KEY ITEM: Near the end of the left row of freezers will be frozen chickens. Collect 5 if going for the achievement, collect 0 if not|KEY ITEM: Near the end of the left row of freezers will be frozen chickens. Collect 5 if going for the achievement, collect 0 if not|KEY ITEM: Near the end of the left row of freezers will be frozen chickens. Collect 5 if going for the achievement, collect 0 if not|
+||TRAP + KEY ITEM: The 1st piece of meat on the floor is trapped. Directly in front of it is Pork. Collect 5 if going for the achievement, collect 0 if not|KEY ITEM + TRAP (2): Around the corner from the chicken is Pork. Collect 5 if going for the achievement, collect 0 if not. The further meat giblets and chicken on the floor are trapped|TRAP + KEY ITEM: The 1st pile of giblets on the floor is trapped. Directly in front of it is Pork. Collect 5 if going for the achievement, collect 0 if not|
+||TRAP: The small bloody giblets on the floor immediately after the Pork|TRAP + KEY ITEM: The pile of bones around the next corner is trapped. Directly to its right is Beef. Collect 5 if going for the achievement, collect 1 if not|TRAP: the chicken on the floor immediately in front of where you can grab Pork|
+||TRAP + KEY ITEM: The pile of bones around the next corner is trapped. Directly to its right is Beef. Collect 5 if going for the achievement, collect 1 if not|ENEMY: The 2 giant cockroaches can be fed meat to make them leave. The number they want is random, so I recommend declining and taking the damage|TRAP + KEY ITEM: The pile of bones around the next corner is trapped. Directly to its right is Beef. Collect 5 if going for the achievement, collect 1 if not|
+||ENEMY: The 2 giant cockroaches can be fed meat to make them leave. The number they want is random, so I recommend declining and taking the damage||ENEMY: The 2 giant cockroaches can be fed meat to make them leave. The number they want is random, so I recommend declining and taking the damage|
+
+### Grocery Store 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: Watermelons at the end of the 1st aisle|TRAP: Watermelons at the end of the 1st aisle|TRAP: Watermelons at the end of the 1st aisle|
+||ENEMY: Immediately after the watermelons is dirt with worms in it. One is right where the dirt starts. Avoid it by jumping on to the ledge on the right|ENEMY: Immediately after the watermelons is dirt with worms in it. One is right where the dirt starts. Avoid it by jumping on to the ledge on the right|ENEMY: Immediately after the watermelons is dirt with worms in it. One is right where the dirt starts. Avoid it by jumping on to the ledge on the right|
+||TRAP: Onions at 1st right turn. Scan is close to the patch of floor tiling|TRAP: Onions at 1st right turn. Scan is close to the patch of floor tiling|TRAP: Onions at 1st right turn. Scan is close to the patch of floor tiling|
+||ENEMY: Another worm is just after the onions where the path splits right. Avoid it by jumping on the right-side ledge|ENEMY: Another worm is just after the onions where the path splits right. Avoid it by jumping on the right-side ledge|ENEMY: Another worm is just after the onions where the path splits right. Avoid it by jumping on the right-side ledge|
+||TRAP: Pile of goop straight ahead from onions|ENEMY: Another worm is in the dirt patch after the onions and goop ahead. Avoid it by jumping on the right-side ledge|ENEMY: Another worm is in the dirt patch after the onions and goop ahead. Avoid it by jumping on the right-side ledge|
+||ENEMY: Another worm is in the dirt patch after the goop. Avoid it by jumping on the right-side ledge|TRAP: pile of goop right of wooden cart|TRAP (2): Pineapples on left just before exit door. Scan is right where the dirt ends. The goop is also trapped|
+||TRAP: Pineapples on left just before exit door. Scan is right where the dirt ends|TRAP: Pineapples on left just before exit door. Scan is right where the dirt ends||
+
+### Dirt Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ENEMY: Make sure you scan in front of the large double doors! This is by far the hardest fight in the game and you don''t want to get surprised at the start. Take this fight slow and try to bait out attacks. Good luck||||
+
+### Cashman Office 1
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: Facing the elevator, turn left and go behind the pillars to find a path to a secret office. As soon as you enter, turn right and search the small table for Artificial Plasma||||
+|COLLECTIBLE: Look left of where you entered and search between the paper and pot on the floor for Blue Memo. The interaction is at the edge of the rug||||
+|ENEMY + WEAPON: Scan the fire place on the left twice. One is the enemy encounter and one is the Machine Gun||||
+|ITEM: Caution Bomb in knocked over plant near bloody wall||||
+|COLLECTIBLE: Red Memo between chair and table left of bloody wall||||
+|$100,000: Interact with the calculator and type in 1863||||
+
+
+### Kids World
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||TRAP: Masks on left side as soon as you open the doors|TRAP (2): The 2nd robot and large gun on right side|TRAP: robot right side as soon as you enter|
+||TRAP: giant guns right side immediately after last trap|TRAP: masks on left immediately after last traps|TRAP: UFOs left side immediately after last trap|
+||TRAP: UFOs left side immediately after last trap|TRAP: UFOs on left immediately after last trap|TRAP: masks left side immediately after last trap|
+||TRAP: robots right side near corner of aisle|TRAP: magician hats on right after turning corner|TRAP: large guns on right side immediately after last trap|
+||TRAP (2): magician cutout + cane on left after turning the corner|TRAP: magician cutout left side immediately after last trap|TRAP: joker cards on right after turning corner|
+||TRAP: joker cards on right after last trap|TRAP (2): magician cane on left side just before joker cards. The joker cards are also trapped|TRAP (3): magician hats right side + magician cutout & cane left side immediately after last trap|
+||TRAP: magician hats left side immediately after last trap|TRAP: giant cardboard standee at aisle corner|TRAP (2): giant cardboard standee at aisle corner + green plane right next to it|
+||TRAP: giant cardboard standee at aisle corner|TRAP: green plane on ceiling halfway down aisle|TRAP (2): left & right half of static TVs at aisle corner|
+||TRAP: green plane on ceiling halfway down aisle|TRAP (2): left & right half of static TVs at aisle corner|TRAP (2): game console right side + skateboards left side after 2nd set of static TVs|
+||TRAP: right half of static TVs at aisle corner|TRAP: game console on right side immediately after turning corner|TRAP: baseball right side immediately after previous traps|
+||TRAP (2): Static TVs on left and right of aisle|TRAP: skateboards left side near end of aisle|TRAP: cowboy cutout|
+||TRAP: 1st set of baseballs right side|TRAP: baseball at corner of aisle||
+||TRAP: skateboards on left side immediately after last trap|TRAP: cowboy cutout||
+||TRAP: cowboy cutout|||
+
+### Dummyman Photo Booth 2 (EST: 15-17 min.)
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+||ITEM (2): Artificial Plasma + Salad in trash cans as soon as you enter|ITEM (2): Artificial Plasma + Salad in trash cans as soon as you enter|ITEM (2): Artificial Plasma + Salad in trash cans as soon as you enter|
+||TRAP: pile of doll boxes to the immediate left of exit door|TRAP: pile of doll boxes to the immediate right of exit door|TRAP: pile of doll boxes to the immediate left of exit door|
+
+### Mary's Maze
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: from where you start, immediately head left and take the 2nd right. Then, go left 3x to find Card 1||||
+|KEY ITEM: 180 and turn right x2. Go straight until you hit a wall. Follow the only path you can until it branches off to the left. Card 2 is down that branch||||
+|KEY ITEM: 180 again and turn left 2x, then right 2x. Card 3 will be at the end to your left||||
+|KEY ITEM: 180 and turn right. Run straight until you hit a wall, then turn left for Card 4||||
+
+### Mary's Forest
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (2): After leaving the maze you'll notice 3 boxes to your left. Box 1 & 2 have an Artificial Brain and Amazon||||
+|KEY ITEM: Mary's Key is in the 3rd box after defeating her||||
+
+### Mary's Jump Rope
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (3): Mary's Stick, Salad, and Scapegoat Mary are in the boxes after winning||||
+
+### Cashman Office 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM (2) + ENEMY: Before the 2nd elevator, use Mary's Wand on the painting to the right. Inside the office, search the bookshelf to your immediate left for Erole Magazine + the small table right in front of it for Biobody. There's an enemy encounter immediately after the table||||
+|ITEM: Artificial Plasma on 2nd small table||||
+|$150,000: Interact with the table and enter 2161 to open the safe||||
+
+### Operator's Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|KEY ITEM: Remote on the desk||||
+</details>
+
+***
+
+Route A Video | Route B Video | Route C Video
+
+***
+
+
+
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
@@ -1118,12 +1412,7 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318088.png">
 
-<big><pre>
-[A bit of testing can't hurt nobody (2)](https://retroachievements.org/achievement/286872)
-_In 'Killer Department Store' let yourself get hit by Dollantula once you're in control and survive the attack_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318089.png">
@@ -1158,70 +1447,7 @@ _In 'Toy Hunter: Cork goes to Hell' watch ever Story cutscene_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318093.png">
 
-<big><pre>
-[What are you doing with my money!! (25)](https://retroachievements.org/achievement/286877)
-_Finish Stage 4 without losing any money_
-</pre></big>
-
-
-    
-
-
-    
-
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318097.png">
-
-<big><pre>
-[The Story of Cashman and Co. (10)](https://retroachievements.org/achievement/286881)
-_Learn everything about Cashman and the secrets of the Store in 'Killer Department Store'_
-</pre></big>
-
-    
-
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318100.png">
-
-<big><pre>
-[Killer Department Store (5)](https://retroachievements.org/achievement/286884)
-_Finish Stage 4 as Eriko_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318101.png">
-
-<big><pre>
-[Shopping Spree (5)](https://retroachievements.org/achievement/286885)
-_Finish Stage 4 as Kevin_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318102.png">
-
-<big><pre>
-[Buyers Broke (5)](https://retroachievements.org/achievement/286886)
-_Finish Stage 4 as Michel_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318103.png">
-
-<big><pre>
-[Seller Scam (5)](https://retroachievements.org/achievement/286887)
-_Finish Stage 4 as Randy_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318104.png">
-
-<big><pre>
-[Hawoo?? (5)](https://retroachievements.org/achievement/286888)
-_Finish Stage 4 as Brainless Randy_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318105.png">
