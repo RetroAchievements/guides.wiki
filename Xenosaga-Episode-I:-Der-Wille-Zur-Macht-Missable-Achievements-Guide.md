@@ -34,6 +34,8 @@ Not hard at all. KOS-MOS must only use one attack and guard anytime her turn com
 
 The Woglinde is the first spaceship that you run around in as Shion. While 95% of the items cannot be lost (and none of them really should be), Segment Address No. 16 is potentially missable if you don’t follow the correct steps while invading the U-TIC Battleship as Jr. later in the story. I already mentioned why in **What Lurks Behind the Door**. You won’t be acquiring this achievement until the end of the game anyway due to the Segment Addresses.
 
+**_UPDATE:_** I have been informed by [shinkudo14122](https://retroachievements.org/user/shinkudo14122) that the Medikit you earn from completing Mr. Holgar's drill minigame does count toward this. Since I had done it properly in my run, I was not aware of this, so I'm throwing this info in here to prevent further confusion for future players.
+
 ![](https://media.retroachievements.org/Badge/513461.png) [Hacker Wars (5)](https://retroachievements.org/achievement/453780)
 
 **Capture the Vector hacker and obtain your reward**
