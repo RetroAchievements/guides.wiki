@@ -24,7 +24,7 @@ To master the achievement set, you will need to make a character for all four cl
 
 The B button is assigned to examining the area beneath the character’s feet. This includes opening treasure chests, where another menu will pop up giving you the option to open it either by hand or with magic. While early game chests will be safe to open by hand, most of the mid- to late-game chests will be booby-trapped, and the only way to disarm them is to use the Learn spell.
 
-Aside from treasure chests, some story progression moments are tied to examining a spot, such as looking at a computer and getting a Space Suit in Lost Tech Palace, or finding the fairy in Time Door. Some of these triggers will have an odd chime play when you step on the correct spot, so be sure to have the game’s audio on to hear this cue.
+Aside from treasure chests, some story progression moments are tied to examining a spot, such as looking at a computer and getting a Space Suit in Lost Tech Palace, or finding the fairy in Kaizack's Lair. Some of these triggers will have an odd chime play when you step on the correct spot, so be sure to have the game’s audio on to hear this cue.
 
 **Weight Management**
 
