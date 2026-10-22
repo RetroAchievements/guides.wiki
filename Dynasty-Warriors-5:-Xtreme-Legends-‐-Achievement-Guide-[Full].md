@@ -440,7 +440,7 @@ This item can be *very* annoying to get because the rogues will stop spawning on
 ***Meat Bun Sack***
 * **Effect:** All enemy soldiers have a set chance of dropping health items. **Does not work on Chaos.**
 * **Stage:** Battle of Jia Meng Gate
-* **Conditions:** Defeat Yang Ang, Yang Song, and Yang Ren.<br>
+* **Conditions:** Defeat Yang Ang, Yang Song, and Yang Ren before defeating any other Officers.<br>
 
 **Notes:** Self-explanatory. They’re all near the enemy commander.
 
