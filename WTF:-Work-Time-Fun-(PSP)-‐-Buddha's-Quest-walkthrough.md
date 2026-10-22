@@ -10,7 +10,8 @@ Some data taken from this old GameFAQs-adjacent incomplete guide - https://www.n
 
 ***
 
-[Here's a full run I did back in March](https://youtu.be/4749BK6V5wA) before I had committed to some of the ideas below (I played the 20s less safely, had no Blind Scroll for Graffiti boss and actively fought other Graffitis, had no Sleep Scroll for the final boss). Just goes to show that anything can happen. _**Flashing Lights Warning**_ of course
+[Here's a full run I did back in March](https://youtu.be/4749BK6V5wA) before I had committed to some of the ideas below (I played the 20s less safely, had no Blind Scroll for Graffiti boss and actively fought other Graffitis, had no Sleep Scroll for the final boss). Just goes to show that anything can happen.  
+_**Flashing Lights Warning**_ of course
 
 ***
 
@@ -25,16 +26,19 @@ If you're going for >1 completion I highly recommend fast-forwarding, muting, tu
 
 ***
 
-**Loss of Progress Warning**  
-You will get credit for a completion if you continue on to a new run after finishing, and even quitting a future run & seeing the paycheck, but you won't keep that progress unless you exit out of the minigame entirely as the game only autosaves at _that_ point and not at the paycheck. Someone I know had to complete this game 31 times lol (me)
-
-***
-
 "I thought I had made sense of this Thing" tangent (continued from here: https://retroachievements.org/achievement/262234 - I wrote up a lot more write-ups on this page if you need even more Buddha minutia)
 
 **Thing #3**: I thought how much exp you had _within a level_ affected whether or not you would outspeed or be outsped by bosses. Since certain enemies have less exp than others early on, I kept track of which ones I went for / committed to a specific exp route up to Shaolin (like testing 1 Gold vs. 0 Gold and nothing else changed or whatever). But nope!
 
 **Thing #4**: I thought bosses alternated their speed; i.e. Shaolin slower, (Barmaid never slower so not factored in), Punk faster, Graffiti slower, etc. Nuh uh!
+
+***
+***
+
+## **Loss of Progress Warning**  
+You will get credit for a completion if you continue on to a new run after finishing, and even quitting a future run & seeing the paycheck, but you won't keep that progress unless you exit out of the minigame entirely as the game only autosaves at _that_ point and not at the paycheck. Someone I know had to complete this game 31 times lol (me)
+
+***
 
 <details>
 <summary>
@@ -57,7 +61,10 @@ You can free up a space in your inventory this way and fill it up with no side e
 Most importantly.... it does mean the Drop All Brave title is technically possible....  
 [As shown here!](https://youtu.be/nTVZwW8YgWo)  
 I had an Iceman's Sword stolen in the 70s earlier in the run and discarded all other equipment; this title will not unlock if there is any piece of equipment in your inventory, equipped or not - usable items only.  
-(Cheebala is a nickname I give my dog Archie ♥)
+
+(Cheebala was a nickname I gave my dog Archie. He passed away a few weeks after finishing this guide, on 10/21/2026. Here he is with some Great Herbs  
+<img width="424" height="632" alt="IMG_3836" src="https://github.com/user-attachments/assets/4a19fb34-69bc-4020-8485-b0ec0079dd39" />  
+I love you arChee balaRchie  ♥)
 
 </details>
 
@@ -963,7 +970,7 @@ _ITEMS_ - Great Herb, Sleep Scroll, Experience Seed
 ***
 ***
 
-One final random speed boss lol . Sleep Scroll is always a good idea, though you may have to resort to the Iceman crit. You just have to hope he won't show up immediately afterwards if you're at 95 HP or less. He sucks  
+One final random speed boss lol . Sleep Scroll is always a good idea, though you may have to resort to the Iceman crit. You just have to hope he won't show up immediately afterwards if you're at 95 HP or less. Your run probably just ended btw  
 You will outspeed them pretty late at level 23 (floor 97~). A Winter's Experience Seed after level 22 can make all the difference
 
 Winter will be outsped at level 22 (floor 92). Don't underestimate even him
@@ -999,11 +1006,11 @@ You just have to play as if nothing will crit you now. It's pretty much the only
 ***
 ***
 
-Scrolls. Blind helps, Sleep is good, Attack is required
+Scrolls. Blind helps, Sleep is good, Attack is required (Iceman's aside)
 
 Dragon Shield will halve her 60 damage blizzard
 
-Stay resolute. Do not fear its crit. but do fear Sleep
+Stay resolute. Do not fear its crit, but do fear Sleep
 
 Truly any run can make it - my 26th clear was with an Accurate Sword, a Scroll of Attack, and one(!) Great Herb. She stood around twice
 
