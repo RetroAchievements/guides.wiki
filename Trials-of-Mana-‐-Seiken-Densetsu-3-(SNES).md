@@ -20,6 +20,7 @@
 - [Class Changes](#class-changes)
 - [Technically Missable Overview](#technically-missable-overview-40)
 - [Quick Start](#quick-start)
+- [Final notes](#final-notes)
 
 # Introduction
 
@@ -37,14 +38,47 @@ Therefore this guide is a small (almost) **spoiler free** introduction so you ca
 
 # Character Combinations
 
-The main reason 3 playthroughs are required is that certain events in the game only trigger when you have a specific duo in your team. A lot of these events have achievements, all the way up to the end of the game. Therefore you will need a playthrough with each of the following character combinations.
+The main reason 3 playthroughs are required is that the six characters are split into three pairs, and each pair has its own story. A lot of the events in these stories have achievements, all the way up to the final boss. Which story you get depends on your **first character** (the lead), so you need a playthrough led by one character from each pair.
 
-1. Angela & Duran
-2. Carlie & Kevin
-3. Lise & Hawkeye
+Some story achievements need a specific character **in the party**. For example, [A Mother's Love (10)](https://retroachievements.org/achievement/29262) needs Angela and [I Am Your Father (5)](https://retroachievements.org/achievement/29259) needs Duran, and both can only be done in the Duran & Angela story. If you lead with Duran but leave Angela out, you'll need another Duran or Angela run just for that one achievement. So for every run, pick a lead **and** bring their partner.
 
-Your third character is mostly up to you, although some compositions are stronger than others. Just keep Lise in mind, see the warning below.
-Simply put, whichever duo you start with, as long as each of these three duos gets its own run, you're still on track for mastering this set in the least number of playthroughs.
+<big><pre>
+⚠️ Make sure your party always contains one of these character combinations
+</pre></big>
+
+|Combination |
+| :--------------|
+| Duran & Angela | 
+| Kevin & Carlie |
+| Hawkeye & Lise |
+
+
+Your third character is up to you, although some compositions are stronger than others. Just keep **Lise** in mind, because you will need to bring her along twice.
+
+## Achievements per pair
+
+**Story achievements** only happen in that pair's story, so you need one of them as lead. The ones marked with a character also need that character in the party.
+
+| Duran & Angela | Kevin & Carlie | Hawkeye & Lise |
+| :------------- | :------------- | :------------- |
+| [A Soul Trapped in Dark Armor (10)](https://retroachievements.org/achievement/29242) | [Scared Stiff (10)](https://retroachievements.org/achievement/29245) | [The Vampire (10)](https://retroachievements.org/achievement/29248) |
+| [The Wizard of the Crimson Lotus (10)](https://retroachievements.org/achievement/29243) | [Legacy of Darkness (10)](https://retroachievements.org/achievement/29246) | [In the Name of Love (10)](https://retroachievements.org/achievement/29249) |
+| [Dragon God (10)](https://retroachievements.org/achievement/29244) | [The Incarnation of Death (10)](https://retroachievements.org/achievement/29247) | [Ruler of Two Worlds (25)](https://retroachievements.org/achievement/29250) |
+| [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) | **Kevin:** [Eater of Souls (5)](https://retroachievements.org/achievement/29254) | **Hawkeye:** [Uncursed (5)](https://retroachievements.org/achievement/29255) | |
+| **Duran:** [I Am Your Father (5)](https://retroachievements.org/achievement/29259) | **Kevin:** [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260) | **Hawkeye:** [Revenge! (10)](https://retroachievements.org/achievement/29261) |
+| **Angela:** [A Mother's Love (10)](https://retroachievements.org/achievement/29262) | **Carlie:** [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263) | **Lise:** [Where Are You, Eliott? (10)](https://retroachievements.org/achievement/29264) |
+
+**Character achievements** need a specific character in the party, but should be possible in any story.
+
+| Character | Achievement |
+| :-------- | :---------- |
+| Duran | [I Won't Return Until... (5)](https://retroachievements.org/achievement/29253) |
+| Angela | [Reaping His Wild Oats (5)](https://retroachievements.org/achievement/29256) |
+| Carlie | [Mama and Papa (5)](https://retroachievements.org/achievement/29257) |
+| Lise | [A Man with Red Eyes (5)](https://retroachievements.org/achievement/29258) |
+| Lise (without Hawkeye) | [Love Triangle (5)](https://retroachievements.org/achievement/29266) |
+
+Simply put: if every run has a lead **and** their partner, you get all of these along the way, and you're on track for mastering this set in the least number of playthroughs.
 
 <big><pre>
 ⚠️ Make sure to bring **Lise** in 2 runs, because of the achievement below.
@@ -60,10 +94,10 @@ _With Lise in the party but without Hawkeye, witness a kiss_
 </pre></big>
 
 <big><pre>
-⚠️ Finish **It's a Secret to Everybody** before moving on from your Angela & Duran run.
+⚠️ Finish **It's a Secret to Everybody** before moving on from your Duran & Angela story.
 </pre></big>
 
-This one is also technically missable. It can only be done in the Angela & Duran story, so if you finish that run and overwrite your save without getting it, you'll have to replay that whole story.
+This one is also technically missable. It can only be done in the Duran & Angela story (Duran or Angela as lead), so if you finish that run and overwrite your save without getting it, you'll have to replay that whole story.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726706.png">
 
@@ -71,6 +105,8 @@ This one is also technically missable. It can only be done in the Angela & Duran
 [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252)
 _Kill the Black Rabite_
 </pre></big>
+
+Technically you're now ready to create a party that keeps you eligible for all achievements in 3 runs, but there is more to keep in mind, most importantly, the **Class Changes**.
 
 # Class Changes
 
@@ -90,9 +126,17 @@ Every character can choose between 2 classes at 2 stages of the game, at level 1
 As you can see, once you make your choice at level 18, your choices at level 38 are locked in.
 If you choose the Light path at level 18, then at level 38 you can choose either Light/Light or Light/Dark; the Dark/Light and Dark/Dark classes become unavailable.
 
-## An example
+### Class Change Proof
+The class change at level 38 differs a little from the level 18 change, because now you need special items, there is one for each possible class per character. That means 4 items per character and 24 in total.
 
-Let's take a look at what this means for Duran.
+You don't have to know any of this until you get to level 38, so you can skip this for now and look at a [Class Change Example](#a-class-change-example)
+
+You can only get these so called **Proofs** by farming `??? Seeds`. When planted at an inn (there is a pot in every in to plant seeds) a ??? Seed will give you a random proof. If you did not change your class, the seeds can give you any of the 4, but if you chose either Light or Dark at level 18, the seeds will only give you the proof needed for your path.<br/>
+Getting all the proofs can be a little annoying, because it won't just give you what you need, you can get doubles or more. Thankfully there is a trick. First, you farm all the seeds you need, that's 12 seeds if none of your characters changed classes at level 18, but for every character that did change class you 2 seeds less. Second, you plant a `??? Seed` at an inn and if it's a proof you didn't have yet, you save and then plant the next seed. Save after every unique seed you get and just reset if you got a double. Because of how RNG works in this game, you will now get the same proof every time, until your gained experience changes, so kill some enemies and come back to plant your next seed.
+
+## A Class Change Example
+
+Let's take a look at Duran to see how achievements get locked when you change classes.
 
 ### Duran's Class Changes
 
@@ -128,11 +172,11 @@ _Have Duran the Fighter embrace the path of greed, glory, and Darkness as a Glad
 - ✅ Sword Master (Dark/Light)
 - ✅ Duelist (Dark/Dark)
 
-## Limiting playthroughs
+## Limiting Playthroughs
 
 It is possible to get all of these achievements in only 3 runs, but it's probably safer to take a little longer. You have 3 routes you can take here: the fast and difficult one, the easier and time-consuming one, or my experimental hybrid route.
 
-### Fast and difficult
+### Fast and Difficult
 
 Don't change classes the first chance you get, which is at level 18. Changing classes makes your characters more powerful, so the middle part of the game will be a lot more difficult if you don't make the change.
 You will then change classes at level 38 to get all achievements for 3 characters in a single run.
@@ -140,7 +184,7 @@ You can of course change classes at level 18 and reset, to unlock those first ac
 
 You can try this route without any risk. If it gets too difficult, you can make the switch to the [easier route](#easy-and-time-consuming) at any time.
 
-### Easy and time consuming
+### Easy and Time Consuming
 
 If playing the middle part of the game without the class change seems too difficult, you can choose a different solution.
 Right before you change classes, copy your save file (_you can simply save to a different slot when saving the game_). In one save you change classes and finish the rest of the game. In the other save you change into the other classes and replay the middle part of the game until level 38, where you make the second class changes.
@@ -148,8 +192,6 @@ Right before you change classes, copy your save file (_you can simply save to a 
 ### Experimental: The Hybrid Route
 
 Technically it is possible to change class at level 18 on your first run, as long as you bring all 3 characters along on your subsequent runs. This can make your first playthrough a lot easier and it saves you a lot of time. If you then take the fast route on your later runs, you can even change class on 1 of the characters, making the difficulty of the fast route slightly lower.
-
-### Hybrid Route
 
 Here is a possible example that allows you to change class right away in your first run. <br/> Be mindful though, I haven't tested this fully myself, so it can still be quite hard to play the middle part of the game on the second and third runs.
 
@@ -223,7 +265,7 @@ Just make sure to pick Lise in 2 of your runs and this should automatically trig
 _Kill the Black Rabite_
 </pre></big>
 
-This is probably the toughest achievement of the set, but it's not truly missable. Just make sure you don't overwrite your Angela & Duran save before unlocking it.
+This is probably the toughest achievement of the set, but it's not truly missable. Just make sure you don't overwrite your Duran & Angela story save before unlocking it.
 
 ### All Class Change Achievements
 
@@ -321,8 +363,8 @@ This party keeps every route in this guide open, so you can start playing right 
 
 - Carlie learns Heal Light without a class change, so you always have a healer.
 - Lise is in the party without Hawkeye, so [Love Triangle! (5)](https://retroachievements.org/achievement/29266) is taken care of in your first run.
-- When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#hybrid-route).
-- Your next runs need the Angela & Duran and Lise & Hawkeye duos. On your Angela & Duran run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
+- When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#experimental-the-hybrid-route).
+- Your next runs need Duran or Angela as lead, and Hawkeye or Lise as lead. On the Duran or Angela run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
 - Only the lead plays their prologue. For the other prologue achievements, start a quick new game with each of the other characters as lead and play until the prologue ends.
 - Check the [Technically Missable Overview](#technically-missable-overview-40) to make sure you don't skip the early game missables.
 
