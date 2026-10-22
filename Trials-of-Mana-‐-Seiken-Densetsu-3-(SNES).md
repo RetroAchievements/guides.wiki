@@ -33,7 +33,7 @@ This guide is to help new players limit the number of playthroughs they need to 
 If you've never played the game, the achievement list can be a little overwhelming, at least it was for me. None of the achievements are listed as _missable_, but some actually are, and if you just play the game with the idea that you can master it later, you're in for a rough surprise. The game already requires at least 3 full playthroughs to master (probably more for most), but if you make certain choices you may have to do several more.
 Therefore this guide is a small (almost) **spoiler free** introduction so you can play the game carefree, with the option to master it in the least number of playthroughs.
 
-> ⚠️ **Disclaimer:** At the time of writing I haven't finished my first run yet (I'm at the final boss). Along the way I made some choices that force me into extra playthroughs, and I wrote this guide so you don't make the same mistakes. Some of the advice, like the Hybrid Route, is based on planning rather than a finished mastery, so if you spot something that's off, please let me know!
+> ⚠️ **Disclaimer:** At the time of writing I haven't mastered the game yet, I completed 1 run. Along the way I made some choices that force me into extra playthroughs, and I wrote this guide so you don't make the same mistakes. Some of the advice, like the Hybrid Route, is based on planning rather than a finished mastery, so if you spot something that's off, please let me know!
 
 # Character Combinations
 
