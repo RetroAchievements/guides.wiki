@@ -20,7 +20,6 @@
 - [Class Changes](#class-changes)
 - [Technically Missable Overview](#technically-missable-overview-40)
 - [Quick Start](#quick-start)
-- [Final notes](#final-notes)
 
 # Introduction
 
