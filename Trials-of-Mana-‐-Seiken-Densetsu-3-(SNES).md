@@ -20,6 +20,7 @@
 - [Class Changes](#class-changes)
 - [Technically Missable Overview](#technically-missable-overview-48)
 - [Quick Start](#quick-start)
+- [Achievement Overview](#achievement-overview)
 
 # Introduction
 
@@ -145,33 +146,31 @@ If you choose the **Knight** (Light) for Duran, you will only have access to the
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726721.png">
 
-<big><pre>
-[Knight (5)](https://retroachievements.org/achievement/29267)
-_Have Duran the Fighter embrace the path of duty, honor, and Light as a Knight of Forcena_
-</pre></big>
-
-#### Knight
+<pre>
+Knight
+Have Duran the Fighter embrace the path of duty, honor, and Light as a Knight of Forcena
 
 - ✅ Paladin (Light/Light)
 - ✅ Lord (Light/Dark)
 - ❌ Sword Master (Dark/Light)
 - ❌ Duelist (Dark/Dark)
+</pre>
 
 If you choose the **Gladiator** (Dark) you will only have access to the **Sword Master** (Dark/Light) and **Duelist** (Dark/Dark) at level 38.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726722.png">
 
-<big><pre>
-[Gladiator (5)](https://retroachievements.org/achievement/29268)
-_Have Duran the Fighter embrace the path of greed, glory, and Darkness as a Gladiator_
-</pre></big>
-
-#### Gladiator
+<pre>
+Gladiator
+Have Duran the Fighter embrace the path of greed, glory, and Darkness as a Gladiator
 
 - ❌ Paladin (Light/Light)
 - ❌ Lord (Light/Dark)
 - ✅ Sword Master (Dark/Light)
 - ✅ Duelist (Dark/Dark)
+</pre>
+
+
 
 ## Limiting Playthroughs
 
@@ -270,7 +269,7 @@ This is probably the toughest achievement of the set, but it's not truly missabl
 
 ### Require Character Combination
 
-These achievements only happen in one story **and** need a specific character in the party. If you lead with one character of a pair but leave the partner at home, you'll need another run in that story just for these. Bring both characters of the pair and they'll come up naturally. See [Character Combinations](#character-combinations) for more details.
+These achievements only happen in one story **and** need a specific character in the party. If you lead with one character of a pair but leave the partner out, you'll need another run in that story just for these. Bring both characters of the pair and they'll come up naturally. See [Character Combinations](#character-combinations) for more details.
 
 | Story | Achievement |
 | :---- | :---------- |
@@ -357,7 +356,7 @@ This is an overview of all classes and their achievements for every character.
 
 # Quick Start
 
-Don't want to read everything? Start your first run with:
+Don't want to read everything, but get started without the risk of missing anything? Start your first run with:
 
 <pre>
 Kevin (lead) - Carlie - Lise
@@ -373,3 +372,110 @@ This party keeps every route in this guide open, so you can start playing right 
 - Check the [Technically Missable Overview](#technically-missable-overview-48) to make sure you don't skip the early game missables.
 
 If you follow this guide by choosing one of the suggested paths, you can play the game freely, without the risk of missing anything. Enjoy!
+
+# Achievement Overview
+
+A complete list of all 100 achievements. **Progression** achievements are part of the main story and can't be missed, 🏁 marks the achievement for finishing the game. **Missable** achievements are the ones from the [Technically Missable Overview](#technically-missable-overview-48). For achievements that need two characters (marked in bold), bring both of them in the same run, with one of them as lead.
+
+| # | Title | Progression | Missable | Required characters |
+| --: | :-- | :-: | :-: | :-- |
+| 1 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726657.png"> [To Regain My Honor (5)](https://retroachievements.org/achievement/29203) |  |  | Duran |
+| 2 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726658.png"> [To Resurrect a Lost Friend (5)](https://retroachievements.org/achievement/29204) |  |  | Kevin |
+| 3 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726659.png"> [To Remove the Curse (5)](https://retroachievements.org/achievement/29205) |  |  | Hawkeye |
+| 4 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726660.png"> [To Unlock My Inner Power (5)](https://retroachievements.org/achievement/29206) |  |  | Angela |
+| 5 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726661.png"> [To Rescue My Big Brother (5)](https://retroachievements.org/achievement/29207) |  |  | Carlie |
+| 6 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726662.png"> [To Avenge My Kingdom (5)](https://retroachievements.org/achievement/29208) |  |  | Lise |
+| 7 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726663.png"> [Meridian Child (5)](https://retroachievements.org/achievement/29209) | ✅ |  |  |
+| 8 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726664.png"> [Mana Is in Danger! (5)](https://retroachievements.org/achievement/29210) | ✅ |  |  |
+| 9 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726665.png"> [Finally Free (5)](https://retroachievements.org/achievement/29211) | ✅ |  |  |
+| 10 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726666.png"> [Clash on the Big Bridge (5)](https://retroachievements.org/achievement/29212) | ✅ |  |  |
+| 11 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726667.png"> [Lali-ho! (5)](https://retroachievements.org/achievement/29213) | ✅ |  |  |
+| 12 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726668.png"> [Pay to Win (10)](https://retroachievements.org/achievement/29214) |  | ⚠️ |  |
+| 13 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726669.png"> [Play to Win (5)](https://retroachievements.org/achievement/29215) |  |  |  |
+| 14 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726670.png"> [Hey There, Pretty Lady! (5)](https://retroachievements.org/achievement/29216) | ✅ |  |  |
+| 15 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726671.png"> [The Mana Stones (5)](https://retroachievements.org/achievement/29217) | ✅ |  |  |
+| 16 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726672.png"> [The Kingdom of Wind (5)](https://retroachievements.org/achievement/29218) | ✅ |  |  |
+| 17 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726673.png"> [The Amazon Hideout (5)](https://retroachievements.org/achievement/29219) |  |  |  |
+| 18 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726674.png"> [Chibikko Strategist (5)](https://retroachievements.org/achievement/29220) | ✅ |  |  |
+| 19 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726675.png"> [Phew! I'm Saved! (5)](https://retroachievements.org/achievement/29221) | ✅ |  |  |
+| 20 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726676.png"> [Assault on Rolante (5)](https://retroachievements.org/achievement/29222) | ✅ |  |  |
+| 21 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726677.png"> [Released from Captivity (5)](https://retroachievements.org/achievement/29223) | ✅ |  |  |
+| 22 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726678.png"> [Seashore Cave (5)](https://retroachievements.org/achievement/29224) | ✅ |  |  |
+| 23 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726679.png"> [Booskaboo (5)](https://retroachievements.org/achievement/29225) | ✅ |  |  |
+| 24 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726680.png"> [Moved to Tears (5)](https://retroachievements.org/achievement/29226) | ✅ |  |  |
+| 25 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726681.png"> [That Girl Is Gonna Pay! (5)](https://retroachievements.org/achievement/29227) | ✅ |  |  |
+| 26 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726682.png"> [Waiting for You to Arrive (5)](https://retroachievements.org/achievement/29228) | ✅ |  |  |
+| 27 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726683.png"> [I'm Saved? (5)](https://retroachievements.org/achievement/29229) | ✅ |  |  |
+| 28 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726684.png"> [Enter the Portal (5)](https://retroachievements.org/achievement/29230) | ✅ |  |  |
+| 29 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726685.png"> [A Final Gift (5)](https://retroachievements.org/achievement/29231) | ✅ |  |  |
+| 30 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726686.png"> [Ransom (5)](https://retroachievements.org/achievement/29232) | ✅ |  |  |
+| 31 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726687.png"> [In the Eye of the Beholder (10)](https://retroachievements.org/achievement/29233) | ✅ |  |  |
+| 32 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726689.png"> [The Motherlode (10)](https://retroachievements.org/achievement/29234) | ✅ |  |  |
+| 33 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726690.png"> [Battle Across the World (10)](https://retroachievements.org/achievement/29235) | ✅ |  |  |
+| 34 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726691.png"> [Hoarfrost (10)](https://retroachievements.org/achievement/29236) | ✅ |  |  |
+| 35 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726692.png"> [Heart of the Inferno (10)](https://retroachievements.org/achievement/29237) | ✅ |  |  |
+| 36 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726693.png"> [Howling Mad (10)](https://retroachievements.org/achievement/29238) | ✅ |  |  |
+| 37 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726688.png"> [The Pumpkin King (10)](https://retroachievements.org/achievement/29239) | ✅ |  |  |
+| 38 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726694.png"> [An Ancient Apocalypse (10)](https://retroachievements.org/achievement/29240) | ✅ |  |  |
+| 39 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726695.png"> [Endbringer (10)](https://retroachievements.org/achievement/29241) | ✅ |  |  |
+| 40 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726696.png"> [A Soul Trapped in Dark Armor (10)](https://retroachievements.org/achievement/29242) |  |  | Duran or Angela |
+| 41 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726697.png"> [The Wizard of the Crimson Lotus (10)](https://retroachievements.org/achievement/29243) |  |  | Duran or Angela |
+| 42 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726698.png"> [Dragon God (10)](https://retroachievements.org/achievement/29244) |  |  | Duran or Angela |
+| 43 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726699.png"> [Scared Stiff (10)](https://retroachievements.org/achievement/29245) |  |  | Kevin or Carlie |
+| 44 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726700.png"> [Legacy of Darkness (10)](https://retroachievements.org/achievement/29246) |  |  | Kevin or Carlie |
+| 45 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726701.png"> [The Incarnation of Death (10)](https://retroachievements.org/achievement/29247) |  |  | Kevin or Carlie |
+| 46 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726702.png"> [The Vampire (10)](https://retroachievements.org/achievement/29248) |  |  | Hawkeye or Lise |
+| 47 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726703.png"> [In the Name of Love (10)](https://retroachievements.org/achievement/29249) |  |  | Hawkeye or Lise |
+| 48 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726704.png"> [Ruler of Two Worlds (25)](https://retroachievements.org/achievement/29250) |  |  | Hawkeye or Lise |
+| 49 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726705.png"> [Legacy of Mana (25)](https://retroachievements.org/achievement/29251) | 🏁 |  |  |
+| 50 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726706.png"> [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |  | ⚠️ | Duran or Angela |
+| 51 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726707.png"> [I Won't Return Until... (5)](https://retroachievements.org/achievement/29253) |  |  | Duran |
+| 52 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254) |  | ⚠️ | **Kevin & Carlie** |
+| 53 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726709.png"> [Uncursed (5)](https://retroachievements.org/achievement/29255) |  | ⚠️ | **Hawkeye & Lise** |
+| 54 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726710.png"> [Reaping His Wild Oats (5)](https://retroachievements.org/achievement/29256) |  |  | Angela |
+| 55 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726711.png"> [Mama and Papa (5)](https://retroachievements.org/achievement/29257) |  |  | Carlie |
+| 56 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726712.png"> [A Man with Red Eyes (5)](https://retroachievements.org/achievement/29258) |  |  | Lise |
+| 57 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726713.png"> [I Am Your Father (5)](https://retroachievements.org/achievement/29259) |  | ⚠️ | **Duran & Angela** |
+| 58 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726714.png"> [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260) |  | ⚠️ | **Kevin & Carlie** |
+| 59 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726715.png"> [Revenge! (10)](https://retroachievements.org/achievement/29261) |  | ⚠️ | **Hawkeye & Lise** |
+| 60 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726716.png"> [A Mother's Love (10)](https://retroachievements.org/achievement/29262) |  | ⚠️ | **Duran & Angela** |
+| 61 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726717.png"> [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263) |  | ⚠️ | **Kevin & Carlie** |
+| 62 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726718.png"> [Where Are You, Eliott? (10)](https://retroachievements.org/achievement/29264) |  | ⚠️ | **Hawkeye & Lise** |
+| 63 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726719.png"> [Pervert! (5)](https://retroachievements.org/achievement/29265) |  | ⚠️ | A male character |
+| 64 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726720.png"> [Love Triangle (5)](https://retroachievements.org/achievement/29266) |  | ⚠️ | Lise, without Hawkeye |
+| 65 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726721.png"> [Knight (5)](https://retroachievements.org/achievement/29267) |  | ⚠️ | Duran |
+| 66 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726722.png"> [Gladiator (5)](https://retroachievements.org/achievement/29268) |  | ⚠️ | Duran |
+| 67 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726723.png"> [Monk (5)](https://retroachievements.org/achievement/29269) |  | ⚠️ | Kevin |
+| 68 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726724.png"> [Bashkar (5)](https://retroachievements.org/achievement/29270) |  | ⚠️ | Kevin |
+| 69 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726725.png"> [Ranger (5)](https://retroachievements.org/achievement/29271) |  | ⚠️ | Hawkeye |
+| 70 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726726.png"> [Ninja (5)](https://retroachievements.org/achievement/29272) |  | ⚠️ | Hawkeye |
+| 71 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726727.png"> [Sorceress (5)](https://retroachievements.org/achievement/29273) |  | ⚠️ | Angela |
+| 72 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726728.png"> [Delvar (5)](https://retroachievements.org/achievement/29274) |  | ⚠️ | Angela |
+| 73 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726729.png"> [Priestess (5)](https://retroachievements.org/achievement/29275) |  | ⚠️ | Carlie |
+| 74 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726730.png"> [Enchantress (5)](https://retroachievements.org/achievement/29276) |  | ⚠️ | Carlie |
+| 75 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726731.png"> [Valkyrie (5)](https://retroachievements.org/achievement/29277) |  | ⚠️ | Lise |
+| 76 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726732.png"> [Rune Maiden (5)](https://retroachievements.org/achievement/29278) |  | ⚠️ | Lise |
+| 77 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726733.png"> [Paladin (5)](https://retroachievements.org/achievement/29279) |  | ⚠️ | Duran |
+| 78 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726734.png"> [Lord (5)](https://retroachievements.org/achievement/29280) |  | ⚠️ | Duran |
+| 79 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726735.png"> [Sword Master (5)](https://retroachievements.org/achievement/29281) |  | ⚠️ | Duran |
+| 80 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726736.png"> [Duelist (5)](https://retroachievements.org/achievement/29282) |  | ⚠️ | Duran |
+| 81 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726737.png"> [God Hand (5)](https://retroachievements.org/achievement/29283) |  | ⚠️ | Kevin |
+| 82 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726738.png"> [Warrior Monk (5)](https://retroachievements.org/achievement/29284) |  | ⚠️ | Kevin |
+| 83 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726739.png"> [Death Hand (5)](https://retroachievements.org/achievement/29285) |  | ⚠️ | Kevin |
+| 84 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726740.png"> [Dervish (5)](https://retroachievements.org/achievement/29286) |  | ⚠️ | Kevin |
+| 85 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726741.png"> [Wanderer (5)](https://retroachievements.org/achievement/29287) |  | ⚠️ | Hawkeye |
+| 86 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726742.png"> [Rogue (5)](https://retroachievements.org/achievement/29288) |  | ⚠️ | Hawkeye |
+| 87 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726743.png"> [Ninja Master (5)](https://retroachievements.org/achievement/29289) |  | ⚠️ | Hawkeye |
+| 88 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726744.png"> [Nightblade (5)](https://retroachievements.org/achievement/29290) |  | ⚠️ | Hawkeye |
+| 89 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726745.png"> [Grand Divina (5)](https://retroachievements.org/achievement/29291) |  | ⚠️ | Angela |
+| 90 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726746.png"> [Archmage (5)](https://retroachievements.org/achievement/29292) |  | ⚠️ | Angela |
+| 91 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726747.png"> [Rune Master (5)](https://retroachievements.org/achievement/29293) |  | ⚠️ | Angela |
+| 92 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726748.png"> [Magus (5)](https://retroachievements.org/achievement/29294) |  | ⚠️ | Angela |
+| 93 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726749.png"> [Bishop (5)](https://retroachievements.org/achievement/29295) |  | ⚠️ | Carlie |
+| 94 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726750.png"> [Sage (5)](https://retroachievements.org/achievement/29296) |  | ⚠️ | Carlie |
+| 95 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726751.png"> [Necromancer (5)](https://retroachievements.org/achievement/29297) |  | ⚠️ | Carlie |
+| 96 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726752.png"> [Evil Shaman (5)](https://retroachievements.org/achievement/29298) |  | ⚠️ | Carlie |
+| 97 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726753.png"> [Vanadis (5)](https://retroachievements.org/achievement/29299) |  | ⚠️ | Lise |
+| 98 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726754.png"> [Star Lancer (5)](https://retroachievements.org/achievement/29300) |  | ⚠️ | Lise |
+| 99 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726755.png"> [Dragon Master (5)](https://retroachievements.org/achievement/29301) |  | ⚠️ | Lise |
+| 100 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726756.png"> [Fenrir Knight (5)](https://retroachievements.org/achievement/29302) |  | ⚠️ | Lise |
