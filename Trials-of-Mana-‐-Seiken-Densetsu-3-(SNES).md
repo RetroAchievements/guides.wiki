@@ -7,7 +7,7 @@
 | **Set Difficulty**                        | 4-5                                                                                |
 | **Approximate time to master**            | 50-60 Hours                                                                        |
 | **Minimum number of playthroughs needed** | 3-4                                                                                |
-| **Number of missable achievements**       | 0 officially (realistically 40)                                                    |
+| **Number of missable achievements**       | 0 officially (realistically 48)                                                    |
 | **Does difficulty affect achievements?**  | N/A                                                                                |
 | **Hardest achievement of the set**        | [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |
 | **Guide Author**                          | [Lakeyzer](https://retroachievements.org/user/Lakeyzer)                            |
@@ -18,15 +18,16 @@
 - [About This Guide](#about-this-guide)
 - [Character Combinations](#character-combinations)
 - [Class Changes](#class-changes)
-- [Technically Missable Overview](#technically-missable-overview-40)
+- [Technically Missable Overview](#technically-missable-overview-48)
 - [Quick Start](#quick-start)
-- [Final notes](#final-notes)
 
 # Introduction
 
 _Trials of Mana_ is the third game in Square's Mana series, released for the Super Famicom in 1995. It came out only in Japan, as _Seiken Densetsu 3_, so for a long time Western players knew it through a fan translation. It finally got an official English release in 2019 as part of _Collection of Mana_ on the Switch.
 
 The series started on the Game Boy with _Seiken Densetsu_ (1991), released in the West as _Final Fantasy Adventure_. The second game, _Seiken Densetsu 2_, is the one most people know: _Secret of Mana_ (1993) on the SNES. _Trials of Mana_ builds on that with real-time combat, a party of three chosen from six heroes, and a class system that branches into Light and Dark paths. Which heroes you pick changes the story, the final dungeon and the final boss, and that is exactly what makes mastering this set a puzzle.
+
+> **A note on names:** Names vary between the fan translations and the official release. This guide uses the names from the RetroAchievements set, so they match the achievement list, but your game may show something slightly different. For example, the set calls him **Hawkeye**, while some translations call him **Hawk**, and the class **Sword Master** can show up as **Swordmaster**. If a name in this guide doesn't exactly match what you see on screen, it's most likely the same thing under a different name.
 
 # About This Guide
 
@@ -229,7 +230,7 @@ Whatever you choose on your last try is the class you keep, so do your favourite
 
 **Don't forget:** only the lead character plays their own prologue, and each prologue has an achievement. With this route Kevin, Duran and Lise are the leads, so start a quick new game with Carlie, Angela and Hawkeye as lead. You only need to play until the end of the prologue.
 
-# Technically Missable Overview (40)
+# Technically Missable Overview (48)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726719.png">
 
@@ -267,17 +268,30 @@ _Kill the Black Rabite_
 
 This is probably the toughest achievement of the set, but it's not truly missable. Just make sure you don't overwrite your Duran & Angela story save before unlocking it.
 
+### Require Character Combination
+
+These achievements only happen in one story **and** need a specific character in the party. If you lead with one character of a pair but leave the partner at home, you'll need another run in that story just for these. Bring both characters of the pair and they'll come up naturally. See [Character Combinations](#character-combinations) for more details.
+
+| Story | Achievement |
+| :---- | :---------- |
+| **Duran & Angela** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726713.png"> [I Am Your Father (5)](https://retroachievements.org/achievement/29259)<br/> _Duran in the party_ |
+|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726716.png"> [A Mother's Love (10)](https://retroachievements.org/achievement/29262)<br/> _Angela in the party_ |
+| **Kevin & Carlie** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254)<br/> _Kevin in the party_ |
+|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726714.png"> [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260)<br/> _Kevin in the party_ |
+|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726717.png"> [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263)<br/> _Carlie in the party_ |
+| **Hawkeye & Lise** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726709.png"> [Uncursed (5)](https://retroachievements.org/achievement/29255)<br/> _Hawkeye in the party_ |
+|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726715.png"> [Revenge! (10)](https://retroachievements.org/achievement/29261)<br/> _Hawkeye in the party_ |
+|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726718.png"> [Where Are You, Eliott? (10)](https://retroachievements.org/achievement/29264)<br/> _Lise in the party_ |
+
 ### All Class Change Achievements
 
 As explained in [Class Changes](#class-changes), the achievements for changing classes are actually missable. Be sure to read that section before you reach level 18.
 
 This is an overview of all classes and their achievements for every character.
 
-<img align="left" width="50" src="https://static.wikia.nocookie.net/mana/images/1/1c/SD3Duran.png/revision/latest/scale-to-width/360" />
-<pre>
-<strong>Duran</strong>
-Starts as <em>Fighter</em>
-</pre>
+### Duran: *Fighter*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/1/1c/SD3Duran.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                          | Level 38                                                                                                                                                                                   |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -286,11 +300,9 @@ Starts as <em>Fighter</em>
 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726722.png"> [Gladiator (5)](https://retroachievements.org/achievement/29268)<br/> _Dark_ | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726735.png"> [Sword Master (5)](https://retroachievements.org/achievement/29281)<br/> _Dark/Light_ |
 |                                                                                                                                                                                   | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726736.png"> [Duelist (5)](https://retroachievements.org/achievement/29282)<br/> _Dark/Dark_       |
 
-<img align="left" width="50" src="https://static.wikia.nocookie.net/mana/images/f/fc/Thief.png/revision/latest/scale-to-width/360" />
-<pre>
-<strong>Hawkeye</strong>
-Starts as <em>Thief</em>
-</pre>
+### Hawkeye: *Thief*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/f/fc/Thief.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                        | Level 38                                                                                                                                                                                   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -299,11 +311,9 @@ Starts as <em>Thief</em>
 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726726.png"> [Ninja (5)](https://retroachievements.org/achievement/29272)<br/> _Dark_   | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726743.png"> [Ninja Master (5)](https://retroachievements.org/achievement/29289)<br/> _Dark/Light_ |
 |                                                                                                                                                                                 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726744.png"> [Nightblade (5)](https://retroachievements.org/achievement/29290)<br/> _Dark/Dark_    |
 
-<img align="left" width="50" src="https://static.wikia.nocookie.net/mana/images/b/b2/Kevin_Grappler.png/revision/latest" />
-<pre>
-<strong>Kevin</strong>
-Starts as <em>Grappler</em>
-</pre>
+### Kevin: *Grappler*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/b/b2/Kevin_Grappler.png/revision/latest" />
 
 | Level 18                                                                                                                                                                        | Level 38                                                                                                                                                                                   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -312,11 +322,9 @@ Starts as <em>Grappler</em>
 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726724.png"> [Bashkar (5)](https://retroachievements.org/achievement/29270)<br/> _Dark_ | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726739.png"> [Death Hand (5)](https://retroachievements.org/achievement/29285)<br/> _Dark/Light_   |
 |                                                                                                                                                                                 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726740.png"> [Dervish (5)](https://retroachievements.org/achievement/29286)<br/> _Dark/Dark_       |
 
-<img align="left" width="50" src="https://static.wikia.nocookie.net/mana/images/e/e2/Angela_Magician.png/revision/latest" />
-<pre>
-<strong>Angela</strong>
-Starts as <em>Magician</em>
-</pre>
+### Angela: *Magician*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/e/e2/Angela_Magician.png/revision/latest" />
 
 | Level 18                                                                                                                                                                           | Level 38                                                                                                                                                                                    |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -325,11 +333,9 @@ Starts as <em>Magician</em>
 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726728.png"> [Delvar (5)](https://retroachievements.org/achievement/29274)<br/> _Dark_     | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726747.png"> [Rune Master (5)](https://retroachievements.org/achievement/29293)<br/> _Dark/Light_   |
 |                                                                                                                                                                                    | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726748.png"> [Magus (5)](https://retroachievements.org/achievement/29294)<br/> _Dark/Dark_          |
 
-<img align="left" width="35" src="https://static.wikia.nocookie.net/mana/images/d/d8/Riesz.png/revision/latest/scale-to-width/360" />
-<pre>
-<strong>Lise</strong>
-Starts as <em>Amazoness</em>
-</pre>
+### Lise: *Amazoness*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/d/d8/Riesz.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                            | Level 38                                                                                                                                                                                    |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -338,11 +344,9 @@ Starts as <em>Amazoness</em>
 | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726732.png"> [Rune Maiden (5)](https://retroachievements.org/achievement/29278)<br/> _Dark_ | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726755.png"> [Dragon Master (5)](https://retroachievements.org/achievement/29301)<br/> _Dark/Light_ |
 |                                                                                                                                                                                     | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726756.png"> [Fenrir Knight (5)](https://retroachievements.org/achievement/29302)<br/> _Dark/Dark_  |
 
-<img align="left" width="60" src="https://static.wikia.nocookie.net/mana/images/a/a4/SD3Charlotte.png/revision/latest/scale-to-width/360" />
-<pre>
-<strong>Carlie</strong>
-Starts as <em>Cleric</em>
-</pre>
+### Carlie: *Cleric*
+
+<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/a/a4/SD3Charlotte.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                            | Level 38                                                                                                                                                                                  |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -366,6 +370,6 @@ This party keeps every route in this guide open, so you can start playing right 
 - When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#experimental-the-hybrid-route).
 - Your next runs need Duran or Angela as lead, and Hawkeye or Lise as lead. On the Duran or Angela run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
 - Only the lead plays their prologue. For the other prologue achievements, start a quick new game with each of the other characters as lead and play until the prologue ends.
-- Check the [Technically Missable Overview](#technically-missable-overview-40) to make sure you don't skip the early game missables.
+- Check the [Technically Missable Overview](#technically-missable-overview-48) to make sure you don't skip the early game missables.
 
 If you follow this guide by choosing one of the suggested paths, you can play the game freely, without the risk of missing anything. Enjoy!
