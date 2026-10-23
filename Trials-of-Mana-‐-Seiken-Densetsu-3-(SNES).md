@@ -7,7 +7,7 @@
 | **Set Difficulty**                        | 4-5                                                                                |
 | **Approximate time to master**            | 50-60 Hours                                                                        |
 | **Minimum number of playthroughs needed** | 3-4                                                                                |
-| **Number of missable achievements**       | 0 officially (realistically 48)                                                    |
+| **Number of missable achievements**       | 0 officially (realistically 47)                                                    |
 | **Does difficulty affect achievements?**  | N/A                                                                                |
 | **Hardest achievement of the set**        | [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |
 | **Guide Author**                          | [Lakeyzer](https://retroachievements.org/user/Lakeyzer)                            |
@@ -18,7 +18,7 @@
 - [About This Guide](#about-this-guide)
 - [Character Combinations](#character-combinations)
 - [Class Changes](#class-changes)
-- [Technically Missable Overview](#technically-missable-overview-48)
+- [Technically Missable Overview](#technically-missable-overview-47)
 - [Quick Start](#quick-start)
 - [Achievement Overview](#achievement-overview)
 
@@ -229,7 +229,7 @@ Whatever you choose on your last try is the class you keep, so do your favourite
 
 **Don't forget:** only the lead character plays their own prologue, and each prologue has an achievement. With this route Kevin, Duran and Lise are the leads, so start a quick new game with Carlie, Angela and Hawkeye as lead. You only need to play until the end of the prologue.
 
-# Technically Missable Overview (48)
+# Technically Missable Overview (47)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726719.png">
 
@@ -258,6 +258,9 @@ _With Lise in the party but without Hawkeye, witness a kiss_
 
 Just make sure to pick Lise in 2 of your runs and this should automatically trigger during the playthrough without Hawkeye.
 
+### Not Truly Missable
+The 5 following achievements aren't actually missable, but if you forget about them on run with the required character, you do need another partial playthrough.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726706.png">
 
 <big><pre>
@@ -266,6 +269,42 @@ _Kill the Black Rabite_
 </pre></big>
 
 This is probably the toughest achievement of the set, but it's not truly missable. Just make sure you don't overwrite your Duran & Angela story save before unlocking it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726707.png">
+
+<big><pre>
+[I Won't Return Until... (5)](https://retroachievements.org/achievement/29253)
+_After the invasion of Forcena, witness Duran's determination when he returns home_
+</pre></big>
+
+This one needs a specific action. Don't forget to do it on a run with Duran in the party.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726710.png">
+
+<big><pre>
+[Reaping His Wild Oats (5)](https://retroachievements.org/achievement/29256)
+_With Angela in the party, speak to King Richard about Queen Valda_
+</pre></big>
+
+This one needs a specific action. Don't forget to do it on a run with Angela in the party.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726711.png">
+
+<big><pre>
+[Mama and Papa (5)](https://retroachievements.org/achievement/29257)
+_With Carlie in the party, learn about Carlie's parents in Diorre_
+</pre></big>
+
+This one needs a specific action. Don't forget to do it on a run with Carlie in the party.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726712.png">
+
+<big><pre>
+[A Man with Red Eyes (5)](https://retroachievements.org/achievement/29258)
+_With Lise in the party, hear a rumor about Eliott in the Black Market_
+</pre></big>
+
+Not truly missable, but this one needs a specific action. Don't forget to do it on a run with Lise in the party.
 
 ### Require Character Combination
 
@@ -369,13 +408,13 @@ This party keeps every route in this guide open, so you can start playing right 
 - When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#experimental-the-hybrid-route).
 - Your next runs need Duran or Angela as lead, and Hawkeye or Lise as lead. On the Duran or Angela run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
 - Only the lead plays their prologue. For the other prologue achievements, start a quick new game with each of the other characters as lead and play until the prologue ends.
-- Check the [Technically Missable Overview](#technically-missable-overview-48) to make sure you don't skip the early game missables.
+- Check the [Technically Missable Overview](#technically-missable-overview-47) to make sure you don't skip the early game missables.
 
 If you follow this guide by choosing one of the suggested paths, you can play the game freely, without the risk of missing anything. Enjoy!
 
 # Achievement Overview
 
-A complete list of all 100 achievements. **Progression** achievements are part of the main story and can't be missed, 🏁 marks the achievement for finishing the game. **Missable** achievements are the ones from the [Technically Missable Overview](#technically-missable-overview-48). For achievements that need two characters (marked in bold), bring both of them in the same run, with one of them as lead.
+A complete list of all 100 achievements. **Progression** achievements are part of the main story and can't be missed, 🏁 marks the achievement for finishing the game. **Missable** achievements are the ones from the [Technically Missable Overview](#technically-missable-overview-47). For achievements that need two characters (marked in bold), bring both of them in the same run, with one of them as lead.
 
 | # | Title | Progression | Missable | Required characters |
 | --: | :-- | :-: | :-: | :-- |
@@ -428,7 +467,7 @@ A complete list of all 100 achievements. **Progression** achievements are part o
 | 47 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726703.png"> [In the Name of Love (10)](https://retroachievements.org/achievement/29249) |  |  | Hawkeye or Lise |
 | 48 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726704.png"> [Ruler of Two Worlds (25)](https://retroachievements.org/achievement/29250) |  |  | Hawkeye or Lise |
 | 49 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726705.png"> [Legacy of Mana (25)](https://retroachievements.org/achievement/29251) | 🏁 |  |  |
-| 50 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726706.png"> [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |  | ⚠️ | Duran or Angela |
+| 50 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726706.png"> [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |  |  | Duran or Angela |
 | 51 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726707.png"> [I Won't Return Until... (5)](https://retroachievements.org/achievement/29253) |  |  | Duran |
 | 52 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254) |  | ⚠️ | **Kevin & Carlie** |
 | 53 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726709.png"> [Uncursed (5)](https://retroachievements.org/achievement/29255) |  | ⚠️ | **Hawkeye & Lise** |
