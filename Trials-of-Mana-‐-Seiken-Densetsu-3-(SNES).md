@@ -291,7 +291,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Duran: *Fighter*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/1/1c/SD3Duran.png/revision/latest/scale-to-width/360" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/1/1c/SD3Duran.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                          | Level 38                                                                                                                                                                                   |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -302,7 +302,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Hawkeye: *Thief*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/f/fc/Thief.png/revision/latest/scale-to-width/360" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/f/fc/Thief.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                        | Level 38                                                                                                                                                                                   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -313,7 +313,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Kevin: *Grappler*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/b/b2/Kevin_Grappler.png/revision/latest" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/b/b2/Kevin_Grappler.png/revision/latest" />
 
 | Level 18                                                                                                                                                                        | Level 38                                                                                                                                                                                   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -324,7 +324,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Angela: *Magician*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/e/e2/Angela_Magician.png/revision/latest" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/e/e2/Angela_Magician.png/revision/latest" />
 
 | Level 18                                                                                                                                                                           | Level 38                                                                                                                                                                                    |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -335,7 +335,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Lise: *Amazoness*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/d/d8/Riesz.png/revision/latest/scale-to-width/360" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/d/d8/Riesz.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                            | Level 38                                                                                                                                                                                    |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -346,7 +346,7 @@ This is an overview of all classes and their achievements for every character.
 
 ### Carlie: *Cleric*
 
-<img align="left" height="300" src="https://static.wikia.nocookie.net/mana/images/a/a4/SD3Charlotte.png/revision/latest/scale-to-width/360" />
+<img align="left" width="140" src="https://static.wikia.nocookie.net/mana/images/a/a4/SD3Charlotte.png/revision/latest/scale-to-width/360" />
 
 | Level 18                                                                                                                                                                            | Level 38                                                                                                                                                                                  |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
