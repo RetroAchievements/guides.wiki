@@ -1,4 +1,4 @@
-<a href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide Title.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide Title.png"></a>
+<a href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide_Title.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide_Title.png"></a>
 
 ## Introduction ##
 This is a guide that primarily focuses on collectables & items and will not help much with any other achievements.<br />
