@@ -95,7 +95,7 @@ A few important tips for the run are as follows:
 > Keys are limited, but they are not extremely tight. If you are short a key, use Fairy to bypass doors until you find a key, then quit out. This will ensure you keep the key and didn't have to use it on any unnecessary doors. Be careful to not waste keys though as they are not unlimited.
 
  >[!NOTE]
-> I highly recommend watching Xarnax's run linked above in the resources. It will help significantly with the palace routing.
+> I highly recommend watching Xarnax's run linked above in the resources. It will help significantly with the palace routing. The sheet linked above also contains maps of every dungeon, with the path marked in red.
 
 ## Important Techniques
 There are a number of not immediately obvious techniques used throughout this run that make it possible.
