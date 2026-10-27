@@ -7,7 +7,7 @@
 | **Set Difficulty**                        | 4-5                                                                                |
 | **Approximate time to master**            | 50-60 Hours                                                                        |
 | **Minimum number of playthroughs needed** | 3-4                                                                                |
-| **Number of missable achievements**       | 0 officially (realistically 47)                                                    |
+| **Number of missable achievements**       | 0 officially (realistically 46)                                                    |
 | **Does difficulty affect achievements?**  | N/A                                                                                |
 | **Hardest achievement of the set**        | [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |
 | **Guide Author**                          | [Lakeyzer](https://retroachievements.org/user/Lakeyzer)                            |
@@ -18,7 +18,7 @@
 - [About This Guide](#about-this-guide)
 - [Character Combinations](#character-combinations)
 - [Class Changes](#class-changes)
-- [Technically Missable Overview](#technically-missable-overview-47)
+- [Technically Missable Overview](#technically-missable-overview-46)
 - [Quick Start](#quick-start)
 - [Achievement Overview](#achievement-overview)
 
@@ -61,20 +61,21 @@ Your third character is up to you, although some compositions are stronger than 
 
 **Story achievements** only happen in that pair's story, so you need one of them as lead. The ones marked with a character also need that character in the party.
 
-| Duran & Angela | Kevin & Carlie | Hawkeye & Lise |
-| :------------- | :------------- | :------------- |
-| [A Soul Trapped in Dark Armor (10)](https://retroachievements.org/achievement/29242) | [Scared Stiff (10)](https://retroachievements.org/achievement/29245) | [The Vampire (10)](https://retroachievements.org/achievement/29248) |
-| [The Wizard of the Crimson Lotus (10)](https://retroachievements.org/achievement/29243) | [Legacy of Darkness (10)](https://retroachievements.org/achievement/29246) | [In the Name of Love (10)](https://retroachievements.org/achievement/29249) |
-| [Dragon God (10)](https://retroachievements.org/achievement/29244) | [The Incarnation of Death (10)](https://retroachievements.org/achievement/29247) | [Ruler of Two Worlds (25)](https://retroachievements.org/achievement/29250) |
-| [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) | **Kevin:** [Eater of Souls (5)](https://retroachievements.org/achievement/29254) | **Hawkeye:** [Uncursed (5)](https://retroachievements.org/achievement/29255) | |
-| **Duran:** [I Am Your Father (5)](https://retroachievements.org/achievement/29259) | **Kevin:** [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260) | **Hawkeye:** [Revenge! (10)](https://retroachievements.org/achievement/29261) |
-| **Angela:** [A Mother's Love (10)](https://retroachievements.org/achievement/29262) | **Carlie:** [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263) | **Lise:** [Where Are You, Eliott? (10)](https://retroachievements.org/achievement/29264) |
+| Duran & Angela                                                                          | Kevin & Carlie                                                                                    | Hawkeye & Lise                                                                           |
+| :-------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------- |
+| [A Soul Trapped in Dark Armor (10)](https://retroachievements.org/achievement/29242)    | [Scared Stiff (10)](https://retroachievements.org/achievement/29245)                              | [The Vampire (10)](https://retroachievements.org/achievement/29248)                      |
+| [The Wizard of the Crimson Lotus (10)](https://retroachievements.org/achievement/29243) | [Legacy of Darkness (10)](https://retroachievements.org/achievement/29246)                        | [In the Name of Love (10)](https://retroachievements.org/achievement/29249)              |
+| [Dragon God (10)](https://retroachievements.org/achievement/29244)                      | [The Incarnation of Death (10)](https://retroachievements.org/achievement/29247)                  | [Ruler of Two Worlds (25)](https://retroachievements.org/achievement/29250)              |
+| [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252)      | **Kevin:** [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260) | **Hawkeye:** [Uncursed (5)](https://retroachievements.org/achievement/29255)             |
+| **Duran:** [I Am Your Father (5)](https://retroachievements.org/achievement/29259)      | **Carlie:** [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263)               | **Hawkeye:** [Revenge! (10)](https://retroachievements.org/achievement/29261)            |
+| **Angela:** [A Mother's Love (10)](https://retroachievements.org/achievement/29262)     |                                                                                                   | **Lise:** [Where Are You, Eliott? (10)](https://retroachievements.org/achievement/29264) |
 
 **Character achievements** need a specific character in the party, but should be possible in any story.
 
 | Character | Achievement |
 | :-------- | :---------- |
 | Duran | [I Won't Return Until... (5)](https://retroachievements.org/achievement/29253) |
+| Kevin | [Eater of Souls (5)](https://retroachievements.org/achievement/29254) |
 | Angela | [Reaping His Wild Oats (5)](https://retroachievements.org/achievement/29256) |
 | Carlie | [Mama and Papa (5)](https://retroachievements.org/achievement/29257) |
 | Lise | [A Man with Red Eyes (5)](https://retroachievements.org/achievement/29258) |
@@ -229,7 +230,7 @@ Whatever you choose on your last try is the class you keep, so do your favourite
 
 **Don't forget:** only the lead character plays their own prologue, and each prologue has an achievement. With this route Kevin, Duran and Lise are the leads, so start a quick new game with Carlie, Angela and Hawkeye as lead. You only need to play until the end of the prologue.
 
-# Technically Missable Overview (47)
+# Technically Missable Overview (46)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726719.png">
 
@@ -314,8 +315,7 @@ These achievements only happen in one story **and** need a specific character in
 | :---- | :---------- |
 | **Duran & Angela** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726713.png"> [I Am Your Father (5)](https://retroachievements.org/achievement/29259)<br/> _Duran in the party_ |
 |  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726716.png"> [A Mother's Love (10)](https://retroachievements.org/achievement/29262)<br/> _Angela in the party_ |
-| **Kevin & Carlie** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254)<br/> _Kevin in the party_ |
-|  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726714.png"> [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260)<br/> _Kevin in the party_ |
+| **Kevin & Carlie** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726714.png"> [Let Me Show You a Little Trick (10)](https://retroachievements.org/achievement/29260)<br/> _Kevin in the party_ |
 |  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726717.png"> [Don't Leave Me! (10)](https://retroachievements.org/achievement/29263)<br/> _Carlie in the party_ |
 | **Hawkeye & Lise** | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726709.png"> [Uncursed (5)](https://retroachievements.org/achievement/29255)<br/> _Hawkeye in the party_ |
 |  | <img align="left" width="50" height="50" src="https://media.retroachievements.org/Badge/726715.png"> [Revenge! (10)](https://retroachievements.org/achievement/29261)<br/> _Hawkeye in the party_ |
@@ -408,13 +408,13 @@ This party keeps every route in this guide open, so you can start playing right 
 - When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#experimental-the-hybrid-route).
 - Your next runs need Duran or Angela as lead, and Hawkeye or Lise as lead. On the Duran or Angela run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
 - Only the lead plays their prologue. For the other prologue achievements, start a quick new game with each of the other characters as lead and play until the prologue ends.
-- Check the [Technically Missable Overview](#technically-missable-overview-47) to make sure you don't skip the early game missables.
+- Check the [Technically Missable Overview](#technically-missable-overview-46) to make sure you don't skip the early game missables.
 
 If you follow this guide by choosing one of the suggested paths, you can play the game freely, without the risk of missing anything. Enjoy!
 
 # Achievement Overview
 
-A complete list of all 100 achievements. **Progression** achievements are part of the main story and can't be missed, 🏁 marks the achievement for finishing the game. **Missable** achievements are the ones from the [Technically Missable Overview](#technically-missable-overview-47). For achievements that need two characters (marked in bold), bring both of them in the same run, with one of them as lead.
+A complete list of all 100 achievements. **Progression** achievements are part of the main story and can't be missed, 🏁 marks the achievement for finishing the game. **Missable** achievements are the ones from the [Technically Missable Overview](#technically-missable-overview-46). For achievements that need two characters (marked in bold), bring both of them in the same run, with one of them as lead.
 
 | # | Title | Progression | Missable | Required characters |
 | --: | :-- | :-: | :-: | :-- |
@@ -469,7 +469,7 @@ A complete list of all 100 achievements. **Progression** achievements are part o
 | 49 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726705.png"> [Legacy of Mana (25)](https://retroachievements.org/achievement/29251) | 🏁 |  |  |
 | 50 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726706.png"> [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |  |  | Duran or Angela |
 | 51 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726707.png"> [I Won't Return Until... (5)](https://retroachievements.org/achievement/29253) |  |  | Duran |
-| 52 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254) |  | ⚠️ | **Kevin & Carlie** |
+| 52 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726708.png"> [Eater of Souls (5)](https://retroachievements.org/achievement/29254) |  |  | Kevin |
 | 53 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726709.png"> [Uncursed (5)](https://retroachievements.org/achievement/29255) |  | ⚠️ | **Hawkeye & Lise** |
 | 54 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726710.png"> [Reaping His Wild Oats (5)](https://retroachievements.org/achievement/29256) |  |  | Angela |
 | 55 | <img align="left" width="25" height="25" src="https://media.retroachievements.org/Badge/726711.png"> [Mama and Papa (5)](https://retroachievements.org/achievement/29257) |  |  | Carlie |
