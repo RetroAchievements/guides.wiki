@@ -237,6 +237,9 @@ As soon as Link releases the gem at the statue, immediately pause and quit out. 
 
 23. Go to the Island Palace again and head straight to Rebonack. In the room before him with the different paths, you must choose the bottom path and use the jumping attack technique previously described to break the blocks from below near the blue Iron Knuckle. Hopefully you can break both on the same jump, then allow the Iron Knuckle to fall down to your level. Push him back and jump up (you will need a running start) to bypass him. The red Iron Knuckle must be killed to pass. Defeat Rebonack using the same strategy as in Three-Eye Rock Palace and quit out upon Link releasing the gem. You should have zero keys left.
 
+ >[!TIP]
+> A safe kill-free skip for the room before Rebonack is described in the visual aid sheet (page 14). [Video here](https://youtu.be/6TVmxZCkHjk)
+
 24. Go to Midoro Palace and use Fairy to bypass the doors leading to Helmethead. Defeat him and quit out upon Link releasing the gem. You should have zero keys left.
 
 25. Go to Parapa Palace and use Fairy to bypass the doors leading to Horsehead. Defeat him and quit out upon Link releasing the gem. You should have zero keys left.
