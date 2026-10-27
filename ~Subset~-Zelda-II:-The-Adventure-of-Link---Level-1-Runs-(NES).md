@@ -5,7 +5,7 @@
 | question | answer |
 | :--- | :--- |
 | Set Difficulty | 10/10 |
-| Approximate amount of time to master | 3-50 hours depending on skill |
+| Approximate amount of time to master | 6-50 hours depending on skill |
 | Minimum number of playthroughs needed | 4 (1 for each run) |
 | Number of missable achievements | 0 |
 | Hardest achievement | [Thunderstruck](https://retroachievements.org/achievement/301033) |
@@ -19,7 +19,7 @@ The Xarnax Run (aka 1-3-1 low%, No Downstab NMG) is a challenge which is essenti
 
 The following lists detail which upgrades are permitted and which are banned in the Xarnax Run:
 
-**Permitted upgrades**
+✅**Permitted upgrades**
 - all 4 Magic Containers
 - level-2 and level-3 Magic
 - Glove
@@ -32,7 +32,7 @@ The following lists detail which upgrades are permitted and which are banned in 
 - Reflect spell
 - Thunder spell
 
-**Banned upgrades**
+🚫**Banned upgrades**
 - any Heart containers
 - level-2 or higher Attack or Life
 - level-4 or higher Magic
@@ -59,10 +59,14 @@ abc9f94f97c712b22bcdd2c04ac9ecb8
 
 Patch is available at [https://github.com/RetroAchievements/RAPatches/blob/main/NES/Subset/10311-ZeldaII-Subset-Level1Runs.zip](https://github.com/RetroAchievements/RAPatches/blob/main/NES/Subset/10311-ZeldaII-Subset-Level1Runs.zip)
 
-[Xarnas Run demo VOD](https://www.twitch.tv/videos/804746294)
+[Xarnax Run demo VOD](https://www.twitch.tv/videos/804746294)
 
-Red Candle has a wealth of information about Zelda II, but is a slow loading site.
-[RedCandle](https://redcandle.us/Zelda_II:_The_Adventure_of_Link)
+[Visual aid on Google Sheets](https://docs.google.com/spreadsheets/d/1OmQey7WekRzMivoDa8Y2wNx2Ghl-1B8zxMe55EtJhSY/edit?usp=sharing) _(complete Xarnax run breakdown)_
+
+[RedCandle](https://redcandle.us/Zelda_II:_The_Adventure_of_Link) has a wealth of information about Zelda II, but is a slow loading site.
+
+>[!NOTE]
+>The subset's achievements comments contain their own insight worth checking.
 
 ## **Routing**
 
@@ -145,6 +149,9 @@ Right Side (much more difficult), most useful on death valley
 
 If you do not stop on the last pixel on either side you can tap the D-Pad to get to the correct position do complete the glitch, but it is not guaranteed that you will be on the correct sub-pixel every time. I highly recommend learning this, as having extra magic to get out of random overworld encounters is extremely useful.
 
+ >[!NOTE]
+An alternative method was described in the comments of [The Great Approach [Xarnax Run]](https://retroachievements.org/achievement/301032) achievement.
+
 **Overwriting Forced Encounters**
 <br>
 You can overwrite forced encounters with random encounters to skip the overworld encounter. This is most useful on the path to Darunia, the first encounter on the path to the 3-eye rock palace (wait on the desert tile that the flute block as on), and the entrance between the graveyard and death valley.
@@ -155,11 +162,11 @@ You can overwrite forced encounters with random encounters to skip the overworld
 
 ## Playthrough
 > [!TIP]
-> You can kill as many enemies as you like here, so long as your total XP does not exceed 200. If it gets close, stop killing enemies or save/continue to reset your XP.
+> You can kill as many enemies as you like here, so long as your total EXP does not exceed 200. If it gets close, stop killing enemies or save/continue to reset your EXP or purposefully get pushed offscreen by EXP-removing enemies.
 
 Here is a table from RedCandle that tells how many hits each boss takes to kill at 1 attack:
 
-| Boss | HP | XP | Hits for Atk 1 |
+| Boss | HP | EXP | Hits for Atk 1 |
 | ---: | :---: | :---: | :---: | 
 | Horsehead | 32 | 50 | 16 |
 | Helmethead | 48 | 200 | 24 |
@@ -180,7 +187,9 @@ Here is a table from RedCandle that tells how many hits each boss takes to kill 
 
 4. Visit Bagu in the forest near the Moruge Swamp to receive permission to cross the river in Saria
 
-5. Obtain the hammer in Death Mountain (recommend quit out after obtaining)
+5. Obtain the hammer in Death Mountain (recommend quit out after obtaining).
+> [!TIP]
+>The forest patch can be used to farm fairies, while the cave with skeleton fishes can be used to cleanse EXP. Both of those are adjoined.
 
 6. Obtain the medicine in the cave in the Moruge Swamp
 
@@ -290,5 +299,7 @@ Stand here to drain xp <br>
 Defeating Thunderbird is very tedious and requires you to do it without being hit. When you enter Thunderbird's room, immediately run to the right side of the room--this is almost a safe spot. Wait for Thunderbird to reach his max height, then start running to the other side of the room. You can get 2-3 attacks while he is low. Once he reaches his peak height again at the other side of the room, turn around and repeat. His swoops will resemble a pendulum pattern, leaving him vulnerable in the center of the room. Thunderbird has 2 types of fireballs--ones that drop behind him and ones that drop in front. Normally the ones that drop in front will move as quickly as Thunderbird and will not be a threat in the center as long as you move away and attack at the same distance, but they will be a threat when you are turning around. Make sure none are coming at you while you stand in the corner and wait for a moment to turn around. Finally, if you get out of cycle, wait in the right corner of the room again just like the beginning to reset. One hit from him will kill Link, so this will require perfection for 96 total hits.
 
 When Thunderbird is defeated he will give you 1,000 exp which you cannot afford to take. As soon as the final hit is dealt to Thunderbird, immediately maneuver to the middle of the room and await the key drop. Depending on how much exp you previously gained (hopefully near zero) you will have to cancel either one or two upgrades before stabbing the key and IMMEDIATELY pausing so you can quit out. If you wait a bit too long until 700 Exp has been absorbed, you will not be able to quit out and will have to defeat Thunderbird again. Trust me, you do not want this. It's not especially difficult to do this, but it will be something that you must be prepared for after a grueling battle.  Practicing with a save state is probably worth it just so you don't blow it when it matters.
+ >[!NOTE]
+Hitting the key midair is not needed. It can be safely collected on the floor.
 
 28. After quitting out, select Continue and traverse the Great Palace again to reach Dark Link. Fortunately, this fight is not too difficult as Link can crouch on the far left side of the screen and stab Dark Link successfully. Sometimes Dark Link will jump onto Link and damage him which is unfortunate, but fairly often he will go entire fights without doing that. Dark Link only takes 8 hits regardless of your attack level. Defeat him and you will have earned one of the most difficult badges on RetroAchievements. Congratulations!
