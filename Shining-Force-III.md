@@ -105,7 +105,7 @@ _Promote Pendolf to the Penguin Professor class_
 
 # Walkthrough
 
-I've created a google sheet you can use as a checklist. TODO add link. The walkthrough will go over the same info, calling out specific achievements as we go. If you prefer a condensed version feel free to go off the sheet, you won't miss anything.
+I've created a google sheet you can use as a [checklist](https://docs.google.com/spreadsheets/d/1p3pB_bFoU3_xRNdS1vVakMQXHkSx5YO1XfLhFMvyW6M/edit?gid=2125523056#gid=2125523056) The walkthrough will go over the same info, calling out specific achievements as we go. If you prefer a condensed version feel free to go off the sheet, you won't miss anything.
 
 ## Scenario 1 - Chapter 1
 
@@ -2057,7 +2057,7 @@ _[Premium Disc] Defeat Darksol_
 
 ## Scenario 3 - The Runback
 
-The only thing left to do now is get the promotion achievements for Edmund and Jade. Start a new game using the scenario 3 disc and choose not to use your existing save. You'll start with Edmund in your party and can promote him whenever appropiate. When you reach the final chapter Jade will be part of Medion's roster. Do a quick run through the hero test and give him his promotion.
+The only thing left to do now is get the promotion achievements for Edmund and Jade. Start a new game using the scenario 3 disc and choose not to use your existing save. You'll start with Edmund in your party and can promote him whenever appropiate. When you reach the final chapter Jade will be part of Medion's roster. Do a quick run through the hero test, give him his promotion and you're all done.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139954.png">
 
