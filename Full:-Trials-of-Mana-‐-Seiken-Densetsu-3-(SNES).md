@@ -14,7 +14,7 @@
 
 <big><pre>
 🚩 **This guide contains spoilers!**
-There is also a [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES)) which is spoiler free and only covers what you need to know to avoid missing achievements.
+There is also a [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES)) which is spoiler free.
 </pre></big>
 
 
