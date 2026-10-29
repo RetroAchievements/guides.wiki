@@ -12,6 +12,10 @@
 | **Hardest achievement of the set**        | [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) |
 | **Guide Author**                          | [Lakeyzer](https://retroachievements.org/user/Lakeyzer)                            |
 
+<big><pre>
+There is also a [Full Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES))
+</pre></big>
+
 # Contents
 
 - [Introduction](#introduction)
@@ -32,7 +36,8 @@ The series started on the Game Boy with _Seiken Densetsu_ (1991), released in th
 
 # About This Guide
 
-This guide is to help new players limit the number of playthroughs they need to master the game, without giving too many spoilers. I won't go over every achievement and this won't be a guide on how to play the game, there are tons of those out there.
+This guide is to help new players limit the number of playthroughs they need to master the game, without giving too many spoilers. I won't go over every achievement and this won't be a guide on how to play the game. If you rather have walkthrough, there is also a [Full Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES)).
+
 If you've never played the game, the achievement list can be a little overwhelming, at least it was for me. None of the achievements are listed as _missable_, but some actually are, and if you just play the game with the idea that you can master it later, you're in for a rough surprise. The game already requires at least 3 full playthroughs to master (probably more for most), but if you make certain choices you may have to do several more.
 Therefore this guide is a small (almost) **spoiler free** introduction so you can play the game carefree, with the option to master it in the least number of playthroughs.
 
