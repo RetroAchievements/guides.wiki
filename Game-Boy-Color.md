@@ -17,7 +17,7 @@ List of Guides (Alphabetical)
 |One Piece: Yume no Luffy Kaizokudan Tanjou!|[Full](One-Piece-Yume-no-Luffy-Kaizokudan-Tanjou-(Game-Boy-Color))|[15449](https://retroachievements.org/game/15449)|
 |Pokémon Crystal|[Full](Pokemon-Crystal-(Game-Boy-Color))|[810](https://retroachievements.org/game/810)
 |Pokémon Pinball|[Full](Pokemon-Pinball-(Game-Boy-Color))|[725](https://retroachievements.org/game/725)
-|Pokémon Trading Card Game 2: The Invasion of Team GR!|[Full](Pokémon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!)|[3692](https://retroachievements.org/game/3692)
+|Pokémon Trading Card Game 2: The Invasion of Team GR!|[Full](Pokémon-Trading-Card-Game-2%3A-The-Invasion-of-Team-GR!)|[3692](https://retroachievements.org/game/3692)
 |Top Gear Pocket 2|[Full](Top-Gear-Pocket-2-(Game-Boy-Color))|[13182](https://retroachievements.org/game/13182)
 |Wario Land II|[Full](Wario-Land-II-(Game-Boy-Color))|[14221](https://retroachievements.org/game/14221)
 |Wendy: Every Witch Way|[Full](Wendy-Every-Witch-Way-(Game-Boy-Color))|[9725](https://retroachievements.org/game/9725)
