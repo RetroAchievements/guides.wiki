@@ -2,7 +2,7 @@
 
 <img align="left" height="295" src="https://assets-prd.ignimgs.com/2022/02/14/seiken3-sq-1644878408273.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80">
 
-| Trials of Mana (SNES)                     |                                                                                    |
+| Trials of Mana (SNES)                     | Missable Guide                                                                     |
 | :---------------------------------------- | :--------------------------------------------------------------------------------- |
 | **Set Difficulty**                        | 4-5                                                                                |
 | **Approximate time to master**            | 50-60 Hours                                                                        |
@@ -36,7 +36,7 @@ This guide is to help new players limit the number of playthroughs they need to 
 If you've never played the game, the achievement list can be a little overwhelming, at least it was for me. None of the achievements are listed as _missable_, but some actually are, and if you just play the game with the idea that you can master it later, you're in for a rough surprise. The game already requires at least 3 full playthroughs to master (probably more for most), but if you make certain choices you may have to do several more.
 Therefore this guide is a small (almost) **spoiler free** introduction so you can play the game carefree, with the option to master it in the least number of playthroughs.
 
-> ⚠️ **Disclaimer:** At the time of writing I haven't mastered the game yet, I completed 1 run. Along the way I made some choices that force me into extra playthroughs, and I wrote this guide so you don't make the same mistakes. Some of the advice, like the Hybrid Route, is based on planning rather than a finished mastery, so if you spot something that's off, please let me know!
+> ⚠️ **Disclaimer:** At the time of writing I haven't mastered the game yet, I completed 1 run. Along the way I made some choices that force me into extra playthroughs, and I wrote this guide so you don't make the same mistakes. If you spot something that's off, please let me know!
 
 # Character Combinations
 
@@ -92,7 +92,7 @@ This one is technically missable. If you don't bring Lise on a run without Hawke
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726720.png">
 
 <big><pre>
-[Love Triangle! (5)](https://retroachievements.org/achievement/29266)
+[Love Triangle (5)](https://retroachievements.org/achievement/29266)
 _With Lise in the party but without Hawkeye, witness a kiss_
 </pre></big>
 
@@ -175,26 +175,42 @@ Have Duran the Fighter embrace the path of greed, glory, and Darkness as a Gladi
 
 ## Limiting Playthroughs
 
-It is possible to get all of these achievements in only 3 runs, but it's probably safer to take a little longer. You have 3 routes you can take here: the fast and difficult one, the easier and time-consuming one, or my experimental hybrid route.
+It is possible to get all of these achievements in only 3 runs, but it's probably safer to take a little longer. You have 3 routes you can take here: the fast and difficult one, the easier and time-consuming one, or my hybrid route.
 
 ### Fast and Difficult
+
 
 Don't change classes the first chance you get, which is at level 18. Changing classes makes your characters more powerful, so the middle part of the game will be a lot more difficult if you don't make the change.
 You will then change classes at level 38 to get all achievements for 3 characters in a single run.
 You can of course change classes at level 18 and reset, to unlock those first achievements already. Do this twice, once for each class. You will need to change and reset a few times at level 38 anyway to get all achievements.
 
-You can try this route without any risk. If it gets too difficult, you can make the switch to the [easier route](#easy-and-time-consuming) at any time.
+> 🚩 **I strongly recommend against this route.** It costs you more than replaying levels 18 to 38:
+
+- **The game gets much harder.** Your characters stay in their weak starting class while the enemies keep getting stronger.
+- **Your stats hit their maximum.** A starting class can only take 36 more stat points before every stat is maxed. From level 1 to 38 you level up 37 times, so by level 38 every stat is maxed, including the ones you don't need. Your main stat also stops at the starting class maximum, for example Strength 12 for Duran or Intelligence 12 for Angela.
+- **You waste stat points.** When you change class, every stat that's below the maximum of your old class is raised to that maximum for free. If you change at level 18, you've only spent 17 points, so you get the remaining 19 for free and can spend your next level ups on the stats that matter. If you wait until level 38, you'll have spent all those points yourself.
+
+If you still want to try it and it gets too difficult, you can switch to the [easier route](#easy-and-time-consuming), as long as you kept a save from right before the level 18 class change.
 
 ### Easy and Time Consuming
 
-If playing the middle part of the game without the class change seems too difficult, you can choose a different solution.
-Right before you change classes, copy your save file (_you can simply save to a different slot when saving the game_). In one save you change classes and finish the rest of the game. In the other save you change into the other classes and replay the middle part of the game until level 38, where you make the second class changes.
+The trick is to make a copy of your save right before the first class change. To copy your save, simply save to a different slot.
 
-### Experimental: The Hybrid Route
+1. Right before the level 18 class change, save to a second slot.
+2. On your main save, choose the classes you'd like to finish the game with.
+3. Continue playing on your main save.
+4. At level 38, save, and change all three characters into one of their two classes. Then reset and change them all into the other class. Make sure you end with the classes you want to continue with.
+5. Finish the game on your main save.
+6. Load the copy, choose the other class for every character and play from level 18 to 38 again.
+7. At level 38, change into both classes again, resetting in between.
 
-Technically it is possible to change class at level 18 on your first run, as long as you bring all 3 characters along on your subsequent runs. This can make your first playthrough a lot easier and it saves you a lot of time. If you then take the fast route on your later runs, you can even change class on 1 of the characters, making the difficulty of the fast route slightly lower.
+With this route you replay levels 18 to 38 once per playthrough, so three times in total, unless you use the [Hybrid Route](#the-hybrid-route).
 
-Here is a possible example that allows you to change class right away in your first run. <br/> Be mindful though, I haven't tested this fully myself, so it can still be quite hard to play the middle part of the game on the second and third runs.
+### The Hybrid Route
+
+You can change classes at level 18 in your first run, as long as you bring all 3 characters along on your later runs. They can then pick the path they didn't choose earlier. This makes your first playthrough a lot easier and saves you a whole replay of the middle part of the game.
+
+Here is a setup that allows you to change classes right away in your first run:
 
 <pre>
 1. Kevin - Carlie  - Lise
@@ -202,31 +218,30 @@ Here is a possible example that allows you to change class right away in your fi
 3. Lise  - Hawkeye - Kevin
 </pre>
 
-All of the characters from your first run return in a later run, where they can pick the path not chosen earlier.<br/>
-This setup gives you a healer every run, and you bring Lise twice, so you won't miss [Love Triangle! (5)](https://retroachievements.org/achievement/29266).
+All of the characters from your first run return in a later run, where they pick the other path.<br/>
+This setup gives you a healer every run, and you bring Lise twice, so you won't miss [Love Triangle (5)](https://retroachievements.org/achievement/29266).
 
 #### Recommended Choices
 
 |  Run  | Position | Character | Level 18           | Level 38                                      |
 | :---: | :------- | :-------- | :----------------- | :-------------------------------------------- |
-| **1** | _First_  | Kevin     | Bashkar (Dark)     | Dervish / Death Hand                          |
+| **1** | _Lead_   | Kevin     | Bashkar (Dark)     | Death Hand / Dervish                          |
 |       | _Second_ | Carlie    | Priestess (Light)  | Bishop / Sage                                 |
 |       | _Third_  | Lise      | Rune Maiden (Dark) | Dragon Master / Fenrir Knight                 |
-| **2** | _First_  | Duran     | _Hold_             | Paladin / Lord / Sword Master / Duelist       |
-|       | _Second_ | Angela    | _Hold_             | Grand Divina / Archmage / Rune Master / Magus |
+| **2** | _Lead_   | Duran     | _Copy save_        | Paladin / Lord / Sword Master / Duelist       |
+|       | _Second_ | Angela    | _Copy save_        | Grand Divina / Archmage / Rune Master / Magus |
 |       | _Third_  | Carlie    | Enchantress (Dark) | Necromancer / Evil Shaman                     |
-| **3** | _First_  | Lise      | Valkyrie (Light)   | Vanadis / Star Lancer                         |
-|       | _Second_ | Hawkeye   | _Hold_             | Wanderer / Rogue / Ninja Master / Nightblade  |
+| **3** | _Lead_   | Lise      | Valkyrie (Light)   | Vanadis / Star Lancer                         |
+|       | _Second_ | Hawkeye   | _Copy save_ or _Hold_ | Wanderer / Rogue / Ninja Master / Nightblade  |
 |       | _Third_  | Kevin     | Monk (Light)       | God Hand / Warrior Monk                       |
 
-_Hold_ means: skip the class change at level 18. Once the character reaches level 38, save (this can be done right before the class change area) and go through all four combinations, resetting in between:
+In your first run, simply take the classes in the table at level 18. At level 38, save, change everyone into one of their two classes, then reset and change them into the other one. Just to be safe, still copy your save right before the level 18 class change.
 
-1. Light → Light/Light, then reset
-2. Light → Light/Dark, then reset
-3. Dark → Dark/Light, then reset
-4. Dark → Dark/Dark
+_Copy save_ means: use the [easy route](#easy-and-time-consuming) for this character. Copy your save right before the level 18 class change, take one path on your main save and the other path on the copy, and replay the middle part of the game on the copy. Make sure Carlie, Lise and Kevin take the class from the table on your main save.
 
-Whatever you choose on your last try is the class you keep, so do your favourite one last.
+The exact classes for Kevin, Carlie and Lise are only a suggestion, as long as they take a different path in each of their two runs. I picked these to make sure you always have a healer in your team.
+
+> 💡 **Holding out in your third run:** in your third run, Hawkeye is the only character who still needs both paths. If you don't want to replay the middle part of the game at all, you can skip Hawkeye's class change at level 18 and do all four of his level 38 classes at once, resetting in between. I've tested holding out with one character myself, in a Kevin - Carlie - Angela run where Carlie didn't change classes until level 38. It was hard at times, but the bosses were never an issue. Keep the downsides of holding out in mind, see the warning under [Fast and Difficult](#fast-and-difficult).
 
 **Don't forget:** only the lead character plays their own prologue, and each prologue has an achievement. With this route Kevin, Duran and Lise are the leads, so start a quick new game with Carlie, Angela and Hawkeye as lead. You only need to play until the end of the prologue.
 
@@ -253,7 +268,7 @@ You can get the Gunpowder in two ways: buy it, or get it without paying. Each wa
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/726720.png">
 
 <big><pre>
-[Love Triangle! (5)](https://retroachievements.org/achievement/29266)
+[Love Triangle (5)](https://retroachievements.org/achievement/29266)
 _With Lise in the party but without Hawkeye, witness a kiss_
 </pre></big>
 
@@ -404,8 +419,8 @@ Kevin (lead) - Carlie - Lise
 This party keeps every route in this guide open, so you can start playing right away and decide later.
 
 - Carlie learns Heal Light without a class change, so you always have a healer.
-- Lise is in the party without Hawkeye, so [Love Triangle! (5)](https://retroachievements.org/achievement/29266) is taken care of in your first run.
-- When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#experimental-the-hybrid-route).
+- Lise is in the party without Hawkeye, so [Love Triangle (5)](https://retroachievements.org/achievement/29266) is taken care of in your first run.
+- When your characters reach level 18, **save to a second slot before changing classes**. With that save you can still take any route from [Limiting playthroughs](#limiting-playthroughs), including the [Hybrid Route](#the-hybrid-route).
 - Your next runs need Duran or Angela as lead, and Hawkeye or Lise as lead. On the Duran or Angela run, get [It's a Secret to Everybody (25)](https://retroachievements.org/achievement/29252) before you overwrite that save.
 - Only the lead plays their prologue. For the other prologue achievements, start a quick new game with each of the other characters as lead and play until the prologue ends.
 - Check the [Technically Missable Overview](#technically-missable-overview-46) to make sure you don't skip the early game missables.
