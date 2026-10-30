@@ -14,7 +14,7 @@
 
 <big><pre>
 🚩 **This guide contains spoilers!**
-There is also a [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES)) which is spoiler free.
+There is also a [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-%5Bm%5D-(SNES)) which is spoiler free.
 </pre></big>
 
 
@@ -42,7 +42,7 @@ The series started on the Game Boy with _Seiken Densetsu_ (1991), released in th
 
 # About This Guide
 
-This is a full RetroAchievements guide for Trials of Mana (Seiken Densetsu 3). If you follow along from start to finish, you're guaranteed not to miss anything and you can master the game in as few playthroughs as possible. Since this is a full guide, it is of course full of **spoilers**. If you prefer a guide without spoilers, there is also a  [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES)).
+This is a full RetroAchievements guide for Trials of Mana (Seiken Densetsu 3). If you follow along from start to finish, you're guaranteed not to miss anything and you can master the game in as few playthroughs as possible. Since this is a full guide, it is of course full of **spoilers**. If you prefer a guide without spoilers, there is also a  [Missable Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-%5Bm%5D-(SNES)).
 
 # Before You Start
 
