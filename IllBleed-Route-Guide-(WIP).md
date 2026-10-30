@@ -119,4 +119,4 @@
 
 scan 2 right side traps. if none, A
 if 1st pool, B
-if back pool, C
+if back pool, C.
