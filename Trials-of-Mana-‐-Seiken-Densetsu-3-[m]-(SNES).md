@@ -13,7 +13,7 @@
 | **Guide Author**                          | [Lakeyzer](https://retroachievements.org/user/Lakeyzer)                            |
 
 <big><pre>
-There is also a [Full Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-%E2%80%90-Full-(SNES))
+There is also a [Full Guide](https://github.com/RetroAchievements/guides/wiki/Trials-of-Mana-%E2%80%90-Seiken-Densetsu-3-(SNES))
 </pre></big>
 
 # Contents
