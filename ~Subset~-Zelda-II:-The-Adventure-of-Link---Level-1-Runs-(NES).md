@@ -59,7 +59,7 @@ abc9f94f97c712b22bcdd2c04ac9ecb8
 
 Patch is available at [https://github.com/RetroAchievements/RAPatches/blob/main/NES/Subset/10311-ZeldaII-Subset-Level1Runs.zip](https://github.com/RetroAchievements/RAPatches/blob/main/NES/Subset/10311-ZeldaII-Subset-Level1Runs.zip)
 
-[Xarnax Run demo VOD](https://www.twitch.tv/videos/804746294)
+[Xarnax Run demo VOD](https://www.twitch.tv/videos/804746294) | [Xarnax run (low restart, follows guide) playlist](https://www.youtube.com/playlist?list=PLT02dWiMco7Q)
 
 [Visual aid on Google Sheets](https://docs.google.com/spreadsheets/d/1OmQey7WekRzMivoDa8Y2wNx2Ghl-1B8zxMe55EtJhSY/edit?usp=sharing) _(complete Xarnax run breakdown)_
 
