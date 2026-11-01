@@ -917,6 +917,13 @@ After collecting the Remote from the operator's room and re-entering the boss fi
 
 ***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314898.png">
+
+<big><pre>
+[Go To No. 1! (10)](https://retroachievements.org/achievement/284120)
+_Don't lose any of your Total Prize at the end of Stage 4_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318093.png">
 
 <big><pre>
@@ -1178,10 +1185,39 @@ Route A Video | Route B Video | Route C Video
 
 ***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318089.png">
 
+<big><pre>
+[The Screams and Scares of a few Ill Bleeders (3)](https://retroachievements.org/achievement/286873)
+_In 'Killerman' watch 3 people get brutally murdered_
+</pre></big>
 
+`MISSABLE`
 
+About halfway through level 5, you'll enter through a large door labelled "Stage No. 05", which is where this achievement can be earned. You'll know you're in the right room as you'll need to pass through a large yellow ringed tunnel that's trapped on every route. Towards the end of this room you'll receive a cutscene of a woman's voice somewhere above you as Killerman attacks her. Immediately after it ends, there will be a conveyor belt to your left that has multiple traps on it. Triggering a specific trap here will jumpscare you with a man falling from a drop off vent on to the belt and unlock the achievement. I have a video below for the exact spot to look out for, as well as having it marked off in the route guide.
 
+[Trap Location Video](https://youtu.be/4v2ngqCscIE)
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314911.png">
+
+<big><pre>
+[Murder Mistery (5)](https://retroachievements.org/achievement/284133)
+_Guess Who is the correct Killer and get the Bonus Prize in Stage 5_
+</pre></big>
+
+`MISSABLE`
+
+Towards the end of the level, you'll get a cutscene asking who you think the true identity of Killerman is. Choosing the incorrect answer will deduct money from your final score. I'll put who the correct answer is in the drop down below to avoid spoilers.
+
+<details>
+  <summary>Killerman Identity</summary>
+Killerman. That's right. Killerman's true identity is himself. Go figure.
+
+</details>
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314908.png">
 
@@ -1190,7 +1226,86 @@ Route A Video | Route B Video | Route C Video
 _Save Jorg_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318090.png">
+
+<big><pre>
+[Does it matter if it's one more dead body? (10)](https://retroachievements.org/achievement/286874)
+_In 'Killerman' find Jorg in less than 6 minutes_
+</pre></big>
+
+`MISSABLE`
+
+About halfway through the Morgue section of the level, Jorg will get kidnapped by a group of zombies. You need to follow a very specific path in order to rescue him. I will note that if you're following my route guide for the level, it is possible to collect everything past him getting kidnapped and still save him in time, but the timing is pretty tight. I'll list the fastest route to him in the drop down below, but this will also be covered in my route guide.
+
+<details>
+  <summary>Jorg Fastest Route</summary>
+* As soon as Jorg gets kidnapped, follow the linear route forward until you drop down on to a set of tracks.
+* Immediately turn left and follow the tracks forward. Take the 2nd right turn that you can, then turn left x2 when you can.
+* Follow the linear track path until you reach a large set of tracks with 2 carts ahead of you, and one a bit off to your left. Turn right past these carts, then drop off the tracks down into the stairwell area.
+* Follow the path until you reach a large square platform. There will be a path directly across from where you enter, and one to your right. Take the right path.
+* As soon as you take that right path, pay attention for a break in the railing. Drop off and immediately 180. Follow this path to Jorg.
+
+</details>
+
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317027.png">
+
+<big><pre>
+[Killerman (5)](https://retroachievements.org/achievement/286061)
+_Finish Stage 5 as Eriko_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317028.png">
+
+<big><pre>
+[Detective Kevin (5)](https://retroachievements.org/achievement/286062)
+_Finish Stage 5 as Kevin_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317029.png">
+
+<big><pre>
+[Consultant Michel (5)](https://retroachievements.org/achievement/286063)
+_Finish Stage 5 as Michel_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317030.png">
+
+<big><pre>
+[Constable Randy (5)](https://retroachievements.org/achievement/286064)
+_Finish Stage 5 as Randy_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317031.png">
+
+<big><pre>
+[Ugaaa?? (5)](https://retroachievements.org/achievement/286065)
+_Finish Stage 5 as Brainless Randy_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314899.png">
+
+<big><pre>
+[Destroy ... One by One (10)](https://retroachievements.org/achievement/284121)
+_Win the 50.000 Dollars Total Prize in Stage 5_
+</pre></big>
+
+`MISSABLE`
+
+While stage 5 is extremely linear and easy to complete, the cash prize can be rather annoying to earn if you're unlucky. The reason for this is every level prior to this one gave you the opportunity to heal up before triggering the goal. This level ends immediately after defeating the Killerman and you cannot heal during combat, so you essentially need to have a near perfect fight against him. There's thankfully a save point right before his arena, and the fight itself isn't too difficult to learn, it's just easy to make a mistake that can cost you another attempt. My biggest advice for fighting him is to obviously use the shotgun, and always wait for him to attack first. Dodge the attack and quickly get a shot or 2 off if you know it's safe. Play it slow, play it careful.
+
+
+
+
+
+
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314910.png">
 
@@ -1245,20 +1360,10 @@ _Max Upgrade Jorg_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314898.png">
 
-<big><pre>
-[Go To No. 1! (10)](https://retroachievements.org/achievement/284120)
-_Don't lose any of your Total Prize at the end of Stage 4_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314899.png">
 
-<big><pre>
-[Destroy ... One by One (10)](https://retroachievements.org/achievement/284121)
-_Win the 50.000 Dollars Total Prize in Stage 5_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314900.png">
@@ -1275,12 +1380,7 @@ _Win the 300.000 Dollars Total Prize in Stage 6_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314911.png">
 
-<big><pre>
-[Murder Mistery (5)](https://retroachievements.org/achievement/284133)
-_Guess Who is the correct Killer and get the Bonus Prize in Stage 5_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/314912.png">
@@ -1329,44 +1429,7 @@ _Finish Stage 6_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317027.png">
 
-<big><pre>
-[Killerman (5)](https://retroachievements.org/achievement/286061)
-_Finish Stage 5 as Eriko_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317028.png">
-
-<big><pre>
-[Detective Kevin (5)](https://retroachievements.org/achievement/286062)
-_Finish Stage 5 as Kevin_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317029.png">
-
-<big><pre>
-[Consultant Michel (5)](https://retroachievements.org/achievement/286063)
-_Finish Stage 5 as Michel_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317030.png">
-
-<big><pre>
-[Constable Randy (5)](https://retroachievements.org/achievement/286064)
-_Finish Stage 5 as Randy_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/317031.png">
-
-<big><pre>
-[Ugaaa?? (5)](https://retroachievements.org/achievement/286065)
-_Finish Stage 5 as Brainless Randy_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318077.png">
@@ -1417,20 +1480,10 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318089.png">
 
-<big><pre>
-[The Screams and Scares of a few Ill Bleeders (3)](https://retroachievements.org/achievement/286873)
-_In 'Killerman' watch 3 people get brutally murdered_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318090.png">
 
-<big><pre>
-[Does it matter if it's one more dead body? (10)](https://retroachievements.org/achievement/286874)
-_In 'Killerman' find Jorg in less than 6 minutes_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318091.png">
