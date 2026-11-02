@@ -8,10 +8,10 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|/10|
+|Set Difficulty|5/10|
 |Approximate time to master|20-30 hours.|
-|Minimum numbers of playthroughs needed|3(?)|
-|Number of missable achievements||
+|Minimum numbers of playthroughs needed|2.5 utilizing back up saves. 3 if not.|
+|Number of missable achievements|Almost every single achievement is missable.|
 |Does difficulty affect achievements?|No difficulty options.|
 
 &nbsp;
