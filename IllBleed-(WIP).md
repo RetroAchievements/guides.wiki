@@ -1209,7 +1209,7 @@ _Guess Who is the correct Killer and get the Bonus Prize in Stage 5_
 
 `MISSABLE`
 
-Towards the end of the level, you'll get a cutscene asking who you think the true identity of Killerman is. Choosing the incorrect answer will deduct money from your final score. I'll put who the correct answer is in the drop down below to avoid spoilers.
+Towards the end of the level, you'll get a cutscene asking who you think the true identity of Killerman is. Choosing the incorrect answer will deduct money from your final score. I'll put who the correct answer is in the drop down below to avoid spoilers. It's also worth noting that getting the million dollar cash prize for solving the true identity is only possible if you rescue Jorg. I don't know if that voids the achievement or not, though.
 
 <details>
   <summary>Killerman Identity</summary>
@@ -1297,7 +1297,7 @@ _Win the 50.000 Dollars Total Prize in Stage 5_
 
 `MISSABLE`
 
-While stage 5 is extremely linear and easy to complete, the cash prize can be rather annoying to earn if you're unlucky. The reason for this is every level prior to this one gave you the opportunity to heal up before triggering the goal. This level ends immediately after defeating the Killerman and you cannot heal during combat, so you essentially need to have a near perfect fight against him. There's thankfully a save point right before his arena, and the fight itself isn't too difficult to learn, it's just easy to make a mistake that can cost you another attempt. My biggest advice for fighting him is to obviously use the shotgun, and always wait for him to attack first. Dodge the attack and quickly get a shot or 2 off if you know it's safe. Play it slow, play it careful.
+While stage 5 is extremely linear and easy to complete, the cash prize can be rather annoying to earn if you're unlucky. The reason for this is every level prior to this one gave you the opportunity to heal up before triggering the goal. This level ends immediately after defeating the Killerman and you cannot heal during combat, so you essentially need to have a near perfect fight against him. There's thankfully a save point right before his arena, and the fight itself isn't too difficult to learn, it's just easy to make a mistake that can cost you another attempt. The biggest thing to keep in mind during his fight is you will need to dodge most of his attacks by running. Dodging too many times will quickly cause your heart rate to spike, causing you to fail the final requirements. I found that his best attack was the big laser that he charges up. You could easily get 3 point blank shots on him during this, then dodge away.
 
 
 
@@ -1351,7 +1351,7 @@ _Max Upgrade Jorg_
 |Kevin|4x Iron Heart, 4x Biobody, 4x Artificial Brain, 9x Artificial Plasma|$580,000|
 |Michel|3x Iron Heart, 6x Biobody, 2x Artificial Brain, 9x Artificial Plasma|$530,000|
 |Randy|6x Iron Heart, 1x Biobody, 7x Artificial Brain, 9x Artificial Plasma|$670,000|
-|Jorg|||
+|Jorg|||2x Iron Heart, 4x Biobody, 2x Artificial Brain, 9x Artificial Plasma|$440,000
 
     
 
