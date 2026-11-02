@@ -76,7 +76,7 @@
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||TRAP: halfway point of large tunnel as soon as you enter|TRAP: front of large tunnel as soon as you enter|TRAP: halfway point of large tunnel as soon as you enter|
+||TRAP: frthest point of large tunnel as soon as you enter. This one can be tricky to tag|TRAP: front of large tunnel as soon as you enter|TRAP: halfway point of large tunnel as soon as you enter|
 ||TRAP: stairs on left as soon as you exit tunnel|TRAP: the generator to your immediate right as you exit the tunnel|TRAP: cart left side after stairs|
 ||TRAP: when you turn a corner and see multiple tracks on your left, be careful. Scan the 3rd gray pillar to your right from where the tracks start|TRAP: cart left side after stairs|TRAP: when you turn a corner and see multiple tracks on your left, stop. Scan the 2nd gray pillar to your right from where the tracks start|
 ||TRAP (2): after the cutscene of the 2nd victim, scan the track below 2nd to last drop off shaft + last generator on your right|TRAP: when you turn a corner and see multiple tracks on your left, stop. Scan the 1st gray pillar to your right from where the tracks start|TRAP: turn the corner from the previous trap. Scan the 2nd set of generators on the right|
