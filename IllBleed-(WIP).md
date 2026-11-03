@@ -1248,7 +1248,6 @@ About halfway through the Morgue section of the level, Jorg will get kidnapped b
 * Follow the path until you reach a large square platform. There will be a path directly across from where you enter, and one to your right. Take the right path.
 &nbsp;
 * As soon as you take that right path, pay attention for a break in the railing. Drop off and immediately 180. Follow this path to Jorg.
-
 </details>
 
 ***
