@@ -1240,9 +1240,13 @@ About halfway through the Morgue section of the level, Jorg will get kidnapped b
 <details>
   <summary>Jorg Fastest Route</summary>
 * As soon as Jorg gets kidnapped, follow the linear route forward until you drop down on to a set of tracks.
+&nbsp;
 * Immediately turn left and follow the tracks forward. Take the 2nd right turn that you can, then turn left x2 when you can.
+&nbsp;
 * Follow the linear track path until you reach a large set of tracks with 2 carts ahead of you, and one a bit off to your left. Turn right past these carts, then drop off the tracks down into the stairwell area.
+&nbsp;
 * Follow the path until you reach a large square platform. There will be a path directly across from where you enter, and one to your right. Take the right path.
+&nbsp;
 * As soon as you take that right path, pay attention for a break in the railing. Drop off and immediately 180. Follow this path to Jorg.
 
 </details>
