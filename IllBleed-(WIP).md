@@ -1302,6 +1302,8 @@ _Win the 50.000 Dollars Total Prize in Stage 5_
 
 While stage 5 is extremely linear and easy to complete, the cash prize can be rather annoying to earn if you're unlucky. The reason for this is every level prior to this one gave you the opportunity to heal up before triggering the goal. This level ends immediately after defeating the Killerman and you cannot heal during combat, so you essentially need to have a near perfect fight against him. There's thankfully a save point right before his arena, and the fight itself isn't too difficult to learn, it's just easy to make a mistake that can cost you another attempt. The biggest thing to keep in mind during his fight is you will need to dodge most of his attacks by running. Dodging too many times will quickly cause your heart rate to spike, causing you to fail the final requirements. I found that his best attack was the big laser that he charges up. You could easily get 3 point blank shots on him during this, then dodge away.
 
+Before starting, I recommend buying your usual suspects by this point. 3 Salad, 3 Gauze, 3 Relaxation CDs, and 1-2 Injections should be plenty for this one.
+
 ***
 
 * Clear time: 50 minutes or less
