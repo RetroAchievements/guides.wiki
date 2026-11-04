@@ -1451,6 +1451,17 @@ Before starting, I recommend buying your usual suspects by this point. 3 Salad, 
 
 ***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318091.png">
+
+<big><pre>
+[YOU'RE TOO SLOW! (10)](https://retroachievements.org/achievement/286875)
+_In 'Toy Hunter: Cork goes to Hell' defeat Zodick the Hellhog without getting hit_
+</pre></big>
+
+`MISSABLE`
+
+Zodick is thankfully an extremely easy boss to no hit. He has 3 attacks and 2 of them you can never see in the fight if you keep your distance. 
+
 
 
 
@@ -1638,12 +1649,7 @@ _Defeat the Bullstinger_
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318091.png">
 
-<big><pre>
-[YOU'RE TOO SLOW! (10)](https://retroachievements.org/achievement/286875)
-_In 'Toy Hunter: Cork goes to Hell' defeat Zodick the Hellhog without getting hit_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/318092.png">
