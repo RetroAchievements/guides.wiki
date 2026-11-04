@@ -8,6 +8,7 @@
 |All Routes|A|B|C|
 |HORROR MONITOR + WEAPON: Run up to the pink Horror Monitor signs across from where you spawn and interact with both for the Monitor and the Handgun||||
 |ENEMY + KEY ITEM: Interact with the ticket booth to start a fight. After winning/escaping, interact with the booth again for Entrance Ticket||||
+|STORY: triggers automatically in the wooden hallway after using the ticket||||
 |COLLECTIBLE: Interact with the ticket booth after transforming into Cork to find Cork's Notes||||
 
 ### Board Game Room
@@ -84,5 +85,73 @@
 |ITEM: almost immediately after the previous traps will be an open cell. The crate inside has a Gaboie||||
 |ITEM: continue on and you'll spot another open cell on your left. The crate inside has a Biobody||||
 |TRAP (2) + ITEM: exit the jail cell and scan the immediate next 2 cells on the left for traps. The next open cell on the right has Artificial Plasma||||
+
+### Courtroom
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|STORY: in front of the judge stand where the police badge logo is||||
+
+### Bloody Jail Cells
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: the bars of the 6th jail cell in the area, just before the police officer||||
+|STORY: after entering the cell where the officer is, you'll go through a hole in the cell and spot a rocket to your right. The rocket contains the scene||||
+|TRAP: the barrel of gas immediately after the rocket ship. You need to interact with it to trigger it||||
+|ITEM: continue through the holes in between the jail cells but don't exit through the final cell's door. Search the crates in that cell for a Gauze Wrap||||
+|TRAP + ITEM: exit the cell and wrap left. Enter the first cell on the right. The gas barrel is trapped and the crate contains a Gaboie||||
+|STORY + KEY ITEM: the sentient gas in the next cell over triggers the scene. Interact with him afterwards to obtain Gasoline||||
+|STORY: return to the rocket and use the Gasoline on it||||
+
+### Torture Room
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|TRAP: the guillotine in the 2nd room||||
+|TRAP: the electric chair in the 3rd room||||
+|STORY: the noose in the 4th room||||
+|ITEM: as soon as you drop from the noose, turn right and search the wheelbarrows for Nitroglycerin||||
+
+### Sewer
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: as soon as you enter the water, take the first left you can, then turn left again. Search the large crate for an Iron Heart||||
+|ITEM: head back to the first channel of water and continue forward. Take the next left you can and go straight until you hit a wall. Turn right and search the large crate for Artificial Plasma||||
+|TRAP: turn around from the previous item and walk up the stone ledge you entered from. Scan the water directly ahead of you||||
+|STORY (2) + KEY ITEM: the first scene triggers halfway across the stone bridge. Afterwards, interact with Protedon for Protedon Chip and the 2nd scene. I don't know if these count as story scenes, but I added them just in case||||
+
+### City Streets 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|ITEM: as soon as you enter, walk forward and look right to spot 2 large barrels. Go behind them and into the tucked away back room. Search the top corner of the bed for Steak Dinner||||
+|ENEMY: as you run through the streets, you'll spot a sign warning you about ghosts. If you 180 from that sign, you'll see a building labelled "Baradoc Music". The encounter is in front of the stairs||||
+|ITEM (2): facing that same sign about ghosts, run past it into the alley. Search the crates on your left for Biobody, then the trash can at the very end for Gabolie||||
+|ITEM: return to the sign about ghosts and you should spot an orange building with a large doorway on your left. Go in and search the door for Artificial Plasma||||
+|ITEM: continue past the orange building and you'll come to a large staircase going down. To the left of the ramp is a platform that wraps to the left. Follow that platform and enter the gated basketball court. Search behind the large barrels to the back right for an Amazon||||
+|ITEM: return to the large staircase and go down. Turn left and you should spot a white van near a pile of barrels. Search the back of the van for Relaxation CD||||
+|STORY (2): return to where the enemy location was and go up the staircase here. Interact with the 1st broken window on your left to trigger a scene. Afterwards, use the Potedon Chip on the rocket for another||||
+
+### Church 2
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|STORY: look over the railing at the dead boy||||
+
+### Hell
+
+|   |   |   |   |
+|:--|:--|:--|:--|
+|All Routes|A|B|C|
+|STORY: triggers automatically when you enter Zodic's arena||||
+|STORY: triggers automatically after defeating Zodic||||
 
 </details>
