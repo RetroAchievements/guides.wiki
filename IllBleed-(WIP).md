@@ -236,6 +236,7 @@ You can easily determine your route for this level in the first hallway of the h
 ||TRAP: last door on right side before bend|TRAP: 1st door on left side (smell sense)|TRAP: left-side wall light immediately after previous door|
 ||TRAP: left-side wall light after bend|TRAP: 2nd door on left side||
 |||TRAP: right-side wall light after bend||
+
 ### Laundry
 
 |   |   |   |   |
@@ -245,7 +246,7 @@ You can easily determine your route for this level in the first hallway of the h
 ||ITEM: Bandage in right lockers|ITEM: Bandage in right-most lockers|ITEM: Bandage in left-most lockers|
 ||ITEM: Calculator in lockers to direct right of the entry door|ITEM: Calculator in lockers to direct right of the entry door|ITEM: Calculator in lockers to direct right of the entry door|
 ||TRAP: 2nd broken mirror on left side of sink room|TRAP: fire alarm on left side of sink room|TRAP (2): 1st broken mirror on left side of sink room, and fire alarm right next to it|
-||TRAP: 2nd bloody sink from the left on right side of sink room|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|
+||TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|TRAP + ITEM: 2nd bloody sink from the left on right side of sink room is trapped. Hassy in left-most sink|
 ||TRAP: dead guy on right side of shower room|TRAP: dead guy on right side of shower room|TRAP: dead guy on right side of shower room|
 ||TRAP: last shower on left side of shower room|TRAP: shower 2 to the left of dead guy|TRAP: 3rd shower from the right in center of shower room|
 |||TRAP: broken mirror immediately after bend in shower room||
@@ -259,13 +260,7 @@ You can easily determine your route for this level in the first hallway of the h
 ||ITEM: Item Sensor on 2nd tree right side (jump up to reach it)|ITEM: Iron Heart on tree in center of courtyard|ITEM: Iron Heart on tree in center of courtyard|
 ||ITEM: Iron Heart on tree in center of courtyard|WEAPON: Homerun Bat in the courtyard fountain|WEAPON: Homerun Bat in the courtyard fountain|
 ||WEAPON: Homerun Bat in the courtyard fountain|TRAP: hay bale on far left side of courtyard (right of the fountain if you're facing it)|TRAP: hay bale on far left side of courtyard (right of the fountain if you're facing it)|
-
-### Dummyman Photo Booth 1 (EST: 5-8 min.)
-
-|   |   |   |   |
-|:--|:--|:--|:--|
-|All Routes|A|B|C|
-|ITEM (2): Nitroglycerin & Steak Dinner in lockers to the left of the photo booth||||
+||ITEM (2): Nitroglycerin & Steak Dinner in lockers to the left of the photo booth|ITEM (2): Nitroglycerin & Steak Dinner in lockers to the left of the photo booth|ITEM (2): Nitroglycerin & Steak Dinner in lockers to the left of the photo booth|
 
 ### Hallway 2
 
@@ -306,7 +301,7 @@ You can easily determine your route for this level in the first hallway of the h
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|ITEM: Coagulant in first door on your right||||
+||ITEM: Coagulant in first door on your right|ITEM: Coagulant in first door on your right|ITEM: Coagulant in first door on your right|
 ||||TRAP: debris on left side at end of hallway. Scan from a safe distance, it does a LOT of damage|
 
 ### Bedroom 1 (TV only trapped on A. C?)
@@ -329,7 +324,7 @@ You can easily determine your route for this level in the first hallway of the h
 ||ITEM: Deep Breaths in first door on your right|ITEM: Deep Breaths in first door on your right|ITEM: Deep Breaths in first door on your right|
 ||TRAP: Corpse in the middle of the hall|TRAP: Corpse in the middle of the hall|TRAP: Corpse in the middle of the hall|
 ||TRAP: 2nd door after the corpse|ITEM: Hassy in debris on right side at end of hall|TRAP: 2nd door after the corpse|
-||||ITEM: Hassy in debris on right side at end of hall|
+||ITEM: Hassy in debris on right side at end of hall||ITEM: Hassy in debris on right side at end of hall|
 
 ### Office
 
@@ -388,9 +383,7 @@ You can easily determine your route for this level in the first hallway of the h
 ||ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|
 ||ENEMY: ceiling light before the bend. Unavoidable|ENEMY: ceiling light before the bend. Unavoidable|TRAP: 3rd door on left side|
 ||TRAP: last door on the left before the bend|TRAP: right-side wall light immediately after enemy encounter|TRAP: 4th door on right side (immediately after previous trap)|
-||TRAP: last door on the left before the bend|TRAP: last door on the left before the bend|ENEMY: ceiling light before the bend. Unavoidable|
-
-### Dummyman Photo Booth 2 (EST: 15-18 min.)
+|||TRAP: last door on the left before the bend|ENEMY: ceiling light before the bend. Unavoidable|
 
 ### Batting Room
 
