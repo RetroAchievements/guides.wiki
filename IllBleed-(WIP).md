@@ -8,33 +8,39 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|4.5/10|
-|Approximate time to master|20-30 hours.|
-|Minimum numbers of playthroughs needed|2.5 utilizing back up saves. 3 if not.|
+|Set Difficulty|5/10|
+|Approximate time to master|15-25 hours.|
+|Minimum numbers of playthroughs needed|3 utilizing back up saves. 5+ if not.|
 |Number of missable achievements|Almost every single achievement is missable.|
 |Does difficulty affect achievements?|No difficulty options.|
 
 &nbsp;
 
-> [!WARNING]
-> This guide is extremely exhaustive, covering anything and everything you could possibly want/need to know about IllBleed. Due to the nature of how I wrote this guide, it will contain many, many spoilers. If you wish to avoid that or enjoy the game at your own pace, feel free to do a blind playthrough without using this guide. Do note, however, that IllBleed has a lot of mechanics that are really not explained to the player, but expected for you to learn through trial & error. If this is your first time playing, or you're coming back after a long period and don't really remember the game, I highly recommend at least reading the **Game Basics** section below.
+# Using This Guide
+
+All achievements are listed in the order you can earn them for the most part. The order gets a little loose towards the end of your 1st playthrough, but by that point you'll have ~75% of them anyway.
+I try to avoid massive story spoilers, but due to the nature of this guide and how in depth I tried to be when writing it, that's not always possible. Use this guide at your own discretion.
 
 &nbsp;
 
 # Roadmap
 
 ### Step 1A: Locking In Your 1st Ending
-IllBleed contains 3 endings. 2 are possible on your first playthrough of the game, and the last is only possible on your 2nd runthrough. With that in mind, there's two ways you could go about this step. If you're looking to enjoy the game and not worry about how long it takes to Master, I suggest you avoid reading any more of this guide from here on out until you've finished your first run, then read step 1B of the roadmap.
+IllBleed contains 3 endings. 2 are possible on any playthrough of the game, and the last is only possible on your 2nd run through. With that in mind, there's two ways you could go about this step. If you're looking to enjoy the game and not worry about how long it takes to Master, I suggest you avoid reading any more of this guide from here on out until you've finished your first run, then read step 1B of the roadmap. If you're looking to finish this game in as few steps as possible, make sure you read Step 1B now.
 
 (POSSIBLE SPOILERS OR UNWANTED INFO FROM HERE ON OUT)
 
-Alternatively, if you want to finish it in as few playthroughs as possible, we're going to need to utilize our save files often. Every stage from stage 2 onward has an achievement for completing it with every character you could have unlocked at that point. The first issue here is that you can only complete levels once. You cannot replay them. The other issue is that one of these characters actually has two variants depending on how you rescue them, and you rescue them roughly halfway through the game. I recommend keeping a main save file for progression purposes, a back up save before entering each stage in case you need to restart the level for any reason or want to try for some of the misc. achievements, and a permanent back up save in a different port before you start Stage 3: Woodpuppets, which we'll reload after locking in our first ending. 
+### Step 1B: Upgrading Characters (Optional)
+While going through your first playthrough, make sure to collect every upgrade material (Iron Heart, Biobody, Artificial Brain, Artificial Plasma). I have them all listed in my text/video walkthroughs, so use those if you need to. Once you complete level 6, Toy Hunter: Cork Goes to Hell, you should have nearly 2 million dollars and enough upgrade materials to fully upgrade any one character besides Randy. I recommend scrolling down to the achievement section for upgrading characters for more info on how to proceed.
 
-### Step 1B: Getting Your 2nd Ending (Optional)
-With our 1st ending out of the way, we have two paths we can take. The 3-4 playthrough route, or the 2.5 playthrough route. If you made a save before Stage 3, now is when you'll reload it and rescue whichever version of Randy you didn't on your 1st run, unlock his level completion achievements, and choose a different final boss from the 3 options. If you decided to play blind and didn't maintain back up saves, you'll have to do another complete run for Randy's achievements. I also recommend using this step and the next to clean up any misc. level achievements as you'll have a better understanding on where to maintain back up saves if you aren't following this guide to the letter.
+### Step 2A: 2nd Playthrough / Bad Ending + Fully Upgrading Randy
+If you were following the guide, you likely earned the Good Ending on your first run. For your 2nd playthrough, make sure you use your cleared save file (the text will be green) and play through the game until the 1st save location in level 3, Woodpuppets. We're going to make a back up save here. Save Randy with his brain, max out his upgrades, then reload the save.
 
-### Step 2: True Ending
-By this point, the True Ending should be one of, if not the only achievement left. This playthrough should be quick and easy, though, as we don't need to worry about anything but meeting the True Ending requirement, which will be detailed in the respective section, as I mentioned.
+### Step 2B: Finish Playthrough 2 With Brainless Randy
+Now that every character upgrade is out of the way, reload that back up save and rescue Randy without his brain. Use him in the levels you need to and secure your 2nd ending. Also be sure to choose a different final boss than your first run.
+
+### Step 3: True Ending
+By this point you should only have the True Ending achievement left. Finish your final run and claim your well earned Mastery!
 
 &nbsp;
 
@@ -80,7 +86,11 @@ By this point, the True Ending should be one of, if not the only achievement lef
 
 # Walkthrough
 
-FILL IN CEMETERY
+# Cemetery
+
+Before starting the actual bulk of the game, there's a handful of free items we can grab from the tutorial area. Explaining the locations through text is a bit wacky, so I'll include a video below on how to find the area and the items.
+
+Cemetery Item Locations ADD VIDEO HERE
 
 ***
 
