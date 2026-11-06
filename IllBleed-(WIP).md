@@ -382,8 +382,8 @@ You can easily determine your route for this level in the first hallway of the h
 ||ITEM: Biobody in debris to your right as you exit bedroom|ITEM: Biobody in debris to your right as you exit bedroom|ITEM: Biobody in debris to your right as you exit bedroom|
 ||ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|ITEM: ER Discount Ticket in 2nd door on left side|
 ||ENEMY: ceiling light before the bend. Unavoidable|ENEMY: ceiling light before the bend. Unavoidable|TRAP: 3rd door on left side|
-||TRAP: last door on the left before the bend|TRAP: right-side wall light immediately after enemy encounter|TRAP: 4th door on right side (immediately after previous trap)|
-|||TRAP: last door on the left before the bend|ENEMY: ceiling light before the bend. Unavoidable|
+||TRAP: last door on the left before the bend|TRAP (2): right-side wall light immediately after enemy encounter + door on right just past the light|TRAP: 4th door on right side (immediately after previous trap)|
+||||ENEMY: ceiling light before the bend. Unavoidable|
 
 ### Batting Room
 
