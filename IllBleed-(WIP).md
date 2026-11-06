@@ -540,20 +540,21 @@ There's not many tips I can give for this one, as the level is very short and Ra
 |WEAPON: From the start of the room, run forward, take your first right, then left. Search the dumpster for a Steel Pipe|||
 |ITEM: Facing the previous dumpster, 180 and run until the path splits. Go right, left, straight, right for an Artificial Plasma|||
 |ITEM: Head back the way you just came and take your first right. Search the dumpster for a Steak Dinner|||
-|Maybe guaranteed enemy spawn? (monkeys) double check|||
+|ENEMY: head back the way you came and take the path slightly right and ahead of you. Hug the left wall the whole way through to avoid the encounter|||
 |ITEM: Once you reach the large dirt plot with a lot of billboards, go right and search the dumpster at the end of the road for Speed Ladder|||
 |ITEM: Take the only other path at the dirt plot, then take the 1st right you can. Search the dumpster for a Bandage|||
 |COLLECTIBLE: Take the only other path you can. Once you're on a road with a large dirt plot to your left, keep going forward and you'll see a dumpster to the left. Search it for Diary 1|||
 |COLLECTIBLE: Go past the nearby truck and follow the road. Take the 1st left you can and search the dumpster you spot almost immediately for Diary 2|||
-|From the previous dumpster head right, then turn left, right, right, left. Search the dumpster for Anti-Shock Brace|||
-|ITEM (3): Facing the previous dumpster, head left. Take the 1st right you can and go straight until you hit a corner. Turn left, then go straight util you spot 3 dumpsters. Search them for Nitroglycerin, Artificial Brain, and Amazon|||
+|ITEM: From the previous dumpster head right, then turn left, right, right, left. Search the dumpster for Anti-Shock Brace|||
+|ITEM (3): Facing the previous dumpster, head left. Take the 1st right you can and go straight until you hit a corner. Turn left, then go straight until you spot 3 dumpsters. Search them for Nitroglycerin, Artificial Brain, and Amazon|||
+|ENEMY: from the dumpsters, head back and immediately take your first right, then left, right, right, left. Run straight until you hit a wall, where you'll curve around a bend in the street. Hug the right wall until you reach the next dirt path to avoid the enemies|||
 
 ### Street 3
 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|KEY ITEM: After the cutscene with the dying guy on the floor, pass under the sign that says "Welcome to Drivetheater" but **DO NOT** touch the dirt. Instead, jump on to the car on the left, then on to the concrete. Grab the Baby Bottle from between the two billboards|||
+|KEY ITEM: pass under the sign that says "Welcome to Drivetheater" but **DO NOT** touch the dirt. Instead, jump on to the car on the left, then on to the concrete. Grab the Baby Bottle from between the two billboards|||
 
 ### Gas Station
 
@@ -569,11 +570,13 @@ There's not many tips I can give for this one, as the level is very short and Ra
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-|COLLECTIBLE: Follow the road until you spot a water tower ahead. Turn right to trigger a cutscene with a dying guy, then loot his body for Newspaper 3|||
+|ENEMY: as soon as you enter, hug the right wall until you spot a water tower to avoid the encounter|||
+|COLLECTIBLE: with the water tower ahead of you, turn right to trigger a cutscene with a dying guy, then loot his body for Newspaper 3|||
 |COLLECTIBLE: Skeleton hanging on the back of the water tower has Dave's Memo|||
 |WEAPON: Flamethrower under billboard left of farm house|||
 |COLLECTIBLE: Diary 3 on table to your right as soon as you enter farm house|||
 |ITEM + KEY ITEM: Biobody and wrench on shelves left of photos|||
+|ENEMY: on your way back out as you pass the water tower, hug the left wall to avoid the enemy. This is the same encounter we avoided when we entered the area|||
 
 ### Rachel's Arena
 
@@ -757,7 +760,7 @@ You can easily determine your route for this level in the lobby of the sawmill.
 ||ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|ENEMY: Crates straight ahead. Hug left to avoid|
 ||TRAP: 3rd window on left|TRAP: 3rd window on left|TRAP: 2nd window immediately past crate|
 
-### Dummyman Photo Booth 1 (EST: 3-4 min.)
+### Dummyman Photo Booth 1
 
 |   |   |   |   |
 |:--|:--|:--|:--|
@@ -787,8 +790,7 @@ You can easily determine your route for this level in the lobby of the sawmill.
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
 ||TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): 2nd metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|TRAP (3): Metal grate on floor as you turn corner from branch holding up bodies, blood on the wall next to it + gas vents under blood|
-||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY: The doorway to the left of the stairs. Scan it from a distance!|
-||||ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain|
+||ENEMY (2) + KEY ITEM: 1st crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: 3rd crate in small storage room past staircase has an enemy. 2nd crate contains Randy's Brain. Past those crates is another enemy. No reason to fight that one, avoid it|ENEMY (2) + KEY ITEM: The ramp at the end of the room has an unavoidable enemy encounter. Inside the small storage room before the ramp, the 3rd crate has an enemy. 2nd crate contains Randy's Brain|
 
 ### Conveyor Room 3
 
@@ -803,7 +805,7 @@ You can easily determine your route for this level in the lobby of the sawmill.
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
 ||TRAP: gas pipe on right side as you enter|TRAP (2): Floor of the conveyor belt where it curves for the 3rd time + the gas pipe directly next to it|TRAP: Gas pipe where the belt curves for the 1st time|
-||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 3rd curve|TRAP: floor of conveyor right where 2nd curve is|
+||TRAP (2): gas pipe on right as you hook around the first bend + floor of conveyor in front of it|Trap: gas pipe on the right before 3rd curve|TRAP: floor of conveyor right where 2nd curve is. Hug left! Very easy to accidentally trigger|
 |||Trap: gas pipe on the right immediately after the zigzag in the belt|TRAP: 1st gas pipe on left immediately after 2nd curve|
 
 ### Conveyor Room 5 / Booths
@@ -832,7 +834,7 @@ You can easily determine your route for this level in the lobby of the sawmill.
 |All Routes|A|B|C|
 ||ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|ENEMY: 1st open locker on right side of 1st corridor. Unavoidable|ENEMY: 3rd open locker right side of first corridor. Unavoidable|
 ||ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: Open locker as soon as you turn into 2nd corridor|ENEMY: 3rd open locker right side of first corridor. Hug left wall to avoid|
-||TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|
+||TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after the 2nd fight|TRAP: Floor immediately after left-side lockers in 2nd corridor|
 ||ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY + ITEM: Enter next corridor. Enemy in open locker to your left. Turn right and search 4th locker on right for Scapegoat Mary|ENEMY: 2nd open locker on right immediately after floor trap|
 ||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|ITEM: After previous encounter, enter next corridor and turn right. Search 4th locker for Scapegoat Mary|
 ||||ITEM: Jump over crates and turn left. Search open locker on left for Gaboie|
@@ -1112,7 +1114,7 @@ Some tips for this level:
 ||TRAP: skateboards on left side immediately after last trap|TRAP: cowboy cutout||
 ||TRAP: cowboy cutout|||
 
-### Dummyman Photo Booth 2 (EST: 15-17 min.)
+### Dummyman Photo Booth 2
 
 |   |   |   |   |
 |:--|:--|:--|:--|
@@ -1719,7 +1721,7 @@ IllBleed features 3 endings, 2 of which you can earn on your first playthrough. 
 |Character|Location|How to|
 |Kevin|Homerun of Death|You need to make it through the basement maze within 20 minutes or less, as well as defeat Banballow with less than 50 minutes on the level timer.|
 |Michel|Revenge of the Queen Worm|After escaping the maze with all the worms in it, you can either go forward to the gas station/drive-in theater, or to the right where the goal is. You need to go right, enter the garage, and defeat the 3 Monkillers inside to save Michel. You can go here after you get the flamethrower, you just need to do it before you fuel up the car or you will abandon her.|
-|Randy|Woodpuppets|Early in the level is a room with a ramp that leads to a keycode panel. At the base of that ramp is a small storage room with a bunch of puppets and crates in it. One of these crates contains Randy's Brain. It doesn't matter if Randy has his brain or not for the ending, but I'm letting you know it's there. Later in the level, you'll be a puppet running through a hunting ground. After using the bugs to clear a path up into the wooded section, you'll eventually reach doors leading to the recovery room ahead of you. From those doors, turn right and go to the end of this room where you'll get into a fight with mannequins. Defeat them and interact with the puppet on the gurney to save Randy|
+|Randy|Woodpuppets|Early in the level is a room with a ramp that leads to a keycode panel. At the base of that ramp is a small storage room with a bunch of puppets and crates in it. One of these crates contains Randy's Brain. It doesn't matter if Randy has his brain or not for the ending, but I'm letting you know it's there. Later in the level, you'll be a puppet running through a hunting ground. After using the bugs to clear a path up into the wooded section, you'll eventually a sign that points to a recovery room . From that sign, turn right and go to the end of this room where you'll get into a fight with mannequins. Defeat them and interact with the puppet on the gurney to save Randy|
 |Jorg|Killerman|The route to Jorg is a little complicated. I recommend either referring to the achievement where you need to save him in 6 minutes, or my video guides for this level, as I go through the route there.|
 
 ***
