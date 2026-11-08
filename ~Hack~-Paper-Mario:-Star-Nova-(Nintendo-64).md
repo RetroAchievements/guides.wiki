@@ -13,8 +13,9 @@ Shoutouts to koolkrafter5 on the Star Nova discord for creating a list of Star P
     <table>
       <tr><td>1.1.1 <a href="#starchipelago---west">Starchipelago - West</a></td></tr>
       <tr><td>1.1.2 <a href="#star-port---starview-field">Star Port & Starview Field</a></td></tr>
-      <tr><td>1.1.3 <a href="#starchipelago---south-towards-astral-cave">Starchipelago - South, towards Astral Cave</a></td></tr>
-      <tr><td>1.1.4 <a href="#astral-cave">Astral Cave</a></td></tr>
+      <tr><td>1.1.3 <a href="#hammer-backtracking">Hammer Backtracking</a></td></tr>
+      <tr><td>1.1.4 <a href="#starchipelago---south-towards-astral-cave">Starchipelago - South, towards Astral Cave</a></td></tr>
+      <tr><td>1.1.5 <a href="#astral-cave">Astral Cave</a></td></tr>
     </table></details></td></tr>
   <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.2 <a href="#chapter-2">Chapter 2</a></summary><br>
     <table>
@@ -103,6 +104,10 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Mushroom <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png" height="25px">] Inside the ?-Block next to Mario's Home Box in Starview Field. Can be found when exiting Star Port to the right and immediately going up.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-3 - Starview Field 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-3 - Starview Field 1.png"></a><br />
 
+#### Hammer Backtracking ####
+
+<img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Mushroom <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png" height="25px">] Hit the tree in front of the cave the adventure started in.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-3 - Hammer Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-3 - Hammer Backtracking 1.png"></a><br />
+
 #### Starchipelago - South, towards Astral Cave ####
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> [Power Jump <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Badges_padTop/PowerJump.png" height="25px">] A red badge block between a tree on the left and a hill on the right with another tree on top.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-4 - Starchipelago South 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-4 - Starchipelago South 1.png"></a><br />
@@ -140,6 +145,8 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 
 #### Chompy Backtracking ####
+
+This will be linked back to in later backtracking sections if you prefer to do this later (Go back to: <a href="#star-piece-panel-backtracking">Chapter 3 Backtracking</a>, <a href="#ripperino--ultra-hammer-backtracking">Chapter 4 Backtracking</a>).
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> On a big yellow star high-up in the right side of the Astral Cave, requires Chompy to reach. *Note: Will be mentioned again next chapter in case you don't want to backtrack just for this.*<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch2-3 - Chompy Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-3 - Chompy Backtracking 1.png"></a><br />
 
@@ -218,6 +225,9 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 
 #### Star Piece Panel Backtracking ####
+
+Don't forget the <a href="#chompy-backtracking">Chompy Backtracking</a> if you skipped it earlier!<br />
+This will be linked back to in a later backtracking section if you prefer to do this later (Go back to: <a href="#ripperino--ultra-hammer-backtracking">Chapter 4 Backtracking</a>).
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel in the center of the cave Mario woke up in at the start of the adventure, go left in Star Port to reach it.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch3-5 - Panel Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-5 - Panel Backtracking 1.png"></a><br />
 
@@ -338,6 +348,8 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 
 #### Ripperino + Ultra Hammer Backtracking ####
+
+Don't forget the <a href="#chompy-backtracking">Chompy Backtracking</a> and <a href="#star-piece-panel-backtracking">Star Piece Panel Backtracking</a> if you skipped them earlier!
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Atop an Ultra-Hammer-Block in the right half of the Astral Cave.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch4-5 - Ripperino Ultra Hammer Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-5 - Ripperino Ultra Hammer Backtracking 1.png"></a><br />
 
