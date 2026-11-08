@@ -481,7 +481,7 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> Use the Ultra Boots to reach the Super Block inside the Ladrones Españoles (bandit's) hideout above the Celestial Night in Star Port.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch6-9 - Ultra Boots Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-9 - Ultra Boots Backtracking 1.png"></a><br />
 
 ## List of Recipes ##
-**Note:** There are only 27 permanently achievable recipes (incl. Mistake & Lucky Star, the latter is not actually tracked in-game).  
+**Note:** There are only 28 permanently achievable recipes (incl. Mistake & Lucky Star, the latter is not actually tracked in-game).  
 There are an additional 4 recipes which require missable items, only two of those can even be done as there's only a single Ultra Shroom in the game and three possible recipes for it.  
 An additional 2 recipes can be "cheesed" by using the two available Mystery? items in the game, by cooking one you receive a 50/50 chance to either get a mistake or one of 23 possible recipes (at least in the base-game, likely stayed the same). 8 of those recipes would be exclusive to the Mystery? item and are excluded in the achievement. This is also the only possible way to receive functional & legitimate Life Shrooms in the hack, which is likely an oversight and not intended.
 
@@ -531,11 +531,11 @@ These are not required for any achievement, but do count towards the 25 recipes 
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ShroomSteak.png">Shroom Steak | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png">Ultra Shroom | - |
 
 ### Lucky Star ###
-Is not tracked in-game and as such does not count towards the achievement. The Lucky Star can not be used, not in battle and not outside, and can only gotten rid of by selling it at a store.
+Is not tracked in-game and as such does not count towards the achievement. The Lucky Star can not be used, not in battle and not outside, and can only be gotten rid of by selling it at a store.
 
 | Result | Item #1 | Item #2 |
 |--------|---------|---------|
-| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/LuckyStar.png">LuckyStar | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | - |
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/LuckyStar.png">Lucky Star | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | - |
 
 ## List of Renewable Items ##
 
