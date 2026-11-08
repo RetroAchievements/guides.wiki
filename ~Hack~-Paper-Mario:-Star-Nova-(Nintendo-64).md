@@ -3,7 +3,8 @@
 
 ## Introduction ##
 This is a guide that primarily focuses on collectables & items and will not help much with any other achievements.<br />
-Note: If an image does not fully load you can click on it to gain a higher resolution version that does fully load *(blame Github, not me lol)*.
+Note: If an image does not fully load you can click on it to gain a higher resolution version that does fully load *(blame Github, not me lol)*.<br />
+Shoutouts to koolkrafter5 on the Star Nova discord for creating a list of Star Pieces which helped a lot <3
 
 ## Table of Contents ##
 <table>
