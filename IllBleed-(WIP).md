@@ -706,7 +706,7 @@ Some tips for this level:
   <summary>Quickly Identifying Your Route</summary>
 You can easily determine your route for this level in the lobby of the sawmill.
 
-* As soon as you enter, turn left and walk forward a few steps. If your SIGHT sensor immediately goes off, you're on Route C. &nbsp;
+* As soon as you enter, turn left and walk forward a few steps. If your SIGHT sensor immediately goes off you're on Route C &nbsp;
 * If it doesn't, I recommend just scanning everything in this room. You'll profit the Adrenaline back. &nbsp;
 * If the 2nd set of chainsaws on the left, and the furthest saw blade on the right trigger you're on Route A. &nbsp;
 * If the front saw blade on the right, and the very last chainsaw on the left triggers you're on Route B.
