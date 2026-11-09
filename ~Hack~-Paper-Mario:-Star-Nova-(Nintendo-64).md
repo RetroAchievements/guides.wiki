@@ -88,15 +88,13 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 #### Starchipelago - West ####
 
-<img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Thunder Bolt <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ThunderBolt.png" height="25px">] Behind a tree on the ground right outside the cave Mario woke up in at the start of the adventure. Later accessed through the west exit in Star Port.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-1 - Starchipelago West 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 1.png"></a><br />
-
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Super Shroom <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png" height="25px">] Hidden ?-Block right above the previous one.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-1 - Starchipelago West 2.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 2.png"></a><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> Near a tree on the left end of the same room outside the cave Mario started the adventure in.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-1 - Starchipelago West 3.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 3.png"></a><br />
 
-#### Star Port & Starview Field ####
-
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind tree on a ledge next to the previous entry.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-1 - Starchipelago West 4.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 4.png"></a><br />
+
+#### Star Port & Starview Field ####
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Whack the tree next to the Warposphere entrance pipe in the west half of Star Port.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-2 - Star Port 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-2 - Star Port 1.png"></a><br />
 
@@ -105,6 +103,8 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Mushroom <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png" height="25px">] Inside the ?-Block next to Mario's Home Box in Starview Field. Can be found when exiting Star Port to the right and immediately going up.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-3 - Starview Field 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-3 - Starview Field 1.png"></a><br />
 
 #### Hammer Backtracking ####
+
+<img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Thunder Bolt <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ThunderBolt.png" height="25px">] Behind a tree on the ground right outside the cave Mario woke up in at the start of the adventure. Later accessed through the west exit in Star Port.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-1 - Starchipelago West 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 1.png"></a><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> [Mushroom <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png" height="25px">] Hit the tree in front of the cave the adventure started in.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch1-3 - Hammer Backtracking 1.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-3 - Hammer Backtracking 1.png"></a><br />
 
