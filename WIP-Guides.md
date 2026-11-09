@@ -76,11 +76,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |Keio Flying Squadron 2|[Heavy WIP]((WIP)-Keio-Flying-Squadron-2)|[8802](https://retroachievements.org/game/8802)
 
-### Dreamcast
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|IllBleed|[WIP](https://github.com/RetroAchievements/guides/wiki/IllBleed-(WIP))|[7118](https://retroachievements.org/game/7118)
-
 
 ## NEC
 
