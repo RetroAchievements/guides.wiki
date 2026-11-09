@@ -123,7 +123,7 @@ _In 'The Homerun of Death' get through the basement without taking a hit_
 
 `MISSABLE`
 
-This can be a little tricky at first, but once you understand where Banballow can spawn and how he operates, it's really not terrible. First and foremost, I recommend making a backup save after you escape the Banballow fight in the batting room. This will allow you to go through the basement learning what turns to take, and where Banballow's dedicated spawn areas are. It might seem like he can teleport, but he's just jumping to a different spawn point that you're running to. The idea is to trigger a spawn, then feather your movement and loop a wall as he trails behind you to keep him from despawning until you can safely run past his next spawn zone. I have a video linked below showing my route and strategy.
+This can be a little tricky at first, but once you understand where Banballow can spawn and how he operates, it's really not terrible. First and foremost, I recommend making a backup save after you escape the Banballow fight in the batting room. This will allow you to go through the basement learning what turns to take, and where Banballow's dedicated spawn areas are. Be careful, as he likes to teleport between 2 spots in each of his spawn areas to try and cut you off. The idea is to trigger a spawn, then feather your movement and loop a wall as he trails behind you to keep him from despawning until you can safely run past his spawn zone. I have a video linked below showing my route and strategy.
 
 [Video Link](https://youtu.be/FtsXFmOb8UQ)
 
@@ -343,8 +343,8 @@ You can easily determine your route for this level in the first hallway of the h
 |All Routes|A|B|C|
 ||COLLECTIBLE: Diary on desk as you enter|COLLECTIBLE: Diary on desk as you enter|COLLECTIBLE: Diary on desk as you enter|
 ||TRAP (2): TV + glass doors at far end of the room|ITEM: Deep Breaths on table near couches|TRAP: glass doors at far end of the room|
-||ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|TRAP: glass doors at far end of the room|ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|
-||ITEM : Hassy in fridge to your left as you enter the bedroom|ITEM (2): Bandage + Artifical Plasma in cabinets to right of glass doors|ITEM : Hassy in fridge to your left as you enter the bedroom|
+||ITEM (2): Bandage + Artificial Plasma in cabinets to right of glass doors|TRAP: glass doors at far end of the room|ITEM (2): Bandage + Artificial Plasma in cabinets to right of glass doors|
+||ITEM : Hassy in fridge to your left as you enter the bedroom|ITEM (2): Bandage + Artificial Plasma in cabinets to right of glass doors|ITEM : Hassy in fridge to your left as you enter the bedroom|
 ||KEY ITEM : Jimmy's Trophy to the right of the fridge|ITEM : Hassy in fridge to your left as you enter the bedroom|KEY ITEM : Jimmy's Trophy to the right of the fridge|
 ||COLLECTIBLE: Diary on bed|KEY ITEM : Jimmy's Trophy to the right of the fridge|COLLECTIBLE: Diary on bed|
 ||ENEMY: blood stain in front of glass doors. Unavoidable|COLLECTIBLE: Diary on bed|ENEMY: blood stain in front of glass doors. Unavoidable|
@@ -463,7 +463,7 @@ _Save Michel_
 
 `MISSABLE`
 
-As soon as you escape the large maze-like section with all the worms at the start of the level, you can either run stright toward the gas station and drive-in theater, or hook right towards the goal. Go right. Head inside and kill the 3 Monkillers using only the Steel Pipe you hopefully collected earlier. It's worth mentioning that you need to complete this fight before you fuel the car. Doing so will lock you out of saving Michel unless you reload an earlier save.
+As soon as you escape the large maze-like section with all the worms at the start of the level, you can either run straight toward the gas station and drive-in theater, or hook right towards the goal. Go right. Head inside and kill the 3 Monkillers using only the Steel Pipe you hopefully collected earlier. It's worth mentioning that you need to complete this fight before you fuel the car. Doing so will lock you out of saving Michel unless you reload an earlier save.
 
 ***
 
@@ -644,7 +644,7 @@ _In 'Woodpuppets' get through the Hunting Area without getting into more than 3 
 
 Unlike the worm achievement from level 2, you can save and load halfway through the Hunting Ground. This one can be a little trickier than the worm achievement if you're trying to do it without the map exploit, and I'm not entirely sure it's possible without it. There's a large degree of RNG in whether a Lumberjack will spawn in his designated spot or not. Much like the worms and Banballow, their spawns aren't random. What I think causes issues is their speed. If one is spawned in and actively pursuing you, one ahead of you likely won't spawn. If the one behind despawns, the one ahead may spawn. I tried playing around with routes and pathing, but really couldn't get anything consistent. My minimum encounters going through this area always seemed to be a bare minimum of 4. 2 in the lower factory section, and 2 in the upper wooded section.
 
-Thankfully the map exploit is very easy! Opening up and closing your map will pause enemy movement for about 2 seconds. If a Lumberjack gets to close to you, simply open your map, walk about 5 steps, open your map, rinse and repeat until you have distance. Then repeat those steps where necessary.
+Thankfully the map exploit is very easy! Opening up and closing your map will pause enemy movement for about 2 seconds. If a Lumberjack gets too close to you, simply open your map, walk about 5 steps, open your map, rinse and repeat until you have distance. Then repeat those steps where necessary.
 
 ***
 
@@ -659,7 +659,7 @@ _In 'Woodpuppets' defeat the Old Tree without getting hit more than twice_
 
 This achievement can be kind of annoying for a few reasons. First and foremost, the last save spot from here is halfway through the Hunting Ground, so if you mess up you have a bit of a run back just to try this again. The other reason is even if you time your dodge well, sometimes the tree's attacks can clip you anyway because they were feeling quirky or something. 
 
-The strat I used for this is to immediately run and press yourself into his left side (right side of the screen) and keep running until he goes for his first attack and dodge it. If it's either of his swipe attacks, I would get 2 swings in. If it was his vomit attack, i would get 1 swing in. Any more and he would always clip me. Repeat until he dies.
+The strat I used for this is to immediately run and press yourself into his left side (right side of the screen) and keep running until he goes for his first attack and dodge it. If it's either of his swipe attacks, I would get 2-3 swings in. If it was his vomit attack, i would get 1 swing in. Any more and he would always clip me. Repeat until he dies.
 
 [No damage Video](https://youtu.be/wKtcd8tHOvk)
 
@@ -908,7 +908,7 @@ _In 'Killer Department Store' let yourself get hit by Dollantula once you're in 
 
 `MISSABLE`
 
-After collecting the Remote from the operator's room and re-entering the boss fight, control the Dollantula to walk up to you, then press the jump button. Once it lands on you, the achievement will unlock.
+After collecting the Remote from the operator's room and re-entering the boss fight, control the Dollantula to walk up to you, then press the jump button. Once it lands on you dealing damage, the achievement will unlock.
 
 ***
 
@@ -971,7 +971,9 @@ _Finish Stage 4 as Brainless Randy_
 
 [Route A Video](https://youtu.be/zmL0NN6YRr0) | [Route B Video](https://youtu.be/XLEJGpRy_0k) | [Route C Video](https://youtu.be/onvN-aoj7N0)
 
-This is, in my opinion, the hardest level in the game and also sports the hardest fight(s) in the game. Before starting the level, I recommend buying 3 Hassy, 5 Salads, 5 Relaxation CDs, 3 Bandages, and 5 Gauze. Maybe even 3 or so Adrenaline restoring items if you're not confident in your trap scanning. This might sound like a lot, but this level is filled with traps and difficult forced encounters, as well as some wacky achievements.
+This is, in my opinion, the hardest level and also sports some of the hardest fights in the game. Before starting, I recommend buying 3 Hassy, 5 Salads, 5 Relaxation CDs, 3 Bandages, and 5 Gauze. Maybe even 3 or so Adrenaline restoring items if you're not confident in your trap scanning. This might sound like a lot, but this level is filled with traps and difficult forced encounters, as well as some wacky achievements. I'm recommending a larger variety in this level so you can use the stronger heals to heal up big chunks, then top off with the smaller items.
+
+A side note if you're playing as Brainless Randy: Buy 6-9 Relaxation CDs! Brainless Randy has 0 Adrenaline, which means he cannot scan anything. You have to tank every trap and enemy encounter that you can't maneuver around. This obviously racks up your damage and heartbeat fast.
 
 ***
 
@@ -993,12 +995,9 @@ Some tips for this level:
 
 <details>
   <summary>Quickly Identifying Your Route</summary>
-* After grabbing your Horror Monitor, you'll need to collect the Severed Head item nearby. Approach the left side silver cart. If your SIGHT sensor goes off, you're on route B.
-&nbsp;
-* If it doesn't, we need to go down the first aisle in the candy store until you reach the stalls that say "HELL CANDY". Scan the spot where the two clown faces meet, and the spot directly right of that, then trigger the trap.
-&nbsp;
-* If the clown faces trigger, you're on route A
-&nbsp;
+* After grabbing your Horror Monitor, you'll need to collect the Severed Head item nearby. Approach the left side silver cart. If your SIGHT sensor goes off, you're on route B. &nbsp;
+* If it doesn't, we need to go down the first aisle in the candy store until you reach the stalls that say "HELL CANDY". Scan the spot where the two clown faces meet, and the spot directly right of that, then trigger the trap. &nbsp;
+* If the clown faces trigger, you're on route A. &nbsp;
 * If the tongue one triggers, you're on route C.
 </details>
 
@@ -1185,7 +1184,7 @@ _In 'Killerman' watch 3 people get brutally murdered_
 
 `MISSABLE`
 
-About halfway through level 5, you'll enter through a large door labelled "Stage No. 05", which is where this achievement can be earned. You'll know you're in the right room as you'll need to pass through a large yellow ringed tunnel that's trapped on every route. Towards the end of this room you'll receive a cutscene of a woman's voice somewhere above you as Killerman attacks her. Immediately after it ends, there will be a conveyor belt to your left that has multiple traps on it. Triggering a specific trap here will jumpscare you with a man falling from a drop off vent on to the belt and unlock the achievement. I have a video below for the exact spot to look out for, as well as having it marked off in the route guide.
+About halfway through level 5, you'll enter through a large door labelled "Stage No. 05", which is where this achievement can be earned. You'll know you're in the right room as you'll need to pass through a large yellow ringed tunnel that's trapped on every route. Towards the end of this room you'll receive a cutscene of a woman's voice somewhere above you as Killerman attacks her. Immediately after it ends, there will be a conveyor belt to your left that has multiple traps on it. Triggering a specific trap here will jumpscare you with a man falling from a drop off vent on to the belt and unlock the achievement. I have a video below for the exact spot to look out for.
 
 [Trap Location Video](https://youtu.be/4v2ngqCscIE)
 
