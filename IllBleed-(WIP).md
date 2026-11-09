@@ -86,7 +86,7 @@ By this point you should only have the True Ending achievement left. Finish your
 
 # Walkthrough
 
-# Cemetery
+### Cemetery
 
 Before starting the actual bulk of the game, there's a handful of free items we can grab from the tutorial area. Explaining the locations through text is a bit wacky, so I'll include a video below on how to find the area and the items. This spot also doubles up as a very basic tutorial, so feel free to read through the signs in the area.
 
