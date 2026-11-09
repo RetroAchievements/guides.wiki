@@ -706,7 +706,7 @@ Some tips for this level:
   <summary>Quickly Identifying Your Route</summary>
 You can easily determine your route for this level in the lobby of the sawmill.
 
-* As soon as you enter, turn left and walk forward a few steps. If your SIGHT sensor immediately goes off you're on Route C &nbsp;
+* Once you enter, turn left and walk forward a few steps. If your SIGHT sensor immediately goes off you're on Route C &nbsp;
 * If it doesn't, I recommend just scanning everything in this room. You'll profit the Adrenaline back. &nbsp;
 * If the 2nd set of chainsaws on the left, and the furthest saw blade on the right trigger you're on Route A. &nbsp;
 * If the front saw blade on the right, and the very last chainsaw on the left triggers you're on Route B.
@@ -992,10 +992,11 @@ Some tips for this level:
 
 <details>
   <summary>Quickly Identifying Your Route</summary>
+
 * After grabbing your Horror Monitor, you'll need to collect the Severed Head item nearby. Approach the left side silver cart. If your SIGHT sensor goes off, you're on route B. &nbsp;
 * If it doesn't, we need to go down the first aisle in the candy store until you reach the stalls that say "HELL CANDY". Scan the spot where the two clown faces meet, and the spot directly right of that, then trigger the trap. &nbsp;
 * If the clown faces trigger, you're on route A. &nbsp;
-* If the tongue one triggers, you're on route C.
+* If the tongue one triggers, you're on route C. &nbsp;
 </details>
 
 <details>
@@ -1222,20 +1223,13 @@ _In 'Killerman' find Jorg in less than 6 minutes_
 
 `MISSABLE`
 
-About halfway through the Morgue section of the level, Jorg will get kidnapped by a group of zombies. You need to follow a very specific path in order to rescue him. I will note that if you're following my route guide for the level, it is possible to collect everything past him getting kidnapped and still save him in time, but the timing is pretty tight. I'll list the fastest route to him in the drop down below, but this will also be covered in my route guide.
+About halfway through the Morgue section of the level, Jorg will get kidnapped by a group of zombies. You need to follow a very specific path in order to rescue him. I will note that if you're following my route guide for the level, it is possible to collect everything past him getting kidnapped and still save him in time, but the timing is pretty tight. I'll list the fastest route to him below, but this will also be covered in my route guide.
 
-<details>
-  <summary>Jorg Fastest Route</summary>
 * As soon as Jorg gets kidnapped, follow the linear route forward until you drop down on to a set of tracks.
-&nbsp;
 * Immediately turn left and follow the tracks forward. Take the 2nd right turn that you can, then turn left x2 when you can.
-&nbsp;
 * Follow the linear track path until you reach a large set of tracks with 2 carts ahead of you, and one a bit off to your left. Turn right past these carts, then drop off the tracks down into the stairwell area.
-&nbsp;
 * Follow the path until you reach a large square platform. There will be a path directly across from where you enter, and one to your right. Take the right path.
-&nbsp;
 * As soon as you take that right path, pay attention for a break in the railing. Drop off and immediately 180. Follow this path to Jorg.
-</details>
 
 ***
 
@@ -1291,7 +1285,7 @@ _Win the 50.000 Dollars Total Prize in Stage 5_
 
 While stage 5 is extremely linear and easy to complete, the cash prize can be rather annoying to earn if you're unlucky. The reason for this is every level prior to this one gave you the opportunity to heal up before triggering the goal. This level ends immediately after defeating the Killerman and you cannot heal during combat, so you essentially need to have a near perfect fight against him. There's thankfully a save point right before his arena, and the fight itself isn't too difficult to learn, it's just easy to make a mistake that can cost you another attempt. The biggest thing to keep in mind during his fight is you will need to dodge most of his attacks by running. Dodging too many times will quickly cause your heart rate to spike, causing you to fail the final requirements. I found that his best attack was the big laser that he charges up. You could easily get 3 point blank shots on him during this, then dodge away.
 
-Before starting, I recommend buying your usual suspects by this point. 3 Salad, 3 Gauze, 3 Relaxation CDs, and 1-2 Injections should be plenty for this one.
+Before starting, I recommend buying your usual suspects by this point. 3 Salad, 3 Gauze, 3 Relaxation CDs, and 1-2 Injections should be plenty for this one. Don't forget to buy extras when playing as Brainless Randy.
 
 ***
 
@@ -1393,7 +1387,7 @@ Before starting, I recommend buying your usual suspects by this point. 3 Salad, 
 |   |   |   |   |
 |:--|:--|:--|:--|
 |All Routes|A|B|C|
-||TRAP: frthest point of large tunnel as soon as you enter. This one can be tricky to tag|TRAP: front of large tunnel as soon as you enter|TRAP: halfway point of large tunnel as soon as you enter|
+||TRAP: furthest point of large tunnel as soon as you enter. This one can be tricky to tag|TRAP: front of large tunnel as soon as you enter|TRAP: halfway point of large tunnel as soon as you enter|
 ||TRAP: stairs on left as soon as you exit tunnel|TRAP: the generator to your immediate right as you exit the tunnel|TRAP: cart left side after stairs|
 ||TRAP: when you turn a corner and see multiple tracks on your left, be careful. Scan the 3rd gray pillar to your right from where the tracks start|TRAP: cart left side after stairs|TRAP: when you turn a corner and see multiple tracks on your left, stop. Scan the 2nd gray pillar to your right from where the tracks start|
 ||TRAP (2): after the cutscene of the 2nd victim, scan the track below 2nd to last drop off shaft + last generator on your right|TRAP: when you turn a corner and see multiple tracks on your left, stop. Scan the 1st gray pillar to your right from where the tracks start|TRAP: turn the corner from the previous trap. Scan the 2nd set of generators on the right|
@@ -1477,6 +1471,25 @@ Similar to level 5, this level ends immediately after defeating the boss. Howeve
 * Bleeding: 10 cc/min or less
 
 ***
+
+<details>
+  <summary>Quickly Identifying Your Route - Full Method</summary>
+
+You can figure out what route you're on once you reach the mineshaft area. The only visual cues I can use here are rock piles, so work with me here.
+* After jumping over the first pile of rocks, go past the double rock pile on your right. A few steps further will be another double rock pile, Stop just before it and scan the ceiling. If it triggers, you're on Route C
+* If the previous one doesn't trigger, you'll spot a single rock just ahead of you. Run past it to the next single rock and stop next to it. Aim your camera down the shaft and scan. This will guaranteed be trapped, but it's not enough to tell if it's A/B yet.
+* Run to the next double rock on your left and scan the ceiling down the hall. If this triggers, you're on Route B.
+* If it doesn't, run past the next single rock on the left and stop on the 2nd. Scan the ceiling. Route A.
+</details>
+
+<details>
+  <summary>Quickly Identifying Your Route - Easy Method</summary>
+
+You can figure out what route you're on once you reach the mineshaft area. The mineshaft has 4 ceiling traps.
+* Trap spots 2 & 4 = Route A
+* Trap spots 2 & 3 = Route B
+* Trap spots 1 & 3 = Route C
+</details>
 
 <details>
   <summary>Toyhunter Routes</summary>
@@ -1600,8 +1613,8 @@ Similar to level 5, this level ends immediately after defeating the boss. Howeve
 |All Routes|A|B|C|
 ||ITEM: as soon as you enter the water, take the first left you can, then turn left again. Search the large crate for an Iron Heart|ITEM: as soon as you enter the water, take the first left you can, then turn left again. Search the large crate for an Iron Heart|ITEM: as soon as you enter the water, take the first left you can, then turn left again. Search the large crate for an Iron Heart|
 ||ITEM: head back to the first channel of water and continue forward. Take the next left you can and go straight until you hit a wall. Turn right and search the large crate for Artificial Plasma|ITEM: head back to the first channel of water and continue forward. Take the next left you can and go straight until you hit a wall. Turn right and search the large crate for Artificial Plasma|ITEM: head back to the first channel of water and continue forward. Take the next left you can and go straight until you hit a wall. Turn right and search the large crate for Artificial Plasma|
-||TRAP: from the previous item, continue down the channel until you can turn left into the next one. Do so, then move up until the next stone platform on the right comes into view. Scan the vwater|TRAP: turn around from the previous item and walk up the stone ledge you entered from. Scan the water directly ahead of you|TRAP: turn around from the previous item and walk up the stone ledge you entered from. Scan the water directly ahead of you|
-||KEY ITEM: After a cutscene with Protedon, interact with him for Protedon Chip|KEY ITEM: After a cutscene with Protedon, interact with him for Protedon Chip|KEY ITEM: After a cutscene with Protedon, interact with him for Protedon Chip|
+||TRAP: from the previous item, continue down the channel until you can turn left into the next one. Do so, then move up until the next stone platform on the right comes into view. Scan the water|TRAP: turn around from the previous item and walk up the stone ledge you entered from. Scan the water directly ahead of you|TRAP: turn around from the previous item and walk up the stone ledge you entered from. Scan the water directly ahead of you|
+||KEY ITEM: After a cutscene with Potedon, interact with him for Potedon Chip|KEY ITEM: After a cutscene with Potedon, interact with him for Potedon Chip|KEY ITEM: After a cutscene with Potedon, interact with him for Potedon Chip|
 
 ### City Streets 2
 
@@ -1628,7 +1641,18 @@ _In 'Toy Hunter: Cork goes to Hell' watch ever Story cutscene_
 
 `MISSABLE`
 
-The main gimmick of Toy Hunter is that it introduces a new form of trap called Story events. Whenever you trigger these traps, you're locked into an unskippable cutscene for a handful of seconds. There's 16 Story events in the level, so you pretty much need to watch them all for the $300k reward. I suggest using my route guide to find them all, although it's pretty hard, if not impossible to miss any of them outside of 1 in the first room with Sexy Doll.
+The main gimmick of Toy Hunter is that it introduces a new form of trap called Story events. Whenever you trigger these traps, you're locked into an unskippable cutscene for a handful of seconds. There's 16 Story events in the level, so you pretty much need to watch them all for the $300k reward.
+
+* The toy room has 3. The Sexy Doll, Marie doll, and the wall to the left if you're facing Sexy Doll.
+* The book room has 1 just before the ramp leading up.
+* The church room has 2. One on the path overlooking the casket, and the speaker above the exit door.
+* The cemetery has 2. One on the stone stairs at the end, and to the left of the stone stars on the opposite side where the big tree is.
+* The city area has 2. The speaker at the mouth of the sewer where you enter, and the stairs leading into the Egg Bar.
+* The Egg Bar has 1 where the dancing eggs are at the counter.
+* The police station has 1, being the officer at the front desk.
+* The courtroom has 1 in front of the judges podium.
+* The bloody cell area has 2. The rocket ship stuck in the wall, and the sentient oil barrel in a nearby cell.
+* Finally, the torture room has 1, which is the gallows with an officer near it.
 
 ***
  
@@ -1669,7 +1693,10 @@ _Max Upgrade Jorg_
 
 `MISSABLE`
 
-By this point in the game, you should not only have close to 2 million dollars, but if you've been collecting every item you can or following my guides, you'll also finally have enough upgrade materials to upgrade everyone after completing level 6. Now, unless you want to put 5 playthroughs into the game, I highly suggest saving before you upgrade anyone. Upgrade 1 character, reload the save, upgrade the next. You should leave Eriko for last, as you might as well keep her fully upgraded. Below is the amount of materials/money you'll need per character.
+By this point in the game, you should not only have close to 2 million dollars, but if you've been collecting every item you can or following my guides, you'll also finally have enough upgrade materials to upgrade everyone, except for Randy, who will still need at least 2 more Artificial Brains. Now, unless you want to put 5 playthroughs into the game, I highly suggest saving before you upgrade anyone. Upgrade 1 character, reload the save, upgrade the next. Once Randy is the only character left to upgrade, reload your save a final time and dump all of your upgrades into him now. Money and items don't carry over to NG+, but upgrades do, so it's important that you progress him as far as you can before you lose everything. Once in NG+, collect your last upgrades for him and max him out. It's worth mentioning that Brainless Randy has 0 Adrenaline, and cannot actually be fully upgraded. It must be normal Randy. For that reason, I recommend making a back up save before collecting his brain.
+
+Below is the amount of materials/money you'll need per character.
+
 
 |   |   |   |   |
 |:--|:--|:--|:--|
@@ -1707,7 +1734,13 @@ _Defeat the Bullstinger_
 
 `STORY RELATED` `MISSABLE`
 
-After completing all 6 levels and entering the museum, you'll need to choose which boss you want to fight as your final boss for the game. We need to reach this section of the game 3 times anyways, so you don't need to worry about reloading your save for each fight. Just be sure to choose a different boss each run.
+After completing all 6 levels and entering the museum, you'll need to choose which boss you want to fight as your final boss for the game. You may want to make a back up save and do all 3 bosses now, or do 1-2 on this run, then the remaining ones on your 2nd playthrough. If you're doing the True Ending, you do not fight these enemies, so you need to have all 3 done by the time you finish your 2nd run. 
+
+These 3 bosses vary in difficulty, with Cashman being the easiest by far, and Bullstinger being the hardest. Oh No Man can be a little tedious/annoying, but he has a consistent loop you can get him in. I'll have videos of each fight below so you can reference the strat I used for each of them. There may be better/cleaner methods, but these got the job done.
+
+[Cashman](https://youtu.be/zkHC3t56IKQ) | [Oh No Man](https://youtu.be/klzpr_6V0SQ) | [Bullstinger](https://youtu.be/WZlC80_GTfE)
+
+
 
 ***
 
@@ -1720,7 +1753,7 @@ _Finish the game with the Good Ending_
 
 `STORY RELATED` `MISSABLE`
 
-IllBleed features 3 endings, 2 of which you can earn on your first playthrough. Those being the Bad and Good endings. In order to earn the Good Ending, you need to complete the saving all 5 of your friends. If you've been following along with this or my video guides, you've likely saved them all and this will be the first ending you get, but I'll list how to save everyone below just in case.
+IllBleed features 3 endings, 2 of which you can earn on your first playthrough. Those being the Bad and Good endings. In order to earn the Good Ending, you need to complete the game saving all 5 of your friends. If you've been following along with this or my video guides, you've likely saved them all and this will be the first ending you get, but I'll list how to save everyone below just in case.
 
 |   |   |   |   |
 |:--|:--|:--|:--|
@@ -1741,7 +1774,7 @@ _Finish the game with the Bad Ending_
 
 `STORY RELATED` `MISSABLE`
 
-IllBleed features 3 endings, 2 of which you can earn on your first playthrough. Those being the Bad and Good endings. In order to earn the Bad Ending, you need to complete the game failing to save at least 1 of your friends. The easiest to miss are Michel, Randy, and Jorg.
+IllBleed features 3 endings, 2 of which you can earn on your first playthrough. Those being the Bad and Good endings. In order to earn the Bad Ending, you need to complete the game failing to save at least 1 of your friends. The easiest to miss are Michel, Randy, and Jorg, but if you've been following this guide, I recommend making a backup save at the 1st save location in Woodpuppets. Save Randy with his brain, fully upgrade him, then reload and save him without his brain. I also recommend saving Kevin, just because waiting out the time can be annoying and we already need to do that once for the True Ending.
 
 ***
   
@@ -1754,7 +1787,7 @@ _Get the True Ending_
 
 `STORY RELATED` `MISSABLE`
 
-The True Ending for IllBleed is only possible on an NG+ run of the game. You need to go through every level and fail to save ALL of your friends. You'll know you're doing this correctly, as after each level/failed friend, Eriko's clothing will gradually get destroyed. The hardest one to miss is Kevin, as you'll intentionally need to sit in the maze for 20+ minutes, or wait 50+ minutes before defeating Banballow in the basement.
+The True Ending for IllBleed is only possible on an NG+ run of the game (a cleared file with green text). You need to go through every level and fail to save ALL of your friends. You'll know you're doing this correctly, as after each level/failed friend, Eriko's clothing will gradually get destroyed. The hardest one to miss is Kevin, as you'll intentionally need to sit in the maze for 20+ minutes, or wait 50+ minutes before defeating Banballow in the basement. For everyone else, you just need to ignore them and finish the levels. The True Ending also sports a completely unique 2 phase boss and puzzle leading up to him.
 
 ***
   
@@ -1772,7 +1805,8 @@ _Beat the 1st place highscore in the Bonus Minigame_
 _Get a Score of 500 without doing more than 10 jumps_
 </pre></big>
 
-The bonus minigame unlocks after you've completed the game for the first time.
+The bonus minigame unlocks after you've completed the game for the first time. To access it, go back to the main menu and hover over "Options", then press A + X and you'll access a hidden screen. (Small note, according to my emulator, I had to press B + X, so I'm not sure which is correct).
 
-    
+This minigame is a little mashup of a few types of games, but the idea here is that the higher you position your little guy, the faster your points accumulate, so you want to be ballsy and stay as high as possible. Getting 500 points doesn't take very long, but can be a little RNG reliant sometimes. Also keep in mind that the little dude can only jump the height of 2 drill thingies. If 3 are stacked up on either side of you, you're effectively stuck.
 
+[Restricted Fun Video](https://youtu.be/XBLPfcEGTTE)
