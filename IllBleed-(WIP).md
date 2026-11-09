@@ -18,8 +18,8 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 # Using This Guide
 
-All achievements are listed in the order you can earn them for the most part. The order gets a little loose towards the end of your 1st playthrough, but by that point you'll have ~75% of them anyway.
-I try to avoid massive story spoilers, but due to the nature of this guide and how in depth I tried to be when writing it, that's not always possible. Use this guide at your own discretion.
+* All achievements are listed in the order you can earn them for the most part. The order gets a little loose towards the end of your 1st playthrough, but by that point you'll have ~75% of them anyway.
+* I try to avoid massive story spoilers, but due to the nature of this guide and how in depth I tried to be when writing it, that's not always possible. Use this guide at your own discretion.
 
 &nbsp;
 
@@ -31,13 +31,13 @@ IllBleed contains 3 endings. 2 are possible on any playthrough of the game, and 
 (POSSIBLE SPOILERS OR UNWANTED INFO FROM HERE ON OUT)
 
 ### Step 1B: Upgrading Characters (Optional)
-While going through your first playthrough, make sure to collect every upgrade material (Iron Heart, Biobody, Artificial Brain, Artificial Plasma). I have them all listed in my text/video walkthroughs, so use those if you need to. Once you complete level 6, Toy Hunter: Cork Goes to Hell, you should have nearly 2 million dollars and enough upgrade materials to fully upgrade any one character besides Randy. I recommend scrolling down to the achievement section for upgrading characters for more info on how to proceed.
+While going through your first playthrough, make sure to collect every upgrade material (Iron Heart, Biobody, Artificial Brain, Artificial Plasma). I have them all listed in my text/video walkthroughs, so use those if you need to. Once you complete level 6, Toy Hunter: Cork Goes to Hell, you should have nearly 2 million dollars and enough upgrade materials to fully upgrade any one character besides Randy. By that point in the guide, you should be at the upgraded characters achievement section. I recommend reading that for more info on how to proceed.
 
 ### Step 2A: 2nd Playthrough / Bad Ending + Fully Upgrading Randy
 If you were following the guide, you likely earned the Good Ending on your first run. For your 2nd playthrough, make sure you use your cleared save file (the text will be green) and play through the game until the 1st save location in level 3, Woodpuppets. We're going to make a back up save here. Save Randy with his brain, max out his upgrades, then reload the save.
 
 ### Step 2B: Finish Playthrough 2 With Brainless Randy
-Now that every character upgrade is out of the way, reload that back up save and rescue Randy without his brain. Use him in the levels you need to and secure your 2nd ending. Also be sure to choose a different final boss than your first run.
+Now that every character upgrade is out of the way, reload that back up save and rescue Randy without his brain. Use him in the levels you need to and secure your 2nd ending. Also be sure to make a save before choosing your final boss if you still have 2 remaining. The True Ending doesn't have you fight these enemies.
 
 ### Step 3: True Ending
 By this point you should only have the True Ending achievement left. Finish your final run and claim your well earned Mastery!
@@ -88,9 +88,9 @@ By this point you should only have the True Ending achievement left. Finish your
 
 # Cemetery
 
-Before starting the actual bulk of the game, there's a handful of free items we can grab from the tutorial area. Explaining the locations through text is a bit wacky, so I'll include a video below on how to find the area and the items.
+Before starting the actual bulk of the game, there's a handful of free items we can grab from the tutorial area. Explaining the locations through text is a bit wacky, so I'll include a video below on how to find the area and the items. This spot also doubles up as a very basic tutorial, so feel free to read through the signs in the area.
 
-Cemetery Item Locations ADD VIDEO HERE
+[Cemetery Item Locations](https://youtu.be/BT9-pKnICm0)
 
 ***
 
