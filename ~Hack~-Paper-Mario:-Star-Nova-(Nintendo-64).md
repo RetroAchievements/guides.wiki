@@ -534,7 +534,7 @@ A Cookbook is required for all 2-item recipes, it can be gotten in Chapter 4 on 
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake || ??? | ??? |
 
 ### Missable Recipes ###
-These are not required for any achievement, but do count towards the 25 recipes if done.
+These are not required for any achievement, but do count towards the 27 recipes if done.
 
 | Result || Item #1 | Item #2 |
 |--------|-|---------|---------|
@@ -573,6 +573,7 @@ Is not tracked in-game and as such does not count towards the achievement. The L
 |<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 13|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup|
 
 #### Bandit's Shop near Wildernest ####
+Found in a small cave a room north of Wildernest.
 |Price|Item|
 |-|-|
 |<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png">Super Shroom|
