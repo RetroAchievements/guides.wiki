@@ -380,7 +380,7 @@ At this point, the Koroks and the Deku Tree inform you that Makar is missing, an
 
 With Firefly in Bottle, hop into the Boko Bulb and make your way up. Keep the Grappling Hook equipped for it's needed to jump into a far Boko Bulb. With enough patience, you'll make it to the top where the Deku Leaf is available. You'll also gain the ability to use magic power at the same time as a bonus.
 
- ![](https://media.retroachievements.org/Badge/500819.png) [Scalper's Beware (3)](https://retroachievements.org/achievement/399847) 
+ ![](https://media.retroachievements.org/Badge/500819.png) [Scalpers, Beware (3)](https://retroachievements.org/achievement/439031) 
 
 _Gain access to the Nintendo Gallery._
 
