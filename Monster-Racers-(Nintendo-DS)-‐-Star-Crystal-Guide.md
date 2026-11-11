@@ -44,3 +44,27 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 |:--|:--|:--|:--|
 |Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-38-00Z" src="https://github.com/user-attachments/assets/107c98ca-362c-4d49-bf04-d86cbe8ef343" />|
 |Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-36-56Z" src="https://github.com/user-attachments/assets/6370282b-e2c3-48ae-a13c-0d64c81bd007" />|
+
+## Oceania
+### Australian Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Australian Open|NPC Gift|Given by NPC after winning|<img width="256" height="384" alt="2026-11-11T23-27-38Z" src="https://github.com/user-attachments/assets/cb8c5d47-e133-4348-b306-1e67d83e60f3" />|
+
+### Oceania GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Oceania GP|Hidden Item|Northwestern corner next to television|<img width="256" height="384" alt="2026-11-11T23-29-53Z" src="https://github.com/user-attachments/assets/1215d7c3-cf93-4dfc-b36f-da57c6591114" />|
+|Oceania GP|NPC Gift|Given by NPC after winning|<img width="256" height="384" alt="2026-11-11T23-29-35Z" src="https://github.com/user-attachments/assets/1f47a345-5119-4850-a0ca-0f2f45d14792" />|
+
+### Ayers Rock
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Rainforest
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Great Barrier Reef
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
