@@ -6,6 +6,9 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Table of Contents
 * [Rewards](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#rewards)
 * [Star Island](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-island)
+  * [Star City](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-city)
+  * [Star Plains](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-plains)
+  * [Star Caves](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-caves)
 
 # Rewards
 |Reward|Crystals Needed|
