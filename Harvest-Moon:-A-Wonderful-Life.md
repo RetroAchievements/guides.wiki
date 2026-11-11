@@ -20,6 +20,15 @@ there are much more that can be missed on a single playthrough. I
 will try to be as detailed and specific as possible when detailing
 what can no longer be triggered after certain points of the game.</p>
 
+- [Synopsis](#synopsis)
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Walkthrough](#walkthrough)
+	- [Chapter One: The Bachelorettes](#chapter-one-the-bachelorettes)
+	- [Celia's Achievements](#celias-achievements)
+	- [Muffy's Achievements](#muffys-achievements)
+	- [Nami's Achievements](#namis-achievements)
+
 
 # Introduction
 
@@ -47,7 +56,7 @@ Keep your branching point until you’ve triggered all the cutscenes and proposa
 
 # Walkthrough
 
-**_Chapter 1: The Bachelorettes_**
+## **_Chapter One: The Bachelorettes_**
 
 After the intro plays, it’s time to get farming and wooing. After that long intro, you can see why I recommend having your memory cards set up this way. Unlike previous Harvest Moon titles, not getting married means GAME OVER. So put on your best face and get ready to gather some flowers for these ladies.
 
@@ -55,7 +64,7 @@ Important to note: paying attention to each girls’ heart level is crucial for 
 
 In this section, I'll be covering every event trigger that will award you an achievement.
 
-_Celia's Achievements_
+## _Celia's Achievements_
 
 Celia is the brunette who works on Vesta’s farm. Her diary is on her bed in her loft bedroom in Vesta’s house. To raise her heart level, give her flowers. She also likes eggs, milk and moon ores from the ruins. Celia appreciates a working man, so doing normal farm chores will also help boost her heart level.
 
@@ -106,7 +115,7 @@ Although it isn’t necessary to see all the previous heart events in order to p
 
 NOTE: If you need to lower Celia’s heart level because it’s too high and it’s interfering with getting any cutscenes with Nami or Muffy, you can show her the Blue Feather BEFORE YOU ACCEPT HER CONFESSION and tell her it’s not for her. She absolutely hates being teased with the Blue Feather. It’s also possible to lower her heart level by being a bad farmer. Showing your cows or chickens your dog and getting a negative reaction from them will earn Celia’s ire, even if the game doesn’t show it.
 
-Muffy’s Achievements:
+## _Muffy’s Achievements:_
 
 Muffy is the blond that works at the Blue Bar. Her diary is located in the colorful lamp on the back wall in the bar. It’s easy to view any time the bar is open, even if they’re not working. Muffy is VERY easy to woo and requires very little effort. She loves flowers and Moon Ores from the dig site. However, she will not accept gifts if she’s behind the bar and working.
 
@@ -152,7 +161,7 @@ Once Muffy has four hearts in her diary, present the Blue Feather to her and pop
 
 NOTE: If Muffy’s heart level increases too much and you need to lower her heart level to see the other girls’ scenes, make her jealous. Muffy HATES it when you talk to other women. If you talk to Celia, Nami, Flora and Chris 15 or more times in a day, Muffy will get jealous and you’ll lose heart points.
 
-Nami’s Achievements:
+## _Nami’s Achievements:_
 
 Nami is, by far, the HARDEST girl to woo and impress. She’s the redhead that’s staying at the Inner Inn. Flowers don’t do anything for her, other than the Trick Blues found in Fall. You’ll need to spend some time at the dig site to get gifts that will win her over. She likes fossils and clay statues. She also likes your home cooking, but as you’ll only have soup and salad recipes at the start of the game, this isn’t a reliable gift for her. Nami has an incredibly random schedule. She goes to bed when she feels like it, wakes up when she feels like it and goes wherever she wants. Her diary is located in her room on the table with the little radio. The only time you can get into her room is when she’s in there. Your best bet on seeing it is to stake out next to her door and knock. If the text box says, “Must be sleeping…” then she’s still in there. Check at the start of each hour BEFORE SHE WALKS OUT. If you knock on her door and it just says, “It’s locked,” then she’s already left and you’ll need to try again another day.
 
