@@ -19,3 +19,13 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 
 # Crystal Locations
 ## Star Island
+|Map|Decription|Image|
+|:--|:--|:--|
+|Star City|Tree south of Star Crystal collector. Obtained during tutorial|<img width="256" height="384" alt="2026-11-11T21-31-32Z" src="https://github.com/user-attachments/assets/1ae83f8a-0bd5-4423-954a-d5384e00f6ac" />|
+|Star City|West of the Monsterium. Passage along side of building|<img width="256" height="384" alt="2026-11-11T21-34-39Z" src="https://github.com/user-attachments/assets/f2f4106f-2215-4707-82c6-4e31f82161a5" />|
+|Star City|Behind Aku's Hut in the western section of the island|<img width="256" height="384" alt="2026-11-11T21-35-18Z" src="https://github.com/user-attachments/assets/02211657-d5b4-404f-8751-a9ad3a611dc2" />|
+|Star City|Given by the man in the western section of the island after beating the European GP|<img width="256" height="384" alt="2026-11-11T21-35-55Z" src="https://github.com/user-attachments/assets/ede66616-be1f-42c8-960e-ee11c3482949" />|
+|Star City|Inside the Star TV Station|<img width="256" height="384" alt="2026-11-11T22-06-56Z" src="https://github.com/user-attachments/assets/0751052a-617b-4aad-a7ea-a8c6985a73be" />|
+|Star City|Inside the Star Hotel|<img width="256" height="384" alt="2026-11-11T22-07-41Z" src="https://github.com/user-attachments/assets/2686a914-1c57-42c1-8227-0ea0096e07c1" />|
+|Star City|Inside the Day House|<img width="256" height="384" alt="2026-11-11T22-08-34Z" src="https://github.com/user-attachments/assets/01d003bf-a5fd-419d-91f5-f31e87779ba0" />|
+
