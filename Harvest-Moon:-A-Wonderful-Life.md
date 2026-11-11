@@ -47,9 +47,7 @@ Keep your branching point until you’ve triggered all the cutscenes and proposa
 
 # Walkthrough
 
-Chapter 1
-
-The Bachelorettes
+**_Chapter 1: The Bachelorettes_**
 
 After the intro plays, it’s time to get farming and wooing. After that long intro, you can see why I recommend having your memory cards set up this way. Unlike previous Harvest Moon titles, not getting married means GAME OVER. So put on your best face and get ready to gather some flowers for these ladies.
 
@@ -57,11 +55,14 @@ Important to note: paying attention to each girls’ heart level is crucial for 
 
 In this section, I'll be covering every event trigger that will award you an achievement.
 
-Celia’s Achievements:
+_Celia's Achievements_
 
 Celia is the brunette who works on Vesta’s farm. Her diary is on her bed in her loft bedroom in Vesta’s house. To raise her heart level, give her flowers. She also likes eggs, milk and moon ores from the ruins. Celia appreciates a working man, so doing normal farm chores will also help boost her heart level.
 
-Working in the Fields https://retroachievements.org/achievement/404138
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457568.png"><big><pre>
+[Working In The Fields (2)](https://retroachievements.org/achievement/404138)
+_Encounter Celia working in the fields_
+</pre></big>
 
 This one doesn’t need friendship or hearts in her diary to trigger. On a sunny day, between 9 AM and 3 PM, walk into Vesta’s house and then walk out of it. Celia should be outside for this one.
 
@@ -271,6 +272,1367 @@ So with all this knowledge of chapter 1 out of the way and every missable achiev
 
 Unlike other Harvest Moon games, you don’t upgrade your own house with your money or tools. This happens automatically as you move from chapter to chapter. Once chapter 1 is finished, you’ll be married to your chosen wife (Nami), your house will be upgraded and you’ll have a fridge, bathroom and powder room added. The fridge is extra food storage.
 
-Once you finish Winter 10, you will get the first progression achievement, The Beginning. https://retroachievements.org/achievement/404443
+Once you finish Winter 10, you will get the first progression achievement 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457774.png"><big><pre>
+[The Beginning (5)](https://retroachievements.org/achievement/404443)
+_Complete Chapter 1_
+</pre></big>
+
+Chapter 2
+
+You can breathe a bit more easily. Chapter 2 doesn’t have many missables. At this point, you’ve gotten a good start on your farm. You’ll notice a few new residents have moved in and a small hut has appeared on the hill. A grave has also appeared…
+
+The following achievements cannot be triggered in chapter 2 and you will need to reload or start over if you did not get them:
+
+ALL of Celia’s heart events and proposal
+ALL of Muffy’s heart events and proposal
+ALL of Nami’s heart events and proposal
+(while it’s not possible to get to chapter 2 without getting married, it is possible to propose and get married without seeing all of a girl’s heart events)
+Strange Encounter
+Enjoying the Piano
+Elderly Grandmother
+Daryl’s Great Invention
+
+I’ll be covering cutscenes that are specific to chapter 2, but also cutscenes that can still be triggered after this point.
+
+If you did NOT marry Nami, there’s a cutscene you can trigger for an achievement. This cannot be triggered if you DID marry Nami. This is Nami’s exclusive unwed scene.
+
+Nami Returns https://retroachievements.org/achievement/439334
+
+Enter the bar some time in the evening on a sunny day after chapter 2 begins and a cutscene will occur with a few of the men around the valley. If you didn’t marry Nami, she will leave during your wedding scene at the end of chapter 1. This cutscene brings her back as a permanent resident of Forget-Me-Not Valley.
+
+It’s a good idea to use one of the files you made with either Celia or Muffy as your chosen wife. Play for a little bit until you pop this. Then reset and go back to playing your main playthrough. Once this is done, you can now use the other files as back ups to load from if you make a mistake or get unlucky with missing something. Again, you only get four save files total so make the most out of them. Once you pop this achievement, every other achievement will be possible to get with Nami as your wife.
+
+NOTE: It’s possible to get this to trigger after chapter 2 if you’re playing on a file without Nami as your wife and didn’t get this to happen. 
+
+A bunch of new cutscenes are now available in chapter 2. While the set does not show them as missable, I will detail them in order they can start appearing.
+
+Van’s Matkins Diet I – VII
+
+Yes, there’s seven cutscenes of this absurdity. Each one has an achievement tied to it.
+
+Although the set list says you can start triggering them in chapter 1, you’ll be too busy trying to woo ladies and build your farm to worry about Van trying to lose weight. Don’t worry, you’ll have plenty of time to get all of them. The set says it’s only from chapters 1 to 3, but they can be triggered throughout the whole game.
+
+Each one will go in order. To trigger them, go into the Inner Inn when Van and Tim are on the bottom floor around noon. From what I can guess, you can only get one cutscene per season. It should be relatively easy to trigger them on Van’s shop days (the 3rd and 8th of each season), but he can show up randomly.
+
+You should always tell Van “Congratulations!” when the option comes up in order to boost his friendship. Even if his story is unbelievable.
+
+Doctor in the House https://retroachievements.org/achievement/405034
+
+This one is easy. Just enter Hardy’s house. He’s now living in the house Nina and Galen used to live in during chapter 1.
+
+Child Study https://retroachievements.org/achievement/433158
+
+Daryl again. Exit your house between 1 PM and 6 PM on even numbered days and he’ll be spying on your son. Creep.
+
+MISSABLE, CAN ONLY BE DONE IN CHAPTER 2.
+
+Business Elite https://retroachievements.org/achievement/434979
+
+This can be triggered after chapter 2 but this is the earliest you can get it. Exit your house between 6 PM and 9 PM during the spring.
+
+Hugh’s Faint Love https://retroachievements.org/achievement/434981
+
+One of the most annoying cutscenes I’ve had the displeasure of trying to trigger. This is specific to chapter 2. You need to visit Wally and Chris’s house while Hugh is upstairs and one or both of his parents are downstairs on the first floor. It’s to your benefit to have friendship with the family high to better your chances of getting this. The weather should be sunny and the time should be anywhere between 1PM to 5 PM.
+
+To see this cutscene to the end, do not turbo through this. Pick the second option each time you get a dialogue option.
+
+Eat Your Vegetables https://retroachievements.org/achievement/434983
+
+This can be done in either chapter 2 or 3, but no later than 3. Walk into Samantha and Grant’s house in the evening (6PM to 8 PM) when Samantha and Kate are home.
+
+No Goddesses? https://retroachievements.org/achievement/438403
+
+Ah yes, this cutscene. Before I joined RA, I only saw this cutscene once a long time ago and I thought I had hallucinated it. To get this to trigger, walk up to the spring in any season after 7 PM. This can be done in chapter 2 and every chapter after it.
+
+Daryl’s Jealousy https://retroachievements.org/achievement/439580
+
+Daryl AGAIN. This time, he’s spying on Flora. On a day that Flora stays in the tent, work with Carter until 5 PM. After the that’s it for today scene, it will transition to Daryl being Daryl. This is restricted to chapter 2 only.
+
+Housewives Meeting https://retroachievements.org/achievement/438410
+
+This one has an odd trigger. When the weather is sunny, walk out of Dr. Hardy’s house between 4 PM and 7 PM and you’ll catch Samantha and Chris chatting. I think the only hard part is being able to get into Hardy’s house around that time, but it’s not really difficult. This is also a requirement for another achievement.
+
+Bath Time https://retroachievements.org/achievement/439421
+
+This can only be done in chapter 2 while your son is still a toddler. Your son needs to have high friendship to trigger this. You can’t gift your son anything while he’s still a baby, but you can hold and play with him. This is a good way to make him happy. When you talk to him, he may ask you to carry him and hold his arms up. Your Y button function will change from ‘Hold’ to a heart icon. Pressing Y will have you pick him up and cradle him. You can snuggle him, sing to him and toss him up in the air.
+
+If he’s happy and he’s in the kitchen between 5 PM and 8 PM on days 2, 5 or 8, walk into the kitchen and you might be able to trigger this cutscene. Getting this to happen is crucial for getting a later cutscene in chapter 6.
+
+Natural Enemies https://retroachievements.org/achievement/434982
+
+This cutscene has been poorly documented all over the internet. I am so happy to finally detail what triggers this!
+
+This can be triggered in all chapters, but you’re most likely to trigger it in chapter 2. There are a few things to keep in mind for it.
+
+Daryl must have 85 or less for his friendship value. Check your achievement progress on Dolphin to see his value (there’s no way to see ingame friendship values).
+
+You need to have an adult cow in your field. This cow doesn’t need to be able to produce milk. She just needs to be old enough to breed. In other words, a calf or a young cow will not work.
+
+The cow in question must NOT be your starter cow.
+
+Walk out of your house between 3 PM and 6 PM and this will pop.
+
+A huge thanks to Layton for digging into the game’s code and finally solving this mystery!
+
+Food Thief I https://retroachievements.org/achievement/438642
+
+Although you can get this to trigger in chapter 1, you’re not likely to have many different food items at the start of the game. Once you begin growing crops and harvesting tree fruit, you’ll have plenty to spare. Tree fruit is very plentiful so I recommend storing that in there.
+
+Walk into your food storage area between 10 AM and 2 PM and you may catch Murrey stealing your food. It’s VERY important you tell him “Bon appetit.” or else he will stop appearing on your farm. You’ll want him to come back and steal from you in order to trigger more cutscenes with him that are tied to achievements.
+
+Food Thief II https://retroachievements.org/achievement/438643
+
+Again, this can happen in chapter 1 but it’s unlikely. You must have triggered the last cutscene and told Murrey “Bon appetit.” Walk out of your house between 10 AM and 2 PM and you may catch Murrey coming out of your food storage area, being a smug little gremlin.
+
+Food Thief III https://retroachievements.org/achievement/438644
+
+This one was odd. Basically, you do need some friendship points (60 or more) with Murrey. You need to purposefully leave eggs on the coop floor as well. Either wake up or enter your house between 10 AM and 2 PM. There will be a knock on your door and Murrey will announce he found some eggs he’s willing to share with you if you’re nice. How generous.
+
+NOTE: to encourage Murrey to appear more frequently for these cutscenes, DON’T feed your dog. Your dog chases Murrey away when he’s fed, but he’ll ignore Murrey when he’s being neglected. Also, much like the Daryl Capture Missions, these events are more likely to occur the hungrier Murrey gets. To encourage this to happen, don’t gift him food for a few days.
+
+Griffin Live https://retroachievements.org/achievement/438415
+
+This one can be done in chapter 1 and beyond, but chapter 2 is the earliest you can see this. To get this to pop, you need high friendship (over 60) with Griffin and you need to enter the bar when Griffin and Rock are there. (Turns out I was wrong about Muffy being a requirement.)
+
+Sebastian’s Melancholy https://retroachievements.org/achievement/439227
+
+This can be triggered in either chapter 2 or 3 and in winter only. Walk into the Villa Kitchen between 1 PM and 9 PM when Sebastian is there to see this. You must have high friendship with Sebastian (70 or more.)
+
+Past Photo https://retroachievements.org/achievement/405035
+
+You are able to trigger this in chapter 1, but you can’t get this after chapter 5. Walk into Sebastian’s room any time between 1 PM and 9 PM when he’s in there. Weather, season and friendship level don’t matter for this one. The correct answer is “Romana.”
+
+Daryl Harnesses Lightning https://retroachievements.org/achievement/438408
+
+We’re gonna be dealing with Daryl a lot here. Get ready.
+
+This cutscene is possible to trigger in chapter 1. You need 50 or more friendship with Daryl. Walk into his lab between 1PM and 9 PM. It also must be raining. Ask him what he’s up to and witness the experiment.
+
+WARNING: This cutscene is why this game has an epilepsy/photosensitive warning. This cutscene contains bright flashing lights. Please take caution if you are epileptic.
+
+Daryl Ends Power Pollution https://retroachievements.org/achievement/438409
+
+This can also be triggered in chapter 1. Weather and season does not matter. You need 60 or more friendship with Daryl. Walk into his lab between 1 PM and 9 PM to see this. Ask him what he’s up to again and watch what happens.
+
+Daryl Purifies Rainwater https://retroachievements.org/achievement/438405
+
+The previous two cutscenes could be seen in chapter 1 but this one and the following ones can only be seen starting in chapter 2 and beyond. Walk into his lab between 1 PM and 9 PM. It needs to be raining and you need 70 or more friendship with Daryl. Ask what he’s up to and see what happens.
+
+Daryl Ends Global Warming https://retroachievements.org/achievement/438406
+
+Season doesn’t matter but it should be sunny. When Daryl has 80 or more friendship, walk into his lab between 1 PM and 9 PM. You know the drill, stick around to see what happens.
+
+Daryl Recycles Electronics https://retroachievements.org/achievement/438407
+
+Any season, any weather for this one. When Daryl has 90 or more friendship, walk into his lab one last time between 1 PM and 9 PM to witness this final cutscene on his experiments.
+
+Goodbye Murrey I https://retroachievements.org/achievement/439023
+
+Starting in chapter 2, you’ll see Murrey begging for money near the bar. Offer to donate to him. Keep doing this for a few days. Once he’s saved up around 2000G, walk into your house’s main room between 2 PM and 6 PM (can be from the kitchen or outside). If you hear a knock, it’ll likely be Murrey, telling you he has enough money saved up to go home. He’ll give you something from the dig site as a gift for helping him get home and walk off. This event cannot be seen on day 10 of any season.
+
+Goodbye Murrey II https://retroachievements.org/achievement/439024
+
+Pranked. After the last cutscene, between 10 AM and 6 PM, walk into your house’s main room (from outside or the kitchen) and you’ll hear a knock. Turns out Murrey’s not going anywhere. This event cannot be seen on day 1 of any season.
+
+Early Worker https://retroachievements.org/achievement/434978
+
+This can only be done in chapter 2 or 3. Grant doesn’t need any friendship for this. Walk into Grant and Samantha’s house whenever Grant is home. He’s usually around and up very early (5 AM) or home late at night. The alarm clock is helpful if you stay up too late and need to be awake at a certain time to trigger events. I don’t really use it, but it’s a nice option.
+
+Crops and the Trees https://retroachievements.org/achievement/438548
+
+While you can trigger this cutscene in chapter 1, you won’t want to do it at that point. Chapter 2 is your first chance to get this, but it can be done after chapter 2. Tree seeds are expensive and your limited funds will make it hard to get your own fruit orchard going. Trees also take a while to grow.
+
+Once you have a tree set, plant a crop seed right next or diagonal to the tree. I recommend a cheap B rank turnip seed. You will not be able to grow it to maturity and a turnip seed from Vesta’s farm is only 20G. Take care of it for a couple of days. When you walk out of your house, you’ll get a...broken lecture.
+
+Don’t worry. Your emulator isn’t broken. This game is full of busted text boxes. Thanks, Natsume.
+
+Unusual Houseplant https://retroachievements.org/achievement/439063
+
+While this can be triggered after chapter 2, I HIGHLY recommend getting this right away. The character introduced is extremely important for progressing and getting many achievements.
+
+First, you need to have your agriculture level up to level 2. For this, you need to be planting seeds and taking care of them. There’s no ingame way of seeing this level. But if you pop the Skilled Agriculturalist achievement, it’s safe to assume your level is high enough.
+
+Next, you need to send Takakura to town. Easy enough. Ship some of your products or make an order for anything.
+
+Walk into Takakura’s house after 5 PM and before midnight. Make sure you accept keeping this plant around.
+
+Congrats! That’s all the cutscenes that are either only in chapter 2 or you got them out of the way for the rest of the game! There are some other events that you’re likely working on, but I’ll cover animals, friendships, cooking and mini games in their own sections.
+
+By this point, I hope you’ve been building your farm up and started bonding with your family and friends. You should have your horse, a couple of cows, a sheep and the goat (no, not the GOAT...the animal) in your barn. For your chickens, if you had the pond built, you’ll also get ducks possibly hanging around. You might even get a new pet. Check the animal section to see more. Not to worry, the animal events aren’t missable. There is one achievement that can be missable concerning the animals. See the animals section for more information.
+
+Once you’ve got everything set and go to sleep on winter 10 of year 2, this chapter will finish and you’ll get the progression achievement Happy Birthday. https://retroachievements.org/achievement/404444
+
+Chapter 3
+
+If there were any cutscenes you didn’t pop in chapter 2, you still have a chance to pop some in this chapter. Chapter 3 is MUCH longer. Chapter 2 took 2 ingame years, but chapter 3 is a whopping 3 years.
+
+The cutscenes for the following achievements are no longer available. If you missed these, you will need to reload to a previous diary or start over:
+
+Child Study
+Bath Time
+Hugh’s Faint Love
+Housewives Meeting
+Daryl’s Jealousy
+
+The cutscenes for the following achievements are still available. If you didn’t get them in chapter 2, chapter 3 is your last chance:
+
+Eat Your Vegetables
+Early Worker
+Sebastian’s Melancholy
+
+There’s not many missable cutscenes for chapter 3, but the bulk of your time during this chapter will likely be dedicated to cooking, crops, your animals, raising friendships and hybridizing your crops. See the dedicated sections for more information on those achievements.
+
+Let’s get started on the chapter 3 specific cutscenes.
+
+Son’s Treasure https://retroachievements.org/achievement/439332
+
+You may have noticed while the game was moving from chapter 2 to chapter 3 that your son got older. He now has his own room in the house with a door separating his room from the main room. All you need to do is walk into his room when he’s there to pop this. (He needs to be awake and not sleeping.) Friendship level, time, season and weather do not matter.
+
+Housewives Follow Up https://retroachievements.org/achievement/438411
+
+If you did NOT get the Housewives Meeting cutscene in chapter 2, this cannot be triggered.
+
+To see this, walk out of Dr. Hardy’s house once again between 4 PM and 7 PM.
+
+Not For Sale https://retroachievements.org/achievement/404435
+
+Although the achievement description says it can be triggered in chapter 2, this is false. You can only see this in chapter 3 and beyond. Season, date, time and friendship level do not matter for this one. You only need to walk into the Villa’s front room from outside when Romana, Van and Lumina are all inside. My advice is to follow Van around. If he goes into the Villa, follow him in. If nothing happens, it’s likely because either Romana or Lumina aren’t home. 
+
+That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement, Happy Harvesting. https://retroachievements.org/achievement/404445
+
+Chapter 4
+
+This chapter is shorter, at only 2 years. This is where you should be wrapping up any friendship achievements, cooking achievements and mini games, if you haven’t finished them up in chapter 3. You still have some time before the game ends, so make this count. Especially with the seasonal crops.
+
+If you did not earn the following achievements in chapter 2 or 3, you are locked out of them and will need to reload or restart to get them:
+
+Eat Your Vegetables
+Early Worker
+Sebastian’s Melancholy
+
+If you did not earn the following achievements in chapter 3, you will need to reload or start over:
+
+Housewives Follow Up
+Son’s Treasure
+
+Moving from chapter 3 into 4, you’ll notice your house has changed again. This time, you have another bedroom, your own master bedroom. There’s two doors leading to it. One from your kitchen and one from your son’s room. You can now sleep and save your game from two different points. You can still use your diary in the main room next to the TV or the double bed in the master bedroom.
+
+Son’s Rebellion https://retroachievements.org/achievement/439584
+
+There’s a couple of different ways to trigger this but you can only see it once. Either walk into your son’s room from the main room or the master bedroom. The time must be between 9 PM to 3 AM. In the game’s data, it’s listed as being between 0:00 – 3:00 and 21:00 – 24:00 so it’s likely taking the date change into account.
+
+I think you need to have the teddy bear from Van to get this. You should have already bought it from Van in chapter 3 anyway.
+
+Flora’s Story https://retroachievements.org/achievement/453407
+
+On a day when Flora doesn’t leave the tent, go digging in the dig site. Flora will usually have three types of schedules that can happen randomly. She will either leave the tent around 8:30 AM to walk around town, leave before 10 AM to go dig or not leave at all. If she’s still in the tent after 10 AM, that’s your chance.
+
+Stay at the digging site and get yourself a few new items for gifting or selling. When the digging is over at 5 PM, you’ll be able to see this cutscene. This is restricted to chapter 4.
+
+Make sure you focus heavily on stockpiling cooking ingredients and finalizing friendships. There’s not much time left to get all that done.
+
+When you’re all done chapter 4, you’ll get the progression achievement Happy Farm Life. https://retroachievements.org/achievement/404446
+
+Chapter 5
+
+If you didn’t unlock Son’s Rebellion or Flora’s Story in the last chapter, you will need to reload or start over.
+
+Chapter 5 doesn’t have many changes going on. The house hasn’t received any upgrades. Your son is older now and is starting to figure his way through life. This chapter is only one year long, so make it count.
+
+You’ve made it this far. This chapter is why you chose Nami as your wife. Let’s get into why.
+
+Talking About You https://retroachievements.org/achievement/438543
+
+This is Muffy’s unwed cutscene. Meaning this cannot ever happen if you married Muffy. You do still need high friendship with her (70 or higher). If you already got her maxed friendship achievement, you’re set.
+
+Walk into the Blue Bar from outside when Griffin and Muffy are in the front room. Weather, season and time doesn’t seem to matter. This can only be triggered in this chapter.
+
+Promise to Marlin https://retroachievements.org/achievement/439346
+
+This is one of two cutscenes you cannot get if you are married to Celia. This cutscene can be triggered in either chapter 5 or 6.
+
+In fall or winter, walk out of Vesta’s house between 8 AM to 6 PM. Marlin must have high friendship of 80 or more. If you got the achievement for maxing out his friendship, you should be all set. Celia’s friendship does not matter, but Celia must be inside Vesta’s house.
+
+Make sure you accept his offer or you’ll be locked out of the next achievement.
+
+Time for a Cold One https://retroachievements.org/achievement/439347
+
+Oh boy, this scene. This was really gross to watch.
+
+Anyway, this can be seen in either chapter 5 or 6. You can trigger it either by walking outside of your house on a sunny day between 6 PM and 9 PM or walking into Takakura’s house between 6 PM and 10 PM. If you walk into Takakura’s house, the weather will not matter. Marlin still needs high friendship but if you already got his invitation, you should be set.
+
+What you pick doesn’t matter. Answer how you like. This is your “reward” for not marrying the best girl in the game.
+
+Love Connection https://retroachievements.org/achievement/439357
+
+Your son might be grown up, but you are still his dad. And now he wants some love advice.
+
+This cannot be triggered in spring. When your son is home (and possibly your wife), you need to walk from his room into your room. The time doesn’t matter, as long as he’s awake. The weather, season and friendship levels don’t play a factor into this.
+
+Once you’ve finished winter 10, you’ll earn the progression achievement To the Journey. https://retroachievements.org/achievement/404447
+
+Chapter 6
+
+If you did not earn the following achievements, be prepared to reload or start over again:
+
+Talking About You
+Love Connection
+
+You can still earn the Promise to Marlin and Time for a Cold One achievements in this chapter.
+
+Chapter 6 only lasts for one year and the game will end when you get through winter 10. The credits will roll and there is no continuing your game after that point. Your game will just pick up from your last save point when you load.
+
+By this point, you should have everything mostly unlocked. If you haven’t made friends with some people, beaten a few mini games or still have some outstanding cooking to do, now’s your last chance. You should have almost all the cutscenes done by now, if you’ve been following this so far. Make sure to reference the other sections for help on other achievements if you still have anything left.
+
+If you still have some spare save files, keep one saved to spring 1, just in case you need to go back.
+
+There’s only one cutscene that can happen in this chapter for an achievement. Make sure not to miss it.
+
+Not Any Younger https://retroachievements.org/achievement/439057
+
+You need to have seen the Bath Time cutscene back in chapter 2 for this one. You know, the scene where you give your son a bath? My, how times have changed.
+
+To see this scene, it must not be spring. You need to walk into the kitchen from either the main room or the master bedroom between 7 PM and 11 PM on days 1, 4 or 9 of summer, fall or winter. Make sure you pick “Yes” and not the other option to see this.
+
+When winter 10 is over, you’ll see the final scene and get the win condition achievement The Twilight. https://retroachievements.org/achievement/404448
+
+Congrats on getting the beat condition! If you’ve managed to get them all, then congrats! You’ve completed the set for Harvest Moon: A Wonderful Life!
+
+Festival Cutscenes
+
+These four achievements can be won all throughout the game. Technically, they are missable as you need to go to a certain location at a certain time to see them. So if you completely avoid any of these scenes throughout the game, they just won’t happen and you won’t get the achievement.
+
+Spring Festival https://retroachievements.org/achievement/404436
+
+You cannot get this in chapter 1.
+
+On Spring 1, walk into Romana’s villa between 10 AM and 9 PM for a little happy time. This event Is marked on your calendar in your house.
+
+Summer Festival https://retroachievements.org/achievement/436798
+
+This one is a little weird to trigger and it’s not marked on your calendar. In the summer season, on any day from 1 – 7 (so days 8, 9 and 10 don’t work), walk up to Gustafa’s door and interact with it between 10 AM and 6 PM. It needs to be a sunny day.
+
+Fall Festival https://retroachievements.org/achievement/436808
+
+This one is possible to see in chapter 1. On Fall 5, walk into the Blue Bar between 12 PM and 10 PM. This event is marked on your calendar.
+
+Winter Festival https://retroachievements.org/achievement/436807
+
+This one is also odd to trigger and it’s not marked on your calendar. In winter, on any day between 5 – 10 (so days 1, 2, 3 and 4 don’t work), walk up to Gustafa’s door and interact with it between 7 PM and 11 PM on a clear day. 
+
+Friendship
+
+In this section, I’ll cover all the friendship achievement requirements. This includes the achievements for receiving items from the NPCs after you befriend them. Tools, Ruby’s Spice and Cody’s art are cutscenes. The other items are not cutscenes and are triggered by talking to the NPC after enough friendship points are accumulated. All NPCs, save for one, can be seen throughout the game. Four will appear in chapter 2. Another one you see in chapter 1 will take up permanent residence in chapter 2. Only one in chapter 1 will vanish and there is no way she can come back.
+
+Guiding Friend https://retroachievements.org/achievement/404448
+
+Takakura is your farmhand. He’s hard to find, but that’s mainly because he’s busy working for you. He’ll often be gone for most of the morning and leave for town before 6 AM. Try to catch him before he leaves or when he gets back in the afternoon to give him gifts. Takakura starts with high friendship already so getting him to 100 won’t take very long.
+
+Takakura enjoys cooked dishes, S rank milk, high quality cheese, high quality butter and bananas.
+
+Talkative Plant https://retroachievements.org/achievement/439927
+
+Tartan will only appear in chapter 2 after you fulfill certain criteria. If you got the Unusual Houseplant achievement, then you’re set.
+
+Tartan stays in Takakura’s house all day and never moves. The only time you can’t see him is if Takakura is sleeping. His house stays open all day, even when he’s not home.
+
+Tartan doesn’t take gifts. The only way to boost his friendship is by talking to him...over and over and over. You can do this multiple times a day to max him out quickly. But keep something in mind: Tartan is the ONLY one with friendship decay. So if you’re trying to max him out, try doing it in one go. Maxing him out doesn’t stop the decay, however. But getting his level back up isn’t difficult. You just have to talk to him again. He loves to chat.
+
+NOTE: Tartan will say, “Ah that’s it for today. See you later.” at the end of all his dialogue boxes, but that doesn’t mean he’s done and dismissing you. You can keep talking to him as much as you want to keep him happy.
+
+Boosting Tartan’s friendship is the key to several more achievements. See the farming and cooking sections for more details.
+
+Gentle Nature https://retroachievements.org/achievement/404140
+
+Celia is easy to befriend, especially if you’re already trying to marry her. She’s typically hanging around Vesta’s farm but she’ll walk around the village a fair bit as well. She will always accept gifts.
+
+She loves flowers and enjoys vegetables, eggs, Moon Ore and coins from the dig site.
+
+Lively Lady https://retroachievements.org/achievement/404401
+
+Muffy is also easy to befriend. She’s usually at the Blue Bar but she does have times where she leaves the village and heads to town. It’s the easiest to give her gifts in the morning. Muffy will never accept gifts when she’s working behind the bar.
+
+Flowers are your way to her heart, but she also likes milk, Moon Ore and coins.
+
+Introvert Traveler https://retroachievements.org/achievement/404402
+
+Nami should be the first person you try to max out early because she’s the wife that will make getting (almost) all achievements in a single run the easiest. She’s the most difficult to find and the hardest to read (see her heart level). Nami will accept gifts any time.
+
+Nami likes fall flowers (Trick Blue and Gemsoil) and most things from the dig site. She doesn’t like any of the ores except Sugar Ore. Give her the creepy bones you dig up and she’ll be won over.
+
+Protective Farmer https://retroachievements.org/achievement/404141
+
+Vesta can be gruff and rough, but you’ll be visiting her frequently if you want seeds and fertilizer for your farm. She’s pretty much always on her farm and doesn’t go too far. She won’t accept gifts if she’s crouching down and moving her hands around on the ground. Wait for her to stand up before giving her anything.
+
+Vesta likes flowers, Moon Ore, milk, Curry and Gratin.
+
+Funny Looking Find https://retroachievements.org/achievement/404866
+
+To get this odd looking tool, you must befriend Vesta to 70 or more and walk into her warehouse/shed when she’s in there. Once you get it, store it. All gift tools are bugged and don’t function correctly. They’re meant to hit several tiles at once when used, but a programming error made it so each gifted tool only works on one tile at a time.
+
+Cynical Farmhand https://retroachievements.org/achievement/404142
+
+Marlin is such a grump, but he’s Vesta’s younger brother. As such, he lives and works on her farm, so you’ll be seeing him a lot when you go to buy seeds or see Celia. He will go to the Blue Bar sometimes for a drink now and then. Marlin will not accept gifts if his hands are in his pockets or if he’s squatting down.
+
+Marlin likes the medicines that Van sells in his shop, milk, eggs and cooked meals. If you marry Celia, he’ll be harder to win over, but it can be done.
+
+Proper Pianist https://retroachievements.org/achievement/404406
+
+Lumina isn’t available to marry in this version, but she can still be befriended. She’s often at home in Romana’s Villa, but she’ll go outside and walk around sometimes. Lumina won’t accept gifts while she’s playing the piano.
+
+Lumina likes strawberries, golden wool, eggs and flowers. She’s pretty easy to befriend.
+
+Musical Maestro https://retroachievements.org/achievement/404438
+
+Lumina needs 75 or more in friendship. Enter her room when she’s there and talk to her. She will ask you about music and give you the music sheet.
+
+Faithful Servant https://retroachievements.org/achievement/404407
+
+Sebastian is rather easy to impress and find. He never leaves the villa grounds and will always accept gifts.
+
+Give him butter, cheese, eggs, coins and milk to win him over.
+
+Cheerful Woman https://retroachievements.org/achievement/430887
+
+Romana is one of the strangest characters. This woman NEVER seems to age. Whatever’s keeping her alive, she should put in a bottle and sell it. She’s pretty much always at her Villa and doesn’t leave the grounds. She will not accept gifts when she’s rocking in her chair in her room.
+
+Romana enjoys flowers, milk and oranges.
+
+Clean Closet https://retroachievements.org/achievement/430381
+
+When Romana has 70 or more for friendship, walk into her room in the villa (under the stairs) while she’s there and she’ll gift you this useless watering can. (The tool is bugged and only holds enough water for one square at a time. Stick it on your shelf and don’t bother using it.)
+
+Carefree Confidence https://retroachievements.org/achievement/404423
+
+Ugh, Rock. Not my preferred guy in the valley. He sleeps in until late in the morning, but he’s fairly easy to find. He’ll just be wandering around, complaining there’s nothing to do. If you find Rock laying on his back at the beach, that’s about the only time he won’t accept gifts.
+
+Rock actually likes flowers and fodder, which is kind of funny. He also likes coins, human-shaped clay figures, cheese and butter.
+
+Respectful Cook https://retroachievements.org/achievement/404421
+
+Ruby is one NPC you absolutely will want to befriend as fast as possible. She’s easy to find, thankfully. You’ll often find her in or around the Inner Inn or maybe walking around the village. She has an odd quirk that makes you have to talk to her twice while holding something if you want to gift it to her.
+
+Ruby likes flowers, dairy products, crops and cooked dishes.
+
+Rich Spices https://retroachievements.org/achievement/404432
+
+When Ruby has 70 friendship or more, walk into the Inner Inn kitchen from the main room while Ruby is there. She’ll ask you if you’re hungry and if you’ve been cooking at home. Answer yes and you’ll get this wonderful little item, the Ruby Spice!
+
+NOTE: While you can use the Ruby Spice infinitely for cooking, it’s possible to sell it to Van or have it stolen by Murrey if it’s in your food storage. Once it’s gone, it’s gone for good and there is no way to get it back or get another one. This spice is a requirement for certain recipes tied to achievements. Keep it in your rucksack for safekeeping. If you must store it away for any reason (like opening your stall), put it on the tool shelf. That’s about the only other place it can’t be taken from by NPCs.
+
+Talkative Innkeeper https://retroachievements.org/achievement/404422
+
+Tim is Ruby’s husband. He’s pretty much always at the Inner Inn and rarely leaves it. You may catch him walking around outside once in a while, but he never goes too far. He’ll accept gifts any time.
+
+He likes milk, butter, cheese, fruit juice and fruit punch. He says he likes flowers and stuff from the dig site, but he doesn’t seem to accept them as gifts.
+
+Tim’s Trip https://retroachievements.org/achievement/404429
+
+When Tim has 70 or more in friendship, enter the inn’s back room. It’s only possible to go in there when Tim or Ruby are inside. Tim is usually in there around 8 AM. Like the other gifted tools, store it away.
+
+Fitness Fanatic https://retroachievements.org/achievement/404408
+
+Wally is the running man you’ll find jogging throughout the valley in the morning. He’s got really sparkly eyes. He doesn’t leave the village often and can be found roaming around. Wally will not accept gifts when he’s running.
+
+He enjoys eggs, cheese, coins, milk and sashimi.
+
+Grown Hair https://retroachievements.org/achievement/430382
+
+When Wally has 70 or more in friendship, enter his house when he’s there and he’ll give you these clippers. I don’t know if there’s really a difference between these and the other wool shearing tools you can get, but free is free.
+
+Racing Memories https://retroachievements.org/achievement/404439
+
+When Wally has 75 or more in friendship, enter his house when he’s there and talk to him. He will give you a medal that he says he no longer needs.
+
+News Reporter https://retroachievements.org/achievement/404409
+
+Chris is Wally’s wife and Hugh’s mother. She works in the city, so she’s often away from the village. Luckily, she’s very easy to befriend. She’ll accept gifts any time you see her.
+
+Give her flowers, milk and apples and she’ll like you pretty quickly.
+
+Friendly Runner https://retroachievements.org/achievement/404410
+
+Hugh grows up fast during the game and his tastes will change as he grows. He’s always around the village, chasing his dad. Just like Wally, he won’t accept gifts if he’s running, no matter his age or what you’re holding.
+
+He likes milk, eggs and coins. He’s too young to buy anything in your shop when you’re running your own stand, but he will buy things from you when he’s older. Selling things at a discount will boost friendship. This applies to all NPCs that go shopping at your stall (if they can buy things).
+
+Risky Researcher https://retroachievements.org/achievement/404416
+
+Ah, Daryl. He’s a tricky one. By that, I mean you’ll want to watch how you raise his friendship for his cutscenes. He needs high friendship for some of them, but one requires friendship to NOT be maxed out. Until you’ve seen the Natural Enemies cutscene, make sure his friendship stays at 85 or lower. Once you see that, you’re free to max him out. Daryl is in his weird looking house a lot of the time, but he’ll sometimes be out and about. He will not accept gifts if he’s standing still or moving with his hands behind his back and looking upward. Wait for him to assume his normal, hunched over position before giving him anything.
+
+As stated, Daryl likes fish and coins, but also enjoys eggs.
+
+See the cutscenes section to know more about Daryl’s misadventures and benefits to you.
+
+Drink Mixer https://retroachievements.org/achievement/431038
+
+Griffin is pretty much always at the Blue Bar. It’s rare to ever find him outside. He won’t accept gifts if he’s mixing drinks. He’ll accept gifts if he’s standing still (not moving his hands around) or in the back room.
+
+Griffin likes Trick Blue and Mist Moon flowers, sashimi, eggs and coins.
+
+Avid Fisherman https://retroachievements.org/achievement/404414
+
+Galen is a very unique case for building friendship. You can give him gifts in chapter 1, but he will stop accepting anything in chapter 2, due to Nina passing away. The only way to boost his friendship in chapter 2 is by cleaning Nina’s grave in a little mini game. He will start accepting gifts again in chapter 3 and later.
+
+In chapter 1, he lives across from the Blue Bar with Nina and will often walk around the village with her. In chapter 2, he moves into a small shack on the hill across from Vesta’s farm to watch over Nina’s grave. He will stay here for the rest of the game. You’ll see him walking around every so often or standing next to Nina’s grave if he’s not in his shack. In all chapters, aside from 2, he will accept gifts any time.
+
+Galen likes Mugworts. These are a good way of boosting his friendship fast in chapter 1. Stockpile all available Mugworts during spring and give them to him. He also enjoys fish, fish stew and S quality vegetables. 
+
+No More Fishin’ https://retroachievements.org/achievement/404441
+
+Even though Galen is grieving Nina in chapter 2, it is still possible to get this item. If you’ve boosted his friendship enough in chapter 1 (75 or more), talk to him while he’s in his shack and he’ll ask you if you like fishing. He’ll give you the Fishing Rod G.
+
+I’m unsure if this item is any different from the one you get from Van, but again...free is free.
+
+If your friendship isn’t high enough in chapter 2, you’ll either have to boost his friendship by cleaning Nina’s grave or wait until chapter 3 when he starts accepting gifts again. This is not missable unless you just choose not to talk to him.
+
+Elderly Grandmother https://retroachievements.org/achievement/404415
+
+As described already, Nina will die after chapter 1 is over and she will never come back. Your only chance of raising and maxing out friendship with her is in chapter 1. Luckily, she is very easy to befriend. Nina has a starting friendship value of 80, which is only second to Takakura (who has a starting value of 85). It won’t take very long to max her out.
+
+Give Nina flowers to make her a happy lady. She also likes milk, eggs and produce.
+
+This is the only missable max friendship achievement.
+
+Free-Spirited Bard https://retroachievements.org/achievement/404417
+
+Gustafa isn’t quite as whimsical as Nami, but he doesn’t have much of a set schedule either. You’ll often find him around his yurt or walking around. You can only enter his yurt when he’s inside. Gustafa won’t accept gifts if he’s playing his lute on the ground.
+
+He likes Trick Blue flowers, milk, statues, bones, coins and crystal ores.
+
+Gustafa’s Beach Find https://retroachievements.org/achievement/404430
+
+When Gustafa has 70 or more in friendship, enter his yurt when he’s home to trigger this cutscene. You’ll get yet another useless tool for the shelf.
+
+Drum of Travels https://retroachievements.org/achievement/404442
+
+When Gustafa has 75 or more in friendship, enter his yurt and talk to him. He will give you some drums.
+
+Silent Artist https://retroachievements.org/achievement/404418
+
+Cody is really scary-looking with that steely glare he’s got going on. No wonder they altered his appearance in the remake. He’s usually in or around his small, trailer-like house past Daryl’s lab. Cody is hard to give gifts to because he won’t accept anything if his arms are folded. And his arms are folded a LOT. In the rare moments he’s walking around or standing with his arms to his side, you’ll be able to give him gifts.
+
+Cody likes eggs, crystal ores, bones and Trick Blue flowers.
+
+Art Piece https://retroachievements.org/achievement/410514
+
+When Cody has 70 or more in friendship, walk into his house. It must be chapter 4 or later to get this. You’ll be asked about getting some art from Cody and have the choice of displaying it in the main room or the master bedroom of your house. Pick whichever one you like.
+
+Fireworks Twin https://retroachievements.org/achievement/404419
+
+Kassey is the twin with the blue overalls and a smiley face on his belly. He’ll often be walking around and you can see him at the Blue Bar in the evenings sometimes. The twins’ house is located past the Blue Bar. It looks like a water tower. He will not accept gifts when he’s at home, making fireworks.
+
+Kassey enjoys crystal ores, coins, flowers and salads.
+
+You can play a mini game with him when he’s at home. It won’t boost friendship, but you get that option when you can’t give him gifts. See the mini games section for more information.
+
+Pyrotechnic Craftsman https://retroachievements.org/achievement/404420
+
+Patrick is the twin with light green overalls and a flower on his belly. He seems to be at home more than his brother, which makes giving him gifts a bit harder. Like Kassey, Patrick won’t accept gifts if he’s sitting down at home, making fireworks. But he will occasionally go out for a walk and hang around at the Blue Bar in the evenings.
+
+Patrick likes cheese, eggs, crystal ores, coins, fish and soups.
+
+You can also play a mini game when he’s at home. It won’t boost friendship, but it’s something you can do when he won’t accept gifts. See the mini games section for more info.
+
+Seasoned Archaeologist https://retroachievements.org/achievement/404404
+
+Carter is always easy to find. He’ll typically be at the dig site area. On days that Van is in town (the 3rd and 8th each season), Carter will take walks around town and you can’t go digging. He can also be found at the beach in the evenings. Carter won’t accept gifts if he’s crouching in the dig site and you also can’t give him gifts while you’re digging with him.
+
+Carter loves your home cooking and will happily accept most cooked dishes. He also likes milk, eggs, cheese, melons and fish.
+
+Reclusive Assistant https://retroachievements.org/achievement/404424
+
+Flora is a little random. Sometimes she’ll be at the dig site, sometimes she will walk around town and sometimes she won’t leave the tent at all. The only time she won’t accept gifts is if she’s digging at the excavation site.
+
+Flora likes cooked dishes, milk, eggs, fish, cheese, butter and crops. Despite her name, Flora does NOT like flowers, so don’t try gifting any to her.
+
+Cherished Necklace https://retroachievements.org/achievement/404440
+
+When Flora has 75 or more in friendship, talk to her while she’s in the tent. She’ll give you this odd necklace as a gift.
+
+Thieving Beggar https://retroachievements.org/achievement/404403
+
+Moi-I mean Murrey is anywhere and everywhere. You’ll sometimes catch him begging for money between the bar and inn, but giving him money won’t boost friendship. He won’t accept anything while he’s begging.
+
+To be friends with the local homeless gremlin, give him cooked dishes, wool and...fodder, for some reason. Murrey doesn’t like fish or fish dishes, so skip those. Murrey can’t buy anything from your shop so he doesn’t benefit from discounts.
+
+Remember that the game is keeping track of Murrey’s hunger. Giving him gifts of food will reset this counter, which will make getting his thieving events and Daryl’s capturing events harder.
+
+Commuting Businessman https://retroachievements.org/achievement/404411
+
+Grant is difficult to befriend because of his schedule. He first appears in chapter 2 and is frequently away from the village. The only times you can catch him are early in the morning before he leaves for work and in the evening when he comes back home. He can sometimes be found at the Blue Bar or standing next to the river.
+
+Grant loves milk, goat milk, eggs and sashimi. One strategy I also had was opening the selling stall next to the Inner Inn in the morning as he walks by and selling him items at a discount. See the mini games section for more information on selling items.
+
+Bored Housewife https://retroachievements.org/achievement/404412
+
+Samantha can be hard to find, but she doesn’t leave the valley. She has a random, whimsical routine, like Nami. If she’s not home, she could be at the inn, the villa and sometimes even visiting Galen at his home. Like her husband, Samantha is not around until chapter 2.
+
+Samantha is won over with flowers, milk and sashimi.
+
+City Tomboy https://retroachievements.org/achievement/404413
+
+Kate is Grant and Samantha’s daughter, therefore she also doesn’t appear until chapter 2. She’s often walking around outside and will be home in the evenings. Sometimes, she’s even visiting Hugh at his house.
+
+Kate loves flowers, coins, Moon Ores, cheese and curry.
+
+Serious Doctor https://retroachievements.org/achievement/404425
+
+Dr. Hardy can be seen visiting the valley in chapter 1 on days that Van arrives but he will move in permanently in chapter 2. He’ll take up residence in Galen and Nina’s former house across from the Blue Bar. He’ll often be at home or walking around. You can see him sometimes at the villa or standing next to Nina’s grave.
+
+Hardy enjoys fish, fish dishes, bones, coins and statues from the dig site.
+
+Surgical Scythe https://retroachievements.org/achievement/404431
+
+Raising Hardy’s friendship in chapter 1 is tough with how little you see him. You’re more likely to see this in chapter 2 at the earliest. When Hardy has 70 or more in friendship, walk into his house and speak to him. You’ll get this tool and hope he remembered to sterilize it before giving it to you. Like the other gift tools, just shelve it.
+
+Furry Creature https://retroachievements.org/achievement/404426
+
+I love Mukumuku. He’s just so adorable and fluffy. He only appears in winter near the spring in front of the sprites’ house, but he’s very easy to befriend. He’ll accept gifts any time you see him.
+
+Mukumuku likes fish, fodder and eggs. Mofaaaaaaaaa!
+
+Travelling Merchant https://retroachievements.org/achievement/404427
+
+Van doesn’t live in the village, so you may think he’s hard to find. That’s mostly true. He will always come to Forget-Me-Not on the 3rd and 8th of every season to sell his wares and he will sometimes show up on other random days. You can’t give him gifts when he’s running his shop, but luckily you have other means of raising his friendship. Selling him items when he’s running his shop will offer small boosts. Van acts a bit weird when you run your shop and try to sell to him, but you’ll need to do this for another achievement. Having higher friendship with Van increases your ability to haggle with him, either buying or selling.
+
+Remember to praise him for his Matkins Diets scenes as well.
+
+When gifting to him, you need to talk to him twice for him to accept anything. He has the same quirk Ruby does.
+
+Van likes curry, fossils, crystal ores, eggs, statues and coins.
+
+Favorite Son https://retroachievements.org/achievement/441053
+
+It’s your child! You should know where he is at all times. If you don’t, what kind of dad are you?
+
+Your child can’t be given gifts when he’s a toddler, but thankfully he loves being carried. Talk to him until he asks you to ‘cawwy’ him and then pick him up. Put him down and talk to him again until he asks for carrying. This is a good way of boosting his friendship when he’s still young.
+
+The kind of gifts your child likes depends on who his mother is. He will start accepting gifts when he’s older.
+
+Celia’s son likes apples, eggs, milk and horse shaped figured from the dig site.
+
+Muffy’s son likes eggs and milk, but as he gets older, his tastes will change. He’ll only like star milk and certain items from the ruins, according to Fogu.
+
+Nami’s son likes eggs, milk and seeds as a child and appreciates tomatoes and goat’s milk as a teenager and adult.
+
+Your House And Farm
+
+There’s quite a bit of achievements tied to your own farm and making into something special. And it all centers on your animals and crops. You’ll need some tools to make this farm something your dad would be proud of.
+
+Your house has a few things tied to achievements as well. Let’s go over them.
+
+Gone Fishin’ https://retroachievements.org/achievement/404399
+
+This will be the first tool you will want to buy from Van. Fishing allows you to...well, fish. You can sell the fish to Van for money or gift them to NPCs. Buy it from Van’s shop for 500G.
+
+Brush Me https://retroachievements.org/achievement/404400
+
+The brush is necessary for washing your animals and making them happy. Buy it from Van for 500G.
+
+Rare Vase https://retroachievements.org/achievement/404433
+
+Appears in chapter 4. Buy it for 2000G. It has a recipe hidden inside it.
+
+Come Alive https://retroachievements.org/achievement/404434
+
+Daachan...what a mysterious thing. Buy this teddy bear from Van for 1200G in chapter 3. I believe he is a requirement for the Son’s Rebellion achievement in chapter 4.
+
+Full of Toys https://retroachievements.org/achievement/440310
+
+In chapter 2, Van will sell you some child toys that you can put in your kid’s toybox.
+
+There’s three toys in total: the blocks, a ball and a toy car. You need to buy all three and put them in your kiddo’s toybox for this achievement to trigger.
+
+No Refunds https://retroachievements.org/achievement/404428
+
+Oh god, the goat. This thing is horrible. But you have to do it...the goat is only available during the spring starting in chapter 2. You only get one and she only gives milk for about a year. You cannot breed her to get more milk. You can’t sell her, either. Once she’s done giving milk, that’s it. If you want to regain the space she’s taking up, you’ll have to purposefully neglect her until she dies.
+
+She’s needed for another achievement. Buy her from Van for 4000G and prepare to cry about it.
+
+I Want That Back https://retroachievements.org/achievement/404437
+
+When you buy the goat from Van, he’ll also give you a goat milker with her. To get this achievement, you need to sell the milker to Van, and then buy it back from him. Pop it on your shelf after that.
+
+Ponder This https://retroachievements.org/achievement/410513
+
+Have the pond built in your pasture for 2500G. This is necessary for two achievements.
+
+Milkin’ Suite https://retroachievements.org/achievement/433162
+
+Build the milking room so your cows will automatically get milked. It costs a whopping 60,000G so save up.
+
+Processed Goods https://retroachievements.org/achievement/433161
+
+Build the processing room to turn milk into cheese and butter. Order it for 30,000G. It’s expensive but this was better value than the milking room in my opinion.
+
+Hybridize Me https://retroachievements.org/achievement/439928
+
+When Tartan has enough friendship, you’ll see a third option come up when you talk to him. He only had Analyze and Talk before, but when Hybrid appears, you can get this to happen.
+
+Making hybrid crops can be confusing with the amount of combinations there are. Basically, what you need to do is take any of your standard crops you’ve been growing on your farm and give them to Tartan. This is why you’ve been stockpiling all your veggies and fruits.
+
+You can give him crops or seeds to produce a hybrid. One notable exception is Tartan does NOT like carrots. If you want to make a hybrid with a carrot, you need to use a seed bag instead of the crop.
+
+There are guides out there to tell you what combination makes what, but I’ll be focusing on the hybrids that you need specifically for cooking for achievements in this guide. Check the cooking recipes to find information on second generation hybrids. To get this achievement, you need to make any one of them.
+
+SAVE BEFORE ATTEMPTING TO HYBRIDIZE. Sometimes Tartan will mess up and it will fail. You can lose crops or seeds this way.
+
+Side note: There’s a small translation error when you’re making hybrids with Tartan. After you get your result, either a success or failure, Tartan will ask you if you’re done hybridizing. Answering “No” will stop the process, as if you told him you are finished. Answering “Yes” will bring you back into the menu screen with the contents of your rucksack, as if you told him you’re not done. Basically, yes is no and no is yes for this menu.
+
+Hybridize Me Again https://retroachievements.org/achievement/439929
+
+This is the same as the last achievement, except now you’re taking two second generation hybrids and combining them to make a third generation hybrid! These crops are only known as rare crops, but you get to name them yourself. Once again, I will only focus on hybrids you will need for achievements in this guide. The third generation crops are even more confusing and I’ve found that guides on the internet have not been reliable sources on figuring out what rare crop is what. This is especially important for cooking.
+
+Here is a list of all the necessary third generation hybrid. R.C stands for rare crop and R.T stands for rare tree.
+
+To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
+
+To make R.C 2, you need a Berrytoma and a Melober. To make a Berrytoma, combine a strawberry with a tomato. To make a Melober, combine a watermelon with a melon.
+
+To make R.C 3, you need a Trady and Tomaca. To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot.
+
+To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry.
+
+To make R.C 5, combine a Dhilon and a Camelo. To make a Dhilon, combine a turnip with a melon. To get a Camelo, combine a melon with a carrot.
+
+To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot with a watermelon. To make a Cady, combine a carrot and turnip.
+
+To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
+
+To make R.C 8, combine a Tomaca and a Cady. To make a Tomaca, combine a tomato and a carrot. To make a Cady, combine a carrot and turnip.
+
+To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
+
+To make R.C 10, combine a Vine Berryto with a Dhibe. A Vine Berryto is made by combining a strawberry with a melon. To get a Dhibe, combine a turnip and a strawberry. 
+
+To make R.C 11, combine a Dhilon and a Dhibe. To get a Dhilon, combine a turnip with a melon. To get a Dhibe, combine a turnip and a strawberry. 
+
+To make R.C 12, combine a Dhilon and a Caberry. To get a Dhilon, combine a turnip with a melon. To get a Caberry, combine a carrot with a strawberry.
+
+To make R.C 13, combine a Caberry and a Camelo. To get a Caberry, combine a carrot with a strawberry. To get a Camelo, combine a melon with a carrot.
+
+To make R.C 14, combine a Kandy and a Tataro. To make a Kandy, combine a sweet potato and turnip. To make a Tataro, combine a carrot and potato.
+
+To make R.C 15, you can combine a Cady and a Tataro. To make a Cady, combine a carrot and turnip. To make a Tataro, combine a potato and a carrot.
+
+(Rare Crops 16 and 17 aren’t used for recipes in achievements.)
+
+To make R.C 18, you need to combine a Melotoma and a Dhibe. To make a Melotoma, you need to combine a melon and a tomato. To make a Dhibe, you need to combine a turnip and a strawberry.
+
+(Rare Crops 19, 20 and 21 are also light bulb crops. None of these crops are specifically needed over the red light bulb.)
+
+To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
+
+To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59 AM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+R.T 1 requires Phurum and Phuju to be combined. Phurum is made by combining an apple and a peach. Phuju is made by combining apple and grapes.
+
+R.T 2 is made with a Gehju and Lanmuge. Gehjus are made by combining bananas and grapes. Lanmuges are made by combining a peach and orange.
+
+R.T 4 is made by combining Magenge and Lanmuge. Magenge is made by combining bananas and an orange. Lanmuge is made by combining an orange and a peach.
+
+R.T 5 is made by combining Appage and Lanmuge. Appage is made by combining an apple and bananas. Lanmuge is made by combining an orange and a peach.
+
+R.T 6 can be made by combining Gehju with Oraphu. Gehju is made by combining grapes with bananas. Oraphus are made by combining apples with oranges.
+
+R.T 7 is made by combining Appage and Jurum. Appage is made by combining an apple and bananas. Jurum is made by combining grapes and a peach.
+
+R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach combined. Orahge needs grapes and an orange combined.
+
+(Rare Trees 3 and 9 aren’t specifically needed for achievements.)
+
+You get to name these crops yourself, but you only get 4 characters. I recommend simply naming them with the numbers they correspond to in this list. All these combinations were tested by me and all resulted in the exact crop that corresponded to recipes provided in the game’s code by Layton. I believe this is the single most comprehensive third generation hybrid crop list on the internet for this game. This list was put together from research across four different resources (Layton’s website, Fogu, GameFAQs and a picture guide for the Story of Seasons remake). Although there are a wide variety of combinations that will result in third generation crops, these combinations are guaranteed and will cut down on the stress and frustration of figuring out combinations from unreliable sources.
+
+Strange Shipping https://retroachievements.org/achievement/439061
+
+Oh crop shipping bin, my beloved, where have you been? In order to get this, you must show Takakura one of your third generation crops (not seeds). You’ll get a dialogue box that asks you if you want to show this to people in town. There isn’t an option to say no. Once you finish that, its just a waiting game until Takakura shows you the new shipping box.
+
+Important note: you CANNOT ship anything except your third generation crops in this. No regular crops like tomatoes or carrots can go in here, nor can your second generation crops like dhibes or tradys. Only the crops you can name can go in here. You’ll be needing your hybrids for recipes so it’s best to not focus too much on producing them for shipping. By the time you get to this point, it’s likely you won’t have too much time left.
+
+A New Friend https://retroachievements.org/achievement/439228
+
+Your cows only give milk for about forty days, or one ingame year from the time they gave birth. Your starter cow will give you milk and then suddenly stop one day, getting mad at you if you attempt to milk her for seemingly no reason. You have to breed to get her and any cow you purchase to produce milk.
+
+I recommend selling your starter cow when she stops giving milk. The standard black and white cow’s milk isn’t very profitable and only the S rank milk can produce good cheese and butter worth selling. When you have the funds for it, definitely get yourself a star cow. You will also NEED a brown cow because their milk is used for recipes necessary to unlock achievements. Marble cows are not required for any achievements. Their milk isn’t specifically needed as an ingredient, like a brown cow or star cow is. You could get one if you want, but I really recommend just one brown cow and star cows for your milk producing needs.
+
+When you first buy a cow, they cannot produce milk or even breed yet. They need about a month of ingame time to mature. Then you are able to breed them. When you purchase the Miracle Potion, you have the option of using your own bull for free or another farm’s bull for 2500. I don’t really recommend keeping your own bull. They take up space that you need and they’ll randomly get your cows pregnant when you least expect it.
+
+When your cow has matured and you’ve got the money for the Miracle Potion, go ahead and get it. Once your cow has progressed through her pregnancy and given birth, this achievement is yours.
+
+Which Came First? https://retroachievements.org/achievement/441031
+
+You don’t start off with chickens. But building your flock is very easy. Buy a male and female chicken from the order ledger. Check the eggs to see if any of them are fertilized and just place them in the incubator for hatching. When you hatch one in the incubator, you’ll get this.
+
+Side note, you only need one male chicken in your flock to make fertilized eggs. If the chick you hatch is a boy, wait for him to grow up, then sell him. Keep your flock to mostly girl chickens with one boy chicken. Keep your flock to at least six for another achievement.
+
+Duck, Duck, No Goose https://retroachievements.org/achievement/439165
+
+You need to have space in your chicken flock for this to happen. You also need the pond and it needs to be chapter 2 or later. In the summer (and only in the summer), wake up after your wife to trigger a cutscene where your wife will wake you up, saying there’s ducks in the pond. You’ll get the option to keep them or not. Choose keep them for this achievement.
+
+Fun, but horrifying fact, I actually softlocked myself on a playthrough on original hardware with this. If you save and trigger this cutscene when you have six chickens and a fertilized egg in the incubator, keep the ducks and save again, the game will crash completely when the incubated egg hatches. There is no fixing this and your only option is to start over if this happens to you. The game is only checking for how many chickens you currently have and doesn’t take an incubated egg into account when it gives you the option to keep ducks. Keep track of your chickens and do not incubate an egg when you have six chickens and still need to get ducks.
+
+The only way to prevent the crash from happening would be to sell a chicken or duck between keeping the ducks and the egg hatching, but this is also dependent on how long the egg has been incubating for. If the egg hatches before a chicken or duck can be sold, there is no salvaging your progress.
+
+More Ducks https://retroachievements.org/achievement/441032
+
+This sounds self explanatory, but it’s actually down to RNG. Male ducks don’t actually fertilize the eggs you get from your chickens and female ducks don’t appear to lay eggs. You may be better off selling the male duck you start with. Keep some space in your flock and incubate any fertilized egg you find. Eventually, you’ll get a duckling.
+
+Not For Racing https://retroachievements.org/achievement/438549
+
+This will automatically happen in chapter 1. Takakura will buy you a horse as a gift. You get to name him and ride him around. There’s no way to miss this.
+
+Good Luck https://retroachievements.org/achievement/439166
+
+In chapter 2 or later, only in fall on a sunny day, wake up after 7 AM and you may hear a knock on your door. Romana will show up with a little void kitty for you.
+
+The cat doesn’t really do anything. It eats from the same food bowl as your dog, but it otherwise just lounges around.
+
+You can still trigger this event if you wake up just before 7 AM. As long as you go to sleep and wake up any time before 5 PM, you can get this to pop.
+
+Skilled Agriculturalist https://retroachievements.org/achievement/439225
+
+This will happen just by planting crops, watering, harvesting...though an easier way is to just use your hoe on the same tile of dirt over and over. Watch your stamina!
+
+Skilled Rancher https://retroachievements.org/achievement/439226
+
+This will happen during normal gameplay by taking care of your animals. Brushing, feeding and milking your cows...but if you’re in a hurry, attempt to milk your cow over and over and make your cow mad at you. This will also lower heart points for Celia in chapter 1 so wait until chapter 2 before doing this, if you’re trying to woo her.
+
+Culinary Novice https://retroachievements.org/achievement/439205
+
+Cook around 30 soups and salads to unlock hors d’oeurves and desserts in the kitchen menu. The easiest way to do this is to cook a salad using turnips to make light pickles. You can also use a sweet potato to make yam soup.
+
+Culinary Expert https://retroachievements.org/achievement/439206
+
+Cook another 10 dishes to unlock entrees. You can still use the easy soup or salad recipes to do this.
+
+Quality Milk https://retroachievements.org/achievement/441088
+
+Your starter cow will likely give this to you in your first year on the farm. Keep her well fed, happy and healthy and it will appear soon. I’ve also found cows tend to produce high quality milk in winter. You can also give a cow Good Fodder for a boost in quality, but it isn’t necessary.
+
+Feel Like Gold https://retroachievements.org/achievement/441090
+
+You’ll need a sheep for this. Thankfully, they arrive fully grown and you don’t need to worry about breeding with this animal. You do need a tool to shear him, however. Like the cow, keep the sheep happy, healthy and fed. The golden wool will appear soon.
+
+Not Chocolate https://retroachievements.org/achievement/441089
+
+What do you mean it’s not chocolate?! ...uh, anyway, same deal as your cow and sheep. Keep your female chickens happy and healthy and it will eventually appear. They feed themselves when they’re outside so keep some chicken feed on hand in case it rains.
+
+Good Goat https://retroachievements.org/achievement/441091
+
+This might be the hardest achievement to get in the set. And that’s all because of the goat herself and how she works. Like I said in the No Refunds description, the goat only gives milk for a year before she dries up. She cannot breed, which means she can never produce more. You cannot buy another goat, even if you kill her off. The goat you get is all you’re getting for this achievement.
+
+Good Fodder does NOT work on the goat. In order to get this achievement, you need to take very good care of her. Brush her twice daily (morning and evening), snuggle her twice daily, let her outside on nice days and keep her inside when it rains or snows. Don’t wake her up if she’s sleeping.
+
+You won’t get a lot of good goat milk from her, but you only need one for this achievement. It will take a while. According to my own comment that I left on this achievement, it took me all the way until winter of year 1 in chapter 2 when I had bought her in spring of that year. When she gave me the good milk, she started shaking her head from side to side instead of bleating towards the sky when talked to or snuggled.
+
+Once you get this, the goat will be useless to you.
+
+Grows on Trees https://retroachievements.org/achievement/441092
+
+This one is easy. Once you have fully grown trees, they’ll start producing fruit in certain seasons. Harvest the fruit and there you go.
+
+Tool Collector https://retroachievements.org/achievement/439224
+
+See the friendship section for the tools you get as gifts. The rest of the tools can be ordered on the ledger. The brush and fishing pole are bought from Van. Once you have them all, this will pop.
+
+Blessing of Happiness https://retroachievements.org/achievement/404139
+
+This will automatically happen in summer of chapter 1. You’ll get the Blue Feather from the Harvest Sprites and you need this to marry one of the three girls. There’s no missing this one. Even if you’re sleeping during the time this will trigger, it will just occur when you wake up.
+
+Mini Games And Other Activities
+
+You’re probably wondering what else is there to do besides farm, raise a child and be friendly with people. There’s a few games to play, but it often involves an NPC being in the right place and you being there at the right time. There’s also some wild animals hanging around certain locations. In this section, I’ll be covering fishing, the games you can play and the dig site.
+
+The four wild animals (owl, lizard, raccoon and turtle) are indicators that you’ll have a good chance of catching big fish that are more valuable. There isn’t any way to manipulate them into showing up, so just keep an eye out for them.
+
+Stealthy Predator https://retroachievements.org/achievement/438537
+
+If you see a huge lizard with a bandage on its leg near the waterfall, it’s time to go fishing! Use your rod and fish up some catches until you pull a big fish and this will pop.
+
+Sly Wanderer https://retroachievements.org/achievement/438538
+
+The raccoon will show up downstream, past the bridge. When you see this little critter, try your luck at fishing. Fish up a big one and this achievement is yours.
+
+Watching Eye https://retroachievements.org/achievement/438539
+
+The owl will perch on the tree the sprites have made their home in and gaze down at the goddess spring. It’ll keep watching you as you fish, so why not impress it by pulling up a big one?
+
+Sleeping Elder https://retroachievements.org/achievement/438540
+
+The turtle hangs around the small swamp near Cody’s place. When the turtle is hanging around, that’s a good sign the swamp’s got some big fish biting. Try to get one for yourself!
+
+Dig This, Chihuahua https://retroachievements.org/achievement/440311
+
+This little dog likes to hang around outside the dig site on occasion. You can’t interact with it, but it’s a good sign when it’s there. Go digging and you’re sure to find some good treasure.
+
+However, keep something in mind. The achievement wants you to dig something up worth at least 70G. Unfortunately, none of the possible treasures in chapter 1 are worth that much. Your first chance at popping this will be in chapter 2. Check for the little dog and go digging when you see it. You need to dig up a horse statue and that will satisfy this achievement’s criteria. You’re not trying to get a bunch of items that are valued at 70G or more. You need one item that’s worth 70G.
+
+Ancient Artifact C https://retroachievements.org/achievement/439052
+
+This first appears in chapter 1. There’s a few of these tablets that you can dig up. You can’t keep these tablets, but they do play a role. They’re all tied to achievements. It’s a good idea to go digging frequently to try and find them. If you’re going for Nami (and you really should be), it’s likely you’ll find this while digging up gifts for her.
+
+Ancient Artifact D https://retroachievements.org/achievement/439053
+
+Appears in chapter 2. The dig site has increased in size and so has the list of items you can find. This includes this tablet. Continuing to dig for items is still a good idea for increasing friendship with the NPCs as well as selling some for extra money.
+
+Ancient Artifact E https://retroachievements.org/achievement/439054
+
+Appears starting in chapter 3. Another tablet to get from the dig site. Just keep at it and you’ll find it eventually.
+
+Ancient Artifact F https://retroachievements.org/achievement/439055
+
+Appears starting in chapter 4. Yet another one. You know the drill.
+
+Ancient Artifact G https://retroachievements.org/achievement/439056
+
+The last tablet. If you don’t get it in chapter 5, you can still get it in chapter 6.
+
+You aren’t locked out of achievements if you don’t find the tablets. You can still find the previous chapters’ tablets in your current chapter. Meaning if you finished chapter 1 and didn’t find Tablet C, you can still find it and Tablet D in chapter 2. I don’t think it’s possible to ever get two tablets on a single run. Getting these tablets does require some luck so make it a point to go digging frequently.
+
+Captured Territory https://retroachievements.org/achievement/438811
+
+Seized Territory https://retroachievements.org/achievement/438812
+
+These two achievements are basically the same. You need to win a game against the twins to pop this. The games flow basically the same with one minor difference: Kassey always plays first when you play against him and Patrick always lets you go first. They’re both fairly aggressive players, too. Kassey isn’t home as much as his brother so getting the chance to play against him is a bit harder. To get started, head to the twins’ house. You can only enter when they’re home. Talk to one of them and they’ll ask if you came for a game. Say yes to get started.
+
+How to play: Territory Capture is a game where you and your opponent take turns putting lines down on the board. You are timed so you can’t take the time to stare and think about where to place them. Your aim is to place lines down in a way that you claim a bunch of triangles at once as yours. Your opponent is doing the same thing, trying to claim as many triangles as his own. The strategy comes from trying to close an area before your opponent can. If you manage to close an area while your opponents’ lines are inside, you’ll claim his lines for yourself and take the triangles as your own. However, you cannot close an area around your opponent’s closed area and claim his triangles as yours. Closed territory is considered safe.
+
+The twins can both be mean with this game. It’ll likely take you a few tries before you win. You can only play once per day, so if you lose, you may need to reload or simply try again on another day. Play aggressively, even if it means closing small areas quickly so your opponent can’t take them. You’ll eventually win against them.
+
+Eternally Thankful https://retroachievements.org/achievement/438810
+
+This mini game is only available in chapter 2 and beyond. It’s also the only way to boost Galen’s friendship in chapter 2 when he stops accepting gifts. When you see Galen standing next to Nina’s grave, walk up to him and talk to him. He’ll ask you if you’d like to help keep Nina’s grave clean. Say yes to start the game.
+
+How to play: This is honestly really hard. You only have a minute to clean the whole grave. Winning means finding a delicate balance and rhythm between your own stamina and getting it done on time. If you rush it, your character will get tired and you’ll lose time while he takes a breather. If you go too slowly, you’ll run out of time and not succeed. Press the A button and wait for the cleaning animation to finish before pressing it again. Save your stamina towards the end and then rush through it.
+
+Like Territory Capture, you only get one chance per day. If you don’t succeed, you’ll have to reload or try again on another day.
+
+Novice Drinker https://retroachievements.org/achievement/439586
+
+This will probably be hard to instigate but the easiest to win. You need to find Grant at the Inner Inn in the main room. Talk to him and he’ll ask you about doing a milk drinking contest against him. The hard part will be getting him to show up.
+
+How to play: This is just a button masher. Press the A button over and over until time is up. Grant is the weakest of the three at this game, so this shouldn’t be too challenging.
+
+Intermediate Drinker https://retroachievements.org/achievement/439333
+
+Same as before, except now you’re going up against Rock. I think you need to have beaten Grant first for this to be possible. Rock also needs to be on the first floor and not in his room.
+
+How to play: Mash the button. Mash it harder than when you played against Grant.
+
+Expert Drinker https://retroachievements.org/achievement/439335
+
+Same as the last two, except now you’re going up against Hugh as an adult. And he is no pushover. Watch Hugh outside in the morning. If he walks into the Inner Inn, there’s your chance.
+
+How to play: Mash. Like. Your. Life. Depends. On. It.
+
+Important note: If any of the three milk drinking achievements give you trouble (you’re not a great button masher or maybe your arm has a condition that makes this impossible or painful), you can use Dolphin’s turbo button to get through this. It was impossible for me to do this on my own power, thanks to tendinitis. Dolphin undergoes a lot of updates that change the turbo settings. Your best bet to figure out what its current settings are would be to ask Google or check the Dolphin wiki.
+
+Tables Have Turned https://retroachievements.org/achievement/439967
+
+Although selling stuff at your stall isn’t really a mini game, I’m including it here because I think there’s an element of strategy to it that requires some thinking and planning.
+
+Firstly, if you’re wondering where you can even open a shop, you need to move to the space next to the Inner Inn. Look at your HUD. When you see Sell appear on the A button, you can open a shopping stall and sell whatever you have in your rucksack to people walking by.
+
+Plan ahead to open your stall on a day Van shows up. Make sure to empty your rucksack of things you don’t want to sell. This includes your tools, any crops you need, any seeds you want to plant, Ruby Spice (NEVER SELL THIS) and any gifts you need for boosting friendship.
+
+You’ll want to open your stall before Van opens his before noon. If he opens his stall, you can’t open yours and you’ll need to reload or try again on another day. You could probably wait until he’s done selling at 6 PM, but it’s easier to get his attention when he’s already walking towards the spot rather than walking away from it.
+
+Some items I suggest keeping in your rucksack for this achievement:
+
+-Golden Wool (worth 600G)
+-various tree seeds (they’re all worth over 500G in this game)
+-a Dhibe cake (valued at 1675G. To make a Dhibe cake, you first need to make a Dhibe hybrid. Dhibes are made by combining strawberries and turnips with Tartan. Next, take that Dhibe, an egg and some milk to make a dessert.)
+-certain fish that are worth over 500G (Big Arna, Sharshark, Big Sharkshark, Big Rainbob, Yamame and Big Yamame will all satisfy the 500G requirement)
+
+Once you have these items and have your stall open, wait for Van to start browsing. Van is a tough customer and won’t immediately jump to buying things, unlike most NPCs. Even if he asks about how much something is worth, he may not buy it. However, even with offered discounts, these items should still satisfy the criteria for this achievement. Keep talking to Van until he caves and buys something. It may not happen right away but it will happen.
+
+I suspect having high friendship may better your chances as well so make sure you’re on good terms with him.
+
+Congrats, you’ve turned the tables on Van!
+
+Cooking And Ingredients
+
+Here we go. This is what the bulk of your crops and hybrids will go towards. In this section, I’ll be covering how to cook the recipes the achievement asks for and adding in the “show NPCs this dish” achievements.
+
+As a side note, you may be tempted to keep food in your fridge or food storage. I do not recommend this. Murrey likes to show up and steal from your food storage every so often, especially if your dog isn’t getting fed and chasing Murrey away. If you are trying to get Murrey to steal from you for cutscenes, just keep some tree fruit in there.
+
+As for your fridge, your wife and son may occasionally take some food from it for themselves.
+
+Beyond that, you can’t use anything in your fridge while you’re cooking. The game will only check for ingredients in your rucksack. Your rucksack is a black hole of nigh on infinite space, so it’s just better and safer to keep your cooking ingredients in there. Especially your valuable hybrids and the Ruby Spice.
+
+Now let’s get cooking.
+
+Mineral Town Salad https://retroachievements.org/achievement/419838
+
+Recipe: Salad. Made with a tomato OR a turnip, a Mugwort and any fish.
+
+How To Make https://retroachievements.org/achievement/441113
+
+Take the Marinade you just made and show it to Romana, Sebastian or Lumina.
+
+Mineral Town Hors D’oeuvre https://retroachievements.org/achievement/419840
+
+Recipe: hors d‘eouvres. Made with two of the following five ingredients: turnip, tataro, carrot, radita, cady (use two of these but don’t use two of the same ingredient) and a potato. The easiest way is to just use a turnip, a carrot and a potato.
+
+Tataro is a hybrid made with carrots and potatoes.
+Radita is a hybrid made with potatoes and turnips.
+Cady is a hybrid made with carrots and turnips.
+
+Mineral Town Entree https://retroachievements.org/achievement/430377
+
+Recipe: Entree. Made with a mushroom (you can forage these in fall), cheese OR butter OR milk and cheese OR butter OR milk (just don’t use two of the same thing).
+
+Famous Dish https://retroachievements.org/achievement/441117
+
+Takakura doesn’t make it very clear what his famous dish is and it’s one of those blink and you miss it dialogues. Take the mushroom gratin you just made and show it to him.
+
+Mineral Town Soup https://retroachievements.org/achievement/419839
+
+Recipe: Soup. Made with milk and a potato OR a tataro OR a carrot and a potato OR a tataro OR a carrot (don’t use two of the same ingredient). Easy to just use milk with a potato and carrot.
+
+Tataro is a hybrid made with carrots and potatoes.
+
+Mineral Town Soup II https://retroachievements.org/achievement/430214
+
+Recipe: Soup. Made with a mushroom, a wild herb and a potato. If you’re foraging for mushrooms in fall, you can use a bracken to make this if you don’t have herbs from other seasons.
+
+Mineral Town Dessert https://retroachievements.org/achievement/419842
+
+Recipe: Dessert. Made with a sweet potato, an egg and butter. Yeah, I don’t know why the dish is called that, either.
+
+Mineral Town Dessert II https://retroachievements.org/achievement/419841
+
+Recipe: Dessert. Made with an egg, milk and a strawberry. Delicious.
+
+Mineral Town Dessert III https://retroachievements.org/achievement/430215
+
+Recipe: Dessert. Made with a peach, an egg and butter.
+
+Mineral Town Dessert IV https://retroachievements.org/achievement/430216
+
+Recipe: Dessert. Made with Brown Milk and Star Milk. This is why I recommended getting a brown cow early on.
+
+Mineral Town Dessert V https://retroachievements.org/achievement/430219
+
+Recipe: Dessert. Made with Star Milk, a strawberry OR a peach OR a banana and a strawberry OR a peach OR a banana (don’t use two of the same ingredients).
+
+Exquisite Salad https://retroachievements.org/achievement/430217
+
+Recipe: Salad. The ingredients for this one are a huge list of rare crops. I would advise you to save before attempting this recipe. If you fail this, the ingredients will be lost and you’ll be stuck with a failed dish.
+
+One possible way to make this salad is to use a tomato, a Tomaca and “rare crop 2.” This was my method back in 2024.
+
+To make a Tomaca, combine a tomato and carrot.
+
+To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
+
+To make R.C 2, you need a Berrytoma and a Melober. To make a Berrytoma, combine a strawberry with a tomato. To make a Melober, combine a watermelon with a melon.
+
+To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry.
+
+To make R.C 5, combine a Dhilon and a Camelo. To make a Dhilon, combine a turnip with a melon. To get a Camelo, combine a melon with a carrot.
+
+To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot with a watermelon. To make a Cady, combine a carrot and turnip.
+
+To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
+
+To make R.C 8, combine a Tomaca and a Cady. To make a Tomaca, combine a tomato and a carrot. To make a Cady, combine a carrot and turnip.
+
+To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
+
+IMPORTANT: if you try combining any of these hybrids and it fails, it could be because the game is expecting you to give the ingredients to Tartan in a specific order. Make sure to give him the Melotoma FIRST and the Berryber SECOND, for example. Remember to always save when attempting hybrids. You don’t want it to fail and to lose valuable hybrids you spent time growing and making seeds of. I’ve done my best to try and list ingredients in the order the game expects to get hybrids.
+
+Third generation crops have a huge variety of ways to make them, including combing existing hybrids in different orders. I will provide one possible method for the sake of giving a possibility for unlocking an achievement, but rest assured, there’s more than one way of making third generation hybrids. It’s honestly a mess and I’m hoping that providing at least one surefire method will save on time and frustration.
+
+Exquisite Soup https://retroachievements.org/achievement/430379
+
+Recipe: Soup. This is another recipe that has a variety of rare crops you can use. According to the data Layton extracted, you can use Rare crops 1, 2, 4, 6 and 15. You need to use two of these and they cannot repeat. The third ingredient is milk.
+
+To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
+
+To make R.C 2, you need a Berrytoma and a Melober. To make a Berrytoma, combine a strawberry with a tomato. To make a Melober, combine a watermelon with a melon.
+
+To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry.
+
+To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot with a watermelon. To make a Cady, combine a carrot and turnip.
+
+To make R.C 15, you can combine a Cady and a Tataro. To make a Cady, combine a carrot and turnip. To make a Tataro, combine a potato and a carrot.
+
+Exquisite Dessert https://retroachievements.org/achievement/430218
+
+I already gave the recipe for this but let’s go over it again.
+
+Recipe: Dessert. Use milk, an egg and a Dhibe.
+
+To make a Dhibe, combine a turnip and strawberry.
+
+Shining Salad https://retroachievements.org/achievement/430376
+
+Recipe: Salad. In 2024, I made this with an apple, a Gehju and R.C 18. R.C 18 looks like a light bulb. 
+
+To make R.C 18, you need to combine a Melotoma and a Dhibe.
+
+To make a Melotoma, you need to combine a melon and a tomato.
+
+To make a Dhibe, you need to combine a turnip and a strawberry. (Dhibes can be used to make Dhibe cake as well and these sell for a lot of money.)
+
+A Gehju is made by combining bananas with grapes.
+
+Dancin’ Desserts https://retroachievements.org/achievement/430378
+
+The Dancing Dessert is a dessert recipe while the Dancing Tempura is a hors ‘doeuvres recipe.
+
+The Dancing Dessert is easy. Any of the nine third generation tree crops (so R.T 1 – 9) can be used. Combine it with any of the first or second generation tree fruits and R.C 10 OR R.C 11 OR R.C 12 OR R.C 13.
+
+To make R.C 10, combine a Vine Berryto with a Dhibe. A Vine Berryto is made by combining a strawberry with a melon. To get a Dhibe, combine a turnip and a strawberry. 
+
+To make R.C 11, combine a Dhilon and a Dhibe. To get a Dhilon, combine a turnip with a melon. To get a Dhibe, combine a turnip and a strawberry. 
+
+To make R.C 12, combine a Dhilon and a Caberry. To get a Dhilon, combine a turnip with a melon. To get a Caberry, combine a carrot with a strawberry.
+
+To make R.C 13, combine a Caberry and a Camelo. To get a Caberry, combine a carrot with a strawberry. To get a Camelo, combine a melon with a carrot.
+
+Dancing Tempura is made with R.C 22 and two of the following: R.C 10, R.C 11, R.C 12 OR R.C 13 (don’t repeat ingredients).
+
+To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
+
+Homely Spirits https://retroachievements.org/achievement/430380
+
+The easiest recipe is the Love Cocktail for this one. Recipe: Dessert. Made with grapes and a watermelon.
+
+Mellow Chef https://retroachievements.org/achievement/441033
+
+Recipe: Salad. Made with a Melotoma, a Dhilon and R.T 2. To make a Melotoma, combine a melon with a tomato. To get a Dhilon, combine a turnip with a melon. R.T 2 is made with a Gehju and Lanmuge. Gehjus are made by combining bananas and grapes. Lanmuges are made by combining a peach and orange.
+
+Picky Eater https://retroachievements.org/achievement/441034
+
+The easiest recipe is Pickles. Make it with a Trady OR a Raury OR a Cady OR a Kandy with another one of the four ingredients without using the same ingredient. You can also use R.C 4 if you really want to.
+
+Good Pickles requires third generation hybrids, R.C 14 and R.C 22.
+
+To make R.C 14, combine a Kandy and a Tataro. To make a Kandy, combine a sweet potato and turnip. To make a Tataro, combine a carrot and potato.
+
+To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
+
+Is It A Good Idea To Cook This? https://retroachievements.org/achievement/441035
+
+Recipe: Hors d’oeurves. Make it with butter, any root vegetable (turnip is a good choice) and R.C 3. To make R.C 3, you need a Trady and Tomaca. To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot.
+
+Pie Connoisseur https://retroachievements.org/achievement/441036
+
+Recipe: Hors d’oeurves. Yeah, pie isn’t a dessert, I guess. Both recipes are almost the same. They both need an egg and butter. The final ingredient is grapes for a grape pie and melon for a melon pie. Take your pick.
+
+Red-Hot Fry https://retroachievements.org/achievement/441037
+
+To make a Mixed Fry, make a hors d’oeuvres recipe with a fish, a wild plant and R.C 4 OR R.C 9. To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry. To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
+
+Red Hot Pie is another hors d’oeuvres recipe with an egg, butter and R.T 6. R.T 6 can be made by combining Gehju with Oraphu. Gehju is made by combining grapes with bananas. Oraphus are made by combining apples with oranges.
+
+Veggie Supreme https://retroachievements.org/achievement/441038
+
+This was difficult to do initially because I could not find a recipe for a veggie burger anywhere in guides from GameFAQs, the wiki or Fogu. Layton had to help with this one back in 2024.
+
+Veggie Burger is an entree recipe. It’s made with an egg, any type of vegetable (use a turnip – they grow fast and they’re cheap) and R.C 9. To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
+
+Mixed Veggies is an entree recipe. It calls for any type of vegetable (again, use a turnip), an egg and R.C 7. To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
+
+Baked or Fried https://retroachievements.org/achievement/441039
+
+Both these recipes are entree recipes and both are nearly identical. A Baked Tataro calls for an egg, a Tataro and either R.C 23 or R.C 24. To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59 AM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato. To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+A Fried Tataro just needs a Tataro and either R.C 23 or R.C 24.
+
+Deluxe Juice https://retroachievements.org/achievement/441040
+
+Recipe: Dessert for both.
+
+A Good Juice calls for an orange OR grapes OR an apple, a second generation crop vegetable (Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady) and a carrot.
+
+A Juice DX is similar. It calls for an orange OR grapes OR an apple, R.C 1 OR R.C 6 and a carrot.
+
+Frosty Treat https://retroachievements.org/achievement/441041
+
+Recipe: Dessert. Make it with star milk, brown milk and a Kashry. A Kashry is a hybrid made by combining a sweet potato with a watermelon.
+
+Curry Delight https://retroachievements.org/achievement/441042
+
+THIS IS MISSABLE IF YOU LOSE THE RUBY SPICE.
+
+The easier recipe is Mushroom Curry. It’s an entree, made with the Ruby Spice, a mushroom and a potato OR a carrot OR a Tataro.
+
+Hot Curry is an entree recipe. It’s made with the Ruby Spice, R.C 11 and a potato OR a carrot OR a Tataro.
+
+To make a Tataro, combine a carrot and a potato. To make R.C 11, combine a Dhilon and a Dhibe. To get a Dhilon, combine a turnip with a melon. To get a Dhibe, combine a turnip and a strawberry.
+
+Short and Sweet https://retroachievements.org/achievement/441043
+
+Both of these recipes are desserts. Both need an egg and butter. The Pulp Tart needs R.T 1 and the Short Tart needs R.T 8.
+
+R.T 1 requires Phurum and Phuju to be combined. Phurum is made by combining an apple and a peach. Phuju is made by combining apple and grapes. R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach combined. Orahge needs grapes and an orange combined.
+
+Pasta Lover https://retroachievements.org/achievement/441044
+
+Both recipes are entrees.
+
+A veggie pasta is made with a Mugwort (wild herb found in spring), a tomato and R.C 4. To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry.
+
+A mushroom pasta is made with a wild mushroom, a Cady and R.C 14. To make a Cady, combine a carrot and a turnip.
+
+Adults Only https://retroachievements.org/achievement/441045
+
+Both recipes are entrees.
+
+The Adult Salad only needs R.C 22. To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
+
+A fish set needs a fish and R.C 23 OR R.C 24.
+
+To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59 AM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+Red Treat https://retroachievements.org/achievement/441046
+
+Both recipes are salads.
+
+The Red Salad is easier to make. Use three of the following ingredients: Trady, Tomaca, Tomato, Dhibe or Caberry.
+
+To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot. To get a Dhibe, combine a turnip and a strawberry. To get a Caberry, combine a carrot with a strawberry.
+
+The Red Veggie uses two of the five ingredients above and also calls for R.C 18. To make R.C 18, you need to combine a Melotoma and a Dhibe. To make a Melotoma, you need to combine a melon and a tomato. To make a Dhibe, you need to combine a turnip and a strawberry.
+
+Ready for Battle https://retroachievements.org/achievement/441049
+
+Recipe: Dessert. If you use the wrong hybrid crop, you’ll just make Veggie Juice instead. This is made with a carrot, a second generation vegetable (Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady) and R.C1 OR R.C 6.
+
+To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
+
+To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot with a watermelon. To make a Cady, combine a carrot and turnip.
+
+Tropical Dessert https://retroachievements.org/achievement/441050
+
+Recipe: Dessert. Made with R.T 7, R.T 5 and R.T 4.
+
+R.T 7 is made by combining Appage and Jurum. Appage is made by combining an apple and bananas. Jurum is made by combining grapes and a peach.
+
+R.T 5 is made by combining Appage and Lanmuge. Appage is made by combining an apple and bananas. Lanmuge is made by combining an orange and a peach.
+
+R.T 4 is made by combining Magenge and Lanmuge. Magenge is made by combining bananas and an orange. Lanmuge is made by combining an orange and a peach.
+
+Bowlin’ in the Kitchen https://retroachievements.org/achievement/441051
+
+Both are entree recipes.
+
+To make a Mountain Bowl, you need R.C 9, a wild plant and a mushroom (the data shows you can use two different wild plants or two different mushrooms to make this).
+
+To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
+
+To make a Bean Bowl, you only need R.C 7.
+
+To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
+
+Unreal Recipe https://retroachievements.org/achievement/441052
+
+Recipe: Entree. Make this with any root crop (turnips, carrots, Raditas, Tradys…) and R.C 23 OR R.C 24.
+
+To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59 AM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
+
+Looks Real https://retroachievements.org/achievement/441097
+
+Recipe: Entree. Made with a fish and butter. Show it to Tim or Ruby when it’s cooked.
+
+Male and Female https://retroachievements.org/achievement/441099
+
+Recipe: Hors d’oeuvres. Use a fish, then show it to Rock or Nami.
+
+Smells Like Wine https://retroachievements.org/achievement/441106
+
+Recipe: Dessert. The note says a carrot and a Gretoma, but it’s possible to use other crops for this. You can use a tomato and any second or third generation hybrid crop that grow on vines (not turnips or potatoes, for example). Mix it up and show it to Tim or Ruby.
+
+Dinner Collection https://retroachievements.org/achievement/441107
+
+Recipe: Salad. Made with a tomato and a melon. Show it to Tim or Ruby when it’s made.
+
+Heavily Used https://retroachievements.org/achievement/441108
+
+Recipe: Soup. You likely made a few of these while trying to unlock more cooking methods. It’s just made with a sweet potato. Show it to Tim or Ruby for this achievement.
+
+Exotic Table https://retroachievements.org/achievement/441096
+
+Recipe: Soup. Make it with a turnip, a fish and a Bashota. Bashotas are made by combining a potato and a sweet potato. Make it up and show it to Tim or Ruby. Now you don’t need to break into their room. 
+
+Fruits and Vegetables https://retroachievements.org/achievement/441100
+
+THIS IS MISSABLE IF YOU LOSE THE RUBY SPICE.
+
+Recipe: Entree. Made with a potato, a carrot and Ruby Spice. Once it’s made, show it to Vesta or Marlin.
+
+Ice Maker https://retroachievements.org/achievement/441102
+
+Recipe: Salad. Make it with an egg and two vegetables that grow on vines. Tomatoes would be your first choice. Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady are all acceptable for a third ingredient. Put it together, then show it to Wally, Chris or Hugh.
+
+Favorite Guitar https://retroachievements.org/achievement/441103
+
+Recipe: Salad. Make it with a tomato and two of any fruits. Your abundance of tree fruit will help make this easy. Once it’s made, show it to Gustafa.
+
+Smiling Treat https://retroachievements.org/achievement/441104
+
+Recipe: Dessert. Needs a tomato, milk and an egg. This recipe won’t appear until chapter 2, but it’s likely you won’t unlock dessert cooking until then anyway. Once you have it baked, show it to Galen.
+
+Formulaic Recipe https://retroachievements.org/achievement/441115
+
+Recipe: Dessert. This is very easy. Simply use a Magenge to make Magenge Jam or a Phurum to make Phurum Jam.
+
+To get Magenges, you need to make a hybrid of Bananas and Oranges. 
+To get Phurums, you need to make a hybrid of Peaches and Apples.
+
+Once you get a little jelly with it, show it to Daryl.
+
+Medical Notes https://retroachievements.org/achievement/441101
+
+Recipe: Entree. One egg and butter is all you need to make an omelet. When it’s ready, show it to Hardy.
+
+Unforgettable Luncheon https://retroachievements.org/achievement/441105
+
+Recipe: Dessert. Made with butter, milk and an egg. Whip it up and show it to Grant or Samantha or Kate.
+
+Study Note https://retroachievements.org/achievement/441098
+
+Recipe: Hors d’oeuvres. Combine a strawberry, butter and egg to make a strawberry pie. Not a dessert. Why. Anyway, show it to Grant, Samantha or Kate.
+
+Great Novel https://retroachievements.org/achievement/441112
+
+Recipe: Dessert. Put a carrot, milk and an egg together and you’ve got Carrot Cake. Show it to Grant, Samantha or Kate.
+
+Nice Painting https://retroachievements.org/achievement/441116
+
+Recipe: Dessert. This is super easy. Combine any of your tree fruits to make this. Present it to Romana, Lumina or Sebastian for approval-er, an achievement.
+
+Maintained Plant https://retroachievements.org/achievement/441110
+
+Recipe: hors d’oeuvres. My own comment says the easiest way to make this is to use a tomato, a turnip and butter. Turnips being cheap and tomatoes growing in three seasons makes it easy to have plenty for this. Once they’ve sizzled, show it to Romana, Lumina or Sebastian.
+
+A Nice Building https://retroachievements.org/achievement/441109
+
+Recipe: Soup. Throw a carrot and a potato in a pot until it simmers, then show it to Sebastian.
+
+Clean Kitchen https://retroachievements.org/achievement/441111
+
+Recipe: Dessert. Combine two fruits with milk for some tasty Fruit Juice. Any tree fruits will work, like apples and oranges. Show it to Takakura and maybe gift it to him if you’re feeling generous.
+
+Secret Dish https://retroachievements.org/achievement/441114
+
+Recipe: Soup. Cook a turnip, carrot and a fish to make Fish Stew. Impress Takakura with it when it’s ready.
+
+Super Secret Dish https://retroachievements.org/achievement/441118
+
+Recipe: Dessert. You only need a sweet potato for this one. Make it up, then show it to Takakura.
+
 </body>
 </html>
