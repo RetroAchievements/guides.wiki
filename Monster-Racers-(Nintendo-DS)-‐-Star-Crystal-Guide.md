@@ -49,17 +49,20 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Australian Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
-|Australian Open|NPC Gift|Given by NPC after winning|<img width="256" height="384" alt="2026-11-11T23-27-38Z" src="https://github.com/user-attachments/assets/cb8c5d47-e133-4348-b306-1e67d83e60f3" />|
+|Australian Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-11T23-27-38Z" src="https://github.com/user-attachments/assets/cb8c5d47-e133-4348-b306-1e67d83e60f3" />|
 
 ### Oceania GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
 |Oceania GP|Hidden Item|Northwestern corner next to television|<img width="256" height="384" alt="2026-11-11T23-29-53Z" src="https://github.com/user-attachments/assets/1215d7c3-cf93-4dfc-b36f-da57c6591114" />|
-|Oceania GP|NPC Gift|Given by NPC after winning|<img width="256" height="384" alt="2026-11-11T23-29-35Z" src="https://github.com/user-attachments/assets/1f47a345-5119-4850-a0ca-0f2f45d14792" />|
+|Oceania GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-11T23-29-35Z" src="https://github.com/user-attachments/assets/1f47a345-5119-4850-a0ca-0f2f45d14792" />|
 
 ### Ayers Rock
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Ayers Rock|Hidden Item|Southwestern corner|<img width="256" height="384" alt="2026-11-11T23-44-42Z" src="https://github.com/user-attachments/assets/c861d226-6f2b-4783-93a4-e3f99c4155a3" />|
+|Ayers Rock|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-11T23-46-07Z" src="https://github.com/user-attachments/assets/4afe8ce5-a6aa-41f0-bb9d-3403bac90098" />|
+
 
 ### Rainforest
 |Map|Type|Description|Image|
