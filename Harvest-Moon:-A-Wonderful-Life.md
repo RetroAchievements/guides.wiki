@@ -141,19 +141,28 @@ Muffy is the blond that works at the Blue Bar. Her diary is located in the color
 
 Fun fact: on my playthrough for my Muffy heart event achievements, I got Muffy to four hearts almost instantly and proposed to her in the summer. This won’t take you long, even if you’ve never played a Harvest Moon game before.
 
-Defending Territory https://retroachievements.org/achievement/404844
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458049.png"><big><pre>
+[Defending Territory (2)](https://retroachievements.org/achievement/404844)
+_Save Muffy from your vicious guard dog_
+</pre></big>
 
 Even though this is listed as missable, you will trigger it very easily with minimal effort. Muffy starts with higher heart points than Celia or Nami and heart points increase by doing farm work (for Celia and Muffy anyway). Walk out of your house on a sunny day any time after 11 AM and before the evening and Muffy will be on your farm, shrieking about dog pee.
 
 If you want to woo her, pick, “Don’t worry,” and “Are you hurt?”
 
-Making Mistakes https://retroachievements.org/achievement/404845
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458050.png"><big><pre>
+[Making Mistakes (2)](https://retroachievements.org/achievement/404845)
+_Talk to Muffy outside the Blue Bar after she makes a mistake_
+</pre></big>
 
 With two hearts in her diary, try and walk into the Blue Bar some time after 11 AM.
 
 If you’re trying to woo her, pick, “What’s wrong?”
 
-A Friend’s Wedding https://retroachievements.org/achievement/404871
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458077.png"><big><pre>
+[A Friend's Wedding (3)](https://retroachievements.org/achievement/404871)
+_Talk to Muffy about her friend's wedding_
+</pre></big>
 
 With three hearts in her diary, leave your house between 11 AM and 4 PM on a sunny day.
 
@@ -161,13 +170,19 @@ The tricky part about this cutscene is it will only trigger on a day Muffy goes 
 
 If you want to woo her, pick, “Forget-Me-Not.” Picking “Town” isn’t necessarily wrong, but you earn more heart points for saying Forget-Me-Not.
 
-Muffy’s Stalker?! https://retroachievements.org/achievement/404892
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458098.png"><big><pre>
+[Muffy's Stalker?! (3)](https://retroachievements.org/achievement/404892)
+_Help Muffy when she thinks she's being followed_
+</pre></big>
 
 With four hearts in her diary, try going to bed around 6 PM.
 
 If you’re trying to woo her, pick, “Sure.”
 
-Date With Muffy https://retroachievements.org/achievement/404893
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458099.png"><big><pre>
+[Date With Muffy (3)](https://retroachievements.org/achievement/404893)
+_Get the opportunity to take Muffy out on a date_
+</pre></big>
 
 With four hearts in her diary, try walking into the Blue Bar at around 1 PM.
 
@@ -175,11 +190,16 @@ If you want to woo her, pick, “Wanna date?” and “If you want to.”
 
 NOTE: Unlike the event with Celia, I don’t think this actually locks you in with Muffy. There’s some videos on YouTube and documentation on the Harvest Moon wiki that say you can still propose to another girl and you’ll get a cutscene where Muffy tells you she’s not surprised that it happened again to her and that she was serious about you. However, I’m unsure if this is in this version of the game or added to the PS2 Special Edition version. Regardless, there’s no achievement tied to this cutscene.
 
-Surprise Proposal https://retroachievements.org/achievement/404895
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458104.png"><big><pre>
+[Surprise Proposal (5)](https://retroachievements.org/achievement/404895)
+_Propose to Muffy with the Blue Feather successfully_
+</pre></big>
 
 Once Muffy has four hearts in her diary, present the Blue Feather to her and pop the question.
 
 NOTE: If Muffy’s heart level increases too much and you need to lower her heart level to see the other girls’ scenes, make her jealous. Muffy HATES it when you talk to other women. If you talk to Celia, Nami, Flora and Chris 15 or more times in a day, Muffy will get jealous and you’ll lose heart points.
+
+- [Synopsis](#synopsis) (Back to Top)
 
 ## _Nami’s Achievements:_
 
