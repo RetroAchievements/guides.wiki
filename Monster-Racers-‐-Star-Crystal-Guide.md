@@ -4,8 +4,8 @@ Monster Racers is a monster capture RPG with racing as the primary "battle" mech
 This guide will serve as a reference to all of the Star Crystal locations to aid in finding some of the more obscure ones.
 
 ### Table of Contents
-* [Rewards](https://github.com/RetroAchievements/guides/wiki/%28WIP%29-Monster-Racers-%E2%80%90-Star-Crystal-Guide/_edit#rewards)
-* [Star Island](https://github.com/RetroAchievements/guides/wiki/%28WIP%29-Monster-Racers-%E2%80%90-Star-Crystal-Guide/_edit#star-island)
+* [Rewards](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide/_edit#rewards)
+* [Star Island](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide/_edit#star-island)
 
 # Rewards
 |Reward|Crystals Needed|
