@@ -507,7 +507,7 @@ This achievement requires you to get every single rock in the game, and bring th
 2) Lying on the ground where you fall after using **Tack-Q** on top of the pillar.
 3) Use **Digdig** underneath the bench where you find Sandy.
 
-**Sunflower Marker**
+**Sunflower Market**
 1) Near the entrance, use **Hifhif** next to the fire extinguisher.
 2) Inside the soda can in front of the hamster behind the glass. Do not run, otherwise you will fall off.
 3) On the left of Dexter's ice statue, use *Hifhif* near a rock.
@@ -559,7 +559,7 @@ Most likely the final achievement, as you need both the 10 stars from the post-g
 -> Where the golf hole is, **Scroochie** up the pole. Use the Ham-Chat that you used on the Crow from Sunflower Park to mark him as a friend, and he will bring you to his nest for a star.       
 -> Underneath the bench where you find Sandy.
 
-**Sunflower Marker Star Locations**      
+**Sunflower Market Star Locations**      
 -> Look in the Cash Register where Howdy used to be.      
 -> Keep giving Sunflower Seeds to the hungry hamster in the bottom-right screen.
 
