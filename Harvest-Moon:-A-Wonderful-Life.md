@@ -79,41 +79,61 @@ If you’re trying to make friends with her, pick, “It’s alright.”
 
 (NOTE: on the set, this is not marked as missable. It doesn’t appear to be one of Celia’s heart scenes, but this is restricted to seeing in chapter 1 only. While a casual player might be able to trigger this by accident, you will never trigger it if you never go to Vesta’s house during chapter 1. This event will boost heart points.)
 
-Going Somewhere? https://retroachievements.org/achievement/404847
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458052.png"><big><pre>
+[Going Somewhere? (2)](https://retroachievements.org/achievement/404847)
+_Run into Celia as she is leaving Vesta's house_
+</pre></big>
 
 This seems to be listed as Celia’s first heart event. I don’t know why the previous one isn’t. This one doesn’t need friendship, but you should still be trying to win her over when trying to get this to trigger. Attempt to walk into Vesta’s house on a sunny day when Celia is inside anytime between 6 AM and 3 PM. She needs one red heart in her diary.
 
 If you’re trying to raise her heart level, reply with, “Fine,” “Come with me,” “Shall I go too?” and “I’m sorry.”
 
-Walk By The Spring https://retroachievements.org/achievement/404849
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458055.png"><big><pre>
+[Walk By The Spring (2)](https://retroachievements.org/achievement/404849)
+_Follow Celia to the spring as she walks by your farm_
+</pre></big>
 
 You need to have seen the last scene for this to happen. On a sunny day, walk outside of your house between 8 AM and 7 PM for this to happen. She needs two hearts in her diary.
 
 If you’re trying to woo her, make sure you pick, “Don’t move,” and “I do.”
 
-Arranged Conflict https://retroachievements.org/achievement/404870
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458076.png"><big><pre>
+[Arranged Conflict (3)](https://retroachievements.org/achievement/404870)
+_Walk in on Vesta, Marlin, and Celia discussing an arranged marriage_
+</pre></big>
 
 You need to have seen the last event for this. On a sunny day, try to walk into Vesta’s house when Celia, Vesta and Marlin are all inside. The time listed in the data is 8 AM to 7 PM but it doesn’t seem possible in the morning when all three aren’t home. Your best shot at this is in the evening when work is done for the day. Celia needs three hearts in her diary.
 
 If you’re trying to woo her, pick, “Didn’t hear anything.”
 
-A Big Problem https://retroachievements.org/achievement/404858
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458064.png"><big><pre>
+[A Big Problem (3)](https://retroachievements.org/achievement/404858)
+_Get invited to the spring by Celia_
+</pre></big>
 
 With four hearts in her diary, try and enter Vesta’s house when Celia is inside on a sunny day. Between 11 AM and 2:30 PM seems to work.
 
 If you’re trying to woo her, pick, “Sure!” “What about?” and “Go for it!”
 
-Celia’s Confession https://retroachievements.org/achievement/404891
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458097.png"><big><pre>
+[Celia's Confession (3)](https://retroachievements.org/achievement/404891)
+_Find Celia after she goes missing_
+</pre></big>
 
 With four hearts in her diary, wake up and leave your house between 5 AM and 7 AM. You need to have seen A Big Problem and Arranged Conflict. Celia also needs high friendship of 50 or more, but if you’ve gotten this far, you likely already have that requirement met.
 
 If you want to woo her, you’ll lock in with her by telling her, “I do.” By saying this, you CANNOT trigger more heart cutscenes with other girls and you CANNOT propose to anyone else.
 
-Dream Proposal https://retroachievements.org/achievement/404896
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458105.png"><big><pre>
+[Dream Proposal (5)](https://retroachievements.org/achievement/404896)
+_Propose to Celia with the Blue Feather successfully_
+</pre></big>
 
 Although it isn’t necessary to see all the previous heart events in order to propose, I don’t think it’s possible to trigger them once you’ve already asked a girl to marry you. So once you’ve seen all of Celia’s heart events, show her the feather and ask her to marry you. If you told her you love her in the last cutscene, she will accept it right away.
 
 NOTE: If you need to lower Celia’s heart level because it’s too high and it’s interfering with getting any cutscenes with Nami or Muffy, you can show her the Blue Feather BEFORE YOU ACCEPT HER CONFESSION and tell her it’s not for her. She absolutely hates being teased with the Blue Feather. It’s also possible to lower her heart level by being a bad farmer. Showing your cows or chickens your dog and getting a negative reaction from them will earn Celia’s ire, even if the game doesn’t show it.
+
+- [Synopsis](#synopsis) (Back to Top)
 
 ## _Muffy’s Achievements:_
 
