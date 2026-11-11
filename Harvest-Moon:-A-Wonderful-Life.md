@@ -28,6 +28,7 @@ what can no longer be triggered after certain points of the game.</p>
 	- [Celia's Achievements](#celias-achievements)
 	- [Muffy's Achievements](#muffys-achievements)
 	- [Nami's Achievements](#namis-achievements)
+	- [BUT WAIT! THERE'S MORE!](#but-wait-theres-more) (Chapter One Missables)
 
 
 # Introduction
@@ -209,7 +210,10 @@ Unlike Muffy and Celia, who gain heart points from you doing your farm work, Nam
 
 If you want to have a playthrough with the most guaranteed achievements, Nami should be your first choice for your wife. This will also cut down on the length of time for a replay to get the specific cutscene where you don’t marry Nami.
 
-Visit From Nami https://retroachievements.org/achievement/404843
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458048.png"><big><pre>
+[Visit From Nami (2)](https://retroachievements.org/achievement/404843)
+_Encounter Nami on your farm_
+</pre></big>
 
 Once Nami has a red heart in her diary, exit your house some time around noon.
 
@@ -217,7 +221,10 @@ An easier way to tell if she has a red heart in her diary is if she turns her he
 
 If you want to woo her, pick, “If you say so.”
 
-Bar Conversation https://retroachievements.org/achievement/404846
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458051.png"><big><pre>
+[Bar Conversation (2)](https://retroachievements.org/achievement/404846)
+_Encounter Nami in the Blue Bar and discuss why either of you came to the valley_
+</pre></big>
 
 With two hearts in her diary, enter the Blue Bar when both Nami, Griffin and Muffy are there. This is INCREDIBLY frustrating to get because of Nami’s whimsical schedule. Muffy and Griffin also must be working and not in the back room of the bar. Follow Nami around and, if she goes into the bar, follow her in. You must have seen the last event to trigger this.
 
@@ -227,19 +234,28 @@ Anyway, if you want to woo her, pick, “Can I sit here?” “Tell why I’m he
 
 If you don’t have enough money to pay, Muffy will call you out for not checking your pockets, but nothing negative will happen.
 
-Nami Is Missing https://retroachievements.org/achievement/404848
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458054.png"><big><pre>
+[Nami is Missing (3)](https://retroachievements.org/achievement/404848)
+_Hear from Tim and Ruby that Nami has left and witness her return_
+</pre></big>
 
 With three hearts in her diary, walk inside your house between 8 AM and 10 AM on a sunny day. If you hear a knock, the event’s been triggered. You must have seen the last event for this to happen.
 
 If you want to woo her, pick, “I’ll look for her.”
 
-Letter For Nami https://retroachievements.org/achievement/404855
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458061.png"><big><pre>
+[Letter for Nami (3)](https://retroachievements.org/achievement/404855)
+_Witness Nami receiving a letter_
+</pre></big>
 
 With four hearts in her diary, enter the Inner Inn when she and Tim are there. This might be tricky to get, but I didn’t really have a problem. If you’re following Nami around, go into the inn when she does and it should trigger. You must have seen the last event for this to happen. Time and weather don’t matter for this one.
 
 If you want to woo her, pick, “Sure.”
 
-Stay With Me https://retroachievements.org/achievement/404869
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458075.png"><big><pre>
+[Stay With Me (3)](https://retroachievements.org/achievement/404869)
+_Follow Nami to the beach_
+</pre></big>
 
 This is Nami’s final heart event. With four hearts in her diary, and after seeing the previous event, enter the inn after 4 PM and before midnight in winter. Nami needs 50 or more friendship for this to trigger. You also need sunny weather.
 
@@ -247,7 +263,10 @@ It’s also possible to trigger this between midnight and 8 AM as long as Tim an
 
 To woo Nami and lock in with her, pick, “To see Nami” first and then “Work with me.” Picking “work with me” counts as an alternate proposal, but you can still present the Blue Feather to her. It just changes the dialogue during that scene.
 
-Sudden Proposal https://retroachievements.org/achievement/404894
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458103.png"><big><pre>
+[Sudden Proposal (5)](https://retroachievements.org/achievement/404894)
+_Propose to Nami with the Blue Feather successfully_
+</pre></big>
 
 Once Nami is at four hearts, present the Blue Feather to her. If you picked the option “work with me’ in the last scene, she’ll automatically accept.
 
@@ -255,15 +274,20 @@ NOTE: in the unlikely event you need to LOWER Nami’s hearts because her level 
 
 ANOTHER NOTE: Players may be familiar with the reverse proposal events, where the girl with the highest heart level will show up and see you have the Blue Feather. These events happen on winter 10 after midnight if you have not used the Blue Feather to propose to any of them. They will ask if the feather is for them and you have the option of saying yes or no. Saying no will lead to a game over and you will need to reload from your last save. Saying yes will result in you and the girl getting married, but it will not give you any of the proposal achievements. You MUST propose to the girl to get these achievements unlocked.
 
+- [Synopsis](#synopsis) (Back to Top)
+
 Congrats! You’ve accomplished all the bachelorette achievements!
 
-BUT WAIT! THERE’S MORE!
+## BUT WAIT! THERE’S MORE!
 
 Now that you’ve sorted out your wife issues, you should really take a good look at your farm. Getting married is only the beginning.
 
 While you can ignore your farm and focus on wooing the two bachelorettes you DON’T want for your main playthrough (Muffy and Celia), you should really work on earning money in order to get to the real meat and potatoes coming up in later chapters. Between wooing Nami, it’s recommended you start building your chicken flock (buy one hen and one rooster, then let the flock build itself with fertilized eggs) and growing crops. When Van comes to visit, be sure to sell him some extra things, such as flowers and items from the dig site. Save a few fossils and be sure to get the fishing pole for one more missable achievement you need to get in chapter 1.
 
-Daryl’s Great Invention https://retroachievements.org/achievement/404856
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458062.png"><big><pre>
+[Daryl's Great Invention (3)](https://retroachievements.org/achievement/404856)
+_Receive the Seed Maker as a gift from Daryl_
+</pre></big>
 
 This can only happen in year 1 and you need high friendship (70) with the crazy scientist in order to make it happen. First, talk to Takakura until he makes mention of a seed maker that he saw for sale in town. Don’t buy it. Next, when Daryl is at high friendship, walk into his house to trigger a cutscene. Long story short, he will give you a seed maker for free!
 
