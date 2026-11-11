@@ -67,6 +67,8 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Rainforest
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Rainforest|Hidden Item|Alcove in starting area|<img width="256" height="384" alt="2026-11-11T23-56-39Z" src="https://github.com/user-attachments/assets/8d5f0d84-0d02-4e89-92ff-7af1b7cdb10e" />|
+|Rainforest|Yellow Chest|Northeastern corner of starting area|<img width="256" height="384" alt="2026-11-11T23-55-09Z" src="https://github.com/user-attachments/assets/6a4d32e8-5504-4e68-ba2f-cc4fe559acf7" />|
 
 ### Great Barrier Reef
 |Map|Type|Description|Image|
