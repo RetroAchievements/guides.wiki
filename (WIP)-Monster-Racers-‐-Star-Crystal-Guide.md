@@ -19,6 +19,7 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 
 # Crystal Locations
 ## Star Island
+### Star City
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
 |Star City|Hidden Item|Tree south of Star Crystal collector. Obtained during tutorial|<img width="256" height="384" alt="2026-11-11T21-31-32Z" src="https://github.com/user-attachments/assets/1ae83f8a-0bd5-4423-954a-d5384e00f6ac" />|
@@ -29,3 +30,14 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 |Star City|Hidden Item|Inside the Star Hotel|<img width="256" height="384" alt="2026-11-11T22-07-41Z" src="https://github.com/user-attachments/assets/2686a914-1c57-42c1-8227-0ea0096e07c1" />|
 |Star City|Hidden Item|Inside the Day House|<img width="256" height="384" alt="2026-11-11T22-08-34Z" src="https://github.com/user-attachments/assets/01d003bf-a5fd-419d-91f5-f31e87779ba0" />|
 
+### Star Plains
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Star Plains|Hidden Item|East of Green Orb|<img width="256" height="384" alt="2026-11-11T22-12-39Z" src="https://github.com/user-attachments/assets/873ca145-3aa1-4910-89e9-4c782ff78410" />|
+|Star Plains|Yellow Chest|Northwestern Chest|<img width="256" height="384" alt="2026-11-11T22-13-59Z" src="https://github.com/user-attachments/assets/62c25683-d81e-4f9c-8d84-47671d243e29" />|
+
+### Star Caves
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-38-00Z" src="https://github.com/user-attachments/assets/107c98ca-362c-4d49-bf04-d86cbe8ef343" />|
+|Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-36-56Z" src="https://github.com/user-attachments/assets/6370282b-e2c3-48ae-a13c-0d64c81bd007" />|
