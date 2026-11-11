@@ -4,11 +4,11 @@ Monster Racers is a monster capture RPG with racing as the primary "battle" mech
 This guide will serve as a reference to all of the Star Crystal locations to aid in finding some of the more obscure ones.
 
 ### Table of Contents
-* [Rewards](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#rewards)
-* [Star Island](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-island)
-  * [Star City](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-city)
-  * [Star Plains](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-plains)
-  * [Star Caves](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-%E2%80%90-Star-Crystal-Guide#star-caves)
+* [Rewards](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#rewards)
+* [Star Island](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-island)
+  * [Star City](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-city)
+  * [Star Plains](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-plains)
+  * [Star Caves](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-caves)
 
 # Rewards
 |Reward|Crystals Needed|
