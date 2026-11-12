@@ -6,9 +6,13 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Table of Contents
 * [Rewards](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#rewards)
 * [Star Island](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-island)
-  * [Star City](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-city)
-  * [Star Plains](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-plains)
-  * [Star Caves](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#star-caves)
+* [Oceania](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#oceania)
+* [Asia](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#asia)
+* [Eurasia](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#eurasia)
+* [Africa](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#africa)
+* [North America](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#north-america)
+* [South America](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#south-america)
+* [Europe](https://github.com/RetroAchievements/guides/wiki/Monster-Racers-(Nintendo-DS)-%E2%80%90-Star-Crystal-Guide#europe)
 
 # Rewards
 |Reward|Crystals Needed|
