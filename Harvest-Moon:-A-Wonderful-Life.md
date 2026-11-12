@@ -394,17 +394,53 @@ I’ll be covering cutscenes that are specific to chapter 2, but also cutscenes 
 
 If you did NOT marry Nami, there’s a cutscene you can trigger for an achievement. This cannot be triggered if you DID marry Nami. This is Nami’s exclusive unwed scene.
 
-Nami Returns https://retroachievements.org/achievement/439334
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495325.png"><big><pre>
+[Nami Returns (3)](https://retroachievements.org/achievement/439334)
+_Witness Nami return to Forget-Me-Not Valley_
+</pre></big>
 
 Enter the bar some time in the evening on a sunny day after chapter 2 begins and a cutscene will occur with a few of the men around the valley. If you didn’t marry Nami, she will leave during your wedding scene at the end of chapter 1. This cutscene brings her back as a permanent resident of Forget-Me-Not Valley.
 
 It’s a good idea to use one of the files you made with either Celia or Muffy as your chosen wife. Play for a little bit until you pop this. Then reset and go back to playing your main playthrough. Once this is done, you can now use the other files as back ups to load from if you make a mistake or get unlucky with missing something. Again, you only get four save files total so make the most out of them. Once you pop this achievement, every other achievement will be possible to get with Nami as your wife.
 
-NOTE: It’s possible to get this to trigger after chapter 2 if you’re playing on a file without Nami as your wife and didn’t get this to happen in chapter 2. 
+**NOTE:** It’s possible to get this to trigger after chapter 2 if you’re playing on a file without Nami as your wife and didn’t get this to happen in chapter 2. 
 
 A bunch of new cutscenes are now available in chapter 2. While the set does not show them as missable, I will detail them in order they can start appearing.
 
-Van’s Matkins Diet I – VII
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494410.png"><big><pre>
+[Van's Matkins Diet I (2)](https://retroachievements.org/achievement/438419)
+_Hear about Van's first diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494411.png"><big><pre>
+[Van's Matkins Diet II (2)](https://retroachievements.org/achievement/438420)
+_Hear about Van's second diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494412.png"><big><pre>
+[Van's Matkins Diet III (2)](https://retroachievements.org/achievement/438421)
+_Hear about Van's third diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494413.png"><big><pre>
+[Van's Matkins Diet IV (2)](https://retroachievements.org/achievement/438422)
+_Hear about Van's fourth diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494414.png"><big><pre>
+[Van's Matkins Diet V (3)](https://retroachievements.org/achievement/438423)
+_Hear about Van's fifth diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494415.png"><big><pre>
+[Van's Matkins Diet VI (3)](https://retroachievements.org/achievement/438424)
+_Hear about Van's sixth diet_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494416.png"><big><pre>
+[Van's Matkins Diet VII (5)](https://retroachievements.org/achievement/438425)
+_Hear about Van's seventh diet_
+</pre></big>
 
 Yes, there’s seven cutscenes of this absurdity. Each one has an achievement tied to it.
 
@@ -414,17 +450,26 @@ Each one will go in order. To trigger them, go into the Inner Inn when Van and T
 
 You should always tell Van “Congratulations!” when the option comes up in order to boost his friendship. Even if his story is unbelievable.
 
-Doctor in the House https://retroachievements.org/achievement/405034
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458108.png"><big><pre>
+[Doctor in the House (2)](https://retroachievements.org/achievement/405034)
+_Collapse in Hardy's house_
+</pre></big>
 
 This one is easy. Just enter Hardy’s house. He’s now living in the house Nina and Galen used to live in during chapter 1.
 
-Child Study https://retroachievements.org/achievement/433158
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/488925.png"><big><pre>
+[Child Study (2)](https://retroachievements.org/achievement/433158)
+_Catch Daryl spying on your son_
+</pre></big>
 
 Daryl again. Exit your house between 1 PM and 6 PM on even numbered days and he’ll be spying on your son. Creep.
 
 MISSABLE, CAN ONLY BE DONE IN CHAPTER 2.
 
-Business Elite https://retroachievements.org/achievement/434979
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490825.png"><big><pre>
+[Business Elite (2)](https://retroachievements.org/achievement/434979)
+_Hear from Grant about his new position at work_
+</pre></big>
 
 This can be triggered after chapter 2 but this is the earliest you can get it. Exit your house between 6 PM and 9 PM during the spring.
 
@@ -486,7 +531,7 @@ Food Thief III https://retroachievements.org/achievement/438644
 
 This one was odd. Basically, you do need some friendship points (60 or more) with Murrey. You need to purposefully leave eggs on the coop floor as well. Either wake up or enter your house between 10 AM and 2 PM. There will be a knock on your door and Murrey will announce he found some eggs he’s willing to share with you if you’re nice. How generous.
 
-NOTE: to encourage Murrey to appear more frequently for these cutscenes, DON’T feed your dog. Your dog chases Murrey away when he’s fed, but he’ll ignore Murrey when he’s being neglected. Also, much like the Daryl Capture Missions, these events are more likely to occur the hungrier Murrey gets. To encourage this to happen, don’t gift him food for a few days.
+**NOTE:** to encourage Murrey to appear more frequently for these cutscenes, DON’T feed your dog. Your dog chases Murrey away when he’s fed, but he’ll ignore Murrey when he’s being neglected. Also, much like the Daryl Capture Missions, these events are more likely to occur the hungrier Murrey gets. To encourage this to happen, don’t gift him food for a few days.
 
 Griffin Live https://retroachievements.org/achievement/438415
 
@@ -506,7 +551,7 @@ We’re gonna be dealing with Daryl a lot here. Get ready.
 
 This cutscene is possible to trigger in chapter 1. You need 50 or more friendship with Daryl. Walk into his lab between 1PM and 9 PM. It also must be raining. Ask him what he’s up to and witness the experiment.
 
-WARNING: This cutscene is why this game has an epilepsy/photosensitive warning. This cutscene contains bright flashing lights. Please take caution if you are epileptic.
+_**WARNING:**_ This cutscene is why this game has an epilepsy/photosensitive warning. This cutscene contains bright flashing lights. Please take caution if you are epileptic.
 
 Daryl Ends Power Pollution https://retroachievements.org/achievement/438409
 
@@ -560,23 +605,23 @@ By this point, I hope you’ve been building your farm up and started bonding wi
 
 Once you’ve got everything set and go to sleep on winter 10 of year 2, this chapter will finish and you’ll get the progression achievement Happy Birthday. https://retroachievements.org/achievement/404444
 
-Chapter 3
+## Chapter 3
 
 If there were any cutscenes you didn’t pop in chapter 2, you still have a chance to pop some in this chapter. Chapter 3 is MUCH longer. Chapter 2 took 2 ingame years, but chapter 3 is a whopping 3 years.
 
 The cutscenes for the following achievements are no longer available. If you missed these, you will need to reload to a previous diary or start over:
 
-Child Study
-Bath Time
-Hugh’s Faint Love
-Housewives Meeting
-Daryl’s Jealousy
+* Child Study
+* Bath Time
+* Hugh’s Faint Love
+* Housewives Meeting
+* Daryl’s Jealousy
 
 The cutscenes for the following achievements are still available. If you didn’t get them in chapter 2, chapter 3 is your last chance:
 
-Eat Your Vegetables
-Early Worker
-Sebastian’s Melancholy
+* Eat Your Vegetables
+* Early Worker
+* Sebastian’s Melancholy
 
 There’s not many missable cutscenes for chapter 3, but the bulk of your time during this chapter will likely be dedicated to cooking, crops, your animals, raising friendships and hybridizing your crops. See the dedicated sections for more information on those achievements.
 
