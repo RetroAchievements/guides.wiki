@@ -89,7 +89,7 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Asian GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
-|Asian GP|Hidden Item|Southeaster corner next to plant|<img width="256" height="384" alt="2026-11-12T00-21-58Z" src="https://github.com/user-attachments/assets/c3204b99-4eaf-4c63-aa79-f18aaaf7469d" />|
+|Asian GP|Hidden Item|Southeastern corner next to plant|<img width="256" height="384" alt="2026-11-12T00-21-58Z" src="https://github.com/user-attachments/assets/c3204b99-4eaf-4c63-aa79-f18aaaf7469d" />|
 |Asian GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-12T00-21-32Z" src="https://github.com/user-attachments/assets/a53202bd-b2a3-4924-959f-d3d60c949679" />|
 
 ### Fuji
@@ -101,6 +101,8 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Guilin
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Guilin|Hidden Item|In alcove southeast of red chest|<img width="256" height="384" alt="2026-11-12T12-37-16Z" src="https://github.com/user-attachments/assets/df04d0ec-3347-473c-a6e5-93c75674f2f8" />|
+|Guilin|Hidden Item|Inside the Astral Force hideout|<img width="256" height="384" alt="2026-11-12T12-39-23Z" src="https://github.com/user-attachments/assets/a4ef3389-5916-4f41-bfad-c01d7f638167" />|
 
 ### Taklamakan
 |Map|Type|Description|Image|
@@ -118,6 +120,8 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Oymyakon
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Oymyakon|Hidden Item|Corner in southern section of the ice maze|<img width="256" height="384" alt="2026-11-12T12-28-52Z" src="https://github.com/user-attachments/assets/134222e6-dcf7-4b3c-a795-a256c73fdf88" />|
+|Oymyakon|Red Chest|Northeastern corner of map|<img width="256" height="384" alt="2026-11-12T12-32-00Z" src="https://github.com/user-attachments/assets/8527822b-94cb-4c00-b91b-b73c6cd47193" />|
 
 ### Kamchatka
 |Map|Type|Description|Image|
