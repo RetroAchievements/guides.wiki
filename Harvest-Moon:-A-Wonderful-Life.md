@@ -30,6 +30,10 @@ what can no longer be triggered after certain points of the game.</p>
 	- [Nami's Achievements](#namis-achievements)
 	- [BUT WAIT! THERE'S MORE!](#but-wait-theres-more) (Chapter One Missables)
 	- [Chapter Two](#chapter-two) 
+	- [Chapter Three](#chapter-three) 
+	- [Chapter Four](#chapter-four)
+	- [Chapter Five](#chapter-five)
+	- [Chapter Six](#chapter-six)
 
 
 # Introduction
@@ -473,35 +477,56 @@ _Hear from Grant about his new position at work_
 
 This can be triggered after chapter 2 but this is the earliest you can get it. Exit your house between 6 PM and 9 PM during the spring.
 
-Hugh’s Faint Love https://retroachievements.org/achievement/434981
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490839.png"><big><pre>
+[Hugh's Faint Love (2)](https://retroachievements.org/achievement/434981)
+_Tell Hugh you overheard him talking about Kate_
+</pre></big>
 
 One of the most annoying cutscenes I’ve had the displeasure of trying to trigger. This is specific to chapter 2. You need to visit Wally and Chris’s house while Hugh is upstairs and one or both of his parents are downstairs on the first floor. It’s to your benefit to have friendship with the family high to better your chances of getting this. The weather should be sunny and the time should be anywhere between 1PM to 5 PM.
 
 To see this cutscene to the end, do not turbo through this. Pick the second option each time you get a dialogue option.
 
-Eat Your Vegetables https://retroachievements.org/achievement/434983
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490846.png"><big><pre>
+[Eat Your Vegetables (2)](https://retroachievements.org/achievement/434983)
+_Walk in on Samantha being strict with Kate_
+</pre></big>
 
-This can be done in either chapter 2 or 3, but no later than 3. Walk into Samantha and Grant’s house in the evening (6PM to 8 PM) when Samantha and Kate are home.
+This can be done in either chapter 2 or 3, but no later than 3. Walk into Samantha and Grant’s house in the evening (6PM to 8 PM) when Samantha and Kate are home. Friendship level does not matter for this one.
 
-No Goddesses? https://retroachievements.org/achievement/438403
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494396.png"><big><pre>
+[No Goddesses? (2)](https://retroachievements.org/achievement/438403)
+_Learn about Harvest Goddesses from the Harvest Sprites at the spring_
+</pre></big>
 
 Ah yes, this cutscene. Before I joined RA, I only saw this cutscene once a long time ago and I thought I had hallucinated it. To get this to trigger, walk up to the spring in any season after 7 PM. This can be done in chapter 2 and every chapter after it.
 
-Daryl’s Jealousy https://retroachievements.org/achievement/439580
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495597.png"><big><pre>
+[Daryl's Jealousy (3)](https://retroachievements.org/achievement/439580)
+_Witness Daryl spying on Carter and Flora at the excavation site_
+</pre></big>
 
 Daryl AGAIN. This time, he’s spying on Flora. On a day that Flora stays in the tent, work with Carter until 5 PM. After the that’s it for today scene, it will transition to Daryl being Daryl. This is restricted to chapter 2 only.
 
-Housewives Meeting https://retroachievements.org/achievement/438410
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494403.png"><big><pre>
+[Housewives Meeting (2)](https://retroachievements.org/achievement/438410)
+_Eavesdrop on a meeting between Samantha and Chris_
+</pre></big>
 
 This one has an odd trigger. When the weather is sunny, walk out of Dr. Hardy’s house between 4 PM and 7 PM and you’ll catch Samantha and Chris chatting. I think the only hard part is being able to get into Hardy’s house around that time, but it’s not really difficult. This is also a requirement for another achievement.
 
-Bath Time https://retroachievements.org/achievement/439421
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495465.png"><big><pre>
+[Bath Time (3)](https://retroachievements.org/achievement/439421)
+_Give your son a bath_
+</pre></big>
 
 This can only be done in chapter 2 while your son is still a toddler. Your son needs to have high friendship to trigger this. You can’t gift your son anything while he’s still a baby, but you can hold and play with him. This is a good way to make him happy. When you talk to him, he may ask you to carry him and hold his arms up. Your Y button function will change from ‘Hold’ to a heart icon. Pressing Y will have you pick him up and cradle him. You can snuggle him, sing to him and toss him up in the air.
 
 If he’s happy and he’s in the kitchen between 5 PM and 8 PM on days 2, 5 or 8, walk into the kitchen and you might be able to trigger this cutscene. Getting this to happen is crucial for getting a later cutscene in chapter 6.
 
-Natural Enemies https://retroachievements.org/achievement/434982
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490845.png"><big><pre>
+[Natural Enemy (3)](https://retroachievements.org/achievement/434982)
+_Catch Daryl watching your cows_
+</pre></big>
 
 This cutscene has been poorly documented all over the internet. I am so happy to finally detail what triggers this!
 
@@ -643,20 +668,20 @@ Although the achievement description says it can be triggered in chapter 2, this
 
 That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement, Happy Harvesting. https://retroachievements.org/achievement/404445
 
-Chapter 4
+## Chapter 4
 
 This chapter is shorter, at only 2 years. This is where you should be wrapping up any friendship achievements, cooking achievements and mini games, if you haven’t finished them up in chapter 3. You still have some time before the game ends, so make this count. Especially with the seasonal crops.
 
 If you did not earn the following achievements in chapter 2 or 3, you are locked out of them and will need to reload or restart to get them:
 
-Eat Your Vegetables
-Early Worker
-Sebastian’s Melancholy
+* Eat Your Vegetables
+* Early Worker
+* Sebastian’s Melancholy
 
 If you did not earn the following achievements in chapter 3, you will need to reload or start over:
 
-Housewives Follow Up
-Son’s Treasure
+* Housewives Follow Up
+* Son’s Treasure
 
 Moving from chapter 3 into 4, you’ll notice your house has changed again. This time, you have another bedroom, your own master bedroom. There’s two doors leading to it. One from your kitchen and one from your son’s room. You can now sleep and save your game from two different points. You can still use your diary in the main room next to the TV or the double bed in the master bedroom.
 
@@ -676,7 +701,7 @@ Make sure you focus heavily on stockpiling cooking ingredients and finalizing fr
 
 When you’re all done chapter 4, you’ll get the progression achievement Happy Farm Life. https://retroachievements.org/achievement/404446
 
-Chapter 5
+## Chapter 5
 
 If you didn’t unlock Son’s Rebellion or Flora’s Story in the last chapter, you will need to reload or start over.
 
@@ -714,12 +739,12 @@ This cannot be triggered in spring. When your son is home (and possibly your wif
 
 Once you’ve finished winter 10, you’ll earn the progression achievement To the Journey. https://retroachievements.org/achievement/404447
 
-Chapter 6
+## Chapter 6
 
 If you did not earn the following achievements, be prepared to reload or start over again:
 
-Talking About You
-Love Connection
+* Talking About You
+* Love Connection
 
 You can still earn the Promise to Marlin and Time for a Cold One achievements in this chapter.
 
@@ -875,7 +900,7 @@ When Tim has 70 or more in friendship, enter the inn’s back room. It’s only 
 
 Fitness Fanatic https://retroachievements.org/achievement/404408
 
-Wally is the running man you’ll find jogging throughout the valley in the morning. He’s got really sparkly eyes. He doesn’t leave the village often and can be found roaming around. Wally will not accept gifts when he’s running.
+Wally is the running man you’ll find jogging throughout the valley in the morning. He’s got really sparkly eyes. He doesn’t leave the village too often and can be found roaming around. Wally will not accept gifts when he’s running.
 
 He enjoys eggs, cheese, coins, milk and sashimi.
 
