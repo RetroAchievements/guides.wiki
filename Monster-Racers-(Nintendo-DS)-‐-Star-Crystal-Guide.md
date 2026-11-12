@@ -91,6 +91,8 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Fuji
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Fuji|Hidden Item|Alcove on west side of second area|<img width="256" height="384" alt="2026-11-12T00-24-54Z" src="https://github.com/user-attachments/assets/15e6ca93-c4b0-4593-865b-6955299de54c" />|
+|Fuji|Red Chest|Southeaster section of second area|<img width="256" height="384" alt="2026-11-12T00-24-21Z" src="https://github.com/user-attachments/assets/4cd6ab52-ef80-4d72-b5d1-7d9d91e79bce" />|
 
 ### Guilin
 |Map|Type|Description|Image|
