@@ -1447,10 +1447,10 @@ You’ll want to open your stall before Van opens his before noon. If he opens h
 
 Some items I suggest keeping in your rucksack for this achievement:
 
--Golden Wool (worth 600G)
--various tree seeds (they’re all worth over 500G in this game)
--a Dhibe cake (valued at 1675G. To make a Dhibe cake, you first need to make a Dhibe hybrid. Dhibes are made by combining strawberries and turnips with Tartan. Next, take that Dhibe, an egg and some milk to make a dessert.)
--certain fish that are worth over 500G (Big Arna, Sharshark, Big Sharkshark, Big Rainbob, Yamame and Big Yamame will all satisfy the 500G requirement)
+* -Golden Wool (worth 600G)
+* -various tree seeds (they’re all worth over 500G in this game)
+* -a Dhibe cake (valued at 1675G. To make a Dhibe cake, you first need to make a Dhibe hybrid. Dhibes are made by combining strawberries and turnips with Tartan. Next, take that Dhibe, an egg and some milk to make a dessert.)
+* -certain fish that are worth over 500G (Big Arna, Sharshark, Big Sharkshark, Big Rainbob, Yamame and Big Yamame will all satisfy the 500G requirement)
 
 Once you have these items and have your stall open, wait for Van to start browsing. Van is a tough customer and won’t immediately jump to buying things, unlike most NPCs. Even if he asks about how much something is worth, he may not buy it. However, even with offered discounts, these items should still satisfy the criteria for this achievement. Keep talking to Van until he caves and buys something. It may not happen right away but it will happen.
 
