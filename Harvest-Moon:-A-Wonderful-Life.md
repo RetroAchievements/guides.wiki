@@ -85,7 +85,7 @@ This one doesn’t need friendship or hearts in her diary to trigger. On a sunny
 
 If you’re trying to make friends with her, pick, “It’s alright.”
 
-(NOTE: on the set, this is not marked as missable. It doesn’t appear to be one of Celia’s heart scenes, but this is restricted to seeing in chapter 1 only. While a casual player might be able to trigger this by accident, you will never trigger it if you never go to Vesta’s house during chapter 1. This event will boost heart points.)
+**NOTE:** on the set, this is not marked as missable. It doesn’t appear to be one of Celia’s heart scenes, but this is restricted to seeing in chapter 1 only. While a casual player might be able to trigger this by accident, you will never trigger it if you never go to Vesta’s house during chapter 1. This event will boost heart points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458052.png"><big><pre>
 [Going Somewhere? (2)](https://retroachievements.org/achievement/404847)
@@ -196,7 +196,7 @@ With four hearts in her diary, try walking into the Blue Bar at around 1 PM.
 
 If you want to woo her, pick, “Wanna date?” and “If you want to.”
 
-NOTE: Unlike the event with Celia, I don’t think this actually locks you in with Muffy. There’s some videos on YouTube and documentation on the Harvest Moon wiki that say you can still propose to another girl and you’ll get a cutscene where Muffy tells you she’s not surprised that it happened again to her and that she was serious about you. However, I’m unsure if this is in this version of the game or added to the PS2 Special Edition version. Regardless, there’s no achievement tied to this cutscene.
+**NOTE:** Unlike the event with Celia, I don’t think this actually locks you in with Muffy. There’s some videos on YouTube and documentation on the Harvest Moon wiki that say you can still propose to another girl and you’ll get a cutscene where Muffy tells you she’s not surprised that it happened again to her and that she was serious about you. However, I’m unsure if this is in this version of the game or added to the PS2 Special Edition version. Regardless, there’s no achievement tied to this cutscene.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458104.png"><big><pre>
 [Surprise Proposal (5)](https://retroachievements.org/achievement/404895)
@@ -532,7 +532,7 @@ This cutscene has been poorly documented all over the internet. I am so happy to
 
 This can be triggered in all chapters, but you’re most likely to trigger it in chapter 2. There are a few things to keep in mind for it.
 
-Daryl must have 85 or less for his friendship value. Check your achievement progress on Dolphin to see his value (there’s no way to see ingame friendship values).
+Daryl must have 85 or _less_ for his friendship value. Check your achievement progress on Dolphin to see his value (there’s no way to see ingame friendship values).
 
 You need to have an adult cow in your field. This cow doesn’t need to be able to produce milk. She just needs to be old enough to breed. In other words, a calf or a young cow will not work.
 
@@ -542,55 +542,88 @@ Walk out of your house between 3 PM and 6 PM and this will pop.
 
 A huge thanks to Layton for digging into the game’s code and finally solving this mystery!
 
-Food Thief I https://retroachievements.org/achievement/438642
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494630.png"><big><pre>
+[Food Thief I (3)](https://retroachievements.org/achievement/438642)
+_Catch Murrey stealing food from your food storage_
+</pre></big>
 
 Although you can get this to trigger in chapter 1, you’re not likely to have many different food items at the start of the game. Once you begin growing crops and harvesting tree fruit, you’ll have plenty to spare. Tree fruit is very plentiful so I recommend storing that in there.
 
 Walk into your food storage area between 10 AM and 2 PM and you may catch Murrey stealing your food. It’s VERY important you tell him “Bon appetit.” or else he will stop appearing on your farm. You’ll want him to come back and steal from you in order to trigger more cutscenes with him that are tied to achievements.
 
-Food Thief II https://retroachievements.org/achievement/438643
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494631.png"><big><pre>
+[Food Thief II (3)](https://retroachievements.org/achievement/438643)
+_Catch Murrey stealing food from your food storage again_
+</pre></big>
 
 Again, this can happen in chapter 1 but it’s unlikely. You must have triggered the last cutscene and told Murrey “Bon appetit.” Walk out of your house between 10 AM and 2 PM and you may catch Murrey coming out of your food storage area, being a smug little gremlin.
 
-Food Thief III https://retroachievements.org/achievement/438644
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494638.png"><big><pre>
+[Food Thief III (3)](https://retroachievements.org/achievement/438644)
+_Catch Murrey stealing eggs from your coop_
+</pre></big>
 
 This one was odd. Basically, you do need some friendship points (60 or more) with Murrey. You need to purposefully leave eggs on the coop floor as well. Either wake up or enter your house between 10 AM and 2 PM. There will be a knock on your door and Murrey will announce he found some eggs he’s willing to share with you if you’re nice. How generous.
 
 **NOTE:** to encourage Murrey to appear more frequently for these cutscenes, DON’T feed your dog. Your dog chases Murrey away when he’s fed, but he’ll ignore Murrey when he’s being neglected. Also, much like the Daryl Capture Missions, these events are more likely to occur the hungrier Murrey gets. To encourage this to happen, don’t gift him food for a few days.
 
-Griffin Live https://retroachievements.org/achievement/438415
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494409.png"><big><pre>
+[Griffin Live (3)](https://retroachievements.org/achievement/438415)
+_Watch Griffin play guitar at the Blue Bar_
+</pre></big>
 
-This one can be done in chapter 1 and beyond, but chapter 2 is the earliest you can see this. To get this to pop, you need high friendship (over 60) with Griffin and you need to enter the bar when Griffin and Rock are there. (Turns out I was wrong about Muffy being a requirement.)
+This one can be done in chapter 1 and beyond, but chapter 2 will be the easiest time to trigger this. To get this to pop, you need high friendship (over 60) with Griffin and you need to enter the bar when Griffin and Rock are there. (Turns out I was wrong about Muffy being a requirement.)
 
-Sebastian’s Melancholy https://retroachievements.org/achievement/439227
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495202.png"><big><pre>
+[Sebastian's Melancholy (3)](https://retroachievements.org/achievement/439227)
+_Walk in on Sebastian thinking about something_
+</pre></big>
 
 This can be triggered in either chapter 2 or 3 and in winter only. Walk into the Villa Kitchen between 1 PM and 9 PM when Sebastian is there to see this. You must have high friendship with Sebastian (70 or more.)
 
-Past Photo https://retroachievements.org/achievement/405035
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458114.png"><big><pre>
+[Past Photo (2)](https://retroachievements.org/achievement/405035)
+_Discover the truth behind the photo in Sebastian's room_
+</pre></big>
 
 You are able to trigger this in chapter 1, but you can’t get this after chapter 5. Walk into Sebastian’s room any time between 1 PM and 9 PM when he’s in there. Weather, season and friendship level don’t matter for this one. The correct answer is “Romana.”
 
-Daryl Harnesses Lightning https://retroachievements.org/achievement/438408
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494401.png"><big><pre>
+[Daryl Harnesses Lightning (2)](https://retroachievements.org/achievement/438408)
+_Witness Daryl's study on harnessing lightning_
+</pre></big>
 
 We’re gonna be dealing with Daryl a lot here. Get ready.
 
 This cutscene is possible to trigger in chapter 1. You need 50 or more friendship with Daryl. Walk into his lab between 1PM and 9 PM. It also must be raining. Ask him what he’s up to and witness the experiment.
 
-_**WARNING:**_ This cutscene is why this game has an epilepsy/photosensitive warning. This cutscene contains bright flashing lights. Please take caution if you are epileptic.
+_**WARNING:**_ This event is why this game has an epilepsy/photosensitive warning. This cutscene contains bright flashing lights. Please take caution if you are epileptic.
 
-Daryl Ends Power Pollution https://retroachievements.org/achievement/438409
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494402.png"><big><pre>
+[Daryl Ends Power Pollution (2)](https://retroachievements.org/achievement/438409)
+_Witness Daryl's study on solar batteries_
+</pre></big>
 
 This can also be triggered in chapter 1. Weather and season does not matter. You need 60 or more friendship with Daryl. Walk into his lab between 1 PM and 9 PM to see this. Ask him what he’s up to again and watch what happens.
 
-Daryl Purifies Rainwater https://retroachievements.org/achievement/438405
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494398.png"><big><pre>
+[Daryl Purifies Rainwater (3)](https://retroachievements.org/achievement/438405)
+_Witness Daryl's study on the water supply_
+</pre></big>
 
 The previous two cutscenes could be seen in chapter 1 but this one and the following ones can only be seen starting in chapter 2 and beyond. Walk into his lab between 1 PM and 9 PM. It needs to be raining and you need 70 or more friendship with Daryl. Ask what he’s up to and see what happens.
 
-Daryl Ends Global Warming https://retroachievements.org/achievement/438406
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494399.png"><big><pre>
+[Daryl Ends Global Warming (3)](https://retroachievements.org/achievement/438406)
+_Witness Daryl's study on global warming_
+</pre></big>
 
 Season doesn’t matter but it should be sunny. When Daryl has 80 or more friendship, walk into his lab between 1 PM and 9 PM. You know the drill, stick around to see what happens.
 
-Daryl Recycles Electronics https://retroachievements.org/achievement/438407
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494400.png"><big><pre>
+[Daryl Recycles Electronics (5)](https://retroachievements.org/achievement/438407)
+_Witness Daryl's study on consumer electronics recycling_
+</pre></big>
 
 Any season, any weather for this one. When Daryl has 90 or more friendship, walk into his lab one last time between 1 PM and 9 PM to witness this final cutscene on his experiments.
 
@@ -745,6 +778,7 @@ If you did not earn the following achievements, be prepared to reload or start o
 
 * Talking About You
 * Love Connection
+* Past Photo
 
 You can still earn the Promise to Marlin and Time for a Cold One achievements in this chapter.
 
