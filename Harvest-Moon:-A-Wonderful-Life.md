@@ -63,7 +63,9 @@ After the intro plays, it’s time to get farming and wooing. After that long in
 
 Important to note: paying attention to each girls’ heart level is crucial for triggering cutscenes. Unlike most Harvest Moon games, you cannot see their heart level when talking to them. You can only see what their heart level is when you check their diary. Heart level and friendship level are two separate values in the game’s data. So even if you have four hearts in a girl’s diary, that doesn’t mean you’ve maxed out her friendship level. You need to keep giving her gifts, even if she’s your wife, to max out friendship.
 
-In this section, I'll be covering every event trigger that will award you an achievement.
+In this section, I'll be covering every event trigger that will award you an achievement. Let's start with the heart events. 
+
+**NOTE:** All heart events and proposals are technically missable. It is not possible to see all of the girls' heart events on one file. If one girl's heart level gets too high, the other girls' heart events will not trigger. This is why I recommend having both memory cards enabled and creating a branching point. 
 
 ## _Celia's Achievements_
 
@@ -293,11 +295,14 @@ This can only happen in year 1 and you need high friendship (70) with the crazy 
 
 To raise Daryl’s friendship, give him fish, eggs, fossils and coins. I recommend just giving him fish as soon as you’re able to go fishing. He likes all of them.
 
-NOTE: In order to get another achievement with Daryl, stop raising his friendship once you get the seed maker from him. Use your achievement progress on the emulator to see where his friendship is. DO NOT RAISE IT ABOVE 85.
+**NOTE:** In order to get another achievement with Daryl, stop raising his friendship once you get the seed maker from him. Use your achievement progress on the emulator to see where his friendship is. DO NOT RAISE IT ABOVE 85.
 
 But I hope you were trying to raise friendship with everyone, not just Daryl. The people of Forget-Me-Not Valley need more socialization in their lives. There’s achievements tied to maxing out friendship with everyone in the valley. While you can take your time with all of them, there’s one exception you need to take note of in chapter 1.
 
-Elderly Grandmother https://retroachievements.org/achievement/404415
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457744.png"><big><pre>
+[Elderly Grandmother (5)](https://retroachievements.org/achievement/404415)
+_Reach max friendship with Nina_
+</pre></big>
 
 Nina won’t be around forever. Thankfully, this sweet old lady is very easy to befriend. Give her flowers and milk if you’re feeling generous. Nina starts with 80 in her friendship value so it won’t take too long to max her out.
 
@@ -305,7 +310,10 @@ I also recommend trying to raise friendship with her husband, Galen, as much as 
 
 The residents of Forget Valley are an interesting bunch, aren’t they? Especially that scientist. In fact, there’s a lot of cutscenes tied to Daryl alone. You’re likely to see another one in chapter 1 pretty easily.
 
-Strange Encounter https://retroachievements.org/achievement/438617
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494613.png"><big><pre>
+[Strange Encounter (2)](https://retroachievements.org/achievement/438617)
+_Witness Daryl's encounter with a strange creature_
+</pre></big>
 
 Although this isn’t listed as missable, and can likely be triggered easily by a casual player, this is crucial to trigger in order to get the entire set of scenes and achievements tied to them.
 
@@ -315,27 +323,39 @@ Doing this will prevent the scenes Daryl’s Capture Mission I – III from bein
 
 Speaking of which, let’s talk about them.
 
-Daryl’s Capture Mission I https://retroachievements.org/achievement/438412
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494405.png"><big><pre>
+[Daryl's Capture Mission I (3)](https://retroachievements.org/achievement/438412)
+_Witness Daryl's attempt to capture the strange creature_
+</pre></big>
 
 You must have seen the Strange Encounter cutscene for this to work. This cutscene is possible to see in chapter 1 and beyond.
 
 Season and friendship does not matter for this one. Exit your house on a sunny day between 3 PM and 9 PM on odd number days (1, 3, 5, 7 and 9) to get this to pop.
 
-Daryl’s Capture Mission II https://retroachievements.org/achievement/438413
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494406.png"><big><pre>
+[Daryl's Capture Mission II (3)](https://retroachievements.org/achievement/438413)
+_Witness Daryl's attempt to capture the strange creature again_
+</pre></big>
 
 You must have seen Daryl’s Capture Mission I for this to happen. It’s possible to get this in chapter 1 and beyond.
 
 Once again, season and friendship does not matter. Exit your house on a sunny day between 3 PM and 9 PM on an even numbered day (2, 4, 6, 8 and 10) to get this to happen.
 
-Daryl’s Capture Mission III https://retroachievements.org/achievement/438414
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494407.png"><big><pre>
+[Daryl's Capture Mission III (5)](https://retroachievements.org/achievement/438414)
+_Witness Daryl's attempt to capture the strange creature... again_
+</pre></big>
 
 You must have seen Daryl’s Capture Mission II for this to happen. It’s possible to get this in chapter 1 and beyond.
 
 Season and friendship still don’t matter for it. Exit your house on a sunny day between 3 PM and 9 PM on an odd number day (yeah, same requirements as Mission I) to pop this.
 
-NOTE: If you’re having trouble getting these to happen, try keeping your food storage empty and do not gift Murrey any food. The game is keeping track of Murrey’s hunger with every passing ingame day. The hungrier he gets, the more likely these events will happen.
+**NOTE:** If you’re having trouble getting these to happen, try keeping your food storage empty and do not gift Murrey any food. The game is keeping track of Murrey’s hunger with every passing ingame day. The hungrier he gets, the more likely these events will happen.
 
-Enjoying the Piano https://retroachievements.org/achievement/438620
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494621.png"><big><pre>
+[Enjoying the Piano (3)](https://retroachievements.org/achievement/438620)
+_Encounter Lumina wondering how she can play the piano more freely_
+</pre></big>
 
 Enter Romana’s Mansion when you can hear Lumina playing the piano between 10 AM and 12 PM. Lumina’s friendship should be 60 or higher. To boost friendship with Lumina, pick, “Just have more fun.”
 
@@ -345,7 +365,7 @@ So with all this knowledge of chapter 1 out of the way and every missable achiev
 
 Unlike other Harvest Moon games, you don’t upgrade your own house with your money or tools. This happens automatically as you move from chapter to chapter. Once chapter 1 is finished, you’ll be married to your chosen wife (Nami), your house will be upgraded and you’ll have a fridge, bathroom and powder room added. The fridge is extra food storage.
 
-Once you finish Winter 10, you will get the first progression achievement 
+Once you finish Winter 10, you will get the first progression achievement. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457774.png"><big><pre>
 [The Beginning (5)](https://retroachievements.org/achievement/404443)
@@ -861,7 +881,10 @@ I’m unsure if this item is any different from the one you get from Van, but ag
 
 If your friendship isn’t high enough in chapter 2, you’ll either have to boost his friendship by cleaning Nina’s grave or wait until chapter 3 when he starts accepting gifts again. This is not missable unless you just choose not to talk to him.
 
-Elderly Grandmother https://retroachievements.org/achievement/404415
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457744.png"><big><pre>
+[Elderly Grandmother (5)](https://retroachievements.org/achievement/404415)
+_Reach max friendship with Nina_
+</pre></big>
 
 As described already, Nina will die after chapter 1 is over and she will never come back. Your only chance of raising and maxing out friendship with her is in chapter 1. Luckily, she is very easy to befriend. Nina has a starting friendship value of 80, which is only second to Takakura (who has a starting value of 85). It won’t take very long to max her out.
 
