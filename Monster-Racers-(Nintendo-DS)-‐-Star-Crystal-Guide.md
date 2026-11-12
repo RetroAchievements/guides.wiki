@@ -75,3 +75,27 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 |:--|:--|:--|:--|
 |Great Barrier Reef|Hidden Item|West of starting area entrance|<img width="256" height="384" alt="2026-11-12T00-00-01Z" src="https://github.com/user-attachments/assets/121b31e5-3288-4dd2-99d2-fba7e8d5381b" />|
 |Great Barrier Reef|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-12T00-02-25Z" src="https://github.com/user-attachments/assets/aa5b838a-8501-42a9-981d-bbcb425ec598" />|
+
+## Asia
+### Chinese Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Chinese Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-12T00-20-30Z" src="https://github.com/user-attachments/assets/6ef83ca3-b146-4491-a4c7-3f6394ce679a" />|
+
+### Asian GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+|Asian GP|Hidden Item|Southeaster corner next to plant|<img width="256" height="384" alt="2026-11-12T00-21-58Z" src="https://github.com/user-attachments/assets/c3204b99-4eaf-4c63-aa79-f18aaaf7469d" />|
+|Asian GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-12T00-21-32Z" src="https://github.com/user-attachments/assets/a53202bd-b2a3-4924-959f-d3d60c949679" />|
+
+### Fuji
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Guilin
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Taklamakan
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
