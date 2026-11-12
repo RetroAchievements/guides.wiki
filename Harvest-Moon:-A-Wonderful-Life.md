@@ -29,6 +29,7 @@ what can no longer be triggered after certain points of the game.</p>
 	- [Muffy's Achievements](#muffys-achievements)
 	- [Nami's Achievements](#namis-achievements)
 	- [BUT WAIT! THERE'S MORE!](#but-wait-theres-more) (Chapter One Missables)
+	- [Chapter Two](#chapter-two) 
 
 
 # Introduction
@@ -134,7 +135,7 @@ _Propose to Celia with the Blue Feather successfully_
 
 Although it isn’t necessary to see all the previous heart events in order to propose, I don’t think it’s possible to trigger them once you’ve already asked a girl to marry you. So once you’ve seen all of Celia’s heart events, show her the feather and ask her to marry you. If you told her you love her in the last cutscene, she will accept it right away.
 
-NOTE: If you need to lower Celia’s heart level because it’s too high and it’s interfering with getting any cutscenes with Nami or Muffy, you can show her the Blue Feather BEFORE YOU ACCEPT HER CONFESSION and tell her it’s not for her. She absolutely hates being teased with the Blue Feather. It’s also possible to lower her heart level by being a bad farmer. Showing your cows or chickens your dog and getting a negative reaction from them will earn Celia’s ire, even if the game doesn’t show it.
+**NOTE:** If you need to lower Celia’s heart level because it’s too high and it’s interfering with getting any cutscenes with Nami or Muffy, you can show her the Blue Feather BEFORE YOU ACCEPT HER CONFESSION and tell her it’s not for her. She absolutely hates being teased with the Blue Feather. It’s also possible to lower her heart level by being a bad farmer. Showing your cows or chickens your dog and getting a negative reaction from them will earn Celia’s ire, even if the game doesn’t show it.
 
 - [Synopsis](#synopsis) (Back to Top)
 
@@ -200,7 +201,7 @@ _Propose to Muffy with the Blue Feather successfully_
 
 Once Muffy has four hearts in her diary, present the Blue Feather to her and pop the question.
 
-NOTE: If Muffy’s heart level increases too much and you need to lower her heart level to see the other girls’ scenes, make her jealous. Muffy HATES it when you talk to other women. If you talk to Celia, Nami, Flora and Chris 15 or more times in a day, Muffy will get jealous and you’ll lose heart points.
+**NOTE:** If Muffy’s heart level increases too much and you need to lower her heart level to see the other girls’ scenes, make her jealous. Muffy HATES it when you talk to other women. If you talk to Celia, Nami, Flora and Chris 15 or more times in a day, Muffy will get jealous and you’ll lose heart points.
 
 - [Synopsis](#synopsis) (Back to Top)
 
@@ -272,9 +273,9 @@ _Propose to Nami with the Blue Feather successfully_
 
 Once Nami is at four hearts, present the Blue Feather to her. If you picked the option “work with me’ in the last scene, she’ll automatically accept.
 
-NOTE: in the unlikely event you need to LOWER Nami’s hearts because her level is interfering with getting the other girls’ scenes, show her failed cooking recipes and any flower that isn’t a Fall flower.
+**NOTE:** in the unlikely event you need to LOWER Nami’s hearts because her level is interfering with getting the other girls’ scenes, show her failed cooking recipes and any flower that isn’t a Fall flower.
 
-ANOTHER NOTE: Players may be familiar with the reverse proposal events, where the girl with the highest heart level will show up and see you have the Blue Feather. These events happen on winter 10 after midnight if you have not used the Blue Feather to propose to any of them. They will ask if the feather is for them and you have the option of saying yes or no. Saying no will lead to a game over and you will need to reload from your last save. Saying yes will result in you and the girl getting married, but it will not give you any of the proposal achievements. You MUST propose to the girl to get these achievements unlocked.
+**ANOTHER NOTE:** Players may be familiar with the reverse proposal events, where the girl with the highest heart level will show up and see you have the Blue Feather. These events happen on winter 10 after midnight if you have not used the Blue Feather to propose to any of them. They will ask if the feather is for them and you have the option of saying yes or no. Saying no will lead to a game over and you will need to reload from your last save. Saying yes will result in you and the girl getting married, but it will not give you any of the proposal achievements. You MUST propose to the girl to get these achievements unlocked.
 
 - [Synopsis](#synopsis) (Back to Top)
 
@@ -372,22 +373,24 @@ Once you finish Winter 10, you will get the first progression achievement.
 _Complete Chapter 1_
 </pre></big>
 
-Chapter 2
+- [Synopsis](#synopsis) (Back to Top)
 
-You can breathe a bit more easily. Chapter 2 doesn’t have many missables. At this point, you’ve gotten a good start on your farm. You’ll notice a few new residents have moved in and a small hut has appeared on the hill. A grave has also appeared…
+## Chapter Two
+
+You can breathe a bit more easily. Chapter 2 doesn’t have many missables, but there are MANY more events to see now. At this point, you’ve gotten a good start on your farm. You’ll notice a few new residents have moved in and a small hut has appeared on the hill. A grave has also appeared…
 
 The following achievements cannot be triggered in chapter 2 and you will need to reload or start over if you did not get them:
 
-ALL of Celia’s heart events and proposal
-ALL of Muffy’s heart events and proposal
-ALL of Nami’s heart events and proposal
-(while it’s not possible to get to chapter 2 without getting married, it is possible to propose and get married without seeing all of a girl’s heart events)
-Strange Encounter
-Enjoying the Piano
-Elderly Grandmother
-Daryl’s Great Invention
+* ALL of Celia’s heart events and proposal
+* ALL of Muffy’s heart events and proposal
+* ALL of Nami’s heart events and proposal
+* (while it’s not possible to get to chapter 2 without getting married, it is possible to propose and get married without seeing all of a girl’s heart events or have a reverse proposal done, which will not pop proposal achievements)
+* Strange Encounter
+* Enjoying the Piano
+* Elderly Grandmother
+* Daryl’s Great Invention
 
-I’ll be covering cutscenes that are specific to chapter 2, but also cutscenes that can still be triggered after this point.
+I’ll be covering cutscenes that are specific to chapter 2, but also cutscenes that can still be triggered before or after this point.
 
 If you did NOT marry Nami, there’s a cutscene you can trigger for an achievement. This cannot be triggered if you DID marry Nami. This is Nami’s exclusive unwed scene.
 
@@ -397,7 +400,7 @@ Enter the bar some time in the evening on a sunny day after chapter 2 begins and
 
 It’s a good idea to use one of the files you made with either Celia or Muffy as your chosen wife. Play for a little bit until you pop this. Then reset and go back to playing your main playthrough. Once this is done, you can now use the other files as back ups to load from if you make a mistake or get unlucky with missing something. Again, you only get four save files total so make the most out of them. Once you pop this achievement, every other achievement will be possible to get with Nami as your wife.
 
-NOTE: It’s possible to get this to trigger after chapter 2 if you’re playing on a file without Nami as your wife and didn’t get this to happen. 
+NOTE: It’s possible to get this to trigger after chapter 2 if you’re playing on a file without Nami as your wife and didn’t get this to happen in chapter 2. 
 
 A bunch of new cutscenes are now available in chapter 2. While the set does not show them as missable, I will detail them in order they can start appearing.
 
