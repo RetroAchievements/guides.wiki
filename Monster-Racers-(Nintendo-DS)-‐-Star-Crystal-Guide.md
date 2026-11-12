@@ -73,3 +73,5 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Great Barrier Reef
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Great Barrier Reef|Hidden Item|West of starting area entrance|<img width="256" height="384" alt="2026-11-12T00-00-01Z" src="https://github.com/user-attachments/assets/121b31e5-3288-4dd2-99d2-fba7e8d5381b" />|
+|Great Barrier Reef|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-12T00-02-25Z" src="https://github.com/user-attachments/assets/aa5b838a-8501-42a9-981d-bbcb425ec598" />|
