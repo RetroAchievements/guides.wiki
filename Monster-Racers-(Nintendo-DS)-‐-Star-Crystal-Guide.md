@@ -101,3 +101,108 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Taklamakan
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+
+## Eurasia
+### Russian Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Eurasian GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Oymyakon
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Kamchatka
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### North Pole
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+## Africa
+### Nigerian Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### African GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Masai Mara
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Bwindi
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Giza
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+## North America
+### Canadian Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### North American GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Yellowstone
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Niagara
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Grand Canyon
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+## South America
+### Argentine Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### South American GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Guyana
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Amazon
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Machu Picchu
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+## Europe
+### French Open
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### European GP
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Matterhorn
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Stonehenge
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
+
+### Mt. Etna
+|Map|Type|Description|Image|
+|:--|:--|:--|:--|
