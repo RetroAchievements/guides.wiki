@@ -630,7 +630,7 @@ By this point, I hope you’ve been building your farm up and started bonding wi
 
 Once you’ve got everything set and go to sleep on winter 10 of year 2, this chapter will finish and you’ll get the progression achievement Happy Birthday. https://retroachievements.org/achievement/404444
 
-## Chapter 3
+## Chapter Three
 
 If there were any cutscenes you didn’t pop in chapter 2, you still have a chance to pop some in this chapter. Chapter 3 is MUCH longer. Chapter 2 took 2 ingame years, but chapter 3 is a whopping 3 years.
 
@@ -668,7 +668,7 @@ Although the achievement description says it can be triggered in chapter 2, this
 
 That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement, Happy Harvesting. https://retroachievements.org/achievement/404445
 
-## Chapter 4
+## Chapter Four
 
 This chapter is shorter, at only 2 years. This is where you should be wrapping up any friendship achievements, cooking achievements and mini games, if you haven’t finished them up in chapter 3. You still have some time before the game ends, so make this count. Especially with the seasonal crops.
 
@@ -701,7 +701,7 @@ Make sure you focus heavily on stockpiling cooking ingredients and finalizing fr
 
 When you’re all done chapter 4, you’ll get the progression achievement Happy Farm Life. https://retroachievements.org/achievement/404446
 
-## Chapter 5
+## Chapter Five
 
 If you didn’t unlock Son’s Rebellion or Flora’s Story in the last chapter, you will need to reload or start over.
 
@@ -739,7 +739,7 @@ This cannot be triggered in spring. When your son is home (and possibly your wif
 
 Once you’ve finished winter 10, you’ll earn the progression achievement To the Journey. https://retroachievements.org/achievement/404447
 
-## Chapter 6
+## Chapter Six
 
 If you did not earn the following achievements, be prepared to reload or start over again:
 
