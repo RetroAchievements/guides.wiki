@@ -1363,51 +1363,84 @@ There’s quite a bit of achievements tied to your own farm and making into some
 
 Your house has a few things tied to achievements as well. Let’s go over them.
 
-Gone Fishin’ https://retroachievements.org/achievement/404399
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457728.png"><big><pre>
+[Gone Fishin' (2)](https://retroachievements.org/achievement/404399)
+_Buy the Fishing Pole from Van_
+</pre></big>
 
 This will be the first tool you will want to buy from Van. Fishing allows you to...well, fish. You can sell the fish to Van for money or gift them to NPCs. Buy it from Van’s shop for 500G.
 
-Brush Me https://retroachievements.org/achievement/404400
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457729.png"><big><pre>
+[Brush Me (2)](https://retroachievements.org/achievement/404400)
+_Buy the Brush from Van_
+</pre></big>
 
 The brush is necessary for washing your animals and making them happy. Buy it from Van for 500G.
 
-Rare Vase https://retroachievements.org/achievement/404433
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457764.png"><big><pre>
+[Rare Vase (3)](https://retroachievements.org/achievement/404433)
+_Buy the Vase from Van's shop_
+</pre></big>
 
 Appears in chapter 4. Buy it for 2000G. It has a recipe hidden inside it.
 
-Come Alive https://retroachievements.org/achievement/404434
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457765.png"><big><pre>
+[Come Alive (3)](https://retroachievements.org/achievement/404434)
+_Buy the Teddy Bear from Van's shop_
+</pre></big>
 
 Daachan...what a mysterious thing. Buy this teddy bear from Van for 1200G in chapter 3. I believe he is a requirement for the Son’s Rebellion achievement in chapter 4.
 
-Full of Toys https://retroachievements.org/achievement/440310
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496690.png"><big><pre>
+[Full of Toys (3)](https://retroachievements.org/achievement/440310)
+_Fill your child's toy box with toys_
+</pre></big>
 
 In chapter 2, Van will sell you some child toys that you can put in your kid’s toybox.
 
 There’s three toys in total: the blocks, a ball and a toy car. You need to buy all three and put them in your kiddo’s toybox for this achievement to trigger.
 
-No Refunds https://retroachievements.org/achievement/404428
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457759.png"><big><pre>
+[No Refunds (3)](https://retroachievements.org/achievement/404428)
+_Buy the goat from Van_
+</pre></big>
 
 Oh god, the goat. This thing is horrible. But you have to do it...the goat is only available during the spring starting in chapter 2. You only get one and she only gives milk for about a year. You cannot breed her to get more milk. You can’t sell her, either. Once she’s done giving milk, that’s it. If you want to regain the space she’s taking up, you’ll have to purposefully neglect her until she dies.
 
-She’s needed for another achievement. Buy her from Van for 4000G and prepare to cry about it.
+She’s needed for two achievements. Buy her from Van for 4000G and prepare to cry about it.
 
-I Want That Back https://retroachievements.org/achievement/404437
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457768.png"><big><pre>
+[I Want That Back (1)](https://retroachievements.org/achievement/404437)
+_Buy the Goat Milker from Van_
+</pre></big>
 
 When you buy the goat from Van, he’ll also give you a goat milker with her. To get this achievement, you need to sell the milker to Van, and then buy it back from him. Pop it on your shelf after that.
 
-Ponder This https://retroachievements.org/achievement/410513
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/465035.png"><big><pre>
+[Ponder This (3)](https://retroachievements.org/achievement/410513)
+_Build the Pond_
+</pre></big>
 
 Have the pond built in your pasture for 2500G. This is necessary for two achievements.
 
-Milkin’ Suite https://retroachievements.org/achievement/433162
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/488949.png"><big><pre>
+[Milkin' Suite (4)](https://retroachievements.org/achievement/433162)
+_Build the Milking Room_
+</pre></big>
 
 Build the milking room so your cows will automatically get milked. It costs a whopping 60,000G so save up.
 
-Processed Goods https://retroachievements.org/achievement/433161
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/488948.png"><big><pre>
+[Processed Goods (5)](https://retroachievements.org/achievement/433161)
+_Build the Food Processing Room_
+</pre></big>
 
 Build the processing room to turn milk into cheese and butter. Order it for 30,000G. It’s expensive but this was better value than the milking room in my opinion.
 
-Hybridize Me https://retroachievements.org/achievement/439928
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496130.png"><big><pre>
+[Hybridize Me (3)](https://retroachievements.org/achievement/439928)
+_Hybridize two crops or trees into a 2nd generation hybrid crop or tree_
+</pre></big>
 
 When Tartan has enough friendship, you’ll see a third option come up when you talk to him. He only had Analyze and Talk before, but when Hybrid appears, you can get this to happen.
 
@@ -1415,13 +1448,22 @@ Making hybrid crops can be confusing with the amount of combinations there are. 
 
 You can give him crops or seeds to produce a hybrid. One notable exception is Tartan does NOT like carrots. If you want to make a hybrid with a carrot, you need to use a seed bag instead of the crop.
 
-There are guides out there to tell you what combination makes what, but I’ll be focusing on the hybrids that you need specifically for cooking for achievements in this guide. Check the cooking recipes to find information on second generation hybrids. To get this achievement, you need to make any one of them.
+There are guides out there to tell you what combination makes what, but I’ll be focusing on the hybrids that you need specifically for cooking for achievements in this guide. The next achievement will mention combinations for second generation hybrids that are needed. The cooking recipe achievements will go over which hybrids will be needed for each recipe. To get this achievement, you need to make any one of them.
+
+There are also three type of flowers growing in summer, fall and winter that can help with growing. Combine seeds with these flowers for some excellent benefits:
+
+* the Happy Lamp found in summer can enable crops to grow in any season (doesn't work for trees)
+* the Gemsoil found in fall can enable crops to grow in any soil (hybrids often require more fertile soil to grow)
+* the Upseed found in winter will immediately boost crop/seed quality to S rank (doesn't work for trees)
 
 SAVE BEFORE ATTEMPTING TO HYBRIDIZE. Sometimes Tartan will mess up and it will fail. You can lose crops or seeds this way.
 
-Side note: There’s a small translation error when you’re making hybrids with Tartan. After you get your result, either a success or failure, Tartan will ask you if you’re done hybridizing. Answering “No” will stop the process, as if you told him you are finished. Answering “Yes” will bring you back into the menu screen with the contents of your rucksack, as if you told him you’re not done. Basically, yes is no and no is yes for this menu.
+**Side note:** There’s a small translation error when you’re making hybrids with Tartan. After you get your result, either a success or failure, Tartan will ask you if you’re done hybridizing. Answering “No” will stop the process, as if you told him you are finished. Answering “Yes” will bring you back into the menu screen with the contents of your rucksack, as if you told him you’re not done. Basically, yes is no and no is yes for this menu.
 
-Hybridize Me Again https://retroachievements.org/achievement/439929
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496131.png"><big><pre>
+[Hybridize Me Again (5)](https://retroachievements.org/achievement/439929)
+_Hybridize two hybrid crops or trees into a 3rd generation hybrid crop or tree_
+</pre></big>
 
 This is the same as the last achievement, except now you’re taking two second generation hybrids and combining them to make a third generation hybrid! These crops are only known as rare crops, but you get to name them yourself. Once again, I will only focus on hybrids you will need for achievements in this guide. The third generation crops are even more confusing and I’ve found that guides on the internet have not been reliable sources on figuring out what rare crop is what. This is especially important for cooking.
 
@@ -1487,29 +1529,41 @@ R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach comb
 
 You get to name these crops yourself, but you only get 4 characters. I recommend simply naming them with the numbers they correspond to in this list. All these combinations were tested by me and all resulted in the exact crop that corresponded to recipes provided in the game’s code by Layton. I believe this is the single most comprehensive third generation hybrid crop list on the internet for this game. This list was put together from research across four different resources (Layton’s website, Fogu, GameFAQs and a picture guide for the Story of Seasons remake). Although there are a wide variety of combinations that will result in third generation crops, these combinations are guaranteed and will cut down on the stress and frustration of figuring out combinations from unreliable sources.
 
-Strange Shipping https://retroachievements.org/achievement/439061
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495004.png"><big><pre>
+[Strange Shipping (5)](https://retroachievements.org/achievement/439061)
+_Receive the Crop Shipping Bin_
+</pre></big>
 
 Oh crop shipping bin, my beloved, where have you been? In order to get this, you must show Takakura one of your third generation crops (not seeds). You’ll get a dialogue box that asks you if you want to show this to people in town. There isn’t an option to say no. Once you finish that, its just a waiting game until Takakura shows you the new shipping box.
 
 Important note: you CANNOT ship anything except your third generation crops in this. No regular crops like tomatoes or carrots can go in here, nor can your second generation crops like dhibes or tradys. Only the crops you can name can go in here. You’ll be needing your hybrids for recipes so it’s best to not focus too much on producing them for shipping. By the time you get to this point, it’s likely you won’t have too much time left.
 
-A New Friend https://retroachievements.org/achievement/439228
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495203.png"><big><pre>
+[A New Friend (3)](https://retroachievements.org/achievement/439228)
+_Have a cow give birth_
+</pre></big>
 
 Your cows only give milk for about forty days, or one ingame year from the time they gave birth. Your starter cow will give you milk and then suddenly stop one day, getting mad at you if you attempt to milk her for seemingly no reason. You have to breed to get her and any cow you purchase to produce milk.
 
 I recommend selling your starter cow when she stops giving milk. The standard black and white cow’s milk isn’t very profitable and only the S rank milk can produce good cheese and butter worth selling. When you have the funds for it, definitely get yourself a star cow. You will also NEED a brown cow because their milk is used for recipes necessary to unlock achievements. Marble cows are not required for any achievements. Their milk isn’t specifically needed as an ingredient, like a brown cow or star cow is. You could get one if you want, but I really recommend just one brown cow and star cows for your milk producing needs.
 
-When you first buy a cow, they cannot produce milk or even breed yet. They need about a month of ingame time to mature. Then you are able to breed them. When you purchase the Miracle Potion, you have the option of using your own bull for free or another farm’s bull for 2500. I don’t really recommend keeping your own bull. They take up space that you need and they’ll randomly get your cows pregnant when you least expect it.
+When you first buy a cow, they cannot produce milk or even breed yet. They need about a month of ingame time to mature. Then you are able to breed them. When you purchase the Miracle Potion, you have the option of using your own bull for free or another farm’s bull for 2500. I don’t really recommend keeping your own bull. They take up space that you need and they’ll randomly get your cows pregnant when you least expect it. They also require waiting for them to mature before you can breed them.
 
 When your cow has matured and you’ve got the money for the Miracle Potion, go ahead and get it. Once your cow has progressed through her pregnancy and given birth, this achievement is yours.
 
-Which Came First? https://retroachievements.org/achievement/441031
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497831.png"><big><pre>
+[Which Came First? (2)](https://retroachievements.org/achievement/441031)
+_Hatch a chick in the incubator_
+</pre></big>
 
 You don’t start off with chickens. But building your flock is very easy. Buy a male and female chicken from the order ledger. Check the eggs to see if any of them are fertilized and just place them in the incubator for hatching. When you hatch one in the incubator, you’ll get this.
 
 Side note, you only need one male chicken in your flock to make fertilized eggs. If the chick you hatch is a boy, wait for him to grow up, then sell him. Keep your flock to mostly girl chickens with one boy chicken. Keep your flock to at least six for another achievement.
 
-Duck, Duck, No Goose https://retroachievements.org/achievement/439165
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495110.png"><big><pre>
+[Duck, Duck, No Goose (3)](https://retroachievements.org/achievement/439165)
+_Encounter ducks in your pond and keep them_
+</pre></big>
 
 You need to have space in your chicken flock for this to happen. You also need the pond and it needs to be chapter 2 or later. In the summer (and only in the summer), wake up after your wife to trigger a cutscene where your wife will wake you up, saying there’s ducks in the pond. You’ll get the option to keep them or not. Choose keep them for this achievement.
 
@@ -1517,15 +1571,24 @@ Fun, but horrifying fact, I actually softlocked myself on a playthrough on origi
 
 The only way to prevent the crash from happening would be to sell a chicken or duck between keeping the ducks and the egg hatching, but this is also dependent on how long the egg has been incubating for. If the egg hatches before a chicken or duck can be sold, there is no salvaging your progress.
 
-More Ducks https://retroachievements.org/achievement/441032
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497832.png"><big><pre>
+[More Ducks (3)](https://retroachievements.org/achievement/441032)
+_Hatch a duckling in the incubator_
+</pre></big>
 
 This sounds self explanatory, but it’s actually down to RNG. Male ducks don’t actually fertilize the eggs you get from your chickens and female ducks don’t appear to lay eggs. You may be better off selling the male duck you start with. Keep some space in your flock and incubate any fertilized egg you find. Eventually, you’ll get a duckling.
 
-Not For Racing https://retroachievements.org/achievement/438549
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494608.png"><big><pre>
+[Not for Racing (3)](https://retroachievements.org/achievement/438549)
+_Receive the horse from Takakura_
+</pre></big>
 
 This will automatically happen in chapter 1. Takakura will buy you a horse as a gift. You get to name him and ride him around. There’s no way to miss this.
 
-Good Luck https://retroachievements.org/achievement/439166
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495111.png"><big><pre>
+[Good Luck (3)](https://retroachievements.org/achievement/439166)
+_Receive a cat from Romana_
+</pre></big>
 
 In chapter 2 or later, only in fall on a sunny day, wake up after 7 AM and you may hear a knock on your door. Romana will show up with a little void kitty for you.
 
@@ -1533,35 +1596,59 @@ The cat doesn’t really do anything. It eats from the same food bowl as your do
 
 You can still trigger this event if you wake up just before 7 AM. As long as you go to sleep and wake up any time before 5 PM, you can get this to pop.
 
-Skilled Agriculturalist https://retroachievements.org/achievement/439225
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495200.png"><big><pre>
+[Skilled Agriculturalist (3)](https://retroachievements.org/achievement/439225)
+_Level up your agricultural proficiency_
+</pre></big>
 
 This will happen just by planting crops, watering, harvesting...though an easier way is to just use your hoe on the same tile of dirt over and over. Watch your stamina!
 
-Skilled Rancher https://retroachievements.org/achievement/439226
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495201.png"><big><pre>
+[Skilled Rancher (3)](https://retroachievements.org/achievement/439226)
+_Level up your ranching proficiency_
+</pre></big>
 
 This will happen during normal gameplay by taking care of your animals. Brushing, feeding and milking your cows...but if you’re in a hurry, attempt to milk your cow over and over and make your cow mad at you. This will also lower heart points for Celia in chapter 1 so wait until chapter 2 before doing this, if you’re trying to woo her.
 
-Culinary Novice https://retroachievements.org/achievement/439205
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495136.png"><big><pre>
+[Culinary Novice (3)](https://retroachievements.org/achievement/439205)
+_Unlock hors d'oeuvres and desserts for cooking_
+</pre></big>
 
 Cook around 30 soups and salads to unlock hors d’oeurves and desserts in the kitchen menu. The easiest way to do this is to cook a salad using turnips to make light pickles. You can also use a sweet potato to make yam soup.
 
-Culinary Expert https://retroachievements.org/achievement/439206
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495137.png"><big><pre>
+[Culinary Expert (5)](https://retroachievements.org/achievement/439206)
+_Unlock entrees for cooking_
+</pre></big>
 
 Cook another 10 dishes to unlock entrees. You can still use the easy soup or salad recipes to do this.
 
-Quality Milk https://retroachievements.org/achievement/441088
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497885.png"><big><pre>
+[Quality Milk (5)](https://retroachievements.org/achievement/441088)
+_Obtain S-Graded Milk_
+</pre></big>
 
 Your starter cow will likely give this to you in your first year on the farm. Keep her well fed, happy and healthy and it will appear soon. I’ve also found cows tend to produce high quality milk in winter. You can also give a cow Good Fodder for a boost in quality, but it isn’t necessary.
 
-Feel Like Gold https://retroachievements.org/achievement/441090
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497887.png"><big><pre>
+[Feel Like Gold (5)](https://retroachievements.org/achievement/441090)
+_Obtain Golden Wool_
+</pre></big>
 
-You’ll need a sheep for this. Thankfully, they arrive fully grown and you don’t need to worry about breeding with this animal. You do need a tool to shear him, however. Like the cow, keep the sheep happy, healthy and fed. The golden wool will appear soon.
+You’ll need a sheep for this. Thankfully, they arrive fully grown and you don’t need to worry about breeding with this animal. You do need a tool to shear him, however. Sheep produce wool once per season. Like the cow, keep the sheep happy, healthy and fed. The golden wool will appear soon.
 
-Not Chocolate https://retroachievements.org/achievement/441089
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497886.png"><big><pre>
+[Not Chocolate (5)](https://retroachievements.org/achievement/441089)
+_Obtain a Golden Egg_
+</pre></big>
 
 What do you mean it’s not chocolate?! ...uh, anyway, same deal as your cow and sheep. Keep your female chickens happy and healthy and it will eventually appear. They feed themselves when they’re outside so keep some chicken feed on hand in case it rains.
 
-Good Goat https://retroachievements.org/achievement/441091
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497888.png"><big><pre>
+[Good Goat (5)](https://retroachievements.org/achievement/441091)
+_Obtain Good Goat Milk_
+</pre></big>
 
 This might be the hardest achievement to get in the set. And that’s all because of the goat herself and how she works. Like I said in the No Refunds description, the goat only gives milk for a year before she dries up. She cannot breed, which means she can never produce more. You cannot buy another goat, even if you kill her off. The goat you get is all you’re getting for this achievement.
 
@@ -1571,15 +1658,24 @@ You won’t get a lot of good goat milk from her, but you only need one for this
 
 Once you get this, the goat will be useless to you.
 
-Grows on Trees https://retroachievements.org/achievement/441092
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497889.png"><big><pre>
+[Grows on Trees (3)](https://retroachievements.org/achievement/441092)
+_Harvest fruit from a fruit tree_
+</pre></big>
 
 This one is easy. Once you have fully grown trees, they’ll start producing fruit in certain seasons. Harvest the fruit and there you go.
 
-Tool Collector https://retroachievements.org/achievement/439224
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495199.png"><big><pre>
+[Tool Collector (10)](https://retroachievements.org/achievement/439224)
+_Obtain every tool in the toolshed_
+</pre></big>
 
 See the friendship section for the tools you get as gifts. The rest of the tools can be ordered on the ledger. The brush and fishing pole are bought from Van. Once you have them all, this will pop.
 
-Blessing of Happiness https://retroachievements.org/achievement/404139
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457569.png"><big><pre>
+[Blessing of Happiness (3)](https://retroachievements.org/achievement/404139)
+_Receive the Blue Feather_
+</pre></big>
 
 This will automatically happen in summer of chapter 1. You’ll get the Blue Feather from the Harvest Sprites and you need this to marry one of the three girls. There’s no missing this one. Even if you’re sleeping during the time this will trigger, it will just occur when you wake up.
 
