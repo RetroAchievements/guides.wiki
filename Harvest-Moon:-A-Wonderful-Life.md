@@ -761,13 +761,19 @@ If you did not earn the following achievements in chapter 3, you will need to re
 
 Moving from chapter 3 into 4, you’ll notice your house has changed again. This time, you have another bedroom, your own master bedroom. There’s two doors leading to it. One from your kitchen and one from your son’s room. You can now sleep and save your game from two different points. You can still use your diary in the main room next to the TV or the double bed in the master bedroom.
 
-Son’s Rebellion https://retroachievements.org/achievement/439584
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495604.png"><big><pre>
+[Son's Rebellion (4)](https://retroachievements.org/achievement/439584)
+_Encounter your son acting rebellious_
+</pre></big>
 
 There’s a couple of different ways to trigger this but you can only see it once. Either walk into your son’s room from the main room or the master bedroom. The time must be between 9 PM to 3 AM. In the game’s data, it’s listed as being between 0:00 – 3:00 and 21:00 – 24:00 so it’s likely taking the date change into account.
 
 I think you need to have the teddy bear from Van to get this. You should have already bought it from Van in chapter 3 anyway.
 
-Flora’s Story https://retroachievements.org/achievement/453407
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/512997.png"><big><pre>
+[Flora's Story (10)](https://retroachievements.org/achievement/453407)
+_Witness Kate and Flora talk outside the dig site_
+</pre></big>
 
 On a day when Flora doesn’t leave the tent, go digging in the dig site. Flora will usually have three types of schedules that can happen randomly. She will either leave the tent around 8:30 AM to walk around town, leave before 10 AM to go dig or not leave at all. If she’s still in the tent after 10 AM, that’s your chance.
 
@@ -775,7 +781,12 @@ Stay at the digging site and get yourself a few new items for gifting or selling
 
 Make sure you focus heavily on stockpiling cooking ingredients and finalizing friendships. There’s not much time left to get all that done.
 
-When you’re all done chapter 4, you’ll get the progression achievement Happy Farm Life. https://retroachievements.org/achievement/404446
+When you’re all done chapter 4, you’ll get the progression achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457777.png"><big><pre>
+[Happy Farm Life (5)](https://retroachievements.org/achievement/404446)
+_Complete Chapter 4_
+</pre></big>
 
 - [Synopsis](#synopsis) (Back to Top)
 
@@ -1172,7 +1183,7 @@ Muffy’s son likes eggs and milk, but as he gets older, his tastes will change.
 
 Nami’s son likes eggs, milk and seeds as a child and appreciates tomatoes and goat’s milk as a teenager and adult.
 
-Your House And Farm
+# Your House And Farm
 
 There’s quite a bit of achievements tied to your own farm and making into something special. And it all centers on your animals and crops. You’ll need some tools to make this farm something your dad would be proud of.
 
