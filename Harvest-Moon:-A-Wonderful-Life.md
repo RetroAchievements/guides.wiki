@@ -799,13 +799,19 @@ Chapter 5 doesn’t have many changes going on. The house hasn’t received any 
 
 You’ve made it this far. This chapter is why you chose Nami as your wife. Let’s get into why.
 
-Talking About You https://retroachievements.org/achievement/438543
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494578.png"><big><pre>
+[Talking About You (5)](https://retroachievements.org/achievement/438543)
+_Listen to Griffin talk about Muffy while she steps out_
+</pre></big>
 
 This is Muffy’s unwed cutscene. Meaning this cannot ever happen if you married Muffy. You do still need high friendship with her (70 or higher). If you already got her maxed friendship achievement, you’re set.
 
 Walk into the Blue Bar from outside when Griffin and Muffy are in the front room. Weather, season and time doesn’t seem to matter. This can only be triggered in this chapter.
 
-Promise to Marlin https://retroachievements.org/achievement/439346
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495327.png"><big><pre>
+[Promise to Marlin (3)](https://retroachievements.org/achievement/439346)
+_Get invited by Marlin for a drink_
+</pre></big>
 
 This is one of two cutscenes you cannot get if you are married to Celia. This cutscene can be triggered in either chapter 5 or 6.
 
@@ -813,7 +819,10 @@ In fall or winter, walk out of Vesta’s house between 8 AM to 6 PM. Marlin must
 
 Make sure you accept his offer or you’ll be locked out of the next achievement.
 
-Time for a Cold One https://retroachievements.org/achievement/439347
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495328.png"><big><pre>
+[Time for a Cold One (5)](https://retroachievements.org/achievement/439347)
+_Drink with Marlin and Takakura_
+</pre></big>
 
 Oh boy, this scene. This was really gross to watch.
 
@@ -821,13 +830,21 @@ Anyway, this can be seen in either chapter 5 or 6. You can trigger it either by 
 
 What you pick doesn’t matter. Answer how you like. This is your “reward” for not marrying the best girl in the game.
 
-Love Connection https://retroachievements.org/achievement/439357
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495331.png"><big><pre>
+[Love Connection (5)](https://retroachievements.org/achievement/439357)
+_Have your son ask you for love advice_
+</pre></big>
 
 Your son might be grown up, but you are still his dad. And now he wants some love advice.
 
 This cannot be triggered in spring. When your son is home (and possibly your wife), you need to walk from his room into your room. The time doesn’t matter, as long as he’s awake. The weather, season and friendship levels don’t play a factor into this.
 
-Once you’ve finished winter 10, you’ll earn the progression achievement To the Journey. https://retroachievements.org/achievement/404447
+Once you’ve finished winter 10, you’ll earn the progression achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457778.png"><big><pre>
+[To The Journey (10)](https://retroachievements.org/achievement/404447)
+_Complete Chapter 5_
+</pre></big>
 
 - [Synopsis](#synopsis) (Back to Top)
 
@@ -855,7 +872,12 @@ You need to have seen the Bath Time cutscene back in chapter 2 for this one. You
 
 To see this scene, it must not be spring. You need to walk into the kitchen from either the main room or the master bedroom between 7 PM and 11 PM on days 1, 4 or 9 of summer, fall or winter. Make sure you pick “Yes” and not the other option to see this.
 
-When winter 10 is over, you’ll see the final scene and get the win condition achievement The Twilight. https://retroachievements.org/achievement/404448
+When winter 10 is over, you’ll see the final scene and get the win condition achievement. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457779.png"><big><pre>
+[The Twilight (25)](https://retroachievements.org/achievement/404448)
+_Complete Chapter 6_
+</pre></big>
 
 Congrats on getting the beat condition! If you’ve managed to get them all, then congrats! You’ve completed the set for Harvest Moon: A Wonderful Life!
 
