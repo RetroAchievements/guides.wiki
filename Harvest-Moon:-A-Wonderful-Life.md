@@ -1061,63 +1061,96 @@ Ruby is one NPC you absolutely will want to befriend as fast as possible. She’
 
 Ruby likes flowers, dairy products, crops and cooked dishes.
 
-Rich Spices https://retroachievements.org/achievement/404432
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457763.png"><big><pre>
+[Rich Spices (3)](https://retroachievements.org/achievement/404432)
+_Receive Ruby's Spice as a gift from Ruby_
+</pre></big>
 
 When Ruby has 70 friendship or more, walk into the Inner Inn kitchen from the main room while Ruby is there. She’ll ask you if you’re hungry and if you’ve been cooking at home. Answer yes and you’ll get this wonderful little item, the Ruby Spice!
 
 NOTE: While you can use the Ruby Spice infinitely for cooking, it’s possible to sell it to Van or have it stolen by Murrey if it’s in your food storage. Once it’s gone, it’s gone for good and there is no way to get it back or get another one. This spice is a requirement for certain recipes tied to achievements. Keep it in your rucksack for safekeeping. If you must store it away for any reason (like opening your stall), put it on the tool shelf. That’s about the only other place it can’t be taken from by NPCs.
 
-Talkative Innkeeper https://retroachievements.org/achievement/404422
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457753.png"><big><pre>
+[Talkative Innkeeper (5)](https://retroachievements.org/achievement/404422)
+_Reach max friendship with Tim_
+</pre></big>
 
 Tim is Ruby’s husband. He’s pretty much always at the Inner Inn and rarely leaves it. You may catch him walking around outside once in a while, but he never goes too far. He’ll accept gifts any time.
 
 He likes milk, butter, cheese, fruit juice and fruit punch. He says he likes flowers and stuff from the dig site, but he doesn’t seem to accept them as gifts.
 
-Tim’s Trip https://retroachievements.org/achievement/404429
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457760.png"><big><pre>
+[Tim's Trip (3)](https://retroachievements.org/achievement/404429)
+_Receive the Strange Hoe as a gift from Tim_
+</pre></big>
 
 When Tim has 70 or more in friendship, enter the inn’s back room. It’s only possible to go in there when Tim or Ruby are inside. Tim is usually in there around 8 AM. Like the other gifted tools, store it away.
 
-Fitness Fanatic https://retroachievements.org/achievement/404408
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457737.png"><big><pre>
+[Fitness Fanatic (5)](https://retroachievements.org/achievement/404408)
+_Reach max friendship with Wally_
+</pre></big>
 
 Wally is the running man you’ll find jogging throughout the valley in the morning. He’s got really sparkly eyes. He doesn’t leave the village too often and can be found roaming around. Wally will not accept gifts when he’s running.
 
 He enjoys eggs, cheese, coins, milk and sashimi.
 
-Grown Hair https://retroachievements.org/achievement/430382
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485588.png"><big><pre>
+[Grown Hair (3)](https://retroachievements.org/achievement/430382)
+_Receive the Wool Clippers as a gift from Wally_
+</pre></big>
 
 When Wally has 70 or more in friendship, enter his house when he’s there and he’ll give you these clippers. I don’t know if there’s really a difference between these and the other wool shearing tools you can get, but free is free.
 
-Racing Memories https://retroachievements.org/achievement/404439
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457770.png"><big><pre>
+[Racing Memories (3)](https://retroachievements.org/achievement/404439)
+_Receive the Gold Medal as a gift from Wally_
+</pre></big>
 
 When Wally has 75 or more in friendship, enter his house when he’s there and talk to him. He will give you a medal that he says he no longer needs.
 
-News Reporter https://retroachievements.org/achievement/404409
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457738.png"><big><pre>
+[News Reporter (5)](https://retroachievements.org/achievement/404409)
+_Reach max friendship with Chris_
+</pre></big>
 
 Chris is Wally’s wife and Hugh’s mother. She works in the city, so she’s often away from the village. Luckily, she’s very easy to befriend. She’ll accept gifts any time you see her.
 
 Give her flowers, milk and apples and she’ll like you pretty quickly.
 
-Friendly Runner https://retroachievements.org/achievement/404410
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457739.png"><big><pre>
+[Friendly Runner (5)](https://retroachievements.org/achievement/404410)
+_Reach max friendship with Hugh_
+</pre></big>
 
 Hugh grows up fast during the game and his tastes will change as he grows. He’s always around the village, chasing his dad. Just like Wally, he won’t accept gifts if he’s running, no matter his age or what you’re holding.
 
-He likes milk, eggs and coins. He’s too young to buy anything in your shop when you’re running your own stand, but he will buy things from you when he’s older. Selling things at a discount will boost friendship. This applies to all NPCs that go shopping at your stall (if they can buy things).
+He likes milk, eggs and coins. He’s too young to buy anything in your shop when you’re running your own stand at the start of the game, but he will buy things from you when he’s older. Selling things at a discount will boost friendship. This applies to all NPCs that go shopping at your stall (if they can buy things).
 
-Risky Researcher https://retroachievements.org/achievement/404416
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457745.png"><big><pre>
+[Risky Researcher (5)](https://retroachievements.org/achievement/404416)
+_Reach max friendship with Daryl_
+</pre></big>
 
-Ah, Daryl. He’s a tricky one. By that, I mean you’ll want to watch how you raise his friendship for his cutscenes. He needs high friendship for some of them, but one requires friendship to NOT be maxed out. Until you’ve seen the Natural Enemies cutscene, make sure his friendship stays at 85 or lower. Once you see that, you’re free to max him out. Daryl is in his weird looking house a lot of the time, but he’ll sometimes be out and about. He will not accept gifts if he’s standing still or moving with his hands behind his back and looking upward. Wait for him to assume his normal, hunched over position before giving him anything.
+Ah, Daryl. He’s a tricky one. By that, I mean you’ll want to watch how you raise his friendship for his cutscenes. He needs high friendship for some of them, but one requires friendship to NOT be maxed out. Until you’ve seen the Natural Enemies cutscene, make sure his friendship stays at 85 or lower. Once you see that, you’re free to max him out. Daryl is in his weird looking house a lot of the time, but he’ll sometimes be out and about. You'll even see him walking around your farm in the late afternoons. He will not accept gifts if he’s standing still or moving with his hands behind his back and looking upward. Wait for him to assume his normal, hunched over position before giving him anything.
 
 As stated, Daryl likes fish and coins, but also enjoys eggs.
 
 See the cutscenes section to know more about Daryl’s misadventures and benefits to you.
 
-Drink Mixer https://retroachievements.org/achievement/431038
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/486827.png"><big><pre>
+[Drink Mixer (5)](https://retroachievements.org/achievement/431038)
+_Reach max friendship with Griffin_
+</pre></big>
 
 Griffin is pretty much always at the Blue Bar. It’s rare to ever find him outside. He won’t accept gifts if he’s mixing drinks. He’ll accept gifts if he’s standing still (not moving his hands around) or in the back room.
 
 Griffin likes Trick Blue and Mist Moon flowers, sashimi, eggs and coins.
 
-Avid Fisherman https://retroachievements.org/achievement/404414
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457743.png"><big><pre>
+[Avid Fisherman (5)](https://retroachievements.org/achievement/404414)
+_Reach max friendship with Galen_
+</pre></big>
 
 Galen is a very unique case for building friendship. You can give him gifts in chapter 1, but he will stop accepting anything in chapter 2, due to Nina passing away. The only way to boost his friendship in chapter 2 is by cleaning Nina’s grave in a little mini game. He will start accepting gifts again in chapter 3 and later.
 
@@ -1125,7 +1158,10 @@ In chapter 1, he lives across from the Blue Bar with Nina and will often walk ar
 
 Galen likes Mugworts. These are a good way of boosting his friendship fast in chapter 1. Stockpile all available Mugworts during spring and give them to him. He also enjoys fish, fish stew and S quality vegetables. 
 
-No More Fishin’ https://retroachievements.org/achievement/404441
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457772.png"><big><pre>
+[No More Fishin' (3)](https://retroachievements.org/achievement/404441)
+_Receive the Fishing Pole G as a gift from Galen_
+</pre></big>
 
 Even though Galen is grieving Nina in chapter 2, it is still possible to get this item. If you’ve boosted his friendship enough in chapter 1 (75 or more), talk to him while he’s in his shack and he’ll ask you if you like fishing. He’ll give you the Fishing Rod G.
 
