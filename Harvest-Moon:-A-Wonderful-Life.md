@@ -1237,13 +1237,19 @@ Patrick is the twin with light green overalls and a flower on his belly. He seem
 
 Patrick likes cheese, eggs, crystal ores, coins, fish and soups.
 
-Seasoned Archaeologist https://retroachievements.org/achievement/404404
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457733.png"><big><pre>
+[Seasoned Archaeologist (5)](https://retroachievements.org/achievement/404404)
+_Reach max friendship with Carter_
+</pre></big>
 
 Carter is always easy to find. He’ll typically be at the dig site area. On days that Van is in town (the 3rd and 8th each season), Carter will take walks around town and you can’t go digging. He can also be found at the beach in the evenings. Carter won’t accept gifts if he’s crouching in the dig site and you also can’t give him gifts while you’re digging with him.
 
 Carter loves your home cooking and will happily accept most cooked dishes. He also likes milk, eggs, cheese, melons and fish.
 
-Reclusive Assistant https://retroachievements.org/achievement/404424
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457755.png"><big><pre>
+[Reclusive Assistant (5)](https://retroachievements.org/achievement/404424)
+_Reach max friendship with Flora_
+</pre></big>
 
 Flora is a little random. Sometimes she’ll be at the dig site, sometimes she will walk around town and sometimes she won’t leave the tent at all. The only time she won’t accept gifts is if she’s digging at the excavation site.
 
@@ -1256,7 +1262,10 @@ _Receive the Necklace as a gift from Flora_
 
 When Flora has 75 or more in friendship, talk to her while she’s in the tent. She’ll give you this odd necklace as a gift.
 
-Thieving Beggar https://retroachievements.org/achievement/404403
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457732.png"><big><pre>
+[Thieving Beggar (5)](https://retroachievements.org/achievement/404403)
+_Reach max friendship with Murrey_
+</pre></big>
 
 Moi-I mean Murrey is anywhere and everywhere. You’ll sometimes catch him begging for money between the bar and inn, but giving him money won’t boost friendship. He won’t accept anything while he’s begging.
 
@@ -1264,25 +1273,37 @@ To be friends with the local homeless gremlin, give him cooked dishes, wool and.
 
 Remember that the game is keeping track of Murrey’s hunger. Giving him gifts of food will reset this counter, which will make getting his thieving events and Daryl’s capturing events harder.
 
-Commuting Businessman https://retroachievements.org/achievement/404411
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457740.png"><big><pre>
+[Commuting Businessman (5)](https://retroachievements.org/achievement/404411)
+_Reach max friendship with Grant_
+</pre></big>
 
 Grant is difficult to befriend because of his schedule. He first appears in chapter 2 and is frequently away from the village. The only times you can catch him are early in the morning before he leaves for work and in the evening when he comes back home. He can sometimes be found at the Blue Bar or standing next to the river.
 
 Grant loves milk, goat milk, eggs and sashimi. One strategy I also had was opening the selling stall next to the Inner Inn in the morning as he walks by and selling him items at a discount. See the mini games section for more information on selling items.
 
-Bored Housewife https://retroachievements.org/achievement/404412
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457741.png"><big><pre>
+[Bored Housewife (5)](https://retroachievements.org/achievement/404412)
+_Reach max friendship with Samantha_
+</pre></big>
 
 Samantha can be hard to find, but she doesn’t leave the valley. She has a random, whimsical routine, like Nami. If she’s not home, she could be at the inn, the villa and sometimes even visiting Galen at his home. Like her husband, Samantha is not around until chapter 2.
 
 Samantha is won over with flowers, milk and sashimi.
 
-City Tomboy https://retroachievements.org/achievement/404413
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457742.png"><big><pre>
+[City Tomboy (5)](https://retroachievements.org/achievement/404413)
+_Reach max friendship with Kate_
+</pre></big>
 
 Kate is Grant and Samantha’s daughter, therefore she also doesn’t appear until chapter 2. She’s often walking around outside and will be home in the evenings. Sometimes, she’s even visiting Hugh at his house.
 
 Kate loves flowers, coins, Moon Ores, cheese and curry.
 
-Serious Doctor https://retroachievements.org/achievement/404425
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457756.png"><big><pre>
+[Serious Doctor (5)](https://retroachievements.org/achievement/404425)
+_Reach max friendship with Hardy_
+</pre></big>
 
 Dr. Hardy can be seen visiting the valley in chapter 1 on days that Van arrives but he will move in permanently in chapter 2. He’ll take up residence in Galen and Nina’s former house across from the Blue Bar. He’ll often be at home or walking around. You can see him sometimes at the villa or standing next to Nina’s grave.
 
@@ -1295,13 +1316,19 @@ _Receive the Weird Sickle as a gift from Hardy_
 
 Raising Hardy’s friendship in chapter 1 is tough with how little you see him, but you are unable to trigger this until chapter 2. When Hardy has 70 or more in friendship, walk into his house and speak to him. You’ll get this tool and hope he remembered to sterilize it before giving it to you. Like the other gift tools, just shelve it.
 
-Furry Creature https://retroachievements.org/achievement/404426
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457757.png"><big><pre>
+[Furry Creature (5)](https://retroachievements.org/achievement/404426)
+_Reach max friendship with Mukumuku_
+</pre></big>
 
 I love Mukumuku. He’s just so adorable and fluffy. He only appears in winter near the spring in front of the sprites’ house, but he’s very easy to befriend. He’ll accept gifts any time you see him.
 
 Mukumuku likes fish, fodder and eggs. Mofaaaaaaaaa!
 
-Travelling Merchant https://retroachievements.org/achievement/404427
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457758.png"><big><pre>
+[Travelling Merchant (5)](https://retroachievements.org/achievement/404427)
+_Reach max friendship with Van_
+</pre></big>
 
 Van doesn’t live in the village, so you may think he’s hard to find. That’s mostly true. He will always come to Forget-Me-Not on the 3rd and 8th of every season to sell his wares and he will sometimes show up on other random days. You can’t give him gifts when he’s running his shop, but luckily you have other means of raising his friendship. Selling him items when he’s running his shop will offer small boosts. Van acts a bit weird when you run your shop and try to sell to him, but you’ll need to do this for another achievement. Having higher friendship with Van increases your ability to haggle with him, either buying or selling.
 
@@ -1311,7 +1338,10 @@ When gifting to him, you need to talk to him twice for him to accept anything. H
 
 Van likes curry, fossils, crystal ores, eggs, statues and coins.
 
-Favorite Son https://retroachievements.org/achievement/441053
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497864.png"><big><pre>
+[Favorite Son (5)](https://retroachievements.org/achievement/441053)
+_Reach max friendship with your child_
+</pre></big>
 
 It’s your child! You should know where he is at all times. If you don’t, what kind of dad are you? Your own little kiddo doesn't appear until chapter 2 after you and your wife get married.
 
