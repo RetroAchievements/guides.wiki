@@ -711,21 +711,35 @@ There’s not many missable cutscenes for chapter 3, but the bulk of your time d
 
 Let’s get started on the chapter 3 specific cutscenes.
 
-Son’s Treasure https://retroachievements.org/achievement/439332
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495323.png"><big><pre>
+[Son's Treasure (3)](https://retroachievements.org/achievement/439332)
+_Have your son show you their treasure_
+</pre></big>
 
 You may have noticed while the game was moving from chapter 2 to chapter 3 that your son got older. He now has his own room in the house with a door separating his room from the main room. All you need to do is walk into his room when he’s there to pop this. (He needs to be awake and not sleeping.) Friendship level, time, season and weather do not matter.
 
-Housewives Follow Up https://retroachievements.org/achievement/438411
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494404.png"><big><pre>
+[Housewives Follow-Up (3)](https://retroachievements.org/achievement/438411)
+_Eavesdrop on another meeting between Samantha and Chris_
+</pre></big>
 
 If you did NOT get the Housewives Meeting cutscene in chapter 2, this cannot be triggered.
 
 To see this, walk out of Dr. Hardy’s house once again between 4 PM and 7 PM.
 
-Not For Sale https://retroachievements.org/achievement/404435
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457766.png"><big><pre>
+[Not For Sale (3)](https://retroachievements.org/achievement/404435)
+_Witness Romana and Van discuss a painting_
+</pre></big>
 
 Although the achievement description says it can be triggered in chapter 2, this is false. You can only see this in chapter 3 and beyond. Season, date, time and friendship level do not matter for this one. You only need to walk into the Villa’s front room from outside when Romana, Van and Lumina are all inside. My advice is to follow Van around. If he goes into the Villa, follow him in. If nothing happens, it’s likely because either Romana or Lumina aren’t home. 
 
-That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement, Happy Harvesting. https://retroachievements.org/achievement/404445
+That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457776.png"><big><pre>
+[Happy Harvesting (5)](https://retroachievements.org/achievement/404445)
+_Complete Chapter 3_
+</pre></big>
 
 - [Synopsis](#synopsis) (Back to Top)
 
