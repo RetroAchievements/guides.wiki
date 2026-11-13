@@ -1266,6 +1266,8 @@ Muffy’s son likes eggs and milk, but as he gets older, his tastes will change.
 
 Nami’s son likes eggs, milk and seeds as a child and appreciates tomatoes and goat’s milk as a teenager and adult.
 
+- [Synopsis](#synopsis) (Back to Top)
+
 # Your House And Farm
 
 There’s quite a bit of achievements tied to your own farm and making into something special. And it all centers on your animals and crops. You’ll need some tools to make this farm something your dad would be proud of.
@@ -1492,6 +1494,8 @@ Blessing of Happiness https://retroachievements.org/achievement/404139
 
 This will automatically happen in summer of chapter 1. You’ll get the Blue Feather from the Harvest Sprites and you need this to marry one of the three girls. There’s no missing this one. Even if you’re sleeping during the time this will trigger, it will just occur when you wake up.
 
+- [Synopsis](#synopsis) (Back to Top)
+
 # Mini Games And Other Activities
 
 You’re probably wondering what else is there to do besides farm, raise a child and be friendly with people. There’s a few games to play, but it often involves an NPC being in the right place and you being there at the right time. There’s also some wild animals hanging around certain locations. In this section, I’ll be covering fishing, the games you can play and the dig site.
@@ -1602,6 +1606,8 @@ Once you have these items and have your stall open, wait for Van to start browsi
 I suspect having high friendship may better your chances as well so make sure you’re on good terms with him.
 
 Congrats, you’ve turned the tables on Van!
+
+- [Synopsis](#synopsis) (Back to Top)
 
 # Cooking And Ingredients
 
@@ -1981,6 +1987,8 @@ Recipe: Soup. Cook a turnip, carrot and a fish to make Fish Stew. Impress Takaku
 Super Secret Dish https://retroachievements.org/achievement/441118
 
 Recipe: Dessert. You only need a sweet potato for this one. Make it up, then show it to Takakura.
+
+- [Synopsis](#synopsis) (Back to Top)
 
 </body>
 </html>
