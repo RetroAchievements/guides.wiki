@@ -920,15 +920,21 @@ This one is also odd to trigger and it’s not marked on your calendar. In winte
 
 # Friendship
 
-In this section, I’ll cover all the friendship achievement requirements. This includes the achievements for receiving items from the NPCs after you befriend them. Tools, Ruby’s Spice and Cody’s art are cutscenes. The other items are not cutscenes and are triggered by talking to the NPC after enough friendship points are accumulated. All NPCs, save for one, can be seen throughout the game. Four will appear in chapter 2. Another one you see in chapter 1 will take up permanent residence in chapter 2. Only one in chapter 1 will vanish and there is no way she can come back.
+In this section, I’ll cover all the friendship achievement requirements. This includes the achievements for receiving items from the NPCs after you befriend them. Tools, Ruby’s Spice and Cody’s art are cutscenes. The other items are not cutscenes and are triggered by talking to the NPC after enough friendship points are accumulated. All NPCs, save for one, can be seen throughout the game. Five will appear in chapter 2. Another one you see in chapter 1 will take up permanent residence in chapter 2. Only one in chapter 1 will vanish and there is no way she can come back.
 
-Guiding Friend https://retroachievements.org/achievement/404448
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457734.png"><big><pre>
+[Guiding Friend (5)](https://retroachievements.org/achievement/404448)
+_Reach max friendship with Takakura_
+</pre></big>
 
 Takakura is your farmhand. He’s hard to find, but that’s mainly because he’s busy working for you. He’ll often be gone for most of the morning and leave for town before 6 AM. Try to catch him before he leaves or when he gets back in the afternoon to give him gifts. Takakura starts with high friendship already so getting him to 100 won’t take very long.
 
 Takakura enjoys cooked dishes, S rank milk, high quality cheese, high quality butter and bananas.
 
-Talkative Plant https://retroachievements.org/achievement/439927
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496129.png"><big><pre>
+[Talkative Plant (5)](https://retroachievements.org/achievement/439927)
+_Reach max friendship with Tartan_
+</pre></big>
 
 Tartan will only appear in chapter 2 after you fulfill certain criteria. If you got the Unusual Houseplant achievement, then you’re set.
 
@@ -940,7 +946,10 @@ Tartan doesn’t take gifts. The only way to boost his friendship is by talking 
 
 Boosting Tartan’s friendship is the key to several more achievements. See the farming and cooking sections for more details.
 
-Gentle Nature https://retroachievements.org/achievement/404140
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457570.png"><big><pre>
+[Gentle Nature (5)](https://retroachievements.org/achievement/404140)
+_Reach max friendship with Celia_
+</pre></big>
 
 Celia is easy to befriend, especially if you’re already trying to marry her. She’s typically hanging around Vesta’s farm but she’ll walk around the village a fair bit as well. She will always accept gifts.
 
@@ -1205,7 +1214,7 @@ Van likes curry, fossils, crystal ores, eggs, statues and coins.
 
 Favorite Son https://retroachievements.org/achievement/441053
 
-It’s your child! You should know where he is at all times. If you don’t, what kind of dad are you?
+It’s your child! You should know where he is at all times. If you don’t, what kind of dad are you? Your own little kiddo doesn't appear until chapter 2 after you and your wife get married.
 
 Your child can’t be given gifts when he’s a toddler, but thankfully he loves being carried. Talk to him until he asks you to ‘cawwy’ him and then pick him up. Put him down and talk to him again until he asks for carrying. This is a good way of boosting his friendship when he’s still young.
 
@@ -1443,7 +1452,7 @@ Blessing of Happiness https://retroachievements.org/achievement/404139
 
 This will automatically happen in summer of chapter 1. You’ll get the Blue Feather from the Harvest Sprites and you need this to marry one of the three girls. There’s no missing this one. Even if you’re sleeping during the time this will trigger, it will just occur when you wake up.
 
-Mini Games And Other Activities
+# Mini Games And Other Activities
 
 You’re probably wondering what else is there to do besides farm, raise a child and be friendly with people. There’s a few games to play, but it often involves an NPC being in the right place and you being there at the right time. There’s also some wild animals hanging around certain locations. In this section, I’ll be covering fishing, the games you can play and the dig site.
 
