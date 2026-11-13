@@ -955,67 +955,105 @@ Celia is easy to befriend, especially if you’re already trying to marry her. S
 
 She loves flowers and enjoys vegetables, eggs, Moon Ore and coins from the dig site.
 
-Lively Lady https://retroachievements.org/achievement/404401
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457730.png"><big><pre>
+[Lively Lady (5)](https://retroachievements.org/achievement/404401)
+_Reach max friendship with Muffy_
+</pre></big>
 
 Muffy is also easy to befriend. She’s usually at the Blue Bar but she does have times where she leaves the village and heads to town. It’s the easiest to give her gifts in the morning. Muffy will never accept gifts when she’s working behind the bar.
 
 Flowers are your way to her heart, but she also likes milk, Moon Ore and coins.
 
-Introvert Traveler https://retroachievements.org/achievement/404402
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457731.png"><big><pre>
+[Introvert Traveler (5)](https://retroachievements.org/achievement/404402)
+_Reach max friendship with Nami_
+</pre></big>
 
 Nami should be the first person you try to max out early because she’s the wife that will make getting (almost) all achievements in a single run the easiest. She’s the most difficult to find and the hardest to read (see her heart level). Nami will accept gifts any time.
 
 Nami likes fall flowers (Trick Blue and Gemsoil) and most things from the dig site. She doesn’t like any of the ores except Sugar Ore. Give her the creepy bones you dig up and she’ll be won over.
 
-Protective Farmer https://retroachievements.org/achievement/404141
+**NOTE:** If you do choose to not marry Nami, she will temporarily leave the Valley but she will return in an event (see chapter 2 walkthrough). This achievement is not missable if she isn't your wife.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457571.png"><big><pre>
+[Protective Farmer (5)](https://retroachievements.org/achievement/404141)
+_Reach max friendship with Vesta_
+</pre></big>
 
 Vesta can be gruff and rough, but you’ll be visiting her frequently if you want seeds and fertilizer for your farm. She’s pretty much always on her farm and doesn’t go too far. She won’t accept gifts if she’s crouching down and moving her hands around on the ground. Wait for her to stand up before giving her anything.
 
 Vesta likes flowers, Moon Ore, milk, Curry and Gratin.
 
-Funny Looking Find https://retroachievements.org/achievement/404866
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458072.png"><big><pre>
+[Funny Looking Find (3)](https://retroachievements.org/achievement/404866)
+_Receive the Weird Hoe as a gift from Vesta_
+</pre></big>
 
 To get this odd looking tool, you must befriend Vesta to 70 or more and walk into her warehouse/shed when she’s in there. Once you get it, store it. All gift tools are bugged and don’t function correctly. They’re meant to hit several tiles at once when used, but a programming error made it so each gifted tool only works on one tile at a time.
 
-Cynical Farmhand https://retroachievements.org/achievement/404142
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457572.png"><big><pre>
+[Cynical Farmhand (5)](https://retroachievements.org/achievement/404142)
+_Reach max friendship with Marlin_
+</pre></big>
 
 Marlin is such a grump, but he’s Vesta’s younger brother. As such, he lives and works on her farm, so you’ll be seeing him a lot when you go to buy seeds or see Celia. He will go to the Blue Bar sometimes for a drink now and then. Marlin will not accept gifts if his hands are in his pockets or if he’s squatting down.
 
 Marlin likes the medicines that Van sells in his shop, milk, eggs and cooked meals. If you marry Celia, he’ll be harder to win over, but it can be done.
 
-Proper Pianist https://retroachievements.org/achievement/404406
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457735.png"><big><pre>
+[Proper Pianist (5)](https://retroachievements.org/achievement/404406)
+_Reach max friendship with Lumina_
+</pre></big>
 
 Lumina isn’t available to marry in this version, but she can still be befriended. She’s often at home in Romana’s Villa, but she’ll go outside and walk around sometimes. Lumina won’t accept gifts while she’s playing the piano.
 
 Lumina likes strawberries, golden wool, eggs and flowers. She’s pretty easy to befriend.
 
-Musical Maestro https://retroachievements.org/achievement/404438
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457769.png"><big><pre>
+[Musical Maestro (3)](https://retroachievements.org/achievement/404438)
+_Receive the Music Sheet as a gift from Lumina_
+</pre></big>
 
 Lumina needs 75 or more in friendship. Enter her room when she’s there and talk to her. She will ask you about music and give you the music sheet.
 
-Faithful Servant https://retroachievements.org/achievement/404407
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457736.png"><big><pre>
+[Faithful Servant (5)](https://retroachievements.org/achievement/404407)
+_Reach max friendship with Sebastian_
+</pre></big>
 
 Sebastian is rather easy to impress and find. He never leaves the villa grounds and will always accept gifts.
 
 Give him butter, cheese, eggs, coins and milk to win him over.
 
-Cheerful Woman https://retroachievements.org/achievement/430887
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/486676.png"><big><pre>
+[Cheerful Woman (5)](https://retroachievements.org/achievement/430887)
+_Reach max friendship with Romana_
+</pre></big>
 
 Romana is one of the strangest characters. This woman NEVER seems to age. Whatever’s keeping her alive, she should put in a bottle and sell it. She’s pretty much always at her Villa and doesn’t leave the grounds. She will not accept gifts when she’s rocking in her chair in her room.
 
 Romana enjoys flowers, milk and oranges.
 
-Clean Closet https://retroachievements.org/achievement/430381
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485587.png"><big><pre>
+[Clean Closet (3)](https://retroachievements.org/achievement/430381)
+_Receive the Watering Can W as a gift from Romana_
+</pre></big>
 
 When Romana has 70 or more for friendship, walk into her room in the villa (under the stairs) while she’s there and she’ll gift you this useless watering can. (The tool is bugged and only holds enough water for one square at a time. Stick it on your shelf and don’t bother using it.)
 
-Carefree Confidence https://retroachievements.org/achievement/404423
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457754.png"><big><pre>
+[Carefree Confidence (5)](https://retroachievements.org/achievement/404423)
+_Reach max friendship with Rock_
+</pre></big>
 
-Ugh, Rock. Not my preferred guy in the valley. He sleeps in until late in the morning, but he’s fairly easy to find. He’ll just be wandering around, complaining there’s nothing to do. If you find Rock laying on his back at the beach, that’s about the only time he won’t accept gifts.
+Ugh, Rock. Not my preferred guy in the valley. He sleeps in until late in the morning, but he’s fairly easy to find. He’ll just be wandering around, complaining there’s nothing to do. He does seem to start with higher friendship than most NPCs so this shouldn't take too long. If you find Rock laying on his back at the beach, that’s about the only time he won’t accept gifts.
 
 Rock actually likes flowers and fodder, which is kind of funny. He also likes coins, human-shaped clay figures, cheese and butter.
 
-Respectful Cook https://retroachievements.org/achievement/404421
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457751.png"><big><pre>
+[Respectful Cook (5)](https://retroachievements.org/achievement/404421)
+_Reach max friendship with Ruby_
+</pre></big>
 
 Ruby is one NPC you absolutely will want to befriend as fast as possible. She’s easy to find, thankfully. You’ll often find her in or around the Inner Inn or maybe walking around the village. She has an odd quirk that makes you have to talk to her twice while holding something if you want to gift it to her.
 
