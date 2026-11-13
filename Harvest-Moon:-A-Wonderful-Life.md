@@ -368,6 +368,8 @@ Fun fact: in the Special Edition, this is actually Lumina’s first heart event.
 
 So with all this knowledge of chapter 1 out of the way and every missable achievement finished, what’s left? I recommend getting the funds to build the pond in chapter 1. If you have the money going, start buying tree seeds from Vesta’s farm and get them growing. The best spot to get them to grow is in the spot right next to your house. Fruit trees produce a lot of fruit during their season and you can turn that fruit into seeds to sell to Van for HUGE money. But most importantly, you’ll need to start building up your stock of fruits and vegetables for a very important function later: cooking and crop hybrids.
 
+Regarding hybrids, there are seasonal flowers available in this chapter. You can't make use of them yet but stockpiling them is crucial. Hoard the Happy Lamps in summer, Gemsoils in Fall and Upseeds in winter, then store them on your shelf.
+
 Unlike other Harvest Moon games, you don’t upgrade your own house with your money or tools. This happens automatically as you move from chapter to chapter. Once chapter 1 is finished, you’ll be married to your chosen wife (Nami), your house will be upgraded and you’ll have a fridge, bathroom and powder room added. The fridge is extra food storage.
 
 Once you finish Winter 10, you will get the first progression achievement. 
@@ -627,19 +629,31 @@ _Witness Daryl's study on consumer electronics recycling_
 
 Any season, any weather for this one. When Daryl has 90 or more friendship, walk into his lab one last time between 1 PM and 9 PM to witness this final cutscene on his experiments.
 
-Goodbye Murrey I https://retroachievements.org/achievement/439023
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494967.png"><big><pre>
+[Goodbye Murrey I (3)](https://retroachievements.org/achievement/439023)
+_Hear from Murrey that he has saved enough money to see his family_
+</pre></big>
 
-Starting in chapter 2, you’ll see Murrey begging for money near the bar. Offer to donate to him. Keep doing this for a few days. Once he’s saved up around 2000G, walk into your house’s main room between 2 PM and 6 PM (can be from the kitchen or outside). If you hear a knock, it’ll likely be Murrey, telling you he has enough money saved up to go home. He’ll give you something from the dig site as a gift for helping him get home and walk off. This event cannot be seen on day 10 of any season.
+All throughout the game, you’ll see Murrey begging for money near the bar or behind the Inn. Offer to donate to him. Keep doing this for a few days. Once he’s saved up around 2000G, walk into your house’s main room between 2 PM and 6 PM (can be from the kitchen or outside). If you hear a knock, it’ll likely be Murrey, telling you he has enough money saved up to go home. He’ll give you something from the dig site as a gift for helping him get home and walk off. This event cannot be seen on day 10 of any season.
 
-Goodbye Murrey II https://retroachievements.org/achievement/439024
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494968.png"><big><pre>
+[Goodbye Murrey II (3)](https://retroachievements.org/achievement/439024)
+_Hear from Murrey how he spent his money_
+</pre></big>
 
 Pranked. After the last cutscene, between 10 AM and 6 PM, walk into your house’s main room (from outside or the kitchen) and you’ll hear a knock. Turns out Murrey’s not going anywhere. This event cannot be seen on day 1 of any season.
 
-Early Worker https://retroachievements.org/achievement/434978
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490824.png"><big><pre>
+[Early Worker (3)](https://retroachievements.org/achievement/434978)
+_Receive the Alarm Clock as a gift from Grant_
+</pre></big>
 
 This can only be done in chapter 2 or 3. Grant doesn’t need any friendship for this. Walk into Grant and Samantha’s house whenever Grant is home. He’s usually around and up very early (5 AM) or home late at night. The alarm clock is helpful if you stay up too late and need to be awake at a certain time to trigger events. I don’t really use it, but it’s a nice option.
 
-Crops and the Trees https://retroachievements.org/achievement/438548
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494605.png"><big><pre>
+[Crops and the Trees (2)](https://retroachievements.org/achievement/438548)
+_Receive the Alarm Clock as a gift from Grant_
+</pre></big>
 
 While you can trigger this cutscene in chapter 1, you won’t want to do it at that point. Chapter 2 is your first chance to get this, but it can be done after chapter 2. Tree seeds are expensive and your limited funds will make it hard to get your own fruit orchard going. Trees also take a while to grow.
 
@@ -647,7 +661,12 @@ Once you have a tree set, plant a crop seed right next or diagonal to the tree. 
 
 Don’t worry. Your emulator isn’t broken. This game is full of busted text boxes. Thanks, Natsume.
 
-Unusual Houseplant https://retroachievements.org/achievement/439063
+**NOTE:** I tested it and this cutscene is possible to trigger when the tree isn't fully grown. So this will be easy to trigger as soon as you plant a tree.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495005.png"><big><pre>
+[Unusual Houseplant (3)](https://retroachievements.org/achievement/439063)
+_Meet Tartan in Takakura's house_
+</pre></big>
 
 While this can be triggered after chapter 2, I HIGHLY recommend getting this right away. The character introduced is extremely important for progressing and getting many achievements.
 
@@ -661,7 +680,14 @@ Congrats! That’s all the cutscenes that are either only in chapter 2 or you go
 
 By this point, I hope you’ve been building your farm up and started bonding with your family and friends. You should have your horse, a couple of cows, a sheep and the goat (no, not the GOAT...the animal) in your barn. For your chickens, if you had the pond built, you’ll also get ducks possibly hanging around. You might even get a new pet. Check the animal section to see more. Not to worry, the animal events aren’t missable. There is one achievement that can be missable concerning the animals. See the animals section for more information.
 
-Once you’ve got everything set and go to sleep on winter 10 of year 2, this chapter will finish and you’ll get the progression achievement Happy Birthday. https://retroachievements.org/achievement/404444
+Once you’ve got everything set and go to sleep on winter 10 of year 2, this chapter will finish and you’ll get the progression achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457775.png"><big><pre>
+[Happy Birthday (5)](https://retroachievements.org/achievement/404444)
+_Complete Chapter 2_
+</pre></big>
+
+- [Synopsis](#synopsis) (Back to Top)
 
 ## Chapter Three
 
@@ -701,6 +727,8 @@ Although the achievement description says it can be triggered in chapter 2, this
 
 That’s all the scenes for chapter 3. Once you sleep on winter 10 of year 3, you’ll earn the progression achievement, Happy Harvesting. https://retroachievements.org/achievement/404445
 
+- [Synopsis](#synopsis) (Back to Top)
+
 ## Chapter Four
 
 This chapter is shorter, at only 2 years. This is where you should be wrapping up any friendship achievements, cooking achievements and mini games, if you haven’t finished them up in chapter 3. You still have some time before the game ends, so make this count. Especially with the seasonal crops.
@@ -733,6 +761,8 @@ Stay at the digging site and get yourself a few new items for gifting or selling
 Make sure you focus heavily on stockpiling cooking ingredients and finalizing friendships. There’s not much time left to get all that done.
 
 When you’re all done chapter 4, you’ll get the progression achievement Happy Farm Life. https://retroachievements.org/achievement/404446
+
+- [Synopsis](#synopsis) (Back to Top)
 
 ## Chapter Five
 
@@ -772,6 +802,8 @@ This cannot be triggered in spring. When your son is home (and possibly your wif
 
 Once you’ve finished winter 10, you’ll earn the progression achievement To the Journey. https://retroachievements.org/achievement/404447
 
+- [Synopsis](#synopsis) (Back to Top)
+
 ## Chapter Six
 
 If you did not earn the following achievements, be prepared to reload or start over again:
@@ -800,7 +832,9 @@ When winter 10 is over, you’ll see the final scene and get the win condition a
 
 Congrats on getting the beat condition! If you’ve managed to get them all, then congrats! You’ve completed the set for Harvest Moon: A Wonderful Life!
 
-Festival Cutscenes
+- [Synopsis](#synopsis) (Back to Top)
+
+## Festival Cutscenes
 
 These four achievements can be won all throughout the game. Technically, they are missable as you need to go to a certain location at a certain time to see them. So if you completely avoid any of these scenes throughout the game, they just won’t happen and you won’t get the achievement.
 
@@ -822,7 +856,9 @@ Winter Festival https://retroachievements.org/achievement/436807
 
 This one is also odd to trigger and it’s not marked on your calendar. In winter, on any day between 5 – 10 (so days 1, 2, 3 and 4 don’t work), walk up to Gustafa’s door and interact with it between 7 PM and 11 PM on a clear day. 
 
-Friendship
+- [Synopsis](#synopsis) (Back to Top)
+
+# Friendship
 
 In this section, I’ll cover all the friendship achievement requirements. This includes the achievements for receiving items from the NPCs after you befriend them. Tools, Ruby’s Spice and Cody’s art are cutscenes. The other items are not cutscenes and are triggered by talking to the NPC after enough friendship points are accumulated. All NPCs, save for one, can be seen throughout the game. Four will appear in chapter 2. Another one you see in chapter 1 will take up permanent residence in chapter 2. Only one in chapter 1 will vanish and there is no way she can come back.
 
@@ -840,7 +876,7 @@ Tartan stays in Takakura’s house all day and never moves. The only time you ca
 
 Tartan doesn’t take gifts. The only way to boost his friendship is by talking to him...over and over and over. You can do this multiple times a day to max him out quickly. But keep something in mind: Tartan is the ONLY one with friendship decay. So if you’re trying to max him out, try doing it in one go. Maxing him out doesn’t stop the decay, however. But getting his level back up isn’t difficult. You just have to talk to him again. He loves to chat.
 
-NOTE: Tartan will say, “Ah that’s it for today. See you later.” at the end of all his dialogue boxes, but that doesn’t mean he’s done and dismissing you. You can keep talking to him as much as you want to keep him happy.
+**NOTE:** Tartan will say, “Ah that’s it for today. See you later.” at the end of all his dialogue boxes, but that doesn’t mean he’s done and dismissing you. You can keep talking to him as much as you want to keep him happy.
 
 Boosting Tartan’s friendship is the key to several more achievements. See the farming and cooking sections for more details.
 
