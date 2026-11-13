@@ -34,7 +34,8 @@ what can no longer be triggered after certain points of the game.</p>
 	- [Chapter Four](#chapter-four)
 	- [Chapter Five](#chapter-five)
 	- [Chapter Six](#chapter-six)
-
+	- [Festival Cutscenes](#festival-cutscenes)
+- [Friendship](#friendship)
 
 # Introduction
 
