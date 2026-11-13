@@ -1583,6 +1583,8 @@ This little dog likes to hang around outside the dig site on occasion. You can�
 
 However, keep something in mind. The achievement wants you to dig something up worth at least 70G. Unfortunately, none of the possible treasures in chapter 1 are worth that much. Your first chance at popping this will be in chapter 2. Check for the little dog and go digging when you see it. You need to dig up a horse statue and that will satisfy this achievement’s criteria. You’re not trying to get a bunch of items that are valued at 70G or more. You need one item that’s worth 70G.
 
+**NOTE:** For years, there was a rumor that you could receive this little chihuahua as a gift from Carter or Flora for helping them with their dig. Some older GameFAQs guides still say this. This rumor is _false._ The only pets you get in the game is your dog at the start and the cat Romana gives you. You cannot adopt any other animal as a pet in the game.
+
 Ancient Artifact C https://retroachievements.org/achievement/439052
 
 This first appears in chapter 1. There’s a few of these tablets that you can dig up. You can’t keep these tablets, but they do play a role. They’re all tied to achievements. It’s a good idea to go digging frequently to try and find them. If you’re going for Nami (and you really should be), it’s likely you’ll find this while digging up gifts for her.
