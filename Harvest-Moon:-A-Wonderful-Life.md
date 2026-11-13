@@ -12,13 +12,9 @@ Number 			of missable achievements | 33+*
 Does 			difficulty affect achievements? | N/A
 Set Developer | [Layton](https://retroachievements.org/user/Layton)
 Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64) 
-<p style="line-height: 100%; margin-bottom: 0in"><br/>
-</p>
-<p style="line-height: 100%; margin-bottom: 0in">*as of the time of
-writing, the set only lists 33 achievements as being missable. But
-there are much more that can be missed on a single playthrough. I
-will try to be as detailed and specific as possible when detailing
-what can no longer be triggered after certain points of the game.</p>
+
+*as of the time of writing, the set only lists 33 achievements as being missable. But there are much more that can be missed on a single playthrough. I will try to be as detailed and specific as possible when detailing what can no longer be triggered after certain points of the game.
+
 
 - [Synopsis](#synopsis)
 - [Introduction](#introduction)
@@ -866,7 +862,10 @@ If you still have some spare save files, keep one saved to spring 1, just in cas
 
 There’s only one cutscene that can happen in this chapter for an achievement. Make sure not to miss it.
 
-Not Any Younger https://retroachievements.org/achievement/439057
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495002.png"><big><pre>
+[Not Any Younger (5)](https://retroachievements.org/achievement/439057)
+_Let your son help you run your bath_
+</pre></big>
 
 You need to have seen the Bath Time cutscene back in chapter 2 for this one. You know, the scene where you give your son a bath? My, how times have changed.
 
@@ -887,21 +886,33 @@ Congrats on getting the beat condition! If you’ve managed to get them all, the
 
 These four achievements can be won all throughout the game. Technically, they are missable as you need to go to a certain location at a certain time to see them. So if you completely avoid any of these scenes throughout the game, they just won’t happen and you won’t get the achievement.
 
-Spring Festival https://retroachievements.org/achievement/404436
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457767.png"><big><pre>
+[Spring Festival (3)](https://retroachievements.org/achievement/404436)
+_Attend the New Year's Celebration_
+</pre></big>
 
 You cannot get this in chapter 1.
 
 On Spring 1, walk into Romana’s villa between 10 AM and 9 PM for a little happy time. This event Is marked on your calendar in your house.
 
-Summer Festival https://retroachievements.org/achievement/436798
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492777.png"><big><pre>
+[Summer Festival (3)](https://retroachievements.org/achievement/436798)
+_Attend the Summer Festival_
+</pre></big>
 
-This one is a little weird to trigger and it’s not marked on your calendar. In the summer season, on any day from 1 – 7 (so days 8, 9 and 10 don’t work), walk up to Gustafa’s door and interact with it between 10 AM and 6 PM. It needs to be a sunny day.
+This one is a little weird to trigger and it’s not marked on your calendar. In the summer season, on any day from 1 – 7 (so days 8, 9 and 10 don’t work), walk up to Gustafa’s door and interact with it between 10 AM and 6 PM. It needs to be a sunny day. You can get this in chapter 1.
 
-Fall Festival https://retroachievements.org/achievement/436808
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492779.png"><big><pre>
+[Fall Festival (3)](https://retroachievements.org/achievement/436808)
+_Attend the Harvest Festival_
+</pre></big>
 
 This one is possible to see in chapter 1. On Fall 5, walk into the Blue Bar between 12 PM and 10 PM. This event is marked on your calendar.
 
-Winter Festival https://retroachievements.org/achievement/436807
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492778.png"><big><pre>
+[Winter Festival (3)](https://retroachievements.org/achievement/436807)
+_Attend the Starry Night Festival_
+</pre></big>
 
 This one is also odd to trigger and it’s not marked on your calendar. In winter, on any day between 5 – 10 (so days 1, 2, 3 and 4 don’t work), walk up to Gustafa’s door and interact with it between 7 PM and 11 PM on a clear day. 
 
