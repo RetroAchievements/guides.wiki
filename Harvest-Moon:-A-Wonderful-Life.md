@@ -1180,45 +1180,62 @@ Give Nina flowers to make her a happy lady. She also likes milk, eggs and produc
 
 This is the only missable max friendship achievement.
 
-Free-Spirited Bard https://retroachievements.org/achievement/404417
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457746.png"><big><pre>
+[Free-Spirited Bard (5)](https://retroachievements.org/achievement/404417)
+_Reach max friendship with Gustafa_
+</pre></big>
 
 Gustafa isn’t quite as whimsical as Nami, but he doesn’t have much of a set schedule either. You’ll often find him around his yurt or walking around. You can only enter his yurt when he’s inside. Gustafa won’t accept gifts if he’s playing his lute on the ground.
 
 He likes Trick Blue flowers, milk, statues, bones, coins and crystal ores.
 
-Gustafa’s Beach Find https://retroachievements.org/achievement/404430
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457761.png"><big><pre>
+[Gustafa's Beach Find (3)](https://retroachievements.org/achievement/404430)
+_Receive the Strange Sickle as a gift from Gustafa_
+</pre></big>
 
 When Gustafa has 70 or more in friendship, enter his yurt when he’s home to trigger this cutscene. You’ll get yet another useless tool for the shelf.
 
-Drum of Travels https://retroachievements.org/achievement/404442
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457773.png"><big><pre>
+[Drum of Travels (3)](https://retroachievements.org/achievement/404442)
+_Receive the Tumtum as a gift from Gustafa_
+</pre></big>
 
 When Gustafa has 75 or more in friendship, enter his yurt and talk to him. He will give you some drums.
 
-Silent Artist https://retroachievements.org/achievement/404418
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457747.png"><big><pre>
+[Silent Artist (5)](https://retroachievements.org/achievement/404418)
+_Reach max friendship with Cody_
+</pre></big>
 
 Cody is really scary-looking with that steely glare he’s got going on. No wonder they altered his appearance in the remake. He’s usually in or around his small, trailer-like house past Daryl’s lab. Cody is hard to give gifts to because he won’t accept anything if his arms are folded. And his arms are folded a LOT. In the rare moments he’s walking around or standing with his arms to his side, you’ll be able to give him gifts.
 
 Cody likes eggs, crystal ores, bones and Trick Blue flowers.
 
-Art Piece https://retroachievements.org/achievement/410514
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/465036.png"><big><pre>
+[Art Piece (3)](https://retroachievements.org/achievement/410514)
+_Receive Cody's Art as a gift from Cody_
+</pre></big>
 
 When Cody has 70 or more in friendship, walk into his house. It must be chapter 4 or later to get this. You’ll be asked about getting some art from Cody and have the choice of displaying it in the main room or the master bedroom of your house. Pick whichever one you like.
 
-Fireworks Twin https://retroachievements.org/achievement/404419
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457748.png"><big><pre>
+[Fireworks Twin (5)](https://retroachievements.org/achievement/404419)
+_Reach max friendship with Kassey_
+</pre></big>
 
 Kassey is the twin with the blue overalls and a smiley face on his belly. He’ll often be walking around and you can see him at the Blue Bar in the evenings sometimes. The twins’ house is located past the Blue Bar. It looks like a water tower. He will not accept gifts when he’s at home, making fireworks.
 
 Kassey enjoys crystal ores, coins, flowers and salads.
 
-You can play a mini game with him when he’s at home. It won’t boost friendship, but you get that option when you can’t give him gifts. See the mini games section for more information.
-
-Pyrotechnic Craftsman https://retroachievements.org/achievement/404420
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457749.png"><big><pre>
+[Pyrotechnic Craftsman (5)](https://retroachievements.org/achievement/404420)
+_Reach max friendship with Patrick_
+</pre></big>
 
 Patrick is the twin with light green overalls and a flower on his belly. He seems to be at home more than his brother, which makes giving him gifts a bit harder. Like Kassey, Patrick won’t accept gifts if he’s sitting down at home, making fireworks. But he will occasionally go out for a walk and hang around at the Blue Bar in the evenings.
 
 Patrick likes cheese, eggs, crystal ores, coins, fish and soups.
-
-You can also play a mini game when he’s at home. It won’t boost friendship, but it’s something you can do when he won’t accept gifts. See the mini games section for more info.
 
 Seasoned Archaeologist https://retroachievements.org/achievement/404404
 
@@ -1232,7 +1249,10 @@ Flora is a little random. Sometimes she’ll be at the dig site, sometimes she w
 
 Flora likes cooked dishes, milk, eggs, fish, cheese, butter and crops. Despite her name, Flora does NOT like flowers, so don’t try gifting any to her.
 
-Cherished Necklace https://retroachievements.org/achievement/404440
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457771.png"><big><pre>
+[Cherished Necklace (3)](https://retroachievements.org/achievement/404440)
+_Receive the Necklace as a gift from Flora_
+</pre></big>
 
 When Flora has 75 or more in friendship, talk to her while she’s in the tent. She’ll give you this odd necklace as a gift.
 
@@ -1268,9 +1288,12 @@ Dr. Hardy can be seen visiting the valley in chapter 1 on days that Van arrives 
 
 Hardy enjoys fish, fish dishes, bones, coins and statues from the dig site.
 
-Surgical Scythe https://retroachievements.org/achievement/404431
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457762.png"><big><pre>
+[Surgical Scythe (3)](https://retroachievements.org/achievement/404431)
+_Receive the Weird Sickle as a gift from Hardy_
+</pre></big>
 
-Raising Hardy’s friendship in chapter 1 is tough with how little you see him. You’re more likely to see this in chapter 2 at the earliest. When Hardy has 70 or more in friendship, walk into his house and speak to him. You’ll get this tool and hope he remembered to sterilize it before giving it to you. Like the other gift tools, just shelve it.
+Raising Hardy’s friendship in chapter 1 is tough with how little you see him, but you are unable to trigger this until chapter 2. When Hardy has 70 or more in friendship, walk into his house and speak to him. You’ll get this tool and hope he remembered to sterilize it before giving it to you. Like the other gift tools, just shelve it.
 
 Furry Creature https://retroachievements.org/achievement/404426
 
