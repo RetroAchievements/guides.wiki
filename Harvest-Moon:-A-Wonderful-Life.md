@@ -652,7 +652,7 @@ This can only be done in chapter 2 or 3. Grant doesn’t need any friendship for
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494605.png"><big><pre>
 [Crops and the Trees (2)](https://retroachievements.org/achievement/438548)
-_Receive the Alarm Clock as a gift from Grant_
+_Get criticized by the mole cricket for your crop placement_
 </pre></big>
 
 While you can trigger this cutscene in chapter 1, you won’t want to do it at that point. Chapter 2 is your first chance to get this, but it can be done after chapter 2. Tree seeds are expensive and your limited funds will make it hard to get your own fruit orchard going. Trees also take a while to grow.
