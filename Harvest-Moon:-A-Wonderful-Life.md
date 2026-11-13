@@ -33,6 +33,8 @@ Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64)
 	- [Festival Cutscenes](#festival-cutscenes)
 - [Friendship](#friendship)
 - [Your House And Farm](#your-house-and-farm)
+- [Mini Games And Other Activities](#mini-games-and-other-activities)
+- [Cooking And Ingredients](#cooking-and-ingredients)
 
 # Introduction
 
