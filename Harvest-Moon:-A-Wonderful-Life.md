@@ -2422,10 +2422,18 @@ This was my first ever guide for RetroAchievements and I want to thank you for c
 
 A guide this massive was absolutely not possible to put together alone. There was so much to test and cross reference to make something this comprehensive. I have to give major thanks to Layton, not only for providing so much data that many guides don't have, but also for answering any questions I had when detailing cutscene requirements. 
 
-[Layton's Website](https://laytonloztew.neocities.org/harvestmoonawl) Which details all the recipes found in the game's data, including recipes other guides do not include.
-[Layton's Cutscene Spreadsheet](https://docs.google.com/spreadsheets/d/1yQfZQ5nwMXgfRcqJE53nE53XWqBcAN2ZQpRLM4FwpvA/edit?gid=1131824364#gid=1131824364) Which provided unseen details about events, including cutscenes that required to be triggered on certain dates. 
-[Fogu](https://fogu.com/hm/hmawl/) Which gave details about what villagers liked, a requirement for friendship achievements.
-[This Reddit Post](https://www.reddit.com/r/storyofseasons/comments/151l2ze/sos_awl_all_hybrids_and_rare_hybrids_improve/#lightbox) Which gave a much more definitive numbering system for the rare crops and rare trees that other guides numbered incorrectly. I used this with Layton's website to determine which rare crops worked for certain recipes necessary for achievements.
+* [Layton's Website](https://laytonloztew.neocities.org/harvestmoonawl) Which details all the recipes found in the game's data, including recipes other guides do not include.
+* [Layton's Cutscene Spreadsheet](https://docs.google.com/spreadsheets/d/1yQfZQ5nwMXgfRcqJE53nE53XWqBcAN2ZQpRLM4FwpvA/edit?gid=1131824364#gid=1131824364) Which provided unseen details about events, including cutscenes that required to be triggered on certain dates. 
+* [Fogu](https://fogu.com/hm/hmawl/) Which gave details about what villagers liked, a requirement for friendship achievements.
+* [This Reddit Post](https://www.reddit.com/r/storyofseasons/comments/151l2ze/sos_awl_all_hybrids_and_rare_hybrids_improve/#lightbox) Which gave a much more definitive numbering system for the rare crops and rare trees that other guides numbered incorrectly. I used this with Layton's website to determine which rare crops worked for certain recipes necessary for achievements.
+
+An extra thank you to everyone in the achievement comments that helped provide some extra information about certain cutscenes.
+
+And one last thank you to Sobou for giving me the encouragement and confidence to even write this in the first place.
+
+Happy Farming, players!
+
+- [Synopsis](#synopsis) (Back to Top)
 
 </body>
 </html>
