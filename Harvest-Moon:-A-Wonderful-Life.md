@@ -1398,7 +1398,7 @@ _Fill your child's toy box with toys_
 
 In chapter 2, Van will sell you some child toys that you can put in your kid’s toybox.
 
-There’s three toys in total: the blocks, a ball and a toy car. You need to buy all three and put them in your kiddo’s toybox for this achievement to trigger.
+There’s three toys in total: the blocks, a ball and a toy car. You need to buy all three and put them in your kiddo’s toybox for this achievement to trigger. The ball and blocks both cost 300G each while the toy car costs 450G.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457759.png"><big><pre>
 [No Refunds (3)](https://retroachievements.org/achievement/404428)
@@ -1467,6 +1467,8 @@ _Hybridize two hybrid crops or trees into a 3rd generation hybrid crop or tree_
 
 This is the same as the last achievement, except now you’re taking two second generation hybrids and combining them to make a third generation hybrid! These crops are only known as rare crops, but you get to name them yourself. Once again, I will only focus on hybrids you will need for achievements in this guide. The third generation crops are even more confusing and I’ve found that guides on the internet have not been reliable sources on figuring out what rare crop is what. This is especially important for cooking.
 
+Third generation crops have a huge variety of ways to make them, including combining existing hybrids in different orders. I will provide one possible method for the sake of giving a possibility for unlocking an achievement, but rest assured, there’s more than one way of making third generation hybrids. It’s honestly a mess and I’m hoping that providing at least one surefire method will save on time and frustration.
+
 Here is a list of all the necessary third generation hybrid. R.C stands for rare crop and R.T stands for rare tree.
 
 To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
@@ -1529,6 +1531,8 @@ R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach comb
 
 You get to name these crops yourself, but you only get 4 characters. I recommend simply naming them with the numbers they correspond to in this list. All these combinations were tested by me and all resulted in the exact crop that corresponded to recipes provided in the game’s code by Layton. I believe this is the single most comprehensive third generation hybrid crop list on the internet for this game. This list was put together from research across four different resources (Layton’s website, Fogu, GameFAQs and a picture guide for the Story of Seasons remake). Although there are a wide variety of combinations that will result in third generation crops, these combinations are guaranteed and will cut down on the stress and frustration of figuring out combinations from unreliable sources.
 
+**IMPORTANT:** if you try combining any of these hybrids and it fails, it could be because the game is expecting you to give the ingredients to Tartan in a specific order. For example, if you're making R.C 4, make sure to give him the Melotoma FIRST and the Berryber SECOND. Remember to always save when attempting hybrids. You don’t want it to fail and to lose valuable hybrids you spent time growing and making seeds of. I’ve done my best to try and list ingredients in the order the game expects to get hybrids.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495004.png"><big><pre>
 [Strange Shipping (5)](https://retroachievements.org/achievement/439061)
 _Receive the Crop Shipping Bin_
@@ -1536,7 +1540,7 @@ _Receive the Crop Shipping Bin_
 
 Oh crop shipping bin, my beloved, where have you been? In order to get this, you must show Takakura one of your third generation crops (not seeds). You’ll get a dialogue box that asks you if you want to show this to people in town. There isn’t an option to say no. Once you finish that, its just a waiting game until Takakura shows you the new shipping box.
 
-Important note: you CANNOT ship anything except your third generation crops in this. No regular crops like tomatoes or carrots can go in here, nor can your second generation crops like dhibes or tradys. Only the crops you can name can go in here. You’ll be needing your hybrids for recipes so it’s best to not focus too much on producing them for shipping. By the time you get to this point, it’s likely you won’t have too much time left.
+**Important note:** you CANNOT ship anything except your third generation crops in this. No regular crops like tomatoes or carrots can go in here, nor can your second generation crops like dhibes or tradys. Only the crops you can name can go in here. You’ll be needing your hybrids for recipes so it’s best to not focus too much on producing them for shipping. By the time you get to this point, it’s likely you won’t have too much time left.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495203.png"><big><pre>
 [A New Friend (3)](https://retroachievements.org/achievement/439228)
@@ -1685,25 +1689,40 @@ This will automatically happen in summer of chapter 1. You’ll get the Blue Fea
 
 You’re probably wondering what else is there to do besides farm, raise a child and be friendly with people. There’s a few games to play, but it often involves an NPC being in the right place and you being there at the right time. There’s also some wild animals hanging around certain locations. In this section, I’ll be covering fishing, the games you can play and the dig site.
 
-The four wild animals (owl, lizard, raccoon and turtle) are indicators that you’ll have a good chance of catching big fish that are more valuable. There isn’t any way to manipulate them into showing up, so just keep an eye out for them.
+The four wild animals (owl, lizard, raccoon and turtle) are indicators that you’ll have a good chance of catching big fish that are more valuable. There isn’t any way to manipulate them into showing up, so just keep an eye out for them. According to Layton, one animal will always be present and the game will reroll a new one each day.
 
-Stealthy Predator https://retroachievements.org/achievement/438537
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494562.png"><big><pre>
+[Stealthy Predator (3)](https://retroachievements.org/achievement/438537)
+_Catch a big fish from upstream while the lizard is present_
+</pre></big>
 
 If you see a huge lizard with a bandage on its leg near the waterfall, it’s time to go fishing! Use your rod and fish up some catches until you pull a big fish and this will pop.
 
-Sly Wanderer https://retroachievements.org/achievement/438538
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494563.png"><big><pre>
+[Sly Wanderer (3)](https://retroachievements.org/achievement/438538)
+_Catch a big fish from downstream while the raccoon is present_
+</pre></big>
 
-The raccoon will show up downstream, past the bridge. When you see this little critter, try your luck at fishing. Fish up a big one and this achievement is yours.
+The raccoon likes to hang around Vesta's farm. When you see this little critter, try your luck at fishing. Fish up a big one and this achievement is yours.
 
-Watching Eye https://retroachievements.org/achievement/438539
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494564.png"><big><pre>
+[Watching Eye (3)](https://retroachievements.org/achievement/438539)
+_Catch a big fish from the spring while the owl is present_
+</pre></big>
 
 The owl will perch on the tree the sprites have made their home in and gaze down at the goddess spring. It’ll keep watching you as you fish, so why not impress it by pulling up a big one?
 
-Sleeping Elder https://retroachievements.org/achievement/438540
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494565.png"><big><pre>
+[Sleeping Elder (3)](https://retroachievements.org/achievement/438540)
+_Catch a big fish from the swamp while the turtle is present_
+</pre></big>
 
 The turtle hangs around the small swamp near Cody’s place. When the turtle is hanging around, that’s a good sign the swamp’s got some big fish biting. Try to get one for yourself!
 
-Dig This, Chihuahua https://retroachievements.org/achievement/440311
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496691.png"><big><pre>
+[Dig This, Chihuahua (4)](https://retroachievements.org/achievement/440311)
+_Dig up an item from the excavation site worth at least 70G while the Chihuahua is present_
+</pre></big>
 
 This little dog likes to hang around outside the dig site on occasion. You can’t interact with it, but it’s a good sign when it’s there. Go digging and you’re sure to find some good treasure.
 
@@ -1711,23 +1730,38 @@ However, keep something in mind. The achievement wants you to dig something up w
 
 **NOTE:** For years, there was a rumor that you could receive this little chihuahua as a gift from Carter or Flora for helping them with their dig. Some older GameFAQs guides still say this. This rumor is _false._ The only pets you get in the game is your dog at the start and the cat Romana gives you. You cannot adopt any other animal as a pet in the game.
 
-Ancient Artifact C https://retroachievements.org/achievement/439052
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494997.png"><big><pre>
+[Ancient Artifact C (3)](https://retroachievements.org/achievement/439052)
+_Dig up Tablet C at the excavation site_
+</pre></big>
 
 This first appears in chapter 1. There’s a few of these tablets that you can dig up. You can’t keep these tablets, but they do play a role. They’re all tied to achievements. It’s a good idea to go digging frequently to try and find them. If you’re going for Nami (and you really should be), it’s likely you’ll find this while digging up gifts for her.
 
-Ancient Artifact D https://retroachievements.org/achievement/439053
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494998.png"><big><pre>
+[Ancient Artifact D (3)](https://retroachievements.org/achievement/439053)
+_Dig up Tablet D at the excavation site_
+</pre></big>
 
 Appears in chapter 2. The dig site has increased in size and so has the list of items you can find. This includes this tablet. Continuing to dig for items is still a good idea for increasing friendship with the NPCs as well as selling some for extra money.
 
-Ancient Artifact E https://retroachievements.org/achievement/439054
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494999.png"><big><pre>
+[Ancient Artifact E (3)](https://retroachievements.org/achievement/439054)
+_Dig up Tablet E at the excavation site_
+</pre></big>
 
 Appears starting in chapter 3. Another tablet to get from the dig site. Just keep at it and you’ll find it eventually.
 
-Ancient Artifact F https://retroachievements.org/achievement/439055
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495000.png"><big><pre>
+[Ancient Artifact F (3)](https://retroachievements.org/achievement/439055)
+_Dig up Tablet F at the excavation site_
+</pre></big>
 
 Appears starting in chapter 4. Yet another one. You know the drill.
 
-Ancient Artifact G https://retroachievements.org/achievement/439056
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495001.png"><big><pre>
+[Ancient Artifact G (3)](https://retroachievements.org/achievement/439056)
+_Dig up Tablet G at the excavation site_
+</pre></big>
 
 The last tablet. If you don’t get it in chapter 5, you can still get it in chapter 6.
 
@@ -1885,10 +1919,6 @@ To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a pota
 To make R.C 8, combine a Tomaca and a Cady. To make a Tomaca, combine a tomato and a carrot. To make a Cady, combine a carrot and turnip.
 
 To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
-
-IMPORTANT: if you try combining any of these hybrids and it fails, it could be because the game is expecting you to give the ingredients to Tartan in a specific order. Make sure to give him the Melotoma FIRST and the Berryber SECOND, for example. Remember to always save when attempting hybrids. You don’t want it to fail and to lose valuable hybrids you spent time growing and making seeds of. I’ve done my best to try and list ingredients in the order the game expects to get hybrids.
-
-Third generation crops have a huge variety of ways to make them, including combing existing hybrids in different orders. I will provide one possible method for the sake of giving a possibility for unlocking an achievement, but rest assured, there’s more than one way of making third generation hybrids. It’s honestly a mess and I’m hoping that providing at least one surefire method will save on time and frustration.
 
 Exquisite Soup https://retroachievements.org/achievement/430379
 
