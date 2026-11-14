@@ -2233,7 +2233,10 @@ R.T 5 is made by combining Appage and Lanmuge. Appage is made by combining an ap
 
 R.T 4 is made by combining Magenge and Lanmuge. Magenge is made by combining bananas and an orange. Lanmuge is made by combining an orange and a peach.
 
-Bowlin’ in the Kitchen https://retroachievements.org/achievement/441051
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497862.png"><big><pre>
+[Bowlin' in the Kitchen (3)](https://retroachievements.org/achievement/441051)
+_Cook a Bean Bowl or Mountain Bowl_
+</pre></big>
 
 Both are entree recipes.
 
@@ -2245,7 +2248,10 @@ To make a Bean Bowl, you only need R.C 7.
 
 To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
 
-Unreal Recipe https://retroachievements.org/achievement/441052
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497863.png"><big><pre>
+[Unreal Recipe (3)](https://retroachievements.org/achievement/441052)
+_Cook a Rootbaisse_
+</pre></big>
 
 Recipe: Entree. Make this with any root crop (turnips, carrots, Raditas, Tradys…) and R.C 23 OR R.C 24.
 
@@ -2253,49 +2259,82 @@ To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59
 
 To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
 
-Looks Real https://retroachievements.org/achievement/441097
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497893.png"><big><pre>
+[Looks Real (2)](https://retroachievements.org/achievement/441097)
+_Show Tim or Ruby an entree noted in the inn_
+</pre></big>
 
 Recipe: Entree. Made with a fish and butter. Show it to Tim or Ruby when it’s cooked.
 
-Male and Female https://retroachievements.org/achievement/441099
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497895.png"><big><pre>
+[Male and Female (2)](https://retroachievements.org/achievement/441099)
+_Show Nami or Rock an appetizer noted outside their rooms_
+</pre></big>
 
 Recipe: Hors d’oeuvres. Use a fish, then show it to Rock or Nami.
 
-Smells Like Wine https://retroachievements.org/achievement/441106
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497902.png"><big><pre>
+[Smells Like Wine (2)](https://retroachievements.org/achievement/441106)
+_Show Tim or Ruby a dessert noted outside the inn_
+</pre></big>
 
 Recipe: Dessert. The note says a carrot and a Gretoma, but it’s possible to use other crops for this. You can use a tomato and any second or third generation hybrid crop that grow on vines (not turnips or potatoes, for example). Mix it up and show it to Tim or Ruby.
 
-Dinner Collection https://retroachievements.org/achievement/441107
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497903.png"><big><pre>
+[Dinner Collection (2)](https://retroachievements.org/achievement/441107)
+_Show Tim or Ruby an easy-to-make salad noted in their kitchen_
+</pre></big>
 
 Recipe: Salad. Made with a tomato and a melon. Show it to Tim or Ruby when it’s made.
 
-Heavily Used https://retroachievements.org/achievement/441108
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497904.png"><big><pre>
+[Heavily Used (2)](https://retroachievements.org/achievement/441108)
+_Show Tim or Ruby an easy-to-make soup noted in their kitchen_
+</pre></big>
 
 Recipe: Soup. You likely made a few of these while trying to unlock more cooking methods. It’s just made with a sweet potato. Show it to Tim or Ruby for this achievement.
 
-Exotic Table https://retroachievements.org/achievement/441096
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497892.png"><big><pre>
+[Exotic Table (2)](https://retroachievements.org/achievement/441096)
+_Show Tim or Ruby a good soup noted in their room_
+</pre></big>
 
 Recipe: Soup. Make it with a turnip, a fish and a Bashota. Bashotas are made by combining a potato and a sweet potato. Make it up and show it to Tim or Ruby. Now you don’t need to break into their room. 
 
-Fruits and Vegetables https://retroachievements.org/achievement/441100
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497896.png"><big><pre>
+[Fruits and Vegetables (2)](https://retroachievements.org/achievement/441100)
+_Show Vesta or Marlin an entree noted in their house_
+</pre></big>
 
 THIS IS MISSABLE IF YOU LOSE THE RUBY SPICE.
 
 Recipe: Entree. Made with a potato, a carrot and Ruby Spice. Once it’s made, show it to Vesta or Marlin.
 
-Ice Maker https://retroachievements.org/achievement/441102
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497898.png"><big><pre>
+[Ice Maker (2)](https://retroachievements.org/achievement/441102)
+_Show Wally, Chris, or Hugh a delicious salad noted in their house_
+</pre></big>
 
 Recipe: Salad. Make it with an egg and two vegetables that grow on vines. Tomatoes would be your first choice. Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady are all acceptable for a third ingredient. Put it together, then show it to Wally, Chris or Hugh.
 
-Favorite Guitar https://retroachievements.org/achievement/441103
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497899.png"><big><pre>
+[Favorite Guitar (2)](https://retroachievements.org/achievement/441103)
+_Show Gustafa a salad noted in his hut_
+</pre></big>
 
 Recipe: Salad. Make it with a tomato and two of any fruits. Your abundance of tree fruit will help make this easy. Once it’s made, show it to Gustafa.
 
-Smiling Treat https://retroachievements.org/achievement/441104
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497900.png"><big><pre>
+[Smiling Treat (2)](https://retroachievements.org/achievement/441104)
+_Show Galen a good dessert noted in his house_
+</pre></big>
 
 Recipe: Dessert. Needs a tomato, milk and an egg. This recipe won’t appear until chapter 2, but it’s likely you won’t unlock dessert cooking until then anyway. Once you have it baked, show it to Galen.
 
-Formulaic Recipe https://retroachievements.org/achievement/441115
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497915.png"><big><pre>
+[Formuliac Recipe (2)](https://retroachievements.org/achievement/441115)
+_Show Daryl one of the desserts noted in this house_
+</pre></big>
 
 Recipe: Dessert. This is very easy. Simply use a Magenge to make Magenge Jam or a Phurum to make Phurum Jam.
 
@@ -2304,43 +2343,73 @@ To get Phurums, you need to make a hybrid of Peaches and Apples.
 
 Once you get a little jelly with it, show it to Daryl.
 
-Medical Notes https://retroachievements.org/achievement/441101
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497897.png"><big><pre>
+[Medical Notes (2)](https://retroachievements.org/achievement/441101)
+_Show Hardy an entree noted in his house_
+</pre></big>
 
 Recipe: Entree. One egg and butter is all you need to make an omelet. When it’s ready, show it to Hardy.
 
-Unforgettable Luncheon https://retroachievements.org/achievement/441105
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497901.png"><big><pre>
+[Unforgettable Luncheon (2)](https://retroachievements.org/achievement/441105)
+_Show Grant, Samantha, or Kate a delicious dessert noted in their house_
+</pre></big>
 
 Recipe: Dessert. Made with butter, milk and an egg. Whip it up and show it to Grant or Samantha or Kate.
 
-Study Note https://retroachievements.org/achievement/441098
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497894.png"><big><pre>
+[Study Note (2)](https://retroachievements.org/achievement/441098)
+_Show Grant, Samantha, or Kate a good hors d'oeuvre noted in their house_
+</pre></big>
 
 Recipe: Hors d’oeuvres. Combine a strawberry, butter and egg to make a strawberry pie. Not a dessert. Why. Anyway, show it to Grant, Samantha or Kate.
 
-Great Novel https://retroachievements.org/achievement/441112
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497909.png"><big><pre>
+[Great Novel (2)](https://retroachievements.org/achievement/441112)
+_Show Grant, Samantha, or Kate a very good dessert noted in their house_
+</pre></big>
 
 Recipe: Dessert. Put a carrot, milk and an egg together and you’ve got Carrot Cake. Show it to Grant, Samantha or Kate.
 
-Nice Painting https://retroachievements.org/achievement/441116
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497916.png"><big><pre>
+[Nice Painting (2)](https://retroachievements.org/achievement/441116)
+_Show Romana, Sebastian, or Lumina a dessert noted in their mansion_
+</pre></big>
 
 Recipe: Dessert. This is super easy. Combine any of your tree fruits to make this. Present it to Romana, Lumina or Sebastian for approval-er, an achievement.
 
-Maintained Plant https://retroachievements.org/achievement/441110
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497906.png"><big><pre>
+[Maintained Plant (2)](https://retroachievements.org/achievement/441110)
+_Show Romana, Sebastian, or Lumina a good appetizer noted in their mansion_
+</pre></big>
 
 Recipe: hors d’oeuvres. My own comment says the easiest way to make this is to use a tomato, a turnip and butter. Turnips being cheap and tomatoes growing in three seasons makes it easy to have plenty for this. Once they’ve sizzled, show it to Romana, Lumina or Sebastian.
 
-A Nice Building https://retroachievements.org/achievement/441109
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497905.png"><big><pre>
+[A Nice Building (2)](https://retroachievements.org/achievement/441109)
+_Show Sebastian a delicious and nutritious soup noted in his room_
+</pre></big>
 
 Recipe: Soup. Throw a carrot and a potato in a pot until it simmers, then show it to Sebastian.
 
-Clean Kitchen https://retroachievements.org/achievement/441111
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497907.png"><big><pre>
+[Clean Kitchen (2)](https://retroachievements.org/achievement/441111)
+_Show Takakura a sweet dessert noted in his house_
+</pre></big>
 
 Recipe: Dessert. Combine two fruits with milk for some tasty Fruit Juice. Any tree fruits will work, like apples and oranges. Show it to Takakura and maybe gift it to him if you’re feeling generous.
 
-Secret Dish https://retroachievements.org/achievement/441114
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497913.png"><big><pre>
+[Secret Dish (2)](https://retroachievements.org/achievement/441114)
+_Show Takakura his secret dish_
+</pre></big>
 
 Recipe: Soup. Cook a turnip, carrot and a fish to make Fish Stew. Impress Takakura with it when it’s ready.
 
-Super Secret Dish https://retroachievements.org/achievement/441118
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497918.png"><big><pre>
+[Super Secret Dish (2)](https://retroachievements.org/achievement/441118)
+_Show Takakura his other secret dish_
+</pre></big>
 
 Recipe: Dessert. You only need a sweet potato for this one. Make it up, then show it to Takakura.
 
