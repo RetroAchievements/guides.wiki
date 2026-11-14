@@ -2426,7 +2426,7 @@ A guide this massive was absolutely not possible to put together alone. There wa
 * [Layton's Cutscene Spreadsheet](https://docs.google.com/spreadsheets/d/1yQfZQ5nwMXgfRcqJE53nE53XWqBcAN2ZQpRLM4FwpvA/edit?gid=1131824364#gid=1131824364) Which provided unseen details about events, including cutscenes that required to be triggered on certain dates. 
 * [Fogu](https://fogu.com/hm/hmawl/) Which gave details about what villagers liked, a requirement for friendship achievements.
 * [This Reddit Post](https://www.reddit.com/r/storyofseasons/comments/151l2ze/sos_awl_all_hybrids_and_rare_hybrids_improve/#lightbox) Which gave a much more definitive numbering system for the rare crops and rare trees that other guides numbered incorrectly. I used this with Layton's website to determine which rare crops worked for certain recipes necessary for achievements.
-[Ranch Story](https://wiki.ranchstory.farm/index.php/Recipes_(Harvest_Moon:_A_Wonderful_Life)) Which detailed Takakura's secret dishes.
+* [Ranch Story](https://wiki.ranchstory.farm/index.php/Recipes_(Harvest_Moon:_A_Wonderful_Life)) Which detailed Takakura's secret dishes.
 
 An extra thank you to everyone in the achievement comments that helped provide some extra information about certain cutscenes.
 
