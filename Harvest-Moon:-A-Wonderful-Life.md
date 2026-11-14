@@ -772,9 +772,9 @@ Moving from chapter 3 into 4, you’ll notice your house has changed again. This
 _Encounter your son acting rebellious_
 </pre></big>
 
-There’s a couple of different ways to trigger this but you can only see it once. Either walk into your son’s room from the main room or the master bedroom. The time must be between 9 PM to 3 AM. In the game’s data, it’s listed as being between 0:00 – 3:00 and 21:00 – 24:00 so it’s likely taking the date change into account.
+There’s a couple of different ways to trigger this. Either walk into your son’s room from the main room or the master bedroom. The time must be between 9 PM to 3 AM. In the game’s data, it’s listed as being between 0:00 – 3:00 and 21:00 – 24:00 so it’s likely taking the date change into account.
 
-I think you need to have the teddy bear from Van to get this. You should have already bought it from Van in chapter 3 anyway.
+There's two scenes: one involving the teddy bear and one that doesn't. So the teddy bear from chapter 3 isn't a requirement. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/512997.png"><big><pre>
 [Flora's Story (10)](https://retroachievements.org/achievement/453407)
