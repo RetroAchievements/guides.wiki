@@ -17,6 +17,8 @@ Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64)
 
 **as of the time of writing, the set only lists 33 achievements as being missable. But there are much more that can be missed on a single playthrough. I will try to be as detailed and specific as possible when detailing what can no longer be triggered after certain points of the game.
 
+This guide does not list achievements in the order they appear on the set page. If you are looking for information about a specific achievement, use CTRL + F and type in the achievement name to be brought to it. This guide will cover ALL 230 achievements.
+
 
 - [Synopsis](#synopsis)
 - [Introduction](#introduction)
@@ -310,6 +312,8 @@ But I hope you were trying to raise friendship with everyone, not just Daryl. Th
 [Elderly Grandmother (5)](https://retroachievements.org/achievement/404415)
 _Reach max friendship with Nina_
 </pre></big>
+
+(This achievement is listed again in the Friendship section.)
 
 Nina won’t be around forever. Thankfully, this sweet old lady is very easy to befriend. Give her flowers and milk if you’re feeling generous. Nina starts with 80 in her friendship value so it won’t take too long to max her out.
 
@@ -1863,17 +1867,28 @@ As for your fridge, your wife and son may occasionally take some food from it fo
 
 Beyond that, you can’t use anything in your fridge while you’re cooking. The game will only check for ingredients in your rucksack. Your rucksack is a black hole of nigh on infinite space, so it’s just better and safer to keep your cooking ingredients in there. Especially your valuable hybrids and the Ruby Spice.
 
+Cooking uses three ingredients that will pull ingredients from an internal list for each recipe. If you see me listing a recipe with several ingredients with the word OR between them, it means you can use one or the other for that ingredient. Generally speaking, you can't use two of the same ingredient to make a recipe, even if the recipe wants two ingredients from the same list. (Example, you can't make curry with two carrots and Ruby's Spice. You need a potato.)
+
 Now let’s get cooking.
 
-Mineral Town Salad https://retroachievements.org/achievement/419838
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/474193.png"><big><pre>
+[Mineral Town Salad (3)](https://retroachievements.org/achievement/419838)
+_Cook a Marinade_
+</pre></big>
 
 Recipe: Salad. Made with a tomato OR a turnip, a Mugwort and any fish.
 
-How To Make https://retroachievements.org/achievement/441113
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497911.png"><big><pre>
+[How To Make (2)](https://retroachievements.org/achievement/441113)
+_Show Romana, Sebastian, or Lumina a salad noted in their kitchen_
+</pre></big>
 
 Take the Marinade you just made and show it to Romana, Sebastian or Lumina.
 
-Mineral Town Hors D’oeuvre https://retroachievements.org/achievement/419840
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/474195.png"><big><pre>
+[Mineral Town Hors D’oeuvre (3)](https://retroachievements.org/achievement/419840)
+_Cook Smooth Veggies_
+</pre></big>
 
 Recipe: hors d‘eouvres. Made with two of the following five ingredients: turnip, tataro, carrot, radita, cady (use two of these but don’t use two of the same ingredient) and a potato. The easiest way is to just use a turnip, a carrot and a potato.
 
@@ -1881,55 +1896,87 @@ Tataro is a hybrid made with carrots and potatoes.
 Radita is a hybrid made with potatoes and turnips.
 Cady is a hybrid made with carrots and turnips.
 
-Mineral Town Entree https://retroachievements.org/achievement/430377
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485583.png"><big><pre>
+[Mineral Town Entree (2)](https://retroachievements.org/achievement/430377)
+_Cook a Mushroom Gratin_
+</pre></big>
 
 Recipe: Entree. Made with a mushroom (you can forage these in fall), cheese OR butter OR milk and cheese OR butter OR milk (just don’t use two of the same thing).
 
-Famous Dish https://retroachievements.org/achievement/441117
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497917.png"><big><pre>
+[Famous Dish (2)](https://retroachievements.org/achievement/441117)
+_Show Takakura his famous dish_
+</pre></big>
 
 Takakura doesn’t make it very clear what his famous dish is and it’s one of those blink and you miss it dialogues. Take the mushroom gratin you just made and show it to him.
 
-Mineral Town Soup https://retroachievements.org/achievement/419839
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/474194.png"><big><pre>
+[Mineral Town Soup (3)](https://retroachievements.org/achievement/419839)
+_Cook a Stew_
+</pre></big>
 
 Recipe: Soup. Made with milk and a potato OR a tataro OR a carrot and a potato OR a tataro OR a carrot (don’t use two of the same ingredient). Easy to just use milk with a potato and carrot.
 
 Tataro is a hybrid made with carrots and potatoes.
 
-Mineral Town Soup II https://retroachievements.org/achievement/430214
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485468.png"><big><pre>
+[Mineral Town Soup II (2)](https://retroachievements.org/achievement/430214)
+_Cook a Potato Soup_
+</pre></big>
 
 Recipe: Soup. Made with a mushroom, a wild herb and a potato. If you’re foraging for mushrooms in fall, you can use a bracken to make this if you don’t have herbs from other seasons.
 
-Mineral Town Dessert https://retroachievements.org/achievement/419842
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/474197.png"><big><pre>
+[Mineral Town Dessert (3)](https://retroachievements.org/achievement/419842)
+_Cook a Sweet Potato_
+</pre></big>
 
 Recipe: Dessert. Made with a sweet potato, an egg and butter. Yeah, I don’t know why the dish is called that, either.
 
-Mineral Town Dessert II https://retroachievements.org/achievement/419841
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/474196.png"><big><pre>
+[Mineral Town Dessert II (3)](https://retroachievements.org/achievement/419841)
+_Bake a Strawberry Cake_
+</pre></big>
 
 Recipe: Dessert. Made with an egg, milk and a strawberry. Delicious.
 
-Mineral Town Dessert III https://retroachievements.org/achievement/430215
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485469.png"><big><pre>
+[Mineral Town Dessert III (2)](https://retroachievements.org/achievement/430215)
+_Bake a Peach Tart_
+</pre></big>
 
 Recipe: Dessert. Made with a peach, an egg and butter.
 
-Mineral Town Dessert IV https://retroachievements.org/achievement/430216
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485470.png"><big><pre>
+[Mineral Town Dessert IV (3)](https://retroachievements.org/achievement/430216)
+_Make Ice Cream_
+</pre></big>
 
 Recipe: Dessert. Made with Brown Milk and Star Milk. This is why I recommended getting a brown cow early on.
 
-Mineral Town Dessert V https://retroachievements.org/achievement/430219
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485473.png"><big><pre>
+[Mineral Town Dessert V (3)](https://retroachievements.org/achievement/430219)
+_Make a Rich Juice_
+</pre></big>
 
 Recipe: Dessert. Made with Star Milk, a strawberry OR a peach OR a banana and a strawberry OR a peach OR a banana (don’t use two of the same ingredients).
 
-Exquisite Salad https://retroachievements.org/achievement/430217
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485471.png"><big><pre>
+[Exquisite Salad (3)](https://retroachievements.org/achievement/430217)
+_Cook a Rare Salad_
+</pre></big>
 
 Recipe: Salad. The ingredients for this one are a huge list of rare crops. I would advise you to save before attempting this recipe. If you fail this, the ingredients will be lost and you’ll be stuck with a failed dish.
 
-One possible way to make this salad is to use a tomato, a Tomaca and “rare crop 2.” This was my method back in 2024.
+One possible way to make this salad is to use a tomato, a Tomaca and R.C 2. This was my method back in 2024. However, Layton's website lists that you can use two Rare Crops to make this, along with anything in the VEG 1 or VEG 2 list (see credits). 
 
 To make a Tomaca, combine a tomato and carrot.
 
 To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
 
 To make R.C 2, you need a Berrytoma and a Melober. To make a Berrytoma, combine a strawberry with a tomato. To make a Melober, combine a watermelon with a melon.
+
+To make R.C 3, you need a Trady and Tomaca. To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot.
 
 To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry.
 
@@ -1943,7 +1990,10 @@ To make R.C 8, combine a Tomaca and a Cady. To make a Tomaca, combine a tomato a
 
 To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
 
-Exquisite Soup https://retroachievements.org/achievement/430379
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485585.png"><big><pre>
+[Exquisite Soup (3)](https://retroachievements.org/achievement/430379)
+_Cook a Rare Stew_
+</pre></big>
 
 Recipe: Soup. This is another recipe that has a variety of rare crops you can use. According to the data Layton extracted, you can use Rare crops 1, 2, 4, 6 and 15. You need to use two of these and they cannot repeat. The third ingredient is milk.
 
@@ -1957,7 +2007,10 @@ To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot w
 
 To make R.C 15, you can combine a Cady and a Tataro. To make a Cady, combine a carrot and turnip. To make a Tataro, combine a potato and a carrot.
 
-Exquisite Dessert https://retroachievements.org/achievement/430218
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485472.png"><big><pre>
+[Exquisite Dessert (3)](https://retroachievements.org/achievement/430218)
+_Bake a Dhibe Cake_
+</pre></big>
 
 I already gave the recipe for this but let’s go over it again.
 
@@ -1965,21 +2018,29 @@ Recipe: Dessert. Use milk, an egg and a Dhibe.
 
 To make a Dhibe, combine a turnip and strawberry.
 
-Shining Salad https://retroachievements.org/achievement/430376
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485582.png"><big><pre>
+[Shining Salad (3)](https://retroachievements.org/achievement/430376)
+_Cook a Shiny Salad_
+</pre></big>
 
-Recipe: Salad. In 2024, I made this with an apple, a Gehju and R.C 18. R.C 18 looks like a light bulb. 
+Recipe: Salad. In 2024, I made this with an apple, a Gehju and R.C 18. R.C 18 looks like a red light bulb. 
 
 To make R.C 18, you need to combine a Melotoma and a Dhibe.
 
 To make a Melotoma, you need to combine a melon and a tomato.
 
-To make a Dhibe, you need to combine a turnip and a strawberry. (Dhibes can be used to make Dhibe cake as well and these sell for a lot of money.)
+To make a Dhibe, you need to combine a turnip and a strawberry.
 
 A Gehju is made by combining bananas with grapes.
 
-Dancin’ Desserts https://retroachievements.org/achievement/430378
+**NOTE:** It's possible to make this recipe with the other crops that look like light bulbs. I've just provided one way of making this.
 
-The Dancing Dessert is a dessert recipe while the Dancing Tempura is a hors ‘doeuvres recipe.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485584.png"><big><pre>
+[Dancin' Desserts (3)](https://retroachievements.org/achievement/430378)
+_Cook a Dancing Dessert or Dancing Tempura_
+</pre></big>
+
+The Dancing Dessert is a dessert recipe while the Dancing Tempura is a hors d'oeuvres recipe.
 
 The Dancing Dessert is easy. Any of the nine third generation tree crops (so R.T 1 – 9) can be used. Combine it with any of the first or second generation tree fruits and R.C 10 OR R.C 11 OR R.C 12 OR R.C 13.
 
@@ -1991,19 +2052,30 @@ To make R.C 12, combine a Dhilon and a Caberry. To get a Dhilon, combine a turni
 
 To make R.C 13, combine a Caberry and a Camelo. To get a Caberry, combine a carrot with a strawberry. To get a Camelo, combine a melon with a carrot.
 
+(These rare crops all resemble musical instruments.)
+
 Dancing Tempura is made with R.C 22 and two of the following: R.C 10, R.C 11, R.C 12 OR R.C 13 (don’t repeat ingredients).
 
 To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
 
-Homely Spirits https://retroachievements.org/achievement/430380
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485586.png"><big><pre>
+[Homely Spirits (3)](https://retroachievements.org/achievement/430380)
+_Make a Cocktail, Sweet Cocktail, Sour Cocktail, or Love Cocktail_
+</pre></big>
 
 The easiest recipe is the Love Cocktail for this one. Recipe: Dessert. Made with grapes and a watermelon.
 
-Mellow Chef https://retroachievements.org/achievement/441033
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497844.png"><big><pre>
+[Mellow Chef (3)](https://retroachievements.org/achievement/441033)
+_Cook a Mellow Salad_
+</pre></big>
 
 Recipe: Salad. Made with a Melotoma, a Dhilon and R.T 2. To make a Melotoma, combine a melon with a tomato. To get a Dhilon, combine a turnip with a melon. R.T 2 is made with a Gehju and Lanmuge. Gehjus are made by combining bananas and grapes. Lanmuges are made by combining a peach and orange.
 
-Picky Eater https://retroachievements.org/achievement/441034
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497845.png"><big><pre>
+[Picky Eater (3)](https://retroachievements.org/achievement/441034)
+_Cook Pickles or Good Pickles_
+</pre></big>
 
 The easiest recipe is Pickles. Make it with a Trady OR a Raury OR a Cady OR a Kandy with another one of the four ingredients without using the same ingredient. You can also use R.C 4 if you really want to.
 
@@ -2013,21 +2085,33 @@ To make R.C 14, combine a Kandy and a Tataro. To make a Kandy, combine a sweet p
 
 To make R.C 22, combine a Radita with a Cady. A Radita is made by combining a potato with a turnip. To make a Cady, combine a carrot and turnip.
 
-Is It A Good Idea To Cook This? https://retroachievements.org/achievement/441035
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497846.png"><big><pre>
+[Is It A Good Idea To Cook This? (3)](https://retroachievements.org/achievement/441035)
+_Cook Fried Nuts_
+</pre></big>
 
-Recipe: Hors d’oeurves. Make it with butter, any root vegetable (turnip is a good choice) and R.C 3. To make R.C 3, you need a Trady and Tomaca. To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot.
+Recipe: Hors d’oeurves. Make it with butter, any root vegetable (turnip is a good choice) and R.C 3. To make R.C 3, you need a Trady and Tomaca. To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tomato and a carrot. R.C 3 looks like a peanut.
 
-Pie Connoisseur https://retroachievements.org/achievement/441036
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497847.png"><big><pre>
+[Pie Connoisseur (3)](https://retroachievements.org/achievement/441036)
+_Cook a Melon Pie or Grape Pie_
+</pre></big>
 
 Recipe: Hors d’oeurves. Yeah, pie isn’t a dessert, I guess. Both recipes are almost the same. They both need an egg and butter. The final ingredient is grapes for a grape pie and melon for a melon pie. Take your pick.
 
-Red-Hot Fry https://retroachievements.org/achievement/441037
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497848.png"><big><pre>
+[Red-Hot Fry (3)](https://retroachievements.org/achievement/441037)
+_Cook a Mixed Fry or Red-Hot Pie_
+</pre></big>
 
 To make a Mixed Fry, make a hors d’oeuvres recipe with a fish, a wild plant and R.C 4 OR R.C 9. To make R.C 4, you need a Melotoma and a Berryber. To make a Melotoma, combine a melon with a tomato. To make a Berryber, combine a watermelon with a strawberry. To make R.C 9, combine a Tataro and Bashota. To make a Tataro, combine a carrot and a potato. To make a Bashota, combine a potato with a sweet potato.
 
 Red Hot Pie is another hors d’oeuvres recipe with an egg, butter and R.T 6. R.T 6 can be made by combining Gehju with Oraphu. Gehju is made by combining grapes with bananas. Oraphus are made by combining apples with oranges.
 
-Veggie Supreme https://retroachievements.org/achievement/441038
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497849.png"><big><pre>
+[Veggie Supreme (3)](https://retroachievements.org/achievement/441038)
+_Cook Mixed Veggies or a Veggie Burger_
+</pre></big>
 
 This was difficult to do initially because I could not find a recipe for a veggie burger anywhere in guides from GameFAQs, the wiki or Fogu. Layton had to help with this one back in 2024.
 
@@ -2035,13 +2119,19 @@ Veggie Burger is an entree recipe. It’s made with an egg, any type of vegetabl
 
 Mixed Veggies is an entree recipe. It calls for any type of vegetable (again, use a turnip), an egg and R.C 7. To make R.C 7, combine a Bashota with a Kandy. To make a Bashota, combine a potato with a sweet potato. To make a Kandy, combine a sweet potato with a turnip.
 
-Baked or Fried https://retroachievements.org/achievement/441039
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497850.png"><big><pre>
+[Baked or Fried (3)](https://retroachievements.org/achievement/441039)
+_Cook a Fried Tataro or Baked Tataro_
+</pre></big>
 
 Both these recipes are entree recipes and both are nearly identical. A Baked Tataro calls for an egg, a Tataro and either R.C 23 or R.C 24. To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59 AM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato. To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
 
 A Fried Tataro just needs a Tataro and either R.C 23 or R.C 24.
 
-Deluxe Juice https://retroachievements.org/achievement/441040
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497851.png"><big><pre>
+[Deluxe Juice (3)](https://retroachievements.org/achievement/441040)
+_Make a Juice DX or Good Juice_
+</pre></big>
 
 Recipe: Dessert for both.
 
@@ -2049,11 +2139,17 @@ A Good Juice calls for an orange OR grapes OR an apple, a second generation crop
 
 A Juice DX is similar. It calls for an orange OR grapes OR an apple, R.C 1 OR R.C 6 and a carrot.
 
-Frosty Treat https://retroachievements.org/achievement/441041
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497852.png"><big><pre>
+[Frosty Treat (3)](https://retroachievements.org/achievement/441041)
+_Make Kashry Ice Cream_
+</pre></big>
 
 Recipe: Dessert. Make it with star milk, brown milk and a Kashry. A Kashry is a hybrid made by combining a sweet potato with a watermelon.
 
-Curry Delight https://retroachievements.org/achievement/441042
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497853.png"><big><pre>
+[Curry Delight (3)](https://retroachievements.org/achievement/441042)
+_Cook a Hot Curry or Mushroom Curry_
+</pre></big>
 
 THIS IS MISSABLE IF YOU LOSE THE RUBY SPICE.
 
@@ -2063,13 +2159,21 @@ Hot Curry is an entree recipe. It’s made with the Ruby Spice, R.C 11 and a pot
 
 To make a Tataro, combine a carrot and a potato. To make R.C 11, combine a Dhilon and a Dhibe. To get a Dhilon, combine a turnip with a melon. To get a Dhibe, combine a turnip and a strawberry.
 
-Short and Sweet https://retroachievements.org/achievement/441043
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497854.png"><big><pre>
+[Short and Sweet (3)](https://retroachievements.org/achievement/441043)
+_Cook a Pulp Tart or Short Tart_
+</pre></big>
 
 Both of these recipes are desserts. Both need an egg and butter. The Pulp Tart needs R.T 1 and the Short Tart needs R.T 8.
 
-R.T 1 requires Phurum and Phuju to be combined. Phurum is made by combining an apple and a peach. Phuju is made by combining apple and grapes. R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach combined. Orahge needs grapes and an orange combined.
+R.T 1 requires Phurum and Phuju to be combined. Phurum is made by combining an apple and a peach. Phuju is made by combining apple and grapes. 
 
-Pasta Lover https://retroachievements.org/achievement/441044
+R.T 8 needs Jurum and Orahge to be combined. Jurum needs grapes and a peach combined. Orahge needs grapes and an orange combined.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497855.png"><big><pre>
+[Pasta Lover (3)](https://retroachievements.org/achievement/441044)
+_Cook a Veggie Pasta or Mushroom Pasta_
+</pre></big>
 
 Both recipes are entrees.
 
@@ -2077,7 +2181,10 @@ A veggie pasta is made with a Mugwort (wild herb found in spring), a tomato and 
 
 A mushroom pasta is made with a wild mushroom, a Cady and R.C 14. To make a Cady, combine a carrot and a turnip.
 
-Adults Only https://retroachievements.org/achievement/441045
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497856.png"><big><pre>
+[Adults Only (3)](https://retroachievements.org/achievement/441045)
+_Cook an Adult Salad or Fish Set_
+</pre></big>
 
 Both recipes are entrees.
 
@@ -2089,7 +2196,10 @@ To make R.C 23, combine a Dhilon and a Yamato between the hours of 6 PM and 5:59
 
 To make R.C 24, combine a Dhilon and a Yamato between the hours of 6 AM and 5:59 PM. To get a Dhilon, combine a turnip with a melon. To get a Yamato, combine a sweet potato with a tomato.
 
-Red Treat https://retroachievements.org/achievement/441046
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497857.png"><big><pre>
+[Red Treat (3)](https://retroachievements.org/achievement/441046)
+_Cook a Red Salad or Red Veggie_
+</pre></big>
 
 Both recipes are salads.
 
@@ -2099,15 +2209,21 @@ To make a Trady, combine a tomato with a turnip. To make a Tomaca, combine a tom
 
 The Red Veggie uses two of the five ingredients above and also calls for R.C 18. To make R.C 18, you need to combine a Melotoma and a Dhibe. To make a Melotoma, you need to combine a melon and a tomato. To make a Dhibe, you need to combine a turnip and a strawberry.
 
-Ready for Battle https://retroachievements.org/achievement/441049
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497860.png"><big><pre>
+[Ready for Battle (3)](https://retroachievements.org/achievement/441049)
+_Make a Battle Juice_
+</pre></big>
 
-Recipe: Dessert. If you use the wrong hybrid crop, you’ll just make Veggie Juice instead. This is made with a carrot, a second generation vegetable (Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady) and R.C1 OR R.C 6.
+Recipe: Dessert. If you use the wrong hybrid crop, you’ll just make Veggie Juice instead. This is made with a carrot, a second generation vegetable (Berrytoma, Cabber, Cabbery, Camelo, Dhibe, Dhilon, Gretoma, Melotoma, Tomaca or Trady) and R.C 1 OR R.C 6.
 
 To make R.C 1, combine a Melober with a Raury. To make a Melober, combine a watermelon with a melon. To make a Raury, combine a watermelon with a turnip.
 
 To make R.C 6, combine a Cabber and a Cady. To make a Cabber, combine a carrot with a watermelon. To make a Cady, combine a carrot and turnip.
 
-Tropical Dessert https://retroachievements.org/achievement/441050
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497861.png"><big><pre>
+[Tropical Dessert (3)](https://retroachievements.org/achievement/441050)
+_Make a Tropical Punch_
+</pre></big>
 
 Recipe: Dessert. Made with R.T 7, R.T 5 and R.T 4.
 
