@@ -1396,7 +1396,7 @@ Appears in chapter 4. Buy it for 2000G. It has a recipe hidden inside it.
 _Buy the Teddy Bear from Van's shop_
 </pre></big>
 
-Daachan...what a mysterious thing. Buy this teddy bear from Van for 1200G in chapter 3. I believe he is a requirement for the Son’s Rebellion achievement in chapter 4.
+Daachan...what a mysterious thing. Buy this teddy bear from Van for 1200G in chapter 3.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496690.png"><big><pre>
 [Full of Toys (3)](https://retroachievements.org/achievement/440310)
