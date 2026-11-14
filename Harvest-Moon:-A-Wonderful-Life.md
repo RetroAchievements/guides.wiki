@@ -7,13 +7,15 @@
 Set 			Difficulty | 6
 -- | --
 Approximate 			time to master | 80+ 			hours
-Minimum 			numbers of playthroughs needed | 3
-Number 			of missable achievements | 33+*
+Minimum 			numbers of playthroughs needed | 1*
+Number 			of missable achievements | 33+**
 Does 			difficulty affect achievements? | N/A
 Set Developer | [Layton](https://retroachievements.org/user/Layton)
 Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64) 
 
-*as of the time of writing, the set only lists 33 achievements as being missable. But there are much more that can be missed on a single playthrough. I will try to be as detailed and specific as possible when detailing what can no longer be triggered after certain points of the game.
+*this set does require you to have a save file with a different wife to unlock certain achievements tied to cutscenes, but you are not required to play through to the end. It just requires some reloading. See Getting Started for more info.
+
+**as of the time of writing, the set only lists 33 achievements as being missable. But there are much more that can be missed on a single playthrough. I will try to be as detailed and specific as possible when detailing what can no longer be triggered after certain points of the game.
 
 
 - [Synopsis](#synopsis)
@@ -58,7 +60,7 @@ Slot A: Diary 1 (your main playthrough) and Diary 2 (branching point).
 
 Slot B: Diary 1 (bachelorette 1 you didn’t marry in your main playthrough) and Diary 2 (other bachelorette you didn’t marry)
 
-Keep your branching point until you’ve triggered all the cutscenes and proposal scenes for each girl. Once that’s handled, the real fun begins.
+Keep your branching point until you’ve triggered all the cutscenes and proposal scenes for each girl. Once that’s handled, the real fun begins and you'll be free to use the other files for saving and reloading in case you miss anything.
 
 # Walkthrough
 
@@ -1752,14 +1754,14 @@ _Dig up Tablet E at the excavation site_
 Appears starting in chapter 3. Another tablet to get from the dig site. Just keep at it and you’ll find it eventually.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495000.png"><big><pre>
-[Ancient Artifact F (3)](https://retroachievements.org/achievement/439055)
+[Ancient Artifact F (5)](https://retroachievements.org/achievement/439055)
 _Dig up Tablet F at the excavation site_
 </pre></big>
 
 Appears starting in chapter 4. Yet another one. You know the drill.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495001.png"><big><pre>
-[Ancient Artifact G (3)](https://retroachievements.org/achievement/439056)
+[Ancient Artifact G (10)](https://retroachievements.org/achievement/439056)
 _Dig up Tablet G at the excavation site_
 </pre></big>
 
@@ -1767,17 +1769,26 @@ The last tablet. If you don’t get it in chapter 5, you can still get it in cha
 
 You aren’t locked out of achievements if you don’t find the tablets. You can still find the previous chapters’ tablets in your current chapter. Meaning if you finished chapter 1 and didn’t find Tablet C, you can still find it and Tablet D in chapter 2. I don’t think it’s possible to ever get two tablets on a single run. Getting these tablets does require some luck so make it a point to go digging frequently.
 
-Captured Territory https://retroachievements.org/achievement/438811
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494749.png"><big><pre>
+[Captured Territory (3)](https://retroachievements.org/achievement/438811)
+_Win a game of Territory Capture against Kassey_
+</pre></big>
 
-Seized Territory https://retroachievements.org/achievement/438812
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494750.png"><big><pre>
+[Seized Territory (5)](https://retroachievements.org/achievement/438812)
+_Win a game of Territory Capture against Patrick_
+</pre></big>
 
 These two achievements are basically the same. You need to win a game against the twins to pop this. The games flow basically the same with one minor difference: Kassey always plays first when you play against him and Patrick always lets you go first. They’re both fairly aggressive players, too. Kassey isn’t home as much as his brother so getting the chance to play against him is a bit harder. To get started, head to the twins’ house. You can only enter when they’re home. Talk to one of them and they’ll ask if you came for a game. Say yes to get started.
 
-How to play: Territory Capture is a game where you and your opponent take turns putting lines down on the board. You are timed so you can’t take the time to stare and think about where to place them. Your aim is to place lines down in a way that you claim a bunch of triangles at once as yours. Your opponent is doing the same thing, trying to claim as many triangles as his own. The strategy comes from trying to close an area before your opponent can. If you manage to close an area while your opponents’ lines are inside, you’ll claim his lines for yourself and take the triangles as your own. However, you cannot close an area around your opponent’s closed area and claim his triangles as yours. Closed territory is considered safe.
+**How to play:** Territory Capture is a game where you and your opponent take turns putting lines down on the board. You are timed so you can’t take the time to stare and think about where to place them. Your aim is to place lines down in a way that you claim a bunch of triangles at once as yours. Your opponent is doing the same thing, trying to claim as many triangles as his own. The strategy comes from trying to close an area before your opponent can. If you manage to close an area while your opponents’ lines are inside, you’ll claim his lines for yourself and take the triangles as your own. However, you cannot close an area around your opponent’s closed area and claim his triangles as yours. Closed territory is considered safe.
 
 The twins can both be mean with this game. It’ll likely take you a few tries before you win. You can only play once per day, so if you lose, you may need to reload or simply try again on another day. Play aggressively, even if it means closing small areas quickly so your opponent can’t take them. You’ll eventually win against them.
 
-Eternally Thankful https://retroachievements.org/achievement/438810
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494748.png"><big><pre>
+[Eternally Thankful (5)](https://retroachievements.org/achievement/438810)
+_Successfully clean Nina's grave_
+</pre></big>
 
 This mini game is only available in chapter 2 and beyond. It’s also the only way to boost Galen’s friendship in chapter 2 when he stops accepting gifts. When you see Galen standing next to Nina’s grave, walk up to him and talk to him. He’ll ask you if you’d like to help keep Nina’s grave clean. Say yes to start the game.
 
@@ -1785,27 +1796,39 @@ How to play: This is honestly really hard. You only have a minute to clean the w
 
 Like Territory Capture, you only get one chance per day. If you don’t succeed, you’ll have to reload or try again on another day.
 
-Novice Drinker https://retroachievements.org/achievement/439586
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495605.png"><big><pre>
+[Novice Drinker (3)](https://retroachievements.org/achievement/439586)
+_Win a milk drinking contest against Grant_
+</pre></big>
 
 This will probably be hard to instigate but the easiest to win. You need to find Grant at the Inner Inn in the main room. Talk to him and he’ll ask you about doing a milk drinking contest against him. The hard part will be getting him to show up.
 
 How to play: This is just a button masher. Press the A button over and over until time is up. Grant is the weakest of the three at this game, so this shouldn’t be too challenging.
 
-Intermediate Drinker https://retroachievements.org/achievement/439333
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495324.png"><big><pre>
+[Intermediate Drinker (4)](https://retroachievements.org/achievement/439333)
+_Win a milk drinking contest against Rock_
+</pre></big>
 
 Same as before, except now you’re going up against Rock. I think you need to have beaten Grant first for this to be possible. Rock also needs to be on the first floor and not in his room.
 
 How to play: Mash the button. Mash it harder than when you played against Grant.
 
-Expert Drinker https://retroachievements.org/achievement/439335
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495326.png"><big><pre>
+[Expert Drinker (5)](https://retroachievements.org/achievement/439335)
+_Win a milk drinking contest against Hugh_
+</pre></big>
 
 Same as the last two, except now you’re going up against Hugh as an adult. And he is no pushover. Watch Hugh outside in the morning. If he walks into the Inner Inn, there’s your chance.
 
 How to play: Mash. Like. Your. Life. Depends. On. It.
 
-Important note: If any of the three milk drinking achievements give you trouble (you’re not a great button masher or maybe you have a condition that makes this impossible or painful), you can use Dolphin’s turbo button to get through this. It was impossible for me to do this on my own power, thanks to tendinitis. Dolphin undergoes a lot of updates that change the turbo settings. Your best bet to figure out what its current settings are would be to ask Google or check the Dolphin wiki.
+**Important note:** If any of the three milk drinking achievements give you trouble (you’re not a great button masher or maybe you have a condition that makes this impossible or painful), you can use Dolphin’s turbo button to get through this. It was impossible for me to do this on my own power, thanks to tendinitis. Dolphin undergoes a lot of updates that change the turbo settings. Your best bet to figure out what its current settings are would be to ask Google or check the Dolphin wiki.
 
-Tables Have Turned https://retroachievements.org/achievement/439967
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496318.png"><big><pre>
+[Tables Have Turned (10)](https://retroachievements.org/achievement/439967)
+_Sell an item to Van for 500 gold or more from your shop stall_
+</pre></big>
 
 Although selling stuff at your stall isn’t really a mini game, I’m including it here because I think there’s an element of strategy to it that requires some thinking and planning.
 
