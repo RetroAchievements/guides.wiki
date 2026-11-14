@@ -99,7 +99,7 @@ _Run into Celia as she is leaving Vesta's house_
 
 This seems to be listed as Celia’s first heart event. I don’t know why the previous one isn’t. This one doesn’t need friendship, but you should still be trying to win her over when trying to get this to trigger. Attempt to walk into Vesta’s house on a sunny day when Celia is inside anytime between 6 AM and 3 PM. She needs one red heart in her diary.
 
-If you’re trying to raise her heart level, reply with, “Fine,” “Come with me,” “Shall I go too?” and “I’m sorry.”
+If you’re trying to raise her heart level, reply with, “Come with me,” “Shall I go too?” and “I’m sorry.”
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458055.png"><big><pre>
 [Walk By The Spring (2)](https://retroachievements.org/achievement/404849)
