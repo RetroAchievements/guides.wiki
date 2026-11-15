@@ -16,7 +16,7 @@
 ***
 v1.0 - Full release!<br>
 
-**NOTE: This RAGuide was written before the achievements for the Chaos Musou Mode clears were demoted. The general tips for clearing Chaos still apply, but Legend Mode stages typically have gimmicks and/or alternate win conditions. 'Chaos Difficulty' will be renamed to 'Chaos Legend Mode' and tips will be provided for each stage.**
+**NOTE: This RAGuide was written before the achievements for the Chaos Musou Mode clears were demoted. The general tips for clearing Chaos still apply, but Legend Mode stages typically have gimmicks and/or alternate win conditions. 'Chaos Difficulty' will be renamed to 'Chaos Legend Mode' and tips will be provided for each stage. The achievements for stage events are now moved to their own section.**
 
 ***
 **Welcome to DYNASTY WARRIORS 5!** 
