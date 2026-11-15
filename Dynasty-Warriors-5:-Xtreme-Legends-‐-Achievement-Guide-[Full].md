@@ -1324,8 +1324,6 @@ I recommend picking a unit commander that has a chance to give you Leader skills
 
 <h2 id=MissionObjectives>VI: Mission Objectives</h2>
 
-_Note: The following tips and also notes for the objectives were written before the difficulty requirements were lowered, but this is still good info for the XL-Stages that still have to be done on Chaos. _
-
 ———<br>
 
 ### Musou/Free Mode Stages<br>
