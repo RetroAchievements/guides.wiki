@@ -1770,7 +1770,7 @@ To dock the second ship you must take the first ship’s shortcut to the west si
 
 **Notes:** You will spawn on the northwestern corner of the stage. You have to proceed to the bridge on the west side of the enemy camp, taking out all the Defense Captains without letting them see you by shooting them from a distance with your first person bow attack. Break the crates along the road to restock on ammo. You will fail the ambush if you get too close to an enemy or if you get spotted twice in a short time.
 
-This is an *extremely* annoying one because the Defense Captains will move around, despawn if they get too far away, and some of them are positioned very awkwardly. It’s **highly recommended** you equip a maxed out Huang’s Bow, and also Ice Arrows so that you can freeze the Defense Captains on hit and make them much easier to kill.
+This is an *extremely* annoying one because the Defense Captains will move around, despawn if they get too far away, and some of them are positioned very awkwardly -- _and_ you get spotted too many times, Cao Cao will catch onto your plan and spawn a rear guard, making the ambush impossible. It’s **highly recommended** you equip a maxed out Huang’s Bow, and also Ice Arrows so that you can freeze the Defense Captains on hit and make them much easier to kill.
 
 —
 
@@ -1981,7 +1981,7 @@ Make sure you keep track of where everyone is, and take paths around them if you
 
 —
 
-<img width="64" height="64" alt="Battle of Yang Ping Gate - Chaos" src="https://github.com/user-attachments/assets/f97cb336-7c9a-42bf-a6c2-2c2b5c620595" />
+<img width="64" height="64" alt="Battle of Yang Ping Gate - Chaos" src="https://github.com/user-attachments/assets/f97cb336-7c9a-42bf-a6c2-2c2b5c620595" /><br>
 ***Battle of Yang Ping Gate***<br>
 
 **Notes:** Play as Zhang He or Cao Cao. Most of the enemy units in this stage have low morale, so really it's better to make a beeline for the statues so you can destroy them and spawn the stairs for your army to progress. Zhang Lu will also disappear each time you do this. You may want to double back to the start of the stage and kill the high morale units once they start to creep up on you.
@@ -2028,7 +2028,7 @@ Zhuge Liang will spawn at the southwest corner later. Once you take care of him 
 ***Battle of Shi Ting*** <br>
 <sub>Battle of Shitting. Hardy har.</sub><br>
 
-**Notes:**   You should play as either Lu Xun or Sun Quan for this. I recommend Lu Xun for his fast horse attacks. Kill the two guys you spawn next to to max out Shangxiang's morale, capture the northeast base afterwards, then go to Sun Quan and make sure he doesn't die.  
+**Notes:** You should play as either Lu Xun or Sun Quan for this. I recommend Lu Xun for his fast horse attacks. Kill the two guys you spawn next to to max out Shangxiang's morale, capture the northeast base afterwards, then go to Sun Quan and make sure he doesn't die.  
   
 You'll likely fail the strategy since Shangxiang takes too long to do her job, but unlike other stages, failing the strategy here actually doesn't matter that much since it doesn't result in an enemy morale spike.
 
