@@ -1837,11 +1837,7 @@ This achievement can potentially be very frustrating since Dynasty Warriors isn�
 
 We have arrived at the ultimate challenge and what you did all that stat, 4th weapon, and item grinding for. Chaos throws much denser swarms of stronger and tankier enemies your way and makes them attack ruthlessly, enemy commanders are turbocharged to withstand as many hits as possible, and on top of all of that your methods for healing during the stage are limited. Supply bases and enemies will no longer drop health, and you will only rarely get drops of 50 HP from pots near checkpoints.
 
-Also, no interim saves. Hardcore users weep.
-
-There are achievements for completing every character’s Musou Mode and the much harder Legend Mode stages on Chaos, as well as completing certain objectives and triggering special stage events on Chaos. I will only go over the objectives and stage events.
-
-However, first I will provide some general tips on how to survive this difficulty.
+Also, no interim saves. Hardcore users weep. However, I will provide some general tips on how to survive this difficulty.
 
 ———<br>
 
