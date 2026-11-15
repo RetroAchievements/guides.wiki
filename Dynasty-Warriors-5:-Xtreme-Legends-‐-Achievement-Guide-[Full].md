@@ -1602,9 +1602,9 @@ Head to the third village afterwards and kill the final officer, and you should 
 
 <img width="64" height="64" alt="He Fei Castle - Rockslide Event" src="https://images-ext-1.discordapp.net/external/nbAlcmnP1PcxiAIf_ElJG-HW4bah_oYmjlm3Z3T8Vsk/https/media.retroachievements.org/Badge/428691.png?format=webp&quality=lossless" /><br>
 ***Open Sesame***
-* As Cao Pi or Zhen Ji with Wei forces, witness a rockslide reveal a path during the Battle of He Fei Castle on Normal or harder difficulty.<br>
+* As Cao Pi or Zhenji with Wei forces, witness a rockslide reveal a path during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
-**Notes:** Do not push too much, just up to Tashi Ci on the right side, and when the eastern reinforcement arrives per ship take care of them. Sun Shao should appear in the top left in the meanwhile, go back to the innermost part of the castle where he is, and a cutscene should play afterwards. instead of heading to Sun Shao now go to the area he came from, another ambush unit with Zhu Ran will appear, defeat him and a short cutscene with the rockslide will play.
+**Notes:** Do not push too much, just up to Taishi Ci on the right side. Sun Shao should appear in the top left of the stage when the Wu navy reinforcements arrive. Go back to the innermost part of the castle where he is, and a cutscene should play afterwards. Instead of heading to Sun Shao, go to the area he came from, and another ambush unit with Zhu Ran will appear. Defeat him and a short cutscene with the rockslide will play.
 
 —
 
@@ -1612,7 +1612,7 @@ Head to the third village afterwards and kill the final officer, and you should 
 ***Mysterious Sieger***
 * As Xu Zhu with Wei forces, confront and defeat Zuo Ci during the Battle of He Fei Castle on Normal or harder difficulty.<br>
 
-**Notes:** Zuo Ci will spawn a couple of minutes into the stage near your spawn location, and will begin chasing you down to attack you. It’s **highly recommended** you stay near the allied units so that you’re not potentially stranded with him and another officer, since unfortunately Xu Zhu’s slow speed and long windups make him a *very* bad matchup against even generic officers on Chaos, let alone Zuo Ci.
+**Notes:** Zuo Ci will spawn a couple of minutes into the stage near your spawn location, and will begin chasing you down to attack you. It’s **highly recommended** you stay near the allied units so that you’re not potentially stranded with him and another officer, since unfortunately Xu Zhu’s slow speed and long windups make him a *very* bad matchup against even generic officers, let alone Zuo Ci.
 
 —
 
@@ -1853,6 +1853,8 @@ However, first I will provide some general tips on how to survive this difficult
 
 2. **Your harness should be Shadow Harness.** This prevents you from getting knocked off of any mount by enemies or projectiles, making it extremely useful. Just be aware that your DPS is reduced massively while on horseback, even with horse stat buffs, so you’ll mostly be using this as a defensive tool against groups of enemies.
 
+Some stages can also be completely trivialised by the **Elephant Harness**, since their ramming attack launches all enemies and does good damage even on Chaos.
+
 3. **Always make sure you’re running a maxed out Tiger Amulet and Tortoise Amulet.** Tiger Amulet raises your Attack, and Tortoise Amulet is mandatory if you don’t want to die after only a few hits.
 
 4. **Arm Guards** is flat out essential for characters who have long startup delays on their charge attacks, like Cao Pi, Xu Zhu, and the Heavy 4th weapon users. 
@@ -1881,7 +1883,178 @@ However, first I will provide some general tips on how to survive this difficult
 
 4. **Keep away from archer towers.** No, I don’t mean the archers. I mean the towers themselves. If you knock one down and get trapped underneath it when it falls, **you will lose half your HP**. It’s easy to do this accidentally because they are *everywhere* in camps. It’s best to knock them down beforehand if you know you’re going to be fighting an officer or a group of enemies near one.
 
-5. **Do not solo unless it’s necessary.** You will very quickly get swept if you do this on high difficulty stages, especially if there’s more than one officer. Always make sure there are allies nearby that you can use as buffers or as support, and secure checkpoints whenever you see them nearby. There are exceptions where you are expected to solo like in Guan Yu’s Escape and Trials of Sun Ce; in those cases you should take things slowly and not rush into the fray.
+5. **Do not solo unless it’s necessary.** You will very quickly get swept if you do this on high difficulty stages, especially if there’s more than one officer. Always make sure there are allies nearby that you can use as buffers or as support, and secure checkpoints whenever you see them nearby.
+
+———<br>
+
+<img width="64" height="64" alt="Struggle for the Book - Chaos" src="https://github.com/user-attachments/assets/e4354478-9920-4e9b-88fe-6e3227b9f349" />
+***Struggle for the Book***<br>
+
+**Notes:** Zuo Ci is your best bet here. His moveset is much better than Pang Tong and Zhang Jiao's it's not even funny. I highly recommend the Shadow Harness so that you can camp on the elephant mount you find inside the castle. It makes you immune to the poison mist, geysers, and tornadoes, and does a good bit of damage to enemies just by ramming into them.  
+  
+Always keep on the move because phantom warriors will be stalking you throughout the stage and will make your life hell.
+
+—
+
+<img width="64" height="64" alt="Rescue at Lou Sang Village - Chaos" src="https://github.com/user-attachments/assets/a233f807-542f-47f1-ae01-5e0a28b1018b" />
+***Rescue at Lou Sang Village***<br>
+
+**Notes:** I recommend Liu Bei for his overall excellent moveset and also so that you spawn next to the Village Elder, making it much easier to prevent him from dying.  
+  
+I highly recommend immediately going west or north to recruit Guan Yu or Zhang Fei to your posse. Them plus your bodyguard makes it easy for enemy officers to get ganged up on. You should also go and kill Zhang Liang as soon as possible to despawn the phantom soldiers that are stalking you.
+
+—
+
+<img width="64" height="64" alt="Ou Xings Rebellion - Chaos" src="https://github.com/user-attachments/assets/32cdbfd6-4516-469c-acc6-8d1cd09598b4" />
+***Ou Xing's Rebellion***<br>
+
+**Notes:** Sun Jian and Sun Ce's routes are fairly linear 'kill the units' affairs. **Do not play as Huang Gai.** His route ends with you having to solo everyone in the castle and his moveset sucks pretty bad. 
+
+Nothing much else to say, other than Ou Xing will attempt to flee the stage once you infiltrate the castle. Make sure you have your horse nearby; his escape point is deceptively close.
+
+—
+
+<img width="64" height="64" alt="The Ten Eunuchs&#39; Rebellion - Chaos" src="https://github.com/user-attachments/assets/74aa1c62-8c30-47db-baf4-cb0680c3857d" />
+***The Ten Eunuchs' Rebellion***<br>
+
+**Notes:** This stage is pure bedlam on Chaos. Tiny map, lots of officers that hit like trucks, and carriage defense on top of that.  
+  
+I recommend Yuan Shao for his crowd control capabilities. Make sure you let He Jin die so that the rest of the ally commanders spawn; the stage is pretty much impossible to clear without them. Camp at the southern exit so you can protect the carriage from rogue captains.
+
+—
+
+<img width="64" height="64" alt="Battle of Yan Province - Chaos" src="https://github.com/user-attachments/assets/3ff67bf9-5256-4b23-8fae-2802464f2993" />
+***Battle of Yan Province***<br>
+
+**Notes:** Haha, Lu Bu's C3 goes brrrrr
+
+—
+
+<img width="64" height="64" alt="Imperial Rescue - Chaos" src="https://github.com/user-attachments/assets/67dfa3ee-02ed-4c2c-8c11-ae634bb1b195" />
+***Imperial Rescue***<br>
+
+**Notes:** This is by far the worst Legend Mode stage in the game for Chaos difficulty. It's an escort mission (*gag*) and you have to kill at least two enraged commanders, one of which is Lu Bu. So yeah, not fun.  
+  
+If Yuan Shao and his gang appear and catch up to the carriage, your run is over, full stop. If *any* 8-star troops catch up to Cao Cao or the carriage, your run's over.  
+  
+My strategy:  
+  
+- Play as Xiahou Dun  
+  
+- Kill Guo Si as fast as possible and then go kill Li Jue. Afterwards, go back to where Guo Si was and kill Zhang Ji. Ignore his subofficers.  
+  
+- After killing both Guard Captains in the northeast area, go into the base south of you to kill Gao Shun and several hordes of Lu Bu troops. This will reduce his morale and raise yours, allowing your army to kill the roadblock troops offscreen.  
+  
+- Go southeast through the center of the map to kill the lines of Lu Bu troops to allow the carriage to pass through faster. Make sure you kill the Guard Captain here too.  
+  
+- Go into Lu Bu's base, kill the Guard Captain at the south, and start working on killing Lu Bu. Do this quickly; Yuan Shao will have appeared by now and will slowly start catching up to you from the northeast.  
+  
+- Once Lu Bu is dead, kill every troop in front of the carriage and make sure it gets to the gate.
+
+—
+
+<img width="64" height="64" alt="The Two Qiaos - Chaos" src="https://github.com/user-attachments/assets/5c7529f3-269e-4f12-9fe1-3156f4214880" />
+***The Two Qiaos***<br>
+
+**Notes:** Highly recommend Zhou Yu for this one. He has an excellent C5 juggle and musou that will burn through enemy healthbars with Fire Orb, plus a Fire AoE with his C1 and a projectile with his jump charge. You will need them for this stage since you'll be fighting 4 enraged full health officers *and* two enraged + musou rage commanders at the same time.  
+  
+Make sure you use your horse to push your bodyguard through the gate at the beginning, otherwise they'll be trapped at the start with no way to get to you.  
+  
+The final fight against the Qiaos is brutal. I suggest using your horse to nudge them against the walls. Prioritise killing Xiao first, she has very fast attacks and a periodic 2x attack buff, and she can oneshot you with her musou alone if you're not careful.
+
+—
+
+<img width="64" height="64" alt="Husbands and Wives - Chaos" src="https://github.com/user-attachments/assets/c6bfca4e-b176-4f67-ab72-b30f929f8492" />
+***Husbands and Wives***<br>
+
+**Notes:** I recommend Yueying for several reasons. She has very long reaching horse attacks and you can inflict Fire on an officer for a very long time with her C6. Once Zhuge Liang is fully powered up, he becomes an absolute unit that can solo the rest of the couples.  
+  
+Because this is Chaos, the other couples will at some point be defeated offscreen by the trials. If you complete the third trial while one of them is temporarily defeated, you won't have to fight them at all at the end. If you can time it right, Daqiao and Sun Ce are the best ones to do this to since their AoEs and Fire attacks can mess you up pretty badly even on a horse.  
+  
+Make sure you keep track of where everyone is, and take paths around them if you can. It won't be fun doing a trial and having to fight off two commanders at the same time.
+
+—
+
+<img width="64" height="64" alt="Battle of Ji Castle - Chaos" src="https://github.com/user-attachments/assets/6a5b8b36-16f5-4b4f-9ffc-830f80800fef" />
+***Battle of Ji Castle***<br>
+
+**Notes:** Ma Chao. Shadow Harness. Completely free.
+
+—
+
+<img width="64" height="64" alt="Battle of Jia Meng Gate - Chaos" src="https://github.com/user-attachments/assets/4a5d3ca0-2802-4d7d-a7a9-22afe51c9467" />
+***Battle of Jia Meng Gate***<br>
+
+**Notes:** Any character works for this. Ma Chao will cut down your frontline fast, and you will fail the stage if Liu Bei is killed, so you need to secure the southeast checkpoint and kill Ma Dai as soon as possible to set up the defection event. Meet Ma Chao at your base and defeat him three times and the defection should trigger, then it's just a matter of killing the commander afterwards.
+
+—
+
+<img width="64" height="64" alt="Battle of Yang Ping Gate - Chaos" src="https://github.com/user-attachments/assets/f97cb336-7c9a-42bf-a6c2-2c2b5c620595" />
+***Battle of Yang Ping Gate***<br>
+
+**Notes:** Play as Zhang He or Cao Cao. Most of the enemy units in this stage have low morale, so really it's better to make a beeline for the statues so you can destroy them and spawn the stairs for your army to progress. Zhang Lu will also disappear each time you do this. You may want to double back to the start of the stage and kill the high morale units once they start to creep up on you.
+
+—
+
+<img width="64" height="64" alt="Battle of Ru Xu Kou - Chaos" src="https://github.com/user-attachments/assets/98dbb0cd-61d4-4005-87d7-71f265ad962e" />
+***Battle of Ru Xu Kou***<br>
+
+**Notes:** Fairly easy if you know what to do.  Play as Zhou Tai, capture the base in front of you and kill Xu Huang, then go and kill Xiahou Dun at the far east since he will mow down your forces if ignored. Once you do that, camp in the center to prevent the Wei ship from spawning. This maxes out all your units' morale and you're free to camp on your horse and cut down everyone else.
+
+—
+
+<img width="64" height="64" alt="Battle of Han Shui - Chaos" src="https://github.com/user-attachments/assets/98f5dd6e-9071-4090-aa85-18c5f03084f4" />
+***Battle of Han Shui***<br>
+
+**Notes:** You can either go the fairly safe route with Zhao Yun, or brute force a clear with Huang Zhong.
+
+For Zhao Yun, you have to prevent a swarm of Task Leaders from getting past the bridge to prevent a massive morale decrease. You can easily do this by camping on the edge of the bridge with a horse and sidling from left to right while attacking.
+
+For Huang Zhong, don't even bother trying to do the successful ambush; it's actually nearly impossible to do on Chaos. You can just run to all of the enemy commanders and stunlock them from a distance with C1 spam.
+
+—
+
+<img width="64" height="64" alt="Battle of Mai Castle - Chaos" src="https://github.com/user-attachments/assets/095d9e94-3f42-43ae-9f6a-0a139f613465" />
+***Battle of Mai Castle***<br>
+
+**Notes:** Play as either Guan Yu or Guan Ping so that you have one less commander to defend. This is probably the second hardest Chaos stage in my opinion because there's no 'easy' way to do this. You're on a soft time limit to secure all the entry points; if Cao Ren appears early, the enemy will get a massive morale spike and you'll lose pretty much instantly.  
+  
+I ended up just using an elephant to brute force through everyone because of how tanky they are, plus you're soloing them, so that's not fun.
+
+—
+
+<img width="64" height="64" alt="Battle of Xin Castle - Chaos" src="https://github.com/user-attachments/assets/f1aa8a17-ddf0-4295-bd03-0c6877b0c223" />
+***Battle of Xin Castle***<br>
+
+**Notes:** Play as Cao Pi. By far your biggest priority is killing the guard captains at each of the entry points once they spawn. Kill the gate captain to open the defense base beforehand, and then rush to each of them and kill them. If you're fast enough, only Wei Yan will get through.  
+  
+Zhuge Liang will spawn at the southwest corner later. Once you take care of him the rest of your allies will focus on the objective.
+
+—
+
+<img width="64" height="64" alt="Battle of Shi Ting  - Chaos" src="https://github.com/user-attachments/assets/9236e53d-52c4-41d2-8ab3-8095123b71bb" />
+***Battle of Shi Ting*** 
+<sub>Battle of Shitting. Hardy har.</sub><br>
+
+**Notes:**   You should play as either Lu Xun or Sun Quan for this. I recommend Lu Xun for his fast horse attacks. Kill the two guys you spawn next to to max out Shangxiang's morale, capture the northeast base afterwards, then go to Sun Quan and make sure he doesn't die.  
+  
+You'll likely fail the strategy since Shangxiang takes too long to do her job, but unlike other stages, failing the strategy here actually doesn't matter that much since it doesn't result in an enemy morale spike.
+
+—
+
+<img width="64" height="64" alt="Battle of Mt  Qi - Chaos" src="https://github.com/user-attachments/assets/1798ee9b-4e98-4e77-a0c4-449d75b68815" />
+***Battle of Mt. Qi*** 
+
+**Notes:** There is a consistent strategy to guarantee that you don't get spotted by the task leaders. Go to the very southwest corner of the camp, and then go north against the wall until you get stopped by a jutting piece of landscape. You should be behind the first of a line of three circular huts. As long as you stand in front of the ladder and up against the wall, you'll never be found.  
+  
+Make sure you go to the center to kill Zhang He once he begins to move.
+
+—
+
+<img width="64" height="64" alt="Showdown at Nan Zhong - Chaos" src="https://github.com/user-attachments/assets/3a22c3bd-e488-4783-a641-e6d8196524aa" />
+***Showdown at Nan Zhong*** 
+
+**Notes:** Yeah I'm gonna be honest, I struggled way too hard to do this legitimately. Meng Huo and Zhurong just aren't good characters. I ended up using Shadow Harness, going to the northwest to get an elephant, and then went straight to Sima Yi and trampled him to death.
 
 ———<br>
 
