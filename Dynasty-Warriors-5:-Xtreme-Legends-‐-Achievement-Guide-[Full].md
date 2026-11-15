@@ -35,8 +35,9 @@ II: [4th Weapons](#4thWeapons)<br>
 III: [Challenge Mode](#ChallengeMode)<br>
 IV: [Xtreme Mode](#XtremeMode)<br>
 V: [Destiny Mode](#DestinyMode)<br>
-VI: [Mission Objectives](#ChaosDifficulty)<br>
-VII: [Miscellaneous Achievements](#Misc)<br>
+VI: [Mission Objectives](#MissionObjectives)<br>
+VII: [Chaos Legend Mode](#ChaosLegendMode)<br>
+VIII: [Miscellaneous Achievements](#Misc)<br>
 
 ***
 <h2 id=Preparation> Preparation: Game Setup + Leveling + Item and Weapon Grinding + Bodyguards</h2>
@@ -1321,57 +1322,9 @@ I recommend picking a unit commander that has a chance to give you Leader skills
 
 **Notes:** This requires you to defect twice. You have a chance of triggering a defection event by performing well in stages, and the unit commander you can defect to will be based on certain actions you took during that stage, ie. killing a lot of soldiers or burning a lot of bases. You cannot defect back to a previous kingdom that you betrayed.
 
-<h2 id=ChaosDifficulty>VI: Mission Objectives</h2>
+<h2 id=MissionObjectives>VI: Mission Objectives</h2>
 
 _Note: The following tips and also notes for the objectives were written before the difficulty requirements were lowered, but this is still good info for the XL-Stages that still have to be done on Chaos. _
-
-We have arrived at the ultimate challenge and what you did all that stat, 4th weapon, and item grinding for. Chaos throws much denser swarms of stronger and tankier enemies your way and makes them attack ruthlessly, enemy commanders are turbocharged to withstand as many hits as possible, and on top of all of that your methods for healing during the stage are limited. Supply bases and enemies will no longer drop health, and you will only rarely get drops of 50 HP from pots near checkpoints.
-
-Also, no interim saves. Hardcore users weep.
-
-There are achievements for completing every character’s Musou Mode and the much harder Legend Mode stages on Chaos, as well as completing certain objectives and triggering special stage events on Chaos. I will only go over the objectives and stage events.
-
-However, first I will provide some general tips on how to survive this difficulty.
-
-———<br>
-
-### Item Builds<br>
-
-———<br>
-
-1. **The Fire Orb is your main source of DPS.** Officers and commanders, especially on harder stages, will have an excessive amount of HP and Defense. Inflicting an enemy with Fire will ignore their Defense and reduce their HP at a continuous fast rate as long as they’re stunned or being juggled in the air.<br><br>This is why launch charge attacks are incredibly important to a character’s moveset, and why the easier you can theoretically trap the enemy in an infinite juggle, the easier a time you’ll have clearing Chaos with them.<br><br>If a character has a launch or stun that is naturally augmented with Fire, such as Gan Ning or Ling Tong, you may consider running another orb on them instead. The same goes for Huang Zhong if you decide to run Fire Arrows on him.
-
-2. **Your harness should be Shadow Harness.** This prevents you from getting knocked off of any mount by enemies or projectiles, making it extremely useful. Just be aware that your DPS is reduced massively while on horseback, even with horse stat buffs, so you’ll mostly be using this as a defensive tool against groups of enemies.
-
-3. **Always make sure you’re running a maxed out Tiger Amulet and Tortoise Amulet.** Tiger Amulet raises your Attack, and Tortoise Amulet is mandatory if you don’t want to die after only a few hits.
-
-4. **Arm Guards** is flat out essential for characters who have long startup delays on their charge attacks, like Cao Pi, Xu Zhu, and the Heavy 4th weapon users. 
-
-5. **Ginseng** is a useful item because it makes your Musou gauge fill more for each hit on an enemy. You will frequently be using your Musou as an emergency ‘get away from me’ button on Chaos.
-
-6. **Wind Scroll** is incredibly useful for most characters, since it expands the hitbox of your attacks and in some characters’ cases even allows them to circumvent an enemy’s guard and hit them with an AoE from the front, but it’s actually a hindrance for midrange melee movesets like Zhao Yun and Yueying. Wind Scroll will displace their launch attacks instead of expanding them, making them almost always whiff. It’s best to test it on each character first, and remove it if you find that your launch is missing a lot.
-
-7. With characters who do not get a Life boost from their 4th weapon, you may want to consider running a maxed out **Peacock Amulet**, especially if they need to play long and difficult stages like Wu Zhang Plains or He Fei Castle.
-
-8. **Dragon Arms** is a more niche item that is best used on characters that can combo its effect with their jump charge to give them a lot of mobility or coverage. Notable users of it include Yuan Shao (C1 > JC), Meng Huo (C1 > JC), Pang Tong (any > JC), and Huang Zhong (any > JC), but it’s best for you to experiment and see who it works best with.
-
-9. **Way of Musou** always makes your Musou the True Musou variant, and is particularly useful for characters whose True Musous gives their attacks Fire damage, large AoEs, and/or makes them invincible for a long time. There are characters like Zhurong whose normal Musou is flat out just better than their True Musou though, so only run this if you really depend on it, especially if that item slot is best used on something more important.
-
-———<br>
-
-### Tips and Warnings
-
-———<br>
-
-1. **Your bodyguard should be a Superior Fan user.** I mentioned this way back in the Preparation section and this is what it’s for.<br><br>Fan bodyguards are your only renewable source of healing on Chaos (Tribal Remedy doesn’t exist, shut up). If you’re standing next to them and they’re currently engaged in combat, they will have a chance to heal you for 50 HP. If you desperately need health, it’s best to find some enemy stragglers and guard against them for a bit to proc some heals. You could also run **Vampire Arms** and parry them if you’re a true gamer.<br><br>A nice bonus is if they have Wall and Heal to make them survive in the stage longer, and Fame to make raising morale easier.
-
-2. **Use the Morale system to your full advantage.** It’s simply way too risky to take on every enemy unit that you see, especially on higher difficulty stages. Instead, lower your enemies’ morale and raise your allies’ morale by getting KOs and fulfilling stage objectives, and when the ally’s morale is 2-3 stars higher than that of the unit they’re engaged with, simply leave that area and the ally will eventually defeat the enemy unit offscreen with barely any mess.<br><br>Note that **this doesn’t work** for enemy officers that are treated as ‘boss encounters’ (are given a small introductory cutscene when you approach them and are enraged). This also goes for the enemy commander. The most the allies can do to them offscreen is take out the enemies and guard unit around them, but this is still very useful because it allows you and your allies to pile onto them  uninterrupted and not give them any chances to recover.<br><br>That being said, you still want to take out reinforcement units if they spawn nearby with high morale and are approaching an allied unit, since they can quickly mow down your forces if ignored. 
-
-3. **Never loiter outside an enemy attack base.** Getting hit by one of their projectiles will shave off a massive chunk of your HP. If you’re engaged in a fight near one, make sure you run inside the base first so that you’re not at risk of getting hit. This also goes for running past or behind general stage hazards like boulders and arbalests.
-
-4. **Keep away from archer towers.** No, I don’t mean the archers. I mean the towers themselves. If you knock one down and get trapped underneath it when it falls, **you will lose half your HP**. It’s easy to do this accidentally because they are *everywhere* in camps. It’s best to knock them down beforehand if you know you’re going to be fighting an officer or a group of enemies near one.
-
-5. **Do not solo unless it’s necessary.** You will very quickly get swept if you do this on high difficulty stages, especially if there’s more than one officer. Always make sure there are allies nearby that you can use as buffers or as support, and secure checkpoints whenever you see them nearby. There are exceptions where you are expected to solo like in Guan Yu’s Escape and Trials of Sun Ce; in those cases you should take things slowly and not rush into the fray.
 
 ———<br>
 
@@ -1819,9 +1772,7 @@ To dock the second ship you must take the first ship’s shortcut to the west si
 
 **Notes:** You will spawn on the northwestern corner of the stage. You have to proceed to the bridge on the west side of the enemy camp, taking out all the Defense Captains without letting them see you by shooting them from a distance with your first person bow attack. Break the crates along the road to restock on ammo. You will fail the ambush if you get too close to an enemy or if you get spotted twice in a short time.
 
-This is an *extremely* annoying one because the Defense Captains will move around, despawn if they get too far away, and some of them are positioned very awkwardly. To make matters worse they all take at least three hits to kill on Chaos, making it easy to run out of ammo, and if you get spotted just *once* on this difficulty, which is very easy to do because they can spot you from a mile away, Cao Cao will spawn a rear guard and make the ambush impossible. 
-
-It’s **highly recommended** you equip a maxed out Huang’s Bow, and also Ice Arrows so that you can freeze the Defense Captains on hit and make them much easier to kill.
+This is an *extremely* annoying one because the Defense Captains will move around, despawn if they get too far away, and some of them are positioned very awkwardly. It’s **highly recommended** you equip a maxed out Huang’s Bow, and also Ice Arrows so that you can freeze the Defense Captains on hit and make them much easier to kill.
 
 —
 
@@ -1881,7 +1832,60 @@ This achievement can potentially be very frustrating since Dynasty Warriors isn�
 
 **Notes:** After you capture the central area, you then have to either save both of your flank units from Wei’s ambush units **OR** ignore them entirely, and eventually Meng Huo will order King Mulu to break down the fences. If you only save one flank unit, Cao Zhen will arrive as Wei reinforcements and break down the fences with a ram instead.
 
-<h2 id=Misc>VII: Miscellaneous Achievements</h2>
+<h2 id=ChaosLegendMode>VII: Chaos Legend Mode</h2>
+
+
+We have arrived at the ultimate challenge and what you did all that stat, 4th weapon, and item grinding for. Chaos throws much denser swarms of stronger and tankier enemies your way and makes them attack ruthlessly, enemy commanders are turbocharged to withstand as many hits as possible, and on top of all of that your methods for healing during the stage are limited. Supply bases and enemies will no longer drop health, and you will only rarely get drops of 50 HP from pots near checkpoints.
+
+Also, no interim saves. Hardcore users weep.
+
+There are achievements for completing every character’s Musou Mode and the much harder Legend Mode stages on Chaos, as well as completing certain objectives and triggering special stage events on Chaos. I will only go over the objectives and stage events.
+
+However, first I will provide some general tips on how to survive this difficulty.
+
+———<br>
+
+### Item Builds<br>
+
+———<br>
+
+1. **The Fire Orb is your main source of DPS.** Officers and commanders, especially on harder stages, will have an excessive amount of HP and Defense. Inflicting an enemy with Fire will ignore their Defense and reduce their HP at a continuous fast rate as long as they’re stunned or being juggled in the air.<br><br>This is why launch charge attacks are incredibly important to a character’s moveset, and why the easier you can theoretically trap the enemy in an infinite juggle, the easier a time you’ll have clearing Chaos with them.<br><br>If a character has a launch or stun that is naturally augmented with Fire, such as Gan Ning or Ling Tong, you may consider running another orb on them instead. The same goes for Huang Zhong if you decide to run Fire Arrows on him.
+
+2. **Your harness should be Shadow Harness.** This prevents you from getting knocked off of any mount by enemies or projectiles, making it extremely useful. Just be aware that your DPS is reduced massively while on horseback, even with horse stat buffs, so you’ll mostly be using this as a defensive tool against groups of enemies.
+
+3. **Always make sure you’re running a maxed out Tiger Amulet and Tortoise Amulet.** Tiger Amulet raises your Attack, and Tortoise Amulet is mandatory if you don’t want to die after only a few hits.
+
+4. **Arm Guards** is flat out essential for characters who have long startup delays on their charge attacks, like Cao Pi, Xu Zhu, and the Heavy 4th weapon users. 
+
+5. **Ginseng** is a useful item because it makes your Musou gauge fill more for each hit on an enemy. You will frequently be using your Musou as an emergency ‘get away from me’ button on Chaos.
+
+6. **Wind Scroll** is incredibly useful for most characters, since it expands the hitbox of your attacks and in some characters’ cases even allows them to circumvent an enemy’s guard and hit them with an AoE from the front, but it’s actually a hindrance for midrange melee movesets like Zhao Yun and Yueying. Wind Scroll will displace their launch attacks instead of expanding them, making them almost always whiff. It’s best to test it on each character first, and remove it if you find that your launch is missing a lot.
+
+7. With characters who do not get a Life boost from their 4th weapon, you may want to consider running a maxed out **Peacock Amulet**, especially if they need to play long and difficult stages like Wu Zhang Plains or He Fei Castle.
+
+8. **Dragon Arms** is a more niche item that is best used on characters that can combo its effect with their jump charge to give them a lot of mobility or coverage. Notable users of it include Yuan Shao (C1 > JC), Meng Huo (C1 > JC), Pang Tong (any > JC), and Huang Zhong (any > JC), but it’s best for you to experiment and see who it works best with.
+
+9. **Way of Musou** always makes your Musou the True Musou variant, and is particularly useful for characters whose True Musous gives their attacks Fire damage, large AoEs, and/or makes them invincible for a long time. There are characters like Zhurong whose normal Musou is flat out just better than their True Musou though, so only run this if you really depend on it, especially if that item slot is best used on something more important.
+
+———<br>
+
+### Tips and Warnings
+
+———<br>
+
+1. **Your bodyguard should be a Superior Fan user.** I mentioned this way back in the Preparation section and this is what it’s for.<br><br>Fan bodyguards are your only renewable source of healing on Chaos (Tribal Remedy doesn’t exist, shut up). If you’re standing next to them and they’re currently engaged in combat, they will have a chance to heal you for 50 HP. If you desperately need health, it’s best to find some enemy stragglers and guard against them for a bit to proc some heals. You could also run **Vampire Arms** and parry them if you’re a true gamer.<br><br>A nice bonus is if they have Wall and Heal to make them survive in the stage longer, and Fame to make raising morale easier.
+
+2. **Use the Morale system to your full advantage.** It’s simply way too risky to take on every enemy unit that you see, especially on higher difficulty stages. Instead, lower your enemies’ morale and raise your allies’ morale by getting KOs and fulfilling stage objectives, and when the ally’s morale is 2-3 stars higher than that of the unit they’re engaged with, simply leave that area and the ally will eventually defeat the enemy unit offscreen with barely any mess.<br><br>Note that **this doesn’t work** for enemy officers that are treated as ‘boss encounters’ (are given a small introductory cutscene when you approach them and are enraged). This also goes for the enemy commander. The most the allies can do to them offscreen is take out the enemies and guard unit around them, but this is still very useful because it allows you and your allies to pile onto them  uninterrupted and not give them any chances to recover.<br><br>That being said, you still want to take out reinforcement units if they spawn nearby with high morale and are approaching an allied unit, since they can quickly mow down your forces if ignored. 
+
+3. **Never loiter outside an enemy attack base.** Getting hit by one of their projectiles will shave off a massive chunk of your HP. If you’re engaged in a fight near one, make sure you run inside the base first so that you’re not at risk of getting hit. This also goes for running past or behind general stage hazards like boulders and arbalests.
+
+4. **Keep away from archer towers.** No, I don’t mean the archers. I mean the towers themselves. If you knock one down and get trapped underneath it when it falls, **you will lose half your HP**. It’s easy to do this accidentally because they are *everywhere* in camps. It’s best to knock them down beforehand if you know you’re going to be fighting an officer or a group of enemies near one.
+
+5. **Do not solo unless it’s necessary.** You will very quickly get swept if you do this on high difficulty stages, especially if there’s more than one officer. Always make sure there are allies nearby that you can use as buffers or as support, and secure checkpoints whenever you see them nearby. There are exceptions where you are expected to solo like in Guan Yu’s Escape and Trials of Sun Ce; in those cases you should take things slowly and not rush into the fray.
+
+———<br>
+
+<h2 id=Misc>VIII: Miscellaneous Achievements</h2>
 
 (Achievements that don’t fit into any other category. A lot of these you’ll get naturally during your playthrough like maxing out an officer, maxing out an item, having 3 buffs at the same time, etc. I’ll only cover the ones that are harder to get.)
 
