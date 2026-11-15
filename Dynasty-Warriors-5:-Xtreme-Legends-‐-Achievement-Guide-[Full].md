@@ -1845,9 +1845,7 @@ Also, no interim saves. Hardcore users weep. However, I will provide some genera
 
 1. **The Fire Orb is your main source of DPS.** Officers and commanders, especially on harder stages, will have an excessive amount of HP and Defense. Inflicting an enemy with Fire will ignore their Defense and reduce their HP at a continuous fast rate as long as they’re stunned or being juggled in the air.<br><br>This is why launch charge attacks are incredibly important to a character’s moveset, and why the easier you can theoretically trap the enemy in an infinite juggle, the easier a time you’ll have clearing Chaos with them.<br><br>If a character has a launch or stun that is naturally augmented with Fire, such as Gan Ning or Ling Tong, you may consider running another orb on them instead. The same goes for Huang Zhong if you decide to run Fire Arrows on him.
 
-2. **Your harness should be Shadow Harness.** This prevents you from getting knocked off of any mount by enemies or projectiles, making it extremely useful. Just be aware that your DPS is reduced massively while on horseback, even with horse stat buffs, so you’ll mostly be using this as a defensive tool against groups of enemies.
-
-Some stages can also be completely trivialised by the **Elephant Harness**, since their ramming attack launches all enemies and does good damage even on Chaos.
+2. **Your harness should be Shadow Harness.** This prevents you from getting knocked off of any mount by enemies or projectiles, making it extremely useful. Just be aware that your DPS is reduced massively while on horseback, even with horse stat buffs, so you’ll mostly be using this as a defensive tool against groups of enemies.<br><br>Some stages can also be completely trivialised by the **Elephant Harness**, since their ramming attack launches all enemies and does good damage even on Chaos.
 
 3. **Always make sure you’re running a maxed out Tiger Amulet and Tortoise Amulet.** Tiger Amulet raises your Attack, and Tortoise Amulet is mandatory if you don’t want to die after only a few hits.
 
