@@ -6,16 +6,17 @@
 |   |   |
 |:--|:--|
 |Set Difficulty|2 for Beaten, **9 for Mastery**|
-|Approximate time to master|300+ hours. 200+ if you're skilled.|
+|Approximate time to master|200+ hours.|
 |Minimum numbers of playthroughs needed|One. See 'Game Setup' for more info.|
 |Number of missable achievements|None|
 |Does difficulty affect achievements?|Yes|
-|Hardest achievement of the set|Chaos Musou/Legend Modes.|
+|Hardest achievement of the set|Chaos Legend Mode stages.|
 
 
 ***
 v1.0 - Full release!<br>
-v1.1 (coming soon) - Chaos Musou/Legend Mode breakdowns for each character and stage. Includes moveset rankings, recommended item builds, and overall difficulty.
+
+**NOTE: This RAGuide was written before the achievements for the Chaos Musou Mode clears were demoted. The general tips for clearing Chaos still apply, but Legend Mode stages typically have gimmicks and/or alternate win conditions. 'Chaos Difficulty' will be renamed to 'Chaos Legend Mode' and tips will be provided for each stage.**
 
 ***
 **Welcome to DYNASTY WARRIORS 5!** 
