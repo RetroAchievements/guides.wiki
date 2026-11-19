@@ -1935,7 +1935,7 @@ My strategy:
   
 - Kill Guo Si as fast as possible and then go kill Li Jue. Afterwards, go back to where Guo Si was and kill Zhang Ji. Ignore his subofficers.  
   
-- After killing both Guard Captains in the northeast area, go into the base south of you to kill Gao Shun and several hordes of Lu Bu troops. This will reduce his morale and raise yours, allowing your army to kill the roadblock troops offscreen.  
+- After killing both Guard Captains in the northwest area, go into the base south of you to kill Gao Shun and several hordes of Lu Bu troops. This will reduce his morale and raise yours, allowing your army to kill the roadblock troops offscreen.  
   
 - Go southeast through the center of the map to kill the lines of Lu Bu troops to allow the carriage to pass through faster. Make sure you kill the Guard Captain here too.  
   
