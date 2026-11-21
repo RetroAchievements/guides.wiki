@@ -28,6 +28,7 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ## Star Island
 ### Star Cup
 |Map|Type|Description|Image|
+|:--|:--|:--|:--|
 |Star Cup|Hidden Item|Northwest corner of lobby|<img width="256" height="384" alt="2026-11-21T19-53-45Z" src="https://github.com/user-attachments/assets/97ae478f-c877-4978-a2d3-5906ccea5089" />|
 
 ### Star City
