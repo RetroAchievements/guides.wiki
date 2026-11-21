@@ -252,11 +252,17 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Matterhorn
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Matterhorn|Hidden Item|Alcove in middle of area|<img width="256" height="384" alt="2026-11-21T20-02-16Z" src="https://github.com/user-attachments/assets/bb4a47af-1975-4b79-ae79-84fa96394bab" />|
+|Matterhorn|Hidden Item|Alcove in middle of area|<img width="256" height="384" alt="2026-11-21T20-04-04Z" src="https://github.com/user-attachments/assets/ced06e19-59b0-44a5-ba07-38344910261b" />|
 
 ### Stonehenge
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Stonehenge|Hidden Item|Between stones outside cave entrance|<img width="256" height="384" alt="2026-11-21T20-08-25Z" src="https://github.com/user-attachments/assets/5c47b385-4ef4-4e6c-9485-a57bf359c261" />|
+|Stonehenge|NPC Reward|Given by NPC for winning race|<img width="256" height="384" alt="2026-11-21T20-11-56Z" src="https://github.com/user-attachments/assets/02a6c978-707d-4bb0-a5bb-4753eb2aa241" />|
 
 ### Mt. Etna
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Mt. Etna|Hidden Item|Northern corner in entrance area|<img width="256" height="384" alt="2026-11-21T20-13-43Z" src="https://github.com/user-attachments/assets/2bbbdc21-8104-4442-92c8-c56114cb5a09" />|
+|Mt. Etna|Hidden Item|Alcove in northern area|<img width="256" height="384" alt="2026-11-21T20-14-38Z" src="https://github.com/user-attachments/assets/280e23e5-ac7d-4104-9c3c-2bea5b5268f6" />|
