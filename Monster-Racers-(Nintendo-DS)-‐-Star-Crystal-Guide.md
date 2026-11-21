@@ -216,23 +216,32 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Guyana
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Guyana|Hidden Item|Southern alcove|<img width="256" height="384" alt="2026-11-21T19-19-03Z" src="https://github.com/user-attachments/assets/dc4a91c6-beca-4e1a-ac28-91b65320645c" />|
+|Guyana|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T19-17-55Z" src="https://github.com/user-attachments/assets/1742c7c2-7e65-4071-a483-4fe0680c400a" />|
 
 ### Amazon
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Amazon|Hidden Item|Southeast corner of starting area|<img width="256" height="384" alt="2026-11-21T19-21-28Z" src="https://github.com/user-attachments/assets/f4507fef-e442-4359-8111-aae0e2c8fb15" />|
+|Amazon|Hidden Item|Near two racers|<img width="256" height="384" alt="2026-11-21T19-22-14Z" src="https://github.com/user-attachments/assets/a8c5660a-45b5-4b3d-bc1d-ac003fab5656" />|
 
 ### Machu Picchu
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Machu Picchu|Hidden Item|Southwest corner of starting area|<img width="256" height="384" alt="2026-11-21T19-24-44Z" src="https://github.com/user-attachments/assets/2e7976d7-81fe-4bf6-b073-5140cf0af470" />|
+|Machu Picchu|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T19-27-34Z" src="https://github.com/user-attachments/assets/2a1bdcc4-5f1b-41f2-a940-db3ec587340f" />|
 
 ## Europe
 ### French Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|French Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T19-31-22Z" src="https://github.com/user-attachments/assets/14964e25-58b9-4ba1-b871-2fe8b8a09fc4" />|
 
 ### European GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|European GP|Hidden Item||<img width="256" height="384" alt="2026-11-21T19-31-52Z" src="https://github.com/user-attachments/assets/59bdfcf3-71ac-4481-bb76-9c3abd204c45" />|
+|European GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T19-32-05Z" src="https://github.com/user-attachments/assets/9c2ad770-78b6-49df-872d-4f0ad0492dad" />|
 
 ### Matterhorn
 |Map|Type|Description|Image|
