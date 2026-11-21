@@ -107,18 +107,20 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Taklamakan
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Taklamakan|Hidden Item|Southeast corner of altar room|<img width="256" height="384" alt="2026-11-21T16-23-35Z" src="https://github.com/user-attachments/assets/8a29ca4b-6a8b-4767-9076-355cd55f04bf" />|
+|Taklamakan|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T16-22-59Z" src="https://github.com/user-attachments/assets/11d892ea-a0ce-4ccd-8e65-ffe16d2b235f" />|
 
 ## Eurasia
 ### Russian Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
-|Russian Open|NPC Reward|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T16-30-34Z" src="https://github.com/user-attachments/assets/945b1c4f-a9f5-4449-9a17-4d97d9dde879" />|
+|Russian Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T16-30-34Z" src="https://github.com/user-attachments/assets/945b1c4f-a9f5-4449-9a17-4d97d9dde879" />|
 
 ### Eurasian GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
 |Eurasian GP|Hidden Item|Southwest of race entrance|<img width="256" height="384" alt="2026-11-21T16-32-18Z" src="https://github.com/user-attachments/assets/f7eaf1bf-dac0-4246-a923-3a26ef17e653" />|
-|Eurasian GP|NPC Reward|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T16-33-32Z" src="https://github.com/user-attachments/assets/5a3d0916-2fb6-491c-913e-531519791742" />|
+|Eurasian GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T16-33-32Z" src="https://github.com/user-attachments/assets/5a3d0916-2fb6-491c-913e-531519791742" />|
 
 ### Oymyakon
 |Map|Type|Description|Image|
