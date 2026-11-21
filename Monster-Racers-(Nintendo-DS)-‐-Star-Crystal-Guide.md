@@ -163,10 +163,13 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Bwindi
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Bwindi|Hidden Item|East of captive area|<img width="256" height="384" alt="2026-11-21T17-18-17Z" src="https://github.com/user-attachments/assets/961a193d-6994-432a-a40b-a9b60a45612c" />|
 
 ### Giza
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Giza|Hidden Item|South of entrance|<img width="256" height="384" alt="2026-11-21T17-19-05Z" src="https://github.com/user-attachments/assets/4ee5e7be-896a-4256-b05d-9ff834813b3b" />|
+|Giza|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T17-20-32Z" src="https://github.com/user-attachments/assets/ef300aec-204c-4c9b-8599-0e416d242197" />|
 
 ## North America
 ### Canadian Open
