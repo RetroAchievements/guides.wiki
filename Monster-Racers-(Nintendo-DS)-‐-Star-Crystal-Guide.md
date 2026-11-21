@@ -131,10 +131,13 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Kamchatka
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Kamchatka|Hidden Item|Northern alcove in first area|<img width="256" height="384" alt="2026-11-21T16-40-14Z" src="https://github.com/user-attachments/assets/4f21de69-758e-4ac4-9442-888d1403f2ec" />|
+|Kamchatka|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T16-41-48Z" src="https://github.com/user-attachments/assets/c68ecb57-9a6c-4a4e-9159-deab67c38df3" />|
 
 ### North Pole
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|North Pole|Hidden Item|Corner of snowy area after first ice maze|<img width="256" height="384" alt="2026-11-21T16-48-01Z" src="https://github.com/user-attachments/assets/0abad788-663c-40a5-a85d-0d7d13685896" />|
 
 ## Africa
 ### Nigerian Open
