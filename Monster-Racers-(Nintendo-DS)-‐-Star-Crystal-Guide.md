@@ -175,31 +175,43 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Canadian Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Canadian Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T18-08-54Z" src="https://github.com/user-attachments/assets/c157dfd2-fedc-4df8-9b67-6d3bd3270392" />|
 
 ### North American GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|North American GP|Hidden Item|Northeast corner of lobby|<img width="256" height="384" alt="2026-11-21T18-13-40Z" src="https://github.com/user-attachments/assets/f2ca9e36-a231-4037-a63a-db302d717da6" />|
+|North American GP|NPC Gift|Given by NPG after winning tournament|<img width="256" height="384" alt="2026-11-21T18-15-14Z" src="https://github.com/user-attachments/assets/45bd0257-3f38-4423-ac55-c49a08c77975" />|
 
 ### Yellowstone
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Yellowstone|Hidden Item|Southeast corner|<img width="256" height="384" alt="2026-11-21T18-18-13Z" src="https://github.com/user-attachments/assets/9c752044-4b07-4647-844a-bdcfcd7afd95" />|
+|Yellowstone|Red Chest|Chest in secluded area|<img width="256" height="384" alt="2026-11-21T18-16-55Z" src="https://github.com/user-attachments/assets/0bb4684f-8d7c-4adf-a0f8-6c483628e30f" />|
 
 ### Niagara
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Niagara|Hidden Item|Southern area transition near bridge|<img width="256" height="384" alt="2026-11-21T18-30-29Z" src="https://github.com/user-attachments/assets/830dc398-0511-4da2-b2c2-04a0ec1fdf54" />|
+|Niagara|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T18-27-50Z" src="https://github.com/user-attachments/assets/4bcf44ad-6df4-4f89-931f-142d9d36f161" />|
 
 ### Grand Canyon
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Grand Canyon|Hidden Item|East of crater|<img width="256" height="384" alt="2026-11-21T18-33-26Z" src="https://github.com/user-attachments/assets/f61ebc43-8bc3-44dd-9dfe-c1c2b9718a8e" />|
+|Grand Canyon|Yellow Chest|Chest northwest of altar|<img width="256" height="384" alt="2026-11-21T18-32-29Z" src="https://github.com/user-attachments/assets/b2f2a1f4-d097-4610-a1b7-bfe17d83e917" />|
 
 ## South America
 ### Argentine Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Argentine Open|NPC Gift|Given by NPC after beating tournament|<img width="256" height="384" alt="2026-11-21T18-37-14Z" src="https://github.com/user-attachments/assets/881d2e4a-2e86-48bc-af62-56474c4bc849" />|
 
 ### South American GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|South American GP|Hidden Item|Northwest corner of lobby|<img width="256" height="384" alt="2026-11-21T18-38-27Z" src="https://github.com/user-attachments/assets/42e78e56-8842-4650-8ab3-1dabd2724d11" />|
+|South American GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T18-37-39Z" src="https://github.com/user-attachments/assets/6b2e5adb-b9ec-49ee-ab4c-ff02c69f5635" />|
 
 ### Guyana
 |Map|Type|Description|Image|
