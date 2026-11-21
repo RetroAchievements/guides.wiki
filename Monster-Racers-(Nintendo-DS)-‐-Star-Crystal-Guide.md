@@ -143,14 +143,22 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### Nigerian Open
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Nigerian Open|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T17-01-01Z" src="https://github.com/user-attachments/assets/c758b94c-2afd-4f52-afa4-ca1eebc15349" />|
 
 ### African GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|African GP|Hidden Item|Northwest corner of lobby|<img width="256" height="384" alt="2026-11-21T17-01-42Z" src="https://github.com/user-attachments/assets/759c6871-f280-475a-8ebc-0e62bac125f6" />|
+|African GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T17-01-29Z" src="https://github.com/user-attachments/assets/216b4ce7-0215-422a-a0ec-0baf586e4ddc" />|
 
 ### Masai Mara
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
+|Masai Mara|Hidden Item|On rock south of entrance|<img width="256" height="384" alt="2026-11-21T17-04-38Z" src="https://github.com/user-attachments/assets/21e65ac6-3602-404b-b2c5-3aa5ec9d88ed" />|
+|Masai Mara|Yellow Chest|Chest west of entrance|<img width="256" height="384" alt="2026-11-21T17-03-46Z" src="https://github.com/user-attachments/assets/c61bb70c-84b7-4a08-823f-98e475f0e3cd" />|
+|Masai Mara|Yellow Chest|Chest southeast of entrance|<img width="256" height="384" alt="2026-11-21T17-05-00Z" src="https://github.com/user-attachments/assets/a96d5bf2-348f-4cd4-b032-bd28be05c64a" />|
+|Masai Mara|Yellow Chest|Eastern chest|<img width="256" height="384" alt="2026-11-21T17-08-16Z" src="https://github.com/user-attachments/assets/b407c6ee-2490-4997-817d-35d9c1cd37b6" />|
+|Masai Mara|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T17-06-46Z" src="https://github.com/user-attachments/assets/cf968e53-9e20-440b-b515-a5a73e9b79b5" />|
 
 ### Bwindi
 |Map|Type|Description|Image|
