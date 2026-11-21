@@ -240,7 +240,7 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 ### European GP
 |Map|Type|Description|Image|
 |:--|:--|:--|:--|
-|European GP|Hidden Item||<img width="256" height="384" alt="2026-11-21T19-31-52Z" src="https://github.com/user-attachments/assets/59bdfcf3-71ac-4481-bb76-9c3abd204c45" />|
+|European GP|Hidden Item|Northeast corner of lobby|<img width="256" height="384" alt="2026-11-21T19-31-52Z" src="https://github.com/user-attachments/assets/59bdfcf3-71ac-4481-bb76-9c3abd204c45" />|
 |European GP|NPC Gift|Given by NPC after winning tournament|<img width="256" height="384" alt="2026-11-21T19-32-05Z" src="https://github.com/user-attachments/assets/9c2ad770-78b6-49df-872d-4f0ad0492dad" />|
 
 ### Matterhorn
