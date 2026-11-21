@@ -53,6 +53,7 @@ This guide will serve as a reference to all of the Star Crystal locations to aid
 |:--|:--|:--|:--|
 |Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-38-00Z" src="https://github.com/user-attachments/assets/107c98ca-362c-4d49-bf04-d86cbe8ef343" />|
 |Star Caves|Yellow Chest|Western Chest|<img width="256" height="384" alt="2026-11-11T22-36-56Z" src="https://github.com/user-attachments/assets/6370282b-e2c3-48ae-a13c-0d64c81bd007" />|
+|Star Caves|NPC Reward|Given by NPC after winning race|<img width="256" height="384" alt="2026-11-21T19-56-31Z" src="https://github.com/user-attachments/assets/2c55a966-bd16-49f6-ad76-d2cd89fbac97" />|
 
 ## Oceania
 ### Australian Open
