@@ -81,7 +81,7 @@ Bashing has a special effect. Pressing A to the beat of the song will start a co
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205023.png"> | Better than Nothing | Obtain the Stick from Boney's doghouse | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746710.png"> | Better than Nothing | Obtain the Stick from Boney's doghouse | 1 | Missable
 
 When you first gain control of Flint, look inside Boney's doghouse for the Stick.
 
@@ -110,7 +110,7 @@ Keep pestering Mike at the start of the forest for all of his cookies.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204959.png"> | A Relaxing Hot Spring | Heal Flint in the Sunshine Forest Hot Spring | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746702.png"> | A Relaxing Hot Spring | Heal Flint in the Sunshine Forest Hot Spring | 1 | Missable
 
 Also self explanatory. Heal Flint using the hot springs west of the house.
 
@@ -175,13 +175,13 @@ After the emotional scene, save immediately!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205024.png"> | Stick Connoisseur | Obtain and equip the Better Stick from Thomas's Bazaar | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746711.png"> | Stick Connoisseur | Obtain and equip the Better Stick from Thomas's Bazaar | 3 | Missable
 
 If you save *before* you look at Thomas's wares and reset, the shop will be rerolled. Reset until you get the Better Stick.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205025.png"> | 110 Percent Man | Obtain the Manly Bandana from Lighter | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746712.png"> | 110 Percent Man | Obtain the Manly Bandana from Lighter | 3 | Missable
 
 Go to the beach. On a ledge you can find Lighter, who will give you the Manly Bandana.
 
@@ -272,7 +272,7 @@ Pick up Claus's shoe.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204872.png"> | Presents for a Cowboy | Open all 26 presents available in Chapter 1 | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746703.png"> | Presents for a Cowboy | Open all 26 presents available in Chapter 1 | 10 | Missable
 
 The last 2 presents are found in the room with the Child's Shoe.
 
@@ -382,7 +382,7 @@ Once you get to the dining room, enter the kitchen for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204966.png"> | Blue Ribbon Campaign | Open your first blue present | 1 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/746704.png"> | Blue Ribbon Campaign | Open your first blue present | 1 | Normal
 
 > Blue present (17/24)
 
@@ -406,7 +406,7 @@ Before you enter the door blocked by the ghost, go left to save. You'll probably
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205026.png"> | Fresh Kicks | Obtain the Durable Shoes from Osohe Castle | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746713.png"> | Fresh Kicks | Obtain the Durable Shoes from Osohe Castle | 3 | Missable
 
 > 1 present in the Knight room (19/24)
 
@@ -476,7 +476,7 @@ After the dance party, you'll finally meet Kumatora who will join you.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204930.png"> | Presents for a Thief | Open all 24 presents available in Chapter 2 | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746705.png"> | Presents for a Thief | Open all 24 presents available in Chapter 2 | 10 | Missable
 
 1 present at the end of the final hallway.
 
@@ -879,7 +879,7 @@ Now, to the top room of Osohe Castle.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205027.png"> | Run Like the Wind | Obtain the Mystical Shoes from Lord Passion | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746714.png"> | Run Like the Wind | Obtain the Mystical Shoes from Lord Passion | 3 | Missable
 
 You may now go back to where you were at the start of the chapter.
 
@@ -1058,7 +1058,7 @@ The top-most present will attack you.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205028.png"> | Faded Memory | Obtain the Friend's Yo-Yo from King P's room | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746715.png"> | Faded Memory | Obtain the Friend's Yo-Yo from King P's room | 3 | Missable
 
 - Battle Memory: ![](https://cdn.wikibound.info/d/d2/LilMissMarshmallow.png) ![](https://cdn.wikibound.info/c/c6/LilMissMarshmallow2.png) Li'l Miss Marshmallow
 
@@ -1164,7 +1164,7 @@ Talk to the Rope Snake.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204943.png"> | Give Thanks to You? | Obtain the Silver Dragonfly gift from a Mr. Saturn | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746706.png"> | Give Thanks to You? | Obtain the Silver Dragonfly gift from a Mr. Saturn | 1 | Missable
 
 A Mr. Saturn will give you a yes or no choice. Say yes for the Silver Dragonfly. Fun fact: if you say no it'll give you a Dragonfly which is worth slightly more (but won't trigger the achievement!).
 
@@ -1240,7 +1240,7 @@ With Salsa in your party it's time for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205055.png"> | Spicy Li'l Monkey | Reach Level 25 with Salsa | 10 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746728.png"> | Spicy Li'l Monkey | Reach Level 25 with Salsa | 10 | Missable
 
 It's best to grind the
 
@@ -1410,7 +1410,7 @@ Take the right path to refill your oxygen, then take the left route.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204946.png"> | Hey King, You Dropped This | Obtain the Awesome Crown from the Sea Floor Dungeon | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746716.png"> | Hey King, You Dropped This | Obtain the Awesome Crown from the Sea Floor Dungeon | 3 | Missable
 
 > 1 present at the end of the route (27/49)
 
@@ -1486,7 +1486,7 @@ When you get healed, look for the enemies that you viewed as Eerie Smiles.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205034.png"> | Goddess's Gloves | Obtain and equip the Mystical Gloves dropped by a Monkalrus | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746717.png"> | Goddess's Gloves | Obtain and equip the Mystical Gloves dropped by a Monkalrus | 5 | Missable
 
 To make the next boss slightly easier, we'll do this right now.
 
@@ -1524,7 +1524,7 @@ You'll drop the Jar of Pickles on the way and you have to search for it.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204949.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass after dropping the jar | 1 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746707.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass after dropping the jar | 1 | Missable
 
 The top-left item away from everyone else is the Jar of Pickles, so grab it last.
 
@@ -1548,7 +1548,7 @@ Go left first.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205030.png"> | Goddess's Outfit | Obtain the Goddess Bustier from the Outland Dungeon | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746708.png"> | Goddess's Outfit | Obtain the Goddess Bustier from the Outland Dungeon | 3 | Missable
 
 > 1 present in a pit (46/49)
 
@@ -1566,7 +1566,7 @@ Go up first.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205033.png"> | Stick Mastermind | Obtain and equip the Mystical Stick dropped by a Heftyhead | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746718.png"> | Stick Mastermind | Obtain and equip the Mystical Stick dropped by a Heftyhead | 5 | Missable
 
 Grind for it here:
 
@@ -1668,7 +1668,7 @@ Assist Lucky's final concert and head to floor 100.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205038.png"> | Pure Immunity | Obtain the Thud Charm dropped by a Hippo Launcher | 3 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746719.png"> | Pure Immunity | Obtain the Thud Charm dropped by a Hippo Launcher | 3 | Missable
 
 Grinding is pretty easy since an Instant Revitalizing Device is at the entrance.
 
@@ -1718,7 +1718,7 @@ After the frog, repeatedly try to enter the right-most room.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205032.png"> | No More Fear | Obtain the Awesome Ring by dodging an old foe in the Empire Porky Building | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746720.png"> | No More Fear | Obtain the Awesome Ring by dodging an old foe in the Empire Porky Building | 5 | Missable
 
 > 1 present (10/25)
 
@@ -1742,7 +1742,7 @@ Take the upper path first.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205037.png"> | Luck Be a Lady Tonight | Obtain and equip the Goddess Ribbon dropped by a Love Walker | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746721.png"> | Luck Be a Lady Tonight | Obtain and equip the Goddess Ribbon dropped by a Love Walker | 5 | Missable
 
 It should be obvious what spot to grind.
 
@@ -1778,11 +1778,11 @@ Go back to the beginning room and head north.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205036.png"> | Captain Falcon | Obtain and equip the Horus Bandana dropped by an Upgraded Robot | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746722.png"> | Captain Falcon | Obtain and equip the Horus Bandana dropped by an Upgraded Robot | 5 | Missable
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205035.png"> | Totally Awesome | Obtain and equip the Awesome Cloak dropped by a Pigmask Colonel | 5 | Missable
+|<img align="middle" src="https://media.retroachievements.org/Badge/746723.png"> | Totally Awesome | Obtain and equip the Awesome Cloak dropped by a Pigmask Colonel | 5 | Missable
 
 It's best to grind for both of these here:
 
@@ -1860,19 +1860,19 @@ With a hot spring in the vicinity (you can use the top loading zone, just don't 
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205050.png"> | A Man Now | Reach Level 70 with Lucas | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/746727.png"> | A Man Now | Reach Level 70 with Lucas | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205051.png"> | Master Thief | Reach Level 70 with Duster | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/746724.png"> | Master Thief | Reach Level 70 with Duster | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205052.png"> | Osohe Queen | Reach Level 70 with Kumatora | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/746725.png"> | Osohe Queen | Reach Level 70 with Kumatora | 10 | Normal
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205053.png"> | Attack Dog | Reach Level 70 with Boney | 10 | Normal
+|<img align="middle" src="https://media.retroachievements.org/Badge/746726.png"> | Attack Dog | Reach Level 70 with Boney | 10 | Normal
 
 Before you continue, unequip everything you have.
 
