@@ -1,3 +1,7 @@
+4904f-d1b9cad838-a17f5c3d1a-aadb662ee9-d4fcf4eeea-ecdc247bb3-89109ee205-47ba097f1f-b75dcee9e2-bd9f7c13f8-e40ee3ba73-4b43e36b0f-c93e2c759e-6fd0d4efa3-28b060106d-d5b53ec456-25873
+
+every 5-5 is a ghrc
+
 # **Retro Achievements Guide** <br> 🔶 ***Napple Tale: Arsia in Daydream*** <sub><sup> (Sega Dreamcast) </sup></sub>
 
 <p align="center">
@@ -65,8 +69,8 @@ This game requires a fan translation to be played in English. You can get more i
 > **You will need to install the Paffet Rally DLC to your VMU to complete the set.** This was a free extra stage distributed as part of the Dreamcast's early attempt at DLC. The stage is currently available on [Cargodin's Fan Translated Official Napple Tale Website Archive](https://sega.c0.pl/dricas/napple.dricas.ne.jp/eng/download.html "Download page - Fan translated English-language archive of the official Napple Tale site from 2000"). You can add it to your VMU using [VMU Explorer](https://segaretro.org/VMU_Explorer "Sega Retro - VMU Explorer Download"). Download both the .vmi and .vms files to the same place, open your VMU in VMU Explorer, open the .vmi file you downloaded (File -> Import File), and then save the VMU. 
 
 > [!NOTE]
-> If you have flickering pixels or green/blue lines on RetroArch's Flycast core, or if shadows are rendering strangely or not rendering, change these two settings:<br>
-> Core Options -> Video -> Alpha Sorting: change to Per-Pixel<br>
+> If you have flickering pixels or green/blue lines on RetroArch's Flycast core, or if shadows are rendering strangely or not rendering, change these two settings:
+> Core Options -> Video -> Alpha Sorting: change to Per-Pixel
 > Core Options -> Video -> Native Depth Interpolation: change to On
 
 <br>
@@ -87,8 +91,6 @@ This set and guide would not be possible without significant work from others co
 
 #### ✒️ Story
 Thanks to a mistake by the rookie spirit guide Straynap, a spirited fifteen-year-old girl named Porch Arsia has found herself trapped in the mysterious Napple World, a bizarre land between life and death. In order to escape, Porch needs to recover six Petals which make up her life essence that have scattered across Napple World. At the same time, the four seasons have disappeared from Napple World's vibrant central village of Napple Town. Porch and a remorseful Straynap set out to recover the Petals and hopefully restore the seasons along the way, with plenty of detours to help out the colorful cast of characters in Napple Town. Can Porch gather her Petals and escape Napple World? Can she and Straynap restore the missing seasons? And could something more sinister be working against the unlikely duo? 
-
-<br>
 
 ---
 
@@ -141,7 +143,7 @@ Want to find a particular achievement without sifting through the whole guide? H
 |                  <h4>Gullible</h4><sub>a_VereDeGull</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746232.png "Achievement badge icon")                  | Trap Ralph's escaped Vere de Gull and return it to him.                                                                                                | [Jump to Section](#a_VereDeGull)         |
 |      <h4>Hope Is the Thing with Feathers</h4><sub>a_HopeSwallow</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746233.png "Achievement badge icon")      | Convince Autumn Madam Colletta to let her "caged swallow" go.                                                                                          | [Jump to Section](#a_HopeSwallow)        |
 |            <h4>Back in the Doghouse</h4><sub>a_BarnesDeed</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746234.png "Achievement badge icon")            | Forcibly recover Barnes's property deed.                                                                                                               | [Jump to Section](#a_BarnesDeed)         |
-|         <h4>Beauty for the Beast </h4><sub>a_BarnesFurniture</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746235.png "Achievement badge icon")         | Fill Barnes's house with ten Furniture Paffets.                                                                                                        | [Jump to Section](#a_BarnesFurniture)    |
+|         <h4>Beauty for the Beast </h4><sub>a_BarnesFurniture</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746235.png "Achievement badge icon")         | Fill Barnes's house with ten Furniture Paffets.<br><br>⚠️ **Missable** ⚠️                                                                              | [Jump to Section](#a_BarnesFurniture)    |
 |       <h4>Porch Arsia, Paffet Whisperer</h4><sub>a_PaffetItems</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746237.png "Achievement badge icon")       | Give the desired items to every Furniture Paffet that requests one.                                                                                    | [Jump to Section](#a_PaffetItems)        |
 |           <h4>The One Without Music</h4><sub>a_GargSeason</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746239.png "Achievement badge icon")            | Obtain the final song from the score of Garg's soul.                                                                                                   | [Jump to Section](#a_GargSeason)         |
 |              <h4>Slayer of Pamera</h4><sub>a_PameraRoom</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746240.png "Achievement badge icon")              | Defeat at least three different Pamera Bosses in the Pamera Room during a single visit and earn a prize.                                               | [Jump to Section](#a_PameraRoom)         |
@@ -152,7 +154,7 @@ Want to find a particular achievement without sifting through the whole guide? H
 | <h4>I Wonder If Smok Finanski Is Hiring?</h4><sub>a_ScoreAttackCombo</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746245.png "Achievement badge icon") | In Score Attack, reach a combo of 150.                                                                                                                 | [Jump to Section](#a_ScoreAttackCombo)   |
 |              <h4>Wage Theft</h4><sub>a_PaffetRallyCoins</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746246.png "Achievement badge icon")              | Clear Paffet Rally with 180 coins or more collected.                                                                                                   | [Jump to Section](#a_PaffetRallyCoins)   |
 |                <h4>Green Thumb</h4><sub>a_NineHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746247.png "Achievement badge icon")                 | Raise Porch's max life to 9 fruits or more.                                                                                                            | [Jump to Section](#a_NineHearts)         |
-|              <h4>In Full Bloom</h4><sub>a_TwelveHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746248.png "Achievement badge icon")               | Raise Porch's max life to 12 fruits.                                                                                                                   | [Jump to Section](#a_TwelveHearts)       |
+|              <h4>In Full Bloom</h4><sub>a_TwelveHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746248.png "Achievement badge icon")               | Raise Porch's max life to 12 fruits.<br><br>⚠️ **Missable** ⚠️                                                                                         | [Jump to Section](#a_TwelveHearts)       |
 |              <h4>Death's Notes</h4><sub>a_StraynapDiary</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746249.png "Achievement badge icon")              | Peek inside Straynap's secret diary in the Collection.                                                                                                 | [Jump to Section](#a_StraynapDiary)      |
 |           <h4>Crystalline Whispers</h4><sub>a_ItemDecoding</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746250.png "Achievement badge icon")           | Decode all 49 regular items during a single playthrough.                                                                                               | [Jump to Section](#a_ItemDecoding)       |
 |       <h4>The Liveliest Town Around</h4><sub>a_CharacterCards</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746251.png "Achievement badge icon")        | Obtain all 56 Character Cards.                                                                                                                         | [Jump to Section](#a_CharacterCards)     |
@@ -164,8 +166,6 @@ Want to find a particular achievement without sifting through the whole guide? H
 |          <h4>A Rainbow of Vivid Colors</h4><sub>a_AllCards</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746257.png "Achievement badge icon")           | Obtain all 351 Cards.                                                                                                                                  | [Jump to Section](#a_AllCards)           |
 
 </details>
-
-<br>
 
 ---
 
@@ -198,8 +198,6 @@ Straynap's Affinity starts at 0 on every New Game Plus cycle and can range from 
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Affinity)
-
-<br>
 
 ---
 
@@ -295,8 +293,6 @@ When you're done, continue on to the next section. Summer awaits!
 
 🔗 [Back to Top of Achievement Category](#Spring)
 
-<br>
-
 ---
 
 <h2 id=Summer>
@@ -345,8 +341,6 @@ After the scenes and the City Hall meeting, Porch is given Napple Milk (a key it
 
 🔗 [Back to Top of Achievement Category](#Summer)
 
-<br>
-
 ---
 
 <h2 id=Autumn>
@@ -377,7 +371,12 @@ When you stop the snarks, you earn an achievement.
 
 And yes, Smok Finanski is smoking a whopping *six* combined tobacco products simultaneously in his official artwork.
 
-Clearing The Moaning Well deposits you back in Autumn Littlemoney's mansion in Red & Gold, so we may as well finish that stage too while we're here. This stage is a spiraling climb up the large central tree. Be careful not to fall: the upper layers have many gaps in the branches, and falling means a long climb back up.
+Clearing The Moaning Well deposits you back in Autumn Littlemoney's mansion in Red & Gold, so we may as well finish that stage too while we're here. 
+
+> [!WARNING]
+> If you are going out of order and have five Petals by this point, then be sure to *immediately* leave Red & Gold and go complete [Barnes's Furniture Requests](#BarnesFurniture). That quest has just opened up after clearing The Moaning Well, but is locked out after getting the sixth Petal, so now is your only chance to do it!
+
+This stage is a spiraling climb up the large central tree. Be careful not to fall: the upper layers have many gaps in the branches, and falling means a long climb back up.
 
 The path splits into two about halfway up the tree. Heading up with the moving platform takes you to Autumn Madam Colletta's house, while heading to the lower right takes you to another fork. At the second fork, go on the lower path again. If you follow this branch, you'll arrive at "Autumn ???'s" house and meet an old woman who doesn't even seem to notice you; be sure to stop in and examine her mirror. This step will be important to the fifth Petal. Then, backtrack to the most recent fork and go up to reunite with the other end of Autumn Madam Colletta's path, at the endpoint of the stage.
 
@@ -417,8 +416,6 @@ Don't forget to drop by Mele for more seasonal gifts. When you're ready, progres
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Autumn)
-
-<br>
 
 ---
 
@@ -462,7 +459,12 @@ Defeating the Ice Corps reveals Winter Mele, who gives you the Hot Ice, another 
 | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | -------------------------------------------------------------- |
 | <h4 id=a_IceCorps>Sentence First, Verdict Afterward</h4><sub>a_IceCorps</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746212.png "Achievement badge icon") | Defeat the Ice Corps in The Crystal Palace and obtain Hot Ice. |
 
-You should now have everything you need to create the ice cream machine for Winter Mayor Frogcar. Head back to 13 Ice and Straynap will remix Dadaice (No. 69) automatically for you. Pop back into Fjorland and deliver it to Winter Frogcar to earn the final Petal and another achievement!
+You should now have everything you need to create the ice cream machine for Winter Mayor Frogcar. Head back to 13 Ice and Straynap will remix Dadaice (No. 69) automatically for you. 
+
+> [!WARNING]
+> If you're following the guide, right now is your last chance to complete [Barnes's Furniture Requests](#BarnesFurniture). It's locked out after you get the sixth Petal. Be sure to complete it now before delivering Dadaice if you haven't yet.
+
+Pop back into Fjorland and deliver it to Winter Frogcar to earn the final Petal and another achievement!
 
 |                                                                   Title <sub><sup><i>(dev_id)</i></sup></sub>                                                                   | Description                                                                                       |
 | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------- |
@@ -481,8 +483,6 @@ When you're sure you're ready, speak to Minister Druid to start the endgame.
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Winter)
-
-<br>
 
 ---
 
@@ -555,8 +555,6 @@ Kick back and enjoy the ending and the delightful credits song, "Dreams in a Pie
 
 🔗 [Back to Top of Achievement Category](#Escape)
 
-<br>
-
 ---
 
 <h1 id=Sidequests>
@@ -607,8 +605,6 @@ Re-enter New Year's Day and head forward until you bump into an egg with a face 
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Sidequests)
-
-<br>
 
 ---
 
@@ -720,8 +716,6 @@ She can be found in Wonderbed, The Wild Wind, and Hydrangea. The first time rewa
 
 🔗 [Back to Top of Achievement Category](#Sidequests)
 
-<br>
-
 ---
 
 <h2 id=Sidequests3>
@@ -788,8 +782,6 @@ Head into Red & Gold and speak to Autumn Madam Colletta. She refuses to release 
 
 🔗 [Back to Top of Achievement Category](#Sidequests)
 
-<br>
-
 ---
 
 <h2 id=Sidequests4>
@@ -821,7 +813,10 @@ Speaking to Lewis after this will have him tell you a series of increasingly mor
 > [!NOTE]
 > You need to complete [Barnes's Deed](#BarnesDeed) to begin this quest.
 
-Head into 13 Ice and someone will knock directly on the exterior door to Porch's room. It's Barnes! He'll toss you a Recipe Fragment for Bellowood (No. 39). This starts a long series of requests for Barnes. After each one, you'll need to head over to Barnes's house and speak to him, then head back to 13 Ice. Barnes will knock on the door again and give you a Recipe Fragment and the next request. Note that while you can begin this quest chain after clearing Autumn, Barnes won't ask for some of the later requests until after beating Fjorland.
+Head into 13 Ice and someone will knock directly on the exterior door to Porch's room. It's Barnes! He'll toss you a Recipe Fragment for Bellowood (No. 39). This starts a long series of requests for Barnes. After each one, you'll need to head over to Barnes's house and speak to him, then head back to 13 Ice. Barnes will knock on the door again and give you a Recipe Fragment and the next request. Note that while you can begin this quest chain after clearing The Moaning Well, Barnes won't ask for some of the later requests until after beating Fjorland.
+
+> [!WARNING]
+> Once Porch obtains her sixth Petal, Barnes will stop visiting, even if she hasn't crossed the point of no return. Be sure to do this quest before then.
 
 Barnes will ask for these Furniture Paffets:
 - Bellowood (No. 35)
@@ -837,9 +832,9 @@ What's more, Barnes's Furniture Paffets are rather unusually needy. Two of them 
 
 Completing all ten requests earns an achievement.
 
-|                                                                          Title <sub><sup><i>(dev_id)</i></sup></sub>                                                                          | Description                                     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ----------------------------------------------- |
-| <h4 id=a_BarnesFurniture>Beauty for the Beast </h4><sub>a_BarnesFurniture</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746235.png "Achievement badge icon") | Fill Barnes's house with ten Furniture Paffets. |
+|                                                                          Title <sub><sup><i>(dev_id)</i></sup></sub>                                                                          | Description                                                                                                                                                                    |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <h4 id=a_BarnesFurniture>Beauty for the Beast </h4><sub>a_BarnesFurniture</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746235.png "Achievement badge icon") | Fill Barnes's house with ten Furniture Paffets.<br><br>⚠️ **Missable** ⚠️<br>**Cutoff Point:** Once Porch obtains all six Petals, Barnes won't visit to make requests anymore. |
 
 <h3 id=GargSeason><i>
 	Garg's Lament
@@ -867,8 +862,6 @@ After talking to him a few times, he'll hint at the recipe for Aleppiano (No. 47
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Sidequests)
-
-<br>
 
 ---
 
@@ -972,8 +965,6 @@ Giving all five of these items to the Furniture Paffets will net Porch a return 
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Exploration)
-
-<br>
 
 ---
 <h1 id=Challenges>
@@ -1149,8 +1140,6 @@ At the end of the stage, the switch you can hit with Fluffly activates a moving 
 
 🔗 [Back to Top of Achievement Category](#Challenges)
 
-<br>
-
 ---
 <h1 id=Collection>
     🏆 Collection <i><sub><sup>(11 achievements - 197 points)</sup></sub></i>
@@ -1170,10 +1159,13 @@ Four more Napple Seeds can be obtained via Crankelweiss, the capsule machine in 
 
 The final four Napple Seeds are gifts from Minister Druid. After every ten or so Furniture Paffet deliveries, Minister Druid will gift Porch a Napple Seed when spoken to. Check back regularly as you knock out all the [Furniture Paffet Requests](#FurniturePaffets).
 
-|                                                                   Title <sub><sup><i>(dev_id)</i></sup></sub>                                                                   | Description                                 |
-| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------- |
-|    <h4 id=a_NineHearts>Green Thumb</h4><sub>a_NineHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746247.png "Achievement badge icon")    | Raise Porch's max life to 9 fruits or more. |
-| <h4 id=a_TwelveHearts>In Full Bloom</h4><sub>a_TwelveHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746248.png "Achievement badge icon") | Raise Porch's max life to 12 fruits.        |
+> [!WARNING]
+> Ten Furniture Paffet deliveries are locked behind [Barnes's Furniture Requests](#BarnesFurniture), a quest which is missable if Porch gathers all six Petals before completing it. Be sure to finish that quest fist, or else the last Napple Seed will be locked out for that playthrough.
+
+|                                                                   Title <sub><sup><i>(dev_id)</i></sup></sub>                                                                   | Description                                                                                                                                                                                 |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|    <h4 id=a_NineHearts>Green Thumb</h4><sub>a_NineHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746247.png "Achievement badge icon")    | Raise Porch's max life to 9 fruits or more.                                                                                                                                                 |
+| <h4 id=a_TwelveHearts>In Full Bloom</h4><sub>a_TwelveHearts</sub>  <br><br>![Achievement badge icon](https://i.retroachievements.org/Badge/746248.png "Achievement badge icon") | Raise Porch's max life to 12 fruits.<br><br>⚠️ **Missable** ⚠️<br>**Cutoff Point:** If [Barnes's Furniture Requests](#BarnesFurniture) are missed, this achievement is not possible either. |
 
 <br>
 <h3 id=ItemDecoding><i>
@@ -1298,8 +1290,6 @@ You'll get an achievement for cracking open the diary. To get the most out of Na
 
 🔗 [Back to Top of Achievement Category](#Collection)
 
-<br>
-
 ---
 
 
@@ -1345,14 +1335,14 @@ In one of the most memorable sequences of the game, Porch is tasked with helping
 </h2>
 
 This table links to every section of the guide where you can affect Straynap's Affinity and collects all the correct answers in one place. Maxing this out is required on Playthrough 2+ to earn [You Sure You Don't Just Want Vanilla?](#a_BonusEpilogue)
-|                Section                 | Responses                                                                                                                                             |
-| :------------------------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   [Gomes's Lost Petal](#GomesPetal)    | **🟉 "As long as it helps someone else." (+1)** <br> • "\*mumble, mumble, mumble\*..." (-1)                                                           |
-| [A New Ice Cream Flavor](#NewIceCream) | <b> Quest Completed (+1) </b><br> The chosen flavor does not make a difference in the affinity gain; it just changes what goes on the sign out front. |
-|      [Barnes's Deed](#BarnesDeed)      | • "Don't sign me up, S.N.!" (-1)<br>**🟉 "You bet I'll do it!" (+1)**                                                                                 |
-| [Lewis and the Mermaid](#JillMermaid)  | • "Let's go RIGHT NOW!" (-1)<br>**🟉 "Sorry, but I'll pass." (+1)**                                                                                   |
-|          <h4>last_petal</h4>           | • "Hasta la vista, S.N.!" (-2)<br>**🟉 "I don't know why, but now I'm sad." (+2)**<br>• "Stew-topia, here I come!" (No change)                        |
-|         <h4>mirror_world</h4>          | • "... Really, REALLY dumb!" (-1)<br>**🟉 "... but he's my best friend!" (+1)**<br>• "... but you're even stupider!" (No change)                      |
+|                    Section                    | Responses                                                                                                                                             |
+| :-------------------------------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+|       [Gomes's Lost Petal](#GomesPetal)       | **🟉 "As long as it helps someone else." (+1)** <br> • "\*mumble, mumble, mumble\*..." (-1)                                                           |
+|    [A New Ice Cream Flavor](#NewIceCream)     | <b> Quest Completed (+1) </b><br> The chosen flavor does not make a difference in the affinity gain; it just changes what goes on the sign out front. |
+|         [Barnes's Deed](#BarnesDeed)          | • "Don't sign me up, S.N.!" (-1)<br>**🟉 "You bet I'll do it!" (+1)**                                                                                 |
+|     [Lewis and the Mermaid](#JillMermaid)     | • "Let's go RIGHT NOW!" (-1)<br>**🟉 "Sorry, but I'll pass." (+1)**                                                                                   |
+| [Obtaining the sixth Petal](#a_IceCreamMaker) | • "Hasta la vista, S.N.!" (-2)<br>**🟉 "I don't know why, but now I'm sad." (+2)**<br>• "Stew-topia, here I come!" (No change)                        |
+|         [At the Mirror Gate](#Escape)         | • "... Really, REALLY dumb!" (-1)<br>**🟉 "... but he's my best friend!" (+1)**<br>• "... but you're even stupider!" (No change)                      |
 
 After the credits, a short epilogue will play based on your final Straynap's Affinity score. Getting higher ranked endings will also unlock more diary entries; each one also unlocks the entries above it, so a single run with +7 Affinity will earn them all.
 |             Epilogue              | Required Affinity                                   | Diary Unlocks |
