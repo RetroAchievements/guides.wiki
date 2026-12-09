@@ -1,6 +1,3 @@
-4904f-d1b9cad838-a17f5c3d1a-aadb662ee9-d4fcf4eeea-ecdc247bb3-89109ee205-47ba097f1f-b75dcee9e2-bd9f7c13f8-e40ee3ba73-4b43e36b0f-c93e2c759e-6fd0d4efa3-28b060106d-d5b53ec456-25873
-
-every 5-5 is a ghrc
 
 # **Retro Achievements Guide** <br> 🔶 ***Napple Tale: Arsia in Daydream*** <sub><sup> (Sega Dreamcast) </sup></sub>
 
