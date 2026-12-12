@@ -285,8 +285,11 @@ You will get hit right about here <br>
 
 Well done! <br>
 <img width="879" height="670" alt="image" src="https://github.com/user-attachments/assets/d75dda27-2870-48d0-a6f4-ba91a13daff2" />
+<img width="360" height="202" alt="b7ychf" src="https://github.com/user-attachments/assets/f6b6f0c6-b416-4160-b6cf-77c5f0f0830b" />
+
 
 + Immediately turn around and leave to the left
+
 + If you got experience before, go left until a Ra spawns, then run to the right side of the screen, let the Ra hit you and you will lose 10xp and will be pushed off the screen before you die. Repeat until you have at most 50xp (from my testing this is easy to grab the key and pause if you have 50xp, I had 30xp--3 frames--remaining)
 
 Stand here to drain xp <br>
