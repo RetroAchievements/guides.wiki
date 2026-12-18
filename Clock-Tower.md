@@ -28,6 +28,7 @@ Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64)
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
 - [Walkthrough](#walkthrough)
+- [Other Achievements](#other-achievements)
 
 # Introduction
 
