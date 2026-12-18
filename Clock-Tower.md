@@ -152,6 +152,8 @@ From here, your ending will be decided by what actions you took or did not take 
 
 # Ending Achievements
 
+Refer to the walkthrough to understand ending requirements.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657106.png"><big><pre>
 [Death Will Never Write My Name (25)](https://retroachievements.org/achievement/578992)
 _Obtain Ending S_
@@ -177,3 +179,26 @@ Ending A requires almost the same amount of work that ending S needs. To see end
 * Free the crow
 * Meet the prisoner in the cell
 * Choose the third floor in the elevator
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657104.png"><big><pre>
+[Shocking Twist (10)](https://retroachievements.org/achievement/578990)
+_Obtain Ending B_
+</pre></big>
+
+Ending B needs a little less work, but pay attention to what’s going on in the game. To see ending B, you must do the following:
+
+* See both Anne and Laura die or fail to free the crow
+* See Lotte die in the cave or learn about the clock tower switches from the religious study
+* Learn about Mary’s evil intentions (either find the skeleton in the secret room or see Mary shoot Lotte in the shed)
+* Choose the third floor in the elevator
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657103.png"><big><pre>
+[Pride's Fall (10)](https://retroachievements.org/achievement/578989)
+_Obtain Ending C_
+</pre></big>
+
+* Learn about the clock tower switches, either by Lotte in the cave or from the religious study
+* Learn about Mary’s evil intentions (either find the skeleton in the secret room or see Mary shoot Lotte in the shed)
+* Choose the second floor in the elevator
+
+It makes no difference if Anne or Laura are still alive or if you free the crow.
