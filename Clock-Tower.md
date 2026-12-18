@@ -61,3 +61,91 @@ I played this game with an Xbox controller. The controls defaulted to the follow
 I also bound Turbo to my controller for an easier time. On BizHawk, go to Config > Hotkeys and set whatever you want to the Turbo function. I set it to the left trigger on my controller. However you decide to set your controller up is completely up to you.
 
 As a side note, something important to point out is that the map can change between playthroughs. While the first part of the game is standard and stays the same, some rooms in the west wing will be different. You could walk into the room you thought was the west wing bathroom, but you’ll find the music room instead. It may trip you up, but it’s restricted to only a few rooms. 
+
+# Walkthrough
+
+I’m going to give you a few brief steps on how this game is played. The game is very short, but the path will be different almost every time you start a new playthrough. Your actions will also change the path and the ending you will get, which requires replays to get the achievements you didn’t get previously. This short walkthrough will cover the basic steps on how to reach endings S through F. Endings G and H will be covered in their achievement descriptions.
+
+When you begin the game, head through the door on the left and travel down the hallway. There’s a couple of rooms along the way. One of these rooms has an important item, the perfume, hidden in a dresser. Another room MIGHT have an important item, the west wing key. It’s located in the dark room with the television. Turn the light on by clicking on the switch on the wall, then investigate the box on top of the cabinet. If Jennifer says it’s empty, then the key is located somewhere else.
+
+In the room where you got the perfume, it’s also a good idea to let the parrot out, then cover it with a blanket. Doing this will give you a safe hiding spot when Scissorman starts chasing you. If you don’t silence the parrot, it will give your hiding place away when Scissorman enters the room and you’ll be forced to keep running.
+
+Once you have the perfume and possibly the key, you must make a decision on which of your friends will be killed. There’s no avoiding this. If you want to get ending S, I recommend either continuing to the left or backtrack through the open door in the wall and using a rock to smash open the crumbling wall. In both scenarios, Anne will be the one who dies. If you decide to enter the bathroom when Jennifer walks past it, then it will be Laura who dies instead. Laura is the easier of Jennifer’s friends to save, which is why I recommend ignoring the bathroom and continuing on.
+
+You will now be chased by Scissorman. While in chase mode, Jennifer will be running instead of walking and she cannot investigate anything. If she encounters Scissorman on her path, you need to mash the investigation button to push him over and run past him. To lose Scissorman, you have two choices: either run into the bathroom and lock the door or hide under the left bed in the room where you got the perfume. However, these are not guaranteed. Scissorman can break the bathroom door down if he wants to or jump on the bed and stab through the mattress. If the parrot isn’t silenced, it will also tell Scissorman where Jennifer is hiding.
+
+There is another spot you can hide that should deter Scissorman from chasing you and end the chase. From the starting point, go left until you reach another foyer-like room. This is where Anne could potentially be killed by being stabbed through the sky light above. Go up the stairs and take the left door. Go through the door inside. Click on the box behind the tall shelf. When Jennifer starts to climb it, mash the investigation button and she will pull herself up and over to hide from Scissorman. At that point, the music should stop, Scissorman will give up and leave and Jennifer will climb back over the cabinet.
+
+Let Jennifer rest. Take a step and stop her in place. She’ll sit down and regain some stamina. Fast forward for about a minute or two and she should be ready to continue.
+
+If you did escape Scissorman by climbing the cabinet, there’s a few items you’ll need to grab in here. Pick up the rope and a can of pesticide from the right side of the room. You’ll also need to go back to the other side where Jennifer hid earlier, but now she’s not willing to climb over it again. Move the cursor on the crate in the center of the room and Jennifer will push it. If she doesn’t do anything, you need to get her to realize she has to go back over the cabinet. Click on the box in the left part of the room and she’ll attempt to climb back up, but say that it’s no good. Now click on the crate and Jennifer will move it, then climb back over. She’ll pick up a black robe from the crate on the left.
+
+Leave the room. If you did not get the west wing key from the box, go left from here. You’ll see a hole in the wall and a large crate on the floor. There’s a bird’s nest in the hole. Click on the nest to have Jennifer realize it’s there, then click on the crate to have her move it. She’ll climb it and investigate the nest.
+
+You should now have the west wing key. Door keys are automatically used and are not a part of your inventory. There are three keys that can show up in your inventory, but don’t worry about it for now.
+
+Leave the top floor and go back down the stairs in the foyer. Walk to the left from the bottom of the stairs and go through the left door.
+
+From here, you could get ending H. See the achievement for more info. For now, walk into the first door you see. You’ll be in a kitchen. You can turn the light on if you want.
+
+Change your held item to the pesticide can and click on the big freezer in the upper left part of the room. Jennifer will fling open the door and kill a bunch of bugs that made their home in there. She will now have the Gold Key.
+
+**NOTE:** If you open the door without the pesticide, Jennifer’s stamina will automatically drop to the lowest possible level. If she gets chased by Scissorman, she will not be able to escape him and will very likely be killed. Avoid doing this.
+
+Check the fridge on the left side of the room for a ham.
+
+**BRANCHING POINT:** from here, you can make a choice that will decide what ending you will get.
+
+You can investigate the shelves between the fridge and the freezer for some drinks. Jennifer will take a sip, then wind up drugged and wake up in a cell. If you did not get the ham from the fridge, this is an automatic DEAD END. If you did get the ham, this will set you on the path to get ending A, B, C, D, E or F.
+
+You can go back to the second floor and go to the left. The Gold Key will unlock the door on the right. You will meet Miss Mary in here and she’ll give you a drink that will make Jen pass out. Again, you’ll wake up in a cell. If you don’t get the ham, this is an automatic DEAD END. If you did get the ham, this will set you on the path to get ending A, B, C, D, E or F.
+
+You can also not use the Gold Key yet and go through the door just above the stairs on the second floor. This will bring you to the west wing. This can set you on the path to ending S, but can also make endings B, C, D, E and F possible.
+
+If you choose to go through the west wing door and you did NOT see Anne die earlier, there is a chance she could die here. If you saw Laura die and you’re trying to get ending S, you need to run across the hall quickly. If a scream is heard, then Anne is dead and you’ll need to try again. This is why I recommend leaving the bathroom alone and trigger one of the events for Anne to die instead.
+
+In the SNES version of this game, Anne will be considered safe if you don’t look out the window, even if you hear the scream. In the PS1 and WS versions, Anne will be dead, whether you look out the window or not.
+
+Depending on what you did, your next move will also help to set the path ahead.
+
+If you got drugged and taken to jail, feed the ham to the prisoner you’re trapped with or he’ll eat you.
+
+You need to get out of the cell, but you need a key to do so. If you don’t have the key, Lotte will come along and free you. Once she lets you out, Miss Mary will come along and shoot Lotte dead. You need to grab a stick next to the door and whack Mary with it to escape her.
+
+If Lotte dies this way, this will set you on the path to endings A, B or C. It is now not possible to get endings D, E or F. If you saw Lottle die like this and saw either Anne or Laura die, it is now possible to get ending G. If all three of Jen’s friends are dead, ending G is not possible. See that achievement description for more info.
+
+Once you’ve escaped the shed, you can go left and move a crate blocking a door. This will bring you to the lower west wing hall. Go right.
+
+Now that you’re in the west wing, you have a few tasks to handle. You need to figure out if the game wants you to get the scepter or the idol. This is decided upon starting the game and it can’t be changed on your current playthrough. If you’re trying to get the idol achievement, but the route forces you to get the scepter, you’ll need to restart. You’ll need one of these in order to progress towards all endings except for G and H.
+
+First, go to the second floor, if you’re not already there. Head to the left. Go through the doors until you find a ruined-looking child’s room. Investigate the box on the right side of the room and Jennifer should find the ritual key. Beware, one of the dolls will come to life and attack you. As it gets closer, it will trigger a panic. Mash the A button to avoid dying. Once again, let Jennifer take a rest before continuing.
+
+Now you have the key, but you need to find another item. Go through doors on the first floor until you find the music room. Check the curtain on the left side of the room. You will either find Scissorman or the scepter. If you find Scissorman, then you need to escape him.
+
+To set yourself on the path to ending S or discover Mary’s evil intentions if you did not see her shoot Lotte earlier, go to the second floor of the west wing. Go all the way right until you find a cracked floor. If you’re being chased by Scissorman, Jennifer will jump across the floor to lose him. If you’re not, use the wood plank on the wall to make a small bridge. Go right until you see a door, then go in it. You may get an unwelcome surprise by Scissorman or a cat will jumpscare Jennifer. If you get Scissorman, you need to escape him again. If you get the cat, there’s nothing to worry about. Investigate the cart on the right side of the room and Jen will move it. She’ll comment on how the wall seems weak. Use a stick on the right side of the room to break the wall down and walk in. Investigate the items around and the skeleton in the corner.
+
+This skeleton and the items will not be here if you got thrown in jail and met the prisoner in there. Finding the skeleton will set you on the path to ending S, but also help Jennifer realize Mary is evil. If you came to the west wing before being thrown in jail and ignore this room, Jennifer won’t know Mary has evil intentions. Not knowing Mary has evil intentions and continuing the game will set you on the path for endings D, E and F.
+
+If you did not find the scepter, you need to find the idol. To find it, you will need to backtrack to the east wing. Use the Gold Key to enter the room with the phone. If Jennifer was caught by Miss Mary earlier, then the room will be empty. If Jennifer discovers the skeleton and Mary is in here, Jennifer won’t be quick to trust Mary and Mary will try to stab her. Leave the room if this happens and re-enter. If you did not discover the skeleton and did not get thrown in jail earlier, you will now if Mary is in here.
+
+Once you’re safe in the phone room, inspect the table in the center for the silver key.
+
+**NOTE:** If you did not see Laura die earlier in the bathroom, you can inspect the suit of armor in the corner to find her corpse. If you do this, endings S and A will no longer be possible to get. You will now be set on the path for endings B or C. If you managed to avoid Mary being in here and weren’t thrown in jail earlier or found the skeleton, you’re still on the path to endings D, E and F.
+
+Now that you have the silver key, head to the other locked door in the east wing. You’ll be in the religious study. If you got the scepter from the music room, investigate the wall, then push the left bookcase over and then investigate the wall again. Jennifer will learn how she needs to use the scepter. If you did not get the scepter, check the bookshelf on the right side for a note. Jennifer will learn that the demon idol is in the hand of a statue. Backtrack over towards the secret room and check the statues until your cursor directs you to the left hand of one of them. Jen should find the demon idol.
+
+**BRANCHING POINT:** checking the desk in the study will also give Jennifer an important clue. If Lotte was killed in the shed earlier, you must check this desk if you want to get ending A, B or C. If Lotte wasn’t killed, you can ignore this desk and still be on the path for either S or A (depending on if you found the skeleton or met the prisoner in the shed). Endings B, C, D, E or F are still possible. If Lotte was killed and you ignore the desk, you will be on the path for ending F only.
+
+**BRANCHING POINT:** In order to be on the path for ending S or A, you have another task to do. Go back to the west wing and look for the taxidermy room. It has a bunch of animal heads on the wall and shelves with jars. Turn the light off, then go left. Inspect a box that seems to be glittering and you’ll get a dagger. (The dagger can’t be found when the light is on, for some reason.) Now inspect the closet just above you. A mummified corpse will get up and attack you. You need to select the dagger you just picked up or it will kill you in one hit. Once the corpse crumbles, Jen will find the hatchery key. Now you must find the cage room on the first floor of the west wing. Once you locate it, unlock the cage to free a lone crow with the key in your inventory. You can also free a rat, but this has no impact on your ending. Freeing the crow will not make ending B possible.
+
+Once you’re armed with knowledge and necessary items, look for the ceremony room. It’s got a huge pentagram on the floor, candles along the wall facing Jen when she walks in and a curtain in the back. You must either use the scepter on the vase on the upper right side or the demon idol on the altar near the candles. The center of the pentagram will open, revealing a path down. Ahead, you’ll see a dog that you need to trick to get past. Put the black robe on and use the perfume on yourself. Once you’ve gotten past the dog, you’re now at the point of no return.
+
+Careful. If you try to go past the dog without the robe and perfume, the dog will maul Jennifer to death.
+
+**BRANCHING POINT:** If Lotte was not killed in the shed earlier, go all the way to the right and you’ll find Lotte surrounded by candles, dying. She uses her last breath to tell Jennifer about the clock tower. Now Jen will have an important clue to ending the nightmare, especially if she did not check the desk in the study. Meeting Lotte here will now make ending F impossible. Lotte will not be here if she was killed in the shed.
+
+If you do not go to the right, simply go through the cave entrance on the wall. It’s located between two candles. Pay attention to your cursor changing.
+
+From here, go all the way to the right, inspect the curtain and mash the A button to escape the giant demon baby. Once Jen climbs to the top and the demon goes up in flames, go to the left and go through another cave entrance between two candles on the wall. You’ll head to the elevator.
+
+From here, your ending will be decided by what actions you took or did not take during your trek to this point. Let’s discuss achievements.
