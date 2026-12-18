@@ -202,3 +202,56 @@ _Obtain Ending C_
 * Choose the second floor in the elevator
 
 It makes no difference if Anne or Laura are still alive or if you free the crow.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657102.png"><big><pre>
+[A Mother's Love (10)](https://retroachievements.org/achievement/578988)
+_Obtain Ending D_
+</pre></big>
+
+Pay attention to the steps you take to get to this ending. In order to reach ending D, you must do the following:
+
+* Learn about the clock tower switches, either from Lotte dying in the cave or the religious study
+* Do NOT learn about Mary’s evil intentions (seeing Mary shoot Lotte in the cave or finding the skeleton are both methods for Jen to learn about Mary’s intent)
+* Choose the second floor in the elevator
+
+It makes no difference if Anne or Laura are still alive or if you free the crow.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657101.png"><big><pre>
+[Forgetting the Basics of CQC (10)](https://retroachievements.org/achievement/578987)
+_Obtain Ending E_
+</pre></big>
+
+Ending E is pretty much the same as ending D, but with one minor difference. To get this ending, you must do the following:
+
+* Learn about the clock tower switches, either from Lotte dying in the cave or the religious study
+* Do NOT learn about Mary’s evil intentions (seeing Mary shoot Lotte in the cave or finding the skeleton are both methods for Jen to learn about Mary’s intent)
+* Choose the third floor in the elevator
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657100.png"><big><pre>
+[Offscreen'd (10)](https://retroachievements.org/achievement/578986)
+_Obtain Ending F_
+</pre></big>
+
+The only thing you need for ending F is to NOT learn about the clock tower switches, either from Lotte in the cave or the religious study. Everything else does not matter. The easiest way to get this is to see Lotte die in the shed and do NOT check the desk in the religious study.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657099.png"><big><pre>
+[Jennifer Died on the Way Back to Her Home Planet (5)](https://retroachievements.org/achievement/578985)
+_Obtain Ending G_
+</pre></big>
+
+Ending G and ending H are easy to get from the start of a new playthrough. To get ending G, you need to see two of Jen’s friends die, then find a car in the east wing garage. Locate a car key in the box behind the car and use it on the car. Jennifer will get in, start the car up and drive off. This ending is not possible to get if you see all three friends die in one playthrough.
+
+The fastest way to get this is to trigger Anne falling from the ceiling in the second foyer, escape Scissorman, grab the ham from the kitchen and drink the drugged drinks on the shelf. Jen will wake up in the cell. Give the ham to the prisoner to avoid being eaten. Lotte will come along and free Jen, then she’ll be shot by Miss Mary. Bonk Mary on the head and escape the shed. Head to the garage and flee.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657098.png"><big><pre>
+[Let’s Be Brave and Run Away (5)](https://retroachievements.org/achievement/578984)
+_Obtain Ending H_
+</pre></big>
+
+Ending H is the fastest ending to get from the start of a new playthrough. It’s the same as ending G, only you need to see just one if Jen’s friends die for this. From the start, head left. Choose to see Laura die in the shower or Anne fall from the ceiling. Escape from Scissorman as fast as you can. Once you’ve shaken him off your trail, go to the garage and find the car key. You’ll have to use it three times to get Jen to start it up and take off.
+
+That’s all the endings!
+
+# Other Achievements
+
+The rest of the set’s achievements are fairly straight forward. Many of these are unlocked simply by progressing through a normal playthrough. But it will not be possible to get all these achievements on a single playthrough. Some of them require a bit of luck. If the game just decides not to let something happen, there’s not much you can do about it and you’ll have to keep trying.
