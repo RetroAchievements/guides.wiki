@@ -24,6 +24,11 @@ Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64)
 
 **with some thought and careful pathing, you may not need to replay this nine times. Some endings are easy to get within the first five minutes and you can pick up from just before you triggered that ending to continue playing. However, as stated above, the game will randomly generate your decided game and it could just choose to not generate that one item you need for one achievement. I’ve had a playthrough on one of the other ports where the Demon Idol just refused to spawn after many playthroughs. Your experience may vary.
 
+- [Synopsis](#synopsis)
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Walkthrough](#walkthrough)
+
 # Introduction
 
 Clock Tower: The First Fear, also simply known as Clock Tower, was first released on the Super Famicom in Japan on September 14, 1995. It never saw any official overseas release until 2024 when WayForward gave it an official release in English for the first time. Until that point, Clock Tower: The First Fear had an English audience kept alive thanks to English fan translations. The story of Clock Tower: The First Fear follows Jennifer Simpson, an orphan who has been adopted by the Barrows family and brought to the titular location with three of her friends. Jennifer soon finds herself embroiled in extreme danger after she witnesses one of her friends being killed and begins a desperate struggle for her freedom from the nightmare.
