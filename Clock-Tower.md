@@ -112,7 +112,7 @@ If you got drugged and taken to jail, feed the ham to the prisoner you’re trap
 
 You need to get out of the cell, but you need a key to do so. If you don’t have the key, Lotte will come along and free you. Once she lets you out, Miss Mary will come along and shoot Lotte dead. You need to grab a stick next to the door and whack Mary with it to escape her.
 
-If Lotte dies this way, this will set you on the path to endings A, B or C. It is now not possible to get endings D, E or F. If you saw Lottle die like this and saw either Anne or Laura die, it is now possible to get ending G. If all three of Jen’s friends are dead, ending G is not possible. See that achievement description for more info.
+If Lotte dies this way, this will set you on the path to endings A, B or C. It is now not possible to get endings D or E. If you saw Lottle die like this and saw either Anne or Laura die, it is now possible to get ending G. If all three of Jen’s friends are dead, ending G is not possible. See that achievement description for more info.
 
 Once you’ve escaped the shed, you can go left and move a crate blocking a door. This will bring you to the lower west wing hall. Go right.
 
@@ -124,19 +124,19 @@ Now you have the key, but you need to find another item. Go through doors on the
 
 To set yourself on the path to ending S or discover Mary’s evil intentions if you did not see her shoot Lotte earlier, go to the second floor of the west wing. Go all the way right until you find a cracked floor. If you’re being chased by Scissorman, Jennifer will jump across the floor to lose him. If you’re not, use the wood plank on the wall to make a small bridge. Go right until you see a door, then go in it. You may get an unwelcome surprise by Scissorman or a cat will jumpscare Jennifer. If you get Scissorman, you need to escape him again. If you get the cat, there’s nothing to worry about. Investigate the cart on the right side of the room and Jen will move it. She’ll comment on how the wall seems weak. Use a stick on the right side of the room to break the wall down and walk in. Investigate the items around and the skeleton in the corner.
 
-This skeleton and the items will not be here if you got thrown in jail and met the prisoner in there. Finding the skeleton will set you on the path to ending S, but also help Jennifer realize Mary is evil. If you came to the west wing before being thrown in jail and ignore this room, Jennifer won’t know Mary has evil intentions. Not knowing Mary has evil intentions and continuing the game will set you on the path for endings D, E and F.
+This skeleton and the items will not be here if you got thrown in jail and met the prisoner in there. Finding the skeleton will set you on the path to ending S, but also help Jennifer realize Mary is evil. If you came to the west wing before being thrown in jail and ignore this room, Jennifer won’t know Mary has evil intentions. Not knowing Mary has evil intentions and continuing the game will set you on the path for endings D or E.
 
 If you did not find the scepter, you need to find the idol. To find it, you will need to backtrack to the east wing. Use the Gold Key to enter the room with the phone. If Jennifer was caught by Miss Mary earlier, then the room will be empty. If Jennifer discovers the skeleton and Mary is in here, Jennifer won’t be quick to trust Mary and Mary will try to stab her. Leave the room if this happens and re-enter. If you did not discover the skeleton and did not get thrown in jail earlier, you will now if Mary is in here.
 
 Once you’re safe in the phone room, inspect the table in the center for the silver key.
 
-**NOTE:** If you did not see Laura die earlier in the bathroom, you can inspect the suit of armor in the corner to find her corpse. If you do this, endings S and A will no longer be possible to get. You will now be set on the path for endings B or C. If you managed to avoid Mary being in here and weren’t thrown in jail earlier or found the skeleton, you’re still on the path to endings D, E and F.
+**NOTE:** If you did not see Laura die earlier in the bathroom, you can inspect the suit of armor in the corner to find her corpse. If you do this, endings S and A will no longer be possible to get. You will now be set on the path for endings B or C. If you managed to avoid Mary being in here and weren’t thrown in jail earlier or found the skeleton, you’re still on the path to endings D or E.
 
 Now that you have the silver key, head to the other locked door in the east wing. You’ll be in the religious study. If you got the scepter from the music room, investigate the wall, then push the left bookcase over and then investigate the wall again. Jennifer will learn how she needs to use the scepter. If you did not get the scepter, check the bookshelf on the right side for a note. Jennifer will learn that the demon idol is in the hand of a statue. Backtrack over towards the secret room and check the statues until your cursor directs you to the left hand of one of them. Jen should find the demon idol.
 
-**BRANCHING POINT:** checking the desk in the study will also give Jennifer an important clue. If Lotte was killed in the shed earlier, you must check this desk if you want to get ending A, B or C. If Lotte wasn’t killed, you can ignore this desk and still be on the path for either S or A (depending on if you found the skeleton or met the prisoner in the shed). Endings B, C, D, E or F are still possible. If Lotte was killed and you ignore the desk, you will be on the path for ending F only.
+**BRANCHING POINT:** checking the desk in the study will also give Jennifer an important clue. If Lotte was killed in the shed earlier, you must check this desk if you want to get ending A, B or C. Endings D or E will be possible if Jen doesn't know Mary is evil. If Lotte wasn’t killed, you can ignore this desk and still be on the path for either S or A (depending on if you found the skeleton or met the prisoner in the shed). Endings B, C, D, E or F are still possible. If Lotte was killed and you ignore the desk, you will be on the path for ending F only.
 
-**BRANCHING POINT:** In order to be on the path for ending S or A, you have another task to do. Go back to the west wing and look for the taxidermy room. It has a bunch of animal heads on the wall and shelves with jars. Turn the light off, then go left. Inspect a box that seems to be glittering and you’ll get a dagger. (The dagger can’t be found when the light is on, for some reason.) Now inspect the closet just above you. A mummified corpse will get up and attack you. You need to select the dagger you just picked up or it will kill you in one hit. Once the corpse crumbles, Jen will find the hatchery key. Now you must find the cage room on the first floor of the west wing. Once you locate it, unlock the cage to free a lone crow with the key in your inventory. You can also free a rat, but this has no impact on your ending. Freeing the crow will not make ending B possible.
+**BRANCHING POINT:** In order to be on the path for ending S or A, you have another task to do. Go back to the west wing and look for the taxidermy room. It has a bunch of animal heads on the wall and shelves with jars. Turn the light off, then go left. Inspect a box that seems to be glittering and you’ll get a dagger. (The dagger can’t be found when the light is on, for some reason.) Now inspect the closet just above you. A mummified corpse will get up and attack you. You need to select the dagger you just picked up or it will kill you in one hit. Once the corpse crumbles, Jen will find the hatchery key. Now you must find the cage room on the first floor of the west wing. Once you locate it, unlock the cage to free a lone crow with the key in your inventory. You can also free a rat, but this has no impact on your ending. Freeing the crow will make ending B not possible.
 
 Once you’re armed with knowledge and necessary items, look for the ceremony room. It’s got a huge pentagram on the floor, candles along the wall facing Jen when she walks in and a curtain in the back. You must either use the scepter on the vase on the upper right side or the demon idol on the altar near the candles. The center of the pentagram will open, revealing a path down. Ahead, you’ll see a dog that you need to trick to get past. Put the black robe on and use the perfume on yourself. Once you’ve gotten past the dog, you’re now at the point of no return.
 
@@ -149,3 +149,31 @@ If you do not go to the right, simply go through the cave entrance on the wall. 
 From here, go all the way to the right, inspect the curtain and mash the A button to escape the giant demon baby. Once Jen climbs to the top and the demon goes up in flames, go to the left and go through another cave entrance between two candles on the wall. You’ll head to the elevator.
 
 From here, your ending will be decided by what actions you took or did not take during your trek to this point. Let’s discuss achievements.
+
+# Ending Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657106.png"><big><pre>
+[Death Will Never Write My Name (25)](https://retroachievements.org/achievement/578992)
+_Obtain Ending S_
+</pre></big>
+
+This is ending S and the ending that can require a fair bit of work to accomplish. In order to see this ending, you must do the following:
+
+* Only see either Anne or Laura die (one must survive to the end)
+* See Lotte die in the cave or learn about the clock tower switches from the religious study
+* Free the crow
+* Find the skeleton in the secret room
+* Choose the third floor in the elevator
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657105.png"><big><pre>
+[Abnormal Survivor (10)](https://retroachievements.org/achievement/578991)
+_Obtain Ending A_
+</pre></big>
+
+Ending A requires almost the same amount of work that ending S needs. To see ending A, you must do the following:
+
+* Only see either Anne or Laura die (one must survive to the end)
+* See Lotte die in the cave or learn about the clock tower switches from the religious study
+* Free the crow
+* Meet the prisoner in the cell
+* Choose the third floor in the elevator
