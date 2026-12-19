@@ -126,7 +126,7 @@ As your Mocchi leaves to investigate, a doppelgänger Mocchi named Becker should
 
 Suezo Orb: The SuezoOrb is the easiest to obtain, as you simply need to keep any breed of Suezo of any Rank (this will work for E Rank). One week (the very next week if you only just regenerated the Suezo), Holly will say that your monster has gone missing. Your Suezo will shortly return and give you the SuezoOrb it found.
 
-Tiger Orb: The TigerOrb requires that you take an A Rank Tiger to the Promias Ruins. As with the MochiOrb, you'll know you did this right when your Tiger starts to behave strangely. Travel to the southeast corner and look for a Roman-style temple. Its directions are: Up from the camp, left, left, left, down, down, right, remove the roadblock, and investigate the temple. Your Tiger should then find the TigerOrb.
+Tiger Orb: The TigerOrb requires that you take an A Rank purebred Tiger to the Promias Ruins. As with the MochiOrb, you'll know you did this right when your Tiger starts to behave strangely. Travel to the southeast corner and look for a Roman-style temple. Its directions are: Up from the camp, left, left, left, down, down, right, remove the roadblock, and investigate the temple. Your Tiger should then find the TigerOrb.
 
 Finding the Phoenix: Once you have obtained all the Orbs and unlocked the other monsters, wait until January Week 1 with a monster that is at least A Rank. If you have performed everything correctly, Mardoc will visit the ranch and wish you a happy new year. While everyone is talking, the Flare Orb suddenly activates and absorbs the other Orbs. Holly feels that it is pulling towards the Promias Ruins and you will leave to investigate.
 
