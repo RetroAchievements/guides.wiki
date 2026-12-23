@@ -73,6 +73,17 @@ _Finish the game without entering warp zones or secret areas, and without using 
 ### World 1 (1-1 to 1-4)
 
 #### World 1-1
+
+_Map by Rick N. Bruns_ 
+
+<a href="https://github.com/user-attachments/assets/1ee17aba-7b53-47cc-8b51-19085383bae1" target="_blank">
+  <img src="https://github.com/user-attachments/assets/1ee17aba-7b53-47cc-8b51-19085383bae1" width="1000" alt="SuperMarioBrosMap1-1">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
 1. **First Power-Up:** Run right past the first Goomba to the opening block cluster. Hit the **leftmost `?` block** in the 5-block row to spawn a Super Mushroom, let it drop to the right, and collect it.
    
 **Unlocks 1 Cheevo:** 
@@ -80,7 +91,8 @@ _Finish the game without entering warp zones or secret areas, and without using 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321909.png"><big><pre>[Shroooooms... (1)](https://retroachievements.org/achievement/3159)
 _Find and collect a Magic Mushroom_
 </pre></big><br>
-ㅤ
+
+<p>&nbsp;</p>
 
 2. **Hidden 1-Up Mushroom:** Jump over the first four green pipes and stop **one tile before the small pit**. Jump straight up to reveal an invisible block containing a 1-Up Mushroom, then follow it across the pit to collect it (bringing you to 4 lives).
 
@@ -92,30 +104,137 @@ _Get 4 lives_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321959.png"> <big><pre> [Fancy Mushrooms Picker I (2)](https://retroachievements.org/achievement/39680)
 _Collect the hidden 1-up on World 1-1_
-</pre></big>
+</pre></big><br>
 
-
+<p>&nbsp;</p>
 
 3. **Fire Flower:** Just past the small pit, hit the **upper-right `?` block** above the 3-brick row as Super Mario to grab the Fire Flower.
-   * ➔ **Unlocks:** *Now You're Playing With Fire! (1)*
+
+**Unlocks 1 Cheevo:**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321910.png"> <big><pre> [Now You're Playing With Fire! (1)](https://retroachievements.org/achievement/3158)
+_Find and collect a Fire Flower_
+</pre></big><br>
+
+<p>&nbsp;</p>
+
 4. **Multi-Coin Block & Starman:** Because we are skipping the 1-1 bonus pipe on this run, hit the **multi-coin brick block** in the middle section (tap rapidly for up to 15 coins) to hit 50 total coins, and bump the **second brick from the right** in the next lower row for a Starman.
-   * ➔ **Unlocks:** *If I Were a Rich Man (1)* & *I'm a Super Star! (1)*
+
+**Unlocks 2 Cheevos:** 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/386432.png"> <big><pre> [If I Were a Rich Man (1)](https://retroachievements.org/achievement/3152)
+_Collect 50 Coins_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321911.png"> <big><pre> [I'm a Super Star! (1)](https://retroachievements.org/achievement/3223)
+_Find and collect a Starman_
+</pre></big><br>
+
+<p>&nbsp;</p>
+
 5. **Flagpole Top & Fireworks:** Hold **Run (B) + Right** up the final 8-step staircase and leap from the top step onto the flagpole ball for **5,000 points**. Make sure the last digit of the timer is **1, 3, or 6** when you grab the pole to trigger fireworks.
-   * ➔ **Unlocks:** *Top of the Flagpole (3)* & *Celebrate in Style (3)*
+
+**Unlocks 2 Cheevos:** 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/386431.png"> <big><pre> [Top of the Flagpole (3)](https://retroachievements.org/achievement/3250)
+_Earn a 5000 Point Bonus by touching the top of the flagpole_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321915.png"> <big><pre> [Celebrate in Style (3)](https://retroachievements.org/achievement/3251)
+_Finish a level with lots of fireworks_
+</pre></big><br>
+
+<p>&nbsp;</p>
+
+---
+
+<p>&nbsp;</p>
 
 #### World 1-2
+
+_Map by Rick N. Bruns_
+
+<a href="https://github.com/user-attachments/assets/4d79585e-f753-42ac-b605-4061faef9f5c" target="_blank">
+  <img src="https://github.com/user-attachments/assets/4d79585e-f753-42ac-b605-4061faef9f5c" width="1000" alt="SuperMarioBrosMap1-2">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+
+
 1. **Maintain Fire Mario:** Hit the **leftmost `?` block** in the opening 5-block row if you took damage in 1-1.
+
 2. **Hidden 1-Up Block:** Midway through the stage, right after the first pit and the small stone steps, jump beneath the **upper brick ceiling** just before the next pit (two tiles left of the elevated brick structure) to reveal a hidden 1-Up block.
-   * ➔ **Unlocks:** *Fancy Mushrooms Picker II (2)*
-3. **Standard Exit:** Ride the moving lifts at the end and enter the normal green exit pipe leading to World 1-3. *(Do not break the ceiling bricks to go to the Warp Zone!)*
+
+**Unlocks 1 Cheevo:**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321960.png"> <big><pre> [Fancy Mushrooms Picker II (2)](https://retroachievements.org/achievement/39681)
+_Collect the hidden 1-up on World 1-2_
+</pre></big>
+
+<p>&nbsp;</p>
+
+3. **Standard Exit:** Ride the moving lifts at the end and enter the normal green exit pipe leading to World 1-3. *(Do NOT break the ceiling bricks to go to the Warp Zone!)*
+
+<p>&nbsp;</p>
+
+---
+
+<p>&nbsp;</p>
 
 #### World 1-3
+
+_Map by Rick N. Bruns_
+
+<a href="https://github.com/user-attachments/assets/281d741b-2db4-43ad-8045-c875ecf14ed8" target="_blank">
+  <img src="https://github.com/user-attachments/assets/281d741b-2db4-43ad-8045-c875ecf14ed8" width="1000" alt="SuperMarioBrosMap1-3">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+
 1. **Collect All 23 Coins:** Carefully collect **every single coin** across the treetops and moving horizontal lifts. There are no achievements triggered directly inside 1-3, but grabbing all 23 coins is **mandatory** so the hidden 1-Up block spawns at the start of World 2-1.
+
 2. **Momentum Tip:** Tap **Left** briefly mid-air before landing on small platforms to brake your forward momentum.
 
+<p>&nbsp;</p>
+
+---
+
+<p>&nbsp;</p>
+
 #### World 1-4
+
+_Map by Rick N. Bruns_
+
+<a href="https://github.com/user-attachments/assets/b4828a2d-4760-48ec-b26b-b366ac81d7bf" target="_blank">
+  <img src="https://github.com/user-attachments/assets/b4828a2d-4760-48ec-b26b-b366ac81d7bf" width="1000" alt="SuperMarioBrosMap1-4">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+
 1. **Defeat False Bowser with Fireballs:** Navigate past the rotating firebars and reach the final bridge. Stay on the left side of the bridge and hit Bowser with **5 fireballs** until he falls into the lava (revealing his true Goomba form), then touch the axe to rescue the Toad.
-   * ➔ **Unlocks:** *So Long, Brittle Phony! I (Goomba) (5)* & *She's in Another What??
+
+**Unlocks 2 Cheevos:** 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321938.png"> <big><pre> [So Long, Brittle Phony! I (Goomba) (5)](https://retroachievements.org/achievement/3221)
+_Defeat "Bowser" on World 1-4 with fireballs_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321916.png"> <big><pre> [She's in Another What?? (3)](https://retroachievements.org/achievement/3153)
+_Find out where the princess is in World 1-4_
+</pre></big><br>
+
+<p>&nbsp;</p>
+
+_By the end of World 1, you should have earned the following achievements for this run:_
 
 **Cheevo Checklist - World 1:**
 
