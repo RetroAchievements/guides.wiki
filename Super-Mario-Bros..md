@@ -1,0 +1,220 @@
+![Super Mario Bros. Banner](https://retroachievements.org)
+
+# 1) Synopsis
+
+* **Set Difficulty:** 7/10
+* **Approximate time to master:** 12-18 hours
+* **Minimum numbers of playthroughs needed:** 2 full runs (Warpless + Second Quest) plus individual world challenge runs
+* **Number of missable achievements:** None (stage select via Warp Zones or short runs makes everything quickly replayable)
+* **Does difficulty affect achievements?:** Yes (Second Quest changes enemies and speeds up movement)
+* **Hardest achievement of the set:** Pacifist Mario VIII / Master Plumber VIII
+
+# 2) Introduction
+
+*Super Mario Bros.* might be the most iconic platformer ever made, but mastering this 76-achievement set (put together by Salsa, Scott, JAM, sirus2000, mrvsonic87, and pgj1997) is a whole different beast. Simply beating Bowser won't cut it here; you'll have to deal with strict coin quotas, deathless world clears, and brutal Pacifist runs (oh, the irony!), especially once you hit the late-game Hammer Bros. in World 7 and 8. 
+
+Because a lot of these challenges directly contradict each other, trying to do everything at once will only lead to frustration. Breaking the set down into the five steps below is by far the easiest way to tackle the mastery without losing your mind.
+
+
+# 3) Walkthrough
+
+[**Step 1: Warpless Playthrough & Collectibles**](#step-1-warpless-playthrough--collectibles--total-points-186)
+
+Play through all 32 stages from World 1-1 to World 8-4 without using Warp Zones or the Continue code. Defeat Bowser with **5 fireballs** instead of touching the axe, and collect every single coin in each **X-3 stage** (1-3, 2-3, etc.) to spawn hidden 1-Up blocks at the start of the following X-1 stages.
+
+***
+
+[**Step 2: Warp Run, Second Quest & Stage Tricks**](#step-2-warp-run-second-quest--stage-tricks--total-points-88)
+
+After clearing World 8-4, start the Second Quest and use the Warp Zones in World 1-2 and World 4-2 to quickly beat Bowser a second time. Use this phase to clean up isolated stage tricks like the World 1-1 speedrun and the World 3-1 1-Up staircase.
+
+***
+
+[**Step 3: Master Treasure Hunter (Coin Challenges)**](#step-3-master-treasure-hunter-coin-challenges--total-points-115)
+
+Clear each individual world without dying while hitting its strict coin quota (e.g., 120 coins in World 1). You must locate hidden single-coin blocks and rapidly tap timed multi-coin bricks.
+
+***
+
+[**Step 4: Pacifist Mario (No-Kill Runs)**](#step-4-pacifist-mario-no-kill-runs--total-points-144)
+
+Beat each world without defeating a single enemy. Avoid Fire Flowers, never bump bricks beneath walking enemies, and use Super Mario's damage invincibility frames to slip past tight formations.
+
+***
+
+[**Step 5: Master Plumber & Deathless Run**](#step-5-master-plumber--deathless-run--total-points-240)
+
+With every stage memorized, clear each world without losing a life, then combine your routes for a full deathless run.
+
+# 4) Tips and Tricks
+
+* **Air Braking:** Mario carries heavy ground momentum. Tap **Left** briefly mid-air before landing on small platforms to stop cleanly without sliding off.
+* **Fire Flower Safety:** Keep Fire Mario active whenever allowed—eliminating Hammer Bros. and Cheep-Cheeps from afar removes most RNG hazards.
+* **1-Up Overflow Warning:** Never exceed **127 lives** on the World 3-1 staircase, or the NES byte counter will overflow and trigger an instant Game Over on your next death.
+
+***
+
+## Step 1: Warpless Playthrough & Collectibles | **Total points: 186**
+
+### World 1 (1-1 to 1-4)
+* **World 1-1:** Hit the leftmost `?` block in the opening 5-block row for a Super Mushroom. Jump one tile before the small pit after the fourth green pipe to reveal the hidden 1-Up block. Grab the upper-right `?` block past the pit for a Fire Flower, and hit the second brick from the right in the middle lower row for a Starman. Jump from the top stair onto the flagpole ball for 5,000 points, and touch it when the timer ends in **1, 3, or 6** for fireworks. *(Skip the 1-1 bonus pipe on this run so you don't invalidate "Winners Don't Use Warps or Cheats".)*
+* **World 1-2:** Hit the opening `?` block for Fire Mario, jump into the small gap near the middle of the stage to reveal a hidden 1-Up block, and exit through the standard green pipe at the end to World 1-3.
+* **World 1-3:** Collect **all 23 coins** across the treetops and moving lifts so the hidden 1-Up block spawns at the start of World 2-1.
+* **World 1-4:** Stand on the left side of the bridge and hit Bowser with **5 fireballs** before touching the axe.
+
+**Unlocked in World 1:**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321909.png"> <big><pre> [Shroooooms... (1)](https://retroachievements.org/achievement/3159)
+_Find and collect a Magic Mushroom_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321910.png"> <big><pre> [Now You're Playing With Fire! (1)](https://retroachievements.org/achievement/3158)
+_Find and collect a Fire Flower_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321911.png"> <big><pre> [I'm a Super Star! (1)](https://retroachievements.org/achievement/3223)
+_Find and collect a Starman_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/386432.png"> <big><pre> [If I Were a Rich Man (1)](https://retroachievements.org/achievement/3152)
+_Collect 50 Coins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321912.png"> <big><pre> [1-Up (2)](https://retroachievements.org/achievement/27180)
+_Get 4 lives_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321959.png"> <big><pre> [Fancy Mushrooms Picker I (2)](https://retroachievements.org/achievement/39680)
+_Collect the hidden 1-up on World 1-1_
+</pre></big>
+
+
+* `[INSERT BLOCK: Fancy Mushrooms Picker II (2)]`
+* `[INSERT BLOCK: Top of the Flagpole (3)]`
+* `[INSERT BLOCK: Celebrate in Style (3)]`
+* `[INSERT BLOCK: She's in Another What?? (3)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! I (Goomba) (5)]`
+
+---
+
+### World 2 (2-1 to 2-4)
+* **World 2-1:** Jump under the left edge of the floating brick row right at the start to reveal the hidden 1-Up block unlocked by 1-3's coins. *(Skip the beanstalk vine for now to keep your warpless run clean.)*
+* **World 2-2:** Entering this stage immediately unlocks *Going for a Dip*. Stay in the lower third of the screen to avoid Bloopers, tap **A** steadily over the two ocean floor pits, and snipe Cheep-Cheeps with fireballs.
+* **World 2-3:** Sprint across the bridge while grabbing **all 30 coins** on the upper platforms so the hidden 1-Up spawns in World 3-1.
+* **World 2-4:** Hit Bowser with **5 fireballs** from the left side of the bridge before grabbing the axe.
+
+**Unlocked in World 2:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker III (10)]`
+* `[INSERT BLOCK: Going for a Dip (2)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! II (Koopa Troopa) (5)]`
+
+---
+
+### World 3 (3-1 to 3-4)
+* **World 3-1:** Jump on the small starting bridge before the first Hammer Bros. to hit the hidden 1-Up block. At the final staircase before the flagpole, bounce repeatedly on the second descending Koopa shell to chain 1-Ups (stop around 80–90 lives).
+* **World 3-2:** Grab the hidden Starman in the first third of the stage to plow safely through the Koopa crowds.
+* **World 3-3:** Collect **all 22 coins** across the treetops and pulley platforms. Jump off pulley platforms quickly before the rope snaps.
+* **World 3-4:** Defeat Bowser with **5 fireballs** at the end.
+
+**Unlocked in World 3:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker IV (10)]`
+* `[INSERT BLOCK: Cultural History (10)]`
+* `[INSERT BLOCK: Combo Master I (Night Run) (5)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! III (Buzzy Beetle) (5)]`
+
+---
+
+### World 4 (4-1 to 4-4)
+* **World 4-1:** Grab the hidden 1-Up block near the start (unlocked via 3-3's coins) and keep moving steadily so Lakitu's Spinies don't pile up behind you.
+* **World 4-2:** Ignore the ceiling and beanstalk routes and exit normally via the green pipe at the end.
+* **World 4-3:** Collect **all 27 coins** across the mushroom platforms to trigger the World 5-1 hidden 1-Up.
+* **World 4-4:** First maze castle—take the **upper path** at the first split, then the **lower path** at the second split, and defeat Bowser with **5 fireballs**.
+
+**Unlocked in World 4:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker V (10)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! IV (Spiny) (5)]`
+
+---
+
+### World 5 (5-1 to 5-4)
+* **World 5-1:** Collect the hidden 1-Up block near the beginning (unlocked via 4-3's coins) and watch for off-screen Bullet Bills.
+* **World 5-2:** Keep Fire Mario to eliminate the Hammer Bros. on the elevated brick rows, and stay on the main ground route (skip the beanstalk).
+* **World 5-3:** Collect **all 24 coins** across the bridge and moving lifts.
+* **World 5-4:** Dodge the rotating firebars and defeat Bowser with **5 fireballs**.
+
+**Unlocked in World 5:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker VI (10)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! V (Lakitu) (10)]`
+
+---
+
+### World 6 (6-1 to 6-4)
+* **World 6-1:** Grab the hidden 1-Up block near the start (unlocked via 5-3's coins) and snipe Lakitu's Spinies early.
+* **World 6-2:** Clear the stage normally while keeping your Fire Flower intact for 6-3.
+* **World 6-3:** Collect **all 24 coins** across the gray treetops so the final hidden 1-Up spawns in World 7-1.
+* **World 6-4:** Take down Bowser with **5 fireballs** before touching the axe.
+
+**Unlocked in World 6:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker VII (10)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! VI (Blooper) (10)]`
+
+---
+
+### World 7 (7-1 to 7-4)
+* **World 7-1:** Grab the final hidden 1-Up block at the start (unlocked via 6-3's coins).
+* **World 7-2:** Second underwater stage—keep Fire Mario and stay low to clear Bloopers and Cheep-Cheeps.
+* **World 7-3:** Hold **Run (B)** across the Cheep-Cheep bridge so jumping fish stay behind you.
+* **World 7-4:** Maze castle—take the **bottom path** at the first split, **middle path** at the second split, and **top path** at the final split to reach Bowser, then hit him with **5 fireballs**.
+
+**Unlocked in World 7:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker VIII (10)]`
+* `[INSERT BLOCK: A-Maze-ing! (4)]`
+* `[INSERT BLOCK: So Long, Brittle Phony! VII (Hammer Bro) (10)]`
+
+---
+
+### World 8 (8-1 to 8-4)
+* **World 8-1:** Keep Fire Mario and take the wide gaps at full running speed.
+* **World 8-2:** Grab the hidden 1-Up block in this stage for *Fancy Mushrooms Picker X*, and snipe the mid-stage Hammer Bros. from afar with fireballs.
+* **World 8-3:** Use the brick rows as cover and clear every Hammer Bro with fireballs before advancing.
+* **World 8-4:** Final maze castle—enter the **third pipe** past the first lava pit, then the **first pipe** after the moving lift/lava area into the water tunnel. Exit the water, run under or snipe the final Hammer Bro, and defeat the real Bowser with **5 fireballs** (or touch the axe) to rescue the Princess.
+
+**Unlocked in World 8:**
+* `[INSERT BLOCK: Fancy Mushrooms Picker X (3)]`
+* `[INSERT BLOCK: Labyrinth Master (4)]`
+* `[INSERT BLOCK: Toasty! (10)]`
+* `[INSERT BLOCK: Saved the Girl (10)]`
+* `[INSERT BLOCK: Winners Don't Use Warps or Cheats (25)]`
+
+
+## Step 2: Warp Run, Second Quest & Stage Tricks | **Total points: 88**
+
+*(Paste generated Achievement Blocks for Speedruns, Warp Zones, and Second Quest here)*
+
+* **World 1-1 Speedrun & No-Left:** Restart 1-1 (`TIME 400`), never press **Left**, hold **Right + Run**, use low hops over pipes, and reach the flagpole with at least **360** remaining.
+* **World 1-2 Ceiling & Warp:** Ride the final lift up, break the top ceiling bricks before the exit pipe as Super/Fire Mario, and run across the roof into the Warp Zone (pipes to Worlds 4, 3, and 2).
+* **World 3-1 1-Up Trick:** At the final staircase before the flagpole, bounce repeatedly on the second descending Koopa shell to chain 1-Ups.
+
+## Step 3: Master Treasure Hunter (Coin Challenges) | **Total points: 115**
+
+*(Paste generated Achievement Blocks for Master Treasure Hunter I–VIII here)*
+
+* **World 1 (120 Coins):** You must collect the 19 coins in the 1-1 sub-room, maximize both multi-coin bricks in 1-2, grab all 23 coins in 1-3, and reveal the **6 invisible single-coin blocks** in the open chamber just before Bowser's bridge in 1-4.
+
+## Step 4: Pacifist Mario (No-Kill Runs) | **Total points: 144**
+
+*(Paste generated Achievement Blocks for Pacifist Mario I–VIII and Poor Plumber here)*
+
+* **Pacifist Rules:** Stay as Small or Super Mario. In World 1-4, wait for Bowser to jump and run underneath him instead of attacking.
+* **Poor Plumber (0 Coins in World 1):** Skip all bonus rooms, take the World 1-2 ceiling route to bypass the final coins, and stay low before Bowser's bridge in 1-4 so you do not hit the invisible coin blocks.
+
+## Step 5: Master Plumber & Deathless Run | **Total points: 240**
+
+*(Paste generated Achievement Blocks for Master Plumber I–VIII and Deathless clears here)*
+
+* Play defensively, prioritize Fire Flowers in every X-1 stage, and use short controlled hops over pits rather than full-speed blind leaps.
