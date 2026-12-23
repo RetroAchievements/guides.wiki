@@ -295,15 +295,121 @@ _Defeat "Bowser" on World 1-4 with fireballs_
 ---
 
 ### World 2 (2-1 to 2-4)
-* **World 2-1:** Jump under the left edge of the floating brick row right at the start to reveal the hidden 1-Up block unlocked by 1-3's coins. *(Skip the beanstalk vine for now to keep your warpless run clean.)*
-* **World 2-2:** Entering this stage immediately unlocks *Going for a Dip*. Stay in the lower third of the screen to avoid Bloopers, tap **A** steadily over the two ocean floor pits, and snipe Cheep-Cheeps with fireballs.
-* **World 2-3:** Sprint across the bridge while grabbing **all 30 coins** on the upper platforms so the hidden 1-Up spawns in World 3-1.
-* **World 2-4:** Hit Bowser with **5 fireballs** from the left side of the bridge before grabbing the axe.
 
-**Unlocked in World 2:**
-* `[INSERT BLOCK: Fancy Mushrooms Picker III (10)]`
-* `[INSERT BLOCK: Going for a Dip (2)]`
-* `[INSERT BLOCK: So Long, Brittle Phony! II (Koopa Troopa) (5)]`
+#### World 2-1
+
+_Map by Rick N. Bruns_
+
+<a href="https://github.com" target="_blank">
+  <img src="https://github.com" width="1000" alt="SuperMarioBrosMap2-1">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+1. **Hidden 1-Up Mushroom:** Provided you collected all 23 coins in World 1-3, run right from the start past the first two Koopas until you reach the **first small pit**. Jump directly above the pit to reveal an invisible 1-Up block and collect the mushroom.
+
+**Unlocks 1 Cheevo:**
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [Fancy Mushrooms Picker III (10)](https://retroachievements.org)
+_Collect all coins on World 1-3 and collect the hidden 1-up on World 2-1_
+</pre></big>
+
+<p>&nbsp;</p>
+
+2. **Secure Fire Mario & Skip the Beanstalk:** Hit the `?` block cluster midway through the stage (just past the first green pipe and Goombas) to grab a Fire Flower if you took damage earlier. When you reach the lone brick block directly beneath the elevated brick row after the first springboards, **do not hit it**—climbing the beanstalk into the cloud bonus room counts as a secret area and will invalidate *Winners Don't Use Warps or Cheats* on this run (we will grab *Sky High* and *Boogie Beans* in Step 2).<br>
+3. **Standard Flagpole Exit:** Clear the final springboard jump and touch the flagpole normally to advance to World 2-2.
+
+---
+
+#### World 2-2
+
+_Map by Rick N. Bruns_
+
+<a href="YOUR_GITHUB_MAP_URL_2_2" target="_blank">
+  <img src="YOUR_GITHUB_MAP_URL_2_2" width="1000" alt="SuperMarioBrosMap2-2">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+1. **Enter the Water Stage:** As soon as the underwater stage loads, your first water achievement pops automatically.
+
+**Unlocks 1 Cheevo:**
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [Going for a Dip (2)](https://retroachievements.org)
+_Enter a water level_
+</pre></big>
+
+<p>&nbsp;</p>
+
+2. **Safe Swimming Route:** Stay in the lower third of the screen to swim cleanly underneath overhead Bloopers. Tap **A** steadily when crossing the two ocean floor pits to fight the downward current, and use Fire Mario to snipe incoming Cheep-Cheeps from a safe distance.<br>
+3. **Bestiary Progress (Blooper & Cheep-Cheep):** Make sure you roast at least one Blooper and one Cheep-Cheep with fireballs during this stage to progress toward *Mushroom Kingdom Fried Bestiary*.
+
+---
+
+#### World 2-3
+
+_Map by Rick N. Bruns_
+
+<a href="YOUR_GITHUB_MAP_URL_2_3" target="_blank">
+  <img src="YOUR_GITHUB_MAP_URL_2_3" width="1000" alt="SuperMarioBrosMap2-3">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+1. **Collect All 30 Coins:** Sprint across the long bridge while grabbing **every single coin** on the upper platforms. There is no immediate popup inside 2-3, but collecting all 30 coins is **mandatory** so the hidden 1-Up block spawns at the start of World 3-1.<br>
+2. **Managing Jumping Cheep-Cheeps:** Hold **Run (B)** and keep a steady forward pace so flying red fish arc behind you rather than landing on your head.
+
+---
+
+#### World 2-4
+
+_Map by Rick N. Bruns_
+
+<a href="YOUR_GITHUB_MAP_URL_2_4" target="_blank">
+  <img src="YOUR_GITHUB_MAP_URL_2_4" width="1000" alt="SuperMarioBrosMap2-4">
+</a>
+<br>
+<sub><i>(Click thumbnail to open full-resolution map)</i></sub>
+
+<p>&nbsp;</p>
+
+1. **Navigate the Lava Lifts & Firebars:** Cross the three moving vertical lifts over the lava pit at the start, then time your jumps carefully through the narrow corridors with rotating firebars.<br>
+2. **Defeat False Bowser with Fireballs:** On the final bridge, stay on the left side and hit Bowser with **5 fireballs** until he falls into the lava (revealing his true Koopa Troopa form), then touch the axe to rescue the second Toad.
+
+**Unlocks 1 Cheevo:**
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [So Long, Brittle Phony! II (Koopa Troopa) (5)](https://retroachievements.org)
+_Defeat "Bowser" on World 2-4 with fireballs_
+</pre></big>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+_By the end of World 2, you should have earned the following achievements for this run:_
+
+**Cheevo Checklist - World 2:**
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [Fancy Mushrooms Picker III (10)](https://retroachievements.org)
+_Collect all coins on World 1-3 and collect the hidden 1-up on World 2-1_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [Going for a Dip (2)](https://retroachievements.org)
+_Enter a water level_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://retroachievements.org"> <big><pre> [So Long, Brittle Phony! II (Koopa Troopa) (5)](https://retroachievements.org)
+_Defeat "Bowser" on World 2-4 with fireballs_
+</pre></big>
+
 
 ---
 
