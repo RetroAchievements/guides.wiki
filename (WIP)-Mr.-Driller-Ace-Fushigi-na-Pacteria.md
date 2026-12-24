@@ -446,13 +446,21 @@ Now with all that explaining out of the way, let's start our Pacteria raising jo
 
 First, let's clear the main story. I recommend not using any of your Pacteria items until after the credits.
 
+<big><pre>
+[It's A ????????! (1)](https://retroachievements.org/achievement/648275)
+_Get your first Pacteria_
+</pre></big>
+
 Dristone mode will begin with a cutscene where Susumu receives his Pacteria and special gear from Doctor Z. In the middle of this cutscene, you'll be brought to the Pacteria raising screen to watch an egg hatch. After it hatches, you'll be expected to give it a Myuu Stone. Navigate to your items (the box with a star on it) and give it the one Wind Myuu Stone (風のミュウストーン) you have. Exit after it evolves to continue the cutscene.
 
 The Navel of Sandra
 
 Clear the Navel of Sandra (Stone sentinel looking creature) to unlock. 
 
-What Even is A "Dry Stone"?
+<big><pre>
+[What Even Is A "Dry Stone"? (10)](https://retroachievements.org/achievement/627024)
+_Get to the end of any Dristone Mode stage without using any Dristones nor opening any chests_
+</pre></big>
 
 Because the Navel of Sandra is the shortest stage at 300m and provides ample Air, this is the easiest stage to earn this acheivement. It's fairly forgiving, just remember to take the path of least resistance, use chain reactions to your advantage, and avoid touching the treasure chests. Feel free to try and knock this one out now, or come back later.
 
@@ -553,7 +561,10 @@ Light > Light
 
 Mapipaku > Gilpaku
 
-[How Did We Get Here?](https://retroachievements.org/achievement/627016)
+<big><pre>
+[How Did We Get Here? (25)](https://retroachievements.org/achievement/627016)
+_Have every yellow Dristone effect all at once_
+</pre></big>
 
 Gilpaku (gold, with a helmet) starts you off with Mini Drill, Stone Search, Three Way, and Super Barrier Dristones, making it a good pick to knock out this  cheevo if you haven't already. Hold on to all of your Yellow Dristones until you find Jump and Speed, then pop them all at once to get the achievement. Note: Max Up isn't required.
 
