@@ -59,10 +59,15 @@ To start with, I'll go over all of the important menus and notifications in this
 ![Mr Driller A Stage Select](https://i.imgur.com/ltKrBdB.png)
 
 1-Driller Laboratory   (Go here to care for your Pacteria)
+
 2- Navel of Sandra   (300m)
+
 3-Den of Quox  (500m)
+
 4- Stomach of Druaga  (800m)
+
 5- Ice Cave of Valkyrie  (1200m)
+
 6- Great Pacteria Shrine (Endless)
 
 During the main story, once you clear a stage, you won’t be able to return to it until after the credits. 
@@ -141,9 +146,6 @@ _____
 |  チェンジC   | Change C | Changes all blocks of a random color into crystal blocks that will disintegrate after a few moments |
 |ワープ | Warp | Warps you back to the beginning of the level. Your inventory and active buffs will carry over, and your Air will be fully restored.
 
----
-
-Note that Warp doesn't follow the naming scheme of the other Blue Dristones, making it easier to identify. 
 
 ---
 | Yellow Dristones | Translation | Effect |
@@ -337,13 +339,13 @@ Look for the number + m to easily identify this one.
 
 Here I'll do a deep dive into everything I know about Pacteria raising. This might get a bit lengthy, but I recommend looking it over if you intend on following my fastest route. If you don't want to, or if you plan on following my slower but safer route, you'll probably be fine skimming over the happiness portion.
 
-There are 161 types of Pacteria. Each type will also provide you with a set of Dristones upon starting each stage, with rarer Pacteria producing higher numbers of them.
+There are 162 types of Pacteria. Each type will also provide you with a set of Dristones upon starting each stage, with rarer Pacteria producing higher numbers of them. I recommend looking at the [GameFAQS Guide by Titney](https://gamefaqs.gamespot.com/gba/561125-mr-driller-ace/faqs/21928) if you want to see which Pacteria gives what.
 
-Pacteria evolve into new forms by being fed Myuu Stones. If everything is done correctly, they can evolve up to 13 times. Before they can evolve, however, their evolution gauge must first be filled completely. This is done by destroying blocks in the ruins, either by hand or by chain reaction. You may have noticed while in a level that there’s a little Pacteria chomping away in the bottom right hand corner of the screen. Once you’ve broken the required amount of blocks, a Myuu Stone mark will appear next to it to let you know it’s eaten enough to evolve. That said, even though the gauge is full, any blocks you break will still accumulate past this, allowing you to evolve multiple times in a row should you grind enough blocks.
+Pacteria evolve into new forms by being fed Myuu Stones.  Before they can evolve, however, their evolution gauge must first be filled completely. This is done by destroying blocks in the ruins, either by hand or by chain reaction. You may have noticed while in a level that there’s a little Pacteria chomping away in the bottom right hand corner of the screen. Once you’ve broken the required amount of blocks, a Myuu Stone mark will appear next to it to let you know it’s eaten enough to evolve. That said, even though the gauge is full, any blocks you break will still accumulate past this, allowing you to evolve multiple times in a row should you grind enough blocks.
 
-Vegetables are used to change your Pacteria’s color, and unlike Myuu Stones, they’ll always accept these. This has no effect on the Dristones they’ll produce and is purely cosmetic. In order to collect all the cards, it’s necessary to cycle through all the colors for each type, barring Pacteria \#150 (Pakususumu) and beyond; these ones don’t have alternate colors. After digging at least 100m in a stage, Pacteria will naturally change color on their own to match the color of your most drilled block. You would think there’d be an equal chance for it to change into red, blue, green, or yellow, but from what I've experienced, blue is heavily favored, likely due to the spot we’ll be grinding most of our blocks in. With your limited inventory space, this means eggplants (地底ナス) can be given a little less priority if need be, but you’ll still need plenty of them.
+Vegetables are used to change your Pacteria’s color, and unlike Myuu Stones, they’ll always accept these. This has no effect on the Dristones they’ll produce and is purely cosmetic. In order to collect all the cards, it’s necessary to cycle through all the colors for each type, barring Pacteria \#150 (Pakususumu) and beyond; these ones don’t have alternate colors. After digging at least 100m in a stage, Pacteria will naturally change color on their own to match the color of your most drilled block. You would think there’d be an equal chance for it to change into red, blue, green, or yellow, but from what I've experienced, blue is *heavily* favored. With your limited inventory space, this means eggplants (地底ナス) can be given a little less priority if need be, but you’ll still need plenty of them.
 
-How many times you can evolve your Pacteria is dependent on their happiness. The exact mechanics behind this aren’t fully understood as I don’t believe this game has ever been data mined, but I’ll do my best to explain based on my observations. There are 4 levels of happiness.
+How many times you can evolve your Pacteria is dependent on their happiness. If everything is done correctly, they can evolve up to 13 times, though this is a bit difficult to do correctly. The exact mechanics behind this aren’t fully understood as I don’t believe this game has ever been data mined, but I’ll do my best to explain based on my observations. There are 4 levels of happiness.
 
 **Neutral Happiness**
 
@@ -442,7 +444,7 @@ Now with all that explaining out of the way, let's start our Pacteria raising jo
 
 ---
 
-## Drsitone Mode Acheivement Guide
+## Dristone Mode Achievement Guide
 
 First, let's clear the main story. I recommend not using any of your Pacteria items until after the credits.
 
@@ -514,13 +516,20 @@ Now that the story's clear, let's start raising some Pacteria.
 
 Our Grocery List:
 5 Myuu Stones of any Element (To Evolve Pakubaby)
+
 6 Fire Myuu Stones
+
 6 Power Myuu Stones
+
 6 Wind Myuu Stones
+
 6 Earth Myuu Stones
+
 6 Water Myuu Stones
+
 6 Dark Myuu Stones
-~14 or 15 Light Myuu Stones
+
+14 Light Myuu Stones
 
 And a whoooole bunch of veggies and Energy Sources.
 
@@ -650,7 +659,9 @@ Pacteria > Hakopaku/Yasepaku > Iwapaku > Buupaku > Wanpaku > Moopaku
 Note: If you're short on Earth stones, you can use a Dark instead for the first evo. You would have picked up both Hakopaku and Yasepaku earlier, so it doesn't matter.
 
 If you missed Pakudan and thus Dorapaku on the first evo line, finish the line with Power> Power > Light
+
 If you missed Pakuma and thus Pacura and the fourth evo line, finish this line with Dark > Dark > Light
+
 If you missed all of the above, finish the line with Dark > Dark > Power > Light > Light
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/741797.png">
@@ -681,3 +692,301 @@ Any Stone > Earth > Light > Light > Light > Light > Light > Light > Light > Ligh
 Any Stone> Earth > Earth > Earth > Earth > Earth
 
 ---
+
+## Mission Driller
+
+Characters:
+
+![MrDriller Ace Character Select](https://i.imgur.com/giy93gw.png)
+
+Starting with Susumu and going clockwise:
+
+Susumu Hori
+
+The number 1 Driller world, Susumu currently holds the title of Mr. Driller, a title that originally belonged to his father, Taizo Hori, the main character from Dig Dug. He’s noted as being kind and courageous but rather absentminded. He’s average in all stats, leaving him with no notable strengths or weaknesses.
+
+Taizo Hori
+
+The hero from the Dig Dug incident of 1982, divorced deadbeat father of three, and local camel enthusiast, Taizo is many things. He suitably has the fastest digging speed out of all characters, at the cost of having very high air consumption and slower movement speed, making him a little less suited for beginners who may not be able to fully capitalize on his vertical movement speed.
+
+Horinger-Z
+
+A talking robot created by Dr. Z to assist the Driller Team. He, mysteriously, was designed to run on oxygen, something the underground is very short on supply of. Uniquely, Horinger can withstand getting crushed one time before losing a life, effectively doubling his staying power. His movement speed is slow , as is his oxygen drain. Upon taking damage, his movement speed slows even further and his oxygen drain goes up. Overall a very safe character and ideal for beginners.
+
+Puchi
+
+A genius talking dog who lives together with Susumu. Puchi’s special ability allows him to scale two blocks at a time, which can be helpful not just with traversing but with clearing troublesome blocks around air capsules. He has slow air depletion and movement speed. A beginner friendly pick.
+
+Ataru Hori
+
+Susumu’s older brother who ran away from home after a falling out with their father. He has an aloof personality and tends to stay distant from his family and instead travels alone with Usagi. Ataru has the fastest movement speed out of everyone at the cost of very high air depletion, making him likely to be a bit difficult for beginners.
+
+Anna Hottenmeyer
+
+Anna wishes to be the best Driller in the world and aims to take the apparently gender-neutral title of Mr. Driller for herself. As a result, she serves as a friendly rival to Susumu. She has fairly balanced stats, with her having slightly higher than average movement speed and air consumption.
+
+Usagi (Middle Icon)
+
+Usagi is an alien rabbit from the Moon who came to invade Earth but was injured on arrival. After Ataru found him and tended to his injuries, he decided to put his plans on hold for a bit. He's unlocked after clearing the South Pole for the first time. Usagi can jump up two blocks at a time and has Three Way Drill. While this makes him an absurdly good character, it can also make him a bit unwieldy at first as Three Way can cause uncontrollable chain reactions. Be mindful when playing as him.
+
+Play as whoever you feel works best for you. That said, if you're having trouble, Horinger-Z tends to be favored as a more comfortable pick.
+
+---
+
+##  Level Select
+
+In the lower right corner of the level select screen you can find a shop that sells hints and extra lives.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715342.png">
+
+<big><pre>
+[Drilling for Dummies (5)](https://retroachievements.org/achievement/627026)
+_Buy all 10 Driller Lessons_
+</pre></big>
+
+
+ドリラー攻略虎の巻- Driller Strategy Guide. There are ten in total. Buying one will unlock a gameplay hint that can be viewed by selecting the GBA icon from the main menu and going to “虎の巻”. Most of these hints come with helpful step-by-step pictures that are pretty intuitive to follow. Buy all ten to get the cheevo.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/747282.png">
+
+<big><pre>
+[More Lives than a Cat! (10)](https://retroachievements.org/achievement/627025)
+_Buy all 3 Life Up Packages_
+</pre></big>
+
+ライフアップ- Life Up. This increases the amount of lives you start each stage with, with a limit of 10. After selecting your character, you’ll get a screen asking how many lives you want to start with, along with a warning that starting with more than the standard amount will cause your score to not get recorded.  
+
+## Progression Achievements:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/713596.png">
+
+<big><pre>
+[Japanese Blood (5)](https://retroachievements.org/achievement/626993)
+_Beat Japan on Mission Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/713597.png">
+
+<big><pre>
+[French Pistol (5)](https://retroachievements.org/achievement/626994)
+_Beat France on Mission Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/713598.png">
+
+<big><pre>
+[Amazonic Contest! (10)](https://retroachievements.org/achievement/626995)
+_Beat Amazon on Mission Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/713599.png">
+
+<big><pre>
+[Digging on the Cold... (10)](https://retroachievements.org/achievement/626996)
+_Beat the South Pole on Mission Mode and unlock Usagi/Rabbit_
+</pre></big>
+
+Each stage also has a unique challenge achievement:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714339.png">
+
+<big><pre>
+[Digging Deeper for Precious Gems (10)](https://retroachievements.org/achievement/627017)
+_As Puchi, beat Japan on Mission Mode without moving up, looking up, and without items_
+</pre></big>
+
+Don't look up and don't climb blocks. Dig through X-blocks if necessary; your air drains very slow on this stage so you can afford to do this quite a few times.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714393.png">
+
+<big><pre>
+[World War Rivals (10)](https://retroachievements.org/achievement/627018)
+_As Anna, beat France on Mission Mode without items while keeping your air meter above 50%_
+</pre></big>
+
+Pick up as many Air Capsules as you can and you should be able to stay comfortably above 50%.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714394.png">
+
+<big><pre>
+[The Wild Robot (10)](https://retroachievements.org/achievement/627019)
+_As Horinger-Z, beat Amazon on Mission Mode without dying more than once_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714884.png">
+
+<big><pre>
+[I'm Coming, Usagi! (10)](https://retroachievements.org/achievement/627022)
+_As Ataru, beat the South Pole Mission Mode in less than 14'00"00_
+</pre></big>
+
+You're free to use extra lives on this one.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714885.png">
+
+<big><pre>
+[Does Dig Dug Happen in Mars? (25)](https://retroachievements.org/achievement/627023)
+_As Taizo, drill to 1000m in Space on Mission Mode while only using the last three columns of blocks starting with 6 lives at most_
+</pre></big>
+
+So only stay within the three columns on the right side of the screen. You'll have to burn a life digging through some X Blocks at the beginning. This one's kind of RNG based honestly. The high density of X blocks can force you to drill through too many, Air Capsules might not spawn on your side, and item boxes can ruin your run by flipping the board and forcing you in the middle of the screen. Just hope you get a good layout and drill as fast as you can.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/740612.png">
+
+<big><pre>
+[Nihon Master! (10)](https://retroachievements.org/achievement/648188)
+_Beat Japan on Mission Mode and obtain a badge without items_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/740613.png">
+
+<big><pre>
+[La France Master! (10)](https://retroachievements.org/achievement/648189)
+_Beat France on Mission Mode and obtain a badge without items_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/740614.png">
+
+<big><pre>
+[Amazonia Master! (25)](https://retroachievements.org/achievement/648190)
+_Beat Amazon on Mission Mode and obtain a badge without items_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/740615.png">
+
+<big><pre>
+[South Pole Master! (50)](https://retroachievements.org/achievement/648191)
+_Beat the South Pole on Mission Mode and obtain a badge without items_
+</pre></big>
+
+These all need to be done deathless. Horinger-Z is a good pick thanks to the extra hit he can take, but for South Pole Master! I recommend Usagi. Stick to a single column when you can (moving left and right can cause huge chain reactions with Three Way Drill) and clear your way down carefully but still at a decent pace. This will still be difficult but Usagi does make it a lot easier.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/713600.png">
+
+<big><pre>
+[Space? Space! SPACE!!! (25)](https://retroachievements.org/achievement/627005)
+_Drill to 3000m in Space on Mission Mode_
+</pre></big>
+
+This one is also difficult. You'll typically want to collect items as they can have some very helpful effects, from giving you barriers, filling your Air, and raising your max Air by 5% increments. The latter becomes very significant with how fast your Air drains later on. Picking up enough Air Capsules and items will also earn you extra lives. However, items can also have negative effects like halving your air, flipping the board, or filling it with white/x blocks. It can sometimes put you in a hard to recover from situation and cause you to lose a life, so after a point it becomes a matter of risk/reward. I personally find Anna to be a nice pick here thanks to her balance between movement speed and air consumption, but again use whoever you find most success with.
+
+
+
+## Driller Grand Prix
+
+Race against other Drillers to reach the goal as fast as possible.
+
+Progression:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714013.png">
+
+<big><pre>
+[Winner of the Hori Hori Grand Prix (5)](https://retroachievements.org/achievement/626997)
+_Beat the Hori Hori GP on GP Mode_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714014.png">
+
+<big><pre>
+[Winner of the Zaku Zaku Grand Prix (5)](https://retroachievements.org/achievement/626998)
+_Beat the Zaku Zaku GP on GP Mode_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714015.png">
+
+<big><pre>
+[Winner of the Dori Dori Grand Prix (5)](https://retroachievements.org/achievement/626999)
+_Beat the Dori Dori GP on GP Mode_
+</pre></big>
+
+Beat Within a Certain Time:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715332.png">
+
+<big><pre>
+[Déjà Vu (5)](https://retroachievements.org/achievement/627007)
+_Beat Japan on GP Mode in less than 0'50"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715333.png">
+
+<big><pre>
+[Crazy Crazy for Racing (5)](https://retroachievements.org/achievement/627008)
+_Beat India on GP Mode in less than 0'50"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715334.png">
+
+<big><pre>
+[Tour De France (5)](https://retroachievements.org/achievement/627009)
+_Beat France on GP Mode in less than 0'52"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715335.png">
+
+<big><pre>
+[F-1 Drilling (5)](https://retroachievements.org/achievement/627010)
+_Beat America on GP Mode in less than 0'54"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715336.png">
+
+<big><pre>
+[Admit It! You Always Looked Up to Me! (5)](https://retroachievements.org/achievement/627011)
+_Beat Egypt on GP Mode in less than 0'35"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715337.png">
+
+<big><pre>
+[Kung Fu Fighting (5)](https://retroachievements.org/achievement/627012)
+_Beat China on GP Mode in less than 1'20"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715338.png">
+
+<big><pre>
+[Way Too Much Traffic! (5)](https://retroachievements.org/achievement/627013)
+_Beat Amazon on GP Mode in less than 1'12"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715339.png">
+
+<big><pre>
+[This Track Was Cold! (5)](https://retroachievements.org/achievement/627014)
+_Beat the North Pole on GP Mode in less than 1'20"00_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715340.png">
+
+<big><pre>
+[This Track Was Even Colder! (5)](https://retroachievements.org/achievement/627015)
+_Beat the South Pole on GP Mode in less than 1'15"00_
+</pre></big>
+
+These sound scarier than they actually are. The intended way to clear them is by using Usagi + turbo. Just hold the turbo button down and go to town, and provided you don't get stuck on a few tricky layouts, you should be able to comfortably clear the times.
+
+
+## Misc Achievement
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/715341.png">
+
+<big><pre>
+[Here Comes the Money (10)](https://retroachievements.org/achievement/627020)
+_Get a total of 50K Miles; doesn't have to be spendable_
+</pre></big>
+
+This one you'll get just by playing the game, specifically with how much grinding you'll need to do in Dristone Mode. But as a reminder, if you ever want to check your progress on this, select the GBA icon from the main menu, select the second option レコード than the third option マイレージ. Your total accumulated Miles will show in the second bubble on the bottom.
