@@ -18,7 +18,7 @@ This is the first menu you'll see when booting up the game.
 
 The icon with the little Susumu face is the single player mode, the icon in the middle with multiple characters is the multiplayer mode, and finally the GBA icon (Driller Port) is for online, records, and hints, the latter of which are unlocked by buying the Driller Strategy Guides  (ドリラー攻略虎の巻) from the Mission Driller Shop. The single player modes are the ones we’re going to be looking at the most obviously, but first let’s take a look at the Driller Port menus.
 
-## Driller Port (Records and Hints) {#driller-port-(records-and-hints)}
+## Driller Port (Records and Hints) 
 
 ![Driller Port Menu](https://i.imgur.com/HE049OZ.png)
 
