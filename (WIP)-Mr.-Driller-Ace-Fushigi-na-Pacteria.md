@@ -1,4 +1,4 @@
-At the time of writing this, no full English translation, either official or fan made, exists, at least to my knowledge. Since I already enjoy playing games in languages I’m interested in as a learning exercise, I decided to take up translating this game myself as a personal project.  As a result, this guide started purely for text translation purposes, but for RA I’ve decided to streamline the translation portion by cutting out non essential Japanese and English text for brevity, and in return expanded more on gameplay elements and added a roadmap for achievements. For those interested, the original guide can be found [here](https://docs.google.com/document/u/1/d/e/2PACX-1vRon2xdDH2i3RvqdzMKop65Luzh8kXmx3t9Y08Th8SuGjV7ewRZsi0mUzBSP82TfWzdkpGoAtOVoDFn/pub). The text was transcribed and translated by me. (Since I am code-illiterate, yes, all Japanese text was transcribed as opposed to being directly pulled from the game. With that in mind, there may be typos.) As this is using my personal translation, some terminology may defer from other sources.
+At the time of writing this, no full English translation, either official or fan made, exists, at least to my knowledge. Since I already enjoy playing games in languages I’m interested in as a learning exercise, I decided to take up translating this game myself as a personal project.  As a result, this guide started purely for text translation purposes, but for RA I’ve decided to streamline the translation portion by cutting out non essential Japanese and English text for brevity, and in return expanded more on gameplay elements and added a roadmap for achievements. For those interested, the original guide can be found [here](https://docs.google.com/document/u/1/d/e/2PACX-1vRon2xdDH2i3RvqdzMKop65Luzh8kXmx3t9Y08Th8SuGjV7ewRZsi0mUzBSP82TfWzdkpGoAtOVoDFn/pub). The translated story can also be found there. The text was transcribed and translated by me. (Since I am code-illiterate, yes, all Japanese text was transcribed as opposed to being directly pulled from the game. With that in mind, there may be typos.) As this is using my personal translation, some terminology may defer from other sources.
 
 ## Introduction
 
@@ -339,7 +339,7 @@ Here I'll do a deep dive into everything I know about Pacteria raising. This mig
 
 There are 161 types of Pacteria. Each type will also provide you with a set of Dristones upon starting each stage, with rarer Pacteria producing higher numbers of them.
 
-Pacteria evolve into new forms by being fed Myuu Stones. Before they can evolve, however, their evolution gauge must first be filled completely. This is done by destroying blocks in the ruins, either by hand or by chain reaction. You may have noticed while in a level that there’s a little Pacteria chomping away in the bottom right hand corner of the screen. Once you’ve broken the required amount of blocks, a Myuu Stone mark will appear next to it to let you know it’s eaten enough to evolve. That said, even though the gauge is full, any blocks you break will still accumulate past this, allowing you to evolve multiple times in a row should you grind enough blocks.
+Pacteria evolve into new forms by being fed Myuu Stones. If everything is done correctly, they can evolve up to 13 times. Before they can evolve, however, their evolution gauge must first be filled completely. This is done by destroying blocks in the ruins, either by hand or by chain reaction. You may have noticed while in a level that there’s a little Pacteria chomping away in the bottom right hand corner of the screen. Once you’ve broken the required amount of blocks, a Myuu Stone mark will appear next to it to let you know it’s eaten enough to evolve. That said, even though the gauge is full, any blocks you break will still accumulate past this, allowing you to evolve multiple times in a row should you grind enough blocks.
 
 Vegetables are used to change your Pacteria’s color, and unlike Myuu Stones, they’ll always accept these. This has no effect on the Dristones they’ll produce and is purely cosmetic. In order to collect all the cards, it’s necessary to cycle through all the colors for each type, barring Pacteria \#150 (Pakususumu) and beyond; these ones don’t have alternate colors. After digging at least 100m in a stage, Pacteria will naturally change color on their own to match the color of your most drilled block. You would think there’d be an equal chance for it to change into red, blue, green, or yellow, but from what I've experienced, blue is heavily favored, likely due to the spot we’ll be grinding most of our blocks in. With your limited inventory space, this means eggplants (地底ナス) can be given a little less priority if need be, but you’ll still need plenty of them.
 
@@ -446,6 +446,8 @@ Now with all that explaining out of the way, let's start our Pacteria raising jo
 
 First, let's clear the main story. I recommend not using any of your Pacteria items until after the credits.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/741789.png">
+
 <big><pre>
 [It's A ????????! (1)](https://retroachievements.org/achievement/648275)
 _Get your first Pacteria_
@@ -453,9 +455,16 @@ _Get your first Pacteria_
 
 Dristone mode will begin with a cutscene where Susumu receives his Pacteria and special gear from Doctor Z. In the middle of this cutscene, you'll be brought to the Pacteria raising screen to watch an egg hatch. After it hatches, you'll be expected to give it a Myuu Stone. Navigate to your items (the box with a star on it) and give it the one Wind Myuu Stone (風のミュウストーン) you have. Exit after it evolves to continue the cutscene.
 
-The Navel of Sandra
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714024.png">
+
+<big><pre>
+[The Navel of Sandra (5)](https://retroachievements.org/achievement/627000)
+_Beat Navel of Sandra on Dristone Mode_
+</pre></big>
 
 Clear the Navel of Sandra (Stone sentinel looking creature) to unlock. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714883.png">
 
 <big><pre>
 [What Even Is A "Dry Stone"? (10)](https://retroachievements.org/achievement/627024)
@@ -464,19 +473,41 @@ _Get to the end of any Dristone Mode stage without using any Dristones nor openi
 
 Because the Navel of Sandra is the shortest stage at 300m and provides ample Air, this is the easiest stage to earn this acheivement. It's fairly forgiving, just remember to take the path of least resistance, use chain reactions to your advantage, and avoid touching the treasure chests. Feel free to try and knock this one out now, or come back later.
 
-The Den of Quox
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714025.png">
+
+<big><pre>
+[The Den of Quox (10)](https://retroachievements.org/achievement/627001)
+_Beat Den of Quox on Dristone Mode_
+</pre></big>
 
 Clear the Den of Quox (the dragon) to unlock. This stage is 500m deep.
 
-The Stomach of Druaga
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714026.png">
+
+<big><pre>
+[The Stomach of Druaga (10)](https://retroachievements.org/achievement/627002)
+_Beat Stomach of Druaga on Dristone Mode_
+</pre></big>
 
 Clear the Stomach of Druaga (Multi-armed swordsman) to unlock. This is 800m deep, and will mark the start of where you'll need to rely on your Dristones more to clear, if you haven't been doing so already.
 
-The Ice Cave of Valkyrie
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714027.png">
+
+<big><pre>
+[The Ice Cave of Valkyrie (10)](https://retroachievements.org/achievement/627003)
+_Beat Ice Cave of Valkyrie on Dristone Mode_
+</pre></big>
 
 Clear the Ice Cave of Valkyrie (woman with winged helmet) to unlock. This one is 1200m deep. It's the same deal, use your Dristones wisely and avoid digging recklessly. Note: Power and Earth Myuu Stones won't spawn until you've cleared the story, and instead will spawn Myuu Stones from prior stages. For inventory space, give priority to Water Myuu Stones if you find them; they're a little rare.
 
 Clearing Valkyrie will earn you the Myuu Stone of Enlightenment(悟りのミューストーン) and put the ending sequence of the story into motion. In the middle of this sequence, you'll again be brought to the Pacteria raising screen. Give it the special Myuu Stone you just found in order to proceed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/741797.png">
+
+<big><pre>
+[I Am... Pacteria (50)](https://retroachievements.org/achievement/648846)
+_Get all 162 Pacteria Cards_
+</pre></big>
 
 
 Now that the story's clear, let's start raising some Pacteria.
@@ -495,13 +526,15 @@ And a whoooole bunch of veggies and Energy Sources.
 
 Keep in mind that the Lab can only hold 20 of each.
 
+This is the path I took, inspired heavily by the routing done in [in this speedrun by murasakinoel](https://www.youtube.com/watch?v=iQIgiTorwy4). I'll include a simpler path after this, but the same Light Myuu Stone grinding strategies will be used.
+
 For your first Pacteria, we’re going to alternate between giving it fire and power Myuu Stones. Fire Myuu stones can be found in Quox and Druaga (I recommend the latter so you can passively hunt for the somewhat elusive Water Myuu Stones), and Power Myuu Stones are only found in Valkyrie. At the immediate moment, you'll need 6 fire stones and 5 power stones, plus a stone of any element to initially evolve your Pakubaby into a Pacteria. 
 
 At the same time you're gathering stones, you'll also be gathering blocks to fill up the transformation gauge. For the moment, grind out the blocks in any location where you still need Myuu Stones, but avoid the Great Pacteria Shrine for the time being. Remember, you can keep grinding blocks past the point where the Evo. Gauge fills up to evolve several times in a row.
 
 Make sure you're also building up a nice stock of vegetables of each type. You'll need a lot!
 
-Now here’s the evo line we’re going to go through. Notice the double fire at the end.
+Now here’s the evo line we’re going to go through. This is a full 13 evo line, so this will require staying on top of happiness. Notice the double fire at the end.
 
 (Remember to alternate each one through the four colors\!)
 
@@ -517,9 +550,16 @@ This will land you on Moepaku, a fire bubble looking Pacteria. This one is notab
 
 Moepaku gives you two Max Ups, Three Way, and Air 20%. The strategy here is to use the two Max Ups right away and to spend this initial run gathering good Dristones while hunting for a Warp. Once you’ve got a good haul, use the Warp to head back to the start. This will let you restart the stage with all the Dristones you found, any buffs you’ve applied, and will fully fill up your Air. Now you can begin the run in earnest.
 
-You main goal is to collect some of those elusive Light Myuu Stones, with a secondary goal of collecting Dark Myuu Stones. The latter is fairly common and since you'll be going through this stage a lot, you'll end up with a lot of them, so don't worry about prioritizing them right now. 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714190.png">
 
-Light Myuu Stones can be found starting at 500m in, however they are exceptionally rare at lower levels. They seem to have a particularly high drop rate at 1500m and especially 2000m, but they are not guarenteed drops. They can also appear in shops as well, with their appearance rate being linked to the depth the shop is found in. The deeper you are, the higher the chance.
+<big><pre>
+[Susumu's Coming in Deep! (25)](https://retroachievements.org/achievement/627006)
+_Drill to 1000m in A Big Pacteria Shrine on Dristone Mode_
+</pre></big>
+
+This will likely be where you knock out this cheevo. Your main goal is to collect some of those elusive Light Myuu Stones, with a secondary goal of collecting Dark Myuu Stones. The latter is fairly common and since you'll be going through this stage a lot, you'll end up with a lot of them, so don't worry about prioritizing them right now. 
+
+Light Myuu Stones can be found starting at 500m in, however they are exceptionally rare at lower levels. They seem to have a particularly high drop rate at 1500m and especially 2000m, but they are not guaranteed drops. They can also appear in shops as well, with their appearance rate being linked to the depth the shop is found in. The deeper you are, the higher the chance.
 
 The Great Pacteria Shrine is more demanding than the other stages in terms  of managing your resources, so here are some general tips I have to help.
 
@@ -541,9 +581,11 @@ Three Way is very useful for hitting out of reach blocks and triggering chain re
 
 You don’t need to gather all of your Light Stones now, and in fact I don’t recommend it. You'll get an even better Pacteria to use on the next run. Just focus on getting what you can for now. Immediately, you only need two. Four would be a good start, and if you get any more, even better.
 
-Once you're done, you can go back and finish this particular evolution line. First, remember to check on Moepaku’s happiness. Make sure there are no active requests, then give it three Energies, then  a Power Stone to evolve it into Pakudan (bomb). If everything goes well, Pakudan should stay, but no matter what you do, it won't stay past the next evolution, so no need to bother with happiness anymore. Give it a Light Myuu Stone to evolve it into Dorapaku, who will leave behind an egg for you. Time to start a new evo line.
+Once you're done, you can go back and finish this particular evolution line. First, remember to check on Moepaku’s happiness. Make sure there are no active requests, then give it three Energies, followed by a Power Stone to evolve it into Pakudan (bomb). If everything goes well, Pakudan should stay, but no matter what you do, it won't stay past the next evolution, so no need to bother with happiness anymore. Give it a Light Myuu Stone to evolve it into Dorapaku, who will leave behind an egg for you. Time to start a new evo line.
 
 (If Pakudan leaves, don't worry, we can pick it and Dorapaku up later.)
+
+This is a 12 evo line, so still stay on top of happiness, but there's some margine for error.
 
 To start with, you're going to go through the whole Wind line in one go, then end on a light. You can easily gather Wind Myuu Stones by clearing Navel of Sandra.
 
@@ -553,13 +595,15 @@ Any Myuu Stone > Wind > Wind >Wind > Wind > Wind > Wind > Light
 
 Pacteria > Hanepaku > Hanepaku2 > Pakudakku > Hanepaku3 > Mimipaku > Watapaku > Chiteipaku
 
-This lands us on Chiteipaku, another very good Pacteria for the Shrine. This one gives you 5 Max Ups, so follow the same strategy as before with Moepaku.  Ideally, you'll want to gather all your necessary Light Myuu Stones now, but there are some good Shrine spelunking Pacteria left if you wish to move on. I'll make note of them.
+This lands us on Chiteipaku (Undergrounder Pacteria), another very good Pacteria for the Shrine. This one gives you 5 Max Ups, so follow the same strategy as before with Moepaku.  Ideally, you'll want to gather all your necessary Light Myuu Stones now, but there are some good Shrine spelunking Pacteria left if you wish to move on. I'll make note of them.
 
 The next evos will be:
 
 Light > Light
 
 Mapipaku > Gilpaku
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/714331.png">
 
 <big><pre>
 [How Did We Get Here? (25)](https://retroachievements.org/achievement/627016)
@@ -576,6 +620,64 @@ Pakoala > Pakususumu
 
 Don't worry about raising Pakoala's happiness before evolving it, we want Pakususumu to leave. Pakususumu counts towards all of the basic elements totals, so evolving it should pop [You're Gonna Get Blown Away](https://retroachievements.org/achievement/648877), [Spitting Fire for the Win](https://retroachievements.org/achievement/648876), and [I've Got the Power](https://retroachievements.org/achievement/648868) if you got Pakudan earlier.
 
+The next line- Note, another 13 evo line, and a double water near the end.
 
+Any Stone > Water > Dark > Water > Dark > Water > Dark > Water > Dark > Water > **Water** > Dark > Light
 
+Pacteria > Meganepaku > Yasepaku > Sanpaku > Pakumadara > Takopaku > Honepaku > Pakurage > Miipaku > Fugupaku > Gelpaku > Pakuma > Pacura
 
+By the end, this should pop [Time to Flood the Competition!](https://retroachievements.org/achievement/648875)
+
+Notes: Gelpaku (water puddle pacteria) is a decent Shrine Pacteria, giving you 2 Air 20%s and 3 Air 10%s.
+If you lose Pakuma and subsequently Pacura, you can pick them up later on another line.
+
+The next line you're going to rush through the SS-Tier Pacteria
+
+Any Stone > Earth > Light > Light > Light > Light > Light > Light > Light > Light
+
+Pacteria > Hakopaku > Wanpaku > Pakusutaa > Kozupaku > Pagekiyo > Heipaku > Kaze no Pakunoa > Donpaku > Katsupaku
+
+Note: Kozupaku (Cosmo Gang Pacteria) gives you 5 Air 20%s and is the last good Shrine Pacteria.
+
+Once you reach Katsupaku, finish the evo line by giving it a Dark stone to pick up Pakumon, which was skipped eariler. If you missed Dark6 Pakuma earlier, you can give it another dark stone to pick it up now. If all goes well, it should stay and you can give it a light stone to get Pacura as well. This will be a 13 evo line though, and if you haven't had much luck, you can instead just end on Pakumon. (Break Katsupaku's heart a few times to guarantee it leaving.)
+
+Final Evo Line! Now we're just picking up the Earth Pacteria and any we missed.
+
+Any Stone > Earth (Or Dark) > Earth > Earth > Earth > Earth
+
+Pacteria > Hakopaku/Yasepaku > Iwapaku > Buupaku > Wanpaku > Moopaku 
+
+Note: If you're short on Earth stones, you can use a Dark instead for the first evo. You would have picked up both Hakopaku and Yasepaku earlier, so it doesn't matter.
+
+If you missed Pakudan and thus Dorapaku on the first evo line, finish the line with Power> Power > Light
+If you missed Pakuma and thus Pacura and the fourth evo line, finish this line with Dark > Dark > Light
+If you missed all of the above, finish the line with Dark > Dark > Power > Light > Light
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/741797.png">
+
+<big><pre>
+[I Am... Pacteria (50)](https://retroachievements.org/achievement/648846)
+_Get all 162 Pacteria Cards_
+</pre></big>
+
+Should pop here!
+
+---
+
+## Alternative Route
+
+If that route seems a little uncomfortable, here's an easier one.
+
+Notes: I recommend doing Fire and Wind first for Moepaku and Chiteipaku to grind the Shrine with, then you can do the rest in any order. Lower Pacteria's happiness before the final evo to get it to leave.
+
+Any Stone > Fire > Fire > Fire > Fire > Fire > Fire > Light
+
+(For Dark, Power, and Water, repeat this route, just with the new element.)
+
+Any Stone > Wind > Wind > Wind > Wind > Wind > Wind > Wind > Light (That's seven winds, not six. For Pakususumu. Don't lower happiness on this one, you want to use Chiteipaku.)
+
+Any Stone > Earth > Light > Light > Light > Light > Light > Light > Light > Light
+
+Any Stone> Earth > Earth > Earth > Earth > Earth
+
+---
