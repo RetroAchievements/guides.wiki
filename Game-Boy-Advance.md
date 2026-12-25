@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Bomberman Max 2: Blue Advance|[Full](https://github.com/RetroAchievements/guides/wiki/Bomberman-Max-2:-Blue-Advance)|[5984](https://retroachievements.org/game/5984)|
 |Densetsu no Stafy 2|[Full](Densetsu-no-Stafy-2-(Game-Boy-Advance))|[3652](https://retroachievements.org/game/3652)
 |Genso Suikoden Card Stories|[Partial](https://github.com/RetroAchievements/guides/wiki/Genso-Suikoden-Card-Stories-(Game-Boy-Advance))|[5521](https://retroachievements.org/game/5521)
 |Golden Sun|[[m]](Golden-Sun-(Game-Boy-Advance))|[767](https://retroachievements.org/game/767)
