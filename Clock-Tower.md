@@ -102,7 +102,7 @@ Check the fridge on the left side of the room for a ham.
 
 **BRANCHING POINT:** from here, you can make a choice that will decide what ending you will get.
 
-You can investigate the shelves between the fridge and the freezer for some drinks. Jennifer will take a sip, then wind up drugged and wake up in a cell. If you did not get the ham from the fridge, this is an automatic DEAD END. If you did get the ham, this will set you on the path to get ending A, B, C, D, E or F.
+You can investigate the shelves between the fridge and the freezer for some drinks. Jennifer will take a sip and either restore her vigor or pass out on the floor. She will then wake up in a cell. If you did not get the ham from the fridge, this is an automatic DEAD END. If you did get the ham, this will set you on the path to get ending A, B, C, D, E or F.
 
 You can go back to the second floor and go to the left. The Gold Key will unlock the door on the right. You will meet Miss Mary in here and she’ll give you a drink that will make Jen pass out. Again, you’ll wake up in a cell. If you don’t get the ham, this is an automatic DEAD END. If you did get the ham, this will set you on the path to get ending A, B, C, D, E or F.
 
@@ -249,6 +249,8 @@ Ending G and ending H are easy to get from the start of a new playthrough. To ge
 
 The fastest way to get this is to trigger Anne falling from the ceiling in the second foyer, escape Scissorman, grab the ham from the kitchen and drink the drugged drinks on the shelf. Jen will wake up in the cell. Give the ham to the prisoner to avoid being eaten. Lotte will come along and free Jen, then she’ll be shot by Miss Mary. Bonk Mary on the head and escape the shed. Head to the garage and flee.
 
+If the shelf drinks only restore Jen's vigor, grab the gold key and go open the locked door to get drugged by Mary instead.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657098.png"><big><pre>
 [Let’s Be Brave and Run Away (5)](https://retroachievements.org/achievement/578984)
 _Obtain Ending H_
@@ -261,3 +263,161 @@ That’s all the endings!
 # Other Achievements
 
 The rest of the set’s achievements are fairly straight forward. Many of these are unlocked simply by progressing through a normal playthrough. But it will not be possible to get all these achievements on a single playthrough. Some of them require a bit of luck. If the game just decides not to let something happen, there’s not much you can do about it and you’ll have to keep trying.
+
+There’s a treatment for that (2) https://retroachievements.org/achievement/578946
+
+When you walk into the room with the television and one possible spot for the west wing key to be, there is a chance that the picture in the room will start crying blood when you turn the lights on. If it doesn’t happen right away, try clicking on a few objects in the room. If it still doesn’t happen, try leaving and coming back in. If it still doesn’t happen, give it another try on another playthrough. It will happen soon.
+
+More than survive (2) https://retroachievements.org/achievement/578947
+
+In the room with the perfume, check the mirror. Jen may flick her hair and back away. Check it again if that happens. A hand could reach out and start choking Jen, prompting a panic event. Mash the A button if this happens or Jen will meet with a DEAD END. Check the mirror again and the mirror may break. When it breaks, this achievement is yours.
+
+Silly Birb (2) https://retroachievements.org/achievement/578948
+
+In the room with the perfume, let the parrot out of its cage. It will start flying around Jennifer’s head and depleting her energy. If you let this continue, Jen will die. If Jen’s energy is too low when the parrot is released, she may die right away. To avoid dying, click on the blanket on the right bed and Jen will throw it over the bird, silencing it. Doing this will also make this room a safe choice for hiding from Scissorman if he starts chasing you. If you’re being chased and try hiding when the parrot is still in the cage, the parrot will snitch on you.
+
+Only a mother could love (2) https://retroachievements.org/achievement/578949
+
+In the room with the perfume and the parrot, move your cursor over the picture next to the mirror on the dresser. You’ll get a little cutscene and this achievement.
+
+Bad Sanitation (2) https://retroachievements.org/achievement/578950
+
+After escaping from Scissorman for the first time, go/return to the bathroom and try checking the sink. You may get a scene where either blood or maggots will come out of the faucet instead.
+
+Escape Plan (2) https://retroachievements.org/achievement/578951
+
+From the starting point, head left and go through the first doorway just before the curtain. You’ll be in a collapsed room with a huge pile of rubble on the left side. Click on the top of the pile and Jen will pocket a rock. Use said rock to smash open the crumbling wall just before the rubble pile and she’ll find a shortcut to the courtyard. Going through here and walking past the pool will also show Anne dying.
+
+Feeding Frenzy (3) https://retroachievements.org/achievement/578952
+
+If you were following my walkthrough, you’ll get this when you feed the ham to the prisoner. This achievement won’t pop if you find the skeleton in the secret room, since the prisoner will despawn from your current playthrough.
+
+No Future (3) https://retroachievements.org/achievement/578953
+
+If Jen sees all three of her friends die in one playthrough, walk into the garage. The car will be gone, making that method of escape impossible. This will also make endings G and H impossible to get.
+
+Arcane Knowledge (5) https://retroachievements.org/achievement/578954
+
+You’ll get this either from checking the desk in the religious study or from Lotte’s final words in the cave.
+
+Blackest Wings (2) https://retroachievements.org/achievement/578955
+
+If you’re going for ending S or A, you’ll get this. See the walkthrough for how to save the crow.
+
+Of Rats and Women (2) https://retroachievements.org/achievement/578956
+
+If you have the key to free the crow, you can use that same key to free a rat in the same room. It won’t affect your ending, but think of the rodents!
+
+Danger Diver (5) https://retroachievements.org/achievement/578957
+
+You’re probably wondering what the rope mentioned in the walkthrough is actually for. You’ll likely pick it up and find no real use for it. To have a use for it, deliberately bait Scissorman into chasing you in the west wing. One of the easiest ways to do this is go to the music room and click on the piano. Jen will hammer on some keys and Scissorman will jump down from the ceiling and give chase. Run up to the second floor towards the crumbling floor near the secret room. If you did not use the plank of wood before being chased, you can make Jen jump across the gap and lose Scissorman that way. Now use the rope on the nearby statue and Jen will tie the rope on the statue and drop it down the gap.
+
+NOTE: If you’re being chased without the rope from the east wing, you can still jump across the gap. You can find another rope in the room through the door and use that to continue your playthrough. In order to make that jump, Scissorman needs to be right on your tail. When Scissorman tries to jump after you, the floor will collapse and he’ll stop chasing you. 
+
+ANOTHER NOTE: If you put the plank down, this won’t be possible to trigger. 
+
+A Father’s Fate (5) https://retroachievements.org/achievement/578958
+
+You’ll get this if you’re going for ending S. To get this, find the secret room and discover the skeleton within.
+
+Blending In (3) https://retroachievements.org/achievement/578959
+
+You’ll get this by going for any ending that isn’t G or H. Once you get down into the caves, use the robe and perfume to sneak past the dog.
+
+From the Top Rope (5) https://retroachievements.org/achievement/578960
+
+From the starting point, keep going left. Ignore the bathroom and the path to the courtyard. When you reach the second foyer, you’ll see this scene and get this achievement. You won’t get this if you see Laura in the shower or Anne drown in the pool.
+
+Washed Up (5) https://retroachievements.org/achievement/578961
+
+From the starting point, go left until Jennifer stops and you see “…” at the top of the screen. You may hear dripping noises. Go in the bathroom and check the shower curtain. You’ll see probably the most infamous death in this game. If you ignore the bathroom and see Anne die first, you won’t get this.
+
+Little Mermaid (5) https://retroachievements.org/achievement/578962
+
+From the start, go left through the first doorway. Grab the rock and smash open the crumbling wall (same as you did for the Escape Plan achievement). Walk through the courtyard until Jen hears the commotion from the pool. Jen will stand there and watch her friend drown. If you saw Laura in the shower or Anne die in the foyer, you can’t get this.
+
+Poor Knight (5) https://retroachievements.org/achievement/578963
+
+Progress through the game without ever entering the bathroom near the start (which means you have to see Anne die first). When you enter the phone room without Mary around, check the suit of armor in the left corner. Jennifer will find Laura’s body stuffed inside.
+
+Back of the Shed (5) https://retroachievements.org/achievement/578964
+
+Land yourself in the jail cell and make sure to feed the ham to the prisoner. Wait for Lotte to come free you. When you two try to escape the shed, Mary will shoot Lotte with a shotgun. Doing this reveals Mary’s evil intentions and makes endings D and E impossible.
+
+Lesson in Momentum (5) https://retroachievements.org/achievement/578965
+
+This could be considered the only “missable” achievement that can require a fresh playthrough if you miss a step. You need to see Laura die first in the bathroom and make sure Anne doesn’t die. Next, get the west wing key from either the box in the den or the bird’s nest. Go through the door from the second foyer to the west wing and walk slowly. If you hear a scream or see Jen mention she hears a scream, check the window and you will see Anne being thrown from a window. If you hear the scream, but don’t check the window and just carry on walking through the door at the end, this won’t be possible to pop. Anne will be dead when that scream is triggered, but checking the window won’t show Jen anything and the achievement is no longer possible to get on this playthrough.
+
+Seeing this death is also necessary for two more achievements.
+
+One Last Goodbye (5) https://retroachievements.org/achievement/578966
+
+You need to progress through the game all the way to the caves and you must NOT see Lotte die in the shed. Once you get past the guard dog, go all the way to the right and you’ll see Lotte laying on the ground with candles surrounding her. Seeing Lotte die this way also helps Jen learn about the clock tower switches, which will make ending F impossible to get.
+
+Little Lady (3) https://retroachievements.org/achievement/578967
+
+You’ll get this while simply playing the game normally. The perfume is a necessary item to get any ending other than G or H. The perfume is located in the room with the parrot. Look for an investigation spot under the mirror on the left side.
+
+Hunger Checkpoint (3) https://retroachievements.org/achievement/578968
+
+The ham is the difference between your game ending and continuing when you get thrown in jail. It’s in the kitchen fridge on the left side of the room. You need the ham to feed the prisoner to unlock Feeding Frenzy.
+
+Pilot Trainee (3) https://retroachievements.org/achievement/578969
+
+The car key is in the garage located on the first floor past the second foyer. You need the car key to get endings G and H.
+
+Exterminator (3) https://retroachievements.org/achievement/578970
+
+The pesticide is necessary to get to make progress. It’s on the second floor of the second foyer in the storage room.
+
+Fashion Follower (3) https://retroachievements.org/achievement/578971
+
+The black robes are necessary to make progress. It’s in the same room as the pesticide. To get it, have Jen attempt to climb the cabinet (click on the box on the left side of the room) and she’ll comment that it’s too high. Next, have her push the crate in the center of the room towards the cabinet. Then click on the left box again and Jen will climb over, check the box and she’ll find the robes.
+
+Adventurer’s Staple (3) https://retroachievements.org/achievement/578972
+
+You can find the rope in the same room as the pesticide and black robe. If you skip the rope here, it’s possible to find some rope in another room in the west wing.
+
+Cavewoman (3) https://retroachievements.org/achievement/578973
+
+The stone is necessary to get the Escape Plan achievement. From the starting point, go left and climb the pile of rubble. Jen will find a rock to pocket.
+
+Tactical Combat (3) https://retroachievements.org/achievement/578974
+
+The cage key is also known as the hatchery key. It’s necessary to free the crow and rat, which also makes endings S or A possible. See the walkthrough for more information.
+
+Light in the Dark (3) https://retroachievements.org/achievement/578975
+
+The lantern is only possible to get when you see Anne die by being thrown out the window. It will not be possible to get if Anne is killed from the ceiling or drowning in the courtyard. Once you see Anne die this way, make your way to the west wing and the second floor. Find the large room with a fireplace lit up and a large desk on the right side of the room. If Anne died by being thrown out the window, you’ll find a lantern on the desk. It’s also possible to escape from Scissorman in this room by jumping out the window, a method that won’t work if Anne died in other ways.
+
+Prison Breaker (3) https://retroachievements.org/achievement/578976
+
+To get this key, you need the lantern. Once you have it, find the library in the west wing and use the lantern on the left side wall cracks. This key is used to escape from the cell without Lotte needing to come and free you, thereby avoiding Lotte’s shed death and preventing Jen from learning about Mary’s evil intentions.
+
+Magician’s Apprentice (3) https://retroachievements.org/achievement/578977
+
+This key is necessary to make progress. To get it, go to the child’s room. It’s right next to the study where you could find the lantern. There’s also a door leading from the room directly into the child’s room. The key is located in a box on the right side of the room. Beware of the doll that will attack once you pick it up.
+
+Fairy’s Bane (3) https://retroachievements.org/achievement/578978
+
+The silver key is necessary to make progress. To get it, you need the gold key first (check the walkthrough or just read the next achievement). Enter the phone room and avoid Mary. If you land in jail, you’ll need to come back here. Check the table in the center to find the key. The silver key will allow you to enter the religious study.
+
+Glimmer in the Eye (3) https://retroachievements.org/achievement/578979
+
+The gold key can be picked up early on and is necessary for progress. You first need to get the pesticide from the storage room. Next, go to the kitchen. Select the pesticide and use it on the freezer in the left upper corner of the room. Remember that checking the freezer without using the pesticide will result in Jen’s energy level dropping to the lowest level. This will make it hard to escape from Scissorman when he chases you.
+
+Social Climber (3) https://retroachievements.org/achievement/578980
+
+The west wing key is located in one of two possible spots from the start of the game. You can either find it in the room with the television (you need to turn the lights on first) or in the bird’s nest on the second floor past the second foyer (you need to investigate the nest, then push the large crate in order to reach it). It is necessary for progress unless you’re just going for endings G or H.
+
+Weapon Master (3) https://retroachievements.org/achievement/578981
+
+The dagger is necessary to get the cage key, needed for endings S or A. It’s located in the taxidermy room in the west wing (room with animal heads on the wall and jars on the shelf). Turn the light off and check the box glimmering on the left side of the room.
+
+Master of Ceremony (5) https://retroachievements.org/achievement/578982
+
+The game will decide whether you get this or the demon idol upon starting a new playthrough. There is no way to change which one you get while playing. The scepter/cane is located in the music room behind a curtain. If you check this curtain and find Scissorman instead, then you need to find the demon idol.
+
+Night Worship (5) https://retroachievements.org/achievement/578983
+
+The game will decide whether you get this or the scepter upon starting a new playthrough. There is no way to change which one you get while playing. The demon idol is located on a statue’s hands. But to actually locate it, you need to go to the religious study (you need the silver key). Inspect the bookshelf on the right and Jen will read a note. Now, go back to the statues near the secret room (located near where the skeleton is kept). Inspect the second statue from the left and Jen should find the statue. 
