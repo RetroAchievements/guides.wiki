@@ -264,23 +264,40 @@ That’s all the endings!
 
 The rest of the set’s achievements are fairly straight forward. Many of these are unlocked simply by progressing through a normal playthrough. But it will not be possible to get all these achievements on a single playthrough. Some of them require a bit of luck. If the game just decides not to let something happen, there’s not much you can do about it and you’ll have to keep trying.
 
-There’s a treatment for that (2) https://retroachievements.org/achievement/578946
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657060.png"><big><pre>
+[There’s a treatment for that (2)](https://retroachievements.org/achievement/578946)
+_Witness tears of blood from a portrait_
+</pre></big>
 
 When you walk into the room with the television and one possible spot for the west wing key to be, there is a chance that the picture in the room will start crying blood when you turn the lights on. If it doesn’t happen right away, try clicking on a few objects in the room. If it still doesn’t happen, try leaving and coming back in. If it still doesn’t happen, give it another try on another playthrough. It will happen soon.
 
-More than survive (2) https://retroachievements.org/achievement/578947
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657061.png"><big><pre>
+[More than survive (2)](https://retroachievements.org/achievement/578947)
+_Break a mirror_
+</pre></big>
 
 In the room with the perfume, check the mirror. Jen may flick her hair and back away. Check it again if that happens. A hand could reach out and start choking Jen, prompting a panic event. Mash the A button if this happens or Jen will meet with a DEAD END. Check the mirror again and the mirror may break. When it breaks, this achievement is yours.
 
-Silly Birb (2) https://retroachievements.org/achievement/578948
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657062.png"><big><pre>
+[Silly Birb (2)](https://retroachievements.org/achievement/578948)
+_Capture a parrot you yourself released_
+</pre></big>
 
 In the room with the perfume, let the parrot out of its cage. It will start flying around Jennifer’s head and depleting her energy. If you let this continue, Jen will die. If Jen’s energy is too low when the parrot is released, she may die right away. To avoid dying, click on the blanket on the right bed and Jen will throw it over the bird, silencing it. Doing this will also make this room a safe choice for hiding from Scissorman if he starts chasing you. If you’re being chased and try hiding when the parrot is still in the cage, the parrot will snitch on you.
 
-Only a mother could love (2) https://retroachievements.org/achievement/578949
+Supposedly, this parrot is Mary's and it's saying, "I'll kill you!" over and over.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657063.png"><big><pre>
+[Only a mother could love (2)](https://retroachievements.org/achievement/578949)
+_Discover the children's photo_
+</pre></big>
 
 In the room with the perfume and the parrot, move your cursor over the picture next to the mirror on the dresser. You’ll get a little cutscene and this achievement.
 
-Bad Sanitation (2) https://retroachievements.org/achievement/578950
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657064.png"><big><pre>
+[Bad Sanitation (2)](https://retroachievements.org/achievement/578950)
+_Wash your hand with something other than water_
+</pre></big>
 
 After escaping from Scissorman for the first time, go/return to the bathroom and try checking the sink. You may get a scene where either blood or maggots will come out of the faucet instead.
 
