@@ -29,6 +29,7 @@ Guide Author | [SageOfTime64](https://retroachievements.org/user/SageOfTime64)
 - [Getting Started](#getting-started)
 - [Walkthrough](#walkthrough)
 - [Other Achievements](#other-achievements)
+- [Sources and Closing Thoughts](#sources-and-closing-thoughts)
 
 # Introduction
 
@@ -156,6 +157,8 @@ From here, go all the way to the right, inspect the curtain and mash the A butto
 
 From here, your ending will be decided by what actions you took or did not take during your trek to this point. Let’s discuss achievements.
 
+- [Synopsis](#synopsis) (Back to Top)
+
 # Ending Achievements
 
 Refer to the walkthrough to understand ending requirements.
@@ -259,6 +262,8 @@ _Obtain Ending H_
 Ending H is the fastest ending to get from the start of a new playthrough. It’s the same as ending G, only you need to see just one if Jen’s friends die for this. From the start, head left. Choose to see Laura die in the shower or Anne fall from the ceiling. Escape from Scissorman as fast as you can. Once you’ve shaken him off your trail, go to the garage and find the car key. You’ll have to use it three times to get Jen to start it up and take off.
 
 That’s all the endings!
+
+- [Synopsis](#synopsis) (Back to Top)
 
 # Other Achievements
 
@@ -538,6 +543,10 @@ _Find the hidden Idol_
 
 The game will decide whether you get this or the scepter upon starting a new playthrough. There is no way to change which one you get while playing. The demon idol is located on a statue’s hands. But to actually locate it, you need to go to the religious study (you need the silver key). Inspect the bookshelf on the right and Jen will read a note. Now, go back to the statues near the secret room (located near where the skeleton is kept). Inspect the second statue from the left and Jen should find the statue. 
 
+Congrats! You've mastered Clock Tower for Wonderswan!
+
+- [Synopsis](#synopsis) (Back to Top)
+
 # Sources and Closing Thoughts
 
 While Clock Tower isn't a very hard game, it has some small details that can completely change your ending or what items you find. I can't claim to really be a master of this game under my own power. 
@@ -551,3 +560,5 @@ While Clock Tower isn't a very hard game, it has some small details that can com
 I had a good time writing this guide. I'd like for Clock Tower to continue getting the love and recognition it deserves. While it's not a really scary game, the story and lore behind it gives it a lot of staying power. Survival horror enthusiasts likely won't give this a second look. But any point-and-click players or anyone who find tales of the occult and demons living in the reason enthralling will love Clock Tower. Just...make sure to play this version last. Don't try to make this version your first ever playthrough of this game.
 
 Thank you for checking out my second ever guide for RetroAchievements. 
+
+- [Synopsis](#synopsis) (Back to Top)
