@@ -329,15 +329,24 @@ _Learn about the secret of the Clock Tower_
 
 You’ll get this either from checking the desk in the religious study or from Lotte’s final words in the cave.
 
-Blackest Wings (2) https://retroachievements.org/achievement/578955
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657069.png"><big><pre>
+[Blackest Wings (2)](https://retroachievements.org/achievement/578955)
+_Save a captured Crow_
+</pre></big>
 
 If you’re going for ending S or A, you’ll get this. See the walkthrough for how to save the crow.
 
-Of Rats and Women (2) https://retroachievements.org/achievement/578956
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657070.png"><big><pre>
+[Of Rats and Women (2)](https://retroachievements.org/achievement/578956)
+_Save a captured Rat_
+</pre></big>
 
 If you have the key to free the crow, you can use that same key to free a rat in the same room. It won’t affect your ending, but think of the rodents!
 
-Danger Diver (5) https://retroachievements.org/achievement/578957
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657071.png"><big><pre>
+[Danger Diver (5)](https://retroachievements.org/achievement/578957)
+_Find a use for your Rope_
+</pre></big>
 
 You’re probably wondering what the rope mentioned in the walkthrough is actually for. You’ll likely pick it up and find no real use for it. To have a use for it, deliberately bait Scissorman into chasing you in the west wing. One of the easiest ways to do this is go to the music room and click on the piano. Jen will hammer on some keys and Scissorman will jump down from the ceiling and give chase. Run up to the second floor towards the crumbling floor near the secret room. If you did not use the plank of wood before being chased, you can make Jen jump across the gap and lose Scissorman that way. Now use the rope on the nearby statue and Jen will tie the rope on the statue and drop it down the gap.
 
@@ -345,73 +354,124 @@ NOTE: If you’re being chased without the rope from the east wing, you can stil
 
 ANOTHER NOTE: If you put the plank down, this won’t be possible to trigger. 
 
-A Father’s Fate (5) https://retroachievements.org/achievement/578958
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657072.png"><big><pre>
+[A Father's Fate (5)](https://retroachievements.org/achievement/578958)
+_Discover the tragic fate of your Father_
+</pre></big>
 
-You’ll get this if you’re going for ending S. To get this, find the secret room and discover the skeleton within.
+You’ll get this if you’re going for ending S. To get this, find the secret room and discover the skeleton within. If you get thrown in jail and meet the prisoner, this will not be possible on your current playthrough and you'll need to start another playthrough to get this.
 
-Blending In (3) https://retroachievements.org/achievement/578959
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657073.png"><big><pre>
+[Blending In (3)](https://retroachievements.org/achievement/578959)
+_Sneak past the guard and enter the secret cave_
+</pre></big>
 
 You’ll get this by going for any ending that isn’t G or H. Once you get down into the caves, use the robe and perfume to sneak past the dog.
 
-From the Top Rope (5) https://retroachievements.org/achievement/578960
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657074.png"><big><pre>
+[From the Top Rope (5)](https://retroachievements.org/achievement/578960)
+_Witness Anne's aerial death in the Foyer_
+</pre></big>
 
-From the starting point, keep going left. Ignore the bathroom and the path to the courtyard. When you reach the second foyer, you’ll see this scene and get this achievement. You won’t get this if you see Laura in the shower or Anne drown in the pool.
+From the starting point, keep going left. Ignore the bathroom and the path to the courtyard. When you reach the second foyer, you’ll see this scene and get this achievement. You can’t get this if you see Laura in the shower or Anne drown in the pool.
 
-Washed Up (5) https://retroachievements.org/achievement/578961
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657075.png"><big><pre>
+[Washed Up (5)](https://retroachievements.org/achievement/578961)
+_Find Laura's body in the Bathroom_
+</pre></big>
 
-From the starting point, go left until Jennifer stops and you see “…” at the top of the screen. You may hear dripping noises. Go in the bathroom and check the shower curtain. You’ll see probably the most infamous death in this game. If you ignore the bathroom and see Anne die first, you won’t get this.
+From the starting point, go left until Jennifer stops and you see “…” at the top of the screen. You may hear dripping noises. Go in the bathroom and check the shower curtain. You’ll see what's probably the most infamous death in this game. If you ignore the bathroom and see Anne die first, you can’t get this.
 
-Little Mermaid (5) https://retroachievements.org/achievement/578962
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657076.png"><big><pre>
+[Little Mermaid (5)](https://retroachievements.org/achievement/578962)
+_Watch Anne drown in the Courtyard_
+</pre></big>
 
 From the start, go left through the first doorway. Grab the rock and smash open the crumbling wall (same as you did for the Escape Plan achievement). Walk through the courtyard until Jen hears the commotion from the pool. Jen will stand there and watch her friend drown. If you saw Laura in the shower or Anne die in the foyer, you can’t get this.
 
-Poor Knight (5) https://retroachievements.org/achievement/578963
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657077.png"><big><pre>
+[Poor Knight (5)](https://retroachievements.org/achievement/578963)
+_Find Laura's Body hidden in the Knight Suit_
+</pre></big>
 
 Progress through the game without ever entering the bathroom near the start (which means you have to see Anne die first). When you enter the phone room without Mary around, check the suit of armor in the left corner. Jennifer will find Laura’s body stuffed inside.
 
-Back of the Shed (5) https://retroachievements.org/achievement/578964
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657078.png"><big><pre>
+[Back of the Shed (5)](https://retroachievements.org/achievement/578964)
+_Hear Lotte's Demise in the Shed_
+</pre></big>
 
 Land yourself in the jail cell and make sure to feed the ham to the prisoner. Wait for Lotte to come free you. When you two try to escape the shed, Mary will shoot Lotte with a shotgun. Doing this reveals Mary’s evil intentions and makes endings D and E impossible.
 
-Lesson in Momentum (5) https://retroachievements.org/achievement/578965
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657079.png"><big><pre>
+[Lesson in Momentum (5)](https://retroachievements.org/achievement/578965)
+_Peep on Anne falling from a window_
+</pre></big>
 
 This could be considered the only “missable” achievement that can require a fresh playthrough if you miss a step. You need to see Laura die first in the bathroom and make sure Anne doesn’t die. Next, get the west wing key from either the box in the den or the bird’s nest. Go through the door from the second foyer to the west wing and walk slowly. If you hear a scream or see Jen mention she hears a scream, check the window and you will see Anne being thrown from a window. If you hear the scream, but don’t check the window and just carry on walking through the door at the end, this won’t be possible to pop. Anne will be dead when that scream is triggered, but checking the window won’t show Jen anything and the achievement is no longer possible to get on this playthrough.
 
 Seeing this death is also necessary for two more achievements.
 
-One Last Goodbye (5) https://retroachievements.org/achievement/578966
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657080.png"><big><pre>
+[One Last Goodbye (5)](https://retroachievements.org/achievement/578966)
+_Hear the dying words of Lotte_
+</pre></big>
 
 You need to progress through the game all the way to the caves and you must NOT see Lotte die in the shed. Once you get past the guard dog, go all the way to the right and you’ll see Lotte laying on the ground with candles surrounding her. Seeing Lotte die this way also helps Jen learn about the clock tower switches, which will make ending F impossible to get.
 
-Little Lady (3) https://retroachievements.org/achievement/578967
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657081.png"><big><pre>
+[Little Lady (3)](https://retroachievements.org/achievement/578967)
+_Find a Bottle of Perfume_
+</pre></big>
 
 You’ll get this while simply playing the game normally. The perfume is a necessary item to get any ending other than G or H. The perfume is located in the room with the parrot. Look for an investigation spot under the mirror on the left side.
 
-Hunger Checkpoint (3) https://retroachievements.org/achievement/578968
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657082.png"><big><pre>
+[Hunger Checkpoint (3)](https://retroachievements.org/achievement/578968)
+_Find a Ham_
+</pre></big>
 
 The ham is the difference between your game ending and continuing when you get thrown in jail. It’s in the kitchen fridge on the left side of the room. You need the ham to feed the prisoner to unlock Feeding Frenzy.
 
-Pilot Trainee (3) https://retroachievements.org/achievement/578969
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657083.png"><big><pre>
+[Pilot Trainee (3)](https://retroachievements.org/achievement/578969)
+_Find the Car Key_
+</pre></big>
 
 The car key is in the garage located on the first floor past the second foyer. You need the car key to get endings G and H.
 
-Exterminator (3) https://retroachievements.org/achievement/578970
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657084.png"><big><pre>
+[Exterminator (3)](https://retroachievements.org/achievement/578970)
+_Find the Pesticide_
+</pre></big>
 
 The pesticide is necessary to get to make progress. It’s on the second floor of the second foyer in the storage room.
 
-Fashion Follower (3) https://retroachievements.org/achievement/578971
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657085.png"><big><pre>
+[Fashion Follower (3)](https://retroachievements.org/achievement/578971)
+_Find the Black Robes_
+</pre></big>
 
 The black robes are necessary to make progress. It’s in the same room as the pesticide. To get it, have Jen attempt to climb the cabinet (click on the box on the left side of the room) and she’ll comment that it’s too high. Next, have her push the crate in the center of the room towards the cabinet. Then click on the left box again and Jen will climb over, check the box and she’ll find the robes.
 
-Adventurer’s Staple (3) https://retroachievements.org/achievement/578972
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657086.png"><big><pre>
+[Adventurer’s Staple (3)](https://retroachievements.org/achievement/578972)
+_Find a Rope_
+</pre></big>
 
 You can find the rope in the same room as the pesticide and black robe. If you skip the rope here, it’s possible to find some rope in another room in the west wing.
 
-Cavewoman (3) https://retroachievements.org/achievement/578973
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657087.png"><big><pre>
+[Cavewoman (3)](https://retroachievements.org/achievement/578973)
+_Find a Stone_
+</pre></big>
 
 The stone is necessary to get the Escape Plan achievement. From the starting point, go left and climb the pile of rubble. Jen will find a rock to pocket.
 
-Tactical Combat (3) https://retroachievements.org/achievement/578974
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657088.png"><big><pre>
+[Tactical Combat (3)](https://retroachievements.org/achievement/578974)
+_Find the Cage Key_
+</pre></big>
 
 The cage key is also known as the hatchery key. It’s necessary to free the crow and rat, which also makes endings S or A possible. See the walkthrough for more information.
 
