@@ -557,7 +557,7 @@ While Clock Tower isn't a very hard game, it has some small details that can com
 
 [This amazingly detailed map](https://gamefaqs.gamespot.com/snes/563032-clock-tower/map/23506-barrows-mansion-map) by IDOLxISxDEAD on GameFAQs is my recommended map for any beginner to this game. It says it's for the Super Famicom and Playstation versions, but this also applies to the Wonderswan version.
 
-I had a good time writing this guide. I'd like for Clock Tower to continue getting the love and recognition it deserves. While it's not a really scary game, the story and lore behind it gives it a lot of staying power. Survival horror enthusiasts likely won't give this a second look. But any point-and-click players or anyone who find tales of the occult and demons living in the reason enthralling will love Clock Tower. Just...make sure to play this version last. Don't try to make this version your first ever playthrough of this game.
+I had a good time writing this guide. I'd like for Clock Tower to continue getting the love and recognition it deserves. While it's not a really scary game, the story and lore behind it gives it a lot of staying power. Survival horror enthusiasts likely won't give this a second look. But any point-and-click players or anyone who find tales of the occult and demons living in the real world enthralling will love Clock Tower. Just...make sure to play this version last. Don't try to make this version your first ever playthrough of this game.
 
 Thank you for checking out my second ever guide for RetroAchievements. 
 
