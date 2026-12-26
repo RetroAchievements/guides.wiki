@@ -475,38 +475,79 @@ _Find the Cage Key_
 
 The cage key is also known as the hatchery key. It’s necessary to free the crow and rat, which also makes endings S or A possible. See the walkthrough for more information.
 
-Light in the Dark (3) https://retroachievements.org/achievement/578975
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657089.png"><big><pre>
+[Light in the Dark (3)](https://retroachievements.org/achievement/578975)
+_Find the Lantern_
+</pre></big>
 
 The lantern is only possible to get when you see Anne die by being thrown out the window. It will not be possible to get if Anne is killed from the ceiling or drowning in the courtyard. Once you see Anne die this way, make your way to the west wing and the second floor. Find the large room with a fireplace lit up and a large desk on the right side of the room. If Anne died by being thrown out the window, you’ll find a lantern on the desk. It’s also possible to escape from Scissorman in this room by jumping out the window, a method that won’t work if Anne died in other ways.
 
-Prison Breaker (3) https://retroachievements.org/achievement/578976
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657090.png"><big><pre>
+[Prison Breaker (3)](https://retroachievements.org/achievement/578976)
+_Find the Jail Key_
+</pre></big>
 
 To get this key, you need the lantern. Once you have it, find the library in the west wing and use the lantern on the left side wall cracks. This key is used to escape from the cell without Lotte needing to come and free you, thereby avoiding Lotte’s shed death and preventing Jen from learning about Mary’s evil intentions.
 
-Magician’s Apprentice (3) https://retroachievements.org/achievement/578977
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657091.png"><big><pre>
+[Magician’s Apprentice (3)](https://retroachievements.org/achievement/578977)
+_Find the Ritual Key_
+</pre></big>
 
 This key is necessary to make progress. To get it, go to the child’s room. It’s right next to the study where you could find the lantern. There’s also a door leading from the room directly into the child’s room. The key is located in a box on the right side of the room. Beware of the doll that will attack once you pick it up.
 
-Fairy’s Bane (3) https://retroachievements.org/achievement/578978
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657092.png"><big><pre>
+[Fairy’s Bane (3)](https://retroachievements.org/achievement/578978)
+_Find the Silver Key_
+</pre></big>
 
 The silver key is necessary to make progress. To get it, you need the gold key first (check the walkthrough or just read the next achievement). Enter the phone room and avoid Mary. If you land in jail, you’ll need to come back here. Check the table in the center to find the key. The silver key will allow you to enter the religious study.
 
-Glimmer in the Eye (3) https://retroachievements.org/achievement/578979
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657093.png"><big><pre>
+[Glimmer in the Eye (3)](https://retroachievements.org/achievement/578979)
+_Find the Gold Key_
+</pre></big>
 
 The gold key can be picked up early on and is necessary for progress. You first need to get the pesticide from the storage room. Next, go to the kitchen. Select the pesticide and use it on the freezer in the left upper corner of the room. Remember that checking the freezer without using the pesticide will result in Jen’s energy level dropping to the lowest level. This will make it hard to escape from Scissorman when he chases you.
 
-Social Climber (3) https://retroachievements.org/achievement/578980
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657094.png"><big><pre>
+[Social Climber (3)](https://retroachievements.org/achievement/578980)
+_Find the West Building Key_
+</pre></big>
 
 The west wing key is located in one of two possible spots from the start of the game. You can either find it in the room with the television (you need to turn the lights on first) or in the bird’s nest on the second floor past the second foyer (you need to investigate the nest, then push the large crate in order to reach it). It is necessary for progress unless you’re just going for endings G or H.
 
-Weapon Master (3) https://retroachievements.org/achievement/578981
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657095.png"><big><pre>
+[Weapon Master (3)](https://retroachievements.org/achievement/578981)
+_Find a Dagger_
+</pre></big>
 
 The dagger is necessary to get the cage key, needed for endings S or A. It’s located in the taxidermy room in the west wing (room with animal heads on the wall and jars on the shelf). Turn the light off and check the box glimmering on the left side of the room.
 
-Master of Ceremony (5) https://retroachievements.org/achievement/578982
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657096.png"><big><pre>
+[Master of Ceremony (5)](https://retroachievements.org/achievement/578982)
+_Find the hidden Cane_
+</pre></big>
 
 The game will decide whether you get this or the demon idol upon starting a new playthrough. There is no way to change which one you get while playing. The scepter/cane is located in the music room behind a curtain. If you check this curtain and find Scissorman instead, then you need to find the demon idol.
 
-Night Worship (5) https://retroachievements.org/achievement/578983
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657097.png"><big><pre>
+[Night Worship (5)](https://retroachievements.org/achievement/578983)
+_Find the hidden Idol_
+</pre></big>
 
 The game will decide whether you get this or the scepter upon starting a new playthrough. There is no way to change which one you get while playing. The demon idol is located on a statue’s hands. But to actually locate it, you need to go to the religious study (you need the silver key). Inspect the bookshelf on the right and Jen will read a note. Now, go back to the statues near the secret room (located near where the skeleton is kept). Inspect the second statue from the left and Jen should find the statue. 
+
+# Sources and Closing Thoughts
+
+While Clock Tower isn't a very hard game, it has some small details that can completely change your ending or what items you find. I can't claim to really be a master of this game under my own power. 
+
+[The Clock Tower Fandom Wiki](https://clocktower.fandom.com/wiki/Clock_Tower:_The_First_Fear) helped immensely with details and pathing when I was initially playing this game and didn't know what I was doing. This info helped again when I began playing this and writing this guide.
+
+[This YouTube video](https://www.youtube.com/watch?v=tav86WWQFuY&t=1079s) by Roni & Andrew was how I discovered that Jennifer's health and panic indicators are represented by dots that are not visible on emulation and only present on original hardware (video is timestamped to a point where Jennifer is attempting to fight off Scissorman).
+
+[This amazingly detailed map](https://gamefaqs.gamespot.com/snes/563032-clock-tower/map/23506-barrows-mansion-map) by IDOLxISxDEAD on GameFAQs is my recommended map for any beginner to this game. It says it's for the Super Famicom and Playstation versions, but this also applies to the Wonderswan version.
+
+I had a good time writing this guide. I'd like for Clock Tower to continue getting the love and recognition it deserves. While it's not a really scary game, the story and lore behind it gives it a lot of staying power. Survival horror enthusiasts likely won't give this a second look. But any point-and-click players or anyone who find tales of the occult and demons living in the reason enthralling will love Clock Tower. Just...make sure to play this version last. Don't try to make this version your first ever playthrough of this game.
+
+Thank you for checking out my second ever guide for RetroAchievements. 
