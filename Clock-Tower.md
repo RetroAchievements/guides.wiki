@@ -301,19 +301,31 @@ _Wash your hand with something other than water_
 
 After escaping from Scissorman for the first time, go/return to the bathroom and try checking the sink. You may get a scene where either blood or maggots will come out of the faucet instead.
 
-Escape Plan (2) https://retroachievements.org/achievement/578951
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657065.png"><big><pre>
+[Escape Plan (2)](https://retroachievements.org/achievement/578951)
+_Open up a shortcut in the Collapsed Hall_
+</pre></big>
 
 From the starting point, head left and go through the first doorway just before the curtain. You’ll be in a collapsed room with a huge pile of rubble on the left side. Click on the top of the pile and Jen will pocket a rock. Use said rock to smash open the crumbling wall just before the rubble pile and she’ll find a shortcut to the courtyard. Going through here and walking past the pool will also show Anne dying.
 
-Feeding Frenzy (3) https://retroachievements.org/achievement/578952
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657066.png"><big><pre>
+[Feeding Frenzy (3)](https://retroachievements.org/achievement/578952)
+_Give food to a prisoner_
+</pre></big>
 
 If you were following my walkthrough, you’ll get this when you feed the ham to the prisoner. This achievement won’t pop if you find the skeleton in the secret room, since the prisoner will despawn from your current playthrough.
 
-No Future (3) https://retroachievements.org/achievement/578953
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657067.png"><big><pre>
+[No Future (3)](https://retroachievements.org/achievement/578953)
+_Try to escape in the garage after all your friends have died_
+</pre></big>
 
 If Jen sees all three of her friends die in one playthrough, walk into the garage. The car will be gone, making that method of escape impossible. This will also make endings G and H impossible to get.
 
-Arcane Knowledge (5) https://retroachievements.org/achievement/578954
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/657068.png"><big><pre>
+[Arcane Knowledge (5)](https://retroachievements.org/achievement/578954)
+_Learn about the secret of the Clock Tower_
+</pre></big>
 
 You’ll get this either from checking the desk in the religious study or from Lotte’s final words in the cave.
 
